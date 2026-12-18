@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "eb9bff93c14b127d8b2db8ed8d9a84d1722ff4bf"
+    "qa_sidebar_content_hash": "3b2145ac0634111fecd4f3bc3c14748f6b967f1b"
   },
   "entries": [
     {
@@ -17724,7 +17724,37 @@
     {"title":"Troll","wp_id":4317,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4317&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/monster-races-troll/","SourceCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","VerifiedCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","GeneratedDate":"2026-12-18T15:53:44.538Z","VerifiedDate":"2026-12-18T15:53:44.538Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs","AngbandOS.Core/Singletons/MonsterRace.cs","AngbandOS.Core/Models/Monster.cs","AngbandOS.Core/Game.cs","AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"],"SourceSymbols":["MonsterRaceGameConfiguration","MonsterRaceGameConfiguration.Troll"],"configuration_type":"Monster Races","WordPressTemplate":"article"},
     {"title":"Undead","wp_id":4315,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4315&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/monster-races-undead/","SourceCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","VerifiedCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","GeneratedDate":"2026-12-18T15:53:44.538Z","VerifiedDate":"2026-12-18T15:53:44.538Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs","AngbandOS.Core/Singletons/MonsterRace.cs","AngbandOS.Core/Models/Monster.cs","AngbandOS.Core/Game.cs","AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"],"SourceSymbols":["MonsterRaceGameConfiguration","MonsterRaceGameConfiguration.Undead"],"configuration_type":"Monster Races","WordPressTemplate":"article"},
     {"title":"Unique","wp_id":4318,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4318&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/monster-races-unique/","SourceCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","VerifiedCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","GeneratedDate":"2026-12-18T15:53:44.538Z","VerifiedDate":"2026-12-18T15:53:44.538Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs","AngbandOS.Core/Singletons/MonsterRace.cs","AngbandOS.Core/Models/Monster.cs","AngbandOS.Core/Game.cs","AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"],"SourceSymbols":["MonsterRaceGameConfiguration","MonsterRaceGameConfiguration.Unique"],"configuration_type":"Monster Races","WordPressTemplate":"article"},
-    {"title":"Weird Mind","wp_id":4320,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4320&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/monster-races-weird-mind/","SourceCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","VerifiedCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","GeneratedDate":"2026-12-18T15:53:44.538Z","VerifiedDate":"2026-12-18T15:53:44.538Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs","AngbandOS.Core/Singletons/MonsterRace.cs","AngbandOS.Core/Models/Monster.cs","AngbandOS.Core/Game.cs","AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"],"SourceSymbols":["MonsterRaceGameConfiguration","MonsterRaceGameConfiguration.WeirdMind"],"configuration_type":"Monster Races","WordPressTemplate":"article"}
+    {"title":"Weird Mind","wp_id":4320,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4320&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/monster-races-weird-mind/","SourceCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","VerifiedCommitSha":"a2a4e1740961be5e88472efbf6b917dfff1a7860","GeneratedDate":"2026-12-18T15:53:44.538Z","VerifiedDate":"2026-12-18T15:53:44.538Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs","AngbandOS.Core/Singletons/MonsterRace.cs","AngbandOS.Core/Models/Monster.cs","AngbandOS.Core/Game.cs","AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"],"SourceSymbols":["MonsterRaceGameConfiguration","MonsterRaceGameConfiguration.WeirdMind"],"configuration_type":"Monster Races","WordPressTemplate":"article"},
+    {"title":"Games","wp_id":4386,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4386&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Game Tick Event Binding Keys","wp_id":4387,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4387&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-game-tick-event-binding-keys/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.GameTickEventBindingKeys"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Max Monster Count","wp_id":4389,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4389&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-max-monster-count/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.MaxMonsterCount"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"To-Hit Bonus Multiplier","wp_id":4390,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4390&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-to-hit-bonus-multipler/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.ToHitBonusMultipler"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Compact Monster Cut In","wp_id":4391,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4391&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-compact-monster-cut-in/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.CompactMonsterCutIn"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Compact Monster Cut Out Target","wp_id":4392,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4392&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-compact-monster-cut-out-target/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.CompactMonsterCutOutTarget"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Throwing Minimum Hit Chance Percentage","wp_id":4388,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4388&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-ranged-attack-minimum-hit-chance-percentage/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.RangedAttackMinimumHitChancePercentage"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Throwing Maximum Miss Chance Percentage","wp_id":4396,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4396&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-throwing-maximum-miss-chance-percentage/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.ThrowingMaximumMissChancePercentage"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Throwing Invisible Monster Hit Chance Percentage","wp_id":4393,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4393&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-ranged-attack-invisible-monster-hit-chance-percentage/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.RangedAttackInvisibleMonsterHitChancePercentage"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Monster Armor Class Percentage","wp_id":4395,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4395&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-ranged-attack-monster-armor-class-piercing-percentage/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.RangedAttackMonsterArmorClassPiercingPercentage"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Minimum Perception Percentage","wp_id":4397,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4397&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-minimum-perception-percentage/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.MinimumPerceptionPercentage"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Max Message Log Length","wp_id":4398,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4398&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-max-message-log-length/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.MaxMessageLogLength"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Follow Distance","wp_id":4394,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4394&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-follow-distance/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs","AngbandOS.Core/Models/Monster.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.FollowDistance"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Decay Rate","wp_id":4399,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4399&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-decay-rate/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.DecayRate"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Patron Resting Favour","wp_id":4400,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4400&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-patron-resting-favour/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.PatronRestingFavour"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Dungeon View Binding Key","wp_id":4401,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4401&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-dungeon-view-binding-key/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.DungeonViewBindingKey"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Startup Town Name","wp_id":4402,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4402&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-startup-town-name/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.StartupTownName"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Gold Factories Binding Keys","wp_id":4403,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4403&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-gold-factories-binding-keys/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.GoldFactoriesBindingKeys"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Gold Item Is Great Probability Expression","wp_id":4404,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4404&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-gold-item-is-great-probability-expression/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.GoldItemIsGreatProbabilityExpression"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Shopkeeper Accepted Comments","wp_id":4405,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4405&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-shopkeeper-accepted-comments/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.ShopkeeperAcceptedComments"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Illegible Flavor Syllables","wp_id":4406,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4406&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-illegible-flavor-syllables/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.IllegibleFlavorSyllables"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Find Quests","wp_id":4410,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4410&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-find-quests/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.FindQuests"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Elvish Texts","wp_id":4408,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4408&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-elvish-texts/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.ElvishTexts"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Funny Descriptions","wp_id":4409,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4409&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-funny-descriptions/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs","AngbandOS.Core/Models/Monster.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.FunnyDescriptions"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Funny Comments","wp_id":4407,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4407&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-funny-comments/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs","AngbandOS.Core/Models/Monster.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.FunnyComments"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Horrific Descriptions","wp_id":4411,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4411&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-horrific-descriptions/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs","AngbandOS.Core/Models/Monster.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.HorrificDescriptions"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Required Experience Per Level","wp_id":4413,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4413&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-required-experience-per-level/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.RequiredExperiencePerLevel"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Sunrise And Sunset Latitude","wp_id":4415,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4415&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-sunrise-and-sunset-latitude/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.SunriseAndSunsetLatitude"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Extract Energy","wp_id":4414,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4414&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-extract-energy/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.ExtractEnergy"],"configuration_type":"Games","WordPressTemplate":"article"},
+    {"title":"Blows Table","wp_id":4412,"WordPressStatus":"draft","preview_url":"https://angbandos.skarstech.com/wiki-qa/?page_id=4412&preview=true","canonical_qa_url":"https://angbandos.skarstech.com/wiki-qa/game-designer/games-blows-table/","SourceCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","VerifiedCommitSha":"c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3","GeneratedDate":"2026-12-18T16:22:19.501Z","VerifiedDate":"2026-12-18T16:22:19.501Z","SourceFiles":["AngbandOS.Core.Interface.Configuration/GameConfiguration.cs","AngbandOS.Core/Game.cs"],"SourceSymbols":["GameConfiguration","GameConfiguration.BlowsTable"],"configuration_type":"Games","WordPressTemplate":"article"}
   ],
   "verification": {
     "scope": "Source-reviewed against the pinned development tree, published URLs and each native block rendered in QA, Overview exact readback, scope-limited sidebar exact readback.",
@@ -17733,14 +17763,14 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T15:53:44.538Z",
+    "last_checked": "2026-12-18T16:22:19.501Z",
     "latest_batch": {
       "types": [
-        "Monster Races"
+        "Games"
       ],
-      "article_count": 103,
-      "sidebar_hash": "eb9bff93c14b127d8b2db8ed8d9a84d1722ff4bf",
-      "source_commit": "a2a4e1740961be5e88472efbf6b917dfff1a7860",
+      "article_count": 30,
+      "sidebar_hash": "3b2145ac0634111fecd4f3bc3c14748f6b967f1b",
+      "source_commit": "c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -17767,26 +17797,26 @@
           "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
         },
         {
-          "path": "Markdowns/wiki-design-standard.md",
-          "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
-        },
-        {
           "path": "Markdowns/wiki-wordpress-rendering-standard.md",
           "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
         },
         {
-          "path": "Markdowns/wiki-asset-namespace-standard.md",
-          "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+          "path": "Markdowns/wiki-design-standard.md",
+          "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
         },
         {
           "path": "Markdowns/wiki-color-standard.md",
           "blob": "0b7c7eee215ebd1a852ee739036fae8407f16c65"
+        },
+        {
+          "path": "Markdowns/wiki-asset-namespace-standard.md",
+          "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
         }
       ],
       "scope": "Exact raw and REST-rendered QA readback, parent and sidebar verification. No signed-in browser, live engine test, WordPress custom field write or production verification."
     },
-    "type_count": 90,
-    "property_count": 708
+    "type_count": 91,
+    "property_count": 737
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -19964,6 +19994,808 @@
         "Can Teleport Self participates in following player teleport; Has Legs affects the ankle-kick wording while the speed reduction uses separate checks. Immune Stun is effect-specific. Reflecting applies only to qualifying projectiles.",
         "The two spell frequency knobs are averaged as integer probabilities; the race radius bonus comes after sign inversion. Death drops are additive and spawn sleep is independent of the temporary nice flag."
       ]
+    },
+    "Games": {
+      "overview": 4386,
+      "property_pages": [
+        4387,
+        4389,
+        4390,
+        4391,
+        4392,
+        4388,
+        4396,
+        4393,
+        4395,
+        4397,
+        4398,
+        4394,
+        4399,
+        4400,
+        4401,
+        4402,
+        4403,
+        4404,
+        4405,
+        4406,
+        4410,
+        4408,
+        4409,
+        4407,
+        4411,
+        4413,
+        4415,
+        4414,
+        4412
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Game Tick Event Binding Keys",
+        "Max Monster Count",
+        "To-Hit Bonus Multiplier",
+        "Compact Monster Cut In",
+        "Compact Monster Cut Out Target",
+        "Throwing Minimum Hit Chance Percentage",
+        "Throwing Maximum Miss Chance Percentage",
+        "Throwing Invisible Monster Hit Chance Percentage",
+        "Monster Armor Class Percentage",
+        "Minimum Perception Percentage",
+        "Max Message Log Length",
+        "Follow Distance",
+        "Decay Rate",
+        "Patron Resting Favour",
+        "Dungeon View Binding Key",
+        "Startup Town Name",
+        "Gold Factories Binding Keys",
+        "Gold Item Is Great Probability Expression",
+        "Shopkeeper Accepted Comments",
+        "Illegible Flavor Syllables",
+        "Find Quests",
+        "Elvish Texts",
+        "Funny Descriptions",
+        "Funny Comments",
+        "Horrific Descriptions",
+        "Required Experience Per Level",
+        "Sunrise And Sunset Latitude",
+        "Extract Energy",
+        "Blows Table"
+      ],
+      "source_notes": [
+        "Four ranged settings are annotated but get-only in current C#.",
+        "Compaction target is removal count; null message length currently falls back to the runtime default despite editor wording.",
+        "The 91 declared collection slots are indexed and cross-linked to existing configuration overviews, not counted again as scalar property pages; Tiles and Item Factories await rollout."
+      ],
+      "declared_collection_count": 91,
+      "collection_index": [
+        {
+          "key": "Towns",
+          "label": "Towns",
+          "type": "TownGameConfiguration[]?",
+          "member": "Towns",
+          "line": 214,
+          "id": 3734
+        },
+        {
+          "key": "Shopkeepers",
+          "label": "Shopkeepers",
+          "type": "ShopkeeperGameConfiguration[]?",
+          "member": "Shopkeepers",
+          "line": 221,
+          "id": 3637
+        },
+        {
+          "key": "GameCommands",
+          "label": "Game Commands",
+          "type": "GameCommandGameConfiguration[]?",
+          "member": "GameCommands",
+          "line": 228,
+          "id": 3474
+        },
+        {
+          "key": "StoreCommands",
+          "label": "Store Commands",
+          "type": "StoreCommandGameConfiguration[]?",
+          "member": "StoreCommands",
+          "line": 235,
+          "id": 3476
+        },
+        {
+          "key": "HelpGroups",
+          "label": "Help Groups",
+          "type": "HelpGroupGameConfiguration[]?",
+          "member": "HelpGroups",
+          "line": 242,
+          "id": 3312
+        },
+        {
+          "key": "MonsterRaces",
+          "label": "Monster Races",
+          "type": "MonsterRaceGameConfiguration[]?",
+          "member": "MonsterRaces",
+          "line": 249,
+          "id": 4218
+        },
+        {
+          "key": "OutfitManifests",
+          "label": "Outfit Manifests",
+          "type": "OutfitManifestGameConfiguration[]?",
+          "member": "OutfitManifests",
+          "line": 256,
+          "id": 3634
+        },
+        {
+          "key": "Symbols",
+          "label": "Symbols",
+          "type": "SymbolGameConfiguration[]?",
+          "member": "Symbols",
+          "line": 263,
+          "id": 3274
+        },
+        {
+          "key": "Vaults",
+          "label": "Vaults",
+          "type": "VaultGameConfiguration[]?",
+          "member": "Vaults",
+          "line": 270,
+          "id": 3635
+        },
+        {
+          "key": "DungeonGuardians",
+          "label": "Dungeon Guardians",
+          "type": "DungeonGuardianGameConfiguration[]?",
+          "member": "DungeonGuardians",
+          "line": 277,
+          "id": 2956
+        },
+        {
+          "key": "DamageLearnedKnowledges",
+          "label": "Damage Learned Knowledges",
+          "type": "DamageLearnedKnowledgeGameConfiguration[]?",
+          "member": "DamageLearnedKnowledges",
+          "line": 284,
+          "id": 3004
+        },
+        {
+          "key": "DurationLearnedKnowledges",
+          "label": "Duration Learned Knowledges",
+          "type": "DurationLearnedKnowledgeGameConfiguration[]?",
+          "member": "DurationLearnedKnowledges",
+          "line": 291,
+          "id": 3005
+        },
+        {
+          "key": "RangeLearnedKnowledges",
+          "label": "Range Learned Knowledges",
+          "type": "RangeLearnedKnowledgeGameConfiguration[]?",
+          "member": "RangeLearnedKnowledges",
+          "line": 298,
+          "id": 3006
+        },
+        {
+          "key": "ExperienceLearnedKnowledges",
+          "label": "Experience Learned Knowledges",
+          "type": "ExperienceLearnedKnowledgeGameConfiguration[]?",
+          "member": "ExperienceLearnedKnowledges",
+          "line": 305,
+          "id": 3003
+        },
+        {
+          "key": "Dungeons",
+          "label": "Dungeons",
+          "type": "DungeonGameConfiguration[]?",
+          "member": "Dungeons",
+          "line": 312,
+          "id": 2610
+        },
+        {
+          "key": "StoreFactories",
+          "label": "Store Factories",
+          "type": "StoreFactoryGameConfiguration[]?",
+          "member": "StoreFactories",
+          "line": 319,
+          "id": 4135
+        },
+        {
+          "key": "ProjectileGraphics",
+          "label": "Projectile Graphics",
+          "type": "ProjectileGraphicGameConfiguration[]?",
+          "member": "ProjectileGraphics",
+          "line": 326,
+          "id": 3031
+        },
+        {
+          "key": "ItemFlavors",
+          "label": "Item Flavors",
+          "type": "ItemFlavorGameConfiguration[]?",
+          "member": "ItemFlavors",
+          "line": 333,
+          "id": 3145
+        },
+        {
+          "key": "ClassSpells",
+          "label": "Class Spells",
+          "type": "CharacterClassSpellGameConfiguration[]?",
+          "member": "ClassSpells",
+          "line": 340,
+          "id": 2932
+        },
+        {
+          "key": "WizardCommands",
+          "label": "Wizard Commands",
+          "type": "WizardCommandGameConfiguration[]?",
+          "member": "WizardCommands",
+          "line": 347,
+          "id": 3475
+        },
+        {
+          "key": "Tiles",
+          "label": "Tiles",
+          "type": "TileGameConfiguration[]?",
+          "member": "Tiles",
+          "line": 354,
+          "id": null
+        },
+        {
+          "key": "Animations",
+          "label": "Animations",
+          "type": "AnimationGameConfiguration[]?",
+          "member": "Animations",
+          "line": 361,
+          "id": 2602
+        },
+        {
+          "key": "Spells",
+          "label": "Spells",
+          "type": "SpellGameConfiguration[]?",
+          "member": "Spells",
+          "line": 368,
+          "id": 2612
+        },
+        {
+          "key": "Plurals",
+          "label": "Plurals",
+          "type": "PluralGameConfiguration[]?",
+          "member": "Plurals",
+          "line": 375,
+          "id": 3377
+        },
+        {
+          "key": "Attacks",
+          "label": "Attacks",
+          "type": "AttackGameConfiguration[]?",
+          "member": "Attacks",
+          "line": 382,
+          "id": 2604
+        },
+        {
+          "key": "AttributeFilters",
+          "label": "Attribute Filters",
+          "type": "AttributeFilterGameConfiguration[]?",
+          "member": "AttributeFilters",
+          "line": 389,
+          "id": 2607
+        },
+        {
+          "key": "OrAttributes",
+          "label": "Or Attributes",
+          "type": "BitwiseOrAttributeGameConfiguration[]?",
+          "member": "OrAttributes",
+          "line": 396,
+          "id": 3401
+        },
+        {
+          "key": "SumAttributes",
+          "label": "Sum Attributes",
+          "type": "SummationAttributeGameConfiguration[]?",
+          "member": "SumAttributes",
+          "line": 403,
+          "id": 3399
+        },
+        {
+          "key": "ScriptsAttributes",
+          "label": "Scripts Attributes",
+          "type": "ScriptsAttributeGameConfiguration[]?",
+          "member": "ScriptsAttributes",
+          "line": 410,
+          "id": 3415
+        },
+        {
+          "key": "ColorEnumAttributes",
+          "label": "Color Enum Attributes",
+          "type": "ColorEnumAttributeGameConfiguration[]?",
+          "member": "ColorEnumAttributes",
+          "line": 417,
+          "id": 3398
+        },
+        {
+          "key": "ArtifactBiasAttributes",
+          "label": "Artifact Bias Attributes",
+          "type": "ArtifactBiasNullableReferenceAttributeGameConfiguration[]?",
+          "member": "ArtifactBiasAttributes",
+          "line": 424,
+          "id": 3523
+        },
+        {
+          "key": "StringAttributes",
+          "label": "String Attributes",
+          "type": "StringNullableReferenceAttributeGameConfiguration[]?",
+          "member": "StringAttributes",
+          "line": 431,
+          "id": 3522
+        },
+        {
+          "key": "Gods",
+          "label": "Gods",
+          "type": "GodGameConfiguration[]?",
+          "member": "Gods",
+          "line": 438,
+          "id": 3732
+        },
+        {
+          "key": "SyllableSets",
+          "label": "Syllable Sets",
+          "type": "SyllableSetGameConfiguration[]?",
+          "member": "SyllableSets",
+          "line": 445,
+          "id": 3294
+        },
+        {
+          "key": "Projectiles",
+          "label": "Projectiles",
+          "type": "ProjectileGameConfiguration[]?",
+          "member": "Projectiles",
+          "line": 452,
+          "id": 3030
+        },
+        {
+          "key": "ProjectileScripts",
+          "label": "Projectile Scripts",
+          "type": "ProjectileScriptGameConfiguration[]?",
+          "member": "ProjectileScripts",
+          "line": 459,
+          "id": 3691
+        },
+        {
+          "key": "MonsterSpells",
+          "label": "Projectile Monster Spells",
+          "type": "ProjectileMonsterSpellGameConfiguration[]?",
+          "member": "ProjectileMonsterSpells",
+          "line": 466,
+          "id": 4005
+        },
+        {
+          "key": "MonsterSpells",
+          "label": "Cause Wounds Monster Spells",
+          "type": "CauseWoundsMonsterSpellGameConfiguration[]?",
+          "member": "CauseWoundsMonsterSpells",
+          "line": 473,
+          "id": 3883
+        },
+        {
+          "key": "MonsterSpells",
+          "label": "Script Monster Spells",
+          "type": "ScriptMonsterSpellGameConfiguration[]?",
+          "member": "ScriptMonsterSpells",
+          "line": 480,
+          "id": 3829
+        },
+        {
+          "key": "MonsterSpells",
+          "label": "Summon Monster Spells",
+          "type": "SummonMonsterSpellGameConfiguration[]?",
+          "member": "SummonMonsterSpells",
+          "line": 487,
+          "id": 3933
+        },
+        {
+          "key": "ArtifactBiasWeightedRandoms",
+          "label": "Artifact Bias Weighted Randoms",
+          "type": "ArtifactBiasWeightedRandomGameConfiguration[]?",
+          "member": "ArtifactBiasWeightedRandoms",
+          "line": 494,
+          "id": 3448
+        },
+        {
+          "key": "ItemClasses",
+          "label": "Item Classes",
+          "type": "ItemClassGameConfiguration[]?",
+          "member": "ItemClasses",
+          "line": 501,
+          "id": 3785
+        },
+        {
+          "key": "ItemEnhancements",
+          "label": "Item Enhancements",
+          "type": "ItemEnhancementGameConfiguration[]?",
+          "member": "ItemEnhancements",
+          "line": 508,
+          "id": 3786
+        },
+        {
+          "key": "ItemEnhancementWeightedRandoms",
+          "label": "Item Enhancement Weighted Randoms",
+          "type": "ItemEnhancementWeightedRandomGameConfiguration[]?",
+          "member": "ItemEnhancementWeightedRandoms",
+          "line": 515,
+          "id": 3447
+        },
+        {
+          "key": "ItemIdentifications",
+          "label": "Item Identifications",
+          "type": "ItemIdentificationGameConfiguration[]?",
+          "member": "ItemIdentifications",
+          "line": 522,
+          "id": 3144
+        },
+        {
+          "key": "ItemFactories",
+          "label": "Item Factories",
+          "type": "ItemFactoryGameConfiguration[]?",
+          "member": "ItemFactories",
+          "line": 529,
+          "id": null
+        },
+        {
+          "key": "ProjectileWeightedRandomScripts",
+          "label": "Projectile Weighted Random Scripts",
+          "type": "ProjectileScriptWeightedRandomGameConfiguration[]?",
+          "member": "ProjectileWeightedRandomScripts",
+          "line": 536,
+          "id": 3451
+        },
+        {
+          "key": "Widgets",
+          "label": "Conditional Widgets",
+          "type": "ConditionalWidgetGameConfiguration[]?",
+          "member": "ConditionalWidgets",
+          "line": 543,
+          "id": 3356
+        },
+        {
+          "key": "Widgets",
+          "label": "Date Widgets",
+          "type": "DateWidgetGameConfiguration[]?",
+          "member": "DateWidgets",
+          "line": 550,
+          "id": 3200
+        },
+        {
+          "key": "Widgets",
+          "label": "Int Widgets",
+          "type": "IntWidgetGameConfiguration[]?",
+          "member": "IntWidgets",
+          "line": 557,
+          "id": 3233
+        },
+        {
+          "key": "Widgets",
+          "label": "Map Widgets",
+          "type": "MapWidgetGameConfiguration[]?",
+          "member": "MapWidgets",
+          "line": 564,
+          "id": 3316
+        },
+        {
+          "key": "Widgets",
+          "label": "Max Ranged Widgets",
+          "type": "MaxRangedWidgetGameConfiguration[]?",
+          "member": "MaxRangedWidgets",
+          "line": 571,
+          "id": 3547
+        },
+        {
+          "key": "Widgets",
+          "label": "Ranged Widgets",
+          "type": "RangedWidgetGameConfiguration[]?",
+          "member": "RangedWidgets",
+          "line": 578,
+          "id": 3548
+        },
+        {
+          "key": "RangedWeaponBonuses",
+          "label": "Ranged Weapon Bonuses",
+          "type": "RangedWeaponBonusGameConfiguration[]?",
+          "member": "RangedWeaponBonuses",
+          "line": 585,
+          "id": 3400
+        },
+        {
+          "key": "Widgets",
+          "label": "String Widgets",
+          "type": "StringWidgetGameConfiguration[]?",
+          "member": "StringWidgets",
+          "line": 592,
+          "id": 3242
+        },
+        {
+          "key": "Widgets",
+          "label": "Game Message Widgets",
+          "type": "GameMessageWidgetGameConfiguration[]?",
+          "member": "GameMessageWidgets",
+          "line": 599,
+          "id": 3416
+        },
+        {
+          "key": "Widgets",
+          "label": "Label Widgets",
+          "type": "LabelWidgetGameConfiguration[]?",
+          "member": "LabelWidgets",
+          "line": 606,
+          "id": 3201
+        },
+        {
+          "key": "Widgets",
+          "label": "Time Widgets",
+          "type": "TimeWidgetGameConfiguration[]?",
+          "member": "TimeWidgets",
+          "line": 613,
+          "id": 3202
+        },
+        {
+          "key": "Widgets",
+          "label": "Nullable Strings Text Area Widgets",
+          "type": "TextWidgetGameConfiguration[]?",
+          "member": "NullableStringsTextAreaWidgets",
+          "line": 620,
+          "id": 3251
+        },
+        {
+          "key": "Races",
+          "label": "Races",
+          "type": "RaceGameConfiguration[]?",
+          "member": "Races",
+          "line": 627,
+          "id": 4076
+        },
+        {
+          "key": "RaceGenders",
+          "label": "Race Genders",
+          "type": "RaceGenderGameConfiguration[]?",
+          "member": "RaceGenders",
+          "line": 634,
+          "id": 3170
+        },
+        {
+          "key": "Genders",
+          "label": "Genders",
+          "type": "GenderGameConfiguration[]?",
+          "member": "Genders",
+          "line": 641,
+          "id": 3168
+        },
+        {
+          "key": "PhysicalAttributeSets",
+          "label": "Physical Attribute Sets",
+          "type": "PhysicalAttributeSetGameConfiguration[]?",
+          "member": "PhysicalAttributeSets",
+          "line": 648,
+          "id": 3169
+        },
+        {
+          "key": "Realms",
+          "label": "Realms",
+          "type": "RealmGameConfiguration[]?",
+          "member": "Realms",
+          "line": 655,
+          "id": 3636
+        },
+        {
+          "key": "RealmCharacterClasses",
+          "label": "Realm Character Classes",
+          "type": "RealmCharacterClassGameConfiguration[]?",
+          "member": "RealmCharacterClasses",
+          "line": 662,
+          "id": 3633
+        },
+        {
+          "key": "Views",
+          "label": "Views",
+          "type": "ViewGameConfiguration[]?",
+          "member": "Views",
+          "line": 669,
+          "id": 3279
+        },
+        {
+          "key": "SummonScripts",
+          "label": "Summon Scripts",
+          "type": "SummonScriptGameConfiguration[]?",
+          "member": "SummonScripts",
+          "line": 676,
+          "id": 3692
+        },
+        {
+          "key": "MappedSpellScripts",
+          "label": "Mapped Spell Scripts",
+          "type": "MappedSpellScriptGameConfiguration[]?",
+          "member": "MappedSpellScripts",
+          "line": 683,
+          "id": 3520
+        },
+        {
+          "key": "SummonWeightedRandoms",
+          "label": "Summon Weighted Randoms",
+          "type": "SummonWeightedRandomGameConfiguration[]?",
+          "member": "SummonWeightedRandoms",
+          "line": 690,
+          "id": 3450
+        },
+        {
+          "key": "ItemFactoryWeightedRandoms",
+          "label": "Item Factory Weighted Randoms",
+          "type": "ItemFactoryWeightedRandomGameConfiguration[]?",
+          "member": "ItemFactoryWeightedRandoms",
+          "line": 697,
+          "id": 3449
+        },
+        {
+          "key": "TimerScripts",
+          "label": "Timer Scripts",
+          "type": "TimerScriptGameConfiguration[]?",
+          "member": "TimerScripts",
+          "line": 704,
+          "id": 3337
+        },
+        {
+          "key": "RenderMessageScripts",
+          "label": "Render Message Scripts",
+          "type": "RenderMessageScriptGameConfiguration[]?",
+          "member": "RenderMessageScripts",
+          "line": 711,
+          "id": 3597
+        },
+        {
+          "key": "MartialArtsAttacks",
+          "label": "Martial Arts Attacks",
+          "type": "MartialArtsAttackGameConfiguration[]?",
+          "member": "MartialArtsAttacks",
+          "line": 718,
+          "id": 3596
+        },
+        {
+          "key": "AbilityScoreScripts",
+          "label": "Ability Score Scripts",
+          "type": "AbilityScoreScriptGameConfiguration[]?",
+          "member": "AbilityScoreScripts",
+          "line": 725,
+          "id": 3417
+        },
+        {
+          "key": "ChestTrapCombinations",
+          "label": "Chest Trap Combinations",
+          "type": "ChestTrapCombinationGameConfiguration[]?",
+          "member": "ChestTrapCombinations",
+          "line": 732,
+          "id": 2958
+        },
+        {
+          "key": "Patrons",
+          "label": "Patrons",
+          "type": "PatronGameConfiguration[]?",
+          "member": "Patrons",
+          "line": 739,
+          "id": 3733
+        },
+        {
+          "key": "RacialPowerTests",
+          "label": "Racial Power Tests",
+          "type": "RacialPowerTestGameConfiguration[]?",
+          "member": "RacialPowerTests",
+          "line": 747,
+          "id": 3599
+        },
+        {
+          "key": "RaceAbilities",
+          "label": "Race Abilities",
+          "type": "RaceAbilityGameConfiguration[]?",
+          "member": "RaceAbilities",
+          "line": 754,
+          "id": 3595
+        },
+        {
+          "key": "RacialPowers",
+          "label": "Racial Powers",
+          "type": "RacePowerGameConfiguration[]?",
+          "member": "RacialPowers",
+          "line": 761,
+          "id": 3598
+        },
+        {
+          "key": "ConditionalScripts",
+          "label": "Conditional Scripts",
+          "type": "ConditionalScriptGameConfiguration[]?",
+          "member": "ConditionalScripts",
+          "line": 768,
+          "id": 3378
+        },
+        {
+          "key": "CharacterClassAbilities",
+          "label": "Character Class Abilities",
+          "type": "CharacterClassAbilityGameConfiguration[]?",
+          "member": "CharacterClassAbilities",
+          "line": 775,
+          "id": 2608
+        },
+        {
+          "key": "CharacterClassAndRaceInnateTotals",
+          "label": "Character Class And Race Innate Totals",
+          "type": "InnateTotalsGameConfiguration[]?",
+          "member": "CharacterClassAndRaceInnateTotals",
+          "line": 782,
+          "id": 3546
+        },
+        {
+          "key": "Activations",
+          "label": "Activations",
+          "type": "ActivationGameConfiguration[]?",
+          "member": "Activations",
+          "line": 789,
+          "id": 2601
+        },
+        {
+          "key": "ItemFilters",
+          "label": "Item Filters",
+          "type": "ItemFilterGameConfiguration[]?",
+          "member": "ItemFilters",
+          "line": 796,
+          "id": 3784
+        },
+        {
+          "key": "ProductOfSumsBoolFunctions",
+          "label": "Product Of Sums Bool Functions",
+          "type": "ConditionalGameConfiguration[]?",
+          "member": "ProductOfSumsBoolFunctions",
+          "line": 803,
+          "id": 3355
+        },
+        {
+          "key": "RechargeItemScripts",
+          "label": "Recharge Item Scripts",
+          "type": "RechargeItemScriptGameConfiguration[]?",
+          "member": "RechargeItemScripts",
+          "line": 810,
+          "id": 3545
+        },
+        {
+          "key": "Talents",
+          "label": "Talents",
+          "type": "TalentGameConfiguration[]?",
+          "member": "Talents",
+          "line": 817,
+          "id": 3029
+        },
+        {
+          "key": "TeleportSelfScripts",
+          "label": "Teleport Self Scripts",
+          "type": "TeleportSelfScriptGameConfiguration[]?",
+          "member": "TeleportSelfScripts",
+          "line": 824,
+          "id": 3299
+        },
+        {
+          "key": "MappedItemEnhancements",
+          "label": "Mapped Item Enhancements",
+          "type": "MappedItemEnhancementGameConfiguration[]?",
+          "member": "MappedItemEnhancements",
+          "line": 831,
+          "id": 3521
+        },
+        {
+          "key": "ConsumeScripts",
+          "label": "Consume Scripts",
+          "type": "SustenanceScriptGameConfiguration[]?",
+          "member": "SustenanceScripts",
+          "line": 838,
+          "id": 3288
+        },
+        {
+          "key": "ChestTraps",
+          "label": "Chest Traps",
+          "type": "ChestTrapGameConfiguration[]?",
+          "member": "ChestTraps",
+          "line": 845,
+          "id": 2957
+        }
+      ]
     }
   },
   "verification_notes": {
@@ -20162,7 +20994,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "a2a4e1740961be5e88472efbf6b917dfff1a7860",
+    "last_compared_pin": "c5ac4b243e86ba1fd5a85a3ef0e0f8cc02ec64a3",
     "comparison": "Compared from the 93-concrete-type inventory to the verified source pin; no changes in configuration schema."
   }
 }
