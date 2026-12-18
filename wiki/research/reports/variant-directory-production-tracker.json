@@ -158,8 +158,8 @@
     },
     {
       "name": "Angband/65",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3158,
       "release_date": null,
       "research_files": [],
       "identity_research": {
@@ -174,7 +174,34 @@
           "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/changes.txt",
           "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/readme.txt"
         ]
-      }
+      },
+      "description": "A prealpha Angband variant that adapts Angband/64 content to the Angband 3.1.1 development codebase.",
+      "author": "Paul Blay",
+      "current_version": "0.0.1 prealpha (archived)",
+      "current_maintainer": null,
+      "release_date_precision": null,
+      "last_maintained_date": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3158&preview=true",
+      "classification": "Historical Angband derivative",
+      "parent_variant": "Angband 3.1.1 development SVN; Angband/64 content predecessor",
+      "earliest_public_evidence": "Archival internal 0.0.1 prealpha changelog April 10, 2009. No verified original public release date.",
+      "notable_differences": [
+        "Angband/64 character and dungeon content - The prealpha adapts races, classes, character backgrounds, monsters, item lists, and starting equipment from Angband/64.",
+        "Independent item bonuses - A second bonus value lets one item grant a larger bonus to one ability and smaller penalties to others instead of forcing those modifiers to share a value.",
+        "Device skill on equipment - Ego items and artifacts can carry bonuses to magic-device skill."
+      ],
+      "sources": [
+        {
+          "label": "Archived prealpha changelog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/2f00dbbd4641efe3e8c5116bafafb5a6e58f99bf/changelog.txt#L1-L14"
+        },
+        {
+          "label": "Separate developer credits in the archived title screen",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/2f00dbbd4641efe3e8c5116bafafb5a6e58f99bf/lib/file/news.txt#L8-L22"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved primary source plus contemporary attribution where listed. Exact stored draft, rendered title breadcrumb and both scoped navigation writes verified; no gameplay or signed-in visual test."
     },
     {
       "name": "AngbandOS",
@@ -2604,10 +2631,49 @@
     },
     {
       "name": "MJBand",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3159,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "description": "An early Angband derivative with an Elementalist class, elemental spellbooks, and a bookstore.",
+      "author": "Michael Barnes",
+      "current_version": "0.0.6 (archived)",
+      "current_maintainer": null,
+      "release_date_precision": null,
+      "last_maintained_date": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3159&preview=true",
+      "classification": "Historical Angband derivative",
+      "parent_variant": "Angband 2.8.3-era (2.8.3h per contemporary FAQ)",
+      "earliest_public_evidence": "Build 0.0.6 is verified in preserved source and dated by contemporary FAQ to no later than December 2000; first release unknown.",
+      "notable_differences": [
+        "Elementalist and new spellbooks - The archived class and object data define the Elementalist and books themed around lightning, cold, fire, and nether.",
+        "A town bookstore - The terrain and shop tables define a dedicated bookstore alongside the other merchants.",
+        "Weapons and spellcasting - A contemporary FAQ describes revised weapon enhancements intended to make heavier weapons more useful, with some spellcasters gaining benefits from weapon powers."
+      ],
+      "sources": [
+        {
+          "label": "Preserved MJBand 0.0.6 title screen",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/31a5f0a9a5e59e39a368b7ddd59b6465205d803a/lib/file/news.txt#L4-L18"
+        },
+        {
+          "label": "Elementalist in the class table",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/31a5f0a9a5e59e39a368b7ddd59b6465205d803a/src/TABLES.c#L1536-L1548"
+        },
+        {
+          "label": "Native elemental book entries",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/31a5f0a9a5e59e39a368b7ddd59b6465205d803a/lib/edit/k_info.txt#L3026-L3077"
+        },
+        {
+          "label": "Town bookstore terrain",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/31a5f0a9a5e59e39a368b7ddd59b6465205d803a/lib/edit/f_info.txt#L370-L377"
+        },
+        {
+          "label": "Contemporary Variant FAQ, section 3.21",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved primary source plus contemporary attribution where listed. Exact stored draft, rendered title breadcrumb and both scoped navigation writes verified; no gameplay or signed-in visual test."
     },
     {
       "name": "Multiband",
@@ -4670,8 +4736,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 98,
-    "verified": "98 exact native WordPress QA child pages. Dungeon City draft, canonical index and scoped sidebar verified. Removed exact duplicate plain labels for existing linked profiles and JLE standalone placeholder; genealogy and other sections unchanged."
+    "canonical_children": 100,
+    "verified": "100 distinct Wiki QA child pages. Angband/65 and MJBand added to the main directory and scoped sidebar, with historic debut dates explicitly unknown."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5307,5 +5373,18 @@
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
     ],
     "verification": "98 exact native WordPress QA child pages. Dungeon City draft, canonical index and scoped sidebar verified. Removed exact duplicate plain labels for existing linked profiles and JLE standalone placeholder; genealogy and other sections unchanged."
+  },
+  "batch_44": {
+    "scope": "Angband/65 and MJBand",
+    "page_ids": [
+      3158,
+      3159
+    ],
+    "sidebar_content_hash_at_write": "d815b9dc1d6fb6ccd7292fe12454dc69aa5b7ff8",
+    "verification": "100 distinct Wiki QA child pages. Angband/65 and MJBand added to the main directory and scoped sidebar, with historic debut dates explicitly unknown.",
+    "notes": [
+      "Angband/65 uses Angband 3.1.1 SVN development code and adapts Angband/64 content; these are two different lineage relationships.",
+      "MJBand has preserved Elementalist and bookstore definitions; FAQ gives 2.8.3h within the 2.8.3 line shown in the source."
+    ]
   }
 }
