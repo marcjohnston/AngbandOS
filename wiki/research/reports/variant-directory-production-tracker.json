@@ -67,6 +67,11 @@
         "name": "OmnibandTk",
         "basis": "Distribution containing four separate Tcl/Tk ports, not a fifth game.",
         "source": "https://github.com/NickMcConnell/AngbandPlus/tree/f240e049dcb422aca3ae45dfee3ca81b82705d67"
+      },
+      {
+        "name": "Weird",
+        "basis": "All 144 file blobs in the Weird snapshot exactly match vanilla Angband 2.9.1 by path, content and mode. Only four vanilla auxiliary files are absent. No separate profile for this archive.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/tree/e46397ce3e66a92de5506b8e6438b57f17249ce9"
       }
     ],
     "verified_aliases": [
@@ -554,10 +559,53 @@
     },
     {
       "name": "Borgband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3727,
+      "author": null,
+      "current_version": "Angband 2.9.2 build with Borg dated April 2, 2001",
       "release_date": null,
-      "research_files": []
+      "release_date_precision": "The Borg source records a build date; first public release unverified",
+      "last_maintained_date": null,
+      "archive_commit": "1b7ed1826619c85d5b71afa1ce2054a08687e742",
+      "classification": "Historical automated-player distribution",
+      "parent_variant": "Angband 2.9.2 with the Jonathan Ellis data patch and an integrated Borg",
+      "description": "A preserved Angband 2.9.2 build that combines Jonathan Ellis’s data patch with a named version of the Borg automatic player.",
+      "notable_differences": [
+        "Automatic play - The built-in Borg can take over the character for a run or execute a single step while the player watches.",
+        "Inspection during play - The Borg interface can show its model of terrain, nearby monsters, objects, danger and routes. These are views into the bot’s decisions, not extra powers for the character.",
+        "A patched Angband base - The preserved program also carries Jonathan Ellis’s separate data patch. That patch is not the origin of the Borg."
+      ],
+      "sources": [
+        {
+          "label": "Patched build credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/1b7ed1826619c85d5b71afa1ce2054a08687e742/lib/file/news.txt"
+        },
+        {
+          "label": "Borgband label and dated bot build",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/1b7ed1826619c85d5b71afa1ce2054a08687e742/src/borg.h#L11-L18"
+        },
+        {
+          "label": "Automatic player and original attribution",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/1b7ed1826619c85d5b71afa1ce2054a08687e742/src/borg9.c#L19-L56"
+        },
+        {
+          "label": "Bot control and inspection",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/1b7ed1826619c85d5b71afa1ce2054a08687e742/src/borg9.c#L2142-L2178"
+        },
+        {
+          "label": "Build setting",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/1b7ed1826619c85d5b71afa1ce2054a08687e742/src/config.h#L165-L173"
+        },
+        {
+          "label": "Official Angband 2.9.2 source for comparison",
+          "url": "https://github.com/angband/angband/tree/091e510d8783d1d77f93c2ab14a5e6b60ca32bc7/src"
+        }
+      ],
+      "current_maintainer": null,
+      "author_credit_note": "Ben Harrison (original Angband Borg); archive assembler unverified",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3727&preview=true",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "CatHAngband",
@@ -5677,6 +5725,122 @@
       "current_maintainer": null,
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3629&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Tanguband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3728,
+      "author": "tanguband",
+      "current_version": "16.05.02 (documented Windows build)",
+      "release_date": null,
+      "release_date_precision": "Author’s site documents play by April 2016; first release unverified",
+      "last_maintained_date": null,
+      "archive_commit": "720f388dc2e6cf461adc213395e3227131856b9b",
+      "classification": "Short-form Hengband variant",
+      "parent_variant": "Hengband",
+      "description": "A Japanese Hengband variant that shortens its dungeons and accelerates character growth and item discovery.",
+      "notable_differences": [
+        "A compressed dungeon - The author describes the main descent as shortened to 25 floors with smaller maps. Other dungeons are shortened as well.",
+        "Faster advancement - The guide describes experience from kills as ten times the Hengband rate, with random quests on even-numbered floors from 2 through 20.",
+        "Better loot earlier - The game raises the frequency of ego items and random artifacts and revises midgame ego gear to reduce the need to grind for equipment."
+      ],
+      "sources": [
+        {
+          "label": "Original project site, features and Windows version",
+          "url": "https://tanguband.github.io/tang.html"
+        },
+        {
+          "label": "Creator’s versioned player guide",
+          "url": "https://github.com/tanguband/tanguband/blob/720f388dc2e6cf461adc213395e3227131856b9b/readme.txt"
+        },
+        {
+          "label": "Main dungeon and other dungeon data",
+          "url": "https://github.com/tanguband/tanguband/blob/720f388dc2e6cf461adc213395e3227131856b9b/lib/edit/d_info.txt"
+        }
+      ],
+      "current_maintainer": null,
+      "official_website": "https://tanguband.github.io/tang.html",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3728&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "TOband-R3",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3729,
+      "author": "れんどる (rmgames0-eng)",
+      "current_maintainer": "れんどる (latest documented release)",
+      "current_version": "r3-20261016 (latest tagged release checked)",
+      "release_date": "2026-09-22",
+      "release_date_precision": "First tagged release of the PR10 continuation; first R3-branded release October 2026",
+      "last_maintained_date": "2026-10-16",
+      "archive_commit": "5c298634e8c30c7d91ef0fd0f13fc00692364eaa",
+      "classification": "TOband continuation",
+      "parent_variant": "TOband2 PR10",
+      "description": "A continuation of TOband2 PR10 that starts with maintenance fixes and adds a playable companion party and new quests under the TOband-R3 name.",
+      "notable_differences": [
+        "A playable party - The October release adds up to three characters, including the protagonist. Players can switch control and receive different support from companions with melee, ranged or magic roles.",
+        "Expanded quests and classes - October releases add a new dungeon, the Temple Command class, and a mission to recover the sword Brynhildr.",
+        "PR10 repairs - The earliest continuation builds correct faulty monster experience values and a gunner ammunition-crafting issue, before the project expands into new gameplay."
+      ],
+      "sources": [
+        {
+          "label": "Current title and project credit",
+          "url": "https://github.com/rmgames0-eng/Toband2-PR10-fork/blob/5c298634e8c30c7d91ef0fd0f13fc00692364eaa/lib/file/news_j.txt"
+        },
+        {
+          "label": "First continuation build and experience fix",
+          "url": "https://github.com/rmgames0-eng/Toband2-PR10-fork/releases/tag/pr10-expfix1"
+        },
+        {
+          "label": "Gunner update",
+          "url": "https://github.com/rmgames0-eng/Toband2-PR10-fork/releases/tag/pr10-gunnerfix1"
+        },
+        {
+          "label": "Party, dungeon and class release notes",
+          "url": "https://github.com/rmgames0-eng/Toband2-PR10-fork/releases/tag/r3-20261004"
+        },
+        {
+          "label": "October 16 release and Brynhildr quest",
+          "url": "https://github.com/rmgames0-eng/Toband2-PR10-fork/releases/tag/r3-20261016"
+        }
+      ],
+      "official_website": "https://github.com/rmgames0-eng/Toband2-PR10-fork",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3729&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Weird",
+      "disposition": "compared-archive-no-distinct-gameplay",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": [],
+      "classification": "Vanilla archive label, no separately verified game",
+      "archive_commit": "e46397ce3e66a92de5506b8e6438b57f17249ce9",
+      "comparison_commit": "b28b04a6dfe0aef76f75368e1309cf30658a6a39",
+      "comparison": {
+        "shared_blobs": 144,
+        "nonmatching_archive_blobs": 0,
+        "missing_upstream_blobs": [
+          "lib/xtra/font/delete.me",
+          "lib/xtra/graf/readme.txt",
+          "lib/xtra/music/delete.me",
+          "lib/xtra/sound/sound.cfg"
+        ],
+        "scope": "This archive only; a different primary archive could change the disposition."
+      },
+      "sources": [
+        {
+          "label": "Preserved Weird branch",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/tree/e46397ce3e66a92de5506b8e6438b57f17249ce9"
+        },
+        {
+          "label": "Official Angband 2.9.1 source",
+          "url": "https://github.com/angband/angband/tree/b28b04a6dfe0aef76f75368e1309cf30658a6a39"
+        }
+      ],
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -5720,10 +5884,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 127,
-    "linked_profiles": 127,
-    "latest_batch": "batch_53",
-    "verified": "127 linked Wiki QA profiles. Added four historical profiles, verified exact raw/rendered drafts, full breadcrumbs, and both directory and sidebar links. No signed-in browser, archived binary or production testing."
+    "canonical_children": 130,
+    "linked_profiles": 130,
+    "latest_batch": "batch_54",
+    "verified": "130 linked Wiki QA profiles. Three new raw and rendered drafts, full breadcrumb and exact directory/sidebar links verified. The Weird archive was reconciled to vanilla Angband 2.9.1 by blob comparison. No signed-in browser, archived binary or production testing."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -6528,5 +6692,15 @@
       "Borgband: archive contains JLE's data patch alongside the Borg; verify distinct changes relative to the corresponding JLE snapshot before separating.",
       "Weird: the generic Angband title and changelog do not identify the specific fork changes; compare source and find native notes before creating a profile."
     ]
+  },
+  "batch_54": {
+    "scope": "Borgband, Tanguband and TOband-R3; exclude the identical Weird archive",
+    "page_ids": [
+      3729,
+      3728,
+      3727
+    ],
+    "sidebar_content_hash_at_write": "519b4eb2ee27876fc3eac0998c8d1df9fd523015",
+    "verification": "130 linked Wiki QA profiles. Three new raw and rendered drafts, full breadcrumb and exact directory/sidebar links verified. The Weird archive was reconciled to vanilla Angband 2.9.1 by blob comparison. No signed-in browser, archived binary or production testing."
   }
 }
