@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "ddfd1909aa4d1905b92f7aa098cf1deb44083796"
+    "qa_sidebar_content_hash": "2bdacd96d7c6269f25e3932c5582d64a356c61e8"
   },
   "entries": [
     {
@@ -14397,6 +14397,1396 @@
       ],
       "configuration_type": "Summon Monster Spells",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Projectile Monster Spells",
+      "wp_id": 4005,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4005&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Knowledge Action",
+      "wp_id": 4006,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4006&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-knowledge-action/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.KnowledgeAction"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Innate",
+      "wp_id": 4007,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4007&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-is-innate/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.IsInnate"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Intelligent",
+      "wp_id": 4009,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4009&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-is-intelligent/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.IsIntelligent"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Acid",
+      "wp_id": 4011,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4011&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-acid/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesAcid"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Lightning",
+      "wp_id": 4010,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4010&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-lightning/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesLightning"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Fire",
+      "wp_id": 4008,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4008&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-fire/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesFire"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Cold",
+      "wp_id": 4013,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4013&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-cold/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesCold"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Poison",
+      "wp_id": 4012,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4012&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-poison/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesPoison"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Radiation",
+      "wp_id": 4016,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4016&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-radiation/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesRadiation"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Nether",
+      "wp_id": 4014,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4014&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-nether/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesNether"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Light",
+      "wp_id": 4017,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4017&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-light/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesLight"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Darkness",
+      "wp_id": 4015,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4015&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-darkness/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesDarkness"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Fear",
+      "wp_id": 4018,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4018&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-fear/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesFear"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Confusion",
+      "wp_id": 4022,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4022&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-confusion/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesConfusion"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Breathe",
+      "wp_id": 4019,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4019&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-breathe/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesBreathe"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Chaos",
+      "wp_id": 4023,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4023&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-chaos/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesChaos"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Disenchantment",
+      "wp_id": 4021,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4021&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-disenchantment/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesDisenchantment"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Blindness",
+      "wp_id": 4020,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4020&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-blindness/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesBlindness"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Nexus",
+      "wp_id": 4025,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4025&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-nexus/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesNexus"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Sound",
+      "wp_id": 4024,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4024&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-sound/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesSound"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Shards",
+      "wp_id": 4027,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4027&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-uses-shards/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.UsesShards"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Reflected",
+      "wp_id": 4028,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4028&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-can-be-reflected/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.CanBeReflected"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Restricts Free Action",
+      "wp_id": 4029,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4029&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-restricts-free-action/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.RestrictsFreeAction"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Drains Mana",
+      "wp_id": 4026,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4026&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-drains-mana/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.DrainsMana"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summons Help",
+      "wp_id": 4031,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4031&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-summons-help/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.SummonsHelp"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Provides Escape",
+      "wp_id": 4035,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4035&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-provides-escape/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.ProvidesEscape"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Heals",
+      "wp_id": 4030,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4030&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-heals/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.Heals"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Attack",
+      "wp_id": 4034,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4034&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-is-attack/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.IsAttack"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Tactical",
+      "wp_id": 4032,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4032&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-is-tactical/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.IsTactical"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Hastens",
+      "wp_id": 4033,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4033&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-hastens/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.Hastens"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Annoys",
+      "wp_id": 4037,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4037&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-annoys/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.Annoys"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Blind Message",
+      "wp_id": 4038,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4038&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-vs-player-blind-message/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.VsPlayerBlindMessage"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Action Message",
+      "wp_id": 4036,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4036&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-vs-player-action-message/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.VsPlayerActionMessage"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Action Message On Invisible Monster",
+      "wp_id": 4039,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4039&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-vs-player-action-message-on-invisible-monster/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.VsPlayerActionMessageOnInvisibleMonster"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Monster Unseen Message",
+      "wp_id": 4040,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4040&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-vs-monster-unseen-message/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.VsMonsterUnseenMessage"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Monster Seen Message",
+      "wp_id": 4041,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4041&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-vs-monster-seen-message/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.VsMonsterSeenMessage"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Smart Learn Spell Resistant Detection Keys",
+      "wp_id": 4042,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4042&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-smart-learn-spell-resistant-detection-keys/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.SmartLearnSpellResistantDetectionKeys"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Wakes Sleeping Monsters",
+      "wp_id": 4047,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4047&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-wakes-sleeping-monsters/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.WakesSleepingMonsters"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Projection Flag",
+      "wp_id": 4043,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4043&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-item-projection-flag/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.ItemProjectionFlag"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Grid Projection Flag",
+      "wp_id": 4045,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4045&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-grid-projection-flag/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.GridProjectionFlag"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Kill Projection Flag",
+      "wp_id": 4046,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4046&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-kill-projection-flag/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.KillProjectionFlag"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Stop Projection Flag",
+      "wp_id": 4044,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4044&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-stop-projection-flag/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.StopProjectionFlag"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Projectile Key",
+      "wp_id": 4048,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4048&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-projectile-key/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.ProjectileKey"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Max Damage",
+      "wp_id": 4049,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4049&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-max-damage/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.MaxDamage"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Damage Roll Expression",
+      "wp_id": 4053,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4053&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-damage-roll-expression/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.DamageRollExpression"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Inverse Radius",
+      "wp_id": 4052,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4052&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-inverse-radius/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.InverseRadius"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Radius Expression Text",
+      "wp_id": 4051,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4051&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-radius-expression-text/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.RadiusExpressionText"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Pre-Execute On Player Script Binding Key",
+      "wp_id": 4050,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4050&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-pre-execute-on-player-script-binding-key/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.PreExecuteOnPlayerScriptBindingKey"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Post-Execute On Player Script Binding Key",
+      "wp_id": 4055,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4055&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-post-execute-on-player-script-binding-key/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.PostExecuteOnPlayerScriptBindingKey"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Pre-Execute On Monster Script Binding Key",
+      "wp_id": 4054,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4054&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-pre-execute-on-monster-script-binding-key/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.PreExecuteOnMonsterScriptBindingKey"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Post-Execute On Monster Script Binding Key",
+      "wp_id": 4056,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4056&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-monster-spells-post-execute-on-monster-script-binding-key/",
+      "SourceCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "VerifiedCommitSha": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "GeneratedDate": "2026-12-18T14:18:07.709Z",
+      "VerifiedDate": "2026-12-18T14:18:07.709Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileMonsterSpellGameConfiguration",
+        "ProjectileMonsterSpellGameConfiguration.PostExecuteOnMonsterScriptBindingKey"
+      ],
+      "configuration_type": "Projectile Monster Spells",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -14406,14 +15796,14 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T13:47:19.021Z",
+    "last_checked": "2026-12-18T14:18:07.709Z",
     "latest_batch": {
       "types": [
-        "Summon Monster Spells"
+        "Projectile Monster Spells"
       ],
-      "article_count": 44,
-      "sidebar_hash": "ddfd1909aa4d1905b92f7aa098cf1deb44083796",
-      "source_commit": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "article_count": 52,
+      "sidebar_hash": "2bdacd96d7c6269f25e3932c5582d64a356c61e8",
+      "source_commit": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -14458,8 +15848,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, parent and sidebar verification. No signed-in browser, live engine test, WordPress custom field write or production verification."
     },
-    "type_count": 86,
-    "property_count": 483
+    "type_count": 87,
+    "property_count": 534
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -16133,6 +17523,122 @@
         "The configured blind-success text is only used against monsters. The player-target success route uses a fixed message.",
         "Placement can fail or create a group per successful attempt; the configured level is an allocation input, not an exact summoned race level."
       ]
+    },
+    "Projectile Monster Spells": {
+      "overview": 4005,
+      "property_pages": [
+        4006,
+        4007,
+        4009,
+        4011,
+        4010,
+        4008,
+        4013,
+        4012,
+        4016,
+        4014,
+        4017,
+        4015,
+        4018,
+        4022,
+        4019,
+        4023,
+        4021,
+        4020,
+        4025,
+        4024,
+        4027,
+        4028,
+        4029,
+        4026,
+        4031,
+        4035,
+        4030,
+        4034,
+        4032,
+        4033,
+        4037,
+        4038,
+        4036,
+        4039,
+        4040,
+        4041,
+        4042,
+        4047,
+        4043,
+        4045,
+        4046,
+        4044,
+        4048,
+        4049,
+        4053,
+        4052,
+        4051,
+        4050,
+        4055,
+        4054,
+        4056
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Knowledge Action",
+        "Is Innate",
+        "Is Intelligent",
+        "Uses Acid",
+        "Uses Lightning",
+        "Uses Fire",
+        "Uses Cold",
+        "Uses Poison",
+        "Uses Radiation",
+        "Uses Nether",
+        "Uses Light",
+        "Uses Darkness",
+        "Uses Fear",
+        "Uses Confusion",
+        "Uses Breathe",
+        "Uses Chaos",
+        "Uses Disenchantment",
+        "Uses Blindness",
+        "Uses Nexus",
+        "Uses Sound",
+        "Uses Shards",
+        "Can Be Reflected",
+        "Restricts Free Action",
+        "Drains Mana",
+        "Summons Help",
+        "Provides Escape",
+        "Heals",
+        "Is Attack",
+        "Is Tactical",
+        "Hastens",
+        "Annoys",
+        "Versus Player Blind Message",
+        "Versus Player Action Message",
+        "Versus Player Action Message On Invisible Monster",
+        "Versus Monster Unseen Message",
+        "Versus Monster Seen Message",
+        "Smart Learn Spell Resistant Detection Keys",
+        "Wakes Sleeping Monsters",
+        "Item Projection Flag",
+        "Grid Projection Flag",
+        "Kill Projection Flag",
+        "Stop Projection Flag",
+        "Projectile Key",
+        "Max Damage",
+        "Damage Roll Expression",
+        "Inverse Radius",
+        "Radius Expression Text",
+        "Pre-Execute On Player Script Binding Key",
+        "Post-Execute On Player Script Binding Key",
+        "Pre-Execute On Monster Script Binding Key",
+        "Post-Execute On Monster Script Binding Key"
+      ],
+      "source_notes": [
+        "Projectile passes for terrain, objects, and creatures are independently configured.",
+        "Radius is evaluated, optionally negated, then adjusted by a race bonus. UsesBreathe is a separate casting tag.",
+        "Monster-target route passes target coordinates, but projection currently uses player coordinates.",
+        "Both post hook assignments overwrite their intended pre slot; the post slots remain unset. Source observation only, no gameplay verification."
+      ]
     }
   },
   "verification_notes": {
@@ -16331,7 +17837,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+    "last_compared_pin": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
     "comparison": "Compared from the 93-concrete-type inventory to the verified source pin; no changes in configuration schema."
   }
 }
