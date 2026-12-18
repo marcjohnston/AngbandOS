@@ -7528,9 +7528,13 @@
             "lib/gamedata/object.txt#L1831-L1840",
             "src/obj-make.c#L520-L565",
             "src/obj-make.c#L668-L712",
-            "lib/gamedata/object_property.txt"
+            "lib/gamedata/object_property.txt",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
-          "base_kind": "Set of Leather Gloves"
+          "base_kind": "Set of Leather Gloves",
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Set of Leather Gloves ‘Cammithrim’",
@@ -7570,7 +7574,10 @@
             "lib/gamedata/activation.txt#L1072-L1078",
             "src/cmd-obj.c#L109-L142",
             "src/cmd-obj.c#L415-L545",
-            "src/effect-handler-attack.c#L121-L166"
+            "src/effect-handler-attack.c#L121-L166",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Set of Leather Gloves",
           "activation": {
@@ -7588,7 +7595,8 @@
             "damage_dice": "3d4",
             "recharge": "2",
             "message_override": null
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Set of Gauntlets ‘Paurhach’",
@@ -7627,7 +7635,10 @@
             "lib/gamedata/activation.txt#L888-L894",
             "src/cmd-obj.c#L109-L142",
             "src/cmd-obj.c#L415-L545",
-            "src/effect-handler-attack.c#L121-L166"
+            "src/effect-handler-attack.c#L121-L166",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Set of Gauntlets",
           "activation": {
@@ -7645,7 +7656,8 @@
             "damage_dice": "9d8",
             "recharge": "8+d8",
             "message_override": null
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Set of Gauntlets ‘Paurnimmen’",
@@ -7688,7 +7700,10 @@
             "lib/gamedata/activation.txt#L940-L946",
             "src/cmd-obj.c#L109-L142",
             "src/cmd-obj.c#L415-L545",
-            "src/effect-handler-attack.c#L121-L166"
+            "src/effect-handler-attack.c#L121-L166",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Set of Gauntlets",
           "activation": {
@@ -7706,7 +7721,8 @@
             "damage_dice": "6d8",
             "recharge": "7+d7",
             "message_override": null
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Set of Gauntlets ‘Pauraegen’",
@@ -7744,7 +7760,10 @@
             "lib/gamedata/activation.txt#L1015-L1021",
             "src/cmd-obj.c#L109-L142",
             "src/cmd-obj.c#L415-L545",
-            "src/effect-handler-attack.c#L121-L166"
+            "src/effect-handler-attack.c#L121-L166",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Set of Gauntlets",
           "activation": {
@@ -7762,7 +7781,8 @@
             "damage_dice": "6d6",
             "recharge": "6+d6",
             "message_override": null
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Set of Gauntlets ‘Paurnen’",
@@ -7802,7 +7822,10 @@
             "lib/gamedata/activation.txt#L986-L992",
             "src/cmd-obj.c#L109-L142",
             "src/cmd-obj.c#L415-L545",
-            "src/effect-handler-attack.c#L121-L166"
+            "src/effect-handler-attack.c#L121-L166",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Set of Gauntlets",
           "activation": {
@@ -7820,7 +7843,8 @@
             "damage_dice": "5d8",
             "recharge": "5+d5",
             "message_override": null
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Set of Gauntlets ‘Camlost’",
@@ -7854,9 +7878,13 @@
             "lib/gamedata/object.txt#L1842-L1851",
             "src/obj-make.c#L520-L565",
             "src/obj-make.c#L668-L712",
-            "lib/gamedata/object_property.txt"
+            "lib/gamedata/object_property.txt",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
-          "base_kind": "Set of Gauntlets"
+          "base_kind": "Set of Gauntlets",
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Set of Gauntlets of Eöl",
@@ -7896,7 +7924,10 @@
             "lib/gamedata/activation.txt#L1080-L1086",
             "src/cmd-obj.c#L109-L142",
             "src/cmd-obj.c#L415-L545",
-            "src/effect-handler-attack.c#L121-L166"
+            "src/effect-handler-attack.c#L121-L166",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Set of Gauntlets",
           "activation": {
@@ -7914,7 +7945,8 @@
             "damage_dice": "12d8",
             "recharge": "30+d30",
             "message_override": null
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Set of Caestus of Fingolfin",
@@ -7955,7 +7987,10 @@
             "lib/gamedata/activation.txt#L1096-L1102",
             "src/cmd-obj.c#L109-L142",
             "src/cmd-obj.c#L415-L545",
-            "src/effect-handler-attack.c#L121-L166"
+            "src/effect-handler-attack.c#L121-L166",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Set of Caestus",
           "activation": {
@@ -7973,7 +8008,8 @@
             "damage_dice": "150",
             "recharge": "30+d30",
             "message_override": "Your {kind} grow{s} magical spikes..."
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         }
       ],
       "remaining": "None for native item record coverage. This batch did not commission artwork."
@@ -7981,8 +8017,8 @@
     {
       "class": "Helms",
       "parent_id": 2674,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 11,
+      "state": "all-qa-drafts-and-links-verified",
       "native_type": "helm",
       "ordinary_records": [
         {
@@ -8058,7 +8094,464 @@
           "kind": "helm",
           "base": "Steel Helm"
         }
-      ]
+      ],
+      "records": [
+        {
+          "item": "Hard Leather Cap",
+          "kind": "ordinary",
+          "wp_id": 3495,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/hard-leather-cap/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1489,
+            1498
+          ],
+          "directives": [
+            "name:& Hard Leather Cap~",
+            "type:helm",
+            "graphics:]:u",
+            "level:3",
+            "weight:20",
+            "cost:12",
+            "alloc:20:3 to 100",
+            "attack:0d0:0:0",
+            "armor:2:0",
+            "desc:A padded skullcap of boiled leather."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1489-L1498",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/ego_item.txt#L753-L830"
+          ],
+          "eligible_ego_records": [
+            "Intelligence",
+            "Wisdom",
+            "Seeing",
+            "Infravision",
+            "Telepathy",
+            "Regeneration"
+          ]
+        },
+        {
+          "item": "Metal Cap",
+          "kind": "ordinary",
+          "wp_id": 3497,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/metal-cap/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1500,
+            1509
+          ],
+          "directives": [
+            "name:& Metal Cap~",
+            "type:helm",
+            "graphics:]:s",
+            "level:10",
+            "weight:25",
+            "cost:30",
+            "alloc:20:10 to 100",
+            "attack:1d1:0:0",
+            "armor:3:0",
+            "desc:A pot-helm of steel that protects the skull."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1500-L1509",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/ego_item.txt#L753-L830"
+          ],
+          "eligible_ego_records": [
+            "Intelligence",
+            "Wisdom",
+            "Seeing",
+            "Infravision",
+            "Telepathy",
+            "Regeneration"
+          ]
+        },
+        {
+          "item": "Iron Helm",
+          "kind": "ordinary",
+          "wp_id": 3498,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/iron-helm/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1511,
+            1520
+          ],
+          "directives": [
+            "name:& Iron Helm~",
+            "type:helm",
+            "graphics:]:s",
+            "level:20",
+            "weight:50",
+            "cost:75",
+            "alloc:20:20 to 100",
+            "attack:1d3:0:0",
+            "armor:7:0",
+            "desc:A mighty helmet of heavy iron, completely enclosing the head."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1511-L1520",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/ego_item.txt#L753-L830"
+          ],
+          "eligible_ego_records": [
+            "Intelligence",
+            "Wisdom",
+            "Seeing",
+            "Infravision",
+            "Telepathy",
+            "Regeneration"
+          ]
+        },
+        {
+          "item": "Steel Helm",
+          "kind": "ordinary",
+          "wp_id": 3499,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/steel-helm/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1522,
+            1532
+          ],
+          "directives": [
+            "name:& Steel Helm~",
+            "type:helm",
+            "graphics:]:W",
+            "level:40",
+            "weight:60",
+            "cost:200",
+            "alloc:20:40 to 100",
+            "attack:1d3:0:0",
+            "armor:9:0",
+            "desc:This great helm covers the head and shoulders with plates of steel and a",
+            "desc: curtain of mail."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1522-L1532",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/ego_item.txt#L753-L830"
+          ],
+          "eligible_ego_records": [
+            "Intelligence",
+            "Wisdom",
+            "Seeing",
+            "Infravision",
+            "Telepathy",
+            "Regeneration"
+          ]
+        },
+        {
+          "item": "Hard Leather Cap of Thranduil",
+          "kind": "fixed-artifact",
+          "wp_id": 3496,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/thranduil/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1501,
+            1512
+          ],
+          "directives": [
+            "name:of Thranduil",
+            "base-object:helm:Hard Leather Cap",
+            "level:50",
+            "weight:15",
+            "cost:50000",
+            "alloc:14:40 to 100",
+            "attack:0d0:0:0",
+            "armor:2:10",
+            "flags:PROT_BLIND | TELEPATHY",
+            "values:INT[2] | WIS[2]",
+            "desc:The hunting cap of King Thranduil, to whose ears come all the secrets of",
+            "desc: his forest domain."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1501-L1512",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L1489-L1498",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Hard Leather Cap"
+        },
+        {
+          "item": "Metal Cap of Thengel",
+          "kind": "fixed-artifact",
+          "wp_id": 3500,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/thengel/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1514,
+            1525
+          ],
+          "directives": [
+            "name:of Thengel",
+            "base-object:helm:Metal Cap",
+            "level:10",
+            "weight:20",
+            "cost:22000",
+            "alloc:18:10 to 100",
+            "attack:1d1:0:0",
+            "armor:3:12",
+            "flags:PROT_CONF",
+            "values:WIS[3]",
+            "desc:A ridged helmet made of steel and embossed with scenes of valor in fine-",
+            "desc:engraved silver.  It grants the wearer nobility and understanding."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1514-L1525",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L1500-L1509",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Metal Cap"
+        },
+        {
+          "item": "Metal Cap of Celebrimbor",
+          "kind": "fixed-artifact",
+          "wp_id": 3502,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/celebrimbor/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1527,
+            1539
+          ],
+          "directives": [
+            "name:of Celebrimbor",
+            "base-object:helm:Metal Cap",
+            "level:55",
+            "weight:20",
+            "cost:45000",
+            "alloc:8:55 to 100",
+            "attack:1d1:0:0",
+            "armor:3:18",
+            "values:INT[2] | DEX[2] | SEARCH[3]",
+            "values:RES_FIRE[1] | RES_ACID[1] | RES_DISEN[1] | RES_SHARD[1]",
+            "desc:A metal cap forged by the greatest Noldorin smith of the Second Age,",
+            "desc: this helm serves equally well in battle or at the forge, and its",
+            "desc: enchantment will never be diminished."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1527-L1539",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L1500-L1509",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "src/player-calcs.c#L1948-L1958"
+          ],
+          "base_kind": "Metal Cap"
+        },
+        {
+          "item": "Iron Helm of Dor-Lómin",
+          "kind": "fixed-artifact",
+          "wp_id": 3501,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/dor-lomin/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1541,
+            1556
+          ],
+          "directives": [
+            "name:of Dor-Lómin",
+            "base-object:helm:Iron Helm",
+            "level:40",
+            "weight:50",
+            "cost:300000",
+            "alloc:5:40 to 127",
+            "attack:1d3:0:0",
+            "armor:7:20",
+            "flags:PROT_FEAR",
+            "flags:SEE_INVIS | TELEPATHY",
+            "values:STR[4] | CON[4] | DEX[2] | STEALTH[-1]",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "desc:The legendary Dragon-helm, forged by one of the legendary Dwarven smiths",
+            "desc: of the First Age.  The visage of mighty Glaurung forms its crest, and the",
+            "desc: mere sight of the helm, borne by Túrin Turambar, struck dread into the",
+            "desc: hearts of the servants of Morgoth."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1541-L1556",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L1511-L1520",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Iron Helm"
+        },
+        {
+          "item": "Iron Helm ‘Holhenneth’",
+          "kind": "fixed-artifact",
+          "wp_id": 3504,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/holhenneth/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1558,
+            1571
+          ],
+          "directives": [
+            "name:'Holhenneth'",
+            "base-object:helm:Iron Helm",
+            "level:20",
+            "weight:50",
+            "cost:100000",
+            "alloc:18:20 to 100",
+            "attack:1d3:0:0",
+            "armor:7:10",
+            "flags:PROT_BLIND | PROT_CONF | SEE_INVIS",
+            "values:INT[2] | WIS[2] | SEARCH[2]",
+            "act:DETECT_ALL",
+            "time:55+d55",
+            "desc:A famous forged iron helm granting extraordinary powers of mind and",
+            "desc: awareness."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1558-L1571",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L1511-L1520",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "src/player-calcs.c#L1948-L1958",
+            "lib/gamedata/activation.txt#L466-L481",
+            "src/effect-handler-general.c#L1200-L1240",
+            "src/effect-handler-general.c#L1573-L1700",
+            "src/effect-handler-general.c#L1843-L1888",
+            "src/cmd-obj.c#L415-L545"
+          ],
+          "base_kind": "Iron Helm",
+          "activation": {
+            "name": "DETECT_ALL",
+            "directives": [
+              "name:DETECT_ALL",
+              "aim:0",
+              "level:20",
+              "power:10",
+              "msg:{name} forms an image in your mind...",
+              "effect:DETECT_GOLD",
+              "effect-yx:22:40",
+              "effect:SENSE_OBJECTS",
+              "effect-yx:22:40",
+              "effect:DETECT_INVISIBLE_MONSTERS",
+              "effect-yx:22:40",
+              "effect:DETECT_VISIBLE_MONSTERS",
+              "effect-yx:22:40",
+              "effect:MAP_AREA",
+              "effect-yx:11:11",
+              "desc:detects treasure and all creatures and maps an area nearby"
+            ],
+            "recharge": "55+d55",
+            "aimed": false
+          }
+        },
+        {
+          "item": "Iron Helm of Gorlim",
+          "kind": "fixed-artifact",
+          "wp_id": 3503,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/gorlim/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1573,
+            1585
+          ],
+          "directives": [
+            "name:of Gorlim",
+            "base-object:helm:Iron Helm",
+            "level:20",
+            "weight:75",
+            "cost:1",
+            "alloc:18:20 to 75",
+            "attack:1d3:8:8",
+            "armor:7:10",
+            "flags:PROT_FEAR | ",
+            "flags:SEE_INVIS | FREE_ACT | AGGRAVATE",
+            "values:INT[-3] | WIS[-3] | SEARCH[-5]",
+            "desc:A headpiece, gaudy and barbaric, that betrayed a warrior when he most",
+            "desc: needed succor."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1573-L1585",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L1511-L1520",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "src/player-calcs.c#L1948-L1958"
+          ],
+          "base_kind": "Iron Helm"
+        },
+        {
+          "item": "Steel Helm of Hammerhand",
+          "kind": "fixed-artifact",
+          "wp_id": 3505,
+          "status": "draft",
+          "planned_path": "/angband-catalog/helms/hammerhand/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1587,
+            1601
+          ],
+          "directives": [
+            "name:of Hammerhand",
+            "base-object:helm:Steel Helm",
+            "level:20",
+            "weight:60",
+            "cost:45000",
+            "alloc:11:40 to 127",
+            "attack:1d3:0:0",
+            "armor:9:20",
+            "flags:FREE_ACT",
+            "values:STR[3] | DEX[3] | CON[3] | STEALTH[-2]",
+            "values:RES_ACID[1] | RES_NEXUS[1] | RES_COLD[1] | RES_DARK[1]",
+            "desc:A great helm, as steady and as distinctive as the hero of the Westdike.",
+            "desc:  Many long months was Helm Hammerhand besieged in the Hornburg, yet he",
+            "desc: strode out time and again among his foes and slew many.  Although they",
+            "desc: knew of his coming, none could stand against him."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1587-L1601",
+            "lib/gamedata/object_base.txt#L83-L86",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L1522-L1532",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Steel Helm"
+        }
+      ],
+      "remaining": "None for native record coverage. This batch did not commission artwork."
     },
     {
       "class": "Crowns",
@@ -10423,7 +10916,10 @@
             "src/obj-make.c#L668-L712",
             "src/obj-util.c#L884-L893",
             "src/effect-handler-attack.c#L1057-L1082",
-            "src/cmd-obj.c#L415-L545"
+            "src/cmd-obj.c#L415-L545",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Multi-Hued Dragon Scale Mail",
           "activation": {
@@ -10439,7 +10935,8 @@
               "effect:STAR_BALL:ELEC:3",
               "dice:150"
             ]
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Balance Dragon Scale Mail ‘Mediator’",
@@ -10478,7 +10975,10 @@
             "src/obj-make.c#L668-L712",
             "src/obj-util.c#L884-L893",
             "src/effect-handler-attack.c#L1057-L1082",
-            "src/cmd-obj.c#L415-L545"
+            "src/cmd-obj.c#L415-L545",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Balance Dragon Scale Mail",
           "activation": {
@@ -10494,7 +10994,8 @@
               "effect:STAR_BALL:ELEC:3",
               "dice:150"
             ]
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         },
         {
           "item": "Power Dragon Scale Mail ‘Bladeturner’",
@@ -10536,7 +11037,10 @@
             "src/obj-util.c#L884-L893",
             "src/effect-handler-general.c#L3601-L3621",
             "src/cmd-obj.c#L415-L545",
-            "src/obj-util.c#L1116-L1176"
+            "src/obj-util.c#L1116-L1176",
+            "src/obj-init.c#L2688-L2704",
+            "src/object.h#L29-L31",
+            "src/obj-make.c#L557-L565"
           ],
           "base_kind": "Power Dragon Scale Mail",
           "activation": {
@@ -10564,7 +11068,8 @@
               "effect:CLEAR_VALUE",
               "desc:bestows upon you berserk rage, bless, and resistance"
             ]
-          }
+          },
+          "derived_item_durability": "Automatic artifact protection from acid, electricity, fire and cold; not wearer resistance."
         }
       ],
       "remaining": "None for native record coverage. Two approved featured illustrations are already installed; no other Dragon Armor illustration has been commissioned in this batch."
@@ -11162,7 +11667,7 @@
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Helms, Shields, and Hard Armor",
+    "Shields and Hard Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Food and Mushrooms",
@@ -11172,7 +11677,7 @@
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "All five glove base kinds and nine glove fixed artifacts have structured QA drafts, verified schema and source locators, rendered breadcrumbs, class index and nine green artifact markers in the scoped sidebar. No signed-in visual or gameplay test.",
+  "verification": "All 4 base helm kinds and 7 fixed artifacts are structured and linked, with source locators, breadcrumbs, class index, and scoped green markers read back. Twelve glove/dragon armor fixed artifact durability rows also corrected and rechecked. No signed-in visual or gameplay test.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -11614,6 +12119,25 @@
           3443
         ],
         "individual_detail_total": 193
+      },
+      {
+        "date": "2026-12-18",
+        "category": "Helms",
+        "added": 11,
+        "ids": [
+          3495,
+          3497,
+          3498,
+          3499,
+          3496,
+          3500,
+          3502,
+          3501,
+          3504,
+          3503,
+          3505
+        ],
+        "individual_detail_total": 204
       }
     ],
     "historical_snapshot": true
@@ -11644,25 +12168,22 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-18",
-    "group": "Completed Gloves: five ordinary glove kinds and nine fixed artifacts",
-    "count": 193,
+    "group": "Completed Helms and corrected fixed-artifact glove/dragon armor durability",
+    "count": 204,
     "qa_ids": [
-      3435,
-      3433,
-      3432,
-      3434,
-      3431,
-      3436,
-      3440,
-      3439,
-      3438,
-      3437,
-      3442,
-      3441,
-      3444,
-      3443
+      3495,
+      3497,
+      3498,
+      3499,
+      3496,
+      3500,
+      3502,
+      3501,
+      3504,
+      3503,
+      3505
     ],
-    "sidebar_content_hash": "2bbe3e5cf14a1a25314e45e031e3ad90488187af",
+    "sidebar_content_hash": "5870217478b8fe8b78f91b8696fe93dd258b4905",
     "standards": [
       {
         "path": "Markdowns/angbandos-master-standards-index.md",
@@ -11878,5 +12399,28 @@
       "native_record_count": 107,
       "replacement_page": 2431
     }
-  ]
+  ],
+  "artifact_durability_audit": {
+    "rule": "Fixed artifacts receive ignore flags for acid, electricity, fire and cold in the native artifact parser; do not infer vulnerability from the base kind or count it as a wearer resistance.",
+    "source_anchors": [
+      "src/obj-init.c#L2688-L2704",
+      "src/object.h#L29-L31",
+      "src/obj-make.c#L557-L565"
+    ],
+    "qa_verified_page_ids": [
+      3438,
+      3440,
+      3439,
+      3436,
+      3442,
+      3437,
+      3441,
+      3444,
+      3391,
+      3393,
+      3394,
+      3443
+    ],
+    "status": "Helms correct on creation; Gloves and Dragon Armor verified corrections. Audit all other existing fixed-artifact pages for omission or conflicting item material text in future Catalog passes."
+  }
 }
