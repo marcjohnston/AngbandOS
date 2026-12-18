@@ -31484,7 +31484,7 @@
     {
       "class": "Spells",
       "parent_id": 1891,
-      "articles": 57,
+      "articles": 83,
       "records": [
         {
           "identity": "Druid:Creature Dominion:Bear Form",
@@ -32283,25 +32283,390 @@
           "kind": "spell",
           "status": "draft",
           "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Into the Shadows:Nether Bolt",
+          "item": "Nether Bolt (Necromancer)",
+          "wp_id": 5081,
+          "slug": "necromancer-into-the-shadows-nether-bolt",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            994,
+            998
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Into the Shadows:Sense Invisible",
+          "item": "Sense Invisible (Necromancer)",
+          "wp_id": 5082,
+          "slug": "necromancer-into-the-shadows-sense-invisible",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1000,
+            1003
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Into the Shadows:Create Darkness",
+          "item": "Create Darkness (Necromancer)",
+          "wp_id": 5083,
+          "slug": "necromancer-into-the-shadows-create-darkness",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1005,
+            1010
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Into the Shadows:Bat Form",
+          "item": "Bat Form (Necromancer)",
+          "wp_id": 5086,
+          "slug": "necromancer-into-the-shadows-bat-form",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1012,
+            1015
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Into the Shadows:Read Minds",
+          "item": "Read Minds (Necromancer)",
+          "wp_id": 5084,
+          "slug": "necromancer-into-the-shadows-read-minds",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1017,
+            1026
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Dark Rituals:Tap Unlife",
+          "item": "Tap Unlife (Necromancer)",
+          "wp_id": 5085,
+          "slug": "necromancer-dark-rituals-tap-unlife",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1032,
+            1036
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Dark Rituals:Crush",
+          "item": "Crush (Necromancer)",
+          "wp_id": 5088,
+          "slug": "necromancer-dark-rituals-crush",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1038,
+            1047
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Dark Rituals:Sleep Evil",
+          "item": "Sleep Evil (Necromancer)",
+          "wp_id": 5089,
+          "slug": "necromancer-dark-rituals-sleep-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1049,
+            1054
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Dark Rituals:Shadow Shift",
+          "item": "Shadow Shift (Necromancer)",
+          "wp_id": 5087,
+          "slug": "necromancer-dark-rituals-shadow-shift",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1056,
+            1063
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Dark Rituals:Disenchant",
+          "item": "Disenchant (Necromancer)",
+          "wp_id": 5091,
+          "slug": "necromancer-dark-rituals-disenchant",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1065,
+            1070
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Fear and Torment:Frighten",
+          "item": "Frighten (Necromancer)",
+          "wp_id": 5092,
+          "slug": "necromancer-fear-and-torment-frighten",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1076,
+            1081
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Fear and Torment:Vampire Strike",
+          "item": "Vampire Strike (Necromancer)",
+          "wp_id": 5090,
+          "slug": "necromancer-fear-and-torment-vampire-strike",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1083,
+            1088
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Fear and Torment:Dispel Life",
+          "item": "Dispel Life (Necromancer)",
+          "wp_id": 5094,
+          "slug": "necromancer-fear-and-torment-dispel-life",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1090,
+            1094
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Fear and Torment:Dark Spear",
+          "item": "Dark Spear (Necromancer)",
+          "wp_id": 5095,
+          "slug": "necromancer-fear-and-torment-dark-spear",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1096,
+            1100
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Fear and Torment:Warg Form",
+          "item": "Warg Form (Necromancer)",
+          "wp_id": 5093,
+          "slug": "necromancer-fear-and-torment-warg-form",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1102,
+            1105
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Deadly Powers:Banish Spirits",
+          "item": "Banish Spirits (Necromancer)",
+          "wp_id": 5098,
+          "slug": "necromancer-deadly-powers-banish-spirits",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1112,
+            1115
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Deadly Powers:Annihilate",
+          "item": "Annihilate (Necromancer)",
+          "wp_id": 5096,
+          "slug": "necromancer-deadly-powers-annihilate",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1117,
+            1122
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Deadly Powers:Grond's Blow",
+          "item": "Grond's Blow (Necromancer)",
+          "wp_id": 5097,
+          "slug": "necromancer-deadly-powers-gronds-blow",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1124,
+            1131
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Deadly Powers:Unleash Chaos",
+          "item": "Unleash Chaos (Necromancer)",
+          "wp_id": 5099,
+          "slug": "necromancer-deadly-powers-unleash-chaos",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1133,
+            1150
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Deadly Powers:Fume of Mordor",
+          "item": "Fume of Mordor (Necromancer)",
+          "wp_id": 5100,
+          "slug": "necromancer-deadly-powers-fume-of-mordor",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1152,
+            1156
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Deadly Powers:Storm of Darkness",
+          "item": "Storm of Darkness (Necromancer)",
+          "wp_id": 5102,
+          "slug": "necromancer-deadly-powers-storm-of-darkness",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1158,
+            1162
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Corruption of Spirit:Power Sacrifice",
+          "item": "Power Sacrifice (Necromancer)",
+          "wp_id": 5104,
+          "slug": "necromancer-corruption-of-spirit-power-sacrifice",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1169,
+            1175
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Corruption of Spirit:Zone of Unmagic",
+          "item": "Zone of Unmagic (Necromancer)",
+          "wp_id": 5103,
+          "slug": "necromancer-corruption-of-spirit-zone-of-unmagic",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1177,
+            1182
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Corruption of Spirit:Vampire Form",
+          "item": "Vampire Form (Necromancer)",
+          "wp_id": 5101,
+          "slug": "necromancer-corruption-of-spirit-vampire-form",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1184,
+            1193
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Corruption of Spirit:Curse",
+          "item": "Curse (Necromancer)",
+          "wp_id": 5106,
+          "slug": "necromancer-corruption-of-spirit-curse",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1195,
+            1204
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Necromancer:Corruption of Spirit:Command",
+          "item": "Command (Necromancer)",
+          "wp_id": 5105,
+          "slug": "necromancer-corruption-of-spirit-command",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1206,
+            1210
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
         }
       ],
       "batches": [
         "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json",
-        "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
       ],
       "state": "partially-linked-source-verified-drafts",
       "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (106 remaining class-specific records; continue with Priest and Necromancer)",
+    "Spells (80 remaining class-specific records; continue with Priest, then Paladin and Rogue)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "6 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 597. No production changes.",
+  "verification": "26 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 623. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -32905,9 +33270,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "57 linked native Spell details; remaining class records queued.",
-      "linked_detail_drafts": 57,
-      "remaining_detail_drafts": 106
+      "state": "83 linked native Spell details; remaining class records queued.",
+      "linked_detail_drafts": 83,
+      "remaining_detail_drafts": 80
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -33411,12 +33776,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Mage spell details",
-    "linked_drafts": 6,
-    "sidebar_content_hash": "f0fb8bbc7fb6d329f85f5c096fc60d373b4be6c9",
+    "title": "Necromancer spell details",
+    "linked_drafts": 26,
+    "sidebar_content_hash": "9b8baf276aae862b30a9ca02a83d28ed384d02b9",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18",
-    "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
