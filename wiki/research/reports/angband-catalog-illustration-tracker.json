@@ -3098,10 +3098,124 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "Create one standalone transparent PNG for the Angband Catalog article silver, a medieval lapidary notebook pencil-and-charcoal study. Compact native silver on dark stone: thin twisted hairlike metallic wires with compact curled ribbon-like ends, a low horizontal silhouette rather than branching copper, no coin, foil outline clear and sharp. The attached lantern is a line-work reference only: draw no lantern, text, frame, label, border, floor, signature or other objects. Original Leonardo da Vinci-style: hard pencil, well-defined contours, short precise tightly spaced directional hatching, deep neutral warm charcoal shadow worked through texture rather than smudge, monochrome restrained muted warm sepia only. These material names are not color directions. True exterior alpha with clean cutout silhouette and transparent spaces between shapes. No parchment, matte, ground shadow, or random marks outside the subject. Center the compact subject and keep the native full resolution; it should read at a 220 pixel Wiki illustration size."
       }
+    },
+    {
+      "title": "Gloves",
+      "page_id": 2675,
+      "media_id": 6030,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gloves.png",
+      "master_commit": "76b328fb6044c68d99f2671dfa6483a2ca9c4145",
+      "master_sha256": "44691ce979a418ed8972f75c3b163cacd969524b4cda517b9a2999e013764248",
+      "master_blob": "fa99120dbf5f95d95ef35e9e6762adbc92d3d7b5",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 1091 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one transparent standalone PNG for Angband Catalog Gloves. Three distinct medieval protective gloves displayed together like a compact equipment study: a supple stitched leather glove near center, a plated glove with sleeve cuff at back, and a narrow alchemical work glove at left. No weapons. Keep three independent contours with modest separation and no supporting table. The lantern reference is for pencil/charcoal line quality only, do not draw a lantern. Leonardo da Vinci-inspired equipment notebook study. Hard-pencil lines, short crisp tight hatching, deep shadows in clean strokes, legible defined silhouette at 220 pixels, exclusively subdued warm sepia shades. No typography or labels, no border, no parchment, matte, shadows on the ground or extraneous marks outside the silhouette. Transparent exterior and negative spaces. Center subject; preserve full native resolution."
+      }
+    },
+    {
+      "title": "Set of Alchemist's Gloves",
+      "page_id": 3431,
+      "media_id": 6028,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-set-of-alchemists-gloves.png",
+      "master_commit": "76b328fb6044c68d99f2671dfa6483a2ca9c4145",
+      "master_sha256": "4d622835ea360e177ea1a0fa62cbd0aad7eb6a531271b6449b0d3681f235a8e9",
+      "master_blob": "485c9ac65b811926d1fe9b3ac12df7588c1571bd",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 3920 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one transparent standalone PNG for Angband Catalog Set of Alchemist's Gloves. A pair of long-cuffed medieval workshop gloves for a fantasy alchemist, one palm down and one tipped to show the flared cuff and a subtle reinforced thumb gusset. Hands not present. Fine stitching, doubled cuff and crinkled leather distinguish it from fighting armor. No flasks or extra objects. The lantern reference is for pencil/charcoal line quality only, do not draw a lantern. Leonardo da Vinci-inspired equipment notebook study. Hard-pencil lines, short crisp tight hatching, deep shadows in clean strokes, legible defined silhouette at 220 pixels, exclusively subdued warm sepia shades. No typography or labels, no border, no parchment, matte, shadows on the ground or extraneous marks outside the silhouette. Transparent exterior and negative spaces. Center subject; preserve full native resolution."
+      }
+    },
+    {
+      "title": "Set of Caestus",
+      "page_id": 3434,
+      "media_id": 6025,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-set-of-caestus.png",
+      "master_commit": "76b328fb6044c68d99f2671dfa6483a2ca9c4145",
+      "master_sha256": "a999d115aec03ac604a2a73f3210caa2da72904c84313017e29b14d10f686f73",
+      "master_blob": "333ed772037f2b782da871ce76a108c209db1592",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 1548 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one transparent standalone PNG for Angband Catalog Set of Caestus. A still life of a pair of old fantasy leather caestus gloves from a role-playing game's armor catalog. Depict an unoccupied pair of rounded, padded gloves with wrapped wrists, at a sculptural three-quarter angle, one crouched over the other. No sharp attachments, no character, no activity, not a diagram. The lantern reference is for pencil/charcoal line quality only, do not draw a lantern. Leonardo da Vinci-inspired equipment notebook study. Hard-pencil lines, short crisp tight hatching, deep shadows in clean strokes, legible defined silhouette at 220 pixels, exclusively subdued warm sepia shades. No typography or labels, no border, no parchment, matte, shadows on the ground or extraneous marks outside the silhouette. Transparent exterior and negative spaces. Center subject; preserve full native resolution."
+      }
+    },
+    {
+      "title": "Set of Gauntlets",
+      "page_id": 3433,
+      "media_id": 6029,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-set-of-gauntlets.png",
+      "master_commit": "76b328fb6044c68d99f2671dfa6483a2ca9c4145",
+      "master_sha256": "dc1881fd5dc4570dec2877f372ab5a4179b10c7049bd4de310df740c3e1c042f",
+      "master_blob": "5c1c749c2c6adcb1c753bd0ba664f581dd6cc954",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 8499 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one transparent standalone PNG for Angband Catalog Set of Gauntlets. A pair of medieval plate armor gauntlets with articulated rounded finger plates and short broad metal wrist cuffs. Both empty, resting crossed, with clear open cuffs and broad overlapping dorsal panels. Different pose and texture than soft leather gloves. The lantern reference is for pencil/charcoal line quality only, do not draw a lantern. Leonardo da Vinci-inspired equipment notebook study. Hard-pencil lines, short crisp tight hatching, deep shadows in clean strokes, legible defined silhouette at 220 pixels, exclusively subdued warm sepia shades. No typography or labels, no border, no parchment, matte, shadows on the ground or extraneous marks outside the silhouette. Transparent exterior and negative spaces. Center subject; preserve full native resolution."
+      }
+    },
+    {
+      "title": "Set of Leather Gloves",
+      "page_id": 3435,
+      "media_id": 6026,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-set-of-leather-gloves.png",
+      "master_commit": "76b328fb6044c68d99f2671dfa6483a2ca9c4145",
+      "master_sha256": "7eef85ef53d39ddf54f90099451601aed4b2d17fd5bc2481d61a9738822e00e4",
+      "master_blob": "1cd9fc608d1335cdde847af6664309d8318a8088",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 3671 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one transparent standalone PNG for Angband Catalog Set of Leather Gloves. A pair of humble leather adventurer gloves with finger shapes, one laid palm-up slightly across the other, making the palm seam visible. Short folded narrow cuffs, close hand sewing and soft wear at fingertips, no metal plates, hardware, straps or ground. High contour clarity. The lantern reference is for pencil/charcoal line quality only, do not draw a lantern. Leonardo da Vinci-inspired equipment notebook study. Hard-pencil lines, short crisp tight hatching, deep shadows in clean strokes, legible defined silhouette at 220 pixels, exclusively subdued warm sepia shades. No typography or labels, no border, no parchment, matte, shadows on the ground or extraneous marks outside the silhouette. Transparent exterior and negative spaces. Center subject; preserve full native resolution."
+      }
+    },
+    {
+      "title": "Set of Mithril Gauntlets",
+      "page_id": 3432,
+      "media_id": 6027,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-set-of-mithril-gauntlets.png",
+      "master_commit": "76b328fb6044c68d99f2671dfa6483a2ca9c4145",
+      "master_sha256": "7be00ac5be3dbd8251d83dffa6678663a7455a623ec02e6c85698e0512002259",
+      "master_blob": "26600d8a4de51c535521cbbe88753dfb0e9edd35",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 1438 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one transparent standalone PNG for Angband Catalog Set of Mithril Gauntlets. A single dominant elegantly tapered mithril gauntlet with its mate behind it, foreshortened from an upper side angle. Light, slim leaf-shaped overlapping finger plates, precisely engraved edges and sleek cuffs, lighter hatching than steel but exclusively sepia, no magical effects or added color. The lantern reference is for pencil/charcoal line quality only, do not draw a lantern. Leonardo da Vinci-inspired equipment notebook study. Hard-pencil lines, short crisp tight hatching, deep shadows in clean strokes, legible defined silhouette at 220 pixels, exclusively subdued warm sepia shades. No typography or labels, no border, no parchment, matte, shadows on the ground or extraneous marks outside the silhouette. Transparent exterior and negative spaces. Center subject; preserve full native resolution."
+      }
     }
   ],
-  "updated": "2026-12-18",
-  "next_in_order": "Continue live Catalog TOC order with Gloves #2675, then standard and fixed-artifact entries; preserve approved art and launcher holds.",
+  "updated": "2026-12-19",
+  "next_in_order": "Continue Gloves fixed-artifact entries after reconciling basic and overview images; preserve approved art and launcher holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3146,17 +3260,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T04:31:27.329Z",
+    "verified_at": "2026-12-19T05:00:57.567Z",
     "pages": [
-      2464,
-      2468,
-      2473,
-      2467,
-      2470,
-      2466,
-      2463
+      2675,
+      3431,
+      3434,
+      3433,
+      3435,
+      3432
     ],
-    "art_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
+    "art_commit": "76b328fb6044c68d99f2671dfa6483a2ca9c4145",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
