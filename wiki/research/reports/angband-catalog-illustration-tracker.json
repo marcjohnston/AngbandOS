@@ -6705,10 +6705,257 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "An original fantasy bestiary illustration for Angband Wiki. One full subject only, framed with 4% transparent margin, nothing off-canvas. Leonardo da Vinci-inspired natural history drawing in monochrome warm graphite and charcoal, hard pencil with crisp outlines, many tiny short hatched strokes, readable at 220px. No smudges or floating strokes, no typography, no ornaments, no other subject. Fully transparent exterior and interior openings, no baked paper or matte. No chromatic hues; dark graphite where appropriate. An original portrait of a reclusive broad-shouldered mountain woodsman and shape changer, wearing a rough woven homespun tunic, thick flowing beard and loosely tied hair. Seated with one open hand and the other on his knee, profile three-quarter, intense but calm. No animals, no bear pelt, no art copied from an actor or adaptation. No filled background."
       }
+    },
+    {
+      "title": "berserker",
+      "page_id": 6067,
+      "media_id": 6758,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-berserker.png",
+      "master_commit": "5675271a80c3bad11b94b22a8785d03e27f24090",
+      "master_sha256": "f622c56c041a4051a2d9dbde857e5e3ca400f847665e6bc3e35eb21159cb794c",
+      "master_blob": "62353be0b5bc9ebe405de8ece83c49bf52dfe296",
+      "width": 1216,
+      "height": 1293,
+      "alpha": "Removed 6841 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fictional Angband bestiary study, graphite and hard pencil natural-history, tight short charcoal hatching, no smudge, clean silhouette, fully transparent PNG with no paper or ground, full figure safely within frame. No weapons or fight, no gore, no extra figures, no text. Monochrome warm sepia except strictly scoped neutral-charcoal shade if specified. A weathered berserker resting on a knee, wind-tossed hair and cloak, breathing hard, rugged simple clothes, hand on knee, face determined, no injuries shown. Clear readable fantasy illustration."
+      }
+    },
+    {
+      "title": "Bert the Stone Troll",
+      "page_id": 5855,
+      "media_id": 6761,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bert-the-stone-troll.png",
+      "master_commit": "5675271a80c3bad11b94b22a8785d03e27f24090",
+      "master_sha256": "7554f2132e9bfa908ccf3b58bab1148468b760798df4258ae3b07595197619b0",
+      "master_blob": "e3a72f5f36b3b8bb51b643c1f537c6703facacf9",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 3699 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fictional Angband bestiary study, graphite and hard pencil natural-history, tight short charcoal hatching, no smudge, clean silhouette, fully transparent PNG with no paper or ground, full figure safely within frame. No weapons or fight, no gore, no extra figures, no text. Monochrome warm sepia except strictly scoped neutral-charcoal shade if specified. Bert the Stone Troll, an original stooped troll with long arms and granular stone-skin shading, wide nose and a knitted brow, seated sideways with one large hand propping his elbow. Rough draped fabric as clothing, no props, no adaptation likeness."
+      }
+    },
+    {
+      "title": "bile demon",
+      "page_id": 6164,
+      "media_id": 6763,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bile-demon.png",
+      "master_commit": "5675271a80c3bad11b94b22a8785d03e27f24090",
+      "master_sha256": "4be2d795c9789d829754101cccf0d11fec4228fc0f2583a7bdde4935f70bccab",
+      "master_blob": "58735fa8686aed8c1d39f47f47a6ca675bc95ffd",
+      "width": 1315,
+      "height": 1196,
+      "alpha": "Removed 1554 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fictional Angband bestiary study, graphite and hard pencil natural-history, tight short charcoal hatching, no smudge, clean silhouette, fully transparent PNG with no paper or ground, full figure safely within frame. No weapons or fight, no gore, no extra figures, no text. Monochrome warm sepia except strictly scoped neutral-charcoal shade if specified. A singular hulking fictional bile demon, broad squat toad-like silhouette with lumpy ridges and sagging neck folds, stubby horns and curled claws resting on knees. Noxious impression via its strange outline and detailed grooves, no emissions or slime or marks outside silhouette."
+      }
+    },
+    {
+      "title": "Bill the Stone Troll",
+      "page_id": 5857,
+      "media_id": 6756,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bill-the-stone-troll.png",
+      "master_commit": "5675271a80c3bad11b94b22a8785d03e27f24090",
+      "master_sha256": "24513fda7ad57d7a50b77cd6d79c9347a199ec2bc5795290210443d248010f2e",
+      "master_blob": "5fa43f2de75550d5e26c509d2cf768e39a86515d",
+      "width": 1216,
+      "height": 1293,
+      "alpha": "Removed 4986 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fictional Angband bestiary study, graphite and hard pencil natural-history, tight short charcoal hatching, no smudge, clean silhouette, fully transparent PNG with no paper or ground, full figure safely within frame. No weapons or fight, no gore, no extra figures, no text. Monochrome warm sepia except strictly scoped neutral-charcoal shade if specified. Bill the Stone Troll, a massive bullish troll with slate-crag-like ears, broad jaw, bulky stone-textured hide. Standing side-on and peering back with a disdainful expression, hands crossed and wearing a crude neutral wrap. No film likeness. Distinct individual art, not the seated brother."
+      }
+    },
+    {
+      "title": "black harpy",
+      "page_id": 5511,
+      "media_id": 6759,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-harpy.png",
+      "master_commit": "5675271a80c3bad11b94b22a8785d03e27f24090",
+      "master_sha256": "091c8da4500ad15408bdaf71a9fa459d938900bf2656a3b16d250cc72a9f1145",
+      "master_blob": "66bf41746997fc817324187c225fcde5e309d96b",
+      "width": 1414,
+      "height": 1112,
+      "alpha": "Removed 7609 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 4158/4608 (90.2%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#242424",
+          "#333333",
+          "#454545",
+          "#585858"
+        ],
+        "mask_polygons_native": "0,1099 0,0 786,0 962,69 958,110 870,75 801,119 795,170 820,226 855,264 892,270 911,229 962,239 965,0 1414,0 1414,1112 817,1112 886,1037 848,980 779,942 723,936 698,961 644,930 603,968 588,1033 663,1112",
+        "source_classifier": "(r+g+b)/3 < 0.353",
+        "scope": "Wing, tail and torso feather faces. Face, exposed neck and talons excluded.",
+        "sample_coverage_pct": 90.2,
+        "representative_samples": [
+          [
+            "24x24+287+258",
+            465,
+            576
+          ],
+          [
+            "24x24+208+491",
+            570,
+            576
+          ],
+          [
+            "24x24+459+381",
+            571,
+            576
+          ],
+          [
+            "24x24+896+494",
+            378,
+            576
+          ],
+          [
+            "24x24+1078+381",
+            575,
+            576
+          ],
+          [
+            "24x24+1198+349",
+            576,
+            576
+          ],
+          [
+            "24x24+1185+720",
+            562,
+            576
+          ],
+          [
+            "24x24+491+858",
+            461,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fictional Angband bestiary study, graphite and hard pencil natural-history, tight short charcoal hatching, no smudge, clean silhouette, fully transparent PNG with no paper or ground, full figure safely within frame. No weapons or fight, no gore, no extra figures, no text. Monochrome warm sepia except strictly scoped neutral-charcoal shade if specified. Black harpy, a bird of prey with a stern adult woman's face (only face is human, body entirely feathered), perched posture with claws tucked and layered open wings showing individual plumage. Around 90 percent of the feather region gets cool charcoal black tint dark enough to read black yet closely hatched. The beaklike facial framing, talons and human skin are warm sepia. No branches or ground."
+      }
+    },
+    {
+      "title": "black knight",
+      "page_id": 5825,
+      "media_id": 6755,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-knight.png",
+      "master_commit": "5675271a80c3bad11b94b22a8785d03e27f24090",
+      "master_sha256": "0c427398e3cf94bc340f5bfa5feb6b817422994acae297a2b78dfabfbb13e239",
+      "master_blob": "c758b0bfa1b145e1a6ec97fc02b718a587f6dc44",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 1520 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 6228/6912 (90.1%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "mask_polygons_native": "133,0 884,0 823,894 683,905 635,618 608,532 416,529 382,591 317,898 150,918|287,597 410,580 488,611 464,908 464,1034 437,1219 444,1526 130,1536 174,1297 239,956|625,594 693,584 707,836 713,956 686,1126 710,1318 908,1536 532,1536 498,1212 512,993 577,877 611,877 628,836",
+        "source_classifier": "(r+g+b)/3 < 0.472",
+        "scope": "Helmet, torso plates, shoulder plates, lower arm and leg plates. Belt and tabard excluded.",
+        "sample_coverage_pct": 90.1,
+        "representative_samples": [
+          [
+            "24x24+493+131",
+            478,
+            576
+          ],
+          [
+            "24x24+336+309",
+            307,
+            576
+          ],
+          [
+            "24x24+497+377",
+            551,
+            576
+          ],
+          [
+            "24x24+684+398",
+            545,
+            576
+          ],
+          [
+            "24x24+251+565",
+            548,
+            576
+          ],
+          [
+            "24x24+736+575",
+            563,
+            576
+          ],
+          [
+            "24x24+381+722",
+            572,
+            576
+          ],
+          [
+            "24x24+637+742",
+            543,
+            576
+          ],
+          [
+            "24x24+340+1091",
+            575,
+            576
+          ],
+          [
+            "24x24+579+1114",
+            486,
+            576
+          ],
+          [
+            "24x24+340+1364",
+            494,
+            576
+          ],
+          [
+            "24x24+616+1343",
+            566,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fictional Angband bestiary study, graphite and hard pencil natural-history, tight short charcoal hatching, no smudge, clean silhouette, fully transparent PNG with no paper or ground, full figure safely within frame. No weapons or fight, no gore, no extra figures, no text. Monochrome warm sepia except strictly scoped neutral-charcoal shade if specified. Black knight, full figure passive standing at ease with both empty hands visible and a short plain cloth tabard at the waist, no weapon or shield. Entire coat of stylized old plate with obvious charcoal-black neutral on nearly all metal surfaces and high-contrast thin hatch strokes; rivets, cloth and leather small neutral sepia. Helmet closed with a narrow visor. Fantasy costume design not real-world protective equipment."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: berserker #6067, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: black mamba #5558, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -6796,16 +7043,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T19:30:32.921Z",
+    "verified_at": "2026-12-19T20:03:00.852Z",
     "pages": [
-      5833,
-      5201,
-      6002,
-      6202,
-      5836,
-      5835
+      6067,
+      5855,
+      6164,
+      5857,
+      5511,
+      5825
     ],
-    "art_commit": "53f00396bf266a032b43cffdded7e6992f697071",
+    "art_commit": "5675271a80c3bad11b94b22a8785d03e27f24090",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
