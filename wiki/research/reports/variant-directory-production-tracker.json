@@ -6899,6 +6899,48 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6520&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Utumno",
+      "slug": "utumno",
+      "disposition": "qa-draft-linked",
+      "wp_id": 6560,
+      "author": "Matt Craighead; Dave Bacher ported 1.0a5 to OS/2",
+      "current_maintainer": "No active maintainer verified for Craighead’s original branch",
+      "current_version": "1.0a5 (last verified original alpha; OS/2 port also archived)",
+      "release_date": null,
+      "release_date_precision": "May 1997 (v0.1a1 in Craighead’s version history; exact first public release unverified)",
+      "last_maintained_date": null,
+      "last_maintenance_evidence": "December 1998 (preserved OS/2 port build; last original maintenance date unverified)",
+      "parent_variant": "Angband 2.7.9v6 per Craighead’s bundled history; later community FAQ reports 2.7.9v3",
+      "classification": "Single-player real-time isometric Angband fork",
+      "official_website": null,
+      "github_repository": null,
+      "archive_sha256": "2661bee74fd42a53f51da9afc5793f5903d8e6ee22dbfb7f489f5989dda8dcbb",
+      "description": "Matt Craighead’s single-player Angband offshoot with real-time dungeon turns, an isometric view, and mouse-driven movement and combat.",
+      "notable_differences": [
+        "Real-time dungeon turns: The dungeon loop accumulates elapsed time and uses the game-speed setting to decide when to run turns, rather than waiting for one command per turn.",
+        "Isometric mouse control: Click a tile to walk around simple obstacles. Click a monster to chase and attack it until it dies or leaves sight. Keyboard commands still handle actions such as opening the inventory."
+      ],
+      "sources": [
+        {
+          "label": "Preserved 1.0a5 package: original README, VERSION.HLP, COMMAND.HLP, and dungeon loop source; OS/2 port notes",
+          "url": "https://hobbesgram.org/file/69c58f45_845f8931"
+        },
+        {
+          "label": "Craighead discussing Utumno in June 1997",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/_0XRh5MRHfw/m/pkb01rYBnnQJ"
+        },
+        {
+          "label": "December 2000 variant FAQ (comparison and conflicting base version)",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/utumno.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6560&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -6940,7 +6982,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T09:37:11.631Z",
+  "last_qa_verification": "2026-12-19T10:37:39.135Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -8072,6 +8114,33 @@
       "ScalAngband": {
         "decision": "Developer describes a Scala game inspired by Angband, not an established fork; leave as related project. No first packaged release inferred from commit dates.",
         "source": "https://github.com/smileyy/scalangband"
+      }
+    }
+  },
+  "batch_68": {
+    "scope": "Utumno primary archive recovery and ruleset verification",
+    "page_ids": [
+      6560
+    ],
+    "sidebar_content_hash_at_write": "9fc507632046123e3fd16f971a82c3025a918ebd",
+    "verification": "151 canonical directory profiles. Verified original archive bytes and read packaged source and help; draft, index, and sidebar read back.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/utumno.md"
+    ],
+    "candidate_notes": {
+      "Utumno": {
+        "decision": "Verified as a distinct ruleset; original fork credits recovered from port distribution. No separate OS/2 profile.",
+        "author_history": "v0.1a1 May 1997; Angband 2.7.9v6",
+        "community_conflict": "Later FAQ says 2.7.9v3; note the difference explicitly rather than silently choosing the derivative account."
+      },
+      "Xutumno": {
+        "decision": "Separately named X11 port, published under different maintainers. Remains a relationship lead until gameplay divergence is demonstrated."
+      },
+      "Hengband_mod": {
+        "decision": "Official parent and maintainer platform-distribution pages reconfirmed; they do not establish a packaged mod44 release. Continue original branch and preserved distribution checks."
+      },
+      "FFVIIband_and_Flavorband": {
+        "decision": "Collection listings point to historical branches but do not alone establish author or actual changes."
       }
     }
   }
