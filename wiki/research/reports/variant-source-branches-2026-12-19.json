@@ -1,0 +1,40 @@
+{
+  "verified_at": "2026-12-19T20:39:39.689Z",
+  "documented": {
+    "repo": "EpicMan/rhengband",
+    "revision": "0545c21436ebf8a80200590a26e09e94d470ff12",
+    "wp_id": 6785
+  },
+  "held": [
+    {
+      "repo": "GoldenGlaurung/frogcustom",
+      "revision": "917bb0209570b73a960614254689c24d787a3d96",
+      "disposition": "Comparison reports two fork commits changing the README and generated help, not runtime source. Hold profile pending verifiable gameplay changes.",
+      "source": "https://github.com/sulkasormi/frogcomposband/compare/master...GoldenGlaurung:main"
+    },
+    {
+      "repo": "ThatGitMITZE/MITZEband-Old",
+      "revision": "8bb2250b2054963d54844644362f192325783351",
+      "disposition": "Named compileworthy merge and compiler accommodations are traceable. Check matching project identity and inherited baseline before concluding gameplay divergence.",
+      "source": "https://github.com/ThatGitMITZE/MITZEband-Old/commit/8bb2250b2054963d54844644362f192325783351"
+    },
+    {
+      "repo": "sigkaiser/siegband",
+      "revision": "6723d08bed172db3ecc1d9e5fb99a069bf2f0d68",
+      "disposition": "2026 data-file fixes use automatic numbering. Hold pending comparison that establishes intentional differences beyond record sequence fixes.",
+      "source": "https://github.com/sigkaiser/siegband/commit/ef0ebb5dda4103f0765ea92fc651721dec53ffc0"
+    },
+    {
+      "repo": "Jailbear/keigensouband",
+      "revision": "b8255cb733329df1c4b5c51d018b45ea263e5f28",
+      "disposition": "Beyond translation, source sets experimental eightfold monster XP. Commit notes value was not final. No separate packaged release verified; hold profile pending separate distribution or creator documentation.",
+      "source": "https://github.com/Jailbear/keigensouband/commit/b8255cb733329df1c4b5c51d018b45ea263e5f28"
+    },
+    {
+      "repo": "rtmf/angstband",
+      "revision": "5020798abdc18a9c4fcfd646579c56187da26878",
+      "disposition": "Imported source and license follow-up are traceable. The initial import explicitly leaves upstream comparison/rebase open; verify changed gameplay and publication separately.",
+      "source": "https://github.com/rtmf/angstband/commit/02c7108f3bddd98ecada7d0b3ef0c8b579be9783"
+    }
+  ]
+}

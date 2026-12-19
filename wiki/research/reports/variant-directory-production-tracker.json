@@ -7874,6 +7874,64 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6767&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Rhengband",
+      "slug": "rhengband",
+      "wp_id": 6785,
+      "disposition": "qa-draft-linked",
+      "author": "EpicMan",
+      "current_maintainer": "EpicMan (last verified committer)",
+      "current_version": "Source snapshot 0545c214 (no separate numbered release verified)",
+      "release_date": null,
+      "release_date_precision": "Public fork history starts September 2025; first packaged release unverified.",
+      "first_fork_commit_date": "2025-09-07",
+      "last_maintained_date": "2026-12-06",
+      "parent_variant": "Hengband (rebased on 3.0.2 Beta 7 in 2026)",
+      "classification": "Independently named source fork with multiple verified gameplay changes; no package date claimed",
+      "github_repository": "https://github.com/EpicMan/rhengband",
+      "source_commit": "0545c21436ebf8a80200590a26e09e94d470ff12",
+      "description": "A Hengband fork by EpicMan with optional no-selling rules, walkover item identification, and player experience from pet kills.",
+      "notable_differences": [
+        "No selling: A character-creation option disallows selling items to shops. The December 6 revision sets its compensating gold-drop multiplier to two, rather than the three used in the initial implementation.",
+        "Pet kills: Qualifying kills by pets can award part of their experience to the player.",
+        "Item recognition and displays: The fork experimented with walking over objects to identify or assess them. Later changes include a configurable integer display for character stats without changing how those stats are stored or used."
+      ],
+      "sources": [
+        {
+          "label": "First fork-specific change",
+          "url": "https://github.com/EpicMan/rhengband/commit/31e122bf7b20fbe0031160f6e374f69d3f5c2cd1"
+        },
+        {
+          "label": "Rhengband name recorded",
+          "url": "https://github.com/EpicMan/rhengband/commit/0b1920c3a0e1870103838265eb2ff1ddd341890e"
+        },
+        {
+          "label": "Hengband comparison and development history",
+          "url": "https://github.com/hengband/hengband/compare/develop...EpicMan:develop"
+        },
+        {
+          "label": "No-selling implementation",
+          "url": "https://github.com/EpicMan/rhengband/commit/f6f2a1ea55d18999f5dac7d9f381e60a3402b365"
+        },
+        {
+          "label": "Current no-selling multiplier",
+          "url": "https://github.com/EpicMan/rhengband/commit/0545c21436ebf8a80200590a26e09e94d470ff12"
+        },
+        {
+          "label": "Pet-kill experience change",
+          "url": "https://github.com/EpicMan/rhengband/commit/9cad10437eb312da7be7da0cd18437748024124a"
+        },
+        {
+          "label": "Optional stat display",
+          "url": "https://github.com/EpicMan/rhengband/commit/d85d2506e781c8d1dfabbec630e89ea5fefd3d49"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/rhengband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6785&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7915,7 +7973,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T20:05:53.670Z",
+  "last_qa_verification": "2026-12-19T20:39:39.689Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -9307,6 +9365,22 @@
     ],
     "next": [
       "Compare source and author evidence for MITZEband-Old, siegband, frogcustom, rhengband and keigensouband. Keep Borg-only and add-on projects out of the game-variant count unless independent game changes are proven."
+    ]
+  },
+  "batch_82": {
+    "scope": "Rhengband sourced and linked; five other branch leads classified",
+    "page_ids": [
+      6785
+    ],
+    "canonical_count": 167,
+    "sidebar_content_hash_at_write": "38352666ecf6261ac8a4499b594a8c3a02dbc6c7",
+    "verification": "Exact draft, rendered content, directory, and sidebar read back on Wiki QA.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/rhengband.md",
+      "wiki/research/reports/variant-source-branches-2026-12-19.json"
+    ],
+    "next": [
+      "Compare actual inherited baselines for MITZEband, siegband and Angstband; review separate keigensouband distribution evidence."
     ]
   }
 }
