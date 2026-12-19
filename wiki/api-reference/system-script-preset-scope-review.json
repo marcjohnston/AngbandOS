@@ -2,7 +2,7 @@
   "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "declared": 660,
-  "already_documented": 126,
+  "already_documented": 134,
   "excluded_this_batch": [
     {
       "name": "AmmoOfBackbitingEnchantmentScript",
@@ -1564,48 +1564,6 @@
       ]
     },
     {
-      "name": "BrandBoltsScript",
-      "line": 89,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BrandBoltsScript.cs"
-      ]
-    },
-    {
-      "name": "BrandWeaponAsVampiricScript",
-      "line": 90,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BrandWeaponAsVampiricScript.cs"
-      ]
-    },
-    {
-      "name": "BrandWeaponWithAstraScript",
-      "line": 91,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BrandWeaponWithAstraScript.cs"
-      ]
-    },
-    {
-      "name": "BrandWeaponWithChaosScript",
-      "line": 92,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BrandWeaponWithChaosScript.cs"
-      ]
-    },
-    {
-      "name": "BrandWeaponWithFireOrIceScript",
-      "line": 93,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BrandWeaponWithFireOrIceScript.cs"
-      ]
-    },
-    {
-      "name": "BrandWeaponWithPoisonScript",
-      "line": 94,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BrandWeaponWithPoisonScript.cs"
-      ]
-    },
-    {
       "name": "BurnResistanceScript",
       "line": 98,
       "core_paths": [
@@ -1669,48 +1627,6 @@
       ]
     },
     {
-      "name": "CreateDimensionDoorScript",
-      "line": 112,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CreateDimensionDoorScript.cs"
-      ]
-    },
-    {
-      "name": "CreateFixedArtifactScript",
-      "line": 113,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CreateFixedArtifactScript.cs"
-      ]
-    },
-    {
-      "name": "CreateGoodObjectScript",
-      "line": 114,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CreateGoodObjectScript.cs"
-      ]
-    },
-    {
-      "name": "CreateItemScript",
-      "line": 115,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CreateItemScript.cs"
-      ]
-    },
-    {
-      "name": "CreatePhlogistonScript",
-      "line": 116,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CreatePhlogistonScript.cs"
-      ]
-    },
-    {
-      "name": "CreateVeryGoodObjectScript",
-      "line": 119,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CreateVeryGoodObjectScript.cs"
-      ]
-    },
-    {
       "name": "Curing50Script",
       "line": 129,
       "core_paths": [
@@ -1757,41 +1673,6 @@
       "line": 137,
       "core_paths": [
         "AngbandOS.Core/Scripts/DarkScript.cs"
-      ]
-    },
-    {
-      "name": "DestroyAdjacentDoorsScript",
-      "line": 139,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DestroyAdjacentDoorsScript.cs"
-      ]
-    },
-    {
-      "name": "DestroyAllWorthlessItemsScript",
-      "line": 140,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/DestroyAllWorthlessItemsScript.cs"
-      ]
-    },
-    {
-      "name": "DestroyAreaR15Script",
-      "line": 141,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DestroyAreaR15Script.cs"
-      ]
-    },
-    {
-      "name": "DestroyItemScript",
-      "line": 142,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/DestroyItemScript.cs"
-      ]
-    },
-    {
-      "name": "DestroyTrapsAndDoorsScript",
-      "line": 143,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DestroyTrapsAndDoorsScript.cs"
       ]
     },
     {
@@ -1893,87 +1774,10 @@
       ]
     },
     {
-      "name": "EditItemScript",
-      "line": 202,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EditItemScript.cs"
-      ]
-    },
-    {
-      "name": "EditStatsScript",
-      "line": 203,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EditStatsScript.cs"
-      ]
-    },
-    {
       "name": "ElderSignScript",
       "line": 204,
       "core_paths": [
         "AngbandOS.Core/Scripts/ElderSignScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantArmor1D3P2IdentifableAndUsedScript",
-      "line": 205,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantArmor1D3P2IdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantArmor1IdentifableAndUsedScript",
-      "line": 206,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantArmor1IdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantArmor4AcScript",
-      "line": 207,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantArmor4AcScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantArmorScript",
-      "line": 208,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantArmorScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantWeapon4h4d0acScript",
-      "line": 209,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantWeapon4h4d0acScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantWeaponScript",
-      "line": 210,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantWeaponScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantWeaponToDamage1D3AndToHit1D3IdentifableAndUsedScript",
-      "line": 211,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantWeaponToDamage1D3AndToHit1D3IdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantWeaponToDamage1IdentifableAndUsedScript",
-      "line": 212,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantWeaponToDamage1IdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "EnchantWeaponToHit1IdentifableAndUsedScript",
-      "line": 213,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnchantWeaponToHit1IdentifableAndUsedScript.cs"
       ]
     },
     {
@@ -1988,13 +1792,6 @@
       "line": 215,
       "core_paths": [
         "AngbandOS.Core/Scripts/EnlightenmentScript.cs"
-      ]
-    },
-    {
-      "name": "EnterWizardModeScript",
-      "line": 217,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs"
       ]
     },
     {
@@ -2233,13 +2030,6 @@
       "line": 322,
       "core_paths": [
         "AngbandOS.Core/Scripts/JewelJudgementDrainLifeScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportToDepthScript",
-      "line": 324,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportToDepthScript.cs"
       ]
     },
     {
@@ -2754,13 +2544,6 @@
       ]
     },
     {
-      "name": "SpawnMonsterScript",
-      "line": 512,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpawnMonsterScript.cs"
-      ]
-    },
-    {
       "name": "SpecialAcquirementIdentifableAndUsedScript",
       "line": 513,
       "core_paths": [
@@ -2838,125 +2621,6 @@
       ]
     },
     {
-      "name": "SummonFriendlyUndead2In3Script",
-      "line": 536,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonFriendlyUndead2In3Script.cs"
-      ]
-    },
-    {
-      "name": "SummonGreaterUndeadScript",
-      "line": 537,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonGreaterUndeadScript.cs"
-      ]
-    },
-    {
-      "name": "SummonHordeScript",
-      "line": 538,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonHordeScript.cs"
-      ]
-    },
-    {
-      "name": "SummonHoundsScript",
-      "line": 539,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonHoundsScript.cs"
-      ]
-    },
-    {
-      "name": "SummoningScript",
-      "line": 540,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummoningScript.cs"
-      ]
-    },
-    {
-      "name": "SummonItemScript",
-      "line": 541,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonItemScript.cs"
-      ]
-    },
-    {
-      "name": "SummonMonsterIdentifableAndUsedScript",
-      "line": 542,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonMonsterIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "SummonMonsterScript",
-      "line": 543,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "SummonNamedMonsterScript",
-      "line": 544,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonNamedMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "SummonNamedPetScript",
-      "line": 545,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonNamedPetScript.cs"
-      ]
-    },
-    {
-      "name": "SummonReaverScript",
-      "line": 546,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonReaverScript.cs"
-      ]
-    },
-    {
-      "name": "SummonReptileScript",
-      "line": 547,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonReptileScript.cs"
-      ]
-    },
-    {
-      "name": "SummonRuneScript",
-      "line": 548,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonRuneScript.cs"
-      ]
-    },
-    {
-      "name": "SummonSpecificMonsterScript",
-      "line": 549,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonSpecificMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "SummonSpiderScript",
-      "line": 550,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonSpiderScript.cs"
-      ]
-    },
-    {
-      "name": "SummonUndeadIdentifableAndUsedScript",
-      "line": 551,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonUndeadIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "SummonUndeadScript",
-      "line": 552,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SummonUndeadScript.cs"
-      ]
-    },
-    {
       "name": "SuperHeroism1D25P25ResetFearAndHeal30Script",
       "line": 553,
       "core_paths": [
@@ -2982,34 +2646,6 @@
       "line": 559,
       "core_paths": [
         "AngbandOS.Core/Scripts/TelekinesisScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportLevelScript",
-      "line": 562,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportLevelScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportRuneScript",
-      "line": 563,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportRuneScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportToTargetScript",
-      "line": 564,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportToTargetScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportToAnyTownScript",
-      "line": 565,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportToAnyTownScript.cs"
       ]
     },
     {
@@ -3129,41 +2765,6 @@
       "line": 613,
       "core_paths": [
         "AngbandOS.Core/Scripts/WinnerScript.cs"
-      ]
-    },
-    {
-      "name": "WizardBoltScript",
-      "line": 614,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WizardBoltScript.cs"
-      ]
-    },
-    {
-      "name": "WizardGainExperienceScript",
-      "line": 615,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WizardGainExperienceScript.cs"
-      ]
-    },
-    {
-      "name": "WizardLoseAllMutationsScript",
-      "line": 616,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WizardLoseAllMutationsScript.cs"
-      ]
-    },
-    {
-      "name": "WizardGainMutationScript",
-      "line": 617,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WizardGainMutationScript.cs"
-      ]
-    },
-    {
-      "name": "WizardHelpScript",
-      "line": 618,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WizardHelpScript.cs"
       ]
     },
     {
@@ -4317,6 +3918,267 @@
         "name": "StrengthDartScript",
         "handler_blob": "bf7f2fddb6984c4c33aa464a36bee4c6cf796bc9",
         "reason": "fixed trap or poison-effect preset; not a reusable operation outside its configured effect"
+      }
+    ]
+  },
+  "travel_item_and_map_batch": {
+    "source": "wiki/api-reference/system-script-travel-item-and-map-keys.json",
+    "verified_commit": "81aeb0102c4309e52699e05cc063b55b0d296537",
+    "documented": [
+      "CreateDimensionDoorScript",
+      "DestroyAdjacentDoorsScript",
+      "DestroyAllWorthlessItemsScript",
+      "DestroyItemScript",
+      "SummonItemScript",
+      "TeleportLevelScript",
+      "TeleportToTargetScript",
+      "TeleportToAnyTownScript"
+    ],
+    "excluded": [
+      {
+        "name": "BrandBoltsScript",
+        "handler_blob": "2d4c8126ef60144ad89030c1408831062c180626",
+        "reason": "prewritten concrete branding effect on specified equipment"
+      },
+      {
+        "name": "BrandWeaponAsVampiricScript",
+        "handler_blob": "8f72b8861bd27a6c6201556db8796c2abf4df3cd",
+        "reason": "prewritten concrete branding effect on specified equipment"
+      },
+      {
+        "name": "BrandWeaponWithAstraScript",
+        "handler_blob": "c520834a706c50954ac991a837f9d10f91670648",
+        "reason": "prewritten concrete branding effect on specified equipment"
+      },
+      {
+        "name": "BrandWeaponWithChaosScript",
+        "handler_blob": "a16fa6aba092e2690ab558a0fafe8a4f2d707e4e",
+        "reason": "prewritten concrete branding effect on specified equipment"
+      },
+      {
+        "name": "BrandWeaponWithFireOrIceScript",
+        "handler_blob": "e4f6de4abcdab697d18d4982168feaed54cbee49",
+        "reason": "prewritten concrete branding effect on specified equipment"
+      },
+      {
+        "name": "BrandWeaponWithPoisonScript",
+        "handler_blob": "55dfd077976f73f4ebb8ab70c4c636ed1e6ab6f2",
+        "reason": "prewritten concrete branding effect on specified equipment"
+      },
+      {
+        "name": "CreateFixedArtifactScript",
+        "handler_blob": "e7204e1169b0b25859e6d32cc1194884e125f9bd",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "CreateGoodObjectScript",
+        "handler_blob": "94c9377a0fbb5d0e730df997548b9b74b2a34b04",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "CreateItemScript",
+        "handler_blob": "d41c6783d822794ceee034c546c28db809865f17",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "CreatePhlogistonScript",
+        "handler_blob": "7b995c42f301347fac6b37da42fdbf86a3e155cb",
+        "reason": "specific light-fuel spell with preselected equipment and fuel rules"
+      },
+      {
+        "name": "CreateVeryGoodObjectScript",
+        "handler_blob": "deeafa6faa7a5591c6e05e4d70f99b85e7672f1e",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "DestroyAreaR15Script",
+        "handler_blob": "039cc74278cc43a51650ce9e620fcafdb56c9c7d",
+        "reason": "prewritten item effect or wrapper around a generalized operation"
+      },
+      {
+        "name": "DestroyTrapsAndDoorsScript",
+        "handler_blob": "c33d46341ccf63ce505979afe1915e328e282d8b",
+        "reason": "prewritten item effect or wrapper around a generalized operation"
+      },
+      {
+        "name": "EditItemScript",
+        "handler_blob": "0819bedb123781b562e0f32f1d522574b3309bb8",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "EditStatsScript",
+        "handler_blob": "6f10ab18a30c633762588e71f99249c39847ede5",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "EnchantArmor1D3P2IdentifableAndUsedScript",
+        "handler_blob": "659ab9c6dc8d7265d0dd83e6ba36a4dfef69a4f5",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnchantArmor1IdentifableAndUsedScript",
+        "handler_blob": "25b88134e2dcf609ea7b9806dff6febf0cee424a",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnchantArmor4AcScript",
+        "handler_blob": "869ed1b4f9eaac61cc4f9e12cf0810d126c3e004",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnchantArmorScript",
+        "handler_blob": "1d4da628ca6f16f15094d3a4a2f1b26f2f6396eb",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnchantWeapon4h4d0acScript",
+        "handler_blob": "4c5746eaef43a0d6ddff6baec854bcae579ddf1c",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnchantWeaponScript",
+        "handler_blob": "6d3997c471327e8587f9052b23619ae5000b460e",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnchantWeaponToDamage1D3AndToHit1D3IdentifableAndUsedScript",
+        "handler_blob": "f5196f021fabc44babb80e87d513c1bbede612b9",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnchantWeaponToDamage1IdentifableAndUsedScript",
+        "handler_blob": "1773d608f8189a9671d28ac9afbf899fbebdc871",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnchantWeaponToHit1IdentifableAndUsedScript",
+        "handler_blob": "4c698e0d37dc5d83061d4bef44dadeaa5d9a09c0",
+        "reason": "prewritten enhancement with fixed magnitude, prices, or fixed device-use result"
+      },
+      {
+        "name": "EnterWizardModeScript",
+        "handler_blob": "6ed375a214cd6b95b24f0f74cfd120a6cab020d4",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "TeleportToDepthScript",
+        "handler_blob": "1334f9c34309153841f4847c1cf958e71cde1c7b",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "SpawnMonsterScript",
+        "handler_blob": "888957eeb0613c91ebf19fff674d1228cf5ecbcb",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "SummonFriendlyUndead2In3Script",
+        "handler_blob": "70cd294c9d030c9e7c9c54f70422de67bfc38009",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonGreaterUndeadScript",
+        "handler_blob": "aba6389668a9bdcd3ef79fb638f11e4f352b9f9d",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonHordeScript",
+        "handler_blob": "3d6633a235b1976350b52718aa427203843ba1b8",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonHoundsScript",
+        "handler_blob": "28348f9381450de18a64c79f39da1bd954ea74ad",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummoningScript",
+        "handler_blob": "d92d4c375c8365fb52d4a6b4ee0d4e3bd58390ea",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonMonsterIdentifableAndUsedScript",
+        "handler_blob": "008c0c1f7a21d5615ee3a94877c53e10a93a5b7d",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonMonsterScript",
+        "handler_blob": "8ae0830f9c6eccb592d56d43738883d3725a37c3",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonNamedMonsterScript",
+        "handler_blob": "939d143e57300ee7ccdeff29c6897ec144fddc65",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "SummonNamedPetScript",
+        "handler_blob": "f7c61df3aa1bd9d4b918fe7242f8c95922549d2b",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "SummonReaverScript",
+        "handler_blob": "b7e5f5b2df94ca67eb13e0949497d58c181c00fc",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonReptileScript",
+        "handler_blob": "bf3f687dcd2d489ed67327cbdc0b4223104c4672",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonRuneScript",
+        "handler_blob": "7298e607fda91d6dbd55e2884a131a6a2ba0740d",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonSpecificMonsterScript",
+        "handler_blob": "dc5b1f4d715e63c4f5e64ca52a5381b44c14ba9b",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "SummonSpiderScript",
+        "handler_blob": "2e4d46c6ecfeaead33ad7c3a81b508bd0d487cbf",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonUndeadIdentifableAndUsedScript",
+        "handler_blob": "d91ebe74cdb38a2e62147a6a12aa8481a09dd7b7",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "SummonUndeadScript",
+        "handler_blob": "59902ba18377c4480a53490df82db4bf08fdd65a",
+        "reason": "prewritten summon preset fixed to a creature category, location, or effect context"
+      },
+      {
+        "name": "TeleportRuneScript",
+        "handler_blob": "8d157f19401e06e3a2d2d5ca7aab13db40a2c183",
+        "reason": "named teleport-trap effect using a fixed destination-distance preset"
+      },
+      {
+        "name": "WizardBoltScript",
+        "handler_blob": "689c3c514220491457f0678ad2f7c1f15abddce3",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "WizardGainExperienceScript",
+        "handler_blob": "37ca9adf6537fafb8f0cd2fcb928c75c3f00dac0",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "WizardLoseAllMutationsScript",
+        "handler_blob": "7c55f5e837fa874c4a9afd2d7aca45a7a0d5da7b",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "WizardGainMutationScript",
+        "handler_blob": "cb63c138b165f27fa87879e521e1e13939ab42e1",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
+      },
+      {
+        "name": "WizardHelpScript",
+        "handler_blob": "3dc57d9c741f65f1418aba3a69bb742b9c2c2b45",
+        "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
       }
     ]
   }

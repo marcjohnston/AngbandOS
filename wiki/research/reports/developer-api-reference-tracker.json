@@ -4320,7 +4320,7 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Review the remaining 249 mixed keys, then verify the Framework API Reference index/sidebar and reconcile scoped counts before stopping."
+      "Review the remaining 192 mixed keys, then verify the Framework API Reference index/sidebar and reconcile scoped counts before stopping."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4371,16 +4371,17 @@
       "wiki/api-reference/system-script-preset-scope-review.json",
       "wiki/api-reference/system-script-monster-spell-keys.json",
       "wiki/api-reference/system-script-monster-spell-followups.json",
-      "wiki/api-reference/system-script-store-equipment-and-display-keys.json"
+      "wiki/api-reference/system-script-store-equipment-and-display-keys.json",
+      "wiki/api-reference/system-script-travel-item-and-map-keys.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/system-script-store-equipment-and-display-keys.json",
-      "verified_at": "2026-12-19T19:46:45.348Z",
+      "source": "wiki/api-reference/system-script-travel-item-and-map-keys.json",
+      "verified_at": "2026-12-19T20:07:07.468Z",
       "new_types": 0,
-      "new_members": 14,
+      "new_members": 8,
       "type_count": 197,
-      "member_count": 2030,
-      "scope": "Verified 14 reusable store, equipment, display, and movement bindings. Recorded 64 fixed or internal effect keys outside the reusable scope; 249 mixed keys remain."
+      "member_count": 2038,
+      "scope": "Verified eight movement, item and map operations, including a level-teleport implementation caveat. Classified 49 prewritten or internal debug effects. 192 mixed keys remain."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
