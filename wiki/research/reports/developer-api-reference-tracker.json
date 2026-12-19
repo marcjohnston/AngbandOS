@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T00:07:37.237Z",
+  "verified_at": "2026-12-19T00:40:36.423Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "b1b4a818cf79a4a01859b7578cb0db9b3290c44f",
+    "sidebar_hash": "fc680f2cbb2454408e3b8d1bcea90afb69641a04",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "b1b4a818cf79a4a01859b7578cb0db9b3290c44f"
+    "sidebar_content_hash": "fc680f2cbb2454408e3b8d1bcea90afb69641a04"
   },
   "legacy_templates": {
     "888": "article",
@@ -1797,6 +1797,142 @@
           "AngbandOS.Core/Singletons/SustenanceScript.cs",
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
         ]
+      },
+      {
+        "title": "MappedSpellScriptGameConfiguration",
+        "slug": "mapped-spell-script-game-configuration",
+        "wp_id": 5576,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5576&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+        "SourceCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "VerifiedCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ProjectileScriptGameConfiguration",
+        "slug": "projectile-script-game-configuration",
+        "wp_id": 5578,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5578&preview=true",
+        "status": "draft",
+        "members": 17,
+        "source_artifact": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+        "SourceCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "VerifiedCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ProjectileScript.cs",
+          "AngbandOS.Core/Singletons/Projectile.cs",
+          "AngbandOS.Core/Singletons/Projectile.cs",
+          "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ConditionalGameConfiguration",
+        "slug": "conditional-game-configuration",
+        "wp_id": 5577,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5577&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+        "SourceCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "VerifiedCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ConditionalGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Conditional.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ConditionalScriptGameConfiguration",
+        "slug": "conditional-script-game-configuration",
+        "wp_id": 5579,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5579&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+        "SourceCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "VerifiedCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ConditionalScript.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "GameCommandGameConfiguration",
+        "slug": "game-command-game-configuration",
+        "wp_id": 5582,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5582&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+        "SourceCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "VerifiedCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/GameCommand.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "StoreCommandGameConfiguration",
+        "slug": "store-command-game-configuration",
+        "wp_id": 5581,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5581&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+        "SourceCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "VerifiedCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/StoreCommand.cs",
+          "AngbandOS.Core/Models/Store.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "WizardCommandGameConfiguration",
+        "slug": "wizard-command-game-configuration",
+        "wp_id": 5580,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5580&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+        "SourceCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "VerifiedCommitSha": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/WizardCommand.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Scripts/WizardHelpScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -1805,13 +1941,13 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "MappedSpellScriptGameConfiguration",
-      "ProjectileScriptGameConfiguration",
-      "ConditionalGameConfiguration",
-      "ConditionalScriptGameConfiguration",
-      "GameCommandGameConfiguration",
-      "StoreCommandGameConfiguration",
-      "WizardCommandGameConfiguration"
+      "ProjectileGameConfiguration",
+      "ProjectileGraphicGameConfiguration",
+      "ProjectileMonsterSpellGameConfiguration",
+      "CauseWoundsMonsterSpellGameConfiguration",
+      "ScriptMonsterSpellGameConfiguration",
+      "SummonMonsterSpellGameConfiguration",
+      "SummonScriptGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -1832,16 +1968,17 @@
       "wiki/api-reference/widget-configuration-api.json",
       "wiki/api-reference/specialized-widget-activation-animation-api.json",
       "wiki/api-reference/race-class-and-outfit-configuration-api.json",
-      "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json"
+      "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+      "wiki/api-reference/conditional-projectile-and-command-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
-      "verified_at": "2026-12-19T00:07:37.237Z",
+      "source": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+      "verified_at": "2026-12-19T00:40:36.423Z",
       "new_types": 7,
-      "new_members": 29,
-      "type_count": 96,
-      "member_count": 758,
-      "scope": "Seven configuration types spanning gender, physical characteristics, spells, realms, innate limits, and sustenance. Checked declaration signatures, defaults, and runtime consumers without executing gameplay."
+      "new_members": 41,
+      "type_count": 103,
+      "member_count": 799,
+      "scope": "Seven source-verified configuration types: mapped spells, projectile scripts, Boolean conditionals, conditional scripts, and standard, store, and wizard commands. Validated against the C# declarations and consumers; no gameplay execution."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
