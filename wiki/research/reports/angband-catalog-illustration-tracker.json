@@ -8831,10 +8831,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Quiet full-figure profile of a broad, hunched cave troll, uneven craggy slate-like skin drawn in sepia only, very long heavy arms almost touching feet, oversized knuckles, low brow and wide nostrils, simply draped handwoven cloth around its waist. No rock platform."
       }
+    },
+    {
+      "title": "chaos drake",
+      "page_id": 5916,
+      "media_id": 6885,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-chaos-drake.png",
+      "master_commit": "f436fe30e8995143005d641b7aba83f7237f4cc1",
+      "master_sha256": "e5b24f44cbf6b2bce21f4b2cb613c8baed713f1c1f2e374e44e6c7b1e68cf59a",
+      "master_blob": "d0e1aa79c83fedb6548bed0002de7823e86fd3d4",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 9132 isolated exterior alpha=1 flecks; otherwise generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance hard graphite sketchbook, Leonardo-style tight short crosshatching, warm graphite and sepia only with crisp outlines and pale restrained highlights; absolute transparent exterior, no paper, matte, cast shadow, labels, or stray lines. No weapons, violence, gore, or recognizable franchise designs. Entire silhouette with space on all sides. An uncanny asymmetric dragon at rest: one side has elegantly curved folded wings and finely ordered scales, the opposite side has crooked horns and irregular plates. A curled tail frames the whole body. Show the contrast through anatomy alone."
+      }
+    },
+    {
+      "title": "chaos hound",
+      "page_id": 6171,
+      "media_id": 6881,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-chaos-hound.png",
+      "master_commit": "f436fe30e8995143005d641b7aba83f7237f4cc1",
+      "master_sha256": "b6266b801a4a5a0bc2dd5e9c2fd8ec88363257b2d586f8164977b1eb7ae50c39",
+      "master_blob": "ff1536b4f92c8a68e630e85d32f7d6415c848017",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 4963 isolated exterior alpha=1 flecks; otherwise generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance hard graphite sketchbook, Leonardo-style tight short crosshatching, warm graphite and sepia only with crisp outlines and pale restrained highlights; absolute transparent exterior, no paper, matte, cast shadow, labels, or stray lines. No weapons, violence, gore, or recognizable franchise designs. Entire silhouette with space on all sides. A stocky fantasy hunting hound with a split ridge of fur, slightly asymmetric ears, broad shoulders and a restless twist to its head. Standing peacefully, four unambiguous feet, mouth closed, no effects or props."
+      }
+    },
+    {
+      "title": "chaos vortex",
+      "page_id": 6139,
+      "media_id": 6883,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-chaos-vortex.png",
+      "master_commit": "f436fe30e8995143005d641b7aba83f7237f4cc1",
+      "master_sha256": "514f1042d5a542c2163ba80a704284b32f9b09c0e6f793f8cd7f163ef22f0c51",
+      "master_blob": "fb251229a2f638ebc499fc8ec415c03fcaea0391",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 802 isolated exterior alpha=1 flecks; otherwise generated alpha preserved; added 18px transparent padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance hard graphite sketchbook, Leonardo-style tight short crosshatching, warm graphite and sepia only with crisp outlines and pale restrained highlights; absolute transparent exterior, no paper, matte, cast shadow, labels, or stray lines. No weapons, violence, gore, or recognizable franchise designs. Entire silhouette with space on all sides. A compact supernatural whirl of intricately interlocking ribbons of etched graphite hatching. The loops turn on three intersecting axes, sharply contoured, with open transparent holes between them. No diffuse smoke or random dust, no color and no identifiable face."
+      }
+    },
+    {
+      "title": "chest mimic",
+      "page_id": 5943,
+      "media_id": 6884,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-chest-mimic.png",
+      "master_commit": "f436fe30e8995143005d641b7aba83f7237f4cc1",
+      "master_sha256": "88de906e818faad610830241fc9ae9407b0066144dc11c3427693c89f4205c5b",
+      "master_blob": "06841adf27b1e7e3ef9723a89180b4826c0c66d9",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1953 isolated exterior alpha=1 flecks; otherwise generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance hard graphite sketchbook, Leonardo-style tight short crosshatching, warm graphite and sepia only with crisp outlines and pale restrained highlights; absolute transparent exterior, no paper, matte, cast shadow, labels, or stray lines. No weapons, violence, gore, or recognizable franchise designs. Entire silhouette with space on all sides. An old wooden treasure coffer disguised as a living fantasy creature, standing still, lid half-open just enough to suggest rounded tooth-like wooden teeth with dark empty interior, and tiny expressive eye shapes worked into the metal fittings. No blood, tongues, victims, or jewels. Three-quarter view."
+      }
+    },
+    {
+      "title": "chimaera",
+      "page_id": 5741,
+      "media_id": 6882,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-chimaera.png",
+      "master_commit": "f436fe30e8995143005d641b7aba83f7237f4cc1",
+      "master_sha256": "61a9b146f77141273ac8cdb6824058dcd5bb6bf44e0ce4b24bb0c84bf0526f90",
+      "master_blob": "df2e3f9c4b06b98ec832ab5464a6eb8f70c8a2cf",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 5659 isolated exterior alpha=1 flecks; otherwise generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance hard graphite sketchbook, Leonardo-style tight short crosshatching, warm graphite and sepia only with crisp outlines and pale restrained highlights; absolute transparent exterior, no paper, matte, cast shadow, labels, or stray lines. No weapons, violence, gore, or recognizable franchise designs. Entire silhouette with space on all sides. An original quadrupedal chimaera in profile three-quarter view with three clearly separate heads on three distinct necks emerging from a single body: goat with curling horns, lion with mane, and dragon with ridges. Four legs only, lion torso, natural stooped still pose with closed mouths."
+      }
+    },
+    {
+      "title": "clay golem",
+      "page_id": 5631,
+      "media_id": 6886,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-clay-golem.png",
+      "master_commit": "f436fe30e8995143005d641b7aba83f7237f4cc1",
+      "master_sha256": "8e333cabcaa4890ed89a9ead08151daddb04366634e18f56bb5b0b8abc8b708d",
+      "master_blob": "094ea6a87ea29c8204f29a438cf5fe7d2a415e74",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 4713 isolated exterior alpha=1 flecks; otherwise generated alpha preserved; added 18px transparent padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance hard graphite sketchbook, Leonardo-style tight short crosshatching, warm graphite and sepia only with crisp outlines and pale restrained highlights; absolute transparent exterior, no paper, matte, cast shadow, labels, or stray lines. No weapons, violence, gore, or recognizable franchise designs. Entire silhouette with space on all sides. A massive statue of hardened clay brought to life, blocky carved brow, hand-modeled knuckles, broad flat feet, dry fine surface cracks, clear silhouette. Upright relaxed full-length pose with weight on one leg, no pedestal, no exposed human skin, natural sepia graphite linework."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: chaos drake #5916, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: clear hound #5633, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -8922,16 +9036,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T23:28:55.663Z",
+    "verified_at": "2026-12-19T23:59:52.835Z",
     "pages": [
-      5522,
-      5397,
-      5808,
-      5486,
-      5351,
-      5914
+      5916,
+      6171,
+      6139,
+      5943,
+      5741,
+      5631
     ],
-    "art_commit": "fee1729eeb02491e03cdbff9ae8cd7a856e500ff",
+    "art_commit": "f436fe30e8995143005d641b7aba83f7237f4cc1",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
