@@ -4276,10 +4276,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Isolated Angband fantasy catalog ink-free pencil illustration, Hard Leather Cap of Thranduil. Noble forest hunter’s hardened leather cap, layered soft interior and slightly pointed raised forehead, understated leaf seam embossing and leather ear tabs, tiny ornamental clasp, all entirely monochrome. Elegant, functional and distinctly lower and more tailored than a battle helm. Armor is empty, no person, no head, no display stand, no text. Single vignette, whole silhouette centered with spacious margin. Renaissance Leonardo-style antiquarian hard pencil and charcoal, crisp line edges, short fine dark tightly spaced hatching for shadow, warm sepia grayscale throughout. Fine visible stitched or engraved detail sharp enough for small size. No loose strokes, smudging, floor or projected shadow, border, props, no vignette, no baked paper or checkerboard: actual true alpha exterior. Centered three-quarter view, show the whole object without cropping."
       }
+    },
+    {
+      "title": "Iron Helm ‘Holhenneth’",
+      "page_id": 3504,
+      "media_id": 6565,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-holhenneth.png",
+      "master_commit": "aa4aa49d8b3c760d43335d44756d52d205fa1740",
+      "master_sha256": "cf2864ad16af3d134378052a41475ae4b88fb5045d9e21f4485e44fb262b4520",
+      "master_blob": "9818d5e0e2abf7eb23967d7ed4bca5ee85b60c69",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 1284 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a standalone illustrated fantasy collector catalog image for Angband: Iron Helm ‘Holhenneth’. A dense, carefully balanced iron helm, domed and broad with slim cheek guards. Across the brow place a stylized engraved eye in a circular medallion, surrounded by fine concentric bands. Dark forged iron with pale edge hatching and geometric strap mounts. Display empty head armor only, no face, person, background, mannequin or stand. Show the entire subject in three-quarter museum study view with padding on every side. Leonardo-inspired Renaissance hard-pencil and charcoal, short crisp strokes, carefully defined edges, dark close hatching, restrained antiquarian realism. Warm monochrome graphite-sepia only; no saturated pigments. Sharp and legible at thumbnail scale. No loose marks, smudges, lighting glow, frame, caption, writing, parchment texture, ground shadow, gradient, or simulated checkerboard. Require genuine transparent exterior alpha. No crop."
+      }
+    },
+    {
+      "title": "Iron Helm of Dor-Lómin",
+      "page_id": 3501,
+      "media_id": 6563,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dor-lomin.png",
+      "master_commit": "aa4aa49d8b3c760d43335d44756d52d205fa1740",
+      "master_sha256": "bb4198dce5284b6f55f1b827a8376aac36177ac202355c617e193cd7b514b826",
+      "master_blob": "18e70a68d4da5aadaed217a8ea62f9eb1d1619b8",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 4559 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a standalone illustrated fantasy collector catalog image for Angband: Iron Helm of Dor-Lómin. An ornate yet historical iron helmet, surmounted by a small finely worked sculpted dragon crest, a recognizably elongated drake perched atop the crown like an armorial sculpture. The crest is forged in the same tone as the helm. Swirling carved patterns in the brow band and round side medallions. No living dragon, flames or props. Display empty head armor only, no face, person, background, mannequin or stand. Show the entire subject in three-quarter museum study view with padding on every side. Leonardo-inspired Renaissance hard-pencil and charcoal, short crisp strokes, carefully defined edges, dark close hatching, restrained antiquarian realism. Warm monochrome graphite-sepia only; no saturated pigments. Sharp and legible at thumbnail scale. No loose marks, smudges, lighting glow, frame, caption, writing, parchment texture, ground shadow, gradient, or simulated checkerboard. Require genuine transparent exterior alpha. No crop."
+      }
+    },
+    {
+      "title": "Iron Helm of Gorlim",
+      "page_id": 3503,
+      "media_id": 6566,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gorlim.png",
+      "master_commit": "aa4aa49d8b3c760d43335d44756d52d205fa1740",
+      "master_sha256": "8f41792a1bbd8368f7809b617447bd927fed71f7fee05448a2ac36cedd23171b",
+      "master_blob": "9fa9e54035bb9391ef318a259a47e1750e81dc51",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 898 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a standalone illustrated fantasy collector catalog image for Angband: Iron Helm of Gorlim. A gaudy but handsome medieval iron helmet with excessive decorative layered braided ridges, large contrasting cabochon settings around the brow and little angular etched filigree. Keep all stones in the same muted sepia palette. Slightly top-heavy knob rising from a high crown; no horns. Display empty head armor only, no face, person, background, mannequin or stand. Show the entire subject in three-quarter museum study view with padding on every side. Leonardo-inspired Renaissance hard-pencil and charcoal, short crisp strokes, carefully defined edges, dark close hatching, restrained antiquarian realism. Warm monochrome graphite-sepia only; no saturated pigments. Sharp and legible at thumbnail scale. No loose marks, smudges, lighting glow, frame, caption, writing, parchment texture, ground shadow, gradient, or simulated checkerboard. Require genuine transparent exterior alpha. No crop."
+      }
+    },
+    {
+      "title": "Metal Cap of Celebrimbor",
+      "page_id": 3502,
+      "media_id": 6571,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-celebrimbor.png",
+      "master_commit": "aa4aa49d8b3c760d43335d44756d52d205fa1740",
+      "master_sha256": "ab4bb806eaaa0d8109d6cd396b6f2e21fdab64eeff40daadcdd534ae2ab6a2b1",
+      "master_blob": "fd0dd2a14922da9f95c3de1d512c79167c5d1f7d",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 661 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a standalone illustrated fantasy collector catalog image for Angband: Metal Cap of Celebrimbor. A finely crafted low fitted smith’s cap, warm gray metal without any colored hue, engraved flowing Noldorin leafwork in thin lines along the rim, rounded segmented steel and a stitched interior, one precise forge-stamped emblem, with slender elegant proportions. Display empty head armor only, no face, person, background, mannequin or stand. Show the entire subject in three-quarter museum study view with padding on every side. Leonardo-inspired Renaissance hard-pencil and charcoal, short crisp strokes, carefully defined edges, dark close hatching, restrained antiquarian realism. Warm monochrome graphite-sepia only; no saturated pigments. Sharp and legible at thumbnail scale. No loose marks, smudges, lighting glow, frame, caption, writing, parchment texture, ground shadow, gradient, or simulated checkerboard. Require genuine transparent exterior alpha. No crop."
+      }
+    },
+    {
+      "title": "Metal Cap of Thengel",
+      "page_id": 3500,
+      "media_id": 6568,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-thengel.png",
+      "master_commit": "aa4aa49d8b3c760d43335d44756d52d205fa1740",
+      "master_sha256": "fb6adfbb8d2ebaa22488a5ec63e76dac62ad3dd89c17f3bb9721977d4269dab3",
+      "master_blob": "e61b720f3043f0da240141556502ba174b89d1db",
+      "width": 1263,
+      "height": 1246,
+      "alpha": "Removed 919 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a standalone illustrated fantasy collector catalog image for Angband: Metal Cap of Thengel. A ridged steel helmet with its characteristic raised crest, pale lustrous intaglio engraving on the panels shows a tiny stylized rider and horse in silhouette and curling motifs, shaped brow and cheek guards, tall profile. Display empty head armor only, no face, person, background, mannequin or stand. Show the entire subject in three-quarter museum study view with padding on every side. Leonardo-inspired Renaissance hard-pencil and charcoal, short crisp strokes, carefully defined edges, dark close hatching, restrained antiquarian realism. Warm monochrome graphite-sepia only; no saturated pigments. Sharp and legible at thumbnail scale. No loose marks, smudges, lighting glow, frame, caption, writing, parchment texture, ground shadow, gradient, or simulated checkerboard. Require genuine transparent exterior alpha. No crop."
+      }
+    },
+    {
+      "title": "Steel Helm of Hammerhand",
+      "page_id": 3505,
+      "media_id": 6564,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hammerhand.png",
+      "master_commit": "aa4aa49d8b3c760d43335d44756d52d205fa1740",
+      "master_sha256": "18fbbafcc048a4419ab43ea834e094aa8c238e9c6928c7f04c832e7d378c0878",
+      "master_blob": "e0fb17197abccb0be2996abfe4f05a6bdcbb647b",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 384 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a standalone illustrated fantasy collector catalog image for Angband: Steel Helm of Hammerhand. A weathered broad steel great helm with a sharply creased crown and thick cheek plates, narrow unadorned eye slit, scattered wear marks, shallow stylized horse-head engraving on the brow and short heavy mail at the base. Distinct broad squat war helm silhouette. Display empty head armor only, no face, person, background, mannequin or stand. Show the entire subject in three-quarter museum study view with padding on every side. Leonardo-inspired Renaissance hard-pencil and charcoal, short crisp strokes, carefully defined edges, dark close hatching, restrained antiquarian realism. Warm monochrome graphite-sepia only; no saturated pigments. Sharp and legible at thumbnail scale. No loose marks, smudges, lighting glow, frame, caption, writing, parchment texture, ground shadow, gradient, or simulated checkerboard. Require genuine transparent exterior alpha. No crop."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Continue Helms #2674 with the six remaining fixed artifact helms in the live TOC; retain documented holds.",
+  "next_in_order": "Next: Light Sources overview #1773 missing; all five detail images verified live. Then Monsters #1890 in live TOC order. Keep existing holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -4367,16 +4481,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T10:29:51.994Z",
+    "verified_at": "2026-12-19T11:00:24.869Z",
     "pages": [
-      2674,
-      3495,
-      3498,
-      3497,
-      3499,
-      3496
+      3504,
+      3501,
+      3503,
+      3502,
+      3500,
+      3505
     ],
-    "art_commit": "9f11d44194611ac9e4941e4ada545ea2d1c926bf",
+    "art_commit": "aa4aa49d8b3c760d43335d44756d52d205fa1740",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
