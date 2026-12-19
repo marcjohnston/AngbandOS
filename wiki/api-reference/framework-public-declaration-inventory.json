@@ -1,0 +1,2403 @@
+{
+  "source_commit": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+  "method": "Lexical source inventory of explicit top-level public declarations in six scoped projects, built from the pinned archive and Git blob-checked. Includes manually verified namespace-less ItemFlavor definition. Not equivalent to compiled API metadata; nested declarations, conditional compilation, generated binaries and other project assemblies are not counted.",
+  "standard": "Exclude generated scaffold classes and named content rosters; reusable metadata contracts remain covered.",
+  "total_scoped_declarations": 297,
+  "counts": {
+    "verified-reference": 193,
+    "generated-metadata-excluded": 92,
+    "source-review-needed": 2,
+    "content-roster-excluded": 10
+  },
+  "rows": [
+    {
+      "path": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs",
+      "type": "AdditionInfixExpression",
+      "kind": "class",
+      "sha": "140f455d233da41a52d3c7844fabc2fe59f28fb8",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/AdditionInfixOperator.cs",
+      "type": "AdditionInfixOperator",
+      "kind": "class",
+      "sha": "44de86467f8a0fe71a4dd096e209ecb0ecb39350",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/BooleanExpression.cs",
+      "type": "BooleanExpression",
+      "kind": "class",
+      "sha": "dfc156f260bccaf944fd3cd5226961cbf66f1029",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/BooleanFactorParser.cs",
+      "type": "BooleanFactorParser",
+      "kind": "class",
+      "sha": "74e87fddff25ccf61f054e76641ba58621111567",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/DecimalExpression.cs",
+      "type": "DecimalExpression",
+      "kind": "class",
+      "sha": "9fd90d044199c140a68835de5de8e42764aa72be",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/DecimalFactorParser.cs",
+      "type": "DecimalFactorParser",
+      "kind": "class",
+      "sha": "86234afa84d3841d36b2e68a97e9dbe5f7b9d6ca",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs",
+      "type": "DecimalToIntegerExpressionTypeConverter",
+      "kind": "class",
+      "sha": "782505f9bd22d0baf1832dc5715d7261969826ec",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs",
+      "type": "DivisionInfixExpression",
+      "kind": "class",
+      "sha": "3fe39e3a5ac9194295219466c766b4b259824dec",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/DivisionInfixOperator.cs",
+      "type": "DivisionInfixOperator",
+      "kind": "class",
+      "sha": "ab1441ab8f795065ffc94f40d2b7e8cc3e2f9ad6",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs",
+      "type": "EqualsInfixExpression",
+      "kind": "class",
+      "sha": "e9b7a2907dca864630cb7f287888778d8f204656",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/EqualsInfixOperator.cs",
+      "type": "EqualsInfixOperator",
+      "kind": "class",
+      "sha": "c9156c0f75e9b888bfe04dda5e2007e128910759",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/Expression.cs",
+      "type": "Expression",
+      "kind": "class",
+      "sha": "bc8b02105d1b38d11cd080826fa8c755b84f246f",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/ExpressionParser.cs",
+      "type": "ExpressionParser",
+      "kind": "class",
+      "sha": "93631b62b4d6ee4c8fd4846f60889b84a3a6d909",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/ExpressionTypeConverter.cs",
+      "type": "ExpressionTypeConverter",
+      "kind": "class",
+      "sha": "0548cdf6fd99bd4afb6d971131a5996eb7e15a21",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/FactorParser.cs",
+      "type": "FactorParser",
+      "kind": "class",
+      "sha": "9f10d6f8567ad179b355b0165ab8add35d415e66",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/IdentifierExpression.cs",
+      "type": "IdentifierExpression",
+      "kind": "class",
+      "sha": "79061fe28f2c546480194cf1344b84365989c6dc",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/IdentifierFactorParser.cs",
+      "type": "IdentifierFactorParser",
+      "kind": "class",
+      "sha": "b9477add6e4d20d98ae305080deadaed03acd98d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/InfixExpression.cs",
+      "type": "InfixExpression",
+      "kind": "class",
+      "sha": "e5b8a7b2e6239b232fa79c851904cb64402cab36",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/InfixOperator.cs",
+      "type": "InfixOperator",
+      "kind": "class",
+      "sha": "e404f1470199bb9164d1712ff093160cd7aed1ea",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/IntegerExpression.cs",
+      "type": "IntegerExpression",
+      "kind": "class",
+      "sha": "d616518c4b5799c445d8e7100f69d53faddfd1c1",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/IntegerFactorParser.cs",
+      "type": "IntegerFactorParser",
+      "kind": "class",
+      "sha": "3f8f09b68406aa4b30c34f633a8d3af53ca2c16d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs",
+      "type": "IntegerToDecimalExpressionTypeConverter",
+      "kind": "class",
+      "sha": "347b8c9465769776b5e5ec2878e5f313ae04c348",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/MinimizeOptions.cs",
+      "type": "MinimizeOptions",
+      "kind": "class",
+      "sha": "8cf3db5e1c8d752a20a42fa60e3eff84f6cb6a58",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs",
+      "type": "MultiplicationInfixExpression",
+      "kind": "class",
+      "sha": "6364ed81066b29c7873adb1a0702205eabe477d2",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/MultiplicationInfixOperator.cs",
+      "type": "MultiplicationInfixOperator",
+      "kind": "class",
+      "sha": "516ea33edfafe772837fa2c1a95b0866ec2ba014",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/ParenthesisExpression.cs",
+      "type": "ParenthesisExpression",
+      "kind": "class",
+      "sha": "44f3d197db6c71d51aedfabb39b4f6f814f4512f",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/ParenthesisFactorParser.cs",
+      "type": "ParenthesisFactorParser",
+      "kind": "class",
+      "sha": "c1d1450317631b1932a18ae3bf036ca32cf83702",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/ParseLanguage.cs",
+      "type": "ParseLanguage",
+      "kind": "class",
+      "sha": "1d6c25f6960fcaa564b11d7647d521c9d40d13b2",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs",
+      "type": "SubtractionInfixExpression",
+      "kind": "class",
+      "sha": "a39febb75689e1afc409c84e56c7d15697bca216",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/SubtractionInfixOperator.cs",
+      "type": "SubtractionInfixOperator",
+      "kind": "class",
+      "sha": "158d671637538385a8858cb751d32498c913f5e3",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Expressions/SymbolSet.cs",
+      "type": "SymbolSet",
+      "kind": "class",
+      "sha": "d84401dd9fd2d141053db3cf6a508001a4da29a5",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCategoryAttribute.cs",
+      "type": "ConfigurationCategoryAttribute",
+      "kind": "class",
+      "sha": "21991ffe64fd0d23dfb530b642858414748b2006",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs",
+      "type": "ConfigurationCollectionAttribute",
+      "kind": "class",
+      "sha": "cd3d29d235ad68c70d2da086da1da2d029602027",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationForeignKeyAttribute.cs",
+      "type": "ConfigurationForeignKeyAttribute",
+      "kind": "class",
+      "sha": "e2726d9de5200b0b6964e038d3f0bdae1cb2a50b",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationPropertyAttribute.cs",
+      "type": "ConfigurationPropertyAttribute",
+      "kind": "class",
+      "sha": "4bf98b121fabb8905d3e7245c75d30ec1c6f7656",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs",
+      "type": "ConfigurationTupleItemAttribute",
+      "kind": "class",
+      "sha": "210f8d0b731b245d1d1bebd1aea11716b666ab03",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs",
+      "type": "AbilityScoreScriptGameConfiguration",
+      "kind": "class",
+      "sha": "363d3e8017068ff301dc8180a2c3f050c15ed753",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+      "type": "CompositeSingletonGameConfiguration",
+      "kind": "class",
+      "sha": "f336eea642e5ffec64818e93d68d5a0d57a68a46",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs",
+      "type": "IGetKeyGameConfiguration",
+      "kind": "interface",
+      "sha": "b512a85644015364f252c0f8100cb43ff4dac662",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+      "type": "NonCompositeSingletonGameConfiguration",
+      "kind": "class",
+      "sha": "0192e705affe24fff7b6dd094bb173df656028f9",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+      "type": "ActivationGameConfiguration",
+      "kind": "class",
+      "sha": "b6183ab8c8debe66a0fb05363f13dfec56480c06",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+      "type": "AnimationGameConfiguration",
+      "kind": "class",
+      "sha": "a5c96b59f34cb83eacda8c89c74a233362db3036",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ArtifactBiasNullableReferenceAttributeGameConfiguration.cs",
+      "type": "ArtifactBiasNullableReferenceAttributeGameConfiguration",
+      "kind": "class",
+      "sha": "a1104506ffd3e679d35592a986faa24a5f8ab77b",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs",
+      "type": "ArtifactBiasWeightedRandomGameConfiguration",
+      "kind": "class",
+      "sha": "6e591560dfe90a3f042e9be579899a02defdb82d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs",
+      "type": "AttackGameConfiguration",
+      "kind": "class",
+      "sha": "23585d5733c78bb58d00f016dcbf617ee80d2e0d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+      "type": "AttributeFilterGameConfiguration",
+      "kind": "class",
+      "sha": "efe784f2b08570f758abd1de8f824c2fe054345e",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/BitwiseOrAttributeGameConfiguration.cs",
+      "type": "BitwiseOrAttributeGameConfiguration",
+      "kind": "class",
+      "sha": "71180dd2b9713b68bef8664a449a3287325d793a",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+      "type": "CauseWoundsMonsterSpellGameConfiguration",
+      "kind": "class",
+      "sha": "8e17ea614b7c053fa5ffd3ca60153d9e89389fb8",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs",
+      "type": "CharacterClassAbilityGameConfiguration",
+      "kind": "class",
+      "sha": "6180ebac04fbce8068b04b18d49721fe1289c6ca",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+      "type": "CharacterClassSpellGameConfiguration",
+      "kind": "class",
+      "sha": "0b045065dba1333acaba7cc40ff53593a4be9c24",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ChestTrapCombinationGameConfiguration.cs",
+      "type": "ChestTrapCombinationGameConfiguration",
+      "kind": "class",
+      "sha": "01f1478f16144dbedfbcd7401fa2b0e9ce868569",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ChestTrapGameConfiguration.cs",
+      "type": "ChestTrapGameConfiguration",
+      "kind": "class",
+      "sha": "8865d8290886af19924b26cb902fedc1a6fadc5a",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ColorEnumAttributeGameConfiguration.cs",
+      "type": "ColorEnumAttributeGameConfiguration",
+      "kind": "class",
+      "sha": "b6e7ba4a8e710f099899997262f728e64737cac8",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ConditionalGameConfiguration.cs",
+      "type": "ConditionalGameConfiguration",
+      "kind": "class",
+      "sha": "bc9c49e8b1695fc7f37ca4096b4a6d85d8c08592",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs",
+      "type": "ConditionalScriptGameConfiguration",
+      "kind": "class",
+      "sha": "f81e586845670c0394a01a4ddca4a61a7993a7a1",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+      "type": "ConditionalWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "474e18e984f367ae1574e67f08a9e77ae0b42445",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs",
+      "type": "DamageLearnedKnowledgeGameConfiguration",
+      "kind": "class",
+      "sha": "4c181669090e02cec1ae62f99a0cee17e305d51f",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+      "type": "DateWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "406652087fb7d60ffd92745dbca128afc40d2fbb",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+      "type": "DungeonGameConfiguration",
+      "kind": "class",
+      "sha": "007fe3eba3e18369cb0669af115741514205b5ec",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs",
+      "type": "DungeonGuardianGameConfiguration",
+      "kind": "class",
+      "sha": "411329479dd017d1790af4839b966bdf0d29edaf",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs",
+      "type": "DurationLearnedKnowledgeGameConfiguration",
+      "kind": "class",
+      "sha": "21d076be9b56265840784ccfb0a86b65c34ad6ba",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs",
+      "type": "ExperienceLearnedKnowledgeGameConfiguration",
+      "kind": "class",
+      "sha": "69b828312d9e2f845ac21e0016473077a97600fd",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+      "type": "GameCommandGameConfiguration",
+      "kind": "class",
+      "sha": "0b881ed0f544dd569fc40197b27bccde8616f529",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+      "type": "GameConfiguration",
+      "kind": "class",
+      "sha": "2a302b5f587dbf31f04aba573f7e6bacd054277f",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+      "type": "GameMessageWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "aa75af1d33b93f33d295b20b5c0abb52c65c6377",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+      "type": "GenderGameConfiguration",
+      "kind": "class",
+      "sha": "b90769833a5d9af128452325bf146702b578011e",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/GodGameConfiguration.cs",
+      "type": "GodGameConfiguration",
+      "kind": "class",
+      "sha": "bba96a361ae9d8369195e9932485b0df85af627d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs",
+      "type": "HelpGroupGameConfiguration",
+      "kind": "class",
+      "sha": "f01fc5b75b6b2dd022e77ff91da36386dd97b766",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs",
+      "type": "InnateTotalsGameConfiguration",
+      "kind": "class",
+      "sha": "0cc4a41e95b731485d7e72eee5f1f5ff3de39e83",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+      "type": "IntWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "19fa201f1d1d0d2c17aecc867c6ec1720e1187a6",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs",
+      "type": "ItemClassGameConfiguration",
+      "kind": "class",
+      "sha": "9ef73137bd8d6df22943079a35b2a99cb1c92c25",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+      "type": "ItemEnhancementGameConfiguration",
+      "kind": "class",
+      "sha": "bf6998b948b892b63a416f35c3cfe52d333af02c",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs",
+      "type": "ItemEnhancementWeightedRandomGameConfiguration",
+      "kind": "class",
+      "sha": "390af22bf2548e0cab688f22173ffec5e74aa97e",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ItemFactoryGameConfiguration.cs",
+      "type": "ItemFactoryGameConfiguration",
+      "kind": "class",
+      "sha": "00184d642a1c49451176b7fdda292fa0d2a52ec7",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs",
+      "type": "ItemFactoryWeightedRandomGameConfiguration",
+      "kind": "class",
+      "sha": "c74265b2c5435dc9ab0c7ef1cc8fcd779001def7",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+      "type": "ItemFilterGameConfiguration",
+      "kind": "class",
+      "sha": "c6f9d68455782f00ae37e864e1e39143edbf077e",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs",
+      "type": "ItemIdentificationGameConfiguration",
+      "kind": "class",
+      "sha": "d78aa6439beb77acbf288a2b24c4dc56f1fc02e2",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+      "type": "LabelWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "19bbb33327359634d93e45f59410158153a8bc85",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs",
+      "type": "MapWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "0c4cebe876c99ef4447f9e54a175c950bd4b1568",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs",
+      "type": "MappedItemEnhancementGameConfiguration",
+      "kind": "class",
+      "sha": "0b4b8b6a5b325a27c8d6fb15573017dc5c535204",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+      "type": "MappedSpellScriptGameConfiguration",
+      "kind": "class",
+      "sha": "76555b9dc9dd30d1d820747b750e8c443e92967a",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+      "type": "MartialArtsAttackGameConfiguration",
+      "kind": "class",
+      "sha": "69118b04fd09fc76177d9dde7dabfd45319403b0",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+      "type": "MaxRangedWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "4830d205d01bbeab1d3257d56261a176d7e01d41",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs",
+      "type": "MonsterRaceFilterGameConfiguration",
+      "kind": "class",
+      "sha": "67ef1d2f2a89b0aee7ee7cb41abe2371111ae44c",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs",
+      "type": "MonsterRaceGameConfiguration",
+      "kind": "class",
+      "sha": "ea7e2135513e3bbb04fa13d6aec83bbffb724a83",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs",
+      "type": "OutfitManifestGameConfiguration",
+      "kind": "class",
+      "sha": "8bb56e37cca64aa96af742722b74204c24753cb0",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs",
+      "type": "PatronGameConfiguration",
+      "kind": "class",
+      "sha": "e88640e828cea5a2b28115ca0847a2e77d096b41",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs",
+      "type": "PhysicalAttributeSetGameConfiguration",
+      "kind": "class",
+      "sha": "f76cd528d2a5445a5610068943f0b3ca3764e7a2",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/PluralGameConfiguration.cs",
+      "type": "PluralGameConfiguration",
+      "kind": "class",
+      "sha": "7bda8c5ec61ebd279c5cea956e934e223d957482",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+      "type": "ProjectileGameConfiguration",
+      "kind": "class",
+      "sha": "5c8162c2d35805bc380e343b3c70954edce59052",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ProjectileGraphicGameConfiguration.cs",
+      "type": "ProjectileGraphicGameConfiguration",
+      "kind": "class",
+      "sha": "bb9578ce6ebad1980dcee2a41f81e3f5a3ba2305",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+      "type": "ProjectileMonsterSpellGameConfiguration",
+      "kind": "class",
+      "sha": "f80bbfcc8c870db7a783bc92705781ec1c722fff",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+      "type": "ProjectileScriptGameConfiguration",
+      "kind": "class",
+      "sha": "9d1c10433fa7d425313a0e26381d16f1f406b49a",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs",
+      "type": "ProjectileScriptWeightedRandomGameConfiguration",
+      "kind": "class",
+      "sha": "4295fea3f0361a0aa88ecb5b056700ac0e735c67",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs",
+      "type": "RaceAbilityGameConfiguration",
+      "kind": "class",
+      "sha": "acef3357881b3c1ba4161a0e8ad3b6a6f36dad5d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+      "type": "RaceGameConfiguration",
+      "kind": "class",
+      "sha": "377d98685f8cd6f3a56a4990a683ef45ce096a6a",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs",
+      "type": "RaceGenderGameConfiguration",
+      "kind": "class",
+      "sha": "74a4b14e065c1f65c1fb29f662022a79cd22a130",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs",
+      "type": "RacePowerGameConfiguration",
+      "kind": "class",
+      "sha": "20fb546c84ab8b63cb38c964d8764bd3e68b0c47",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs",
+      "type": "RacialPowerTestGameConfiguration",
+      "kind": "class",
+      "sha": "d3c5b23b5c72c537aaf87c0f3ed49271e0e42939",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs",
+      "type": "RangeLearnedKnowledgeGameConfiguration",
+      "kind": "class",
+      "sha": "39aafbf229b39b2b52e7b289a1d1d38fd78e5ef5",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs",
+      "type": "RangedWeaponBonusGameConfiguration",
+      "kind": "class",
+      "sha": "6a19c5d3c00bb541854a5b7dae0f34c700871b7c",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+      "type": "RangedWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "74cfb9a283dcb0bbded91f3460b00a1ed72cdb89",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs",
+      "type": "RealmCharacterClassGameConfiguration",
+      "kind": "class",
+      "sha": "9aeee9fa3dfa57199f64cbe6fd1734492756f9a0",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+      "type": "RealmGameConfiguration",
+      "kind": "class",
+      "sha": "cf11e7aabf964bfa15b2981a87b8dda5e5d3847e",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+      "type": "RechargeItemScriptGameConfiguration",
+      "kind": "class",
+      "sha": "146f4ce34e1f92b70395a3c65238989fab593fad",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs",
+      "type": "RenderMessageScriptGameConfiguration",
+      "kind": "class",
+      "sha": "a9a3affa2ae463a7eca4069573962171bdba6899",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+      "type": "ScriptMonsterSpellGameConfiguration",
+      "kind": "class",
+      "sha": "a6042af0f2231a563b61ee8292fefbe20f156e7c",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ScriptsAttributeGameConfiguration.cs",
+      "type": "ScriptsAttributeGameConfiguration",
+      "kind": "class",
+      "sha": "87c6e4530fcbfd585f2ea2b2d367d52958fb7131",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
+      "type": "ShopkeeperGameConfiguration",
+      "kind": "class",
+      "sha": "346897a8962e04cf8390bbd00e1ec9991a58ecb9",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs",
+      "type": "SpellGameConfiguration",
+      "kind": "class",
+      "sha": "ba3f68c71c4558261232bdf7516c196e09a74a01",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+      "type": "StoreCommandGameConfiguration",
+      "kind": "class",
+      "sha": "cf97f70dbd3ccb714fdb621fab9087620fa3a0eb",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+      "type": "StoreFactoryGameConfiguration",
+      "kind": "class",
+      "sha": "e46511034f251ac69b83fc9e61c71bf5284ea944",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/StringNullableReferenceAttributeGameConfiguration.cs",
+      "type": "StringNullableReferenceAttributeGameConfiguration",
+      "kind": "class",
+      "sha": "69b89319f53bb02b5c27ce6e3c36167acbf69920",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+      "type": "StringWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "da87d6854539ae47e4357774b2088a96d0749109",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/SummationAttributeGameConfiguration.cs",
+      "type": "SummationAttributeGameConfiguration",
+      "kind": "class",
+      "sha": "345261627a16c425d6a8cb839ad5f8eb7a2b5593",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+      "type": "SummonMonsterSpellGameConfiguration",
+      "kind": "class",
+      "sha": "75afdad5eb887b216cbb982d7515bb2ab2b26f1b",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+      "type": "SummonScriptGameConfiguration",
+      "kind": "class",
+      "sha": "5b468545e7e060c2049523f6d87f0193aa3f51ba",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs",
+      "type": "SummonWeightedRandomGameConfiguration",
+      "kind": "class",
+      "sha": "b3cc076b28518566acc24e174ffa329404dac791",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs",
+      "type": "SustenanceScriptGameConfiguration",
+      "kind": "class",
+      "sha": "a25fdebb29ef992462391a553f59823708a6da1f",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/SyllableSetGameConfiguration.cs",
+      "type": "SyllableSetGameConfiguration",
+      "kind": "class",
+      "sha": "cb075ab4bbb59c32a6e2e9b119658edaecf64578",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs",
+      "type": "SymbolGameConfiguration",
+      "kind": "class",
+      "sha": "efc8d440917efe0679c2f27c25fc2a5cfdbf7241",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+      "type": "TalentGameConfiguration",
+      "kind": "class",
+      "sha": "8a89754753ba2ccea1e1245c9fc28e797b58f9f9",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs",
+      "type": "TeleportSelfScriptGameConfiguration",
+      "kind": "class",
+      "sha": "1ce8147f99360f635b67ec4a132cbb3e57e67376",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+      "type": "TextWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "e51f07161dec5b6345f98d58c963841e9a2dbd9d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs",
+      "type": "TileGameConfiguration",
+      "kind": "class",
+      "sha": "96193744025a45496f856ef5bbf674c4610a2f05",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+      "type": "TimeWidgetGameConfiguration",
+      "kind": "class",
+      "sha": "09a316a90c855df711d1768c122e9f6d5a275def",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+      "type": "TimerScriptGameConfiguration",
+      "kind": "class",
+      "sha": "566858393e15455f2a0b6eced44de51e4a55b401",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+      "type": "TownGameConfiguration",
+      "kind": "class",
+      "sha": "c85db25971f3ba61502f7beda70215123481ea25",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+      "type": "VaultGameConfiguration",
+      "kind": "class",
+      "sha": "18465e3cf8a539b1babff06b0f1d04b3d40123a3",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs",
+      "type": "ViewGameConfiguration",
+      "kind": "class",
+      "sha": "408a33f01eb129060490ece6954978efb10f2716",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+      "type": "WizardCommandGameConfiguration",
+      "kind": "class",
+      "sha": "dc96208f906718ea3e59a8a595a2bcee93829c15",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/EnumMetadata.cs",
+      "type": "EnumMetadata",
+      "kind": "class",
+      "sha": "90ca375cfc80107616e7e068579302980f5e0079",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/EnumOptionMetadata.cs",
+      "type": "EnumOptionMetadata",
+      "kind": "class",
+      "sha": "1faeed8c692cb2a0f03a320f4b374ec0c0650bf9",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/GameMetadata.cs",
+      "type": "GameMetadata",
+      "kind": "class",
+      "sha": "d5786fbf9d3537c52eec6f028dc40c1830c4d07a",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs",
+      "type": "PropertyMetadata",
+      "kind": "class",
+      "sha": "6c5a1001e9e1655b8af0f7cbb2a05979fdd45f3f",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core/CartesianProduct.cs",
+      "type": "CartesianProduct",
+      "kind": "class",
+      "sha": "306e3b4309fd570db29805e7eb97021565f2b62f",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core/Enums/IdentifiedResultEnum.cs",
+      "type": "IdentifiedResultEnum",
+      "kind": "enum",
+      "sha": "ae75014af0ba6382245ec62fb9aa13dfd06242c2",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core/Enums/UsedResultEnum.cs",
+      "type": "UsedResultEnum",
+      "kind": "enum",
+      "sha": "a1009e9509b3167506034fe985d3770d93c8bf13",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core/GameServer.cs",
+      "type": "GameServer",
+      "kind": "class",
+      "sha": "4f433e0ffdabf3bb900a4dc611485dd4900099de",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core/IdentifiedAndUsedResult.cs",
+      "type": "IdentifiedAndUsedResult",
+      "kind": "class",
+      "sha": "2ba3fe8a5b1998691f033ebd91400c52d4814ba7",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/BackgroundImageEnum.cs",
+      "type": "BackgroundImageEnum",
+      "kind": "enum",
+      "sha": "d9ce310afd3b84f70ed776425751434087a69f72",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
+      "type": "AbilitiesEnum",
+      "kind": "enum",
+      "sha": "4105b5c5c53b14154a863fe332ebd8f9fa7d89b8",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+      "type": "AlignmentsEnum",
+      "kind": "enum",
+      "sha": "1d753ae99ed7418433cb2ccd49aaca80e9e71486",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/AlterActionsEnum.cs",
+      "type": "AlterActionsEnum",
+      "kind": "enum",
+      "sha": "28ce16ea4dbcb48177e8915128ce2a2b02047355",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/ArtifactBiasesEnum.cs",
+      "type": "ArtifactBiasesEnum",
+      "kind": "enum",
+      "sha": "b6b39a6ea0b6f33b4923a9bd5e435f6b5b80d183",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/AttackEffectsEnum.cs",
+      "type": "AttackEffectsEnum",
+      "kind": "enum",
+      "sha": "97c37194f6e0f176b4aa019bfff46984e9bbdb78",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/BoolValuesEnum.cs",
+      "type": "BoolValuesEnum",
+      "kind": "enum",
+      "sha": "2f39f7831ec6d0fa382aaec33a674f46f899b2d2",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/ChangeTrackersEnum.cs",
+      "type": "ChangeTrackersEnum",
+      "kind": "enum",
+      "sha": "37d4d234c35eed756d1670d1b902bdabe4e84860",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/ColorEnum.cs",
+      "type": "ColorEnum",
+      "kind": "enum",
+      "sha": "c45aa99a4fb3f67f961ed191381b448d24f98273",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/Constants.cs",
+      "type": "Constants",
+      "kind": "class",
+      "sha": "cba2ffc129415a892330c5fe0d879c5023bfa762",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/DateTimeValuesEnum.cs",
+      "type": "DateTimeValuesEnum",
+      "kind": "enum",
+      "sha": "bb3919cd4e221b9623f6d2326ced013f423b1a49",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/EquipmentInventoryContainersEnum.cs",
+      "type": "EquipmentInventoryContainersEnum",
+      "kind": "enum",
+      "sha": "1a916659782b028c794e557f846e022f451095da",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/FieldsEnum.cs",
+      "type": "FieldsEnum",
+      "kind": "enum",
+      "sha": "4c46825ec37fc14810da4f7a0de53ee78d0a5caf",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/GridTileScriptsEnum.cs",
+      "type": "GridTileScriptsEnum",
+      "kind": "enum",
+      "sha": "0c856e09bc8689eb65572e494d3d8266c1e478b3",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/IntFieldsEnum.cs",
+      "type": "IntFieldsEnum",
+      "kind": "enum",
+      "sha": "cfc936e6ed18fc2eb2a17009cc9a6acb8c9e7d75",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/IntFunctionsEnum.cs",
+      "type": "IntFunctionsEnum",
+      "kind": "enum",
+      "sha": "428322d64dbbeede5631942f6723f5a7023329c8",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/ItemEffectScriptsEnum.cs",
+      "type": "ItemEffectScriptsEnum",
+      "kind": "enum",
+      "sha": "b451f4b7c0e63b6d21e86cf425cde24cf37619dd",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+      "type": "JustificationsEnum",
+      "kind": "enum",
+      "sha": "7f4e7ad0cf430b5075f2e3c6ce147896d5b78bf7",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+      "type": "LearnedDetailsWeightedRandomEnum",
+      "kind": "enum",
+      "sha": "446b3992ea06636f0dfc65177012b51f5f5db1c0",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/MapFunctionsEnum.cs",
+      "type": "MapFunctionsEnum",
+      "kind": "enum",
+      "sha": "240a076bec59d3c74e782e89c73b16365488fa6a",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/MartialArtsEffectsEnum.cs",
+      "type": "MartialArtsEffectsEnum",
+      "kind": "enum",
+      "sha": "3c15df7e55d8c1085612714c8a1fb60673fe9284",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs",
+      "type": "MonsterEffectScriptsEnum",
+      "kind": "enum",
+      "sha": "9b1018c4e1eb9fa92f7cb21cb528e3873f01e6df",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/MonsterRaceFiltersEnum.cs",
+      "type": "MonsterRaceFiltersEnum",
+      "kind": "enum",
+      "sha": "f62f83ea8368543b6796234e23baea5139c5a6c4",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/NullableIntFieldsEnum.cs",
+      "type": "NullableIntFieldsEnum",
+      "kind": "enum",
+      "sha": "c8f9688ffdafaedaf9a6ebf5853bff514dac1fd9",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/NullableMonsterFieldsEnum.cs",
+      "type": "NullableMonsterFieldsEnum",
+      "kind": "enum",
+      "sha": "02cf1c8213cab9b2553fa89a8236d5a80cc8ed8d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/PlayerEffectScriptsEnum.cs",
+      "type": "PlayerEffectScriptsEnum",
+      "kind": "enum",
+      "sha": "85f7b9c8d19b891f298ac25dd9dbd0f5d70a4ccc",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/RewardsEnum.cs",
+      "type": "RewardsEnum",
+      "kind": "enum",
+      "sha": "9df0ed086a95c74f22f4a07bc5f0142492d34075",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/SpellResistantDetectionsEnum.cs",
+      "type": "SpellResistantDetectionsEnum",
+      "kind": "enum",
+      "sha": "84bc00d4619edb3484ab64d8a09b1c0701e1e142",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/StringFieldsEnum.cs",
+      "type": "StringFieldsEnum",
+      "kind": "enum",
+      "sha": "4567d7021af98f8d08a4d37744f72e0669ff9402",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/StringFunctionsEnum.cs",
+      "type": "StringFunctionsEnum",
+      "kind": "enum",
+      "sha": "0517bf23ba5073571c6176e9823ee1f96cc46303",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/SystemAttributes.cs",
+      "type": "SystemAttributes",
+      "kind": "enum",
+      "sha": "157feeb77f6323982ca4f45d44ac367f62f78e5a",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/SystemScriptsEnum.cs",
+      "type": "SystemScriptsEnum",
+      "kind": "enum",
+      "sha": "a90babe1dfb0f0f263c81bfca94d73708cd50110",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/TextFunctionsEnum.cs",
+      "type": "TextFunctionsEnum",
+      "kind": "enum",
+      "sha": "35bac9ebaad9a267b189590d747f7a6317a21a92",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/TimersEnum.cs",
+      "type": "TimersEnum",
+      "kind": "enum",
+      "sha": "f2c7cb8ec9d3f8f1277335379591fc54b9e46ca6",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs",
+      "type": "InvalidStepSeedReplayVerificationFailureException",
+      "kind": "class",
+      "sha": "102a1c6d9beab1010e6b642a192c5e9ac2b43924",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/Exceptions/ReplayVerificationFailureException.cs",
+      "type": "ReplayVerificationFailureException",
+      "kind": "class",
+      "sha": "ce9518e5f2773813cb00ad5177a62863dcdfadcc",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/GameDetails.cs",
+      "type": "GameDetails",
+      "kind": "class",
+      "sha": "0f2cad3436bbf9907ed57149b2dbd7cd64d0f48b",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/GameReplayDetails.cs",
+      "type": "GameReplayDetails",
+      "kind": "class",
+      "sha": "8888ca35c4581f90fbee0bc90aee7bcf08b155dc",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/GameReplayStep.cs",
+      "type": "GameReplayStep",
+      "kind": "class",
+      "sha": "eedc52c69bc616c26fb37d83a2d5e8c7f0aee84f",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/GameResults.cs",
+      "type": "GameResults",
+      "kind": "class",
+      "sha": "bc17360a1b2c9a31620c1fcd613f38b8de988b75",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/IConsoleAndViewPort.cs",
+      "type": "IConsoleAndViewPort",
+      "kind": "interface",
+      "sha": "aaf1d3bd88ae4f428f849de1fbd46f7d69d596d7",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/IGameMessage.cs",
+      "type": "IGameMessage",
+      "kind": "interface",
+      "sha": "9b0412ed96397e3c0638b2c69c4560ffee31ac2d",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/IReplayPersistentStorage.cs",
+      "type": "IReplayPersistentStorage",
+      "kind": "interface",
+      "sha": "ca2cfd648af1810721fda37ce86711cb89f813c3",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/IViewPort.cs",
+      "type": "IViewPort",
+      "kind": "interface",
+      "sha": "308acc2614602654a9eb099a90850cc9b8de91e1",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/MusicTrackEnum.cs",
+      "type": "MusicTrackEnum",
+      "kind": "enum",
+      "sha": "307a1035a02e616474bec15d7c680765b8ac7deb",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+      "type": "NonDirectionalProjectileModeEnum",
+      "kind": "enum",
+      "sha": "54a9619ed94bfce11b1ed670779d2a369b04a543",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/PageOfGameMessages.cs",
+      "type": "PageOfGameMessages",
+      "kind": "class",
+      "sha": "e4526304180505119cc1542482203e7e35818700",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/PrintLine.cs",
+      "type": "PrintLine",
+      "kind": "class",
+      "sha": "a272201f4384c4a220687d0719931353e6b81048",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Interface/SoundEffectEnum.cs",
+      "type": "SoundEffectEnum",
+      "kind": "enum",
+      "sha": "79b3df3917d76a266d8e253dca654ef2abce16db",
+      "known": true,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/AbilityScoreScriptsMetadata.cs",
+      "type": "AbilityScoreScriptsMetadata",
+      "kind": "class",
+      "sha": "fca90021119be1b8d6f1f2949087603bf2a11270",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ActivationsMetadata.cs",
+      "type": "ActivationsMetadata",
+      "kind": "class",
+      "sha": "16b3e3c1abe2d02f8c3b342c1d98b8fe3fe63eb3",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/AnimationsMetadata.cs",
+      "type": "AnimationsMetadata",
+      "kind": "class",
+      "sha": "e695c424fcf4664cd6b8c58de81f2a2cf5a80408",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ArtifactBiasAttributesMetadata.cs",
+      "type": "ArtifactBiasAttributesMetadata",
+      "kind": "class",
+      "sha": "f37a72845eb87a06c8cd99615741c1c93a948b7b",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ArtifactBiasWeightedRandomsMetadata.cs",
+      "type": "ArtifactBiasWeightedRandomsMetadata",
+      "kind": "class",
+      "sha": "adc85c210c8b59fb5a7eddcda80e48999902d231",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/AttacksMetadata.cs",
+      "type": "AttacksMetadata",
+      "kind": "class",
+      "sha": "0edf58244340e6dd7f6867b49c7042d77c32ba64",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/AttributeFiltersMetadata.cs",
+      "type": "AttributeFiltersMetadata",
+      "kind": "class",
+      "sha": "871cfc5a191380295c121c30f196c2f66bfba346",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+      "type": "CauseWoundsMonsterSpellsMetadata",
+      "kind": "class",
+      "sha": "3d34055033455b81ea21925acc2fa342bf59db4f",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAbilitiesMetadata.cs",
+      "type": "CharacterClassAbilitiesMetadata",
+      "kind": "class",
+      "sha": "aa114b9c1484a30e6ca901eb45755ba8559577be",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAndRaceInnateTotalsMetadata.cs",
+      "type": "CharacterClassAndRaceInnateTotalsMetadata",
+      "kind": "class",
+      "sha": "16e2dafcb2d71bba1559693ec03aaca5970d2f08",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ChestTrapCombinationsMetadata.cs",
+      "type": "ChestTrapCombinationsMetadata",
+      "kind": "class",
+      "sha": "1062726d5fb5053e53988633a0bc4db48ed02fcb",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ChestTrapsMetadata.cs",
+      "type": "ChestTrapsMetadata",
+      "kind": "class",
+      "sha": "98332b5c55565d40501bd3d65bf03fb6f8680172",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ClassSpellsMetadata.cs",
+      "type": "ClassSpellsMetadata",
+      "kind": "class",
+      "sha": "70a0ad3d766f6c2ef3df9e448bbfb01b769ebd5e",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ColorEnumAttributesMetadata.cs",
+      "type": "ColorEnumAttributesMetadata",
+      "kind": "class",
+      "sha": "625ea963d216d19eac0bbd0d704b0c50ae4493ce",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalScriptsMetadata.cs",
+      "type": "ConditionalScriptsMetadata",
+      "kind": "class",
+      "sha": "3c5cef223d5b4a299c0210f48fed228f1f0783d9",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+      "type": "ConditionalWidgetsMetadata",
+      "kind": "class",
+      "sha": "51e50bfc605f24cef9ecd04980d025ab5669601b",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/DamageLearnedKnowledgesMetadata.cs",
+      "type": "DamageLearnedKnowledgesMetadata",
+      "kind": "class",
+      "sha": "53e163135c185a3dced819f045f9b1fa05ebabda",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs",
+      "type": "DateWidgetsMetadata",
+      "kind": "class",
+      "sha": "eb06980173042ce33c34a6daaed1f2a368d5def2",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/DungeonGuardiansMetadata.cs",
+      "type": "DungeonGuardiansMetadata",
+      "kind": "class",
+      "sha": "53ed93f00f4a83baba584f5719f46bc904ea9968",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/DungeonsMetadata.cs",
+      "type": "DungeonsMetadata",
+      "kind": "class",
+      "sha": "ae7e830a11a69a78817de16d3616c0b0a081a496",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/DurationLearnedKnowledgesMetadata.cs",
+      "type": "DurationLearnedKnowledgesMetadata",
+      "kind": "class",
+      "sha": "3ab00e74ecb90944a4e932b9c85ce1fab3420d97",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ExperienceLearnedKnowledgesMetadata.cs",
+      "type": "ExperienceLearnedKnowledgesMetadata",
+      "kind": "class",
+      "sha": "164ca5083c6f1b346deabeca0d38ee1ac537fcb2",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/GameCommandsMetadata.cs",
+      "type": "GameCommandsMetadata",
+      "kind": "class",
+      "sha": "f599503894b174809104e260b7038f53c68ff5c7",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/GameConfigurationMetadata.cs",
+      "type": "GameConfigurationMetadata",
+      "kind": "class",
+      "sha": "f64f28b2ca07927e33f8c5b900a01d632445963d",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/GameMessageWidgetsMetadata.cs",
+      "type": "GameMessageWidgetsMetadata",
+      "kind": "class",
+      "sha": "3a06bd5a067f106c74e816b4e0150b54d835f728",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/GendersMetadata.cs",
+      "type": "GendersMetadata",
+      "kind": "class",
+      "sha": "65d385a3977cf88c98bf7cd7fbe699654ce02782",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/GodsMetadata.cs",
+      "type": "GodsMetadata",
+      "kind": "class",
+      "sha": "ffbfe22c148e80aa7d41dcff6873f29b06df4474",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/HelpGroupsMetadata.cs",
+      "type": "HelpGroupsMetadata",
+      "kind": "class",
+      "sha": "1cd70ab51e63b6b9023e9fc44724050182116c18",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+      "type": "IntWidgetsMetadata",
+      "kind": "class",
+      "sha": "2f7f507f4e6d0b2c1697f40b45291be01394fba0",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemClassesMetadata.cs",
+      "type": "ItemClassesMetadata",
+      "kind": "class",
+      "sha": "d484e7a7d962dfff8c8a1b21a5d016775fb0598c",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementWeightedRandomsMetadata.cs",
+      "type": "ItemEnhancementWeightedRandomsMetadata",
+      "kind": "class",
+      "sha": "38d1f69e054d4ea476f63c2d6302ba38547424e5",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+      "type": "ItemEnhancementsMetadata",
+      "kind": "class",
+      "sha": "fad79f1a47b961f64eec4ffb9741ea5e59bdb9a3",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFactoriesMetadata.cs",
+      "type": "ItemFactoriesMetadata",
+      "kind": "class",
+      "sha": "5b91be983a09c79bf8989ca6bd4d3a588a328fb8",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFactoryWeightedRandomsMetadata.cs",
+      "type": "ItemFactoryWeightedRandomsMetadata",
+      "kind": "class",
+      "sha": "90630f3f18f36df73e133ace61793b3a47dea6b7",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+      "type": "ItemFiltersMetadata",
+      "kind": "class",
+      "sha": "2cc8115381def7e326cf46466f4315fceed89240",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFlavorsMetadata.cs",
+      "type": "ItemFlavorsMetadata",
+      "kind": "class",
+      "sha": "b4657c0f13f539ff939f58ca4b6dd8af37f440dc",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemIdentificationsMetadata.cs",
+      "type": "ItemIdentificationsMetadata",
+      "kind": "class",
+      "sha": "152441f51b4237c199417ad3a7b6474d2e45ea86",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs",
+      "type": "LabelWidgetsMetadata",
+      "kind": "class",
+      "sha": "cfd3a6e2ac8128c2565d8f896225ab38b75b2672",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/MapWidgetsMetadata.cs",
+      "type": "MapWidgetsMetadata",
+      "kind": "class",
+      "sha": "9405d67075b1ea8e850d63822d5eab7689f22539",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedItemEnhancementsMetadata.cs",
+      "type": "MappedItemEnhancementsMetadata",
+      "kind": "class",
+      "sha": "a411de21def04fa1428a8bab95aec5425741b596",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+      "type": "MappedSpellScriptsMetadata",
+      "kind": "class",
+      "sha": "3a645e56051a7e61be842aa914c9f7481eea53bf",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+      "type": "MartialArtsAttacksMetadata",
+      "kind": "class",
+      "sha": "b3944f9d8838a6d3e18d41081d907c88a16748e2",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+      "type": "MaxRangedWidgetsMetadata",
+      "kind": "class",
+      "sha": "c046d33ddbd999ccbc4b533abac056c33ffb34ff",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/MonsterRacesMetadata.cs",
+      "type": "MonsterRacesMetadata",
+      "kind": "class",
+      "sha": "022eaf1e05ecad4cd6437b25a96a823881403361",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+      "type": "NullableStringsTextAreaWidgetsMetadata",
+      "kind": "class",
+      "sha": "25723393dddc9c30cbe79890af76a123022f29cd",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/OrAttributesMetadata.cs",
+      "type": "OrAttributesMetadata",
+      "kind": "class",
+      "sha": "5258ef4b8701c98dd2c0cf533fc7178135a45a4c",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/OutfitManifestsMetadata.cs",
+      "type": "OutfitManifestsMetadata",
+      "kind": "class",
+      "sha": "fd4abf00844e6854bb38c690420798b10093b630",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/PatronsMetadata.cs",
+      "type": "PatronsMetadata",
+      "kind": "class",
+      "sha": "baaed25d2f7022e7d9d67e5da35b423627c7e3df",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/PhysicalAttributeSetsMetadata.cs",
+      "type": "PhysicalAttributeSetsMetadata",
+      "kind": "class",
+      "sha": "0106fec2b211eb6eb97875fb70fc991dcb4272c7",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/PluralsMetadata.cs",
+      "type": "PluralsMetadata",
+      "kind": "class",
+      "sha": "c784fdf634842bf9dffa94615dfe6eba078e135f",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ProductOfSumsBoolFunctionsMetadata.cs",
+      "type": "ProductOfSumsBoolFunctionsMetadata",
+      "kind": "class",
+      "sha": "ada5b69be288511e082bd6706bfedabee84b4b32",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileGraphicsMetadata.cs",
+      "type": "ProjectileGraphicsMetadata",
+      "kind": "class",
+      "sha": "0f29622f2eda2818d54c2d7c8c665f209e18af08",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileMonsterSpellsMetadata.cs",
+      "type": "ProjectileMonsterSpellsMetadata",
+      "kind": "class",
+      "sha": "15d01ccaaaf1cf3d13db7d5b899d2bc4451fbbf5",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+      "type": "ProjectileScriptsMetadata",
+      "kind": "class",
+      "sha": "490b302d836a57d0b4571db11b9fc11248b9778c",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileWeightedRandomScriptsMetadata.cs",
+      "type": "ProjectileWeightedRandomScriptsMetadata",
+      "kind": "class",
+      "sha": "b073093e47e4175a242868140fcfefa8676f99b8",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs",
+      "type": "ProjectilesMetadata",
+      "kind": "class",
+      "sha": "68fde5f87e7f1e4ae32136c637e83fe5e77a1ed3",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceAbilitiesMetadata.cs",
+      "type": "RaceAbilitiesMetadata",
+      "kind": "class",
+      "sha": "b9a2bc987ddf4ae7f81c1df76da44b36830e602d",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceGendersMetadata.cs",
+      "type": "RaceGendersMetadata",
+      "kind": "class",
+      "sha": "66c85aa18517e1bb30f80d3cbdbfdc000797cfbb",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+      "type": "RacesMetadata",
+      "kind": "class",
+      "sha": "90d13ecc3f0c2cc6f5935c6ee99994af43283774",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowerTestsMetadata.cs",
+      "type": "RacialPowerTestsMetadata",
+      "kind": "class",
+      "sha": "8e6218a9de971b5b3af3719da23c66bcdd8df924",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowersMetadata.cs",
+      "type": "RacialPowersMetadata",
+      "kind": "class",
+      "sha": "f8cfe73d735ad867274571340d13d01ebc6a17e5",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RangeLearnedKnowledgesMetadata.cs",
+      "type": "RangeLearnedKnowledgesMetadata",
+      "kind": "class",
+      "sha": "22100aabf1a75d23f08a57ff97aa3e10ac70a654",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWeaponBonusesMetadata.cs",
+      "type": "RangedWeaponBonusesMetadata",
+      "kind": "class",
+      "sha": "89922398f2db9d1728c28d0046e0411b0600a76d",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+      "type": "RangedWidgetsMetadata",
+      "kind": "class",
+      "sha": "4877eb9777c37b48fadeb1f2ef14e00435b77a13",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmCharacterClassesMetadata.cs",
+      "type": "RealmCharacterClassesMetadata",
+      "kind": "class",
+      "sha": "0571a072036967450e8c3f8699ac713f90865177",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmsMetadata.cs",
+      "type": "RealmsMetadata",
+      "kind": "class",
+      "sha": "469b3fc9576e4f40d59b16ff3633d9ab3533e39d",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RechargeItemScriptsMetadata.cs",
+      "type": "RechargeItemScriptsMetadata",
+      "kind": "class",
+      "sha": "c96af45a24205809a995ce0b3c9fca3845f7da26",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/RenderMessageScriptsMetadata.cs",
+      "type": "RenderMessageScriptsMetadata",
+      "kind": "class",
+      "sha": "f668274f361e759265df0c46be7f5352935db176",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+      "type": "ScriptMonsterSpellsMetadata",
+      "kind": "class",
+      "sha": "82ae08abd908996dc3f671faf7abfc572e097998",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptsAttributesMetadata.cs",
+      "type": "ScriptsAttributesMetadata",
+      "kind": "class",
+      "sha": "ae6c98e147c38398e48d1103170c79d28906b763",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ShopkeepersMetadata.cs",
+      "type": "ShopkeepersMetadata",
+      "kind": "class",
+      "sha": "f044ba1d6a62e829423d077dc795c55774552236",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/SpellsMetadata.cs",
+      "type": "SpellsMetadata",
+      "kind": "class",
+      "sha": "2ad236d18df4564c6317a140ee02a868f349eb70",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/StoreCommandsMetadata.cs",
+      "type": "StoreCommandsMetadata",
+      "kind": "class",
+      "sha": "943c3eb16417d3e7aba2005e1275b9b848a8ac2e",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/StoreFactoriesMetadata.cs",
+      "type": "StoreFactoriesMetadata",
+      "kind": "class",
+      "sha": "73dcdc2987595307569b22c7760bc87cc85b9de1",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/StringAttributesMetadata.cs",
+      "type": "StringAttributesMetadata",
+      "kind": "class",
+      "sha": "4fc92d63ef41fc2d42b23ff2eb8da12e4986da83",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+      "type": "StringWidgetsMetadata",
+      "kind": "class",
+      "sha": "09574edb019adfc271ff37c652defcd365df3beb",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/SumAttributesMetadata.cs",
+      "type": "SumAttributesMetadata",
+      "kind": "class",
+      "sha": "2a80d71cc28e4a815d56cfecb3417a29ec718224",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+      "type": "SummonMonsterSpellsMetadata",
+      "kind": "class",
+      "sha": "057cfa79787268b4705ede0f5c40192b617e4dc9",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+      "type": "SummonScriptsMetadata",
+      "kind": "class",
+      "sha": "c33e7cb495854f89e184a51bbda1cbe7580f89db",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonWeightedRandomsMetadata.cs",
+      "type": "SummonWeightedRandomsMetadata",
+      "kind": "class",
+      "sha": "8ab401f126539c2b73b00ffadcdf512898b09ac0",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/SustenanceScriptsMetadata.cs",
+      "type": "SustenanceScriptsMetadata",
+      "kind": "class",
+      "sha": "2d9d5ecb0cb3630af2221fc3b2698ca8d11b5e13",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/SyllableSetsMetadata.cs",
+      "type": "SyllableSetsMetadata",
+      "kind": "class",
+      "sha": "e07ef776a867e53e0fd6a6c9750386549468322b",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/SymbolsMetadata.cs",
+      "type": "SymbolsMetadata",
+      "kind": "class",
+      "sha": "20e3810ff315f1a82518d346cd30758a9e9c3559",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/TalentsMetadata.cs",
+      "type": "TalentsMetadata",
+      "kind": "class",
+      "sha": "e8a32168fc146772db390d365899b63729310996",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/TeleportSelfScriptsMetadata.cs",
+      "type": "TeleportSelfScriptsMetadata",
+      "kind": "class",
+      "sha": "a301deb3cd375ef79ed5239bf0878dc5db838d03",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/TilesMetadata.cs",
+      "type": "TilesMetadata",
+      "kind": "class",
+      "sha": "195d1406bd525f3af903b037cdafbc4c7644aa8a",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs",
+      "type": "TimeWidgetsMetadata",
+      "kind": "class",
+      "sha": "cda30991897869c79614250161dc5bd7f092f7de",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+      "type": "TimerScriptsMetadata",
+      "kind": "class",
+      "sha": "e54d37a8875cfa8aea4622240527613a60aa95c6",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+      "type": "TownsMetadata",
+      "kind": "class",
+      "sha": "bb28cbef55c2263a30482fb5f496be89aa00645c",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+      "type": "VaultsMetadata",
+      "kind": "class",
+      "sha": "3074a6c8c178371389d51b41dbd2c2de32a1aed3",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/ViewsMetadata.cs",
+      "type": "ViewsMetadata",
+      "kind": "class",
+      "sha": "730e8042e7cb12980369283794bd7778e591f72f",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
+      "type": "WizardCommandsMetadata",
+      "kind": "class",
+      "sha": "d344cf6a0a17ec730250cc878cf49070a501dfff",
+      "known": false,
+      "disposition": "generated-metadata-excluded"
+    },
+    {
+      "path": "AngbandOS.Core/Enums/DestroysContentsEnum.cs",
+      "type": "DestroysContentsEnum",
+      "kind": "enum",
+      "sha": "007356e612c5d4a199bac313e34ad0740d9c3e8f",
+      "known": false,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core/Enums/IsNoticedEnum.cs",
+      "type": "IsNoticedEnum",
+      "kind": "enum",
+      "sha": "105ce305bf516e0dbc093ef2bd5b3269452f5f89",
+      "known": false,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core/Enums/RepeatableResultEnum.cs",
+      "type": "RepeatableResultEnum",
+      "kind": "enum",
+      "sha": "eb7fa3e3ccb4569a2d7a19e2af2af6fac0cee2bb",
+      "known": false,
+      "disposition": "verified-reference"
+    },
+    {
+      "path": "AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs",
+      "type": "SystemRandomGenerator",
+      "kind": "class",
+      "sha": "da43349739b5f18fc1feb51dbc6bb8d651e4aeaf",
+      "known": false,
+      "disposition": "source-review-needed"
+    },
+    {
+      "path": "AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs",
+      "type": "Xoshiro256RandomGenerator",
+      "kind": "class",
+      "sha": "e79679e0d13695458d57cdf4b63421c7114e23dd",
+      "known": false,
+      "disposition": "source-review-needed"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/ActivationsEnum.cs",
+      "type": "ActivationsEnum",
+      "kind": "enum",
+      "sha": "f8ad884fd4959b17865cf65314147af66c52f60d",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/CharacterClassesEnum.cs",
+      "type": "CharacterClassesEnum",
+      "kind": "enum",
+      "sha": "d38aff26f17a4aee6211aff6fdf69692ea21d9db",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/ChestTrapsEnum.cs",
+      "type": "ChestTrapsEnum",
+      "kind": "enum",
+      "sha": "6e4de9501dc9c3af3daa4b307dc37ab6c4437bb7",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/FixedArtifactsEnum.cs",
+      "type": "FixedArtifactsEnum",
+      "kind": "enum",
+      "sha": "48c9f3b079329e7ae6aabaea47371a97e68af242",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/ItemEnhancementWeightedRandomsEnum.cs",
+      "type": "ItemEnhancementWeightedRandomsEnum",
+      "kind": "enum",
+      "sha": "896c7f275a68cfe3c0c249d924c52dad29c8e60c",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/ItemFiltersEnum.cs",
+      "type": "ItemFiltersEnum",
+      "kind": "enum",
+      "sha": "330e995996b8fdce0c9b22a950ced0dc737beb3a",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/RacesEnum.cs",
+      "type": "RacesEnum",
+      "kind": "enum",
+      "sha": "0c107ccad7c54f63b0b82277782d8fd2f5f8464a",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/RacialPowerScriptsEnum.cs",
+      "type": "RacialPowerScriptsEnum",
+      "kind": "enum",
+      "sha": "e4963ee621a174096b78cf98c91bba4a57fdb432",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/SpellsEnum.cs",
+      "type": "SpellsEnum",
+      "kind": "enum",
+      "sha": "c9c0833bce34876ed3de1f0ef67cd1ceff2d42c7",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Interface/Enums/SummonScriptsEnum.cs",
+      "type": "SummonScriptsEnum",
+      "kind": "enum",
+      "sha": "4a26573e63711a58dd0ce468845377a57eedc87f",
+      "known": false,
+      "disposition": "content-roster-excluded"
+    },
+    {
+      "path": "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs",
+      "type": "ItemFlavorGameConfiguration",
+      "kind": "class",
+      "sha": "485a677fa43ead6f70db9b19f006dcacabc1c8c2",
+      "disposition": "verified-reference"
+    }
+  ],
+  "supplemental_already_documented": [
+    {
+      "path": "AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs",
+      "sha": "e9dd71dd86fd596059b89be84588b446cba31674",
+      "type": "ExpiringDictionary",
+      "disposition": "verified-reference (auxiliary assembly)"
+    },
+    {
+      "path": "AngbandOS.Core.StringLibrary/StringLibrary.cs",
+      "sha": "9f3017a0e011814a54ee587aee13f114ce0e5bd2",
+      "type": "StringLibrary",
+      "disposition": "verified-reference (auxiliary assembly)"
+    }
+  ]
+}
