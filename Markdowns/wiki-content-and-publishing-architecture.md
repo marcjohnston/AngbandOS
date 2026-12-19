@@ -60,6 +60,12 @@ The major documentation areas are called **Wiki sections**; see the [approved hi
 
 Use a WordPress Page for the homepage and a parent Page for each of the eight Wiki sections. Articles are child Pages under their section, including individual Angband Catalog entries. Generate the table of contents from the Page hierarchy in the approved section and article order. Use Posts for Latest News, development announcements and release announcements.
 
+### Chronology first, News second
+
+Enter a new AngbandOS milestone in the AngbandOS Chronology first, then write its companion Latest News post. Every new chronology milestone gets a companion News post; use an existing matching post rather than duplicating it. Link the two entries when the milestone already has a companion. A News post does not by itself justify or authorize a chronology entry.
+
+Use the first verified source commit as the chronology milestone date when there is one, displayed at month and year granularity. Distinguish an experiment, a QA installation and a release. For a retrospective, record the historical milestone separately from the actual date the post is published; do not imply it was reported at the time. Review and promotion remain governed by the site's existing environment rules.
+
 ## 2.1 Primary site areas and destinations
 
 The site should present these destinations as prominent, first-class navigation items.
