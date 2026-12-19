@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T22:06:45.835Z",
+  "checked": "2026-12-19T22:08:00.695Z",
   "method": "Creator-controlled branch compare for MITZEband; repository identities and branch evidence; archive and legacy-link checks for held candidates.",
   "documented": {
     "name": "MITZEband",
@@ -37,5 +37,39 @@
       "sha256": "f0013236c4ca8865918084086b12aed601882fda93deccc9a5a126f90c39e93c",
       "match_basis": "The original ZIP includes the 1.0.3 title screen, Ambigore's 1999 credit and Angband 2.8.3 base, game README and CHANGES.txt. Archive timestamps not promoted to release dates."
     }
-  ]
+  ],
+  "archive_recovery_next": {
+    "source": "https://archive.org/details/ArchiveRL.7z",
+    "parent_archive": "ArchiveRL v1.1.zip",
+    "verified_central_directory": {
+      "offset": 26178060443,
+      "length": 426913,
+      "entries": 2835
+    },
+    "method": "HTTP 206 byte ranges; match central-directory CRCs; parsed nested 7z archives with libarchive; never ran the binaries.",
+    "packages": [
+      {
+        "name": "Smutiband",
+        "path": "ArchiveRL v1.1/DOS/Variant/Smutiband (v3.0)[var][DOS].7z",
+        "offset": 9797308833,
+        "length": 3348837,
+        "sha256": "3604e5f6cb8825fe681764607c336573d24bf594e90f4eb0dcffe3aa232754b2",
+        "findings": [
+          "Original title screen says Windows Smutiband 3.0 and credits KORTKAMP; collector package names DOS executable, so explicitly distinguish artifact and screen.",
+          "Bundled upstream readme identifies Angband 3.0.0; confirm data/ancestry and compare at least the five named classes in lib/edit/p_class.txt: Barbarian, Druid, Shaolin Monk, Dark Rogue, Scout."
+        ]
+      },
+      {
+        "name": "SmutiZAngband",
+        "path": "ArchiveRL v1.1/DOS/Variant/SmutiZAngband (v)[var][DOS].7z",
+        "offset": 9800657756,
+        "length": 2948670,
+        "sha256": "b1b68ca2b762eb57d09857bfff66dc471e771c3d7b3e174a2d5dc29be4b5d4bf",
+        "findings": [
+          "Original news.txt title reads Windows SmutiZangband and credits KORTKAMP without version. Inherited README identifies Angband 2.8.1 and explicitly mentions Zangband. Exact base Zangband version, game data differences and dates need independent verification. Two separate original identity screens. Preserved Krom author web snapshots at angelfire.com/mac/kromgodosteel and kromgodosteel2."
+        ]
+      }
+    ],
+    "remaining": "Compare record differences to upstream, inspect captured first-party pages for credits and dates, and decide profile for each on next run. No Flame/Flavorband zip entry found in this ArchiveRL edition."
+  }
 }
