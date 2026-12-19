@@ -6952,10 +6952,605 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original single fictional Angband bestiary study, graphite and hard pencil natural-history, tight short charcoal hatching, no smudge, clean silhouette, fully transparent PNG with no paper or ground, full figure safely within frame. No weapons or fight, no gore, no extra figures, no text. Monochrome warm sepia except strictly scoped neutral-charcoal shade if specified. Black knight, full figure passive standing at ease with both empty hands visible and a short plain cloth tabard at the waist, no weapon or shield. Entire coat of stylized old plate with obvious charcoal-black neutral on nearly all metal surfaces and high-contrast thin hatch strokes; rivets, cloth and leather small neutral sepia. Helmet closed with a narrow visor. Fantasy costume design not real-world protective equipment."
       }
+    },
+    {
+      "title": "black naga",
+      "page_id": 5364,
+      "media_id": 6773,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-naga.png",
+      "master_commit": "44344590d74a24ad1fd24d19af882f6675fec3be",
+      "master_sha256": "e74988d47bd2d7eb924082bfe731197b33a99bcda41dadc50c016893fc311675",
+      "master_blob": "07d6a8ecd25ec9d4ca4d4bdac8955bc23413b499",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 1947 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 6221/6912 (90.0%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "mask_polygons_native": "12,700 382,700 373,778 382,825 443,781 499,746 560,729 557,790 505,869 470,956 470,1026 505,1090 595,1114 700,1114 791,1093 796,1067 744,1032 674,1015 604,1006 636,933 700,816 1196,773 1196,1207 1024,1242 802,1289 496,1292 207,1251 29,1213",
+        "source_classifier": "(r+g+b)/3 < 0.3618",
+        "scope": "Lateral and dorsal scales on the serpent body. Robes, hair, human skin and exposed ventral plates left sepia.",
+        "sample_coverage_pct": 90,
+        "representative_samples": [
+          [
+            "24x24+207+851",
+            440,
+            576
+          ],
+          [
+            "24x24+93+1006",
+            564,
+            576
+          ],
+          [
+            "24x24+259+1096",
+            447,
+            576
+          ],
+          [
+            "24x24+405+947",
+            537,
+            576
+          ],
+          [
+            "24x24+426+854",
+            495,
+            576
+          ],
+          [
+            "24x24+394+1192",
+            552,
+            576
+          ],
+          [
+            "24x24+592+1215",
+            550,
+            576
+          ],
+          [
+            "24x24+787+1183",
+            545,
+            576
+          ],
+          [
+            "24x24+1032+1058",
+            512,
+            576
+          ],
+          [
+            "24x24+1024+918",
+            479,
+            576
+          ],
+          [
+            "24x24+811+839",
+            533,
+            576
+          ],
+          [
+            "24x24+653+959",
+            567,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original fictional Angband bestiary illustration, Leonardo natural-history hard-pencil study with short crisp graphite strokes, dark tight crosshatching with texture and no smudge. Single fully visible subject, centered, transparent PNG (no paper, no floor, no shadow, no marks outside subject), clean contours, no borders, no text, no combat, no weapons. Warm sepia pencil except named Black region below, portrayed as near-neutral charcoal with some pale graphite highlights. A black naga: original mythic serpent person with a completely clothed human woman's upper torso and deeply coiled serpent body. Waist-length folded natural sepia tunic, face sepia; Black applies only to the broad coiled serpent tail's dorsal scales, not pale ventral plates. Calm pose with empty hands. Shape of torso and tail clearly distinct."
+      }
+    },
+    {
+      "title": "black mamba",
+      "page_id": 5558,
+      "media_id": 6779,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-mamba.png",
+      "master_commit": "44344590d74a24ad1fd24d19af882f6675fec3be",
+      "master_sha256": "561d150eba9885aca56bfdf745d20259b3ec965f70051b1ad7af22b99fdf9e3b",
+      "master_blob": "e77d7428b45363ba975f0a2ed40ee1d1d15d6b0c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 6420 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 6230/6912 (90.1%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "mask_polygons_native": "0,0 1536,0 1536,75 1311,89 1161,140 1092,181 1041,256 1034,393 1044,461 1007,526 922,580 836,601 710,584 556,539 440,492 335,492 273,543 266,611 348,683 440,707 720,696 952,601 1072,515 1536,478 1536,1024 0,1024",
+        "source_classifier": "(r+g+b)/3 < 0.3512",
+        "scope": "Dorsal and lateral scales. Ventral plates, lower jaw and eye left sepia.",
+        "sample_coverage_pct": 90.1,
+        "representative_samples": [
+          [
+            "24x24+142+452",
+            405,
+            576
+          ],
+          [
+            "24x24+336+374",
+            547,
+            576
+          ],
+          [
+            "24x24+538+415",
+            539,
+            576
+          ],
+          [
+            "24x24+893+514",
+            543,
+            576
+          ],
+          [
+            "24x24+998+350",
+            473,
+            576
+          ],
+          [
+            "24x24+1159+77",
+            495,
+            576
+          ],
+          [
+            "24x24+268+794",
+            541,
+            576
+          ],
+          [
+            "24x24+568+807",
+            545,
+            576
+          ],
+          [
+            "24x24+920+657",
+            542,
+            576
+          ],
+          [
+            "24x24+1258+602",
+            552,
+            576
+          ],
+          [
+            "24x24+1411+739",
+            538,
+            576
+          ],
+          [
+            "24x24+1101+896",
+            510,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original fictional Angband bestiary illustration, Leonardo natural-history hard-pencil study with short crisp graphite strokes, dark tight crosshatching with texture and no smudge. Single fully visible subject, centered, transparent PNG (no paper, no floor, no shadow, no marks outside subject), clean contours, no borders, no text, no combat, no weapons. Warm sepia pencil except named Black region below, portrayed as near-neutral charcoal with some pale graphite highlights. A black mamba in broad lateral S coil, head lifted and mouth closed, orderly overlapping scales. Charcoal-black dorsal and side scales across coils, neutral sepia throat and pale ventral plates clearly visible under the coil near head."
+      }
+    },
+    {
+      "title": "black ogre",
+      "page_id": 5621,
+      "media_id": 6775,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-ogre.png",
+      "master_commit": "44344590d74a24ad1fd24d19af882f6675fec3be",
+      "master_sha256": "5b9b3a276083b7c99d61e5c073634ee49426e6ec0f646002cb4467f0adc318fc",
+      "master_blob": "deb9b92ade1e6c9a4b1dd78bdcb5205df7f9da9a",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 2865 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 7269/8064 (90.1%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "mask_polygons_native": "273,0 707,0 679,109 611,150 594,195 628,253 509,280 403,232 365,160 273,126|68,423 195,372 294,335 430,300 550,372 710,423 860,474 939,532 1021,795 1021,1109 806,1133 809,976 689,785 717,679 638,679 594,713 488,734 382,713 297,666 259,689 280,952 263,1089 160,1143 58,1085 61,939 68,761|236,1219 276,1103 355,1099 423,1195 406,1304 362,1410 379,1533 143,1533|550,1198 659,1181 727,1103 765,1120 720,1297 741,1372 867,1533 553,1533 553,1410 591,1318",
+        "source_classifier": "(r+g+b)/3 < 0.5670",
+        "scope": "Exposed fantasy hide on head, torso, arms and legs. Draped clothing and wraps left sepia.",
+        "sample_coverage_pct": 90.1,
+        "representative_samples": [
+          [
+            "24x24+442+49",
+            576,
+            576
+          ],
+          [
+            "24x24+503+131",
+            514,
+            576
+          ],
+          [
+            "24x24+227+432",
+            572,
+            576
+          ],
+          [
+            "24x24+357+425",
+            576,
+            576
+          ],
+          [
+            "24x24+517+520",
+            156,
+            576
+          ],
+          [
+            "24x24+599+623",
+            521,
+            576
+          ],
+          [
+            "24x24+821+548",
+            576,
+            576
+          ],
+          [
+            "24x24+889+783",
+            513,
+            576
+          ],
+          [
+            "24x24+152+776",
+            495,
+            576
+          ],
+          [
+            "24x24+125+964",
+            541,
+            576
+          ],
+          [
+            "24x24+302+1227",
+            571,
+            576
+          ],
+          [
+            "24x24+278+1435",
+            563,
+            576
+          ],
+          [
+            "24x24+650+1285",
+            576,
+            576
+          ],
+          [
+            "24x24+722+1469",
+            519,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original fictional Angband bestiary illustration, Leonardo natural-history hard-pencil study with short crisp graphite strokes, dark tight crosshatching with texture and no smudge. Single fully visible subject, centered, transparent PNG (no paper, no floor, no shadow, no marks outside subject), clean contours, no borders, no text, no combat, no weapons. Warm sepia pencil except named Black region below, portrayed as near-neutral charcoal with some pale graphite highlights. An enormous fictional orc-like ogre with powerful hanging bare arms, pointed ears and a broad stony nose, calmly standing with a simple pale sepia cloak and coarse knee-length wraps. Black denotes dark charcoal-gray fantasy hide with lighter graphite hatch lines, not the fabric. Avoid caricature or any real human ethnic cues; visible tusks and long fantasy ears."
+      }
+    },
+    {
+      "title": "black ooze",
+      "page_id": 5755,
+      "media_id": 6774,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-ooze.png",
+      "master_commit": "44344590d74a24ad1fd24d19af882f6675fec3be",
+      "master_sha256": "df9644ce49cb5402e9df732f94565f4ea51326acd6f13042749605c5cdc97a5a",
+      "master_blob": "280c0ce200baa1f0d90408cffa08ba9c75a5b070",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 643 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 6226/6912 (90.1%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "mask_polygons_native": "0,0 1770,0 1770,883 0,883",
+        "source_classifier": "(r+g+b)/3 < 0.4533",
+        "scope": "Body of the ooze only. Transparency and pale hatching retained.",
+        "sample_coverage_pct": 90.1,
+        "representative_samples": [
+          [
+            "24x24+209+595",
+            561,
+            576
+          ],
+          [
+            "24x24+485+500",
+            576,
+            576
+          ],
+          [
+            "24x24+690+489",
+            576,
+            576
+          ],
+          [
+            "24x24+666+631",
+            576,
+            576
+          ],
+          [
+            "24x24+847+713",
+            542,
+            576
+          ],
+          [
+            "24x24+950+579",
+            550,
+            576
+          ],
+          [
+            "24x24+1068+473",
+            565,
+            576
+          ],
+          [
+            "24x24+1131+232",
+            426,
+            576
+          ],
+          [
+            "24x24+1340+158",
+            206,
+            576
+          ],
+          [
+            "24x24+1415+228",
+            565,
+            576
+          ],
+          [
+            "24x24+1277+414",
+            576,
+            576
+          ],
+          [
+            "24x24+1537+575",
+            507,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original fictional Angband bestiary illustration, Leonardo natural-history hard-pencil study with short crisp graphite strokes, dark tight crosshatching with texture and no smudge. Single fully visible subject, centered, transparent PNG (no paper, no floor, no shadow, no marks outside subject), clean contours, no borders, no text, no combat, no weapons. Warm sepia pencil except named Black region below, portrayed as near-neutral charcoal with some pale graphite highlights. A weird black ooze, single low asymmetric rippling puddle with one raised distended lobe, clearly a living dark mass. Charcoal-gray translucent body with luminous pencil highlights suggesting contours, finely hatched, no face and no surrounding droplets. Tight local silhouette."
+      }
+    },
+    {
+      "title": "black wraith",
+      "page_id": 6080,
+      "media_id": 6772,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-wraith.png",
+      "master_commit": "44344590d74a24ad1fd24d19af882f6675fec3be",
+      "master_sha256": "d34b34b1fd086687994d9c4dff500d86fa79b82609c5d0b9336a142dca863c6d",
+      "master_blob": "8023bd9c8782c9cd2175d54d7d1d7971656b7193",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 3143 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 6499/7402 (87.8%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "mask_polygons_native": "0,0 1021,0 1021,1533 0,1533",
+        "excluded_polygons_native": [
+          "372,498 406,495 447,522 488,553 515,608 502,638 474,621 451,689 410,683 393,621 386,560",
+          "792,591 836,608 891,659 922,707 898,761 877,768 850,737 843,710 809,676 782,638"
+        ],
+        "source_classifier": "(r+g+b)/3 < 0.4755",
+        "scope": "Hood and flowing tattered robes. Pale hands remain sepia.",
+        "sample_coverage_pct": 87.8,
+        "representative_samples": [
+          [
+            "24x24+462+80",
+            564,
+            576
+          ],
+          [
+            "24x24+517+203",
+            576,
+            576
+          ],
+          [
+            "24x24+363+275",
+            350,
+            576
+          ],
+          [
+            "24x24+551+329",
+            572,
+            576
+          ],
+          [
+            "24x24+336+384",
+            465,
+            576
+          ],
+          [
+            "24x24+428+425",
+            573,
+            576
+          ],
+          [
+            "24x24+640+503",
+            576,
+            576
+          ],
+          [
+            "24x24+654+677",
+            571,
+            576
+          ],
+          [
+            "24x24+387+715",
+            576,
+            576
+          ],
+          [
+            "24x24+524+831",
+            433,
+            576
+          ],
+          [
+            "24x24+421+920",
+            406,
+            576
+          ],
+          [
+            "24x24+490+1220",
+            304,
+            491
+          ],
+          [
+            "24x24+705+1114",
+            533,
+            575
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original fictional Angband bestiary illustration, Leonardo natural-history hard-pencil study with short crisp graphite strokes, dark tight crosshatching with texture and no smudge. Single fully visible subject, centered, transparent PNG (no paper, no floor, no shadow, no marks outside subject), clean contours, no borders, no text, no combat, no weapons. Warm sepia pencil except named Black region below, portrayed as near-neutral charcoal with some pale graphite highlights. Black wraith, single barely human, floating apparition wrapped in ragged charcoal-black hood and wrappings that taper into three defined curling ribbons. Cloak is the named-black region only, in pencil hatching; few sepia highlights on hands. No extra figures or mist outside the sharp silhouette. Different from a lich: no solid face or stone."
+      }
+    },
+    {
+      "title": "black reaver",
+      "page_id": 6226,
+      "media_id": 6777,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-reaver.png",
+      "master_commit": "44344590d74a24ad1fd24d19af882f6675fec3be",
+      "master_sha256": "84bf50648f6adebd41f39e18eb52e59a2df0668af7eb688b2fba1f894f1e10d7",
+      "master_blob": "bdee60d1c9dc54b673e8e59f9c8e6c2500e2db61",
+      "width": 1140,
+      "height": 1380,
+      "alpha": "Removed 1149 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 5465/6336 (86.3%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "mask_polygons_native": "267,561 331,393 380,316 389,239 435,175 478,104 564,46 613,15 659,52 711,144 699,251 760,371 769,515 846,549 834,629 907,757 913,871 861,935 867,797 834,736 797,770 754,846 751,739 637,779 512,800 414,736 380,699 343,727 316,794 325,966 245,1009 230,782 242,583",
+        "excluded_polygons_native": [
+          "591,52 613,43 653,80 699,150 662,205 668,288 683,368 644,362 595,331 555,337 515,322 500,282 518,215 530,138",
+          "340,702 374,699 398,730 420,770 444,853 463,972 417,994 365,978 343,926 322,856 319,779",
+          "797,736 830,730 858,767 861,831 840,929 803,978 763,975 754,926 760,868 781,803"
+        ],
+        "source_classifier": "(r+g+b)/3 < 0.4121",
+        "scope": "Hood and folded cloak only. Face, hands and stone remain sepia.",
+        "sample_coverage_pct": 86.3,
+        "representative_samples": [
+          [
+            "24x24+445+178",
+            572,
+            576
+          ],
+          [
+            "24x24+693+224",
+            198,
+            576
+          ],
+          [
+            "24x24+408+368",
+            529,
+            576
+          ],
+          [
+            "24x24+533+427",
+            550,
+            576
+          ],
+          [
+            "24x24+659+423",
+            568,
+            576
+          ],
+          [
+            "24x24+377+531",
+            473,
+            576
+          ],
+          [
+            "24x24+503+571",
+            380,
+            576
+          ],
+          [
+            "24x24+641+528",
+            570,
+            576
+          ],
+          [
+            "24x24+684+660",
+            537,
+            576
+          ],
+          [
+            "24x24+261+703",
+            562,
+            576
+          ],
+          [
+            "24x24+843+730",
+            526,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original fictional Angband bestiary illustration, Leonardo natural-history hard-pencil study with short crisp graphite strokes, dark tight crosshatching with texture and no smudge. Single fully visible subject, centered, transparent PNG (no paper, no floor, no shadow, no marks outside subject), clean contours, no borders, no text, no combat, no weapons. Warm sepia pencil except named Black region below, portrayed as near-neutral charcoal with some pale graphite highlights. Black reaver, original fantasy lich silhouette, a gaunt undead scholar emerging halfway through a single upright warm-sepia stone slab; empty hands at rest, skeletal suggestion only, no exposed wounds. Scoped charcoal-black on heavy cloak wrapped around torso with folds and small pale highlights; stone, hands and face remain sepia."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: black mamba #5558, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: blackguard #5698, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -7043,22 +7638,22 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T20:03:00.852Z",
+    "verified_at": "2026-12-19T20:30:32.344Z",
     "pages": [
-      6067,
-      5855,
-      6164,
-      5857,
-      5511,
-      5825
+      5364,
+      5558,
+      5621,
+      5755,
+      6080,
+      6226
     ],
-    "art_commit": "5675271a80c3bad11b94b22a8785d03e27f24090",
+    "art_commit": "44344590d74a24ad1fd24d19af882f6675fec3be",
     "standards_blobs": [
-      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
       "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1",
-      "70dbb36272138f10175ef21548ece0f19cd4fb48"
+      "70dbb36272138f10175ef21548ece0f19cd4fb48",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     ],
     "index_blob": "c522d4fc128cb66899096940590eecae63975886"
   }
