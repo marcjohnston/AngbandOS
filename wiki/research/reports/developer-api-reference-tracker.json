@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T05:08:53.525Z",
+  "verified_at": "2026-12-19T05:39:36.935Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "bec3c697cbde0e678e533985a9ee6fc6ecb06abf",
+    "sidebar_hash": "ba5e5e9d86afa4b4a26044df344767496764d911",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "bec3c697cbde0e678e533985a9ee6fc6ecb06abf"
+    "sidebar_content_hash": "ba5e5e9d86afa4b4a26044df344767496764d911"
   },
   "legacy_templates": {
     "888": "article",
@@ -2736,6 +2736,67 @@
           "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
         ]
+      },
+      {
+        "title": "ProjectileScriptWeightedRandomGameConfiguration",
+        "slug": "projectile-script-weighted-random-game-configuration",
+        "wp_id": 6114,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6114&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/weighted-projectile-summon-scripts-api.json",
+        "SourceCommitSha": "1a2726d82ee64b9186cb5a860e842fe48e1378f7",
+        "VerifiedCommitSha": "1a2726d82ee64b9186cb5a860e842fe48e1378f7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
+          "AngbandOS.Core/Singletons/WeightedRandom.cs",
+          "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "SummonWeightedRandomGameConfiguration",
+        "slug": "summon-weighted-random-game-configuration",
+        "wp_id": 6115,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6115&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/weighted-projectile-summon-scripts-api.json",
+        "SourceCommitSha": "1a2726d82ee64b9186cb5a860e842fe48e1378f7",
+        "VerifiedCommitSha": "1a2726d82ee64b9186cb5a860e842fe48e1378f7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Singletons/SummonWeightedRandom.cs",
+          "AngbandOS.Core/Singletons/WeightedRandom.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "LearnedDetailsWeightedRandomEnum",
+        "slug": "learned-details-weighted-random-enum",
+        "wp_id": 6116,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6116&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/weighted-projectile-summon-scripts-api.json",
+        "SourceCommitSha": "1a2726d82ee64b9186cb5a860e842fe48e1378f7",
+        "VerifiedCommitSha": "1a2726d82ee64b9186cb5a860e842fe48e1378f7",
+        "source_files": [
+          "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+          "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2744,9 +2805,13 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ProjectileScriptWeightedRandomGameConfiguration",
-      "SummonWeightedRandomGameConfiguration",
-      "remaining verified public configuration types and inventory reconciliation"
+      "AttributeFilterGameConfiguration",
+      "BitwiseOrAttributeGameConfiguration",
+      "SummationAttributeGameConfiguration",
+      "ColorEnumAttributeGameConfiguration",
+      "ScriptsAttributeGameConfiguration",
+      "ArtifactBiasNullableReferenceAttributeGameConfiguration",
+      "StringNullableReferenceAttributeGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -2777,16 +2842,17 @@
       "wiki/api-reference/attack-martial-arts-ranged-bonus-and-item-class-configuration-api.json",
       "wiki/api-reference/item-factory-configuration-api.json",
       "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
-      "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json"
+      "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
+      "wiki/api-reference/weighted-projectile-summon-scripts-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
-      "verified_at": "2026-12-19T05:08:53.525Z",
-      "new_types": 4,
-      "new_members": 6,
-      "type_count": 141,
-      "member_count": 1371,
-      "scope": "Weighted item enhancements, weighted item factories, artifact-bias selectors, and fixed-artifact mappings. Internal FixedArtifact excluded."
+      "source": "wiki/api-reference/weighted-projectile-summon-scripts-api.json",
+      "verified_at": "2026-12-19T05:39:36.935Z",
+      "new_types": 3,
+      "new_members": 7,
+      "type_count": 144,
+      "member_count": 1378,
+      "scope": "Two public weighted script configuration types and the learned-details enum. Runtime dispatch and text backed by code, not build or gameplay tests."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
