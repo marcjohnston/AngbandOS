@@ -4864,10 +4864,340 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A vast dragon from an original fantasy bestiary, powerful draconic body in three-quarter view, wide raised batlike wings and long tail curling to one side. Entire creature visible. Apply restrained neutral cool graphite gray-black specifically to the body's visible overlapping scales, while claws, horns, eye ridges and translucent pleated wing membrane remain warm brown sepia. The scales should read cooler and darker than the membranes even in short hatching, but never solid black or heavy airbrush. Make exactly the scaled cheek, chest, flank and tail readable as contiguous islands of cool shading, with clear thin scale edges. No flame, attack, people or other objects, just animal at rest. Evenly lit with defined dark pencil detail."
       }
+    },
+    {
+      "title": "ancient black dragon",
+      "page_id": 6127,
+      "media_id": 6657,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancient-black-dragon.png",
+      "master_commit": "c0a604289ddc36e462096d5a875b9f77f5338a02",
+      "master_sha256": "3a17b45948529daeae2453dd48ac20f172e3983c0a8b64e6fd9cf589474ffa14",
+      "master_blob": "87367c24899d778c811e19a1550ed0c0d30952c4",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Excluded exterior alpha=1 flecks beyond four pixels from visible art; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 4253/4608 (92.3%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#D4D4D4",
+          "#B8B8B8",
+          "#9E9E9E",
+          "#838383",
+          "#686868",
+          "#505050",
+          "#3D3D3D",
+          "#303030",
+          "#242424"
+        ],
+        "mask_polygons_native": "69,146 146,100 275,89 369,112 452,140 555,192 601,303 587,358 526,449 489,429 444,346 409,318 392,232 306,226 240,229 169,223 80,229|518,458 558,389 632,340 692,355 775,412 873,464 904,544 847,612 801,627 767,698 635,747 555,767 444,773 395,727 452,670 512,635 547,575|933,444 996,438 1067,466 1142,495 1182,567 1210,672 1170,721 1067,730 967,721 896,698 927,670 1016,629 973,584 953,535|1156,509 1259,538 1351,567 1456,598 1565,624 1662,644 1737,687 1757,753 1722,804 1645,841 1525,861 1402,876 1236,870 1087,867 936,861 801,856 618,856 475,867 552,838 678,818 847,804 1082,795 1248,793 1411,773 1499,741 1577,712 1565,692 1434,681 1302,664 1219,647|72,655 114,604 166,555 226,509 246,449 283,429 309,481 306,572 292,672 246,732 163,747 77,767 37,741",
+        "source_classifier": "u.r-u.b<=22/255 && u.r-u.b>=6/255",
+        "scope": "Representative native-pixel samples on outer scale faces; wings, horns, claws, and ventral plates remain outside the exception.",
+        "sample_coverage_pct": 92.3,
+        "representative_samples": [
+          [
+            "24x24+194+165",
+            535,
+            576
+          ],
+          [
+            "24x24+486+274",
+            549,
+            576
+          ],
+          [
+            "24x24+640+460",
+            537,
+            576
+          ],
+          [
+            "24x24+709+592",
+            545,
+            576
+          ],
+          [
+            "24x24+1050+512",
+            515,
+            576
+          ],
+          [
+            "24x24+1330+589",
+            538,
+            576
+          ],
+          [
+            "24x24+1453+821",
+            523,
+            576
+          ],
+          [
+            "24x24+203+615",
+            511,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An ancient black dragon in an original fantasy natural history engraving. A single extremely aged, massive dragon in a low hunched crouch with a heavy ridged brow, folded wings laid back flat, broad foreclaws braced, giant neck raised just a little and a very long tail looping out behind. Quiet animal pose. The outer scaly hide on face, neck, shoulder, legs, flank and tail has a distinctly neutral charcoal-black graphite wash, cool neutral gray only, no blue. Large reasonably broad unbroken scale-face regions. Keep horns, spines, claws, ventral scutes and wing membranes the warm brown sepia of a graphite drawing. The contained pale gray acid puddle under the front paws is small and distinct, in sepia; subject is a solitary specimen."
+      }
+    },
+    {
+      "title": "ancient blue dragon",
+      "page_id": 6081,
+      "media_id": 6656,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancient-blue-dragon.png",
+      "master_commit": "c0a604289ddc36e462096d5a875b9f77f5338a02",
+      "master_sha256": "2d49820ec7318432410e20ce129ba1e68a3cf6c55c17733eeba5926927a0e402",
+      "master_blob": "72493fed1a42a77100a7130bb6b7ccb9a8546409",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Excluded exterior alpha=1 flecks beyond four pixels from visible art; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Blue exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 4502/5184 (86.8%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#DEE6E9",
+          "#CAD7DF",
+          "#B7C7D5",
+          "#A0B5C6",
+          "#899FB4",
+          "#738DA5",
+          "#60778F",
+          "#4C6078",
+          "#3A4B60"
+        ],
+        "mask_polygons_native": "221,205 274,152 330,99 385,81 429,88 477,113 493,145 445,166 378,189 334,221 297,291 284,383 261,473 247,500 249,413 256,334 242,270|417,270 436,323 452,380 489,431 523,470 537,512 510,537 466,535 433,491 427,443 401,387 399,337|487,533 546,496 574,535 586,583 595,634 653,689 722,719 796,749 842,807 890,842 971,872 1077,890 1155,908 1229,941 1270,998 1282,1049 1250,1100 1208,1139 1128,1167 1021,1171 941,1176 853,1160 754,1141 678,1137 639,1155 623,1146 625,1111 671,1081 742,1063 851,1061 966,1081 1054,1093 1146,1077 1197,1045 1169,1003 1114,978 1033,955 950,957 885,955 816,934 768,902 724,865 669,855 625,869 583,837 579,798 535,791 512,749 500,706 457,680 443,613|493,671 535,708 553,768 533,835 510,897 473,966 436,1024 404,1063 348,1072 323,1042 371,964 410,883 445,800 445,740|198,862 240,793 256,802 263,867 261,943 249,1010 233,1061 171,1079 150,1058 184,996",
+        "source_classifier": "u.r-u.b<46/255 && u.g-u.b<23/255",
+        "scope": "Representative native-pixel samples on outer scale faces; wings, horns, claws, and ventral plates remain outside the exception.",
+        "sample_coverage_pct": 86.8,
+        "representative_samples": [
+          [
+            "24x24+352+131",
+            539,
+            576
+          ],
+          [
+            "24x24+255+274",
+            392,
+            576
+          ],
+          [
+            "24x24+387+364",
+            234,
+            576
+          ],
+          [
+            "24x24+488+583",
+            570,
+            576
+          ],
+          [
+            "24x24+468+857",
+            567,
+            576
+          ],
+          [
+            "24x24+634+749",
+            481,
+            576
+          ],
+          [
+            "24x24+800+827",
+            576,
+            576
+          ],
+          [
+            "24x24+1132+956",
+            576,
+            576
+          ],
+          [
+            "24x24+901+1111",
+            567,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An immense aged blue dragon, a single high-necked dragon reclining upright on its hindquarters, in a front three-quarter pose with one wing extended up and one folded. One tail looping on the foreground to the right. Across the outer scaly cheek, neck, shoulder, thigh and tail use a restrained but readily visible light slate-blue wash. Deep strokes preserve age and texture. Horns, claws, ventral plates and thin membrane remain warm brown sepia. Suggest a tiny etched spark or two confined to the neck silhouette, not a colored glow or attacking breath. No other subjects."
+      }
+    },
+    {
+      "title": "ancient gold dragon",
+      "page_id": 6128,
+      "media_id": 6658,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancient-gold-dragon.png",
+      "master_commit": "c0a604289ddc36e462096d5a875b9f77f5338a02",
+      "master_sha256": "b66d9cffefe94d3b58d35edc59fdce3646a1877161b995cf494edc38b5d5fcb3",
+      "master_blob": "bbb30fdd9dc431fe72d9dad26c68d89acc21f727",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Excluded exterior alpha=1 flecks beyond four pixels from visible art; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Gold exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 4254/4608 (92.3%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Gold",
+        "swatches": [
+          "#F5E9C9",
+          "#E9D7AD",
+          "#DBC18A",
+          "#C7AA70",
+          "#B1935C",
+          "#987947",
+          "#80643C",
+          "#695035",
+          "#503E2C"
+        ],
+        "mask_polygons_native": "996,120 1047,85 1102,95 1169,120 1245,134 1277,173 1254,219 1171,235 1111,235 1015,267 996,231 975,191|812,201 849,191 874,256 897,297 948,318 1001,353 1031,417 1065,514 1061,572 1026,606 989,671 943,738 906,756 860,726 832,669 759,694 692,729 620,719 558,745 510,736 473,699 512,646 597,570 676,505 752,445 789,385 809,330 805,270|445,729 512,692 576,692 616,722 655,782 666,839 646,890 625,936 597,975 558,1021 507,1049 452,1045 408,1010 376,959 376,888 399,819|899,710 950,685 982,724 991,795 991,872 1003,938 1033,985 1012,1038 973,1045 943,1019 927,959 899,892 867,830 860,770|173,920 221,876 286,832 364,814 427,832 427,881 380,932 311,975 267,1017 272,1051 357,1077 452,1088 590,1100 729,1109 874,1100 959,1093 987,1116 941,1137 849,1148 726,1162 600,1185 477,1192 334,1187 231,1162 164,1123 131,1074 134,1015",
+        "source_classifier": "u.r-u.b>=50/255 && u.g-u.b>=25/255",
+        "scope": "Representative native-pixel samples on outer scale faces; wings, horns, claws, and ventral plates remain outside the exception.",
+        "sample_coverage_pct": 92.3,
+        "representative_samples": [
+          [
+            "24x24+1139+161",
+            540,
+            576
+          ],
+          [
+            "24x24+846+295",
+            457,
+            576
+          ],
+          [
+            "24x24+938+419",
+            552,
+            576
+          ],
+          [
+            "24x24+790+525",
+            486,
+            576
+          ],
+          [
+            "24x24+539+747",
+            568,
+            576
+          ],
+          [
+            "24x24+901+797",
+            554,
+            576
+          ],
+          [
+            "24x24+426+1127",
+            554,
+            576
+          ],
+          [
+            "24x24+239+947",
+            543,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A massive aged gold dragon resting on its haunches in almost upright profile facing right. Folded wings open partly but angle behind the body; the bearded chin, blunt muzzle, broad frilled neck and thick tail give an individual silhouette. A restrained old-gold honey tint on the overlapping faces of outer scales on cheek, neck, torso, thighs and long tail, visually distinct from the warm gray sepia of webbed wing membranes, horns, claws, spikes and lighter belly scutes. Keep color light rather than shiny gold metal, no glow, quiet dignified animal, no extra elements."
+      }
+    },
+    {
+      "title": "ancient green dragon",
+      "page_id": 6084,
+      "media_id": 6655,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancient-green-dragon.png",
+      "master_commit": "c0a604289ddc36e462096d5a875b9f77f5338a02",
+      "master_sha256": "da0b6a258d2a89b8847ab0bbe55c35e3611a96a4a97a9f316106b1f7ec68f8b7",
+      "master_blob": "fc1ef147a2d161da5028176b990c0b64f5a8e59a",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Excluded exterior alpha=1 flecks beyond four pixels from visible art; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Green exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 4531/4927 (92.0%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "mask_polygons_native": "23,710 63,670 126,635 212,584 269,578 318,561 361,535 409,526 464,509 532,498 592,498 641,506 681,495 687,555 638,581 595,615 552,618 501,621 441,644 395,672 366,701 320,715 269,727 206,727 134,747 66,753 29,747|698,541 750,526 813,521 858,535 918,509 1007,495 1107,478 1196,498 1270,524 1351,555 1399,589 1491,624 1559,618 1611,598 1654,552 1665,495 1657,444 1617,409 1568,361 1542,318 1537,275 1574,252 1622,235 1688,229 1640,252 1582,275 1557,303 1582,343 1631,378 1680,421 1717,478 1754,544 1751,618 1720,695 1654,755 1557,775 1474,767 1368,732 1296,678 1222,638 1190,604 1093,627 1019,641 956,675 887,701 838,695 758,678 704,635 670,589|710,661 784,650 841,675 873,707 890,753 864,795 767,810 650,813 544,818 509,798 535,761 601,735 661,715|1173,535 1239,538 1302,592 1328,644 1353,704 1376,755 1339,807 1265,813 1159,801 1107,781 1145,758 1225,735 1207,690 1136,652 1119,615 1127,569",
+        "source_classifier": "2*u.g-u.r-u.b>=-3/255 && u.g-u.r>=-25/255 && u.r-u.b<58/255",
+        "scope": "Representative native-pixel samples on outer scale faces; wings, horns, claws, and ventral plates remain outside the exception.",
+        "sample_coverage_pct": 92,
+        "representative_samples": [
+          [
+            "24x24+134+706",
+            457,
+            576
+          ],
+          [
+            "24x24+472+566",
+            576,
+            576
+          ],
+          [
+            "24x24+555+543",
+            575,
+            576
+          ],
+          [
+            "24x24+755+635",
+            574,
+            576
+          ],
+          [
+            "24x24+975+563",
+            574,
+            576
+          ],
+          [
+            "24x24+1181+589",
+            576,
+            576
+          ],
+          [
+            "24x24+1384+646",
+            473,
+            576
+          ],
+          [
+            "24x24+1585+692",
+            569,
+            576
+          ],
+          [
+            "24x24+1650+486",
+            157,
+            319
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An immense ancient green dragon, one calm reptile in a low profile facing left, heavy crocodilian face and long exposed sinuous flank, wing bent high and back exposing the shoulder and hip. Tail curves diagonally upward on the right. The outer scale faces of cheek, neck, shoulder, torso, hind leg and tail have a readily identifiable but restrained fern-green pencil wash somewhat more clearly green than the highlights. Warm gray-brown sepia everywhere else, including horns, claws, underside and wings. A slender wisp near the nostril may suggest vapor in sepia, no colored cloud or scenery. Entire animal visible."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: ancient black dragon #6127, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: ancient multi-hued dragon #6137, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -4955,16 +5285,14 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T13:03:21.600Z",
+    "verified_at": "2026-12-19T13:33:00.370Z",
     "pages": [
-      5197,
-      5931,
-      5736,
-      5565,
-      6239,
-      6278
+      6127,
+      6081,
+      6128,
+      6084
     ],
-    "art_commit": "dfdfdfe6700fec8892ca3137a26a3e6b8bf1df8a",
+    "art_commit": "c0a604289ddc36e462096d5a875b9f77f5338a02",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
