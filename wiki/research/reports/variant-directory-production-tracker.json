@@ -122,6 +122,24 @@
         "canonical": "TGCAngband",
         "basis": "Design-document name in the same repository, not verified as a separate project or released game.",
         "source": "https://github.com/danaris/tgcangband/commit/3febe4c58d6502221f4b76ff987e90e64793dd03"
+      },
+      {
+        "alias": "NewArtAngband",
+        "canonical": "New Artifacts Patch",
+        "basis": "Archive branch name, credited opening screen and artifacts source verified. Canonical QA #3468. Temporary duplicate draft #6609 is unlisted and points to canonical.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/blob/751865e255c40ea6fcdb3ef09d45649cfe9cc5f6/SRC/NewArt.c#L1850-L1890"
+      },
+      {
+        "alias": "PernMangband",
+        "canonical": "TomeNET",
+        "basis": "Early project lineage already documented in TomeNET; not a separate listing.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/blob/989dee556722d3e156eab04811235009464d61e6/changes.txt"
+      },
+      {
+        "alias": "QuAngband",
+        "canonical": "Quest Angband",
+        "basis": "Opening screen credits Heino Vander Sanden and names Quest Angband 2.8.2; distinct from Questband and QAngband.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/blob/ff6f3808f68c58321878f0edd3f44882bb411c38/LIB/FILE/NEWS.TXT"
       }
     ]
   },
@@ -756,26 +774,45 @@
     },
     {
       "name": "CoffeeBand",
-      "disposition": "candidate",
-      "wp_id": null,
+      "slug": "coffeeband",
+      "wp_id": 6606,
+      "disposition": "qa-draft-linked",
+      "author": "Wobbly (experimental branch); Angband contributors (base game)",
+      "current_maintainer": "No active maintainer verified",
+      "current_version": "April 2019 public test source, as announced by the author; no numbered release verified",
       "release_date": null,
-      "research_files": [],
-      "last_checked": "2026-12-17",
-      "identity_research": {
-        "status": "evidence-hold",
-        "finding": "Wobbly posted a distinct vanilla-based coffeeband source branch and combat design plans in February/April 2019. The named GitHub branch no longer resolves. This is not evidence that the separate branch is a rename of FrogComposband’s Coffeebreak mode, nor proof of a standalone public build.",
-        "sources": [
-          {
-            "label": "Wobbly’s original branch and changelog discussion",
-            "url": "https://angband.live/forums/forum/angband/vanilla/8920-fix-weapon-weights/page2"
-          },
-          {
-            "label": "Separate FrogComposband Coffeebreak mode discussion",
-            "url": "https://angband.live/forums/forum/angband/variants/8606-frogcomposband-7-0-peppermint/page2"
-          }
-        ],
-        "next": "Locate archived branch commits, a playable distribution, or additional developer documentation before adding the article."
-      }
+      "release_date_precision": "Source announced April 7, 2019; first packaged release unknown",
+      "last_maintained_date": "2019-04",
+      "last_maintenance_evidence": "April 2019 (latest verified CoffeeBand development report)",
+      "parent_variant": "Angband master development branch (exact base commit unverified)",
+      "classification": "Distinct experimental gameplay branch; developer announced public source and reported compiling a fresh copy",
+      "official_website": null,
+      "github_repository": "https://github.com/MichaelCourtney/angband/tree/coffeeband",
+      "source_commit": null,
+      "description": "Wobbly’s experimental Angband branch used a revised melee blows calculation to narrow the gap between very light and heavy weapons.",
+      "notable_differences": [
+        "Weapon weight and attack frequency: The author’s test design reduces the spread in effective weapon weights, narrowing the difference in how many attacks per turn very light and heavy weapons permit.",
+        "Balance tuning: The author reported adjusting the prototype back toward vanilla’s damage balance before sharing it. The earlier discussion proposed changes to individual weapons and strength scaling; without the source snapshot, those proposals cannot all be confirmed in the test build."
+      ],
+      "sources": [
+        {
+          "label": "Wobbly’s April 7 design and source announcements (posts 26–29)",
+          "url": "https://angband.live/forums/forum/angband/vanilla/8920-fix-weapon-weights/page2"
+        },
+        {
+          "label": "Historical CoffeeBand branch (no longer resolves)",
+          "url": "https://github.com/MichaelCourtney/angband/tree/coffeeband"
+        },
+        {
+          "label": "Separate FrogComposband Coffeebreak discussion",
+          "url": "https://angband.live/forums/forum/angband/variants/8606-frogcomposband-7-0-peppermint/page2"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/coffeeband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6606&preview=true",
+      "last_checked": "2026-12-19"
     },
     {
       "name": "ComPosband",
@@ -5567,10 +5604,14 @@
         {
           "label": "Author’s feature notes and beta caveats",
           "url": "https://github.com/NickMcConnell/AngbandPlus/blob/751865e255c40ea6fcdb3ef09d45649cfe9cc5f6/ARTIFACT%20patch%20changes.txt"
+        },
+        {
+          "label": "Artifact creation implementation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/751865e255c40ea6fcdb3ef09d45649cfe9cc5f6/SRC/NewArt.c#L1850-L1890"
         }
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3468&preview=true",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-19",
       "aliases": [
         "NewArtAngband"
       ]
@@ -7119,7 +7160,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T11:37:56.338Z",
+  "last_qa_verification": "2026-12-19T12:09:39.929Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -8316,5 +8357,32 @@
     "candidate_notes": {
       "CoffeeBand": "Angband Forums retains an April 2019 gameplay discussion and historical coffeeband branch lead; recover the actual fork or dated author distribution rather than equating it with FrogComposband Coffeebreak."
     }
+  },
+  "batch_71": {
+    "scope": "CoffeeBand and historical alias reconciliation",
+    "page_ids": [
+      6606
+    ],
+    "updated_page_ids": [
+      3468,
+      6609
+    ],
+    "canonical_count": 154,
+    "sidebar_content_hash_at_write": "e1cb85651e781157d078c7ec7cc7b16cd07d405f",
+    "removed_nonlink_placeholders": [
+      "CoffeeBand",
+      "BEAngband",
+      "Borgband",
+      "Cryptband",
+      "IsoFunband",
+      "Randomband",
+      "RAngband"
+    ],
+    "verification": "Draft and rendered breadcrumb, index and sidebar exact readback. CoffeeBand author reports compiling preserved-in-discussion public test source, but binary and exact commit not recovered.",
+    "next": [
+      "Questband 1.0.0 by Enyah Eleets: archive SHA 564232150e3512cc1d166d67badb718edb836707; clearly different from Quest Angband 2.8.2. Compare gameplay changes vs archive Entroband, not the inherited q_info roster (identical file).",
+      "Smutiband: AngbandPlus label has no download; seek primary evidence.",
+      "Dangband, FFVIIband, Flavorband: no new source archive recovered."
+    ]
   }
 }
