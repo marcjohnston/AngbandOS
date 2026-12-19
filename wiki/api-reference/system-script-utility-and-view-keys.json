@@ -1,0 +1,440 @@
+{
+  "scope": "26 more reusable utility and view handlers. Original ordinals and exact target handler declarations verified.",
+  "SourceCommitSha": "8014cd3756c12b3990c0e3c13f7678e2a0eeba76",
+  "VerifiedCommitSha": "8014cd3756c12b3990c0e3c13f7678e2a0eeba76",
+  "verified_against_dev_blobs_at": "8014cd3756c12b3990c0e3c13f7678e2a0eeba76",
+  "evidence": {
+    "AngbandOS.Core/Scripts/ToNextDawnScript.cs": "74f78633ca49048c10b96810547b144e140419f6",
+    "AngbandOS.Core/Scripts/ToNextDuskScript.cs": "cda83c4caba7a14bb7d9df2e78d1c1a3acfea51a",
+    "AngbandOS.Core/Scripts/UniversalScripts/AlterRealityScript.cs": "3d631fb57fde47de4b870809283df167080c40c4",
+    "AngbandOS.Core/Scripts/UniversalScripts/EnterStoreScript.cs": "e3025e02b2abf4bddf2abc7adafc2475a7ba37c1",
+    "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs": "0f10afb3f8679f0b3b43c1aa33c221247109b2a6",
+    "AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs": "e24c1fec86a3a66ab1705e1f43a50f303f7b8213",
+    "AngbandOS.Core/Scripts/UniversalScripts/LocateScript.cs": "b87c9da7dc9c06b135809d83db9b33b05e214bba",
+    "AngbandOS.Core/Scripts/UniversalScripts/MessageOneScript.cs": "3199d7ca5d2fe0e72f049f8cd23b2275fc66d5b6",
+    "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs": "25b878fa9b2bf12a62239ce35d7f72995bc07e2c",
+    "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs": "00f2b0df0cf1e95049cde863d51a68601a8b5d13",
+    "AngbandOS.Core/Scripts/UniversalScripts/RetireScript.cs": "4fdaea3d90a437d9696b61a5bd733fa976abaac3",
+    "AngbandOS.Core/Scripts/UniversalScripts/SayFeelingScript.cs": "8951a29b2ba9772bd312a6ca54da5389d8c30a16",
+    "AngbandOS.Core/Scripts/UniversalScripts/SayLocationAndFeelingScript.cs": "5f170cafd4a6961fd5f5c8e10c447e9e5dd20905",
+    "AngbandOS.Core/Scripts/UniversalScripts/ShowManualScript.cs": "317c16187a2d949a7ea27ac17658e9be0f03cbbe",
+    "AngbandOS.Core/Scripts/UniversalScripts/ToggleSearchScript.cs": "0d57f87a2d15f422da756fdfb97e43b28b0b92b0",
+    "AngbandOS.Core/Scripts/UniversalScripts/VersionScript.cs": "d17b919f6301b17c047d86a9b5af3124dfbff835",
+    "AngbandOS.Core/Scripts/UniversalScripts/ViewCharacterScript.cs": "20f257b2e04e53cafdcf0d3dff3da727edf61a29",
+    "AngbandOS.Core/Scripts/MapAreaScript.cs": "91494ec6722fd21c63f33fd9f16ac4e04c0953de",
+    "AngbandOS.Core/Scripts/MapLightScript.cs": "d576c2511d5919a46e7de56c36ba073efcc6aaba",
+    "AngbandOS.Core/Scripts/DetectionScript.cs": "a030426926e7e733dd61fbf279d13d6e08c6ea3f",
+    "AngbandOS.Core/Scripts/DetectDoorsAndStairsScript.cs": "a8866c7944697a04d571d35eeec7f87c89bbd418",
+    "AngbandOS.Core/Scripts/DetectTrapsScript.cs": "d5ba6af64ddd885d8ef9cd0aa921332c181dd681",
+    "AngbandOS.Core/Scripts/DetectObjectsAndTreasureScript.cs": "9cfc0c78ba7c180167a5ce90d9f9059d6f194d83",
+    "AngbandOS.Core/Scripts/IdentifyAllItemsScript.cs": "6afb2a93fab2ae01350a8e3612f25c72c9430210",
+    "AngbandOS.Core/Scripts/IdentifyItemFullyScript.cs": "4994fb337a9e4f8e1f124829e5c23c1ca4449539",
+    "AngbandOS.Core/Scripts/IdentifyItemScript.cs": "17ded3972935ad50ae60ccf33f36b5602bc3dc3b",
+    "AngbandOS.Interface/Enums/SystemScriptsEnum.cs": "a90babe1dfb0f0f263c81bfca94d73708cd50110"
+  },
+  "types": [
+    {
+      "title": "SystemScriptsEnum",
+      "wp_id": 6631,
+      "members": [
+        {
+          "title": "ToNextDawnScript",
+          "signature": "ToNextDawnScript",
+          "anchor": "tonextdawnscript",
+          "line": 5,
+          "value": 0,
+          "description": "Advances the game clock by invoking the next-dawn routine.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/ToNextDawnScript.cs#L12",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "ToNextDuskScript",
+          "signature": "ToNextDuskScript",
+          "anchor": "tonextduskscript",
+          "line": 6,
+          "value": 1,
+          "description": "Advances the game clock by invoking the next-dusk routine.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/ToNextDuskScript.cs#L12",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "AlterRealityScript",
+          "signature": "AlterRealityScript",
+          "anchor": "alterrealityscript",
+          "line": 53,
+          "value": 45,
+          "description": "Requests a new level with a random starting position.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/AlterRealityScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "DetectDoorsAndStairsScript",
+          "signature": "DetectDoorsAndStairsScript",
+          "anchor": "detectdoorsandstairsscript",
+          "line": 144,
+          "value": 136,
+          "description": "Detects doors and stairs; the rod path delegates to the same effect as scroll or staff use.",
+          "contract": "Script, IZapRodScript, IReadScrollOrUseStaffScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/DetectDoorsAndStairsScript.cs#L13",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "DetectionScript",
+          "signature": "DetectionScript",
+          "anchor": "detectionscript",
+          "line": 150,
+          "value": 142,
+          "description": "Combines detection passes for terrain, objects and monsters; reports whether any pass found something to the consumable caller.",
+          "contract": "Script, IScript, ICastSpellScript, IEatOrQuaffScript, IActivateItemScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/DetectionScript.cs#L13",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "DetectObjectsAndTreasureScript",
+          "signature": "DetectObjectsAndTreasureScript",
+          "anchor": "detectobjectsandtreasurescript",
+          "line": 156,
+          "value": 148,
+          "description": "Runs normal-object detection and treasure/gold detection together.",
+          "contract": "Script, IScript, ICastSpellScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/DetectObjectsAndTreasureScript.cs#L13",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "DetectTrapsScript",
+          "signature": "DetectTrapsScript",
+          "anchor": "detecttrapsscript",
+          "line": 158,
+          "value": 150,
+          "description": "Detects traps and returns separate identification and use results for scroll or staff use.",
+          "contract": "Script, IReadScrollOrUseStaffScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/DetectTrapsScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "EnterStoreScript",
+          "signature": "EnterStoreScript",
+          "anchor": "enterstorescript",
+          "line": 216,
+          "value": 208,
+          "description": "Enters a store from its entrance if the store is accessible.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/EnterStoreScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "IdentifyAllItemsScript",
+          "signature": "IdentifyAllItemsScript",
+          "anchor": "identifyallitemsscript",
+          "line": 311,
+          "value": 303,
+          "description": "Marks carried items as known; the store-command path has separate payment handling.",
+          "contract": "Script, IScript, ICastSpellScript, IStoreCommandScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/IdentifyAllItemsScript.cs#L13",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "IdentifyItemFullyScript",
+          "signature": "IdentifyItemFullyScript",
+          "anchor": "identifyitemfullyscript",
+          "line": 312,
+          "value": 304,
+          "description": "Prompts for an item, marks it known and invokes full identification on a retained item.",
+          "contract": "Script, IScript, ICastSpellScript, IActivateItemScript, IReadScrollOrUseStaffScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/IdentifyItemFullyScript.cs#L13",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "IdentifyItemScript",
+          "signature": "IdentifyItemScript",
+          "anchor": "identifyitemscript",
+          "line": 313,
+          "value": 305,
+          "description": "Prompts for an item and marks it known without the separate full-identification call.",
+          "contract": "Script, IScript, ICastSpellScript, IReadScrollOrUseStaffScript, IActivateItemScript, IZapRodScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/IdentifyItemScript.cs#L16",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "JournalScript",
+          "signature": "JournalScript",
+          "anchor": "journalscript",
+          "line": 323,
+          "value": 315,
+          "description": "Opens the journal overlay for character information.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs#L19",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "ListCommandsScript",
+          "signature": "ListCommandsScript",
+          "anchor": "listcommandsscript",
+          "line": 334,
+          "value": 326,
+          "description": "Displays the built-in command help and movement diagrams.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "LocateScript",
+          "signature": "LocateScript",
+          "anchor": "locatescript",
+          "line": 335,
+          "value": 327,
+          "description": "Moves the viewed map panel without moving the character.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/LocateScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "MapAreaScript",
+          "signature": "MapAreaScript",
+          "anchor": "mapareascript",
+          "line": 349,
+          "value": 341,
+          "description": "Marks qualifying terrain around the current panel as known.",
+          "contract": "Script, IScript, ICastSpellScript, IReadScrollOrUseStaffScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/MapAreaScript.cs#L13",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "MapLightScript",
+          "signature": "MapLightScript",
+          "anchor": "maplightscript",
+          "line": 350,
+          "value": 342,
+          "description": "Maps the area and applies local light when activated on an item.",
+          "contract": "Script, IActivateItemScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/MapLightScript.cs#L13",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "MessageOneScript",
+          "signature": "MessageOneScript",
+          "anchor": "messageonescript",
+          "line": 354,
+          "value": 346,
+          "description": "Prints the latest message again.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/MessageOneScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "QuerySymbolScript",
+          "signature": "QuerySymbolScript",
+          "anchor": "querysymbolscript",
+          "line": 432,
+          "value": 424,
+          "description": "Looks up a typed character in the registered map symbols.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "RenderCharacterScript",
+          "signature": "RenderCharacterScript",
+          "anchor": "rendercharacterscript",
+          "line": 452,
+          "value": 444,
+          "description": "Draws the character sheet, including known ability and equipment information.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L16",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "RetireScript",
+          "signature": "RetireScript",
+          "anchor": "retirescript",
+          "line": 486,
+          "value": 478,
+          "description": "Prompts before ending the current character’s run; ordinary non-winners face an additional confirmation.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/RetireScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "SayFeelingScript",
+          "signature": "SayFeelingScript",
+          "anchor": "sayfeelingscript",
+          "line": 499,
+          "value": 491,
+          "description": "Reports the current dungeon level’s danger and treasure feeling when enabled.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/SayFeelingScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "SayLocationAndFeelingScript",
+          "signature": "SayLocationAndFeelingScript",
+          "anchor": "saylocationandfeelingscript",
+          "line": 500,
+          "value": 492,
+          "description": "Reports current location and, in a dungeon, includes the level feeling or quest message as applicable.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/SayLocationAndFeelingScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "ShowManualScript",
+          "signature": "ShowManualScript",
+          "anchor": "showmanualscript",
+          "line": 506,
+          "value": 498,
+          "description": "Opens the in-game manual.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/ShowManualScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "ToggleSearchScript",
+          "signature": "ToggleSearchScript",
+          "anchor": "togglesearchscript",
+          "line": 584,
+          "value": 576,
+          "description": "Toggles continuous searching and flags bonuses and state for update.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/ToggleSearchScript.cs#L17",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "VersionScript",
+          "signature": "VersionScript",
+          "anchor": "versionscript",
+          "line": 600,
+          "value": 592,
+          "description": "Reports the executing assembly’s name and version.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/VersionScript.cs#L19",
+              "Runtime handler"
+            ]
+          ]
+        },
+        {
+          "title": "ViewCharacterScript",
+          "signature": "ViewCharacterScript",
+          "anchor": "viewcharacterscript",
+          "line": 601,
+          "value": 593,
+          "description": "Opens a character-sheet overlay and supports changing the character name.",
+          "contract": "UniversalScript",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/UniversalScripts/ViewCharacterScript.cs#L19",
+              "Runtime handler"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "remaining_unclassified": 601,
+  "remaining_inventory_source": "wiki/api-reference/system-script-player-command-keys.json",
+  "navigation": {
+    "index": 4613,
+    "sidebar_hash": "70592f170dac1ac0b70e48ac1a8f00ffa4126629",
+    "sidebar_updated": false
+  }
+}
