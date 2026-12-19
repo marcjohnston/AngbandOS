@@ -28,3 +28,7 @@ The preserved 1.0a5 package has DOS and Windows builds as well as Dave Bacher’
 - [December 2000 variant FAQ (comparison and conflicting base version)](https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0)
 
 Inspected archived ZIP SHA-256 `2661bee74fd42a53f51da9afc5793f5903d8e6ee22dbfb7f489f5989dda8dcbb`. Read `dat/HELP/VERSION.HLP`, `dat/HELP/GENERAL.HLP`, `dat/HELP/COMMAND.HLP`, `doc/README`, `doc/README.OS2`, and `doc/utum10a5.txt`; inspected elapsed-time loop in `source/V1.0A5/SRC/DUNGEON.CPP` lines 1523–1564. No executables were run. Date provenance: May 1997 is the start of the numbered versions in the author's account, not a verified date of first public availability. OS/2 archive date is not original branch maintenance and no port is counted as another ruleset on the present evidence.
+
+## X11 Port
+
+Marcello Sega and Marco Vecchiocattivi ported Utumno to GNU/Linux and X11 as Xutumno 1.0a6. The port help documents pausing while input remains available, not a return to the original Angband turn system. Read the [port source README](https://github.com/NickMcConnell/AngbandPlus/blob/6f7afcf66b0977b488ac86ef2982261f82117b09/README#L5-L43) and [command help](https://github.com/NickMcConnell/AngbandPlus/blob/6f7afcf66b0977b488ac86ef2982261f82117b09/dat/help/command.hlp#L90-L100). This port remains part of the Utumno profile; the archive does not establish a separate core ruleset.
