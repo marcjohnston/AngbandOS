@@ -2737,10 +2737,124 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "One original transparent PNG featured illustration for the AngbandOS Wiki article Piece of Elvish Waybread. An original fantasy trail cake: thin square Elvish waybread, roughly thumb-thick, wrapped around the base with a single clean folded broad veined leaf, one corner of the wrapper folded back to reveal its pale fine-crumb surface. Draw in a small centered three-quarter view, no text, elven characters or extra food. Crisp treatise-style leaf veins and fine short pencil marks. Match the attached lantern only for precise short hard-pencil Renaissance graphite and charcoal linework, darker tight crosshatching, well-defined edges. Do not copy its stray strokes. Only neutral warm graphite and sepia, no color accent. No background/parchment grid, gray or white matte, cast shadow, labels, ornaments, smudge, or outlying strokes. True fully transparent exterior, preserve fine partial alpha on contours. Centered complete silhouette with modest padding, legible at 220 pixels over parchment. Use full native PNG resolution."
       }
+    },
+    {
+      "title": "Pint of Fine Wine",
+      "page_id": 3763,
+      "media_id": 5865,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-pint-of-fine-wine.png",
+      "master_commit": "837f84d03813bc2628b7b2252d886593ce81ea51",
+      "master_sha256": "4d50b6de705bf567d80ee5ea444980940dbd3b30ca468e7c6a8d428dc86bf2ca",
+      "master_blob": "09b5da39f3b5f12a9e7e75f16491c880d72ff89f",
+      "width": 1293,
+      "height": 1216,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create a single original transparent PNG featured illustration for the AngbandOS Wiki entry Pint of Fine Wine. A single antique pewter pint tankard, short and straight-sided, understated carved vine engraving and a small angular strap handle. Three-quarter high angle that reveals a shallow surface of still wine inside. Visual interest from dark sepia engraving, not a color wash. No bottle, grapes, spill, text, crown, modern barware or scene. The reference is ONLY for crisp Leonardo da Vinci-inspired short hard-pencil graphite linework, with tightly spaced crosshatching, sharp contours and believable material. Do not copy the lantern or its stray marks. Neutral sepia graphite monochrome only; no added tint, drop shadow, words, paper matte or background. Full silhouette, modest padding, truly transparent exterior, detail visible at 220 pixels. Native PNG size."
+      }
+    },
+    {
+      "title": "Ration of Food",
+      "page_id": 3760,
+      "media_id": 5868,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ration-of-food.png",
+      "master_commit": "837f84d03813bc2628b7b2252d886593ce81ea51",
+      "master_sha256": "16ddda93dad755af9c5dbbf71771ff945a661967e9b4def6c8df6792db676bfa",
+      "master_blob": "4c0eb46319a6e62d0b9e5a91133f387cc76f77ee",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create a single original transparent PNG featured illustration for the AngbandOS Wiki entry Ration of Food. A modest plain square ration of Lake-men's cram, thick compact trail bread, roughly cut with cracks and pale dense crumb, one small broken edge. Its plain cloth travel wrapper is folded back beneath it and secured by a simple tie; no leaf, fancy patterned biscuit, platter or other food. The reference is ONLY for crisp Leonardo da Vinci-inspired short hard-pencil graphite linework, with tightly spaced crosshatching, sharp contours and believable material. Do not copy the lantern or its stray marks. Neutral sepia graphite monochrome only; no added tint, drop shadow, words, paper matte or background. Full silhouette, modest padding, truly transparent exterior, detail visible at 220 pixels. Native PNG size."
+      }
+    },
+    {
+      "title": "Scrap of Flesh",
+      "page_id": 3761,
+      "media_id": 5864,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scrap-of-flesh.png",
+      "master_commit": "837f84d03813bc2628b7b2252d886593ce81ea51",
+      "master_sha256": "4766adadd24c5ad4163f0c104917be8b17872f9e77ba7cce385bb0b32348284b",
+      "master_blob": "bd20e67d4ceec40f5ee24901ba319e845e4ff950",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create a single original transparent PNG featured illustration for the AngbandOS Wiki entry Scrap of Flesh. An unappetizing but non-graphic medieval emergency trail ration: one rough irregular thin strip of gray-brown dried jerky of unknown origin, seen as a food specimen, knobbly grain and wrinkled leathery edges. No blood, injury, body outline, living creature, bones, knife or cutting scene. No other objects, no steam. The reference is ONLY for crisp Leonardo da Vinci-inspired short hard-pencil graphite linework, with tightly spaced crosshatching, sharp contours and believable material. Do not copy the lantern or its stray marks. Neutral sepia graphite monochrome only; no added tint, drop shadow, words, paper matte or background. Full silhouette, modest padding, truly transparent exterior, detail visible at 220 pixels. Native PNG size."
+      }
+    },
+    {
+      "title": "Sip of Miruvor",
+      "page_id": 3766,
+      "media_id": 5863,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-sip-of-miruvor.png",
+      "master_commit": "837f84d03813bc2628b7b2252d886593ce81ea51",
+      "master_sha256": "bd0458cee2b525eed3b8a858fe29a3bec3e300b82bfe0f7587c981fde097d463",
+      "master_blob": "1732db7e81a0a112f0bff05b63a8cf1857815f88",
+      "width": 1221,
+      "height": 1289,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create a single original transparent PNG featured illustration for the AngbandOS Wiki entry Sip of Miruvor. An elegant original fantasy cordial study: a small tall slender light-metal and glass vessel with restrained flowing leafwork at the shoulder, paired with a tiny plain cordial cup showing a sip of clear liquid. One coherent compact silhouette. No runes, labels, fog, glow, or color tint. Different silhouette from Ents' wooden bowl and whisky flask. The reference is ONLY for crisp Leonardo da Vinci-inspired short hard-pencil graphite linework, with tightly spaced crosshatching, sharp contours and believable material. Do not copy the lantern or its stray marks. Neutral sepia graphite monochrome only; no added tint, drop shadow, words, paper matte or background. Full silhouette, modest padding, truly transparent exterior, detail visible at 220 pixels. Native PNG size."
+      }
+    },
+    {
+      "title": "Slice of Meat",
+      "page_id": 3762,
+      "media_id": 5870,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-slice-of-meat.png",
+      "master_commit": "837f84d03813bc2628b7b2252d886593ce81ea51",
+      "master_sha256": "7b49e37dfd6cc11627f5ac84f862fcf453bb8feb46007ebca615901862b5e007",
+      "master_blob": "985c360ff64d1c01374cee10dc4e2f81b50baaa8",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create a single original transparent PNG featured illustration for the AngbandOS Wiki entry Slice of Meat. A single thick neat slice of dry salted pork for a traveler. Three-quarter view, visible fine meat grain and one narrow band of fat. Modest, filling cured food; no bone, glaze, blood, knife, cutting board, cloth, salt crystals outside the silhouette, or side objects. The reference is ONLY for crisp Leonardo da Vinci-inspired short hard-pencil graphite linework, with tightly spaced crosshatching, sharp contours and believable material. Do not copy the lantern or its stray marks. Neutral sepia graphite monochrome only; no added tint, drop shadow, words, paper matte or background. Full silhouette, modest padding, truly transparent exterior, detail visible at 220 pixels. Native PNG size."
+      }
+    },
+    {
+      "title": "Slime Mold",
+      "page_id": 3756,
+      "media_id": 5866,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-slime-mold.png",
+      "master_commit": "837f84d03813bc2628b7b2252d886593ce81ea51",
+      "master_sha256": "087fc50f2b6ec5cd0889f588e88f45a0eb9a8dd60fd27307944c3288be45dc99",
+      "master_blob": "661f63bc28ff1a3a66d9dec92bd2c1763a744e34",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create a single original transparent PNG featured illustration for the AngbandOS Wiki entry Slime Mold. A single unfamiliar small slime-mold colony, like a low creeping, many-lobed patch of gelatinous fungal growth with a handful of raised tiny nodules and veinlike folds, clearly not a capped mushroom. Deliberate contours and short dry pencil striations, isolated biological specimen with no rock, dirt, flooring, debris, broad soft edge or glow. Neutral sepia only. The reference is ONLY for crisp Leonardo da Vinci-inspired short hard-pencil graphite linework, with tightly spaced crosshatching, sharp contours and believable material. Do not copy the lantern or its stray marks. Neutral sepia graphite monochrome only; no added tint, drop shadow, words, paper matte or background. Full silhouette, modest padding, truly transparent exterior, detail visible at 220 pixels. Native PNG size."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Continue Food in live TOC order: Pint of Fine Wine #3763, Ration of Food #3760, Scrap of Flesh #3761, Sip of Miruvor #3766, Slice of Meat #3762, Slime Mold #3756, and Swig of Orcish Liquor #3770. Preserve approved art and launcher holds.",
+  "next_in_order": "Finish Food with Swig of Orcish Liquor #3770, then proceed to Gems and Metals #1803 and its missing entries in live TOC order. Preserve approved art and launcher holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -2785,16 +2899,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T03:00:48.122Z",
+    "verified_at": "2026-12-19T03:29:57.884Z",
     "pages": [
-      3767,
-      3764,
-      3757,
-      3755,
-      3759,
-      3768
+      3763,
+      3760,
+      3761,
+      3766,
+      3762,
+      3756
     ],
-    "art_commit": "71914aeb154c82299ca7f200666f0d97359d11e6",
+    "art_commit": "837f84d03813bc2628b7b2252d886593ce81ea51",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
