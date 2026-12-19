@@ -2623,10 +2623,124 @@
         "method": "Built-in ImageGen with approved lantern line reference; lossless exact-palette export",
         "prompt": "A single small wrinkled but sound apple: real antique fruit shape slightly flattened on one side, subtle wrinkles in the skin and a short stem in a dimple, three-quarter botanical specimen view, no leaf, slices, or extra fruit. No cast shadow, no table, no props. All warm neutral sepia, not red."
       }
+    },
+    {
+      "title": "Draught of the Ents",
+      "page_id": 3767,
+      "media_id": 5791,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-draught-of-the-ents.png",
+      "master_commit": "71914aeb154c82299ca7f200666f0d97359d11e6",
+      "master_sha256": "08bcf47d0cd627e21ced4415af00f60a68c3a8b3dc2191d35900dd005a27559d",
+      "master_blob": "0288d0fdb0284a61d93881c9fc4131f4516de5b6",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Preserved the subject and contours; cleared 3,925 isolated alpha=1 pixels outside the four-pixel subject-edge buffer, then verified alpha unchanged during the palette export.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One original transparent PNG featured illustration for the AngbandOS Wiki article Draught of the Ents. A clear draught in a hand-carved, shallow wooden drinking cup. The foot is gently gnarled, rim polished, restrained wood grain like twisting roots and a single leaf intaglio below the rim. Water-like liquid is visible from the slight top-down angle, with two crisp reflected lines, no glow, steam or floating leaves. Unique squat woodland vessel, no bottle, no surrounding foliage. Match the attached lantern only for precise short hard-pencil Renaissance graphite and charcoal linework, darker tight crosshatching, well-defined edges. Do not copy its stray strokes. Only neutral warm graphite and sepia, no color accent. No background/parchment grid, gray or white matte, cast shadow, labels, ornaments, smudge, or outlying strokes. True fully transparent exterior, preserve fine partial alpha on contours. Centered complete silhouette with modest padding, legible at 220 pixels over parchment. Use full native PNG resolution."
+      }
+    },
+    {
+      "title": "Flask of Whisky",
+      "page_id": 3764,
+      "media_id": 5793,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-flask-of-whisky.png",
+      "master_commit": "71914aeb154c82299ca7f200666f0d97359d11e6",
+      "master_sha256": "73c0f8dcc345c1d6d8456a78123f85636292f819c14e691ea1e01d59c8014fb6",
+      "master_blob": "a9ed518cf31d9f73ed85dcf59ad0ecfed06cac11",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One original transparent PNG featured illustration for the AngbandOS Wiki article Flask of Whisky. A closed old traveler’s whisky flask: flattened rectangular hammered pewter with softened corners, small screw cap, simple leather shoulder strap coiled flush against its side, with a shallow decorative border stamped into the metal. Draw a single unlabelled vessel from a slightly elevated three-quarter angle, no glass, no leather pouch, no text. Clearly different from a round ceramic oil jug. Match the attached lantern only for precise short hard-pencil Renaissance graphite and charcoal linework, darker tight crosshatching, well-defined edges. Do not copy its stray strokes. Only neutral warm graphite and sepia, no color accent. No background/parchment grid, gray or white matte, cast shadow, labels, ornaments, smudge, or outlying strokes. True fully transparent exterior, preserve fine partial alpha on contours. Centered complete silhouette with modest padding, legible at 220 pixels over parchment. Use full native PNG resolution."
+      }
+    },
+    {
+      "title": "Handful of Dried Fruits",
+      "page_id": 3757,
+      "media_id": 5795,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-handful-of-dried-fruits.png",
+      "master_commit": "71914aeb154c82299ca7f200666f0d97359d11e6",
+      "master_sha256": "253eaa26f3474477e6117b03fee2c327faf2cb3b260260a38f5c53b766f91f80",
+      "master_blob": "787b594bc748db726c74ba3f9498926f8b066ed5",
+      "width": 1417,
+      "height": 1110,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One original transparent PNG featured illustration for the AngbandOS Wiki article Handful of Dried Fruits. A very small irregular mound of chopped, sun-dried fruit, with curled slices and distinct leathery pieces of dried plum, pear and apple, gathered in the folds of a small opened knotted travel cloth. Show it from high three-quarter so each piece remains legible at thumbnail size. No fresh fruit, plate, bread, or surrounding object. Match the attached lantern only for precise short hard-pencil Renaissance graphite and charcoal linework, darker tight crosshatching, well-defined edges. Do not copy its stray strokes. Only neutral warm graphite and sepia, no color accent. No background/parchment grid, gray or white matte, cast shadow, labels, ornaments, smudge, or outlying strokes. True fully transparent exterior, preserve fine partial alpha on contours. Centered complete silhouette with modest padding, legible at 220 pixels over parchment. Use full native PNG resolution."
+      }
+    },
+    {
+      "title": "Hard Biscuit",
+      "page_id": 3755,
+      "media_id": 5796,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hard-biscuit.png",
+      "master_commit": "71914aeb154c82299ca7f200666f0d97359d11e6",
+      "master_sha256": "73b991ea5f939f2b9e4775f043e2b266575765bf49c492c92ebfd0a96434ec44",
+      "master_blob": "055377215506247d8f5a1bdea3bea53308897a27",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One original transparent PNG featured illustration for the AngbandOS Wiki article Hard Biscuit. One thick, tough, rustic rye biscuit, unusually hard and hand-cut into a rounded rectangle, with pinprick indentations, rough baked pores and a small chipped edge. Three-quarter view against transparent space, with no crumbs beyond the biscuit, no plates, and no other food; matte grainy baked surface not a frosted cookie. Match the attached lantern only for precise short hard-pencil Renaissance graphite and charcoal linework, darker tight crosshatching, well-defined edges. Do not copy its stray strokes. Only neutral warm graphite and sepia, no color accent. No background/parchment grid, gray or white matte, cast shadow, labels, ornaments, smudge, or outlying strokes. True fully transparent exterior, preserve fine partial alpha on contours. Centered complete silhouette with modest padding, legible at 220 pixels over parchment. Use full native PNG resolution."
+      }
+    },
+    {
+      "title": "Honey-cake",
+      "page_id": 3759,
+      "media_id": 5792,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-honey-cake.png",
+      "master_commit": "71914aeb154c82299ca7f200666f0d97359d11e6",
+      "master_sha256": "4c1bd0951f241ebbcbc24af2021530320a62b5af057b98f49c8bd69e68ad6b88",
+      "master_blob": "6da89f8e9ec2df496d720116d393fb5864173d41",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One original transparent PNG featured illustration for the AngbandOS Wiki article Honey-cake. One small wedge of twice-baked wheat honey-cake with embedded rough nut pieces visible at its cut face and a darker crisp crust. Old medieval travel cake without frosting, plate, jar, honey pour, or decoration. The low wedge silhouette and irregular interior nuts should be distinct from a biscuit and bread. Match the attached lantern only for precise short hard-pencil Renaissance graphite and charcoal linework, darker tight crosshatching, well-defined edges. Do not copy its stray strokes. Only neutral warm graphite and sepia, no color accent. No background/parchment grid, gray or white matte, cast shadow, labels, ornaments, smudge, or outlying strokes. True fully transparent exterior, preserve fine partial alpha on contours. Centered complete silhouette with modest padding, legible at 220 pixels over parchment. Use full native PNG resolution."
+      }
+    },
+    {
+      "title": "Piece of Elvish Waybread",
+      "page_id": 3768,
+      "media_id": 5790,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-piece-of-elvish-waybread.png",
+      "master_commit": "71914aeb154c82299ca7f200666f0d97359d11e6",
+      "master_sha256": "fa5773503fe3478c941161f391eee22fe6baaf86811cadafb9839f897769a2d4",
+      "master_blob": "c73c553660b107254a21dc80ecb5c3a1fba0eab9",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One original transparent PNG featured illustration for the AngbandOS Wiki article Piece of Elvish Waybread. An original fantasy trail cake: thin square Elvish waybread, roughly thumb-thick, wrapped around the base with a single clean folded broad veined leaf, one corner of the wrapper folded back to reveal its pale fine-crumb surface. Draw in a small centered three-quarter view, no text, elven characters or extra food. Crisp treatise-style leaf veins and fine short pencil marks. Match the attached lantern only for precise short hard-pencil Renaissance graphite and charcoal linework, darker tight crosshatching, well-defined edges. Do not copy its stray strokes. Only neutral warm graphite and sepia, no color accent. No background/parchment grid, gray or white matte, cast shadow, labels, ornaments, smudge, or outlying strokes. True fully transparent exterior, preserve fine partial alpha on contours. Centered complete silhouette with modest padding, legible at 220 pixels over parchment. Use full native PNG resolution."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Dungeons and Flasks and Fuel complete. Food overview and Apple done. Continue with Draught of the Ents #3767, Flask of Whisky #3764, Handful of Dried Fruits #3757, Hard Biscuit #3755, Honey-cake #3759, and Piece of Elvish Waybread #3768 in live TOC order. Preserve launcher holds.",
+  "next_in_order": "Continue Food in live TOC order: Pint of Fine Wine #3763, Ration of Food #3760, Scrap of Flesh #3761, Sip of Miruvor #3766, Slice of Meat #3762, Slime Mold #3756, and Swig of Orcish Liquor #3770. Preserve approved art and launcher holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -2671,16 +2785,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T02:31:07.179Z",
+    "verified_at": "2026-12-19T03:00:48.122Z",
     "pages": [
-      4188,
-      4190,
-      1785,
-      2486,
-      1862,
-      3758
+      3767,
+      3764,
+      3757,
+      3755,
+      3759,
+      3768
     ],
-    "art_commit": "15b6efa77920c6454d123b7b2bb242765ee6587a",
+    "art_commit": "71914aeb154c82299ca7f200666f0d97359d11e6",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
