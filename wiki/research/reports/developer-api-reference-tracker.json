@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T01:07:39.963Z",
+  "verified_at": "2026-12-19T01:41:58.084Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "7b8455db89342aad6e308ca046c7235b8185fbd9",
+    "sidebar_hash": "e9ed709ae984a44470341e0ea3872b9251397079",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "7b8455db89342aad6e308ca046c7235b8185fbd9"
+    "sidebar_content_hash": "e9ed709ae984a44470341e0ea3872b9251397079"
   },
   "legacy_templates": {
     "888": "article",
@@ -2068,6 +2068,165 @@
           "AngbandOS.Core/Singletons/SummonScript.cs",
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
         ]
+      },
+      {
+        "title": "DamageLearnedKnowledgeGameConfiguration",
+        "slug": "damage-learned-knowledge-game-configuration",
+        "wp_id": 5663,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5663&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/DamageLearnedKnowledge.cs",
+          "AngbandOS.Core/Singletons/LearnedKnowledge.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "DurationLearnedKnowledgeGameConfiguration",
+        "slug": "duration-learned-knowledge-game-configuration",
+        "wp_id": 5664,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5664&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/DurationLearnedKnowledge.cs",
+          "AngbandOS.Core/Singletons/LearnedKnowledge.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "ExperienceLearnedKnowledgeGameConfiguration",
+        "slug": "experience-learned-knowledge-game-configuration",
+        "wp_id": 5665,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5665&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "RangeLearnedKnowledgeGameConfiguration",
+        "slug": "range-learned-knowledge-game-configuration",
+        "wp_id": 5662,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5662&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/RangeLearnedKnowledge.cs",
+          "AngbandOS.Core/Singletons/LearnedKnowledge.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "RechargeItemScriptGameConfiguration",
+        "slug": "recharge-item-script-game-configuration",
+        "wp_id": 5666,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5666&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/RechargeItemScript.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "RenderMessageScriptGameConfiguration",
+        "slug": "render-message-script-game-configuration",
+        "wp_id": 5668,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5668&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/RenderMessageScript.cs",
+          "AngbandOS.Core/Singletons/UniversalScript.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "TeleportSelfScriptGameConfiguration",
+        "slug": "teleport-self-script-game-configuration",
+        "wp_id": 5669,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5669&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/TeleportSelfScript.cs",
+          "AngbandOS.Core/Singletons/UniversalScript.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "TimerScriptGameConfiguration",
+        "slug": "timer-script-game-configuration",
+        "wp_id": 5667,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5667&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/TimerScript.cs",
+          "AngbandOS.Core/Singletons/Timer.cs",
+          "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2076,14 +2235,13 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "DamageLearnedKnowledgeGameConfiguration",
-      "DurationLearnedKnowledgeGameConfiguration",
-      "ExperienceLearnedKnowledgeGameConfiguration",
-      "RangeLearnedKnowledgeGameConfiguration",
-      "RechargeItemScriptGameConfiguration",
-      "RenderMessageScriptGameConfiguration",
-      "TeleportSelfScriptGameConfiguration",
-      "TimerScriptGameConfiguration"
+      "DungeonGameConfiguration",
+      "DungeonGuardianGameConfiguration",
+      "TownGameConfiguration",
+      "VaultGameConfiguration",
+      "TileGameConfiguration",
+      "ViewGameConfiguration",
+      "HelpGroupGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -2106,16 +2264,17 @@
       "wiki/api-reference/race-class-and-outfit-configuration-api.json",
       "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
       "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
-      "wiki/api-reference/projectile-and-monster-spell-configuration-api.json"
+      "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+      "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
-      "verified_at": "2026-12-19T01:07:39.963Z",
-      "new_types": 7,
-      "new_members": 194,
-      "type_count": 110,
-      "member_count": 993,
-      "scope": "Seven source-verified projectile, graphic, monster spell and summoning configuration types. Checked exact declarations, shared monster casting metadata, target paths and runtime differences, without executing gameplay."
+      "source": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+      "verified_at": "2026-12-19T01:41:58.084Z",
+      "new_types": 8,
+      "new_members": 19,
+      "type_count": 118,
+      "member_count": 1012,
+      "scope": "Learned damage, duration, experience routing and range configurations; rechargeable-item, message, player-teleport, and timer scripts. Checked exact declarations, persisted defaults, adapter behavior, and readbacks."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
