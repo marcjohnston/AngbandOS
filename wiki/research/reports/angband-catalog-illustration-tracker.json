@@ -8041,10 +8041,395 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. A luminous blue dragon bat with a long pointed tail and wide, triangular outspread bat wings. The membranes and dorsal hide are predominantly a light, smoky slate-blue tint, fully hatched rather than filled solid. Fine cream highlights, wing bones and claws, pale belly and face remain neutral sepia. No blue halo or glow extending beyond silhouette."
       }
+    },
+    {
+      "title": "blue ooze",
+      "page_id": 5409,
+      "media_id": 6825,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blue-ooze.png",
+      "master_commit": "411cc45b555f464304886f03cc1be61c9dc4dd52",
+      "master_sha256": "9926768982af791d0c2033214ced12f2936f2f3b15cce278681284e2e8de72b4",
+      "master_blob": "95ab6a592ee6d77456d2c053a8887dced7568d52",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 9369 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Blue exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 5129/5760 (89.0%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "mask_polygons_native": "0,0 1769,0 1769,882 0,882",
+        "excluded_polygons_native": [],
+        "source_classifier": "u.r-u.b <= 12/255 && u.g-u.b <= 8/255",
+        "scope": "Representative samples distributed across the continuous ooze body.",
+        "sample_coverage_pct": 89,
+        "representative_samples": [
+          [
+            "24x24+128+581",
+            533,
+            576
+          ],
+          [
+            "24x24+324+516",
+            576,
+            576
+          ],
+          [
+            "24x24+506+427",
+            545,
+            576
+          ],
+          [
+            "24x24+712+259",
+            534,
+            576
+          ],
+          [
+            "24x24+922+343",
+            571,
+            576
+          ],
+          [
+            "24x24+1132+333",
+            395,
+            576
+          ],
+          [
+            "24x24+1356+417",
+            494,
+            576
+          ],
+          [
+            "24x24+1524+375",
+            329,
+            576
+          ],
+          [
+            "24x24+894+553",
+            576,
+            576
+          ],
+          [
+            "24x24+1290+576",
+            576,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. Blue ooze: broad and low slowly creeping irregular puddle of viscous slate-blue jelly, one downcurved leading lip, shallow scalloped folds on one continuous shape; no eyes, no face. Light dusty slate-blue is the leading hue across the gelatinous mass, warm neutral hatch accents, restrained ink-wash tint."
+      }
+    },
+    {
+      "title": "blue worm mass",
+      "page_id": 5405,
+      "media_id": 6822,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blue-worm-mass.png",
+      "master_commit": "411cc45b555f464304886f03cc1be61c9dc4dd52",
+      "master_sha256": "89cbb0043e912ae2957ade70256fea6a5b2f1c8eb76713f209e1a99ec1646abe",
+      "master_blob": "0254a507252f8ffea1baa67c75cbcb05d2c7b476",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 718 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified. Also removed 773 isolated alpha 1–2 exterior specks beyond the main silhouette.",
+      "palette": "Exact approved base sepia; Blue exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 7690/8640 (89.0%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "mask_polygons_native": "0,0 1532,0 1532,1020 0,1020",
+        "excluded_polygons_native": [],
+        "source_classifier": "u.r-u.b <= 19/255 && u.g-u.b <= 11/255",
+        "scope": "Representative samples distributed across the visible bodies of the intertwined worms.",
+        "sample_coverage_pct": 89,
+        "representative_samples": [
+          [
+            "24x24+138+700",
+            477,
+            576
+          ],
+          [
+            "24x24+259+591",
+            554,
+            576
+          ],
+          [
+            "24x24+433+393",
+            557,
+            576
+          ],
+          [
+            "24x24+615+146",
+            564,
+            576
+          ],
+          [
+            "24x24+720+368",
+            469,
+            576
+          ],
+          [
+            "24x24+918+194",
+            415,
+            576
+          ],
+          [
+            "24x24+978+385",
+            520,
+            576
+          ],
+          [
+            "24x24+1071+506",
+            528,
+            576
+          ],
+          [
+            "24x24+1277+587",
+            491,
+            576
+          ],
+          [
+            "24x24+1164+725",
+            524,
+            576
+          ],
+          [
+            "24x24+1027+611",
+            572,
+            576
+          ],
+          [
+            "24x24+796+878",
+            498,
+            576
+          ],
+          [
+            "24x24+703+648",
+            498,
+            576
+          ],
+          [
+            "24x24+425+797",
+            487,
+            576
+          ],
+          [
+            "24x24+1334+818",
+            536,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. Blue worm mass: a single mound of distinct overlapping earthworm-like creatures deliberately braided into an organic mound, varied tapered ends and segmented bodies. Calm natural-history specimen, no gore. Light dusty slate-blue muted tint distributed across the worm bodies, separate from warm neutral pencil outlines and bright edge highlights."
+      }
+    },
+    {
+      "title": "blue yeek",
+      "page_id": 5348,
+      "media_id": 6821,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blue-yeek.png",
+      "master_commit": "411cc45b555f464304886f03cc1be61c9dc4dd52",
+      "master_sha256": "a53f81725960bd2c1ef28689b82d167fea21dc8e79caa619bfcf6f0933616370",
+      "master_blob": "55909a42c725df49596cbb680e61aaceeb29d5ca",
+      "width": 1122,
+      "height": 1402,
+      "alpha": "Removed 3349 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Blue exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 8203/9216 (89.0%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "mask_polygons_native": "436,203 565,144 620,63 805,52 904,162 937,188 963,369 797,413 709,362 613,336 543,325|550,362 668,387 723,376 668,461 594,509 543,454|266,457 328,472 399,454 406,509 347,583 354,649 410,797 454,878 472,985 388,1015 321,922 292,808 255,708 229,631|723,517 771,502 786,616 834,719 849,845 867,937 812,1022 746,1022 731,970 738,852 683,731 661,653|236,1026 310,1052 373,1070 354,1184 340,1284 402,1313 447,1376 358,1398 225,1395 196,1325 225,1265 218,1151|528,1015 620,1007 694,981 642,1140 605,1243 653,1277 775,1310 797,1365 679,1372 539,1343 480,1295 483,1181",
+        "excluded_polygons_native": [],
+        "source_classifier": "u.r-u.b <= 19/255 && u.g-u.b <= 11/255",
+        "scope": "Representative samples across exposed face, ears, neck, forearms, hands and legs, excluding the cloth wrap and head hair.",
+        "sample_coverage_pct": 89,
+        "representative_samples": [
+          [
+            "24x24+697+110",
+            543,
+            576
+          ],
+          [
+            "24x24+789+161",
+            496,
+            576
+          ],
+          [
+            "24x24+815+279",
+            517,
+            576
+          ],
+          [
+            "24x24+571+232",
+            374,
+            576
+          ],
+          [
+            "24x24+608+416",
+            268,
+            576
+          ],
+          [
+            "24x24+298+519",
+            547,
+            576
+          ],
+          [
+            "24x24+283+612",
+            560,
+            576
+          ],
+          [
+            "24x24+335+726",
+            558,
+            576
+          ],
+          [
+            "24x24+383+855",
+            563,
+            576
+          ],
+          [
+            "24x24+722+600",
+            498,
+            576
+          ],
+          [
+            "24x24+774+778",
+            557,
+            576
+          ],
+          [
+            "24x24+782+892",
+            524,
+            576
+          ],
+          [
+            "24x24+276+1124",
+            571,
+            576
+          ],
+          [
+            "24x24+291+1283",
+            557,
+            576
+          ],
+          [
+            "24x24+560+1117",
+            510,
+            576
+          ],
+          [
+            "24x24+567+1253",
+            560,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. Blue yeek: solitary tiny fantasy humanoid with subtly long ears, broad nose and hunched shoulders, clothed in a plain coarse sepia wrap, nothing in hands. Light dusty slate-blue tint covering exposed skin on face, hands and feet. Clearly distinct from an elf, a small sturdy unfamiliar dungeon creature; calm natural history pose."
+      }
+    },
+    {
+      "title": "bodak",
+      "page_id": 5971,
+      "media_id": 6823,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bodak.png",
+      "master_commit": "411cc45b555f464304886f03cc1be61c9dc4dd52",
+      "master_sha256": "8f761cabe69751cd3c221e2b66927daa3b49363ac122d4cfb1216b922788922a",
+      "master_blob": "a8c569130377529211fecb13ad0b66b50bfe7577",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 4629 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. Bodak: one human-shaped creature made entirely from twisted tongues of flame rendered as dark graphite / warm sepia curved short strokes, no actual color, an upright motionless figure with abstract calm features. No fire beyond the figure, no smoke."
+      }
+    },
+    {
+      "title": "boil-covered wretch",
+      "page_id": 5193,
+      "media_id": 6826,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-boil-covered-wretch.png",
+      "master_commit": "411cc45b555f464304886f03cc1be61c9dc4dd52",
+      "master_sha256": "0ea46661f36583fd20dba570c237df4ac3da59f3475ccb4367cf496ef7f6dd49",
+      "master_blob": "55aa121ea6455f5b9090c28f06b6f9d4a7303da5",
+      "width": 1256,
+      "height": 1325,
+      "alpha": "18 px transparent padding added without resizing or cropping any art; exterior alpha=1 cleanup only.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. Boil-covered wretch: an adult fantasy town resident in humble heavy layered medieval clothing, waist-up with neutral demeanor, a few modest non-graphic bumps visible on cheeks and forehead. No injury, blood, stains, caricature or color accents; simple dark short hatch strokes. Respectful depiction."
+      }
+    },
+    {
+      "title": "Boldor, King of the Yeeks",
+      "page_id": 5610,
+      "media_id": 6824,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-boldor-king-of-the-yeeks.png",
+      "master_commit": "411cc45b555f464304886f03cc1be61c9dc4dd52",
+      "master_sha256": "3eeb89be2dae831ce52721d169a384ffb1918f5561f19f21503a200abaf3640b",
+      "master_blob": "a6e5811061de04946f804330043f5e9b3e9109b1",
+      "width": 1171,
+      "height": 1343,
+      "alpha": "Removed 2812 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. Boldor King of the Yeeks: solitary small fantasy humanoid leader with broad cheekbones and slightly long ears, seated upright without throne, wearing a weathered cloth mantle and simple crown of carved stone, expressive confident face. Sepia only; no hand-held implements, text or further figures."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: blue ooze #5409, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: Bolg #5733, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -8132,16 +8517,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T21:31:22.107Z",
+    "verified_at": "2026-12-19T21:59:46.371Z",
     "pages": [
-      5509,
-      5304,
-      5192,
-      5400,
-      5616,
-      5746
+      5409,
+      5405,
+      5348,
+      5971,
+      5193,
+      5610
     ],
-    "art_commit": "8cc2c7787c6ad58e166e5d7bfbdd6771ce2f0db3",
+    "art_commit": "411cc45b555f464304886f03cc1be61c9dc4dd52",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
