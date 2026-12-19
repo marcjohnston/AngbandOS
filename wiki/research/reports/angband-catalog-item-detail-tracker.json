@@ -45003,8 +45003,8 @@
     }
   ],
   "queue_next": [
-    "Final editorial reconciliation of existing roster collation, class overview presentation and exclusions; no remaining source-backed detail inventory from the current scope.",
-    "Continue separate Catalog illustration schedule; no production promotion."
+    "Catalog inventory and presentation reconciled. Continue separate illustration schedule; no production promotion.",
+    "Use unneeded Catalog content slots for the remaining Variant Directory research."
   ],
   "verification": "All 1,446 inventoried native detail drafts and the separate Charisma addition are linked on Wiki QA. The 96-vault child roster and ASCII layout text were read back; all 369 player item base kinds and 138 fixed artifacts reconcile against pinned source. Remaining work is presentation audit, not article creation.",
   "property_details_rollout": {
@@ -46356,5 +46356,299 @@
       3685
     ],
     "status": "Helms, Shields and Hard Armor verified on creation; Gloves and Dragon Armor verified corrections. Audit remaining existing classes for omissions or conflicts."
+  },
+  "final_presentation_reconciliation": {
+    "date": "2026-12-19",
+    "status": "complete",
+    "site": "Wiki QA",
+    "pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+    "native_detail_pages": 1446,
+    "owner_approved_angbandos_additions": [
+      4061
+    ],
+    "overview_pages": 44,
+    "sidebar_artifact_markers": 138,
+    "sidebar_hash": "c2633d33730762e75cf8790708868d36c3877780",
+    "overview_property_tables_added": [
+      4188,
+      4189,
+      4191
+    ],
+    "sidebar_rosters_sorted": [
+      1750,
+      2665,
+      1890,
+      4191
+    ],
+    "overview_rosters_sorted": [
+      1750,
+      2665,
+      1890,
+      4191
+    ],
+    "overview_rosters": [
+      {
+        "id": 1801,
+        "linked_articles": 6,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1783,
+        "linked_articles": 9,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1750,
+        "linked_articles": 22,
+        "fixed_artifacts": 5,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2678,
+        "linked_articles": 5,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2671,
+        "linked_articles": 12,
+        "fixed_artifacts": 6,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1780,
+        "linked_articles": 11,
+        "fixed_artifacts": 6,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1774,
+        "linked_articles": 9,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1788,
+        "linked_articles": 6,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2676,
+        "linked_articles": 11,
+        "fixed_artifacts": 7,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2673,
+        "linked_articles": 7,
+        "fixed_artifacts": 4,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1806,
+        "linked_articles": 5,
+        "fixed_artifacts": 2,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2682,
+        "linked_articles": 5,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2679,
+        "linked_articles": 15,
+        "fixed_artifacts": 3,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 4188,
+        "linked_articles": 1,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1785,
+        "linked_articles": 1,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1862,
+        "linked_articles": 14,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1803,
+        "linked_articles": 11,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2675,
+        "linked_articles": 14,
+        "fixed_artifacts": 9,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1747,
+        "linked_articles": 0,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2665,
+        "linked_articles": 27,
+        "fixed_artifacts": 14,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2677,
+        "linked_articles": 19,
+        "fixed_artifacts": 7,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2674,
+        "linked_articles": 11,
+        "fixed_artifacts": 7,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1773,
+        "linked_articles": 5,
+        "fixed_artifacts": 3,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1890,
+        "linked_articles": 623,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2689,
+        "linked_articles": 12,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2683,
+        "linked_articles": 5,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2662,
+        "linked_articles": 35,
+        "fixed_artifacts": 19,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1861,
+        "linked_articles": 41,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1772,
+        "linked_articles": 2,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1805,
+        "linked_articles": 11,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1875,
+        "linked_articles": 36,
+        "fixed_artifacts": 6,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1864,
+        "linked_articles": 25,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1865,
+        "linked_articles": 39,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2681,
+        "linked_articles": 5,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2672,
+        "linked_articles": 13,
+        "fixed_artifacts": 7,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2680,
+        "linked_articles": 8,
+        "fixed_artifacts": 3,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1891,
+        "linked_articles": 163,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1863,
+        "linked_articles": 24,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1804,
+        "linked_articles": 8,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 2663,
+        "linked_articles": 44,
+        "fixed_artifacts": 30,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 4189,
+        "linked_articles": 1,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 4191,
+        "linked_articles": 96,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      },
+      {
+        "id": 1860,
+        "linked_articles": 30,
+        "fixed_artifacts": 0,
+        "verified_all_links_present": true
+      }
+    ],
+    "exceptions": "Abilities sidebar is alphabetical; overview retains the five vanilla stats separate from explicitly labeled AngbandOS Charisma as required. Gods retains a native scope note without inventing entries. No standalone ego or fixed artifact Catalog index; monster depth and spell progression reference tables are not re-ordered.",
+    "presentation": "All 44 root/class overviews have native Property / Details tables and synced breadcrumb. The two existing templates share breadcrumb, article metadata and footer parts. Existing templates, featured images, draft statuses, detail content and production were untouched.",
+    "verification": "Verified live sidebar exact readback and edited pages in edit/view; reconciled links against the prior source inventory.",
+    "collation": "Word-by-word displayed-title alphabetization; ignore decorative punctuation, compare numeric segments naturally, keep Table of Contents first and fixed artifacts after ordinary entries. Preserve draft IDs and the sidebar’s existing marker/ARIA markup."
   }
 }
