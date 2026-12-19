@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T22:08:00.695Z",
+  "checked": "2026-12-19T22:36:42.111Z",
   "method": "Creator-controlled branch compare for MITZEband; repository identities and branch evidence; archive and legacy-link checks for held candidates.",
   "documented": {
     "name": "MITZEband",
@@ -14,13 +14,10 @@
     {
       "name": "Flavorband",
       "source": "https://www.roguebasin.com/index.php/Flavor_Angband",
-      "lead": "RogueBasin identifies Jens Baader, PernAngband 5.0.1 and the Punk modifier, with r2 dated September 30, 2001. The author URL redirects to generic hosting and the Blueyonder page is unavailable; treat the precise date and implementation as secondary-only until a primary archive is found.",
-      "historical_url": "https://people.freenet.de/skid2001"
-    },
-    {
-      "name": "Smutiband",
-      "source": "https://nickmcconnell.github.io/AngbandPlus/#download-most-recent-source",
-      "lead": "AngbandPlus lists the name without a link. Arkham Manor lists Smutiband 3.0 and SmutiZAngband separately, but identity/ancestry cannot be disambiguated from those names. The available FUNET archive root has no candidate package listed; SUNET is an unverified historical lead."
+      "lead": "Recovered the archived independent Blueyonder reference. Its named R2 Windows download, September 30, 2001 listing and PernAngband 5.0.1 parent corroborate the lead, but it is not the creator’s page or package. Wayback availability for the original flvang2.zip and author directory could not verify a capture, and neither a Blueyonder same-name package nor an attributable Usenet announcement was located. No new draft pending original evidence.",
+      "historical_url": "https://people.freenet.de/skid2001",
+      "archived_reference": "https://web.archive.org/web/20120502033413id_/http://www.angband.pwp.blueyonder.co.uk:80/flavor.html",
+      "package_lead": "http://people.freenet.de/skid2001/flvang2.zip"
     },
     {
       "name": "keigensouband",
@@ -36,6 +33,24 @@
       "package": "https://web.archive.org/web/20240324063813id_/http://www.ff7citadel.com/downloads/games/ff7ang.zip",
       "sha256": "f0013236c4ca8865918084086b12aed601882fda93deccc9a5a126f90c39e93c",
       "match_basis": "The original ZIP includes the 1.0.3 title screen, Ambigore's 1999 credit and Angband 2.8.3 base, game README and CHANGES.txt. Archive timestamps not promoted to release dates."
+    },
+    {
+      "name": "Smutiband",
+      "id": 6846,
+      "sha256": "3604e5f6cb8825fe681764607c336573d24bf594e90f4eb0dcffe3aa232754b2",
+      "source": "https://groups.google.com/g/rec.games.roguelike.angband/c/hQQmSAz1tok",
+      "package": "https://archive.org/details/ArchiveRL.7z",
+      "first_verified_announcement": "2002-05-20",
+      "parent": "Vanilla Angband 3.0.0"
+    },
+    {
+      "name": "SmutiZangband",
+      "id": 6847,
+      "sha256": "b1b68ca2b762eb57d09857bfff66dc471e771c3d7b3e174a2d5dc29be4b5d4bf",
+      "source": "https://groups.google.com/g/rec.games.roguelike.angband/c/92tM8y_dY5g",
+      "package": "https://archive.org/details/ArchiveRL.7z",
+      "first_verified_announcement": "2002-03-22",
+      "parent": "Zangband; creator documents separate 2.6.0 and 2.4.0-based editions"
     }
   ],
   "archive_recovery_next": {
@@ -70,6 +85,6 @@
         ]
       }
     ],
-    "remaining": "Compare record differences to upstream, inspect captured first-party pages for credits and dates, and decide profile for each on next run. No Flame/Flavorband zip entry found in this ArchiveRL edition."
+    "remaining": "Both packages verified and documented in Wiki QA. No executable run."
   }
 }

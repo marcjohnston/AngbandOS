@@ -168,10 +168,9 @@
     ],
     "angband_plus_catalogue": {
       "labels": 127,
-      "matched_to_page_labels": 122,
+      "matched_to_page_labels": 123,
       "open": [
-        "Flavorband",
-        "Smutiband"
+        "Flavorband"
       ],
       "report": "wiki/research/reports/variant-angbandplus-roster-reconciliation-2026-12-19.json"
     },
@@ -1921,7 +1920,10 @@
         "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
       ],
       "latest_evidence_gap": "RogueBasin identifies Jens Baader, PernAngband 5.0.1 and the Punk modifier, with r2 dated September 30, 2001. The author URL redirects to generic hosting and the Blueyonder page is unavailable; treat the precise date and implementation as secondary-only until a primary archive is found.",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-19",
+      "evidence_status": "Held for original package or attributable first-party record.",
+      "historical_mirror": "https://web.archive.org/web/20120502033413id_/http://www.angband.pwp.blueyonder.co.uk:80/flavor.html",
+      "package_lead": "http://people.freenet.de/skid2001/flvang2.zip"
     },
     {
       "name": "Frazband",
@@ -7300,20 +7302,46 @@
     },
     {
       "name": "Smutiband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "slug": "smutiband",
+      "wp_id": 6846,
+      "disposition": "qa-draft-linked",
+      "author": "Jack Kortkamp (Krom)",
+      "current_maintainer": null,
+      "current_version": "3.0 (archived)",
       "release_date": null,
-      "last_checked": "2026-12-19",
-      "latest_evidence_gap": "AngbandPlus lists the name without a link. Arkham Manor lists Smutiband 3.0 and SmutiZAngband separately, but identity/ancestry cannot be disambiguated from those names. The available FUNET archive root has no candidate package listed; SUNET is an unverified historical lead.",
+      "release_date_precision": "PC version 3.0 announced May 20, 2002; first version not verified",
+      "earliest_verified_public_announcement": "2002-05-20",
+      "last_maintained_date": null,
+      "parent_variant": "Vanilla Angband 3.0.0",
+      "classification": "Distinct historical packaged variant verified from the original game files and creator’s announcement. Binary not executed.",
+      "repository_url": null,
+      "website_url": "https://web.archive.org/web/20260101085710id_/https://www.angelfire.com/mac/kromgodosteel/",
+      "description": "Jack Kortkamp’s comic Angband 3.0.0 variant changes the playable classes and recasts monsters, shopkeepers and equipment.",
+      "notable_differences": [
+        "Five playable classes: The class file defines Barbarian, Druid, Shaolin Monk, Dark Rogue and Scout, each with its own stat and skill entries.",
+        "Recast town: The shopkeeper file replaces familiar shop owners with characters from popular culture alongside the author’s Krom character.",
+        "Comic dungeon and items: The creator’s announcement calls out new monsters and equipment, and the archived data carries its own lists for both."
+      ],
       "sources": [
         {
-          "label": "AngbandPlus catalogue label",
-          "url": "https://nickmcconnell.github.io/AngbandPlus/"
+          "label": "Creator’s May 2002 PC 3.0 announcement",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/hQQmSAz1tok"
+        },
+        {
+          "label": "Archived creator site and edition list",
+          "url": "https://web.archive.org/web/20260101085710id_/https://www.angelfire.com/mac/kromgodosteel/"
+        },
+        {
+          "label": "ArchiveRL v1.1: Smutiband 3.0 DOS package",
+          "url": "https://archive.org/details/ArchiveRL.7z"
         }
       ],
+      "original_package_sha256": "3604e5f6cb8825fe681764607c336573d24bf594e90f4eb0dcffe3aa232754b2",
       "research_files": [
-        "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
-      ]
+        "wiki/articles/angband-variants-directory/smutiband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6846&preview=true",
+      "last_checked": "2026-12-19"
     },
     {
       "name": "ElliPosChengband",
@@ -8127,6 +8155,49 @@
         "wiki/articles/angband-variants-directory/mitzeband.md"
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6818&preview=true",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "SmutiZangband",
+      "slug": "smutizangband",
+      "wp_id": 6847,
+      "disposition": "qa-draft-linked",
+      "author": "Jack Kortkamp (Krom); Scot Meyer contributed a separate edition",
+      "current_maintainer": null,
+      "current_version": "Unnumbered in the inspected archive",
+      "release_date": null,
+      "release_date_precision": "Macintosh version announced March 22, 2002",
+      "earliest_verified_public_announcement": "2002-03-22",
+      "last_maintained_date": null,
+      "parent_variant": "Zangband; creator documents separate 2.6.0 and 2.4.0-based editions",
+      "classification": "Distinct historical packaged variant verified from the original game files and creator’s announcement. Binary not executed.",
+      "repository_url": null,
+      "website_url": "https://web.archive.org/web/20260101085710id_/https://www.angelfire.com/mac/kromgodosteel/",
+      "description": "A comic Zangband derivative by Jack Kortkamp with rewritten monsters and equipment and more than one historical edition.",
+      "notable_differences": [
+        "Rewritten bestiary: Kortkamp’s announcement describes renamed creatures, individual descriptions and selected monster behavior changes. The archived monster file identifies the deepest antagonist as ELVIS, Lord of Darkness.",
+        "Equipment changes: The announcement describes changes to some armor and other items alongside the monster changes.",
+        "Alternate display edition: The author credits Scot Meyer with an edition using both 16×16 graphics and text symbols, distinct from the earlier build and from Smutiband 3.0."
+      ],
+      "sources": [
+        {
+          "label": "Creator’s March 2002 Macintosh announcement",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/92tM8y_dY5g"
+        },
+        {
+          "label": "Archived creator site describing the editions",
+          "url": "https://web.archive.org/web/20260101085710id_/https://www.angelfire.com/mac/kromgodosteel/"
+        },
+        {
+          "label": "ArchiveRL v1.1: separate SmutiZAngband package",
+          "url": "https://archive.org/details/ArchiveRL.7z"
+        }
+      ],
+      "original_package_sha256": "b1b68ca2b762eb57d09857bfff66dc471e771c3d7b3e174a2d5dc29be4b5d4bf",
+      "research_files": [
+        "wiki/articles/angband-variants-directory/smutizangband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6847&preview=true",
       "last_checked": "2026-12-19"
     }
   ],
@@ -9622,5 +9693,15 @@
     "classification": "Historical FFVIIband recovered through the original author's archived Citadel listing and ZIP",
     "linked_profile_count": 171,
     "sidebar_hash": "50d00a3cb6a3bfb5277518e181071cf64e494320"
+  },
+  "batch_86": {
+    "verified_at": "2026-12-19T22:36:42.111Z",
+    "linked": [
+      6846,
+      6847
+    ],
+    "classification": "Two distinct Kortkamp archival projects; original creator Usenet posts and game data",
+    "linked_profile_count": 173,
+    "sidebar_hash": "1ca621c95dcda9f72bfeaac34acd8fd685364c8f"
   }
 }
