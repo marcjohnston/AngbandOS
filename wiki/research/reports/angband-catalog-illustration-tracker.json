@@ -3630,10 +3630,105 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original single spot illustration for the Angband fantasy game wiki. One massive ceremonial fantasy smith's hammer of Aulë lying still at a modest diagonal, distinctive broad octagonal head, entirely round softened edges, embossed contour bands suggesting a mountain and inset angular forge ornament, dark hardwood haft. Scholarship illustration, no forged replicas or technical cuts. Leonardo da Vinci–inspired short hard-pencil and charcoal crosshatching, dark tight precise strokes, clear legible silhouette at small article size, warm sepia gray/brown only. Treat supplied reference as LINEWORK ONLY, never duplicate its lantern silhouette or ornaments. No scene, text, background matte, paper, outlying hatching, construction diagrams or measurements. Actual isolated RGBA cutout on true transparent background with zero-alpha corners and no cast shadow. Leave generous room around all sides."
       }
+    },
+    {
+      "title": "Lead-Filled Mace 'Turmil'",
+      "page_id": 4898,
+      "media_id": 6319,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lead-filled-mace-turmil.png",
+      "master_commit": "7a1e0056754f5e34a356901bf6b2d29baa557651",
+      "master_sha256": "592dbae4ce5c6c94db1a43adf411189f267bd389948cebc7771bdee19b29cea9",
+      "master_blob": "fb1169fcb9537fbd3a90c0b49ad81eeecc84adff",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 602 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original single-object collectible illustration for a medieval fantasy computer game encyclopedia, static study without figures, actions, blueprint, text or practical construction details. Turmil, a ceremonial mace of a mountain priest, intact tulip-bud shaped head with feathery frost-fern ornament incised into the solid surface, no real frost, narrow long stem with subtle waves, an austere clerical silhouette, at rest. Leonardo da Vinci-inspired short hard-pencil lines and close charcoal hatching, precise visible edges and no smudge. Use supplied reference only for line quality, never copy the lantern form. Strict sepia gray and brown monochrome only, not black or chromatic accents. True transparent native RGBA PNG, completely invisible exterior and corner pixels, no background paper, halo, cast shadow or stray marks. Whole subject inside the image with margin and readable over light parchment at 220 pixels."
+      }
+    },
+    {
+      "title": "Mace of Disruption 'Deathwreaker'",
+      "page_id": 4899,
+      "media_id": 6324,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mace-of-disruption-deathwreaker.png",
+      "master_commit": "7a1e0056754f5e34a356901bf6b2d29baa557651",
+      "master_sha256": "01064c905c0c23af3bd95d2816b1a3b85bea3f40cd83c1a87f722c58e074d701",
+      "master_blob": "8e68b8dee02cb46a9996968bfa3fc47e349fa3a2",
+      "width": 1448,
+      "height": 1086,
+      "alpha": "Removed 1744 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original single-object collectible illustration for a medieval fantasy computer game encyclopedia, static study without figures, actions, blueprint, text or practical construction details. Deathwreaker, one colossal otherworldly fantasy mace in stationary three quarter view, exaggerated rounded eight-lobed stone head with an embossed ancient crypt arch, three broad rings containing fine wave ornament, broad shaft in a bold diagonal. An archaic museum object, no damage or figures. Leonardo da Vinci-inspired short hard-pencil lines and close charcoal hatching, precise visible edges and no smudge. Use supplied reference only for line quality, never copy the lantern form. Strict sepia gray and brown monochrome only, not black or chromatic accents. True transparent native RGBA PNG, completely invisible exterior and corner pixels, no background paper, halo, cast shadow or stray marks. Whole subject inside the image with margin and readable over light parchment at 220 pixels."
+      }
+    },
+    {
+      "title": "Mighty Hammer 'Grond'",
+      "page_id": 4896,
+      "media_id": 6325,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mighty-hammer-grond.png",
+      "master_commit": "7a1e0056754f5e34a356901bf6b2d29baa557651",
+      "master_sha256": "5d7d442631682bd494509b12038e37fc6f19bea3d66a660740949fbfef8d3a0f",
+      "master_blob": "e5e6e74927ec5958f1ecbf642a6557dce40e7df4",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 3551 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original single-object collectible illustration for a medieval fantasy computer game encyclopedia, static study without figures, actions, blueprint, text or practical construction details. Grond, Morgoth's massive fantasy artifact hammer. A notably oversized rectangular near-black-sepia stone head with blunt beveled corners, heavily worked broad sides etched with an original interlaced underworld cloud design, one long dark haft and a modest engraved collar, static left-leaning diagonal. Only use sepia palette, not a color theme; no smoke, embers or violence. Leonardo da Vinci-inspired short hard-pencil lines and close charcoal hatching, precise visible edges and no smudge. Use supplied reference only for line quality, never copy the lantern form. Strict sepia gray and brown monochrome only, not black or chromatic accents. True transparent native RGBA PNG, completely invisible exterior and corner pixels, no background paper, halo, cast shadow or stray marks. Whole subject inside the image with margin and readable over light parchment at 220 pixels."
+      }
+    },
+    {
+      "title": "Quarterstaff 'Eriril'",
+      "page_id": 4893,
+      "media_id": 6320,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quarterstaff-eriril.png",
+      "master_commit": "7a1e0056754f5e34a356901bf6b2d29baa557651",
+      "master_sha256": "9d292daa2a9f1322aa365d86f166beb141bf0433ffacf0256aa8e4afedb34acc",
+      "master_blob": "231c130d57a9365c0aec1372755aee0da21f6290",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 6741 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original single-object collectible illustration for a medieval fantasy computer game encyclopedia, static study without figures, actions, blueprint, text or practical construction details. Eriril, a slender wizard's quarterstaff, vertically oblique sweeping outline, two modest engraved collars and a modest oval engraved disk at its crown, a small abstract sight emblem carved into the disk, restrained ornament. No gold hue, light or radiating effects. Leonardo da Vinci-inspired short hard-pencil lines and close charcoal hatching, precise visible edges and no smudge. Use supplied reference only for line quality, never copy the lantern form. Strict sepia gray and brown monochrome only, not black or chromatic accents. True transparent native RGBA PNG, completely invisible exterior and corner pixels, no background paper, halo, cast shadow or stray marks. Whole subject inside the image with margin and readable over light parchment at 220 pixels."
+      }
+    },
+    {
+      "title": "Quarterstaff 'Nar-i-vagil'",
+      "page_id": 4894,
+      "media_id": 6322,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quarterstaff-nar-i-vagil.png",
+      "master_commit": "7a1e0056754f5e34a356901bf6b2d29baa557651",
+      "master_sha256": "01bd742012b0de1fcbc2cf1c49ac6659e33653bec4cd425b5b3892c9eca0098b",
+      "master_blob": "1e4915d063de62497f3cc96c551e0e11b3005f5f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1941 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original single-object collectible illustration for a medieval fantasy computer game encyclopedia, static study without figures, actions, blueprint, text or practical construction details. Nar-i-vagil, a fantasy quarterstaff with beautifully asymmetrical angular jewel setting near the taller end and leaf-carved hardwood. Two thin grip bands; intact very long staff shape seen diagonally. The central jewel and wood are all sepia, with facets shown through engraved shadows only. Leonardo da Vinci-inspired short hard-pencil lines and close charcoal hatching, precise visible edges and no smudge. Use supplied reference only for line quality, never copy the lantern form. Strict sepia gray and brown monochrome only, not black or chromatic accents. True transparent native RGBA PNG, completely invisible exterior and corner pixels, no background paper, halo, cast shadow or stray marks. Whole subject inside the image with margin and readable over light parchment at 220 pixels."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Lead-Filled Mace ‘Turmil’ #4898, Mace ‘Taratol’ #4892, and the subsequent eligible fixed artifacts in live TOC order. Preserve all documented illustration holds.",
+  "next_in_order": "Mace ‘Taratol’ #4892 needs a clean transparency proof. Then Quarterstaff of Olórin #4897 and Whip of Gothmog #4883; after the eligible Hafted Weapons pages, Hard Armor #2677. Preserve launcher, Morning Star, Ball-and-Chain and Flail holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3679,12 +3774,16 @@
     "hafted_morning_star": {
       "last_checked": "2026-12-19",
       "page_ids": [
-        4880
+        4880,
+        4889,
+        4890
       ],
       "titles": [
-        "Morning Star"
+        "Morning Star",
+        "Morning Star ‘Bloodspike’",
+        "Morning Star ‘Firestar’"
       ],
-      "state": "Unattempted. The native visual description is a haft, chain and steel ball, directly overlapping the prior declined Ball-and-Chain appearance. No featured media assigned.",
+      "state": "Unattempted. These entries share the named Morning Star base shape, which directly overlaps the declined Ball-and-Chain depiction. No featured media assigned.",
       "next": "Preserve leave-blank hold; continue independent entries."
     },
     "hafted_flails": {
@@ -3717,14 +3816,15 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T07:30:08.455Z",
+    "verified_at": "2026-12-19T08:01:56.234Z",
     "pages": [
-      4884,
-      4882,
-      4874,
-      4895
+      4898,
+      4899,
+      4896,
+      4893,
+      4894
     ],
-    "art_commit": "ade8d59d3cb0d138b842b81bef631cb5c62a08c2",
+    "art_commit": "7a1e0056754f5e34a356901bf6b2d29baa557651",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
