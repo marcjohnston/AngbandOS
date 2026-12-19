@@ -2955,7 +2955,12 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2067&preview=true",
       "last_checked": "2026-12-17",
-      "verified_scope": "Original developer material, archived source and contemporary records checked. Exact draft and scoped index/sidebar markup verified via WordPress readback. No signed-in visual or gameplay test."
+      "verified_scope": "Original developer material, archived source and contemporary records checked. Exact draft and scoped index/sidebar markup verified via WordPress readback. No signed-in visual or gameplay test.",
+      "continuation_profile": {
+        "name": "Kamband Termux",
+        "wp_id": 6520,
+        "finding": "Original archive dates and 2.1 release preserved; include link to independently maintained continuation."
+      }
     },
     {
       "name": "KAngband",
@@ -6840,6 +6845,60 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6316&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Kamband Termux",
+      "slug": "kamband-termux",
+      "disposition": "qa-draft-linked",
+      "wp_id": 6520,
+      "author": "RatScratcher (continuation); Ivan Tkatchev (original Kamband)",
+      "current_maintainer": "RatScratcher (repository maintainer)",
+      "current_version": "2.1.12 (source snapshot; no packaged release verified)",
+      "release_date": null,
+      "release_date_precision": "Port documented November 2025, exact first release unverified",
+      "last_maintained_date": "2026-07-17",
+      "last_maintenance_evidence": "July 17, 2026 (latest verified default-branch commit)",
+      "parent_variant": "Kamband 2.1",
+      "classification": "Public source continuation with verified changed gameplay",
+      "official_website": null,
+      "github_repository": "https://github.com/RatScratcher/Kamband-termux",
+      "source_commit": "ad9196385d543ae50d9fa261475943ffcfd11f01",
+      "description": "A Kamband 2.1 continuation that runs in Android’s Termux terminal and later adds its own dungeon-generation rules.",
+      "notable_differences": [
+        "Sector-based dungeon layout - Floor regions can use different builders, such as a shifting maze or a cavern. This is a change to the dungeon generator, not just a terminal display setting.",
+        "Android terminal support - The project documents playing with a curses interface in Termux instead of requiring a separate graphical Android client."
+      ],
+      "sources": [
+        {
+          "label": "Maintainer’s documented November 2025 port",
+          "url": "https://github.com/RatScratcher/Kamband-termux/blob/660f757f531e923e2f7072573b757cbdf3a76d2c/README"
+        },
+        {
+          "label": "Early generator before sector-based layouts",
+          "url": "https://github.com/RatScratcher/Kamband-termux/blob/660f757f531e923e2f7072573b757cbdf3a76d2c/src/generate.c"
+        },
+        {
+          "label": "Sector assignment and special layout builders",
+          "url": "https://github.com/RatScratcher/Kamband-termux/blob/ad9196385d543ae50d9fa261475943ffcfd11f01/src/generate.c#L6589-L6693"
+        },
+        {
+          "label": "Source version 2.1.12",
+          "url": "https://github.com/RatScratcher/Kamband-termux/blob/ad9196385d543ae50d9fa261475943ffcfd11f01/src/defines.h#L42-L50"
+        },
+        {
+          "label": "Latest default-branch commit verified",
+          "url": "https://github.com/RatScratcher/Kamband-termux/commit/ad9196385d543ae50d9fa261475943ffcfd11f01"
+        },
+        {
+          "label": "GitHub releases",
+          "url": "https://github.com/RatScratcher/Kamband-termux/releases"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/kamband-termux.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6520&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -6881,7 +6940,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T07:40:59.337Z",
+  "last_qa_verification": "2026-12-19T09:37:11.631Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -7978,6 +8037,42 @@
     "next_lead": {
       "name": "Continue evidence on Japanese and historical source snapshots",
       "basis": "Separate named gameplay forks from frontend/collection projects; continue author archive checks for Hengband_mod and Legendband without inferring release dates from source alone."
+    }
+  },
+  "batch_67": {
+    "scope": "Kamband continuation, client and rename reconciliation; historical archive search",
+    "page_ids": [
+      6520
+    ],
+    "sidebar_content_hash_at_write": "162666010c5cad03c2b513aafbd5ab5f281d0d26",
+    "verification": "150 canonical profiles, variant page and index rendered; exact sidebar and reciprocal Kamband cross-link verified.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/kamband-termux.md"
+    ],
+    "candidate_notes": {
+      "KambandTermux": {
+        "decision": "Independent continuation profile",
+        "original_snapshot_2025": "Android terminal compatibility; no sector generator",
+        "verified_2026_snapshot": "ad9196385d543ae50d9fa261475943ffcfd11f01",
+        "proof": "Current floor generator chooses sector types and invokes distinct builders; compared against original public source. No binaries or first packaged release verified.",
+        "scope_limit": "Biome label support exists but do not claim generation or use of those biome labels without assignments."
+      },
+      "HengbandTouhouKatteban": {
+        "decision": "No new article; canonical Gensouband #2014 already recognizes older Japanese name and distinguishes community translation.",
+        "source": "https://github.com/Cryomaniac13/hengband-touhou-katteban-en"
+      },
+      "Utumno": {
+        "decision": "Historical lead only. Contemporary FAQ supports Matt Craighead, separately playable real-time adaptation and 1.0a5, but present original build and author-owned first release record unverified.",
+        "source": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+      },
+      "Angband3D": {
+        "decision": "The developer identifies it as a frontend backed by multiple separately identifiable authoritative engines; retain as frontend lead, no separate Angband ruleset article on that evidence.",
+        "source": "https://github.com/ThunderbearStudios/angband3d"
+      },
+      "ScalAngband": {
+        "decision": "Developer describes a Scala game inspired by Angband, not an established fork; leave as related project. No first packaged release inferred from commit dates.",
+        "source": "https://github.com/smileyy/scalangband"
+      }
     }
   }
 }
