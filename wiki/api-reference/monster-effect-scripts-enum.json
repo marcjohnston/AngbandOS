@@ -1,0 +1,1145 @@
+{
+  "scope": "One public enum and 71 values. Internal handlers are implementation evidence, not a public SDK.",
+  "SourceCommitSha": "ccc55d1e1eb84496334975c62fcac968c082dc37",
+  "VerifiedCommitSha": "ccc55d1e1eb84496334975c62fcac968c082dc37",
+  "verified_against_dev_blobs_at": "ccc55d1e1eb84496334975c62fcac968c082dc37",
+  "standards": [
+    {
+      "path": "Markdowns/wiki-research-standards.md",
+      "sha": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
+    },
+    {
+      "path": "Markdowns/wiki-content-and-publishing-architecture.md",
+      "sha": "312576853f6d1408e5b682143a3c361baab4348c"
+    },
+    {
+      "path": "Markdowns/wiki-article-versioning.md",
+      "sha": "796f49f4d4b6588c3cdccac12c743364465161d0"
+    },
+    {
+      "path": "Markdowns/wiki-table-of-contents-standard.md",
+      "sha": "405893ae5ebc9c7723b92811e1a57448aa40fd32"
+    },
+    {
+      "path": "Markdowns/wiki-wordpress-rendering-standard.md",
+      "sha": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+    }
+  ],
+  "evidence": {
+    "AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs": "9b1018c4e1eb9fa92f7cb21cb528e3873f01e6df",
+    "AngbandOS.Core/MonsterEffects/AcidMonsterEffect.cs": "2c090cf437941728c334c5dfdf1e74cab6967a0a",
+    "AngbandOS.Core/MonsterEffects/ArrowMonsterEffect.cs": "9c43435b973c27fb5aed5d2badfa4988be3b8354",
+    "AngbandOS.Core/MonsterEffects/ChaosMonsterEffect.cs": "737e62959d05ae8cd837baa7aa04c99113e4f9f4",
+    "AngbandOS.Core/MonsterEffects/CharmMonsterEffect.cs": "58481a76362c55f1e35526086cd866f720aae42b",
+    "AngbandOS.Core/MonsterEffects/ColdMonsterEffect.cs": "77a1fb25a796c3390dc0f1a4395b8020775c003c",
+    "AngbandOS.Core/MonsterEffects/ConfusionMonsterEffect.cs": "3a71585bab63e123271c807004690b7876c96e97",
+    "AngbandOS.Core/MonsterEffects/ControlAnimalMonsterEffect.cs": "c12b2f037d5170ebba16f409633caa1c6be2e3a8",
+    "AngbandOS.Core/MonsterEffects/ControlUndeadMonsterEffect.cs": "5f977b5da64c7a3f77d7e13c004b62f05d758b64",
+    "AngbandOS.Core/MonsterEffects/DarknessMonsterEffect.cs": "81888f81b8ce36ad75ddfdff1de3eaba2613828f",
+    "AngbandOS.Core/MonsterEffects/DarknessWeakMonsterEffect.cs": "1542d474db0d3a8c1b1702df7d501e477d7c943d",
+    "AngbandOS.Core/MonsterEffects/DeathRayMonsterEffect.cs": "582164210d33d973d52f442aa02798d0a44ac92c",
+    "AngbandOS.Core/MonsterEffects/DestroyTrapOrDoorMonsterEffect.cs": "863430d24b3f2aea097894f36ee0a5b19340310d",
+    "AngbandOS.Core/MonsterEffects/DisenchantMonsterEffect.cs": "04431555dd1268a348bc42a87e182592cff589ff",
+    "AngbandOS.Core/MonsterEffects/DisintegrateMonsterEffect.cs": "241ff2e44d86c8ce396d8688ff1da100ec5e3da5",
+    "AngbandOS.Core/MonsterEffects/DispelAllMonsterEffect.cs": "1248f95bf8125212771c375901d0148f75b2072a",
+    "AngbandOS.Core/MonsterEffects/DispelDemonMonsterEffect.cs": "3117ffcd0271054ab2b850cd21d5ecf127108a58",
+    "AngbandOS.Core/MonsterEffects/DispelEvilMonsterEffect.cs": "abcd04c985b88a4ef7991164c68ed2b96afd6a35",
+    "AngbandOS.Core/MonsterEffects/DispelGoodMonsterEffect.cs": "c75e8eef314650539ce3d403a3b5fab56809849b",
+    "AngbandOS.Core/MonsterEffects/DispelLivingMonsterEffect.cs": "3f0875ce92298402cfb7525c097fb2aa551c05fe",
+    "AngbandOS.Core/MonsterEffects/DispelUndeadMonsterEffect.cs": "653acf37cd903be066af9bc8d74b46f09479716c",
+    "AngbandOS.Core/MonsterEffects/DominationMonsterEffect.cs": "a4877a5abd68575b3d4420012dd0947fa19a3dc7",
+    "AngbandOS.Core/MonsterEffects/ElectricityMonsterEffect.cs": "d68e651eb4e542bf10066f0aed854235945e44b3",
+    "AngbandOS.Core/MonsterEffects/ExplodeMonsterEffect.cs": "daf8686d34e4b58ac23ca81a86aa04c9b42af881",
+    "AngbandOS.Core/MonsterEffects/FireMonsterEffect.cs": "eb5816cc9185f73dc4ad2ee15438b64973baf489",
+    "AngbandOS.Core/MonsterEffects/ForceMonsterEffect.cs": "b80b134559c1559803d37c327c327bc2cc801a87",
+    "AngbandOS.Core/MonsterEffects/GravityMonsterEffect.cs": "855cccb64168040d7df9cc1ac06eba296daf9f66",
+    "AngbandOS.Core/MonsterEffects/HellfireMonsterEffect.cs": "9367d5ae370a339f5063a2305560ddb39a18eb91",
+    "AngbandOS.Core/MonsterEffects/HolyFireMonsterEffect.cs": "8310aaea33e540b6d65a021590f490d8e9f65910",
+    "AngbandOS.Core/MonsterEffects/IceMonsterEffect.cs": "6026e1aaad36a1a4d222083c0f39794aeb8d8346",
+    "AngbandOS.Core/MonsterEffects/InertiaMonsterEffect.cs": "91bfa4d3b6a110b8c80162c409cf31d2dc32fa57",
+    "AngbandOS.Core/MonsterEffects/JamDoorMonsterEffect.cs": "1a57df46eb2a541c1527bd14de03a1865016b7ff",
+    "AngbandOS.Core/MonsterEffects/LightMonsterEffect.cs": "28da6283daaaf36ae370adebe1a85c3879eb3318",
+    "AngbandOS.Core/MonsterEffects/LightWeakMonsterEffect.cs": "4f34db3a23c7506a41833abe483423c72e7f2e71",
+    "AngbandOS.Core/MonsterEffects/MakeDoorMonsterEffect.cs": "7f2d99413cc918c329002ee7cd85e458b0bb7592",
+    "AngbandOS.Core/MonsterEffects/MakeElderSignMonsterEffect.cs": "08f2d7a08050a72c5e9453780734640084440bdb",
+    "AngbandOS.Core/MonsterEffects/MakeTrapMonsterEffect.cs": "438ced643e1a83e972b35ec320063fc7f13cb103",
+    "AngbandOS.Core/MonsterEffects/ManaMonsterEffect.cs": "996678323f1458072339f210959afe1cfaf309a5",
+    "AngbandOS.Core/MonsterEffects/MeteorMonsterEffect.cs": "92dc40bf55db5fbd1d6c724db94244f49e1a5de4",
+    "AngbandOS.Core/MonsterEffects/MissileMonsterEffect.cs": "f77c06107052cca1211617cc6ac31732c4dfcb4b",
+    "AngbandOS.Core/MonsterEffects/NetherMonsterEffect.cs": "c7ab8b5abe2b55b85749a8c5c5f1c57ed851e01f",
+    "AngbandOS.Core/MonsterEffects/NexusMonsterEffect.cs": "c48515bce5a1baeb089323a14fdcfe390ca25837",
+    "AngbandOS.Core/MonsterEffects/UnnoticedMonsterEffect.cs": "7ed87d4472e664ec710347ef0f5ab8ee55af73b1",
+    "AngbandOS.Core/MonsterEffects/NukeMonsterEffect.cs": "9cf8b0a7a54729a7a2bb19c5bf0579a613e70068",
+    "AngbandOS.Core/MonsterEffects/OldCloneMonsterEffect.cs": "69778ba478bc6e1653448c88217dfb8d09ce7046",
+    "AngbandOS.Core/MonsterEffects/OldConfuseMonsterEffect.cs": "809c882b945ffe4c22374f13cba282e64ab814f0",
+    "AngbandOS.Core/MonsterEffects/OldDrainLifeMonsterEffect.cs": "25c53a2441dc74dcf84a692429ccea787ab1c4e6",
+    "AngbandOS.Core/MonsterEffects/OldHealMonsterEffect.cs": "70b665f109686fe0ee438dd84e2ad0e3c0831335",
+    "AngbandOS.Core/MonsterEffects/OldPolymorphMonsterEffect.cs": "c738336af6a783e521bb2b6c0f956e8642447179",
+    "AngbandOS.Core/MonsterEffects/OldSleepMonsterEffect.cs": "72b8fa8e13d0601e8233bca47567ceca14add5c0",
+    "AngbandOS.Core/MonsterEffects/OldSlowMonsterEffect.cs": "26f281f320aa71dd1d7e403e9994ac8274084030",
+    "AngbandOS.Core/MonsterEffects/OldSpeedMonsterEffect.cs": "e5fffafb22bc8b01a1f457bfcbf7dec916ae6699",
+    "AngbandOS.Core/MonsterEffects/PlasmaMonsterEffect.cs": "938da9593dc13c88277c7d21ac2c98f211fd8f3e",
+    "AngbandOS.Core/MonsterEffects/PoisonGasMonsterEffect.cs": "6b3416e2833a5943551f893e7d265725496340cb",
+    "AngbandOS.Core/MonsterEffects/PsiDrainMonsterEffect.cs": "196ddee12d6b54fa31cad428b598229c7becc343",
+    "AngbandOS.Core/MonsterEffects/PsiMonsterEffect.cs": "50f0bcc43a15b3f9dd3384bb58fc2f0673a91773",
+    "AngbandOS.Core/MonsterEffects/ShardMonsterEffect.cs": "ab42b9720756744320c5b601eac11f5d64ddb617",
+    "AngbandOS.Core/MonsterEffects/SoundMonsterEffect.cs": "81989832e76865af6e3a24b5cf89a22f257b07a8",
+    "AngbandOS.Core/MonsterEffects/StasisMonsterEffect.cs": "66b2faeb7e737dd1dc827b4bed6a5169bf92113f",
+    "AngbandOS.Core/MonsterEffects/StoneWallMonsterEffect.cs": "312c62b0bd9436c862de49229eb7f53922fdda6a",
+    "AngbandOS.Core/MonsterEffects/StunMonsterEffect.cs": "e483f5d6fc1ef91ee48ab93dfd08e9073f465d28",
+    "AngbandOS.Core/MonsterEffects/TelekinesisMonsterEffect.cs": "7eb8b283fc6e36646d275cfd1ef8a17d294ec19d",
+    "AngbandOS.Core/MonsterEffects/TeleportAwayAllMonsterEffect.cs": "180efc06cc4f9dd3b1c7840948594236a5399d04",
+    "AngbandOS.Core/MonsterEffects/TeleportAwayEvilMonsterEffect.cs": "d1f995f96955edec4909fd933202088c22c9efeb",
+    "AngbandOS.Core/MonsterEffects/TeleportAwayUndeadMonsterEffect.cs": "3aaf660423b2c812872527080e09b40bab30e5c5",
+    "AngbandOS.Core/MonsterEffects/TimeMonsterEffect.cs": "9e82f6e19018f489771b533bb03df8ba60b77932",
+    "AngbandOS.Core/MonsterEffects/TurnAllMonsterEffect.cs": "4a942b59d6ab535fe6b4ef2b8abcb53a3fc13ab3",
+    "AngbandOS.Core/MonsterEffects/TurnEvilMonsterEffect.cs": "ff87c26184128508269369c21a9bd40599ef5065",
+    "AngbandOS.Core/MonsterEffects/TurnUndeadMonsterEffect.cs": "9b3e064656a35a3544c3905bba821728ea0d4158",
+    "AngbandOS.Core/MonsterEffects/WallToMudMonsterEffect.cs": "423fcf55fc9bc7262a86676084e1d5076b143ead",
+    "AngbandOS.Core/MonsterEffects/WaterMonsterEffect.cs": "b699db051aad3d068f05febcedb895b4e863b43a",
+    "AngbandOS.Core/MonsterEffects/WizardBoltMonsterEffect.cs": "e0481797a0420daa8eb46acc13b0426a9f261ac8",
+    "AngbandOS.Core/Singletons/MonsterEffect.cs": "a50f62a9b569a6a15124a35b33bc503eaaab1dd5",
+    "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs": "5c8162c2d35805bc380e343b3c70954edce59052",
+    "AngbandOS.Core/Singletons/Projectile.cs": "b25ae42096f352557a0cd393251289220aa5acae",
+    "AngbandOS.Interface/AngbandOS.Core.Interface.csproj": "85b639a9300b96113bfb717ab666275ca95fc9f5"
+  },
+  "navigation": {
+    "hash": "a127d46d2f362e97f002f688ba287032eae6b55b",
+    "index": 4613,
+    "id": 6591
+  },
+  "types": [
+    {
+      "title": "MonsterEffectScriptsEnum",
+      "slug": "monstereffectscriptsenum",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "decl": "public enum MonsterEffectScriptsEnum",
+      "path": "AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs",
+      "source_blob": "9b1018c4e1eb9fa92f7cb21cb528e3873f01e6df",
+      "summary": "The built-in keys for a projectile’s monster-effect stage. The matching runtime handlers are internal; these public enum names are used as configuration key strings.",
+      "remarks": "The projectile resolves MonsterEffectBindingKey through the singleton repository. The default key is UnnoticedMonsterEffect. The monster handler’s identification result is not a damage flag: some handlers can pass through damage and still return not identified. Grid, item and player effects are separate; a terrain-related monster handler name does not prove it changes terrain.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L9-L82",
+          "Public enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Interface target framework"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs#L20-L29",
+          "Projectile configuration and default key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Projectile.cs#L44-L54",
+          "Effect key resolution"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Projectile.cs#L442-L504",
+          "Monster stage and identification result"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AcidMonsterEffect",
+          "signature": "AcidMonsterEffect",
+          "anchor": "acidmonstereffect",
+          "line": 11,
+          "description": "Passes acid damage to the target; the immunity flag reduces damage rather than zeroing it.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/AcidMonsterEffect.cs#L9-L31",
+              "Runtime handler"
+            ]
+          ],
+          "value": 0
+        },
+        {
+          "title": "ArrowMonsterEffect",
+          "signature": "ArrowMonsterEffect",
+          "anchor": "arrowmonstereffect",
+          "line": 12,
+          "description": "Passes the incoming amount through as projectile damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ArrowMonsterEffect.cs#L9-L24",
+              "Runtime handler"
+            ]
+          ],
+          "value": 1
+        },
+        {
+          "title": "ChaosMonsterEffect",
+          "signature": "ChaosMonsterEffect",
+          "anchor": "chaosmonstereffect",
+          "line": 13,
+          "description": "Can polymorph or confuse; checks race flags, unique status and guardian status.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ChaosMonsterEffect.cs#L9-L75",
+              "Runtime handler"
+            ]
+          ],
+          "value": 2
+        },
+        {
+          "title": "CharmMonsterEffect",
+          "signature": "CharmMonsterEffect",
+          "anchor": "charmmonstereffect",
+          "line": 14,
+          "description": "Attempts to make the monster a pet. Checks eligibility and does not deal direct damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/CharmMonsterEffect.cs#L9-L54",
+              "Runtime handler"
+            ]
+          ],
+          "value": 3
+        },
+        {
+          "title": "ColdMonsterEffect",
+          "signature": "ColdMonsterEffect",
+          "anchor": "coldmonstereffect",
+          "line": 15,
+          "description": "Reduces damage when the race has the cold immunity flag.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ColdMonsterEffect.cs#L9-L35",
+              "Runtime handler"
+            ]
+          ],
+          "value": 4
+        },
+        {
+          "title": "ConfusionMonsterEffect",
+          "signature": "ConfusionMonsterEffect",
+          "anchor": "confusionmonstereffect",
+          "line": 16,
+          "description": "Deals damage and may add confusion; confusion breath and immunity are checked separately.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ConfusionMonsterEffect.cs#L9-L53",
+              "Runtime handler"
+            ]
+          ],
+          "value": 5
+        },
+        {
+          "title": "ControlAnimalMonsterEffect",
+          "signature": "ControlAnimalMonsterEffect",
+          "anchor": "controlanimalmonstereffect",
+          "line": 17,
+          "description": "Attempts pet conversion only for eligible animals.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ControlAnimalMonsterEffect.cs#L9-L53",
+              "Runtime handler"
+            ]
+          ],
+          "value": 6
+        },
+        {
+          "title": "ControlUndeadMonsterEffect",
+          "signature": "ControlUndeadMonsterEffect",
+          "anchor": "controlundeadmonstereffect",
+          "line": 18,
+          "description": "Attempts pet conversion only for eligible undead.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ControlUndeadMonsterEffect.cs#L9-L46",
+              "Runtime handler"
+            ]
+          ],
+          "value": 7
+        },
+        {
+          "title": "DarknessMonsterEffect",
+          "signature": "DarknessMonsterEffect",
+          "anchor": "darknessmonstereffect",
+          "line": 19,
+          "description": "Reduces damage for dark breathers, orcs and races vulnerable to light.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DarknessMonsterEffect.cs#L9-L38",
+              "Runtime handler"
+            ]
+          ],
+          "value": 8
+        },
+        {
+          "title": "DarknessWeakMonsterEffect",
+          "signature": "DarknessWeakMonsterEffect",
+          "anchor": "darknessweakmonstereffect",
+          "line": 20,
+          "description": "Passes through the incoming amount but returns not identified.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DarknessWeakMonsterEffect.cs#L9-L18",
+              "Runtime handler"
+            ]
+          ],
+          "value": 9
+        },
+        {
+          "title": "DeathRayMonsterEffect",
+          "signature": "DeathRayMonsterEffect",
+          "anchor": "deathraymonstereffect",
+          "line": 21,
+          "description": "Rejects undead and nonliving targets; other targets face level and unique checks.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DeathRayMonsterEffect.cs#L9-L49",
+              "Runtime handler"
+            ]
+          ],
+          "value": 10
+        },
+        {
+          "title": "DestroyTrapOrDoorMonsterEffect",
+          "signature": "DestroyTrapOrDoorMonsterEffect",
+          "anchor": "destroytrapordoormonstereffect",
+          "line": 22,
+          "description": "The monster handler passes through the amount and returns not identified; it does not alter the tile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DestroyTrapOrDoorMonsterEffect.cs#L9-L23",
+              "Runtime handler"
+            ]
+          ],
+          "value": 11
+        },
+        {
+          "title": "DisenchantMonsterEffect",
+          "signature": "DisenchantMonsterEffect",
+          "anchor": "disenchantmonstereffect",
+          "line": 23,
+          "description": "Checks disenchantment resistance before applying damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DisenchantMonsterEffect.cs#L9-L36",
+              "Runtime handler"
+            ]
+          ],
+          "value": 12
+        },
+        {
+          "title": "DisintegrateMonsterEffect",
+          "signature": "DisintegrateMonsterEffect",
+          "anchor": "disintegratemonstereffect",
+          "line": 24,
+          "description": "Rock-vulnerable races take additional damage; the handler also checks whether the target can polymorph.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DisintegrateMonsterEffect.cs#L9-L45",
+              "Runtime handler"
+            ]
+          ],
+          "value": 13
+        },
+        {
+          "title": "DispelAllMonsterEffect",
+          "signature": "DispelAllMonsterEffect",
+          "anchor": "dispelallmonstereffect",
+          "line": 25,
+          "description": "Passes damage without an alignment or race-type gate.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DispelAllMonsterEffect.cs#L9-L31",
+              "Runtime handler"
+            ]
+          ],
+          "value": 14
+        },
+        {
+          "title": "DispelDemonMonsterEffect",
+          "signature": "DispelDemonMonsterEffect",
+          "anchor": "dispeldemonmonstereffect",
+          "line": 26,
+          "description": "Applies only to demons.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DispelDemonMonsterEffect.cs#L9-L41",
+              "Runtime handler"
+            ]
+          ],
+          "value": 15
+        },
+        {
+          "title": "DispelEvilMonsterEffect",
+          "signature": "DispelEvilMonsterEffect",
+          "anchor": "dispelevilmonstereffect",
+          "line": 27,
+          "description": "Applies only to evil targets.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DispelEvilMonsterEffect.cs#L9-L44",
+              "Runtime handler"
+            ]
+          ],
+          "value": 16
+        },
+        {
+          "title": "DispelGoodMonsterEffect",
+          "signature": "DispelGoodMonsterEffect",
+          "anchor": "dispelgoodmonstereffect",
+          "line": 28,
+          "description": "In this handler, the gate is not evil, not a positive Good-flag check.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DispelGoodMonsterEffect.cs#L9-L42",
+              "Runtime handler"
+            ]
+          ],
+          "value": 17
+        },
+        {
+          "title": "DispelLivingMonsterEffect",
+          "signature": "DispelLivingMonsterEffect",
+          "anchor": "dispellivingmonstereffect",
+          "line": 29,
+          "description": "Skips undead and nonliving targets.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DispelLivingMonsterEffect.cs#L9-L46",
+              "Runtime handler"
+            ]
+          ],
+          "value": 18
+        },
+        {
+          "title": "DispelUndeadMonsterEffect",
+          "signature": "DispelUndeadMonsterEffect",
+          "anchor": "dispelundeadmonstereffect",
+          "line": 30,
+          "description": "Applies only to undead.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DispelUndeadMonsterEffect.cs#L9-L51",
+              "Runtime handler"
+            ]
+          ],
+          "value": 19
+        },
+        {
+          "title": "DominationMonsterEffect",
+          "signature": "DominationMonsterEffect",
+          "anchor": "dominationmonstereffect",
+          "line": 31,
+          "description": "Can change a target’s status or allegiance; some undead and demons can retaliate mentally.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/DominationMonsterEffect.cs#L9-L157",
+              "Runtime handler"
+            ]
+          ],
+          "value": 20
+        },
+        {
+          "title": "ElectricityMonsterEffect",
+          "signature": "ElectricityMonsterEffect",
+          "anchor": "electricitymonstereffect",
+          "line": 32,
+          "description": "Reduces damage when the race has the lightning immunity flag.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ElectricityMonsterEffect.cs#L9-L35",
+              "Runtime handler"
+            ]
+          ],
+          "value": 21
+        },
+        {
+          "title": "ExplodeMonsterEffect",
+          "signature": "ExplodeMonsterEffect",
+          "anchor": "explodemonstereffect",
+          "line": 33,
+          "description": "Checks shard-breath resistance in the monster handler.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ExplodeMonsterEffect.cs#L9-L32",
+              "Runtime handler"
+            ]
+          ],
+          "value": 22
+        },
+        {
+          "title": "FireMonsterEffect",
+          "signature": "FireMonsterEffect",
+          "anchor": "firemonstereffect",
+          "line": 34,
+          "description": "Reduces damage when the race has the fire immunity flag.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/FireMonsterEffect.cs#L9-L35",
+              "Runtime handler"
+            ]
+          ],
+          "value": 23
+        },
+        {
+          "title": "ForceMonsterEffect",
+          "signature": "ForceMonsterEffect",
+          "anchor": "forcemonstereffect",
+          "line": 35,
+          "description": "Can stun; checks force and sound breath when resolving the stun.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ForceMonsterEffect.cs#L9-L48",
+              "Runtime handler"
+            ]
+          ],
+          "value": 24
+        },
+        {
+          "title": "GravityMonsterEffect",
+          "signature": "GravityMonsterEffect",
+          "anchor": "gravitymonstereffect",
+          "line": 36,
+          "description": "Can teleport, slow and stun; evaluates resistance and eligibility separately.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/GravityMonsterEffect.cs#L9-L107",
+              "Runtime handler"
+            ]
+          ],
+          "value": 25
+        },
+        {
+          "title": "HellfireMonsterEffect",
+          "signature": "HellfireMonsterEffect",
+          "anchor": "hellfiremonstereffect",
+          "line": 37,
+          "description": "Deals extra damage to evil targets.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/HellfireMonsterEffect.cs#L9-L35",
+              "Runtime handler"
+            ]
+          ],
+          "value": 26
+        },
+        {
+          "title": "HolyFireMonsterEffect",
+          "signature": "HolyFireMonsterEffect",
+          "anchor": "holyfiremonstereffect",
+          "line": 38,
+          "description": "Deals no damage to good targets and extra damage to evil targets.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/HolyFireMonsterEffect.cs#L9-L55",
+              "Runtime handler"
+            ]
+          ],
+          "value": 27
+        },
+        {
+          "title": "IceMonsterEffect",
+          "signature": "IceMonsterEffect",
+          "anchor": "icemonstereffect",
+          "line": 39,
+          "description": "Checks cold immunity for damage and sound or force breath for stun.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/IceMonsterEffect.cs#L9-L51",
+              "Runtime handler"
+            ]
+          ],
+          "value": 28
+        },
+        {
+          "title": "InertiaMonsterEffect",
+          "signature": "InertiaMonsterEffect",
+          "anchor": "inertiamonstereffect",
+          "line": 40,
+          "description": "Can reduce speed; checks inertia breath and whether the monster can be slowed.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/InertiaMonsterEffect.cs#L9-L48",
+              "Runtime handler"
+            ]
+          ],
+          "value": 29
+        },
+        {
+          "title": "JamDoorMonsterEffect",
+          "signature": "JamDoorMonsterEffect",
+          "anchor": "jamdoormonstereffect",
+          "line": 41,
+          "description": "The monster handler passes through the amount and returns not identified; it does not jam the tile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/JamDoorMonsterEffect.cs#L9-L24",
+              "Runtime handler"
+            ]
+          ],
+          "value": 30
+        },
+        {
+          "title": "LightMonsterEffect",
+          "signature": "LightMonsterEffect",
+          "anchor": "lightmonstereffect",
+          "line": 42,
+          "description": "Deals damage only to races marked vulnerable to light.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/LightMonsterEffect.cs#L9-L45",
+              "Runtime handler"
+            ]
+          ],
+          "value": 31
+        },
+        {
+          "title": "LightWeakMonsterEffect",
+          "signature": "LightWeakMonsterEffect",
+          "anchor": "lightweakmonstereffect",
+          "line": 43,
+          "description": "Also deals damage only to races marked vulnerable to light in this snapshot.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/LightWeakMonsterEffect.cs#L9-L45",
+              "Runtime handler"
+            ]
+          ],
+          "value": 32
+        },
+        {
+          "title": "MakeDoorMonsterEffect",
+          "signature": "MakeDoorMonsterEffect",
+          "anchor": "makedoormonstereffect",
+          "line": 44,
+          "description": "The monster handler passes through the amount and returns not identified; it does not create a door.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/MakeDoorMonsterEffect.cs#L9-L25",
+              "Runtime handler"
+            ]
+          ],
+          "value": 33
+        },
+        {
+          "title": "MakeElderSignMonsterEffect",
+          "signature": "MakeElderSignMonsterEffect",
+          "anchor": "makeeldersignmonstereffect",
+          "line": 45,
+          "description": "The monster handler passes through the amount and returns not identified; it does not create a sign.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/MakeElderSignMonsterEffect.cs#L9-L25",
+              "Runtime handler"
+            ]
+          ],
+          "value": 34
+        },
+        {
+          "title": "MakeTrapMonsterEffect",
+          "signature": "MakeTrapMonsterEffect",
+          "anchor": "maketrapmonstereffect",
+          "line": 46,
+          "description": "The monster handler passes through the amount and returns not identified; it does not create a trap.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/MakeTrapMonsterEffect.cs#L9-L25",
+              "Runtime handler"
+            ]
+          ],
+          "value": 35
+        },
+        {
+          "title": "ManaMonsterEffect",
+          "signature": "ManaMonsterEffect",
+          "anchor": "manamonstereffect",
+          "line": 47,
+          "description": "Passes through the incoming damage amount.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ManaMonsterEffect.cs#L9-L26",
+              "Runtime handler"
+            ]
+          ],
+          "value": 36
+        },
+        {
+          "title": "MeteorMonsterEffect",
+          "signature": "MeteorMonsterEffect",
+          "anchor": "meteormonstereffect",
+          "line": 48,
+          "description": "Passes through the incoming damage amount.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/MeteorMonsterEffect.cs#L9-L26",
+              "Runtime handler"
+            ]
+          ],
+          "value": 37
+        },
+        {
+          "title": "MissileMonsterEffect",
+          "signature": "MissileMonsterEffect",
+          "anchor": "missilemonstereffect",
+          "line": 49,
+          "description": "Passes through the incoming damage amount.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/MissileMonsterEffect.cs#L9-L26",
+              "Runtime handler"
+            ]
+          ],
+          "value": 38
+        },
+        {
+          "title": "NetherMonsterEffect",
+          "signature": "NetherMonsterEffect",
+          "anchor": "nethermonstereffect",
+          "line": 50,
+          "description": "Deals no damage to undead and reduces damage for nether resistance or evil alignment.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/NetherMonsterEffect.cs#L9-L54",
+              "Runtime handler"
+            ]
+          ],
+          "value": 39
+        },
+        {
+          "title": "NexusMonsterEffect",
+          "signature": "NexusMonsterEffect",
+          "anchor": "nexusmonstereffect",
+          "line": 51,
+          "description": "Reduces damage when the race resists nexus.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/NexusMonsterEffect.cs#L9-L36",
+              "Runtime handler"
+            ]
+          ],
+          "value": 40
+        },
+        {
+          "title": "UnnoticedMonsterEffect",
+          "signature": "UnnoticedMonsterEffect",
+          "anchor": "unnoticedmonstereffect",
+          "line": 52,
+          "description": "Default monster handler. Does not change the target and returns not identified.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/UnnoticedMonsterEffect.cs#L9-L17",
+              "Runtime handler"
+            ]
+          ],
+          "value": 41
+        },
+        {
+          "title": "NukeMonsterEffect",
+          "signature": "NukeMonsterEffect",
+          "anchor": "nukemonstereffect",
+          "line": 53,
+          "description": "Checks poison immunity and can attempt polymorph on an eligible target.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/NukeMonsterEffect.cs#L9-L65",
+              "Runtime handler"
+            ]
+          ],
+          "value": 42
+        },
+        {
+          "title": "OldCloneMonsterEffect",
+          "signature": "OldCloneMonsterEffect",
+          "anchor": "oldclonemonstereffect",
+          "line": 54,
+          "description": "Restores target health, may increase speed, and attempts to multiply the monster.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/OldCloneMonsterEffect.cs#L9-L48",
+              "Runtime handler"
+            ]
+          ],
+          "value": 43
+        },
+        {
+          "title": "OldConfuseMonsterEffect",
+          "signature": "OldConfuseMonsterEffect",
+          "anchor": "oldconfusemonstereffect",
+          "line": 55,
+          "description": "Attempts to confuse an eligible monster without direct damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/OldConfuseMonsterEffect.cs#L9-L60",
+              "Runtime handler"
+            ]
+          ],
+          "value": 44
+        },
+        {
+          "title": "OldDrainLifeMonsterEffect",
+          "signature": "OldDrainLifeMonsterEffect",
+          "anchor": "olddrainlifemonstereffect",
+          "line": 56,
+          "description": "Excludes undead, demons, nonliving races and additional glyph categories.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/OldDrainLifeMonsterEffect.cs#L9-L46",
+              "Runtime handler"
+            ]
+          ],
+          "value": 45
+        },
+        {
+          "title": "OldHealMonsterEffect",
+          "signature": "OldHealMonsterEffect",
+          "anchor": "oldhealmonstereffect",
+          "line": 57,
+          "description": "Wakes the target and heals up to maximum health; deals no direct damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/OldHealMonsterEffect.cs#L9-L38",
+              "Runtime handler"
+            ]
+          ],
+          "value": 46
+        },
+        {
+          "title": "OldPolymorphMonsterEffect",
+          "signature": "OldPolymorphMonsterEffect",
+          "anchor": "oldpolymorphmonstereffect",
+          "line": 58,
+          "description": "Attempts to replace an eligible monster with another race without direct damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/OldPolymorphMonsterEffect.cs#L9-L63",
+              "Runtime handler"
+            ]
+          ],
+          "value": 47
+        },
+        {
+          "title": "OldSleepMonsterEffect",
+          "signature": "OldSleepMonsterEffect",
+          "anchor": "oldsleepmonstereffect",
+          "line": 59,
+          "description": "Attempts sleep and checks unique status, immunity and level.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/OldSleepMonsterEffect.cs#L9-L54",
+              "Runtime handler"
+            ]
+          ],
+          "value": 48
+        },
+        {
+          "title": "OldSlowMonsterEffect",
+          "signature": "OldSlowMonsterEffect",
+          "anchor": "oldslowmonstereffect",
+          "line": 60,
+          "description": "Attempts to reduce speed without direct damage; checks whether the target can be slowed.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/OldSlowMonsterEffect.cs#L9-L41",
+              "Runtime handler"
+            ]
+          ],
+          "value": 49
+        },
+        {
+          "title": "OldSpeedMonsterEffect",
+          "signature": "OldSpeedMonsterEffect",
+          "anchor": "oldspeedmonstereffect",
+          "line": 61,
+          "description": "Raises speed below the handler’s threshold without direct damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/OldSpeedMonsterEffect.cs#L9-L36",
+              "Runtime handler"
+            ]
+          ],
+          "value": 50
+        },
+        {
+          "title": "PlasmaMonsterEffect",
+          "signature": "PlasmaMonsterEffect",
+          "anchor": "plasmamonstereffect",
+          "line": 62,
+          "description": "Checks plasma resistance before applying damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/PlasmaMonsterEffect.cs#L9-L36",
+              "Runtime handler"
+            ]
+          ],
+          "value": 51
+        },
+        {
+          "title": "PoisonGasMonsterEffect",
+          "signature": "PoisonGasMonsterEffect",
+          "anchor": "poisongasmonstereffect",
+          "line": 63,
+          "description": "Reduces damage when the race has the poison immunity flag.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/PoisonGasMonsterEffect.cs#L9-L35",
+              "Runtime handler"
+            ]
+          ],
+          "value": 52
+        },
+        {
+          "title": "PsiDrainMonsterEffect",
+          "signature": "PsiDrainMonsterEffect",
+          "anchor": "psidrainmonstereffect",
+          "line": 64,
+          "description": "Checks mental susceptibility; some undead and demons can reflect the effect.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/PsiDrainMonsterEffect.cs#L9-L69",
+              "Runtime handler"
+            ]
+          ],
+          "value": 53
+        },
+        {
+          "title": "PsiMonsterEffect",
+          "signature": "PsiMonsterEffect",
+          "anchor": "psimonstereffect",
+          "line": 65,
+          "description": "Checks mental susceptibility and can inflict a condition; some undead and demons can retaliate.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/PsiMonsterEffect.cs#L9-L152",
+              "Runtime handler"
+            ]
+          ],
+          "value": 54
+        },
+        {
+          "title": "ShardMonsterEffect",
+          "signature": "ShardMonsterEffect",
+          "anchor": "shardmonstereffect",
+          "line": 66,
+          "description": "Checks whether the race breathes shards before applying damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/ShardMonsterEffect.cs#L9-L32",
+              "Runtime handler"
+            ]
+          ],
+          "value": 55
+        },
+        {
+          "title": "SoundMonsterEffect",
+          "signature": "SoundMonsterEffect",
+          "anchor": "soundmonstereffect",
+          "line": 67,
+          "description": "Can stun; checks sound breath for damage and sound or force breath for stun.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/SoundMonsterEffect.cs#L9-L48",
+              "Runtime handler"
+            ]
+          ],
+          "value": 56
+        },
+        {
+          "title": "StasisMonsterEffect",
+          "signature": "StasisMonsterEffect",
+          "anchor": "stasismonstereffect",
+          "line": 68,
+          "description": "Uses the target’s sleep counter if eligible; deals no direct damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/StasisMonsterEffect.cs#L9-L44",
+              "Runtime handler"
+            ]
+          ],
+          "value": 57
+        },
+        {
+          "title": "StoneWallMonsterEffect",
+          "signature": "StoneWallMonsterEffect",
+          "anchor": "stonewallmonstereffect",
+          "line": 69,
+          "description": "The monster handler passes through the amount and returns not identified; it does not create a wall.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/StoneWallMonsterEffect.cs#L9-L21",
+              "Runtime handler"
+            ]
+          ],
+          "value": 58
+        },
+        {
+          "title": "StunMonsterEffect",
+          "signature": "StunMonsterEffect",
+          "anchor": "stunmonstereffect",
+          "line": 70,
+          "description": "Attempts to change the target’s stun counter without direct damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/StunMonsterEffect.cs#L9-L54",
+              "Runtime handler"
+            ]
+          ],
+          "value": 59
+        },
+        {
+          "title": "TelekinesisMonsterEffect",
+          "signature": "TelekinesisMonsterEffect",
+          "anchor": "telekinesismonstereffect",
+          "line": 71,
+          "description": "Attempts displacement, with a separate stun path when displacement is not applied.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/TelekinesisMonsterEffect.cs#L9-L61",
+              "Runtime handler"
+            ]
+          ],
+          "value": 60
+        },
+        {
+          "title": "TeleportAwayAllMonsterEffect",
+          "signature": "TeleportAwayAllMonsterEffect",
+          "anchor": "teleportawayallmonstereffect",
+          "line": 72,
+          "description": "Attempts to move the monster with no alignment gate; checks teleport resistance and applies no direct damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/TeleportAwayAllMonsterEffect.cs#L9-L67",
+              "Runtime handler"
+            ]
+          ],
+          "value": 61
+        },
+        {
+          "title": "TeleportAwayEvilMonsterEffect",
+          "signature": "TeleportAwayEvilMonsterEffect",
+          "anchor": "teleportawayevilmonstereffect",
+          "line": 73,
+          "description": "Attempts to move evil monsters only, subject to teleport resistance.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/TeleportAwayEvilMonsterEffect.cs#L9-L86",
+              "Runtime handler"
+            ]
+          ],
+          "value": 62
+        },
+        {
+          "title": "TeleportAwayUndeadMonsterEffect",
+          "signature": "TeleportAwayUndeadMonsterEffect",
+          "anchor": "teleportawayundeadmonstereffect",
+          "line": 74,
+          "description": "Attempts to move undead monsters only, subject to teleport resistance.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/TeleportAwayUndeadMonsterEffect.cs#L9-L84",
+              "Runtime handler"
+            ]
+          ],
+          "value": 63
+        },
+        {
+          "title": "TimeMonsterEffect",
+          "signature": "TimeMonsterEffect",
+          "anchor": "timemonstereffect",
+          "line": 75,
+          "description": "Reduces damage for races that breathe time.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/TimeMonsterEffect.cs#L9-L32",
+              "Runtime handler"
+            ]
+          ],
+          "value": 64
+        },
+        {
+          "title": "TurnAllMonsterEffect",
+          "signature": "TurnAllMonsterEffect",
+          "anchor": "turnallmonstereffect",
+          "line": 76,
+          "description": "Attempts fear without an alignment gate; checks immunity, unique status and level.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/TurnAllMonsterEffect.cs#L9-L34",
+              "Runtime handler"
+            ]
+          ],
+          "value": 65
+        },
+        {
+          "title": "TurnEvilMonsterEffect",
+          "signature": "TurnEvilMonsterEffect",
+          "anchor": "turnevilmonstereffect",
+          "line": 77,
+          "description": "Attempts fear on evil targets.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/TurnEvilMonsterEffect.cs#L9-L56",
+              "Runtime handler"
+            ]
+          ],
+          "value": 66
+        },
+        {
+          "title": "TurnUndeadMonsterEffect",
+          "signature": "TurnUndeadMonsterEffect",
+          "anchor": "turnundeadmonstereffect",
+          "line": 78,
+          "description": "Attempts fear on undead targets.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/TurnUndeadMonsterEffect.cs#L9-L57",
+              "Runtime handler"
+            ]
+          ],
+          "value": 67
+        },
+        {
+          "title": "WallToMudMonsterEffect",
+          "signature": "WallToMudMonsterEffect",
+          "anchor": "walltomudmonstereffect",
+          "line": 79,
+          "description": "The monster handler deals damage only to races marked vulnerable to rock effects.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/WallToMudMonsterEffect.cs#L9-L45",
+              "Runtime handler"
+            ]
+          ],
+          "value": 68
+        },
+        {
+          "title": "WaterMonsterEffect",
+          "signature": "WaterMonsterEffect",
+          "anchor": "watermonstereffect",
+          "line": 80,
+          "description": "Checks race-specific exceptions and water resistance before applying damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/WaterMonsterEffect.cs#L9-L42",
+              "Runtime handler"
+            ]
+          ],
+          "value": 69
+        },
+        {
+          "title": "WizardBoltMonsterEffect",
+          "signature": "WizardBoltMonsterEffect",
+          "anchor": "wizardboltmonstereffect",
+          "line": 81,
+          "description": "Passes through the incoming damage amount.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterEffects/WizardBoltMonsterEffect.cs#L9-L26",
+              "Runtime handler"
+            ]
+          ],
+          "value": 70
+        }
+      ],
+      "body": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MonsterEffectScriptsEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>The built-in keys for a projectile’s monster-effect stage. The matching runtime handlers are internal; these public enum names are used as configuration key strings.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Namespace: <code>AngbandOS.Core.Interface</code> · Assembly: <code>AngbandOS.Core.Interface</code> · Interface target: <code>net6.0</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><code>public enum MonsterEffectScriptsEnum</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Values</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Value</th><th>Number</th><th>Behavior</th><th>Source</th></tr></thead><tbody><tr><td id=\"acidmonstereffect\"><code>AcidMonsterEffect</code></td><td>0</td><td>Passes acid damage to the target; the immunity flag reduces damage rather than zeroing it.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L11\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/AcidMonsterEffect.cs#L9-L31\">Handler</a></td></tr><tr><td id=\"arrowmonstereffect\"><code>ArrowMonsterEffect</code></td><td>1</td><td>Passes the incoming amount through as projectile damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L12\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ArrowMonsterEffect.cs#L9-L24\">Handler</a></td></tr><tr><td id=\"chaosmonstereffect\"><code>ChaosMonsterEffect</code></td><td>2</td><td>Can polymorph or confuse; checks race flags, unique status and guardian status.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L13\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ChaosMonsterEffect.cs#L9-L75\">Handler</a></td></tr><tr><td id=\"charmmonstereffect\"><code>CharmMonsterEffect</code></td><td>3</td><td>Attempts to make the monster a pet. Checks eligibility and does not deal direct damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L14\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/CharmMonsterEffect.cs#L9-L54\">Handler</a></td></tr><tr><td id=\"coldmonstereffect\"><code>ColdMonsterEffect</code></td><td>4</td><td>Reduces damage when the race has the cold immunity flag.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L15\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ColdMonsterEffect.cs#L9-L35\">Handler</a></td></tr><tr><td id=\"confusionmonstereffect\"><code>ConfusionMonsterEffect</code></td><td>5</td><td>Deals damage and may add confusion; confusion breath and immunity are checked separately.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L16\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ConfusionMonsterEffect.cs#L9-L53\">Handler</a></td></tr><tr><td id=\"controlanimalmonstereffect\"><code>ControlAnimalMonsterEffect</code></td><td>6</td><td>Attempts pet conversion only for eligible animals.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L17\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ControlAnimalMonsterEffect.cs#L9-L53\">Handler</a></td></tr><tr><td id=\"controlundeadmonstereffect\"><code>ControlUndeadMonsterEffect</code></td><td>7</td><td>Attempts pet conversion only for eligible undead.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L18\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ControlUndeadMonsterEffect.cs#L9-L46\">Handler</a></td></tr><tr><td id=\"darknessmonstereffect\"><code>DarknessMonsterEffect</code></td><td>8</td><td>Reduces damage for dark breathers, orcs and races vulnerable to light.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L19\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DarknessMonsterEffect.cs#L9-L38\">Handler</a></td></tr><tr><td id=\"darknessweakmonstereffect\"><code>DarknessWeakMonsterEffect</code></td><td>9</td><td>Passes through the incoming amount but returns not identified.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L20\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DarknessWeakMonsterEffect.cs#L9-L18\">Handler</a></td></tr><tr><td id=\"deathraymonstereffect\"><code>DeathRayMonsterEffect</code></td><td>10</td><td>Rejects undead and nonliving targets; other targets face level and unique checks.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L21\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DeathRayMonsterEffect.cs#L9-L49\">Handler</a></td></tr><tr><td id=\"destroytrapordoormonstereffect\"><code>DestroyTrapOrDoorMonsterEffect</code></td><td>11</td><td>The monster handler passes through the amount and returns not identified; it does not alter the tile.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L22\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DestroyTrapOrDoorMonsterEffect.cs#L9-L23\">Handler</a></td></tr><tr><td id=\"disenchantmonstereffect\"><code>DisenchantMonsterEffect</code></td><td>12</td><td>Checks disenchantment resistance before applying damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L23\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DisenchantMonsterEffect.cs#L9-L36\">Handler</a></td></tr><tr><td id=\"disintegratemonstereffect\"><code>DisintegrateMonsterEffect</code></td><td>13</td><td>Rock-vulnerable races take additional damage; the handler also checks whether the target can polymorph.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L24\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DisintegrateMonsterEffect.cs#L9-L45\">Handler</a></td></tr><tr><td id=\"dispelallmonstereffect\"><code>DispelAllMonsterEffect</code></td><td>14</td><td>Passes damage without an alignment or race-type gate.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L25\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DispelAllMonsterEffect.cs#L9-L31\">Handler</a></td></tr><tr><td id=\"dispeldemonmonstereffect\"><code>DispelDemonMonsterEffect</code></td><td>15</td><td>Applies only to demons.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L26\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DispelDemonMonsterEffect.cs#L9-L41\">Handler</a></td></tr><tr><td id=\"dispelevilmonstereffect\"><code>DispelEvilMonsterEffect</code></td><td>16</td><td>Applies only to evil targets.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L27\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DispelEvilMonsterEffect.cs#L9-L44\">Handler</a></td></tr><tr><td id=\"dispelgoodmonstereffect\"><code>DispelGoodMonsterEffect</code></td><td>17</td><td>In this handler, the gate is not evil, not a positive Good-flag check.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L28\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DispelGoodMonsterEffect.cs#L9-L42\">Handler</a></td></tr><tr><td id=\"dispellivingmonstereffect\"><code>DispelLivingMonsterEffect</code></td><td>18</td><td>Skips undead and nonliving targets.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L29\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DispelLivingMonsterEffect.cs#L9-L46\">Handler</a></td></tr><tr><td id=\"dispelundeadmonstereffect\"><code>DispelUndeadMonsterEffect</code></td><td>19</td><td>Applies only to undead.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L30\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DispelUndeadMonsterEffect.cs#L9-L51\">Handler</a></td></tr><tr><td id=\"dominationmonstereffect\"><code>DominationMonsterEffect</code></td><td>20</td><td>Can change a target’s status or allegiance; some undead and demons can retaliate mentally.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L31\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/DominationMonsterEffect.cs#L9-L157\">Handler</a></td></tr><tr><td id=\"electricitymonstereffect\"><code>ElectricityMonsterEffect</code></td><td>21</td><td>Reduces damage when the race has the lightning immunity flag.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L32\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ElectricityMonsterEffect.cs#L9-L35\">Handler</a></td></tr><tr><td id=\"explodemonstereffect\"><code>ExplodeMonsterEffect</code></td><td>22</td><td>Checks shard-breath resistance in the monster handler.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L33\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ExplodeMonsterEffect.cs#L9-L32\">Handler</a></td></tr><tr><td id=\"firemonstereffect\"><code>FireMonsterEffect</code></td><td>23</td><td>Reduces damage when the race has the fire immunity flag.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L34\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/FireMonsterEffect.cs#L9-L35\">Handler</a></td></tr><tr><td id=\"forcemonstereffect\"><code>ForceMonsterEffect</code></td><td>24</td><td>Can stun; checks force and sound breath when resolving the stun.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L35\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ForceMonsterEffect.cs#L9-L48\">Handler</a></td></tr><tr><td id=\"gravitymonstereffect\"><code>GravityMonsterEffect</code></td><td>25</td><td>Can teleport, slow and stun; evaluates resistance and eligibility separately.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L36\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/GravityMonsterEffect.cs#L9-L107\">Handler</a></td></tr><tr><td id=\"hellfiremonstereffect\"><code>HellfireMonsterEffect</code></td><td>26</td><td>Deals extra damage to evil targets.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L37\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/HellfireMonsterEffect.cs#L9-L35\">Handler</a></td></tr><tr><td id=\"holyfiremonstereffect\"><code>HolyFireMonsterEffect</code></td><td>27</td><td>Deals no damage to good targets and extra damage to evil targets.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L38\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/HolyFireMonsterEffect.cs#L9-L55\">Handler</a></td></tr><tr><td id=\"icemonstereffect\"><code>IceMonsterEffect</code></td><td>28</td><td>Checks cold immunity for damage and sound or force breath for stun.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L39\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/IceMonsterEffect.cs#L9-L51\">Handler</a></td></tr><tr><td id=\"inertiamonstereffect\"><code>InertiaMonsterEffect</code></td><td>29</td><td>Can reduce speed; checks inertia breath and whether the monster can be slowed.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L40\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/InertiaMonsterEffect.cs#L9-L48\">Handler</a></td></tr><tr><td id=\"jamdoormonstereffect\"><code>JamDoorMonsterEffect</code></td><td>30</td><td>The monster handler passes through the amount and returns not identified; it does not jam the tile.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L41\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/JamDoorMonsterEffect.cs#L9-L24\">Handler</a></td></tr><tr><td id=\"lightmonstereffect\"><code>LightMonsterEffect</code></td><td>31</td><td>Deals damage only to races marked vulnerable to light.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L42\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/LightMonsterEffect.cs#L9-L45\">Handler</a></td></tr><tr><td id=\"lightweakmonstereffect\"><code>LightWeakMonsterEffect</code></td><td>32</td><td>Also deals damage only to races marked vulnerable to light in this snapshot.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L43\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/LightWeakMonsterEffect.cs#L9-L45\">Handler</a></td></tr><tr><td id=\"makedoormonstereffect\"><code>MakeDoorMonsterEffect</code></td><td>33</td><td>The monster handler passes through the amount and returns not identified; it does not create a door.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L44\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/MakeDoorMonsterEffect.cs#L9-L25\">Handler</a></td></tr><tr><td id=\"makeeldersignmonstereffect\"><code>MakeElderSignMonsterEffect</code></td><td>34</td><td>The monster handler passes through the amount and returns not identified; it does not create a sign.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L45\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/MakeElderSignMonsterEffect.cs#L9-L25\">Handler</a></td></tr><tr><td id=\"maketrapmonstereffect\"><code>MakeTrapMonsterEffect</code></td><td>35</td><td>The monster handler passes through the amount and returns not identified; it does not create a trap.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L46\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/MakeTrapMonsterEffect.cs#L9-L25\">Handler</a></td></tr><tr><td id=\"manamonstereffect\"><code>ManaMonsterEffect</code></td><td>36</td><td>Passes through the incoming damage amount.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L47\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ManaMonsterEffect.cs#L9-L26\">Handler</a></td></tr><tr><td id=\"meteormonstereffect\"><code>MeteorMonsterEffect</code></td><td>37</td><td>Passes through the incoming damage amount.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L48\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/MeteorMonsterEffect.cs#L9-L26\">Handler</a></td></tr><tr><td id=\"missilemonstereffect\"><code>MissileMonsterEffect</code></td><td>38</td><td>Passes through the incoming damage amount.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L49\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/MissileMonsterEffect.cs#L9-L26\">Handler</a></td></tr><tr><td id=\"nethermonstereffect\"><code>NetherMonsterEffect</code></td><td>39</td><td>Deals no damage to undead and reduces damage for nether resistance or evil alignment.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L50\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/NetherMonsterEffect.cs#L9-L54\">Handler</a></td></tr><tr><td id=\"nexusmonstereffect\"><code>NexusMonsterEffect</code></td><td>40</td><td>Reduces damage when the race resists nexus.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L51\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/NexusMonsterEffect.cs#L9-L36\">Handler</a></td></tr><tr><td id=\"unnoticedmonstereffect\"><code>UnnoticedMonsterEffect</code></td><td>41</td><td>Default monster handler. Does not change the target and returns not identified.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L52\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/UnnoticedMonsterEffect.cs#L9-L17\">Handler</a></td></tr><tr><td id=\"nukemonstereffect\"><code>NukeMonsterEffect</code></td><td>42</td><td>Checks poison immunity and can attempt polymorph on an eligible target.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L53\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/NukeMonsterEffect.cs#L9-L65\">Handler</a></td></tr><tr><td id=\"oldclonemonstereffect\"><code>OldCloneMonsterEffect</code></td><td>43</td><td>Restores target health, may increase speed, and attempts to multiply the monster.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L54\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/OldCloneMonsterEffect.cs#L9-L48\">Handler</a></td></tr><tr><td id=\"oldconfusemonstereffect\"><code>OldConfuseMonsterEffect</code></td><td>44</td><td>Attempts to confuse an eligible monster without direct damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L55\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/OldConfuseMonsterEffect.cs#L9-L60\">Handler</a></td></tr><tr><td id=\"olddrainlifemonstereffect\"><code>OldDrainLifeMonsterEffect</code></td><td>45</td><td>Excludes undead, demons, nonliving races and additional glyph categories.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L56\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/OldDrainLifeMonsterEffect.cs#L9-L46\">Handler</a></td></tr><tr><td id=\"oldhealmonstereffect\"><code>OldHealMonsterEffect</code></td><td>46</td><td>Wakes the target and heals up to maximum health; deals no direct damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L57\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/OldHealMonsterEffect.cs#L9-L38\">Handler</a></td></tr><tr><td id=\"oldpolymorphmonstereffect\"><code>OldPolymorphMonsterEffect</code></td><td>47</td><td>Attempts to replace an eligible monster with another race without direct damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L58\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/OldPolymorphMonsterEffect.cs#L9-L63\">Handler</a></td></tr><tr><td id=\"oldsleepmonstereffect\"><code>OldSleepMonsterEffect</code></td><td>48</td><td>Attempts sleep and checks unique status, immunity and level.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L59\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/OldSleepMonsterEffect.cs#L9-L54\">Handler</a></td></tr><tr><td id=\"oldslowmonstereffect\"><code>OldSlowMonsterEffect</code></td><td>49</td><td>Attempts to reduce speed without direct damage; checks whether the target can be slowed.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L60\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/OldSlowMonsterEffect.cs#L9-L41\">Handler</a></td></tr><tr><td id=\"oldspeedmonstereffect\"><code>OldSpeedMonsterEffect</code></td><td>50</td><td>Raises speed below the handler’s threshold without direct damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L61\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/OldSpeedMonsterEffect.cs#L9-L36\">Handler</a></td></tr><tr><td id=\"plasmamonstereffect\"><code>PlasmaMonsterEffect</code></td><td>51</td><td>Checks plasma resistance before applying damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L62\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/PlasmaMonsterEffect.cs#L9-L36\">Handler</a></td></tr><tr><td id=\"poisongasmonstereffect\"><code>PoisonGasMonsterEffect</code></td><td>52</td><td>Reduces damage when the race has the poison immunity flag.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L63\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/PoisonGasMonsterEffect.cs#L9-L35\">Handler</a></td></tr><tr><td id=\"psidrainmonstereffect\"><code>PsiDrainMonsterEffect</code></td><td>53</td><td>Checks mental susceptibility; some undead and demons can reflect the effect.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L64\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/PsiDrainMonsterEffect.cs#L9-L69\">Handler</a></td></tr><tr><td id=\"psimonstereffect\"><code>PsiMonsterEffect</code></td><td>54</td><td>Checks mental susceptibility and can inflict a condition; some undead and demons can retaliate.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L65\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/PsiMonsterEffect.cs#L9-L152\">Handler</a></td></tr><tr><td id=\"shardmonstereffect\"><code>ShardMonsterEffect</code></td><td>55</td><td>Checks whether the race breathes shards before applying damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L66\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/ShardMonsterEffect.cs#L9-L32\">Handler</a></td></tr><tr><td id=\"soundmonstereffect\"><code>SoundMonsterEffect</code></td><td>56</td><td>Can stun; checks sound breath for damage and sound or force breath for stun.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L67\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/SoundMonsterEffect.cs#L9-L48\">Handler</a></td></tr><tr><td id=\"stasismonstereffect\"><code>StasisMonsterEffect</code></td><td>57</td><td>Uses the target’s sleep counter if eligible; deals no direct damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L68\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/StasisMonsterEffect.cs#L9-L44\">Handler</a></td></tr><tr><td id=\"stonewallmonstereffect\"><code>StoneWallMonsterEffect</code></td><td>58</td><td>The monster handler passes through the amount and returns not identified; it does not create a wall.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L69\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/StoneWallMonsterEffect.cs#L9-L21\">Handler</a></td></tr><tr><td id=\"stunmonstereffect\"><code>StunMonsterEffect</code></td><td>59</td><td>Attempts to change the target’s stun counter without direct damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L70\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/StunMonsterEffect.cs#L9-L54\">Handler</a></td></tr><tr><td id=\"telekinesismonstereffect\"><code>TelekinesisMonsterEffect</code></td><td>60</td><td>Attempts displacement, with a separate stun path when displacement is not applied.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L71\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/TelekinesisMonsterEffect.cs#L9-L61\">Handler</a></td></tr><tr><td id=\"teleportawayallmonstereffect\"><code>TeleportAwayAllMonsterEffect</code></td><td>61</td><td>Attempts to move the monster with no alignment gate; checks teleport resistance and applies no direct damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L72\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/TeleportAwayAllMonsterEffect.cs#L9-L67\">Handler</a></td></tr><tr><td id=\"teleportawayevilmonstereffect\"><code>TeleportAwayEvilMonsterEffect</code></td><td>62</td><td>Attempts to move evil monsters only, subject to teleport resistance.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L73\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/TeleportAwayEvilMonsterEffect.cs#L9-L86\">Handler</a></td></tr><tr><td id=\"teleportawayundeadmonstereffect\"><code>TeleportAwayUndeadMonsterEffect</code></td><td>63</td><td>Attempts to move undead monsters only, subject to teleport resistance.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L74\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/TeleportAwayUndeadMonsterEffect.cs#L9-L84\">Handler</a></td></tr><tr><td id=\"timemonstereffect\"><code>TimeMonsterEffect</code></td><td>64</td><td>Reduces damage for races that breathe time.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L75\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/TimeMonsterEffect.cs#L9-L32\">Handler</a></td></tr><tr><td id=\"turnallmonstereffect\"><code>TurnAllMonsterEffect</code></td><td>65</td><td>Attempts fear without an alignment gate; checks immunity, unique status and level.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L76\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/TurnAllMonsterEffect.cs#L9-L34\">Handler</a></td></tr><tr><td id=\"turnevilmonstereffect\"><code>TurnEvilMonsterEffect</code></td><td>66</td><td>Attempts fear on evil targets.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L77\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/TurnEvilMonsterEffect.cs#L9-L56\">Handler</a></td></tr><tr><td id=\"turnundeadmonstereffect\"><code>TurnUndeadMonsterEffect</code></td><td>67</td><td>Attempts fear on undead targets.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L78\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/TurnUndeadMonsterEffect.cs#L9-L57\">Handler</a></td></tr><tr><td id=\"walltomudmonstereffect\"><code>WallToMudMonsterEffect</code></td><td>68</td><td>The monster handler deals damage only to races marked vulnerable to rock effects.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L79\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/WallToMudMonsterEffect.cs#L9-L45\">Handler</a></td></tr><tr><td id=\"watermonstereffect\"><code>WaterMonsterEffect</code></td><td>69</td><td>Checks race-specific exceptions and water resistance before applying damage.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L80\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/WaterMonsterEffect.cs#L9-L42\">Handler</a></td></tr><tr><td id=\"wizardboltmonstereffect\"><code>WizardBoltMonsterEffect</code></td><td>70</td><td>Passes through the incoming damage amount.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L81\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/MonsterEffects/WizardBoltMonsterEffect.cs#L9-L26\">Handler</a></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The projectile resolves MonsterEffectBindingKey through the singleton repository. The default key is UnnoticedMonsterEffect. The monster handler’s identification result is not a damage flag: some handlers can pass through damage and still return not identified. Grid, item and player effects are separate; a terrain-related monster handler name does not prove it changes terrain.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Select the built-in cold handler by name. The projectile’s other settings and its caller determine the incoming amount and what it can hit.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>var projectile = new ProjectileGameConfiguration\n{\n    MonsterEffectBindingKey = nameof(MonsterEffectScriptsEnum.ColdMonsterEffect)\n};</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs#L9-L82\">Public enum declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8\">Interface target framework</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs#L20-L29\">Projectile configuration and default key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/Singletons/Projectile.cs#L44-L54\">Effect key resolution</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ccc55d1e1eb84496334975c62fcac968c082dc37/AngbandOS.Core/Singletons/Projectile.cs#L442-L504\">Monster stage and identification result</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified source revision: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ccc55d1e1eb84496334975c62fcac968c082dc37\">ccc55d1e1eb8</a>. Source-checked; no build or runtime test claimed.</p>\n<!-- /wp:paragraph -->",
+      "id": 6591,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6591&preview=true"
+    }
+  ]
+}
