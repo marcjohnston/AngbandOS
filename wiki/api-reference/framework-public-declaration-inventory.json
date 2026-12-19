@@ -4,9 +4,9 @@
   "standard": "Exclude generated scaffold classes and named content rosters; reusable metadata contracts remain covered.",
   "total_scoped_declarations": 297,
   "counts": {
-    "verified-reference": 193,
+    "verified-reference": 195,
     "generated-metadata-excluded": 92,
-    "source-review-needed": 2,
+    "source-review-needed": 0,
     "content-roster-excluded": 10
   },
   "rows": [
@@ -2288,7 +2288,8 @@
       "kind": "class",
       "sha": "da43349739b5f18fc1feb51dbc6bb8d651e4aeaf",
       "known": false,
-      "disposition": "source-review-needed"
+      "disposition": "verified-reference",
+      "wp_id": 6691
     },
     {
       "path": "AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs",
@@ -2296,7 +2297,8 @@
       "kind": "class",
       "sha": "e79679e0d13695458d57cdf4b63421c7114e23dd",
       "known": false,
-      "disposition": "source-review-needed"
+      "disposition": "verified-reference",
+      "wp_id": 6692
     },
     {
       "path": "AngbandOS.Interface/Enums/ActivationsEnum.cs",
@@ -2399,5 +2401,11 @@
       "type": "StringLibrary",
       "disposition": "verified-reference (auxiliary assembly)"
     }
-  ]
+  ],
+  "resolution": {
+    "verified_commit": "264cd1392322aa82602d53f4904a2d214d58806d",
+    "public_type_scope_status": "reconciled",
+    "test_scope": "Source and WordPress readback. No compiled API or test run claimed.",
+    "auxiliary_already_documented": 2
+  }
 }
