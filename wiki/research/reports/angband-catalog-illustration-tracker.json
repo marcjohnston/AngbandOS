@@ -3478,10 +3478,86 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "Original static fantasy game encyclopedia illustration, one centered subject, generous clear space, no use or action, no figures. One static stylized single fantasy mace icon, small round iron head with six rounded lobes like a stone flower, simple scuffed leather-wrapped lower shaft, pronounced diagonal from upper left to lower right. No spiky attachments, no diagrams. Leonardo da Vinci inspired hard pencil, dense fine hatchwork, precisely defined edges; use supplied reference only for pencil line quality, not its metal parts, profile or lantern shape. Keep strictly warm-gray brown sepia. No paper, matte, opaque white, outside strokes, diffuse shadows, glows, scene, measurements, labels, or alternate views. True transparent RGBA PNG including gaps and corners, legible at 220 pixels on wiki parchment."
       }
+    },
+    {
+      "title": "Flail",
+      "page_id": 4877,
+      "media_id": 6254,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-flail.png",
+      "master_commit": "809ffae056e91c56fa763f48b3c1eb31872fade9",
+      "master_sha256": "376b03b2672e95dea06bd30d5c014875b1c762fb1ef072599b9b79129d93c72f",
+      "master_blob": "b6fe67788f6d07221294abf164488e28cd3c1d72",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 556 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a transparent-background illustration for an Angband fantasy game inventory article. One static object, centered in the frame, no people, no action, no how-to or labels. Static nontechnical fantasy Flail illustration. The silhouette must read as two plain straight wooden bars, one slightly longer than the other, connected end-to-end by a tiny draping chain. One unobtrusive carved knot motif in each bar. No balls, multiple heads, polygons, separate weights or extras. Arrange it loosely shaped like a letter L. Original Leonardo da Vinci inspired graphite/charcoal field-study style, short hard-pencil crosshatching, precise clean silhouette, dark packed strokes, small detail still readable at 220 pixels. Use reference only for pencil line quality if included; never copy the lantern or its fittings. Sepia monochrome only, entirely clear background, no paper, cast shadow, stray strokes or background objects. Return native high-resolution true RGBA PNG."
+      }
+    },
+    {
+      "title": "Mace of Disruption",
+      "page_id": 4886,
+      "media_id": 6257,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mace-of-disruption.png",
+      "master_commit": "809ffae056e91c56fa763f48b3c1eb31872fade9",
+      "master_sha256": "b15d07113504fe593ab84ed34a0dc4cfec6a7c1834fe49cb810df24758edfc82",
+      "master_blob": "eee167bbb094ac6fdeadfdc1fce398b98fc82910",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 676 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a transparent-background illustration for an Angband fantasy game inventory article. One static object, centered in the frame, no people, no action, no how-to or labels. An oversized ornate fantasy giant’s mace resting diagonally. Its rounded head resembles a stylized stone sun with an intricate carved ray motif, a simple visibly elongated shaft, one broad decorative band below the sun emblem. Read as a huge object, solid and heavy, not a flower-shaped head. Original Leonardo da Vinci inspired graphite/charcoal field-study style, short hard-pencil crosshatching, precise clean silhouette, dark packed strokes, small detail still readable at 220 pixels. Use reference only for pencil line quality if included; never copy the lantern or its fittings. Sepia monochrome only, entirely clear background, no paper, cast shadow, stray strokes or background objects. Return native high-resolution true RGBA PNG."
+      }
+    },
+    {
+      "title": "Quarterstaff",
+      "page_id": 4879,
+      "media_id": 6256,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quarterstaff.png",
+      "master_commit": "809ffae056e91c56fa763f48b3c1eb31872fade9",
+      "master_sha256": "08e8acf5d2b64b9b2abc9557489442ff860603377802a8bccfecfb4b2fa5b413",
+      "master_blob": "6100123572d1ec091cfb8b36050041fcf683f02c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1205 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a transparent-background illustration for an Angband fantasy game inventory article. One static object, centered in the frame, no people, no action, no how-to or labels. An old oak quarterstaff, single undecorated continuous wooden staff, subtle age and natural grain, one dark leather wrap near the middle of the staff only. No knobs, attachments, crystal, magic effect, or metal ornament. Long diagonal with no perspective distortion. Original Leonardo da Vinci inspired graphite/charcoal field-study style, short hard-pencil crosshatching, precise clean silhouette, dark packed strokes, small detail still readable at 220 pixels. Use reference only for pencil line quality if included; never copy the lantern or its fittings. Sepia monochrome only, entirely clear background, no paper, cast shadow, stray strokes or background objects. Return native high-resolution true RGBA PNG."
+      }
+    },
+    {
+      "title": "Throwing Hammer",
+      "page_id": 4878,
+      "media_id": 6255,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-throwing-hammer.png",
+      "master_commit": "809ffae056e91c56fa763f48b3c1eb31872fade9",
+      "master_sha256": "f6d832b8d9242cd35b118e0e3b61e0d064f2d44575397ec94e0116705d002eba",
+      "master_blob": "d4b2f0344d6f01935e16435328bf916134440bd7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Removed 2878 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Create a transparent-background illustration for an Angband fantasy game inventory article. One static object, centered in the frame, no people, no action, no how-to or labels. A compact, square ritual hammer fantasy inventory prop lying still, stubby smooth wooden handle, two plain bevelled faces, faint geometric decoration in the side of the head, short clean proportions compared with an oversized fantasy mallet. Do not depict flight or action. Original Leonardo da Vinci inspired graphite/charcoal field-study style, short hard-pencil crosshatching, precise clean silhouette, dark packed strokes, small detail still readable at 220 pixels. Use reference only for pencil line quality if included; never copy the lantern or its fittings. Sepia monochrome only, entirely clear background, no paper, cast shadow, stray strokes or background objects. Return native high-resolution true RGBA PNG."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Flail #4877 needs a new art proof matching its native record (two wooden bars; first generated proof had extra heads). Then Mace of Disruption #4886, Maul #4884 and subsequent independent pages in TOC order. Preserve launcher and Ball-and-Chain holds.",
+  "next_in_order": "Maul #4884 needs clean actual transparency; first proof failed the corner-alpha check. Then Two-Handed Great Flail #4876 and War Hammer #4882. Preserve launcher, Ball-and-Chain and closely matching held subjects.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3523,6 +3599,17 @@
       ],
       "state": "Built-in ImageGen declined the ordinary Ball-and-Chain; related fixed artifact not attempted. No masters or featured images were assigned.",
       "next": "Preserve hold. Continue independent entries; do not retry or bypass the declined artwork."
+    },
+    "hafted_morning_star": {
+      "last_checked": "2026-12-19",
+      "page_ids": [
+        4880
+      ],
+      "titles": [
+        "Morning Star"
+      ],
+      "state": "Unattempted. The native visual description is a haft, chain and steel ball, directly overlapping the prior declined Ball-and-Chain appearance. No featured media assigned.",
+      "next": "Preserve leave-blank hold; continue independent entries."
     }
   },
   "dragon_armor": {
@@ -3539,14 +3626,14 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T06:29:55.960Z",
+    "verified_at": "2026-12-19T06:59:12.032Z",
     "pages": [
-      2665,
-      4885,
-      4881,
-      4875
+      4877,
+      4886,
+      4879,
+      4878
     ],
-    "art_commit": "916f27e002628c09ca82435eeb0d4f8db92752fc",
+    "art_commit": "809ffae056e91c56fa763f48b3c1eb31872fade9",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
