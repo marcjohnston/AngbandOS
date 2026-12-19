@@ -140,6 +140,14 @@
         "canonical": "Quest Angband",
         "basis": "Opening screen credits Heino Vander Sanden and names Quest Angband 2.8.2; distinct from Questband and QAngband.",
         "source": "https://github.com/NickMcConnell/AngbandPlus/blob/ff6f3808f68c58321878f0edd3f44882bb411c38/LIB/FILE/NEWS.TXT"
+      },
+      {
+        "alias": "CoffeeBand",
+        "canonical": "Jackalband",
+        "basis": "Tangaria labels Jackalband formerly coffeeband; the same developer’s 2019 announcement and 2020 preserved Jackalband commit document overlapping weapon-weight and blows experiments. Exact source continuity remains unverified.",
+        "source": "https://tangaria.com/variants/",
+        "original_preview_id": 6606,
+        "canonical_id": 2984
       }
     ],
     "angband_plus_catalogue": {
@@ -785,8 +793,8 @@
     {
       "name": "CoffeeBand",
       "slug": "coffeeband",
-      "wp_id": 6606,
-      "disposition": "qa-draft-linked",
+      "wp_id": null,
+      "disposition": "verified-alias-linked-no-separate-page",
       "author": "Wobbly (experimental branch); Angband contributors (base game)",
       "current_maintainer": "No active maintainer verified",
       "current_version": "April 2019 public test source, as announced by the author; no numbered release verified",
@@ -821,8 +829,20 @@
       "research_files": [
         "wiki/articles/angband-variants-directory/coffeeband.md"
       ],
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6606&preview=true",
-      "last_checked": "2026-12-19"
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2984&preview=true",
+      "last_checked": "2026-12-19",
+      "former_qa_draft": 6606,
+      "canonical": "Jackalband",
+      "canonical_wp_id": 2984,
+      "identity_research": {
+        "status": "historical name grouped with Jackalband",
+        "basis": "Tangaria labels Jackalband formerly coffeeband; the same developer’s 2019 announcement and 2020 preserved Jackalband commit document overlapping weapon-weight and blows experiments. Exact source continuity remains unverified.",
+        "sources": [
+          "https://angband.live/forums/forum/angband/vanilla/8920-fix-weapon-weights/page2",
+          "https://github.com/MichaelCourtney/Jackalband/commit/cad9b4885763bff86bba56b232262edadf1c6511",
+          "https://tangaria.com/variants/"
+        ]
+      }
     },
     {
       "name": "ComPosband",
@@ -2897,11 +2917,27 @@
         {
           "label": "Upstream Angband 4.2.0 tagged source",
           "url": "https://github.com/angband/angband/tree/4.2.0"
+        },
+        {
+          "label": "CoffeeBand test branch announcement",
+          "url": "https://angband.live/forums/forum/angband/vanilla/8920-fix-weapon-weights/page2"
+        },
+        {
+          "label": "Earliest preserved Jackalband gameplay commit",
+          "url": "https://github.com/MichaelCourtney/Jackalband/commit/cad9b4885763bff86bba56b232262edadf1c6511"
+        },
+        {
+          "label": "Tangaria’s former-name cross-reference",
+          "url": "https://tangaria.com/variants/"
         }
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2984&preview=true",
-      "last_checked": "2026-12-17",
-      "verified_scope": "Creator's repository/changelog and differences against upstream 4.2.0 checked. Exact QA drafts, directory, and sidebar confirmed; no signed-in browser or gameplay test."
+      "last_checked": "2026-12-19",
+      "verified_scope": "Creator's repository/changelog and differences against upstream 4.2.0 checked. Exact QA drafts, directory, and sidebar confirmed; no signed-in browser or gameplay test.",
+      "source_commit": "f097e081cf2ba44bf4c9499e20c85791f6442b1c",
+      "also_known_as": [
+        "CoffeeBand (earlier test branch)"
+      ]
     },
     {
       "name": "Jackband",
@@ -7214,6 +7250,94 @@
           "url": "https://nickmcconnell.github.io/AngbandPlus/"
         }
       ]
+    },
+    {
+      "name": "ElliPosChengband",
+      "slug": "elliposchengband",
+      "wp_id": 6648,
+      "disposition": "qa-draft-linked",
+      "author": "elliptic and contributors (fork); PosChengband contributors (base game)",
+      "current_maintainer": "No active maintainer verified",
+      "current_version": "June 2017 source snapshot; changelog compares with PosChengband 6.1.0",
+      "release_date": null,
+      "release_date_precision": "Unknown; author’s public description is preserved by March 2017",
+      "last_maintained_date": "2017-06",
+      "last_maintenance_evidence": "June 2017 (latest activity verified on the inspected master branch)",
+      "parent_variant": "mpa-poschengband (repository parent); PosChengband 6.1.0 (changelog baseline)",
+      "classification": "Distinct source fork with verified gameplay and interface changes; packaged initial release not established",
+      "official_website": null,
+      "github_repository": "https://github.com/elliptic/elliposchengband",
+      "source_commit": "20446291738cc876f7c02c8f6b82604b84f70163",
+      "description": "Elliptic’s PosChengband fork streamlines play and changes selected rules, especially for no-wilderness games and Duelists.",
+      "notable_differences": [
+        "No-wilderness play and Duelists: The changelog restores special dungeon-guardian drops in no-wilderness play and has Duelists start a duel automatically when they attack a monster.",
+        "More visible information: Easy lore includes average spell damage in monster recall, and the character sheet can display the full home inventory. Those are interface changes rather than new classes or dungeons."
+      ],
+      "sources": [
+        {
+          "label": "Author’s description, reproduced in the contemporary forum thread",
+          "url": "https://angband.live/forums/forum/angband/variants/7989-announce-poschengband-6-0-0-released"
+        },
+        {
+          "label": "Original comparison changelog",
+          "url": "https://github.com/elliptic/elliposchengband/blob/20446291738cc876f7c02c8f6b82604b84f70163/changelog.txt#L1-L35"
+        },
+        {
+          "label": "June 2017 source snapshot",
+          "url": "https://github.com/elliptic/elliposchengband/commit/20446291738cc876f7c02c8f6b82604b84f70163"
+        },
+        {
+          "label": "Original repository and fork ancestry",
+          "url": "https://github.com/elliptic/elliposchengband"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/elliposchengband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6648&preview=true",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "ebering-sil",
+      "slug": "ebering-sil",
+      "wp_id": 6647,
+      "disposition": "qa-draft-linked",
+      "author": "ebering (fork); mpa-sil and Sil contributors (inherited code)",
+      "current_maintainer": "No active maintainer verified",
+      "current_version": "ebering-sil 1.3 (author’s archived changelog)",
+      "release_date": null,
+      "release_date_precision": "Unknown; April 2017 source is verified",
+      "last_maintained_date": "2017-04",
+      "last_maintenance_evidence": "April 2017 (latest activity verified on the inspected master branch)",
+      "parent_variant": "mpa-sil (Sil lineage)",
+      "classification": "Distinct source fork with verified gameplay and interface changes; packaged initial release not established",
+      "official_website": null,
+      "github_repository": "https://github.com/ebering/ebering-sil",
+      "source_commit": "f4357e22daf8a4f168b52627412ee81d4d98a986",
+      "description": "A fork of mpa-sil that changes how throwing, Lore-Master and the final encounter work in Sil.",
+      "notable_differences": [
+        "Throwing from the quiver: Throwable items can occupy the quiver instead of arrows. When held there, they can be thrown with the fire commands and do not grant wielded passives.",
+        "Lore-Master and the final encounter: Lore-Master reveals a level feeling instead of identifying every item. The fork also lets a player-caused earthquake or a falter induced by Song of Mastery dislodge Morgoth’s crown."
+      ],
+      "sources": [
+        {
+          "label": "Author’s repository and fork parent",
+          "url": "https://github.com/ebering/ebering-sil"
+        },
+        {
+          "label": "Author’s ebering-sil 1.3 and inherited mpa-sil changelog",
+          "url": "https://github.com/ebering/ebering-sil/blob/f4357e22daf8a4f168b52627412ee81d4d98a986/lib/docs/changes.txt#L1-L54"
+        },
+        {
+          "label": "April 2017 source checkpoint",
+          "url": "https://github.com/ebering/ebering-sil/commit/f4357e22daf8a4f168b52627412ee81d4d98a986"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/ebering-sil.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6647&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7255,7 +7379,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T12:37:46.110Z",
+  "last_qa_verification": "2026-12-19T13:11:43.500Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -8495,6 +8619,29 @@
     "next": [
       "Reconcile the other primary candidate rosters, especially the live/captured Ladder and Tangaria historical comparison table. Avoid treating archive missing links or aliases as release evidence.",
       "Review Dangband, Smutiband, FFVIIband and Flavorband only if new evidence is available; record unresolved rather than invent dates or descriptions."
+    ]
+  },
+  "batch_73": {
+    "scope": "Tangaria catalogue discovery and verified variant profiles",
+    "page_ids": [
+      6648,
+      6647
+    ],
+    "updated_page_ids": [
+      2984,
+      6606
+    ],
+    "canonical_count": 156,
+    "sidebar_content_hash_at_write": "70592f170dac1ac0b70e48ac1a8f00ffa4126629",
+    "verification": "Two drafts exact readback and linked. CoffeeBand consolidated with qualified wording; draft pointer preserved. Tangaria live catalogue returned 155 table rows, while both Ladder hosts and the family tree forum returned HTTP 503 from this environment.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/elliposchengband.md",
+      "wiki/articles/angband-variants-directory/ebering-sil.md",
+      "wiki/articles/angband-variants-directory/coffeeband.md"
+    ],
+    "next": [
+      "Verify mpa-sil and mpa-poschengband from original semitonal repositories; ebering-sil and ElliPosChengband already documented separately.",
+      "Investigate Bakabakaband, PseudoElliPosChengband, Rocketband, Starband, CAngband, iband, SBband, JavaMAngband, and historical archive leads from Tangaria, withholding release claims until verified."
     ]
   }
 }
