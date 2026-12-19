@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T13:13:08.358Z",
+  "verified_at": "2026-12-19T13:52:03.489Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "70592f170dac1ac0b70e48ac1a8f00ffa4126629",
+    "sidebar_hash": "a14ad485a69cfcc20c79c924d7562218dc81eb6e",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "70592f170dac1ac0b70e48ac1a8f00ffa4126629"
+    "sidebar_content_hash": "a14ad485a69cfcc20c79c924d7562218dc81eb6e"
   },
   "legacy_templates": {
     "888": "article",
@@ -4170,9 +4170,9 @@
         "assembly": "AngbandOS.Core.Interface",
         "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6631&preview=true",
         "status": "draft",
-        "members": 59,
+        "members": 77,
         "declared_members": 660,
-        "coverage_scope": "59 of 660 values: 33 player command handlers and 26 utility / view handlers. Other entries are explicitly not listed.",
+        "coverage_scope": "77 of 660 script keys: player commands, utility and view handlers, recovery, stores and world operations. Mixed remaining keys are not presented as verified.",
         "source_artifact": "wiki/api-reference/system-script-player-command-keys.json",
         "SourceCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
         "VerifiedCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
@@ -4216,7 +4216,65 @@
           "AngbandOS.Interface/AngbandOS.Core.Interface.csproj"
         ],
         "supplemental_source_artifact": "wiki/api-reference/system-script-utility-and-view-keys.json",
-        "supplemental_verified_commit": "8014cd3756c12b3990c0e3c13f7678e2a0eeba76"
+        "supplemental_verified_commit": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+        "supplemental_source_artifacts": [
+          "wiki/api-reference/system-script-utility-and-view-keys.json",
+          "wiki/api-reference/core-result-enums-and-reusable-world-keys.json"
+        ]
+      },
+      {
+        "title": "DestroysContentsEnum",
+        "slug": "destroyscontentsenum",
+        "wp_id": 6671,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6671&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
+        "SourceCommitSha": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+        "VerifiedCommitSha": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+        "source_files": [
+          "AngbandOS.Core/Enums/DestroysContentsEnum.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/AngbandOS.Core.csproj"
+        ]
+      },
+      {
+        "title": "IsNoticedEnum",
+        "slug": "isnoticedenum",
+        "wp_id": 6670,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6670&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
+        "SourceCommitSha": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+        "VerifiedCommitSha": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+        "source_files": [
+          "AngbandOS.Core/Enums/IsNoticedEnum.cs",
+          "AngbandOS.Core/Singletons/Projectile.cs",
+          "AngbandOS.Core/AngbandOS.Core.csproj"
+        ]
+      },
+      {
+        "title": "RepeatableResultEnum",
+        "slug": "repeatableresultenum",
+        "wp_id": 6672,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6672&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
+        "SourceCommitSha": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+        "VerifiedCommitSha": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+        "source_files": [
+          "AngbandOS.Core/Enums/RepeatableResultEnum.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/AngbandOS.Core.csproj"
+        ]
       }
     ],
     "staged_inventory": {
@@ -4225,8 +4283,8 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Classify remaining 601 SystemScriptsEnum entries from the initial inventory against both completed subsets. Named presets and internal-only helpers are not reader-facing framework reference.",
-      "Reconcile remaining public Core, Interface, Configuration, Annotations, Metadata and Expressions declarations. Prefer genuine types and configuration contracts over content rosters."
+      "Document SystemRandomGenerator and Xoshiro256RandomGenerator as gameplay-facing functional interfaces only, then reconcile the pinned source-declaration inventory.",
+      "Classify the remaining 583 mixed SystemScripts keys. Do not inflate the reference with named presets or internal-only wrappers."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4270,16 +4328,18 @@
       "wiki/api-reference/monster-effect-scripts-enum.json",
       "wiki/api-reference/rewards-enum-and-content-roster-scope.json",
       "wiki/api-reference/system-script-player-command-keys.json",
-      "wiki/api-reference/system-script-utility-and-view-keys.json"
+      "wiki/api-reference/system-script-utility-and-view-keys.json",
+      "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
+      "wiki/api-reference/framework-public-declaration-inventory.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/system-script-utility-and-view-keys.json",
-      "verified_at": "2026-12-19T13:13:08.358Z",
-      "new_types": 0,
-      "new_members": 26,
-      "type_count": 192,
-      "member_count": 1943,
-      "scope": "26 reusable utility, view, detection and identification script keys added to existing SystemScriptsEnum reference."
+      "source": "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
+      "verified_at": "2026-12-19T13:52:03.489Z",
+      "new_types": 3,
+      "new_members": 24,
+      "type_count": 195,
+      "member_count": 1967,
+      "scope": "Three public Core result enums, 18 more SystemScripts keys, and scoped source declaration inventory."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -4404,7 +4464,25 @@
         "path": "AngbandOS.Interface/Enums/RacialPowerScriptsEnum.cs",
         "source_artifact": "wiki/api-reference/rewards-enum-and-content-roster-scope.json"
       }
-    ]
+    ],
+    "public_declaration_inventory": {
+      "source": "wiki/api-reference/framework-public-declaration-inventory.json",
+      "scoped_lexical_count": 297,
+      "counts": {
+        "verified-reference": 193,
+        "generated-metadata-excluded": 92,
+        "source-review-needed": 2,
+        "content-roster-excluded": 10
+      },
+      "remaining_types": [
+        "SystemRandomGenerator",
+        "Xoshiro256RandomGenerator"
+      ],
+      "auxiliary_tracked_types": [
+        "ExpiringDictionary",
+        "StringLibrary"
+      ]
+    }
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
 }
