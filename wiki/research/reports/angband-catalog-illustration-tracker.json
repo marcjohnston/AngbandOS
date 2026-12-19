@@ -7661,10 +7661,390 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "One original fantasy bestiary figure in a Leonardo-inspired graphite and hard pencil natural-history illustration. Only warm muted sepia graphite with crisp tight short crosshatching; no colored pigments. Transparent PNG cutout, no background, ground, shadow, text, stage or marks outside the silhouette. Entire subject within canvas. Nonviolent scene, no injuries, no weapons, no film likeness. One strange round magical floating eye from an original fantasy bestiary, with a dense pattern of fine pencil veins on its pale outer surface and a large shaded iris. Crisp oval silhouette, no attached tissue, no wound, no droplets or trails. Entire image neutral sepia. Slightly off-center pupil for personality."
       }
+    },
+    {
+      "title": "bloodshot icky thing",
+      "page_id": 5509,
+      "media_id": 6808,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bloodshot-icky-thing.png",
+      "master_commit": "8cc2c7787c6ad58e166e5d7bfbdd6771ce2f0db3",
+      "master_sha256": "a8c043a7de5f53f75668d0b9d21e6c1b6c520e45e57af3108bf233a09f8ab1c0",
+      "master_blob": "a4fb353dd06555c17c33e078fa8f437f4fcb6236",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 731 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. A squat comically curious body of slime with two bulging eyes peeking sideways and a soft folded foot, short wrinkles and fine capillary-like lines visible only on the pale eyeballs. No actual blood or injury; sepia only. Distinct from a standalone eye."
+      }
+    },
+    {
+      "title": "blubbering icky thing",
+      "page_id": 5304,
+      "media_id": 6813,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blubbering-icky-thing.png",
+      "master_commit": "8cc2c7787c6ad58e166e5d7bfbdd6771ce2f0db3",
+      "master_sha256": "6038ad7ae8578a285ccd75f7cc20d14c54bb1b31b2561f00428921075f35b7e3",
+      "master_blob": "b24be6c5e541cec83da467cd945d196b86fb6236",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 646 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. A very small slimy fantasy creature with plump drooping cheeks, stubby hood-like head, short feelers, compact damp folds, and tiny reaching pseudopods. Puffs its cheeks while peering curiously at the viewer. No tears, food props or debris. Sepia only."
+      }
+    },
+    {
+      "title": "blubbering idiot",
+      "page_id": 5192,
+      "media_id": 6809,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blubbering-idiot.png",
+      "master_commit": "8cc2c7787c6ad58e166e5d7bfbdd6771ce2f0db3",
+      "master_sha256": "3e282c2ecd4bea307e30bc939d7051f2d58f70f240ab8380e3bb8a207e902625",
+      "master_blob": "fdde28091c48ae07ebc55ca99d8131b151863b7f",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 1612 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. A kindly, plainly dressed adult medieval townsman seated with a soft simple cloth near one eye, cheeks wet from crying, face turned slightly aside; dignified and sympathetic, never a caricature. Simple warm sepia fantasy tunic, no furniture or ground."
+      }
+    },
+    {
+      "title": "blue jelly",
+      "page_id": 5400,
+      "media_id": 6811,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blue-jelly.png",
+      "master_commit": "8cc2c7787c6ad58e166e5d7bfbdd6771ce2f0db3",
+      "master_sha256": "2275a444034aaabb39b0fc109cec95b040af643319afbd104fe58f935be3ce83",
+      "master_blob": "e4a1e327c05e1cb15692097e0b74523a0bd946ff",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1277 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Blue exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 8329/9216 (90.4%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "mask_polygons_native": "0,0 1533,0 1533,1021 0,1021",
+        "excluded_polygons_native": [],
+        "source_classifier": "u.r-u.b <= 2/255",
+        "scope": "All jelly lobes, ignoring fully transparent exterior.",
+        "sample_coverage_pct": 90.4,
+        "representative_samples": [
+          [
+            "24x24+544+217",
+            576,
+            576
+          ],
+          [
+            "24x24+667+131",
+            576,
+            576
+          ],
+          [
+            "24x24+998+268",
+            576,
+            576
+          ],
+          [
+            "24x24+1125+411",
+            576,
+            576
+          ],
+          [
+            "24x24+1285+473",
+            541,
+            576
+          ],
+          [
+            "24x24+1326+650",
+            488,
+            576
+          ],
+          [
+            "24x24+1172+763",
+            576,
+            576
+          ],
+          [
+            "24x24+1022+677",
+            576,
+            576
+          ],
+          [
+            "24x24+930+551",
+            576,
+            576
+          ],
+          [
+            "24x24+811+705",
+            576,
+            576
+          ],
+          [
+            "24x24+821+855",
+            533,
+            576
+          ],
+          [
+            "24x24+565+835",
+            576,
+            576
+          ],
+          [
+            "24x24+401+674",
+            567,
+            576
+          ],
+          [
+            "24x24+326+503",
+            568,
+            576
+          ],
+          [
+            "24x24+172+654",
+            4,
+            576
+          ],
+          [
+            "24x24+237+821",
+            444,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. A large immobile blue dungeon jelly like a broad translucent knobby mound with overlapping lobes and shallow rounded folds. Taut pulsing silhouette implied by closely parallel contour lines, no mist, no drips, no eyes, no mouth. The flesh is smoky light slate-blue with some sepia highlights and well-defined tight graphite hatching. No color outside its body."
+      }
+    },
+    {
+      "title": "blue icky thing",
+      "page_id": 5616,
+      "media_id": 6806,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blue-icky-thing.png",
+      "master_commit": "8cc2c7787c6ad58e166e5d7bfbdd6771ce2f0db3",
+      "master_sha256": "fc6853da2bf59adfdce61c47321e0c245ce916f08fd47e43fa2b7c3ba8e16f10",
+      "master_blob": "635ef454a6e49293762cc72a5586b0d0a6115003",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 3765 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Blue exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 6222/6912 (90.0%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "mask_polygons_native": "0,399 443,405 575,373 621,306 665,318 718,318 776,294 823,259 858,408 1196,399 1196,1309 0,1309",
+        "excluded_polygons_native": [],
+        "source_classifier": "u.r-u.b <= -1/255",
+        "scope": "Main slime body. The mouth and dangling nodules remain neutral.",
+        "sample_coverage_pct": 90,
+        "representative_samples": [
+          [
+            "24x24+636+364",
+            512,
+            576
+          ],
+          [
+            "24x24+583+478",
+            570,
+            576
+          ],
+          [
+            "24x24+487+554",
+            571,
+            576
+          ],
+          [
+            "24x24+417+705",
+            576,
+            576
+          ],
+          [
+            "24x24+353+828",
+            576,
+            576
+          ],
+          [
+            "24x24+361+936",
+            573,
+            576
+          ],
+          [
+            "24x24+280+1055",
+            429,
+            576
+          ],
+          [
+            "24x24+253+1145",
+            127,
+            576
+          ],
+          [
+            "24x24+560+962",
+            560,
+            576
+          ],
+          [
+            "24x24+612+1052",
+            576,
+            576
+          ],
+          [
+            "24x24+732+1140",
+            576,
+            576
+          ],
+          [
+            "24x24+852+1128",
+            576,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. A small blue slug-like fantasy dungeon slime rising on two uneven pseudopods, gaping as if sniffing with a simple puckered opening and its three little drooping nodules, not humanoid. Predominantly smoky slate-blue light pencil tint across the body, finely hatched, some neutral highlights and sepia face detail, no emissions. Different from the jelly in shape, smaller taller body."
+      }
+    },
+    {
+      "title": "blue dragon bat",
+      "page_id": 5746,
+      "media_id": 6807,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blue-dragon-bat.png",
+      "master_commit": "8cc2c7787c6ad58e166e5d7bfbdd6771ce2f0db3",
+      "master_sha256": "f01ca679a908071bab618f2d3ea6cfde661da3ca28ce891d6774ef8195ba3040",
+      "master_blob": "f201d209e68b0903af7b77860551ba992c464fea",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 4730 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Blue exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 6002/6850 (87.6%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "mask_polygons_native": "0,0 744,0 748,133 765,263 741,362 659,522 597,655 587,744 597,864 659,959 795,1021 485,1021 485,659 0,655|1533,0 1031,0 1021,201 983,276 945,355 922,451 887,495 891,546 969,584 1051,645 1533,655|679,345 744,324 788,273 788,215 829,222 870,246 877,290 857,345 826,393 792,433 754,474 703,536 652,580 618,597 611,560 649,471",
+        "excluded_polygons_native": [],
+        "source_classifier": "u.r-u.b <= 12/255 && u.g-u.b <= 7/255",
+        "scope": "Wing membrane panels and dorsal hide and tail. Face, pale belly, bones and claws excluded.",
+        "sample_coverage_pct": 87.6,
+        "representative_samples": [
+          [
+            "24x24+97+125",
+            556,
+            576
+          ],
+          [
+            "24x24+237+254",
+            557,
+            576
+          ],
+          [
+            "24x24+370+176",
+            573,
+            576
+          ],
+          [
+            "24x24+217+377",
+            571,
+            576
+          ],
+          [
+            "24x24+456+374",
+            576,
+            576
+          ],
+          [
+            "24x24+589+449",
+            575,
+            576
+          ],
+          [
+            "24x24+804+302",
+            285,
+            576
+          ],
+          [
+            "24x24+551+701",
+            36,
+            514
+          ],
+          [
+            "24x24+1009+439",
+            572,
+            576
+          ],
+          [
+            "24x24+1176+374",
+            575,
+            576
+          ],
+          [
+            "24x24+1288+275",
+            576,
+            576
+          ],
+          [
+            "24x24+1408+200",
+            550,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. A luminous blue dragon bat with a long pointed tail and wide, triangular outspread bat wings. The membranes and dorsal hide are predominantly a light, smoky slate-blue tint, fully hatched rather than filled solid. Fine cream highlights, wing bones and claws, pale belly and face remain neutral sepia. No blue halo or glow extending beyond silhouette."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: bloodshot icky thing #5509, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: blue ooze #5409, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -7752,16 +8132,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T20:59:29.124Z",
+    "verified_at": "2026-12-19T21:31:22.107Z",
     "pages": [
-      5698,
-      6047,
-      5538,
-      5703,
-      5731,
-      5488
+      5509,
+      5304,
+      5192,
+      5400,
+      5616,
+      5746
     ],
-    "art_commit": "4fbbdf3f0b014bb85a5b444cd3641cd15fc0a867",
+    "art_commit": "8cc2c7787c6ad58e166e5d7bfbdd6771ce2f0db3",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
