@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T02:43:13.140Z",
+  "verified_at": "2026-12-19T03:15:54.941Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "14c478372c11ea2ab1a52f6116527f2764c4d71c",
+    "sidebar_hash": "33c174391551ecd1a553a1d0e7909245e5f63c63",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "14c478372c11ea2ab1a52f6116527f2764c4d71c"
+    "sidebar_content_hash": "33c174391551ecd1a553a1d0e7909245e5f63c63"
   },
   "legacy_templates": {
     "888": "article",
@@ -2413,6 +2413,28 @@
           "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
         ]
+      },
+      {
+        "title": "MonsterRaceGameConfiguration",
+        "slug": "monster-race-game-configuration",
+        "wp_id": 5860,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5860&preview=true",
+        "status": "draft",
+        "members": 102,
+        "source_artifact": "wiki/api-reference/monster-race-configuration-api.json",
+        "SourceCommitSha": "119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd",
+        "VerifiedCommitSha": "119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/MonsterRace.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/Models/Monster.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2421,8 +2443,11 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "MonsterRaceGameConfiguration",
-      "Reconcile remaining staged public types and member inventory"
+      "AttackGameConfiguration",
+      "MartialArtsAttackGameConfiguration",
+      "RangedWeaponBonusGameConfiguration",
+      "ItemFactoryGameConfiguration",
+      "ItemClassGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -2448,16 +2473,17 @@
       "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
       "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
       "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
-      "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json"
+      "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json",
+      "wiki/api-reference/monster-race-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json",
-      "verified_at": "2026-12-19T02:43:13.140Z",
-      "new_types": 3,
-      "new_members": 67,
-      "type_count": 127,
-      "member_count": 1107,
-      "scope": "Verified tile storage, sight/scent and key semantics; symbol lookup; and runtime versus declared race-filter reachability."
+      "source": "wiki/api-reference/monster-race-configuration-api.json",
+      "verified_at": "2026-12-19T03:15:54.941Z",
+      "new_types": 1,
+      "new_members": 102,
+      "type_count": 128,
+      "member_count": 1209,
+      "scope": "All 102 public Monster Race configuration properties. Verified multiline export omission, spawn sleep versus casting restraint, casting odds, and movement branches."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
