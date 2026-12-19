@@ -2,7 +2,7 @@
   "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "declared": 660,
-  "already_documented": 92,
+  "already_documented": 112,
   "excluded_this_batch": [
     {
       "name": "AmmoOfBackbitingEnchantmentScript",
@@ -3746,167 +3746,6 @@
       "core_paths": [
         "AngbandOS.Core/Scripts/ZapRodScript.cs"
       ]
-    },
-    {
-      "name": "TeleportToMonsterSpellOnPlayerScript",
-      "line": 631,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportToMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportSelfMonsterSpellOnPlayerScript",
-      "line": 632,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportSelfMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportSelfMonsterSpellOnMonsterScript",
-      "line": 633,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportSelfMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportLevelMonsterSpellOnPlayerScript",
-      "line": 634,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportLevelMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportAwayMonsterSpellOnPlayerScript",
-      "line": 635,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportAwayMonsterSpellOnMonsterScript",
-      "line": 636,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "MindBlastMonsterSpellOnPlayerScript",
-      "line": 642,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MindBlastMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "MindBlastMonsterSpellOnMonsterScript",
-      "line": 643,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MindBlastMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "ForgetMonsterSpellOnPlayerScript",
-      "line": 650,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ForgetMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "DreadCurseMonsterSpellOnPlayerScript",
-      "line": 651,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DreadCurseMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "DreadCurseMonsterSpellOnMonsterScript",
-      "line": 652,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DreadCurseMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "DrainManaMonsterSpellOnPlayerScript",
-      "line": 653,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DrainManaMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "DrainManaMonsterSpellOnMonsterScript",
-      "line": 654,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DrainManaMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "CreateTrapsMonsterSpellOnPlayerScript",
-      "line": 655,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CreateTrapsMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "CreateTrapsMonsterSpellOnMonsterScript",
-      "line": 656,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CreateTrapsMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "BrainSmashMonsterSpellOnPlayerScript",
-      "line": 659,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "BrainSmashMonsterSpellOnMonsterScript",
-      "line": 660,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "BlindnessMonsterSpellOnPlayerScript",
-      "line": 663,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BlindnessMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "BlindnessMonsterSpellOnMonsterScript",
-      "line": 664,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BlindnessMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "DarknessMonsterSpellOnPlayerPostScript",
-      "line": 665,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DarknessMonsterSpellOnPlayerPostScript.cs"
-      ]
-    },
-    {
-      "name": "DarknessMonsterSpellOnMonsterPostScript",
-      "line": 666,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DarknessMonsterSpellOnMonsterPostScript.cs"
-      ]
-    },
-    {
-      "name": "WaterBallMonsterSpellOnPlayerPostScript",
-      "line": 667,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WaterBallMonsterSpellOnPlayerPostScript.cs"
-      ]
-    },
-    {
-      "name": "WaterBallMonsterSpellOnMonsterPostScript",
-      "line": 668,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WaterBallMonsterSpellOnMonsterPostScript.cs"
-      ]
     }
   ],
   "evidence_sample": {
@@ -4638,5 +4477,51 @@
         "disposition": "specific prewritten racial power, not a public reusable contract"
       }
     ]
+  },
+  "monster_spell_followup_batch": {
+    "verified_commit": "166113abafe9dca3fff095616cf85284ac0b3672",
+    "documented": [
+      "TeleportToMonsterSpellOnPlayerScript",
+      "TeleportSelfMonsterSpellOnPlayerScript",
+      "TeleportSelfMonsterSpellOnMonsterScript",
+      "TeleportLevelMonsterSpellOnPlayerScript",
+      "TeleportAwayMonsterSpellOnMonsterScript",
+      "MindBlastMonsterSpellOnPlayerScript",
+      "MindBlastMonsterSpellOnMonsterScript",
+      "ForgetMonsterSpellOnPlayerScript",
+      "DreadCurseMonsterSpellOnPlayerScript",
+      "DreadCurseMonsterSpellOnMonsterScript",
+      "DrainManaMonsterSpellOnPlayerScript",
+      "DrainManaMonsterSpellOnMonsterScript",
+      "CreateTrapsMonsterSpellOnPlayerScript",
+      "CreateTrapsMonsterSpellOnMonsterScript",
+      "BrainSmashMonsterSpellOnPlayerScript",
+      "BrainSmashMonsterSpellOnMonsterScript",
+      "BlindnessMonsterSpellOnPlayerScript",
+      "BlindnessMonsterSpellOnMonsterScript",
+      "DarknessMonsterSpellOnPlayerPostScript",
+      "DarknessMonsterSpellOnMonsterPostScript"
+    ],
+    "excluded": [
+      {
+        "name": "TeleportAwayMonsterSpellOnPlayerScript",
+        "source_path": "AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnPlayerScript.cs",
+        "source_blob": "d6771ad018b41c1c95a81f361548303dba1201ab",
+        "disposition": "player path delegates to a named pack-defined teleport preset; no independent framework-only behavior documented"
+      },
+      {
+        "name": "WaterBallMonsterSpellOnPlayerPostScript",
+        "source_path": "AngbandOS.Core/Scripts/WaterBallMonsterSpellOnPlayerPostScript.cs",
+        "source_blob": "521506be6754c2c2f2e72905005a69c52302e15b",
+        "disposition": "named water-ball presentation preset: message only, no independent effect"
+      },
+      {
+        "name": "WaterBallMonsterSpellOnMonsterPostScript",
+        "source_path": "AngbandOS.Core/Scripts/WaterBallMonsterSpellOnMonsterPostScript.cs",
+        "source_blob": "517af8bab196b8dc7744474536aabc1fc8e7de37",
+        "disposition": "named water-ball presentation preset: message only, no independent effect"
+      }
+    ],
+    "evidence": "wiki/api-reference/system-script-monster-spell-followups.json"
   }
 }

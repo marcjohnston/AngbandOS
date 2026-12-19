@@ -4320,7 +4320,7 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Classify the 350 remaining SystemScripts keys and reconcile the Framework API Reference manifest, draft links, and scope exclusions."
+      "Review the remaining 327 non-monster-spell mixed keys. Reconcile final QA draft/index/sidebar links, manifests and exclusions before stopping."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4369,16 +4369,17 @@
       "wiki/api-reference/framework-public-declaration-inventory.json",
       "wiki/api-reference/gameplay-random-generator-types.json",
       "wiki/api-reference/system-script-preset-scope-review.json",
-      "wiki/api-reference/system-script-monster-spell-keys.json"
+      "wiki/api-reference/system-script-monster-spell-keys.json",
+      "wiki/api-reference/system-script-monster-spell-followups.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/system-script-monster-spell-keys.json",
-      "verified_at": "2026-12-19T18:38:31.780Z",
+      "source": "wiki/api-reference/system-script-monster-spell-followups.json",
+      "verified_at": "2026-12-19T19:15:21.702Z",
       "new_types": 0,
-      "new_members": 15,
+      "new_members": 20,
       "type_count": 197,
-      "member_count": 1996,
-      "scope": "Verified 15 monster spell keys through the two typed dispatcher paths; traced 33 prewritten racial-power and talent presets. 350 mixed keys remain."
+      "member_count": 2016,
+      "scope": "Completed the typed monster spell-name review; documented 20 binding keys and classified three content-dependent handlers. Found an assignment-order mismatch in the player projectile post-hook. 327 mixed keys remain."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
