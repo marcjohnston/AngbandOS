@@ -1,0 +1,890 @@
+{
+  "scope": "Nine public widget and state lookup enums with 29 declared enum members. Source verification only.",
+  "SourceCommitSha": "5fa381a9c350836481b356e5255ffca99d5af429",
+  "VerifiedCommitSha": "5fa381a9c350836481b356e5255ffca99d5af429",
+  "verified_against_dev_blobs_at": "5fa381a9c350836481b356e5255ffca99d5af429",
+  "standards": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "evidence": {
+    "AngbandOS.Interface/Enums/FieldsEnum.cs": "4c46825ec37fc14810da4f7a0de53ee78d0a5caf",
+    "AngbandOS.Interface/AngbandOS.Core.Interface.csproj": "85b639a9300b96113bfb717ab666275ca95fc9f5",
+    "AngbandOS.Core/Singletons/GameMessageWidget.cs": "a7ca0b0534ba902ccfd642e898a28125e1bf2e95",
+    "AngbandOS.Core/Fields/GameMessagesField.cs": "b865301bdbae6581ce0caa78d60dd6ff6f0de39f",
+    "AngbandOS.Interface/Enums/IntFieldsEnum.cs": "cfc936e6ed18fc2eb2a17009cc9a6acb8c9e7d75",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/Singletons/IntWidget.cs": "a1804f9987f0956084883bc9b219af971c2f08a9",
+    "AngbandOS.Core/Singletons/CombinedArmorClassIntFunction.cs": "e208ef66e5619ef8b140d3c484296accfec4e0b0",
+    "AngbandOS.Core/IntFields/ExperienceLevelIntField.cs": "8214d0e001b06e0d687426de21a84d2547ab1939",
+    "AngbandOS.Core/IntFields/ExperienceMultiplierIntField.cs": "83061398c13de2016b6b7e37d4adf00f0df1511c",
+    "AngbandOS.Core/IntFields/ExperiencePointsIntField.cs": "f8ddfe84e157f2d6c2eb5bacf2fe2274866acda0",
+    "AngbandOS.Core/IntFields/FoodIntField.cs": "6b7e61cecabb3a3e6fa5294b27a71d6084060e68",
+    "AngbandOS.Core/IntFields/GoldIntField.cs": "9dde99ec57b4174ea0bed571b9c864b6b1ad3702",
+    "AngbandOS.Core/IntFields/HealthPointsIntField.cs": "dc5de8b603e8591493fc4aa1033ad5cbbff83248",
+    "AngbandOS.Core/IntFields/HighestExperiencePointsAchievedIntField.cs": "d61c03f05cbcf8c07c4c8e799bc349f90c6c9629",
+    "AngbandOS.Core/IntFields/ManaIntField.cs": "e5f3509fc64c7d609aa5d2d370d06c64b4f5bf40",
+    "AngbandOS.Core/IntFields/MapXIntField.cs": "bf0c5e0ec8ae604a17f0cee9e852e38262f33528",
+    "AngbandOS.Core/IntFields/MapYIntField.cs": "76facc5161f490a61c83f0e63178f7041e40d283",
+    "AngbandOS.Core/IntFields/MaxHealthPointsIntField.cs": "9e164d2ee8ceca7ba3c19d4f91fcc0834541be90",
+    "AngbandOS.Core/IntFields/MaxManaIntField.cs": "18e6913d4cddeccfb505da80984378c58f55c212",
+    "AngbandOS.Core/NullableIntFields/NullableIntField.cs": "a6fd22c9ecad74b1db78bd98127f2a23cf6b676d",
+    "AngbandOS.Core/IntFields/SpareSpellSlotsIntField.cs": "14f2b406311f21b0ef3881e8e82e5fc996a7a9a2",
+    "AngbandOS.Interface/Enums/IntFunctionsEnum.cs": "428322d64dbbeede5631942f6723f5a7023329c8",
+    "AngbandOS.Core/IntFunctions/ExperiencePointsForNextLevelIntFunction.cs": "d446a81464ea379d09ff9666a8b5279088336b83",
+    "AngbandOS.Core/IntFunctions/TrackedMonsterHealthIntFunction.cs": "039f91f6f4adb2bd3ef1d1f8db22a2211de063bb",
+    "AngbandOS.Core/IntFunctions/TrackedMonsterMaxHealthIntFunction.cs": "1f936a7c16be0848b0cb23b65d0527de9a70ec90",
+    "AngbandOS.Core/IntFunctions/TrapCountIntFunction.cs": "337e79c478079fcf074fbae09cec7ff10e1291aa",
+    "AngbandOS.Interface/Enums/MapFunctionsEnum.cs": "240a076bec59d3c74e782e89c73b16365488fa6a",
+    "AngbandOS.Core/Singletons/MapWidget.cs": "161abab140bd8eb562231a16b19c7d3a8b633508",
+    "AngbandOS.Core/Singletons/RefreshMapFunction.cs": "d9989f9d4d07a7da81b45d84504f8d0680229cc6",
+    "AngbandOS.Interface/Enums/NullableIntFieldsEnum.cs": "c8f9688ffdafaedaf9a6ebf5853bff514dac1fd9",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Interface/Enums/NullableMonsterFieldsEnum.cs": "02cf1c8213cab9b2553fa89a8236d5a80cc8ed8d",
+    "AngbandOS.Core/NullableMonsterFields/TrackedMonsterNullableMonsterField.cs": "4789138856f9bd299a95752fa7493cf08772163d",
+    "AngbandOS.Interface/Enums/StringFieldsEnum.cs": "4567d7021af98f8d08a4d37744f72e0669ff9402",
+    "AngbandOS.Core/Singletons/StringWidget.cs": "34ee6304ae561bf1fe44083ac8b43536aa4fe6a7",
+    "AngbandOS.Core/StringFields/PlayerNameStringField.cs": "a99f0048be1d288ba05784f3e549efeec721d79b",
+    "AngbandOS.Interface/Enums/StringFunctionsEnum.cs": "0517bf23ba5073571c6176e9823ee1f96cc46303",
+    "AngbandOS.Core/StringFunctions/CharacterSubclassNameStringFunction.cs": "c8beed5c7e5fde45df28983a9abaa4b1828870c0",
+    "AngbandOS.Core/StringFunctions/DepthStringFunction.cs": "be77eb6a696cec3958417543e5637ca4d09e5099",
+    "AngbandOS.Core/StringFunctions/RaceTitleStringFunction.cs": "876e38a0f41d2f12157d8396d256e94256b365a6",
+    "AngbandOS.Interface/Enums/TextFunctionsEnum.cs": "35bac9ebaad9a267b189590d747f7a6317a21a92",
+    "AngbandOS.Core/Singletons/TextWidget.cs": "cc273ab74e94899d9efc3444520175320b2ed80f",
+    "AngbandOS.Core/TextFunctions/TrackedMonsterRaceNameTextFunction.cs": "250b8f4d05616e4d3e41790a10ef5ffc6529b2a9"
+  },
+  "findings": [
+    "IntFieldsEnum declares two displayed-armor names without matching concrete framework types and a NullableIntField name for an abstract base. No runtime support is implied.",
+    "NullableIntFieldsEnum has no named members.",
+    "Tracked monster numeric lookups return -1 without a target. DepthStringFunction may update dungeon knowledge while formatting a label.",
+    "Map refresh aggregation reads dependency flags and does not clear them."
+  ],
+  "types": [
+    {
+      "title": "FieldsEnum",
+      "slug": "fields-enum",
+      "decl": "public enum FieldsEnum",
+      "path": "AngbandOS.Interface/Enums/FieldsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "4c46825ec37fc14810da4f7a0de53ee78d0a5caf",
+      "summary": "Names the game-message field used by the framework message widget.",
+      "remarks": "Adding messages enqueues them and marks the field changed. The message widget drains the queue to paint messages. This is not the same as a historical log or message string property.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/FieldsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/GameMessageWidget.cs#L30-L33",
+          "Widget dependency"
+        ],
+        [
+          "AngbandOS.Core/Singletons/GameMessageWidget.cs#L153-L163",
+          "Queue consumption"
+        ],
+        [
+          "AngbandOS.Core/Fields/GameMessagesField.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "GameMessagesField",
+          "signature": "GameMessagesField",
+          "anchor": "gamemessagesfield",
+          "line": 11,
+          "description": "Queued messages and their change flag; saved and restored with the queue contents.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Fields/GameMessagesField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 0
+        }
+      ],
+      "id": 6364,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6364&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "IntFieldsEnum",
+      "slug": "int-fields-enum",
+      "decl": "public enum IntFieldsEnum",
+      "path": "AngbandOS.Interface/Enums/IntFieldsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "cfc936e6ed18fc2eb2a17009cc9a6acb8c9e7d75",
+      "summary": "Lists legacy integer-field names used to read or bind game state.",
+      "remarks": "Most entries name stored IntField singletons. This enum also contains names without a matching usable integer singleton in the checked runtime; public enum membership by itself does not make a value bindable. In particular, use CombinedArmorClassIntFunction for the combined known armor value instead of assuming either displayed-armor name resolves.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/IntFieldsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L671-L686",
+          "Built-in field resolution"
+        ],
+        [
+          "AngbandOS.Core/Singletons/IntWidget.cs#L67-L72",
+          "Integer widget binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/CombinedArmorClassIntFunction.cs#L15-L23",
+          "Combined known armor value"
+        ],
+        [
+          "AngbandOS.Core/IntFields/ExperienceLevelIntField.cs#L12",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/ExperienceMultiplierIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/ExperiencePointsIntField.cs#L12",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/FoodIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/GoldIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/HealthPointsIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/HighestExperiencePointsAchievedIntField.cs#L12",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/ManaIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/MapXIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/MapYIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/MaxHealthPointsIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/MaxManaIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/NullableIntFields/NullableIntField.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFields/SpareSpellSlotsIntField.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "DisplayedArmorClassBonusIntField",
+          "signature": "DisplayedArmorClassBonusIntField",
+          "anchor": "displayedarmorclassbonusintfield",
+          "line": 11,
+          "description": "Declared enum identifier; no matching concrete field was found in the checked framework source. The combined armor calculation uses the known bonus directly.",
+          "source_links": [],
+          "value": 0
+        },
+        {
+          "title": "DisplayedBaseArmorClassIntField",
+          "signature": "DisplayedBaseArmorClassIntField",
+          "anchor": "displayedbasearmorclassintfield",
+          "line": 12,
+          "description": "Declared enum identifier; no matching concrete field was found in the checked framework source. The combined armor calculation uses the game’s base armor value directly.",
+          "source_links": [],
+          "value": 1
+        },
+        {
+          "title": "ExperienceLevelIntField",
+          "signature": "ExperienceLevelIntField",
+          "anchor": "experiencelevelintfield",
+          "line": 13,
+          "description": "Current character experience level.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/ExperienceLevelIntField.cs#L12",
+              "Runtime definition"
+            ]
+          ],
+          "value": 2
+        },
+        {
+          "title": "ExperienceMultiplierIntField",
+          "signature": "ExperienceMultiplierIntField",
+          "anchor": "experiencemultiplierintfield",
+          "line": 14,
+          "description": "Percentage multiplier used in experience thresholds.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/ExperienceMultiplierIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 3
+        },
+        {
+          "title": "ExperiencePointsIntField",
+          "signature": "ExperiencePointsIntField",
+          "anchor": "experiencepointsintfield",
+          "line": 15,
+          "description": "Current saved experience points, which may fall below the historical maximum.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/ExperiencePointsIntField.cs#L12",
+              "Runtime definition"
+            ]
+          ],
+          "value": 4
+        },
+        {
+          "title": "FoodIntField",
+          "signature": "FoodIntField",
+          "anchor": "foodintfield",
+          "line": 16,
+          "description": "Current food meter.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/FoodIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 5
+        },
+        {
+          "title": "GoldIntField",
+          "signature": "GoldIntField",
+          "anchor": "goldintfield",
+          "line": 17,
+          "description": "Current carried gold.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/GoldIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 6
+        },
+        {
+          "title": "HealthPointsIntField",
+          "signature": "HealthPointsIntField",
+          "anchor": "healthpointsintfield",
+          "line": 18,
+          "description": "Current player hit points.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/HealthPointsIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 7
+        },
+        {
+          "title": "HighestExperiencePointsAchievedIntField",
+          "signature": "HighestExperiencePointsAchievedIntField",
+          "anchor": "highestexperiencepointsachievedintfield",
+          "line": 19,
+          "description": "Highest experience points attained by the player, distinct from the current points.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/HighestExperiencePointsAchievedIntField.cs#L12",
+              "Runtime definition"
+            ]
+          ],
+          "value": 8
+        },
+        {
+          "title": "ManaIntField",
+          "signature": "ManaIntField",
+          "anchor": "manaintfield",
+          "line": 20,
+          "description": "Current spell points.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/ManaIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 9
+        },
+        {
+          "title": "MapXIntField",
+          "signature": "MapXIntField",
+          "anchor": "mapxintfield",
+          "line": 21,
+          "description": "Player’s map column.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/MapXIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 10
+        },
+        {
+          "title": "MapYIntField",
+          "signature": "MapYIntField",
+          "anchor": "mapyintfield",
+          "line": 22,
+          "description": "Player’s map row.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/MapYIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 11
+        },
+        {
+          "title": "MaxHealthPointsIntField",
+          "signature": "MaxHealthPointsIntField",
+          "anchor": "maxhealthpointsintfield",
+          "line": 23,
+          "description": "Current maximum player hit points.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/MaxHealthPointsIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 12
+        },
+        {
+          "title": "MaxManaIntField",
+          "signature": "MaxManaIntField",
+          "anchor": "maxmanaintfield",
+          "line": 24,
+          "description": "Current maximum spell points.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/MaxManaIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 13
+        },
+        {
+          "title": "NullableIntField",
+          "signature": "NullableIntField",
+          "anchor": "nullableintfield",
+          "line": 25,
+          "description": "Names an internal abstract nullable-integer base, not an available concrete integer singleton.",
+          "source_links": [
+            [
+              "AngbandOS.Core/NullableIntFields/NullableIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 14
+        },
+        {
+          "title": "SpareSpellSlotsIntField",
+          "signature": "SpareSpellSlotsIntField",
+          "anchor": "sparespellslotsintfield",
+          "line": 26,
+          "description": "Remaining spell study slots; a nonzero value is used by the study condition.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFields/SpareSpellSlotsIntField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 15
+        }
+      ],
+      "id": 6366,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6366&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "IntFunctionsEnum",
+      "slug": "int-functions-enum",
+      "decl": "public enum IntFunctionsEnum",
+      "path": "AngbandOS.Interface/Enums/IntFunctionsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "428322d64dbbeede5631942f6723f5a7023329c8",
+      "summary": "Names integer values computed from game state, rather than stored fields.",
+      "remarks": "Computed values can depend on a changing player or monster state. The two tracked-monster health functions return −1 when there is no tracked target. The next-level calculation has no guard in its own body to hide itself at maximum level.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/IntFunctionsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/IntWidget.cs#L67-L72",
+          "Integer widget binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/CombinedArmorClassIntFunction.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFunctions/ExperiencePointsForNextLevelIntFunction.cs#L12",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFunctions/TrackedMonsterHealthIntFunction.cs#L13",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFunctions/TrackedMonsterMaxHealthIntFunction.cs#L13",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/IntFunctions/TrapCountIntFunction.cs#L10",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CombinedArmorClassIntFunction",
+          "signature": "CombinedArmorClassIntFunction",
+          "anchor": "combinedarmorclassintfunction",
+          "line": 11,
+          "description": "Adds the base armor class to the player’s known bonus armor class; unidentified bonuses are not represented as known.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Singletons/CombinedArmorClassIntFunction.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 0
+        },
+        {
+          "title": "ExperiencePointsForNextLevelIntFunction",
+          "signature": "ExperiencePointsForNextLevelIntFunction",
+          "anchor": "experiencepointsfornextlevelintfunction",
+          "line": 12,
+          "description": "Returns the current threshold, scaled by the experience multiplier, minus current points. It is not a total lifetime experience number and does not clamp negative results.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFunctions/ExperiencePointsForNextLevelIntFunction.cs#L12",
+              "Runtime definition"
+            ]
+          ],
+          "value": 1
+        },
+        {
+          "title": "TrackedMonsterHealthIntFunction",
+          "signature": "TrackedMonsterHealthIntFunction",
+          "anchor": "trackedmonsterhealthintfunction",
+          "line": 13,
+          "description": "Returns current tracked-monster health, or −1 when no monster is tracked.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFunctions/TrackedMonsterHealthIntFunction.cs#L13",
+              "Runtime definition"
+            ]
+          ],
+          "value": 2
+        },
+        {
+          "title": "TrackedMonsterMaxHealthIntFunction",
+          "signature": "TrackedMonsterMaxHealthIntFunction",
+          "anchor": "trackedmonstermaxhealthintfunction",
+          "line": 14,
+          "description": "Returns maximum tracked-monster health, or −1 when no monster is tracked.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFunctions/TrackedMonsterMaxHealthIntFunction.cs#L13",
+              "Runtime definition"
+            ]
+          ],
+          "value": 3
+        },
+        {
+          "title": "TrapCountIntFunction",
+          "signature": "TrapCountIntFunction",
+          "anchor": "trapcountintfunction",
+          "line": 15,
+          "description": "Counts traps using the current map coordinates and game trap-count routine.",
+          "source_links": [
+            [
+              "AngbandOS.Core/IntFunctions/TrapCountIntFunction.cs#L10",
+              "Runtime definition"
+            ]
+          ],
+          "value": 4
+        }
+      ],
+      "id": 6367,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6367&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "MapFunctionsEnum",
+      "slug": "map-functions-enum",
+      "decl": "public enum MapFunctionsEnum",
+      "path": "AngbandOS.Interface/Enums/MapFunctionsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "240a076bec59d3c74e782e89c73b16365488fa6a",
+      "summary": "Names the dependency aggregator used for map refresh.",
+      "remarks": "RefreshMapFunction watches an explicit refresh tracker and the invulnerability timer. The aggregator does not clear those flags itself. This enum identifies when to repaint, not what cells to draw.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/MapFunctionsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MapWidget.cs#L31-L36",
+          "Map widget tracker binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MapWidget.cs#L64-L89",
+          "Separate map painting path"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RefreshMapFunction.cs#L13",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "RefreshMapFunction",
+          "signature": "RefreshMapFunction",
+          "anchor": "refreshmapfunction",
+          "line": 11,
+          "description": "Signals change when any bound map dependency is changed; if no dependency array is bound, reports changed.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Singletons/RefreshMapFunction.cs#L13",
+              "Runtime definition"
+            ]
+          ],
+          "value": 0
+        }
+      ],
+      "id": 6368,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6368&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "NullableIntFieldsEnum",
+      "slug": "nullable-int-fields-enum",
+      "decl": "public enum NullableIntFieldsEnum",
+      "path": "AngbandOS.Interface/Enums/NullableIntFieldsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "c8f9688ffdafaedaf9a6ebf5853bff514dac1fd9",
+      "summary": "A public enum declaration with no named values in the checked framework source.",
+      "remarks": "There is an internal abstract nullable-integer field base, but this enum does not list any concrete members. An enum’s default numeric zero is not a defined value here. Generic enum-to-key lookup rejects a value without an enum name.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/NullableIntFieldsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L161-L178",
+          "Rejecting unnamed enum values"
+        ],
+        [
+          "AngbandOS.Core/NullableIntFields/NullableIntField.cs#L9-L22",
+          "Separate nullable field abstraction"
+        ]
+      ],
+      "members": [],
+      "id": 6365,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6365&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "NullableMonsterFieldsEnum",
+      "slug": "nullable-monster-fields-enum",
+      "decl": "public enum NullableMonsterFieldsEnum",
+      "path": "AngbandOS.Interface/Enums/NullableMonsterFieldsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "02cf1c8213cab9b2553fa89a8236d5a80cc8ed8d",
+      "summary": "Names the nullable reference to the currently tracked monster.",
+      "remarks": "A null value means no monster is tracked. Health, status and name display may read this field but are separate calculations.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/NullableMonsterFieldsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L682-L687",
+          "Tracked monster registration"
+        ],
+        [
+          "AngbandOS.Core/NullableMonsterFields/TrackedMonsterNullableMonsterField.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "TrackedMonsterNullableMonsterField",
+          "signature": "TrackedMonsterNullableMonsterField",
+          "anchor": "trackedmonsternullablemonsterfield",
+          "line": 11,
+          "description": "Nullable runtime reference to the currently tracked monster.",
+          "source_links": [
+            [
+              "AngbandOS.Core/NullableMonsterFields/TrackedMonsterNullableMonsterField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 0
+        }
+      ],
+      "id": 6370,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6370&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "StringFieldsEnum",
+      "slug": "string-fields-enum",
+      "decl": "public enum StringFieldsEnum",
+      "path": "AngbandOS.Interface/Enums/StringFieldsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "4567d7021af98f8d08a4d37744f72e0669ff9402",
+      "summary": "Names the stored player-name string field.",
+      "remarks": "The field identifies the player’s name, not a computed class label or a display widget. A widget can bind a string value by key.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/StringFieldsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StringWidget.cs#L36-L42",
+          "String binding"
+        ],
+        [
+          "AngbandOS.Core/StringFields/PlayerNameStringField.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "PlayerNameStringField",
+          "signature": "PlayerNameStringField",
+          "anchor": "playernamestringfield",
+          "line": 11,
+          "description": "The stored player character name.",
+          "source_links": [
+            [
+              "AngbandOS.Core/StringFields/PlayerNameStringField.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 0
+        }
+      ],
+      "id": 6369,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6369&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "StringFunctionsEnum",
+      "slug": "string-functions-enum",
+      "decl": "public enum StringFunctionsEnum",
+      "path": "AngbandOS.Interface/Enums/StringFunctionsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "0517bf23ba5073571c6176e9823ee1f96cc46303",
+      "summary": "Names string values used by game presentation.",
+      "remarks": "These functions are evaluated on demand. DepthStringFunction also updates dungeon knowledge, so do not treat all string lookups as free of state changes.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/StringFunctionsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StringWidget.cs#L36-L42",
+          "String binding"
+        ],
+        [
+          "AngbandOS.Core/StringFunctions/CharacterSubclassNameStringFunction.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/StringFunctions/DepthStringFunction.cs#L10",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/StringFunctions/RaceTitleStringFunction.cs#L10",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CharacterSubclassNameStringFunction",
+          "signature": "CharacterSubclassNameStringFunction",
+          "anchor": "charactersubclassnamestringfunction",
+          "line": 11,
+          "description": "Gets the class’s subclass label using the selected primary spell realm.",
+          "source_links": [
+            [
+              "AngbandOS.Core/StringFunctions/CharacterSubclassNameStringFunction.cs#L9",
+              "Runtime definition"
+            ]
+          ],
+          "value": 0
+        },
+        {
+          "title": "DepthStringFunction",
+          "signature": "DepthStringFunction",
+          "anchor": "depthstringfunction",
+          "line": 12,
+          "description": "Formats either a surface dungeon label, wilderness coordinates or dungeon level and difficulty. The lookup may mark the dungeon visited or reveal its offset or maximum depth.",
+          "source_links": [
+            [
+              "AngbandOS.Core/StringFunctions/DepthStringFunction.cs#L10",
+              "Runtime definition"
+            ]
+          ],
+          "value": 1
+        },
+        {
+          "title": "RaceTitleStringFunction",
+          "signature": "RaceTitleStringFunction",
+          "anchor": "racetitlestringfunction",
+          "line": 13,
+          "description": "Returns the selected race’s title.",
+          "source_links": [
+            [
+              "AngbandOS.Core/StringFunctions/RaceTitleStringFunction.cs#L10",
+              "Runtime definition"
+            ]
+          ],
+          "value": 2
+        }
+      ],
+      "id": 6372,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6372&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "TextFunctionsEnum",
+      "slug": "text-functions-enum",
+      "decl": "public enum TextFunctionsEnum",
+      "path": "AngbandOS.Interface/Enums/TextFunctionsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "35bac9ebaad9a267b189590d747f7a6317a21a92",
+      "summary": "Names the multiline tracked-monster race display value.",
+      "remarks": "This is a nullable array of lines, not a single string. In the checked text widget, a null source result uses the widget’s fallback. The source function itself does not return a placeholder when nothing is tracked.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/TextFunctionsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TextWidget.cs#L36-L42",
+          "Multiline source binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TextWidget.cs#L98-L113",
+          "Fallback and rendering"
+        ],
+        [
+          "AngbandOS.Core/TextFunctions/TrackedMonsterRaceNameTextFunction.cs#L13",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "TrackedMonsterRaceNameTextFunction",
+          "signature": "TrackedMonsterRaceNameTextFunction",
+          "anchor": "trackedmonsterracenametextfunction",
+          "line": 11,
+          "description": "Returns the tracked race’s multiline name, or null when no monster is tracked.",
+          "source_links": [
+            [
+              "AngbandOS.Core/TextFunctions/TrackedMonsterRaceNameTextFunction.cs#L13",
+              "Runtime definition"
+            ]
+          ],
+          "value": 0
+        }
+      ],
+      "id": 6371,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6371&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    }
+  ],
+  "navigation": {
+    "hash": "5df70eef36990860074053957e23ee013711ebd7",
+    "api_index_id": 4613,
+    "linked_ids": [
+      6364,
+      6366,
+      6367,
+      6368,
+      6365,
+      6370,
+      6369,
+      6372,
+      6371
+    ]
+  }
+}
