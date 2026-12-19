@@ -6789,6 +6789,57 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6110&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Ammerow: Lands Beyond",
+      "slug": "ammerow-lands-beyond",
+      "disposition": "qa-draft-linked",
+      "wp_id": 6316,
+      "author": "eliteintegrity (Roguelike Refinery on Steam)",
+      "current_maintainer": "Roguelike Refinery / eliteintegrity (last verified)",
+      "current_version": "0.1.6 (Windows package listed by the developer)",
+      "release_date": "2026-10-09",
+      "release_date_precision": "Exact Steam Early Access date corroborated by developer’s dated launch account",
+      "last_maintained_date": "2026-10-25",
+      "last_maintenance_evidence": "October 25, 2026 (latest dated developer log verified; 0.1.6 is listed separately)",
+      "parent_variant": "Angband development after 4.2.6 (developer attribution; exact commit unverified)",
+      "classification": "Direct gameplay fork with downloadable release",
+      "official_website": "https://eliteintegrity.itch.io/ammerow-lands-beyond",
+      "github_repository": null,
+      "source_commit": null,
+      "description": "A turn-based Angband fork that pairs the Meridian dungeon with overworld expeditions, side-view caves, climbing, and fishing.",
+      "notable_differences": [
+        "Meridian descent - The main dungeon has a victory goal at depth 100, with more descent available afterwards. Classes, equipment, turn-based combat and permadeath remain central.",
+        "Side-view expeditions - The overworld leads to procedural caves where ropes and climbing equipment compete for inventory space. Climbing and swimming use stamina, and going underwater adds an air constraint.",
+        "Fishing and provisions - Fishing in cave pools feeds into an optional village-larder task and supplies for later trips. Later versions add full tile rendering alongside ASCII and hybrid options."
+      ],
+      "sources": [
+        {
+          "label": "Developer’s launch announcement and Angband ancestry",
+          "url": "https://www.reddit.com/r/angband/comments/1x1n01h/ammerow_lands_beyond_v010_a_free_angband_variant/"
+        },
+        {
+          "label": "Official Steam release and developer credit",
+          "url": "https://store.steampowered.com/app/5247100/Ammerow_Lands_Beyond/"
+        },
+        {
+          "label": "Developer’s current Windows package listing",
+          "url": "https://eliteintegrity.itch.io/ammerow-lands-beyond"
+        },
+        {
+          "label": "Developer’s launch and 0.1.4 notes",
+          "url": "https://eliteintegrity.itch.io/ammerow-lands-beyond/devlog/1726519/from-launch-to-014-clearer-screens-deeper-caves-and-some-unusual-fish"
+        },
+        {
+          "label": "Dated 0.1.5 developer log",
+          "url": "https://eliteintegrity.itch.io/ammerow-lands-beyond/devlog/1728828/ammerow-015-small-fixes-smoother-exploring"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/ammerow-lands-beyond.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6316&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -6830,7 +6881,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "146 canonical linked profiles including AngbandOS. AVABand and RubberBand were read back in edit and rendered QA, both alphabetical lists verified, no production promotion.",
+  "last_qa_verification": "2026-12-19T07:40:59.337Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -7897,6 +7948,36 @@
     "next_lead": {
       "name": "Hengband_mod original release and Legendband playable evidence",
       "basis": "Use author archive and source metadata before assigning date or status; continue locating distinct gameplay packages from the Angband forks search."
+    }
+  },
+  "batch_66": {
+    "scope": "Ammerow gameplay fork and modern client/packaging leads",
+    "page_ids": [
+      6316
+    ],
+    "sidebar_content_hash_at_write": "f544ca560e6658f79091896586415cf663299406",
+    "verification": "149 canonical linked profiles verified in Wiki QA. Draft was read back in edit and rendered views; new title is between AlexAngband and Angband--, unrelated sections unchanged.",
+    "candidate_notes": {
+      "100 Deep": {
+        "resolution": "Maintainer explicitly says combat, generation, monsters, items and saving run in the unmodified Angband 4.2.6 engine. Browser first-person controls and display do not constitute a verified independent ruleset; hold as a frontend, not a variant article.",
+        "source": "https://github.com/kpweaver/100-deep"
+      },
+      "OmnibandTk Redux": {
+        "resolution": "Dan Luera’s modernization bundles seven existing engines. Current GitHub package v0.3.2-beta is dated 2026-12-17. Classify as a multi-variant frontend/distribution, not an eighth ruleset.",
+        "source": "https://github.com/aggiedan/omnibandtk-redux/releases/tag/v0.3.2-beta"
+      },
+      "Hengband_mod": {
+        "resolution": "Source branches and identity still verified; author’s historical download page remains unavailable. No package or historical first-public evidence recovered.",
+        "source": "https://github.com/tanguband/hengband_mod/tree/mod"
+      },
+      "Legendband": {
+        "resolution": "No first-party packaged release or playable announcement surfaced in renewed checks. Preserve existing independent source-backed candidate, not a linked profile.",
+        "source": "https://github.com/danaris/legendband/commit/712439af645778818ab1096abb74260391e85ea7"
+      }
+    },
+    "next_lead": {
+      "name": "Continue evidence on Japanese and historical source snapshots",
+      "basis": "Separate named gameplay forks from frontend/collection projects; continue author archive checks for Hengband_mod and Legendband without inferring release dates from source alone."
     }
   }
 }
