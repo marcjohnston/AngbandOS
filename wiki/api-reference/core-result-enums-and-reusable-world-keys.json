@@ -1,0 +1,491 @@
+{
+  "SourceCommitSha": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+  "VerifiedCommitSha": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+  "verified_against_dev_blobs_at": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+  "standards": [
+    [
+      "https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/Markdowns/angbandos-master-standards-index.md",
+      "c522d4fc128cb66899096940590eecae63975886"
+    ],
+    [
+      "https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/Markdowns/wiki-research-standards.md",
+      "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
+    ],
+    [
+      "https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/Markdowns/wiki-content-and-publishing-architecture.md",
+      "312576853f6d1408e5b682143a3c361baab4348c"
+    ],
+    [
+      "https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/Markdowns/wiki-article-versioning.md",
+      "796f49f4d4b6588c3cdccac12c743364465161d0"
+    ],
+    [
+      "https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/Markdowns/wiki-table-of-contents-standard.md",
+      "405893ae5ebc9c7723b92811e1a57448aa40fd32"
+    ],
+    [
+      "https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/Markdowns/wiki-wordpress-rendering-standard.md",
+      "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+    ],
+    [
+      "https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/Markdowns/github-and-source-control-strategy.md",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+    ]
+  ],
+  "evidence": {
+    "AngbandOS.Core/Enums/DestroysContentsEnum.cs": "007356e612c5d4a199bac313e34ad0740d9c3e8f",
+    "AngbandOS.Core/Enums/IsNoticedEnum.cs": "105ce305bf516e0dbc093ef2bd5b3269452f5f89",
+    "AngbandOS.Core/Enums/RepeatableResultEnum.cs": "eb7fa3e3ccb4569a2d7a19e2af2af6fac0cee2bb",
+    "AngbandOS.Core/Scripts/CreateStairsScript.cs": "78e96cbf1079f21e2dba7976d4bbfab126ede165",
+    "AngbandOS.Core/Scripts/CreateRandomArtifactScript.cs": "5cfd9d49ff70cbc8200de94648c1fd98b1d94c12",
+    "AngbandOS.Core/Scripts/ExamineStoreItemScript.cs": "5be6b8a5921214b3bdec4636fe88605b6d1fb43f",
+    "AngbandOS.Core/Scripts/ExitStoreScript.cs": "211b3de74d05e6be6ca22c9cb7f2e862a086f9f3",
+    "AngbandOS.Core/Scripts/RestInStoreScript.cs": "67d74404d3d4b2ebed5d6e1c387482460531a0df",
+    "AngbandOS.Core/Scripts/RestoreLevelScript.cs": "efc7238a951ddfa9c5d931b5f00e56ae0d19140f",
+    "AngbandOS.Core/Scripts/RestoreManaScript.cs": "18fe7b3e9d7905c904832356e0f668de1548f640",
+    "AngbandOS.Core/Scripts/RestoreBodyScript.cs": "ddc6fcf1251b18908670c04d20e7883eba755b86",
+    "AngbandOS.Core/Scripts/ResetFearTimerScript.cs": "e757ceafcbac9255a7010bc46f6f07222d3151e7",
+    "AngbandOS.Core/Scripts/ResetPoisonScript.cs": "558695b932b50b4b71afd2dadb4f14e3e127a888",
+    "AngbandOS.Core/Scripts/ToggleRecallScript.cs": "5355acda1d6d16c113a2a1330d203f3ded1842e3",
+    "AngbandOS.Core/Scripts/DetectNormalMonstersScript.cs": "fa4601a0827711e3a73932c7441c3e77125cc788",
+    "AngbandOS.Core/Scripts/DetectTreasureAndGoldScript.cs": "a6330afc68e81a3e32f3ff9277ede4669962471a",
+    "AngbandOS.Core/Scripts/DetectMagicalObjectsScript.cs": "3d330112a451713f5b4587b072e4e448735b7d67",
+    "AngbandOS.Core/Scripts/DetectDoorsTrapsAndStairsScript.cs": "1b2b6e29d162dd5da894122f05b1f86f36397e37",
+    "AngbandOS.Core/Scripts/DetectNormalObjectsScript.cs": "0619a5c0448be3caba65de032244fef1dbb8d6a6",
+    "AngbandOS.Core/Scripts/GainExperienceScript.cs": "8cf0f0aa139fd3fcd527b35bd627db7feef9b57c",
+    "AngbandOS.Core/Scripts/RemoveCurseScript.cs": "e6260533feb554c3b55d47d2ff256b08d51142b3",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/Singletons/Projectile.cs": "b25ae42096f352557a0cd393251289220aa5acae",
+    "AngbandOS.Core/AngbandOS.Core.csproj": "b6c5b308c1f7087c35d79d01cbace4e7af5fedb1",
+    "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs": "485a677fa43ead6f70db9b19f006dcacabc1c8c2",
+    "AngbandOS.Core.Interface.Metadata/Scaffolded/GameConfigurationMetadata.cs": "f64f28b2ca07927e33f8c5b900a01d632445963d",
+    "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFactoriesMetadata.cs": "5b91be983a09c79bf8989ca6bd4d3a588a328fb8",
+    "AngbandOS.Core/Scripts/ProjectileScripts/NonMageFrostBoltScript.cs": "ac2d7a1361d903d6fa9a22553202d7fefdd1e223",
+    "AngbandOS.Interface/Enums/SystemScriptsEnum.cs": "a90babe1dfb0f0f263c81bfca94d73708cd50110"
+  },
+  "navigation": {
+    "hash": "a14ad485a69cfcc20c79c924d7562218dc81eb6e",
+    "index": 4613,
+    "ids": [
+      6671,
+      6670,
+      6672
+    ]
+  },
+  "types": [
+    {
+      "title": "DestroysContentsEnum",
+      "slug": "destroyscontentsenum",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "path": "AngbandOS.Core/Enums/DestroysContentsEnum.cs",
+      "source_blob": "007356e612c5d4a199bac313e34ad0740d9c3e8f",
+      "summary": "The second result returned by a grid-tile effect. In the chest-trap path, it tells the caller whether the chest’s contents should be treated as destroyed.",
+      "remarks": "The first result answers whether the effect was noticed; it is independent of this one. The projectile’s grid-stage caller reads the notice flag but does not use this contents flag.",
+      "refs": [
+        [
+          "AngbandOS.Core/Enums/DestroysContentsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L4342-L4357",
+          "Runtime consumer"
+        ],
+        [
+          "AngbandOS.Core/AngbandOS.Core.csproj#L3-L8",
+          "Core assembly and target"
+        ]
+      ],
+      "members": [
+        {
+          "title": "True",
+          "signature": "True",
+          "anchor": "true",
+          "value": 0,
+          "line": 11,
+          "description": "The chest-trap caller prints the destruction message and marks the container open."
+        },
+        {
+          "title": "False",
+          "signature": "False",
+          "anchor": "false",
+          "value": 1,
+          "line": 12,
+          "description": "The chest-trap caller does not take that branch for this result."
+        }
+      ],
+      "body": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DestroysContentsEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>The second result returned by a grid-tile effect. In the chest-trap path, it tells the caller whether the chest’s contents should be treated as destroyed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Namespace: <code>AngbandOS.Core</code> · Assembly: <code>AngbandOS.Core</code> · Target: <code>net6.0</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><code>public enum DestroysContentsEnum</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Values</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Value</th><th>Number</th><th>Meaning</th><th>Source</th></tr></thead><tbody><tr><td id=\"true\"><code>True</code></td><td>0</td><td>The chest-trap caller prints the destruction message and marks the container open.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/DestroysContentsEnum.cs#L11\">Source</a></td></tr><tr><td id=\"false\"><code>False</code></td><td>1</td><td>The chest-trap caller does not take that branch for this result.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/DestroysContentsEnum.cs#L12\">Source</a></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The first result answers whether the effect was noticed; it is independent of this one. The projectile’s grid-stage caller reads the notice flag but does not use this contents flag.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Compare to the named value. The C# ordinals are 0 for True and 1 for False; these are not Boolean integer encodings.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Here, result is the enum returned by the applicable game operation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>bool flagIsSet = result == DestroysContentsEnum.True;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/DestroysContentsEnum.cs#L9\">Enum declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Game.cs#L4342-L4357\">Runtime consumer</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/AngbandOS.Core.csproj#L3-L8\">Core assembly and target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source revision: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ba965dac8fec0eceefa718936fb7925e6c6ae1a7\">ba965dac8fec</a>; no build or runtime test claimed.</p>\n<!-- /wp:paragraph -->",
+      "id": 6671,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6671&preview=true"
+    },
+    {
+      "title": "IsNoticedEnum",
+      "slug": "isnoticedenum",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "path": "AngbandOS.Core/Enums/IsNoticedEnum.cs",
+      "source_blob": "105ce305bf516e0dbc093ef2bd5b3269452f5f89",
+      "summary": "Reports whether an effect was noticed by the player. It does not report damage, item use, or the right to repeat a command.",
+      "remarks": "A projectile can combine the notice results of several stages. The grid-stage result can mark the overall projectile as noticed even when no monster is affected.",
+      "refs": [
+        [
+          "AngbandOS.Core/Enums/IsNoticedEnum.cs#L12",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Projectile.cs#L410-L447",
+          "Runtime consumer"
+        ],
+        [
+          "AngbandOS.Core/AngbandOS.Core.csproj#L3-L8",
+          "Core assembly and target"
+        ]
+      ],
+      "members": [
+        {
+          "title": "True",
+          "signature": "True",
+          "anchor": "true",
+          "value": 0,
+          "line": 17,
+          "description": "This effect is flagged as noticed."
+        },
+        {
+          "title": "False",
+          "signature": "False",
+          "anchor": "false",
+          "value": 1,
+          "line": 22,
+          "description": "This effect is not flagged as noticed."
+        }
+      ],
+      "body": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › IsNoticedEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Reports whether an effect was noticed by the player. It does not report damage, item use, or the right to repeat a command.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Namespace: <code>AngbandOS.Core</code> · Assembly: <code>AngbandOS.Core</code> · Target: <code>net6.0</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><code>public enum IsNoticedEnum</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Values</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Value</th><th>Number</th><th>Meaning</th><th>Source</th></tr></thead><tbody><tr><td id=\"true\"><code>True</code></td><td>0</td><td>This effect is flagged as noticed.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/IsNoticedEnum.cs#L17\">Source</a></td></tr><tr><td id=\"false\"><code>False</code></td><td>1</td><td>This effect is not flagged as noticed.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/IsNoticedEnum.cs#L22\">Source</a></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A projectile can combine the notice results of several stages. The grid-stage result can mark the overall projectile as noticed even when no monster is affected.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Compare to the named value. The C# ordinals are 0 for True and 1 for False; these are not Boolean integer encodings.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Here, result is the enum returned by the applicable game operation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>bool flagIsSet = result == IsNoticedEnum.True;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/IsNoticedEnum.cs#L12\">Enum declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Singletons/Projectile.cs#L410-L447\">Runtime consumer</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/AngbandOS.Core.csproj#L3-L8\">Core assembly and target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source revision: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ba965dac8fec0eceefa718936fb7925e6c6ae1a7\">ba965dac8fec</a>; no build or runtime test claimed.</p>\n<!-- /wp:paragraph -->",
+      "id": 6670,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6670&preview=true"
+    },
+    {
+      "title": "RepeatableResultEnum",
+      "slug": "repeatableresultenum",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "path": "AngbandOS.Core/Enums/RepeatableResultEnum.cs",
+      "source_blob": "eb7fa3e3ccb4569a2d7a19e2af2af6fac0cee2bb",
+      "summary": "Reports whether an in-game command handler permits repetition. It is not a success or identification result.",
+      "remarks": "A repeatable result permits, but does not itself start, a repeat. The dispatcher applies a configured starting count only when processing a non-repeated command, and uses a positive command argument to set the remaining count.",
+      "refs": [
+        [
+          "AngbandOS.Core/Enums/RepeatableResultEnum.cs#L14",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L7713-L7750",
+          "Runtime consumer"
+        ],
+        [
+          "AngbandOS.Core/AngbandOS.Core.csproj#L3-L8",
+          "Core assembly and target"
+        ]
+      ],
+      "members": [
+        {
+          "title": "True",
+          "signature": "True",
+          "anchor": "true",
+          "value": 0,
+          "line": 16,
+          "description": "The action may repeat, subject to the command’s argument or repeat configuration."
+        },
+        {
+          "title": "False",
+          "signature": "False",
+          "anchor": "false",
+          "value": 1,
+          "line": 17,
+          "description": "The dispatcher stops automatic repetition using its standard disturb path."
+        }
+      ],
+      "body": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RepeatableResultEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Reports whether an in-game command handler permits repetition. It is not a success or identification result.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Namespace: <code>AngbandOS.Core</code> · Assembly: <code>AngbandOS.Core</code> · Target: <code>net6.0</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><code>public enum RepeatableResultEnum</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Values</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Value</th><th>Number</th><th>Meaning</th><th>Source</th></tr></thead><tbody><tr><td id=\"true\"><code>True</code></td><td>0</td><td>The action may repeat, subject to the command’s argument or repeat configuration.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/RepeatableResultEnum.cs#L16\">Source</a></td></tr><tr><td id=\"false\"><code>False</code></td><td>1</td><td>The dispatcher stops automatic repetition using its standard disturb path.</td><td><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/RepeatableResultEnum.cs#L17\">Source</a></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A repeatable result permits, but does not itself start, a repeat. The dispatcher applies a configured starting count only when processing a non-repeated command, and uses a positive command argument to set the remaining count.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Compare to the named value. The C# ordinals are 0 for True and 1 for False; these are not Boolean integer encodings.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Here, result is the enum returned by the applicable game operation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>bool flagIsSet = result == RepeatableResultEnum.True;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Enums/RepeatableResultEnum.cs#L14\">Enum declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/Game.cs#L7713-L7750\">Runtime consumer</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ba965dac8fec0eceefa718936fb7925e6c6ae1a7/AngbandOS.Core/AngbandOS.Core.csproj#L3-L8\">Core assembly and target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source revision: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ba965dac8fec0eceefa718936fb7925e6c6ae1a7\">ba965dac8fec</a>; no build or runtime test claimed.</p>\n<!-- /wp:paragraph -->",
+      "id": 6672,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6672&preview=true"
+    }
+  ],
+  "system_script_extension": {
+    "page_id": 6631,
+    "members": [
+      {
+        "title": "CreateRandomArtifactScript",
+        "signature": "CreateRandomArtifactScript",
+        "anchor": "createrandomartifactscript",
+        "line": 117,
+        "value": 109,
+        "description": "Prompts for a suitable base item and attempts to turn it into a randomly generated artifact. Existing artifacts are rejected.",
+        "contract": "Script, IScript, ICastSpellScript, IReadScrollOrUseStaffScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/CreateRandomArtifactScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "CreateStairsScript",
+        "signature": "CreateStairsScript",
+        "anchor": "createstairsscript",
+        "line": 118,
+        "value": 110,
+        "description": "Creates a staircase at the current grid when the grid is valid. Direction depends on depth and dungeon rules.",
+        "contract": "Script, IScript, ICastSpellScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/CreateStairsScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "DetectDoorsTrapsAndStairsScript",
+        "signature": "DetectDoorsTrapsAndStairsScript",
+        "anchor": "detectdoorstrapsandstairsscript",
+        "line": 145,
+        "value": 137,
+        "description": "Runs the trap, door and stairs detection passes.",
+        "contract": "Script, IScript, ICastSpellScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/DetectDoorsTrapsAndStairsScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "DetectMagicalObjectsScript",
+        "signature": "DetectMagicalObjectsScript",
+        "anchor": "detectmagicalobjectsscript",
+        "line": 151,
+        "value": 143,
+        "description": "Marks qualifying magical items within the current panel, including artifacts, ego items, and enchanted gear.",
+        "contract": "Script, IScript, ICastSpellScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/DetectMagicalObjectsScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "DetectNormalMonstersScript",
+        "signature": "DetectNormalMonstersScript",
+        "anchor": "detectnormalmonstersscript",
+        "line": 153,
+        "value": 145,
+        "description": "Detects monsters within the current map panel; invisible monsters require see-invisible capability or its timer.",
+        "contract": "Script, IScript, ICastSpellScript, IEatOrQuaffScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/DetectNormalMonstersScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "DetectNormalObjectsScript",
+        "signature": "DetectNormalObjectsScript",
+        "anchor": "detectnormalobjectsscript",
+        "line": 155,
+        "value": 147,
+        "description": "Marks ordinary objects in the current panel and also tests object-like monster glyphs.",
+        "contract": "Script, IScript, ICastSpellScript, IEatOrQuaffScript, IReadScrollOrUseStaffScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/DetectNormalObjectsScript.cs#L16",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "DetectTreasureAndGoldScript",
+        "signature": "DetectTreasureAndGoldScript",
+        "anchor": "detecttreasureandgoldscript",
+        "line": 159,
+        "value": 151,
+        "description": "Performs both treasure and gold detection and reports whether either found anything.",
+        "contract": "Script, IScript, ICastSpellScript, IReadScrollOrUseStaffScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/DetectTreasureAndGoldScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "ExamineStoreItemScript",
+        "signature": "ExamineStoreItemScript",
+        "anchor": "examinestoreitemscript",
+        "line": 222,
+        "value": 214,
+        "description": "Displays details for selected store stock, with spell browsing for books the current class can read.",
+        "contract": "Script, IStoreCommandScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/ExamineStoreItemScript.cs#L17",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "ExitStoreScript",
+        "signature": "ExitStoreScript",
+        "anchor": "exitstorescript",
+        "line": 223,
+        "value": 215,
+        "description": "Sets the store command’s leave flag.",
+        "contract": "Script, IStoreCommandScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/ExitStoreScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "GainExperienceScript",
+        "signature": "GainExperienceScript",
+        "anchor": "gainexperiencescript",
+        "line": 238,
+        "value": 230,
+        "description": "Grants additional experience up to the configured maximum check; this handler is used by a consumable.",
+        "contract": "Script, IEatOrQuaffScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/GainExperienceScript.cs#L17",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "RemoveCurseScript",
+        "signature": "RemoveCurseScript",
+        "anchor": "removecursescript",
+        "line": 449,
+        "value": 441,
+        "description": "Attempts to remove ordinary curses without removing heavy curses; the store path handles payment separately.",
+        "contract": "Script, IScript, ICastSpellScript, IStoreCommandScript, IEatOrQuaffScript, IReadScrollOrUseStaffScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/RemoveCurseScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "ResetFearTimerScript",
+        "signature": "ResetFearTimerScript",
+        "anchor": "resetfeartimerscript",
+        "line": 458,
+        "value": 450,
+        "description": "Clears the fear timer through its standard reset method.",
+        "contract": "Script, IScript, ICastSpellScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/ResetFearTimerScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "ResetPoisonScript",
+        "signature": "ResetPoisonScript",
+        "anchor": "resetpoisonscript",
+        "line": 459,
+        "value": 451,
+        "description": "Attempts to clear poison; the consumable result reports whether the reset changed the timer.",
+        "contract": "Script, IEatOrQuaffScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/ResetPoisonScript.cs#L17",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "RestInStoreScript",
+        "signature": "RestInStoreScript",
+        "anchor": "restinstorescript",
+        "line": 472,
+        "value": 464,
+        "description": "Uses the common room-rest procedure unless poison or bleeding prevents sleep.",
+        "contract": "Script, IScript, ICastSpellScript, IStoreCommandScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/RestInStoreScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "RestoreBodyScript",
+        "signature": "RestoreBodyScript",
+        "anchor": "restorebodyscript",
+        "line": 475,
+        "value": 467,
+        "description": "Attempts to restore each registered ability score.",
+        "contract": "Script, IScript, ICastSpellScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/RestoreBodyScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "RestoreLevelScript",
+        "signature": "RestoreLevelScript",
+        "anchor": "restorelevelscript",
+        "line": 481,
+        "value": 473,
+        "description": "Restores drained experience up to the previously earned maximum and checks the resulting level.",
+        "contract": "Script, IScript, ICastSpellScript, IEatOrQuaffScript, IActivateItemScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/RestoreLevelScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "RestoreManaScript",
+        "signature": "RestoreManaScript",
+        "anchor": "restoremanascript",
+        "line": 483,
+        "value": 475,
+        "description": "Restores mana to its maximum and clears fractional mana when restoration occurs.",
+        "contract": "Script, IEatOrQuaffScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/RestoreManaScript.cs#L17",
+            "Runtime handler"
+          ]
+        ]
+      },
+      {
+        "title": "ToggleRecallScript",
+        "signature": "ToggleRecallScript",
+        "anchor": "togglerecallscript",
+        "line": 583,
+        "value": 575,
+        "description": "Starts a delayed recall if none is pending, or cancels the pending recall.",
+        "contract": "Script, IScript, ICastSpellScript, IActivateItemScript",
+        "source_links": [
+          [
+            "AngbandOS.Core/Scripts/ToggleRecallScript.cs#L13",
+            "Runtime handler"
+          ]
+        ]
+      }
+    ],
+    "total_documented": 77,
+    "remaining_mixed_keys": 583,
+    "inventory": "wiki/api-reference/system-script-player-command-keys.json"
+  },
+  "public_inventory": "wiki/api-reference/framework-public-declaration-inventory.json"
+}
