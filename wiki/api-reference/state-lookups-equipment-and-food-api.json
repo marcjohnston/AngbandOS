@@ -1,0 +1,1316 @@
+{
+  "scope": "Five framework-native enums and one public constants class: 52 declared members. Source verification only.",
+  "SourceCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+  "VerifiedCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+  "verified_against_dev_blobs_at": "a1287488b5fea85e70597b3680cd6249eb53409f",
+  "standards": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "evidence": {
+    "AngbandOS.Interface/Enums/ChangeTrackersEnum.cs": "37d4d234c35eed756d1670d1b902bdabe4e84860",
+    "AngbandOS.Interface/AngbandOS.Core.Interface.csproj": "85b639a9300b96113bfb717ab666275ca95fc9f5",
+    "AngbandOS.Core/Singletons/Widget.cs": "dbe1a991efd87eac83a0068e311b937b9521b25c",
+    "AngbandOS.Core/ChangeTrackers/ChangeTracker.cs": "30b36d9d49220f86dcc6e537fda9c762796e23db",
+    "AngbandOS.Core/ChangeTrackers/RefreshMapChangeTracker.cs": "200b04ae806144296dd65a3cae57fabca8d90d54",
+    "AngbandOS.Core/ChangeTrackers/TrackedMonsterChangeTracker.cs": "930fadb9c9313f91ad603c047b0eed0a194d9ab8",
+    "AngbandOS.Core/BoolFunctions/TrackedMonsterIsAfraidBoolFunction.cs": "8543b53222b9c54f48c42f0c81368c7d7bd2a121",
+    "AngbandOS.Core/ChangeTrackers/TrapsDetectedChangeTracker.cs": "ef01b0f1be3c9e699162a9d84405ea01682e17ea",
+    "AngbandOS.Interface/Enums/SystemAttributes.cs": "157feeb77f6323982ca4f45d44ac367f62f78e5a",
+    "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs": "8200c2e79b8aab1c0a983b0a927e4ee830d3f36f",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Attributes/ActivationAttribute.cs": "d26cc7e5047719f67153a1946bff225fd676423e",
+    "AngbandOS.Core/Attributes/ArtifactBiasAttribute.cs": "6b16606ef5f9bfdf199035c0ad5536018b7519b2",
+    "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs": "5228ba55ef08cae6137049cd52c0f454ae8b0d8a",
+    "AngbandOS.Interface/Enums/Constants.cs": "cba2ffc129415a892330c5fe0d879c5023bfa762",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/_Deprecated/Constants.cs": "12669f095bfd1320e90b6395c3c2f6d357c49ca3",
+    "AngbandOS.Interface/Enums/BoolValuesEnum.cs": "2f39f7831ec6d0fa382aaec33a674f46f899b2d2",
+    "AngbandOS.Core/BoolFunctions/CanStudyBoolFunction.cs": "7b1dd3faef13c59f063fb7eddd06fa00688afb8f",
+    "AngbandOS.Core/BoolFunctions/CurrentGridTileIsSelfLitBoolFunction.cs": "370039158967702fa74cffe5756fcc79df43159b",
+    "AngbandOS.Core/BoolFunctions/ExperienceLevelAtMaxBoolFunction.cs": "5245a5502185a69dc6708ee03b04a5524aa6c4a3",
+    "AngbandOS.Core/BoolFunctions/ExperienceLevelsLostBoolFunction.cs": "24add671025de9087d3993783fe1e1014112d93f",
+    "AngbandOS.Core/BoolFunctions/ExperiencePointsLostBoolFunction.cs": "ebde576de9456007af977b7aed351f4322bedab5",
+    "AngbandOS.Core/BoolFunctions/HasBlindnessResistanceBoolFunction.cs": "70c8cc8bbdbd4babe2134d5350f7e03f4ae5d73a",
+    "AngbandOS.Core/BoolFunctions/HasConfusionResistanceBoolFunction.cs": "6f7cf1ec80cc847ec99bcf18f0933199deab8f24",
+    "AngbandOS.Core/BoolFunctions/HasFreeActionBoolFunction.cs": "bdb743f2fcc1c9a21b026b1669ee9219d3d6868a",
+    "AngbandOS.Core/BoolFields/HasLightResistanceBoolField.cs": "c3dcb8d446a6ecf4676789818ea06d9e77b16422",
+    "AngbandOS.Core/Timers/InvulnerabilityTimer.cs": "a8d927b467e21c6fac709954f213b12dc76b47a5",
+    "AngbandOS.Core/Singletons/Timer.cs": "e3fa857f209addb4e45511dc403e6e6e6efa379f",
+    "AngbandOS.Core/BoolFunctions/IsAboveGroundBoolFunction.cs": "925d0f99c3b355536e28ffcda69f0601e895cf91",
+    "AngbandOS.Core/BoolFunctions/IsCarryingItemThatProvidesSunlightBoolFunction.cs": "7ee8ca1bba7442e01d73683c222ed104d93d6869",
+    "AngbandOS.Core/BoolFunctions/IsDaytimeBoolFunction.cs": "8b69dc61a966cedcfeb8ab49d03609f8589343f3",
+    "AngbandOS.Core/BoolFields/IsWinnerBoolField.cs": "2c57b040e2a4e4b9622d5b849991e8451cc0ff68",
+    "AngbandOS.Core/BoolFields/IsWizardBoolField.cs": "ec53c5c85e084ca47d73c0a70202eb5abd459bee",
+    "AngbandOS.Core/BoolFunctions/PlayerIsHallucinatingBoolFunction.cs": "95c5b5161ecc260d825260016b55a2b75c49c457",
+    "AngbandOS.Core/BoolFunctions/PlayerIsTrackingMonsterBoolFunction.cs": "45e9fb8911ecf8dc8fad26debe70bfe5586f713c",
+    "AngbandOS.Core/BoolFunctions/TrackedMonsterIsDeadBoolFunction.cs": "265efc4f1b53f14143ef995991f3f66622d6bd65",
+    "AngbandOS.Core/BoolFunctions/TrackedMonsterIsFriendlyBoolFunction.cs": "ae36eb5bed07f953496a8611d11c40af08d03077",
+    "AngbandOS.Core/BoolFunctions/TrackedMonsterIsInvisibleBoolFunction.cs": "03bea5703c6c228b057992095dd9d2fa2c6f9df8",
+    "AngbandOS.Core/BoolFunctions/TrackedMonsterIsSleepingBoolFunction.cs": "9bee77cfb05374df6c6d7d44b15132ace5f763a8",
+    "AngbandOS.Core/BoolFunctions/TrapsDetectedBoolFunction.cs": "c9541b1a1b2a40eea3705b3c06e0a1e438893000",
+    "AngbandOS.Core/BoolFunctions/UsesManaBoolFunction.cs": "1d95cc38627e2afea8e01bf0f4388661d3901431",
+    "AngbandOS.Interface/Enums/DateTimeValuesEnum.cs": "bb3919cd4e221b9623f6d2326ced013f423b1a49",
+    "AngbandOS.Core/Singletons/DateWidget.cs": "9b6f037d503af65c54a440f25304a970387beb9d",
+    "AngbandOS.Core/DateTimeFields/CurrentGameDateTimeField.cs": "9934855315679694b2e31b4528f28e762a2e7662",
+    "AngbandOS.Core/DateTimeFields/DawnDateTimeField.cs": "3690805c45b8f3c85f0806e6e6684eab601b02eb",
+    "AngbandOS.Core/DateTimeFields/DuskDateTimeField.cs": "9fc6c83b7395f4d8b2424de0c66a633153f2d65d",
+    "AngbandOS.Interface/Enums/EquipmentInventoryContainersEnum.cs": "1a916659782b028c794e557f846e022f451095da",
+    "AngbandOS.Core/Singletons/InventoryContainer.cs": "eafefdf73b0d77ce24136c13235b3017cbb508ce",
+    "AngbandOS.Core/EquipmentInventoryContainers/AboutBodyEquipmentInventoryContainer.cs": "733bbf002608570de63cffea2ebdc0315966daf1",
+    "AngbandOS.Core/EquipmentInventoryContainers/ArmEquipmentInventoryContainer.cs": "3acb275f839463ec39efde46010bcf166fe2871f",
+    "AngbandOS.Core/EquipmentInventoryContainers/DiggerEquipmentInventoryContainer.cs": "751e42c9e97bcaefb3d2a2e264686d016e105944",
+    "AngbandOS.Core/EquipmentInventoryContainers/FeetEquipmentInventoryContainer.cs": "67bf249c313b121530e349665f505de6bd4f07e6",
+    "AngbandOS.Core/EquipmentInventoryContainers/HandsEquipmentInventoryContainer.cs": "6df6c208ead78cb3cd86ec68c83e4504bb01daa2",
+    "AngbandOS.Core/EquipmentInventoryContainers/HeadEquipmentInventoryContainer.cs": "e3de9206647079bf967f0c89c43047e6f4075a96",
+    "AngbandOS.Core/EquipmentInventoryContainers/LeftHandEquipmentInventoryContainer.cs": "4889fbf31c7f852856cc6faab993bf7269716e8d",
+    "AngbandOS.Core/EquipmentInventoryContainers/LightsourceEquipmentInventoryContainer.cs": "b280227bb6faaa608f25b7547c3eac29659487b9",
+    "AngbandOS.Core/EquipmentInventoryContainers/MeleeWeaponEquipmentInventoryContainer.cs": "60cd1008d4c1f1d80f416cd4b7a76cc25387d601",
+    "AngbandOS.Core/EquipmentInventoryContainers/NeckEquipmentInventoryContainer.cs": "5029a1464e364ecf33e4471d46355756cc2b6a34",
+    "AngbandOS.Core/EquipmentInventoryContainers/OnBodyEquipmentInventoryContainer.cs": "7ad2fb6c4b391884911cf0f505cf39104ff1eeca",
+    "AngbandOS.Core/EquipmentInventoryContainers/RangedWeaponEquipmentInventoryContainer.cs": "d252a4e5c6020da96f59ad16992a7492fbedc831",
+    "AngbandOS.Core/EquipmentInventoryContainers/RightHandEquipmentInventoryContainer.cs": "4557c8336f004578903f424adc91249264aae01f"
+  },
+  "findings": [
+    "Boolean lookup predicates were verified against runtime bodies rather than inferred from names. The tracked-dead check uses health strictly below zero; daytime includes the dawn and dusk endpoints.",
+    "The public hunger Constants type belongs to the Interface assembly despite its Configuration namespace; the actual engine has a separately declared internal set with matching values.",
+    "Equipment container keys and InventorySlotEnum values identify different abstractions."
+  ],
+  "types": [
+    {
+      "title": "ChangeTrackersEnum",
+      "slug": "change-trackers-enum",
+      "decl": "public enum ChangeTrackersEnum",
+      "path": "AngbandOS.Interface/Enums/ChangeTrackersEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "37d4d234c35eed756d1670d1b902bdabe4e84860",
+      "summary": "Names three built-in change flags that consumers can subscribe to.",
+      "remarks": "A tracker records invalidation, not a value snapshot or event history. Widgets can use one or more matching keys and repaint when a subscribed flag changes. The flag remains set until cleared.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/ChangeTrackersEnum.cs#L9",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Widget.cs#L49-L76",
+          "Widget invalidation"
+        ],
+        [
+          "AngbandOS.Core/ChangeTrackers/ChangeTracker.cs#L32-L57",
+          "Change flag lifecycle"
+        ],
+        [
+          "AngbandOS.Core/ChangeTrackers/RefreshMapChangeTracker.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/ChangeTrackers/TrackedMonsterChangeTracker.cs#L12",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsAfraidBoolFunction.cs#L13-L18",
+          "Example subscriber"
+        ],
+        [
+          "AngbandOS.Core/ChangeTrackers/TrapsDetectedChangeTracker.cs#L13",
+          "Runtime implementation"
+        ]
+      ],
+      "members": [
+        {
+          "title": "RefreshMapChangeTracker",
+          "line": 11,
+          "signature": "RefreshMapChangeTracker",
+          "kind": "enum value",
+          "anchor": "refreshmapchangetracker",
+          "description": "Signals that map-dependent presentation must refresh.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ChangeTrackers/RefreshMapChangeTracker.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 0
+        },
+        {
+          "title": "TrackedMonsterChangeTracker",
+          "line": 12,
+          "signature": "TrackedMonsterChangeTracker",
+          "kind": "enum value",
+          "anchor": "trackedmonsterchangetracker",
+          "description": "Signals a change to the tracked monster’s state; conditions such as fear subscribe to it.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ChangeTrackers/TrackedMonsterChangeTracker.cs#L12",
+              "Runtime implementation"
+            ],
+            [
+              "AngbandOS.Core/BoolFunctions/TrackedMonsterIsAfraidBoolFunction.cs#L13-L18",
+              "Example subscriber"
+            ]
+          ],
+          "value": 1
+        },
+        {
+          "title": "TrapsDetectedChangeTracker",
+          "line": 13,
+          "signature": "TrapsDetectedChangeTracker",
+          "kind": "enum value",
+          "anchor": "trapsdetectedchangetracker",
+          "description": "Signals changes relevant to trap-detection presentation.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ChangeTrackers/TrapsDetectedChangeTracker.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 2
+        }
+      ],
+      "id": 6310,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6310&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "SystemAttributes",
+      "slug": "system-attributes",
+      "decl": "public enum SystemAttributes",
+      "path": "AngbandOS.Interface/Enums/SystemAttributes.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "157feeb77f6323982ca4f45d44ac367f62f78e5a",
+      "summary": "Names three built-in attribute singletons used by effective item data.",
+      "remarks": "These values identify registered kinds of attributes, not their current values. The current value depends on the effective attribute set and its merge rules.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/SystemAttributes.cs#L9",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs#L181-L205",
+          "Effective value lookup"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L353-L368",
+          "Built-in attribute registration"
+        ],
+        [
+          "AngbandOS.Core/Attributes/ActivationAttribute.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Attributes/ArtifactBiasAttribute.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs#L9",
+          "Runtime implementation"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ActivationAttribute",
+          "line": 11,
+          "signature": "ActivationAttribute",
+          "kind": "enum value",
+          "anchor": "activationattribute",
+          "description": "Key for the attribute that carries an item’s activation reference.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Attributes/ActivationAttribute.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 0
+        },
+        {
+          "title": "ArtifactBiasAttribute",
+          "line": 12,
+          "signature": "ArtifactBiasAttribute",
+          "kind": "enum value",
+          "anchor": "artifactbiasattribute",
+          "description": "Key for the attribute that carries an item’s effective artifact-building bias reference.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Attributes/ArtifactBiasAttribute.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 1
+        },
+        {
+          "title": "FriendlyNameAttribute",
+          "line": 13,
+          "signature": "FriendlyNameAttribute",
+          "kind": "enum value",
+          "anchor": "friendlynameattribute",
+          "description": "Key for the attribute that carries an override-friendly display name.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 2
+        }
+      ],
+      "id": 6309,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6309&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "Constants",
+      "slug": "constants",
+      "decl": "public static class Constants",
+      "path": "AngbandOS.Interface/Enums/Constants.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "cba2ffc129415a892330c5fe0d879c5023bfa762",
+      "summary": "Exposes public food-threshold constants from the interface assembly.",
+      "remarks": "Despite the Configuration namespace, this type is compiled into the Interface project. These constants are integer thresholds, not enum values. The checked engine also defines a matching internal set; use the actual comparison sites for boundary behavior rather than treating a constant name as an inclusive rule.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/Constants.cs#L3",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L5894-L5950",
+          "Food processing comparisons"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L12898-L12953",
+          "Food status comparisons"
+        ],
+        [
+          "AngbandOS.Core/_Deprecated/Constants.cs#L47-L54",
+          "Mirrored internal thresholds"
+        ],
+        [
+          "AngbandOS.Core/_Deprecated/Constants.cs#L49",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/_Deprecated/Constants.cs#L50",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/_Deprecated/Constants.cs#L51",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/_Deprecated/Constants.cs#L52",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/_Deprecated/Constants.cs#L53",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/_Deprecated/Constants.cs#L54",
+          "Runtime implementation"
+        ]
+      ],
+      "members": [
+        {
+          "title": "PyFoodAlert",
+          "line": 5,
+          "signature": "public const int PyFoodAlert = 2000;",
+          "kind": "constant",
+          "anchor": "pyfoodalert",
+          "description": "2,000; the food-status alert boundary.",
+          "source_links": [
+            [
+              "AngbandOS.Core/_Deprecated/Constants.cs#L49",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 2000
+        },
+        {
+          "title": "PyFoodFaint",
+          "line": 6,
+          "signature": "public const int PyFoodFaint = 500;",
+          "kind": "constant",
+          "anchor": "pyfoodfaint",
+          "description": "500; the low-food faint threshold used by the hunger update.",
+          "source_links": [
+            [
+              "AngbandOS.Core/_Deprecated/Constants.cs#L50",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 500
+        },
+        {
+          "title": "PyFoodFull",
+          "line": 7,
+          "signature": "public const int PyFoodFull = 10000;",
+          "kind": "constant",
+          "anchor": "pyfoodfull",
+          "description": "10,000; the boundary used to distinguish the full range.",
+          "source_links": [
+            [
+              "AngbandOS.Core/_Deprecated/Constants.cs#L51",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 10000
+        },
+        {
+          "title": "PyFoodMax",
+          "line": 8,
+          "signature": "public const int PyFoodMax = 15000;",
+          "kind": "constant",
+          "anchor": "pyfoodmax",
+          "description": "15,000; upper food threshold, used by digestion and speed-related code.",
+          "source_links": [
+            [
+              "AngbandOS.Core/_Deprecated/Constants.cs#L52",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 15000
+        },
+        {
+          "title": "PyFoodStarve",
+          "line": 9,
+          "signature": "public const int PyFoodStarve = 100;",
+          "kind": "constant",
+          "anchor": "pyfoodstarve",
+          "description": "100; below this, the hunger update can apply starvation damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/_Deprecated/Constants.cs#L53",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 100
+        },
+        {
+          "title": "PyFoodWeak",
+          "line": 10,
+          "signature": "public const int PyFoodWeak = 1000;",
+          "kind": "constant",
+          "anchor": "pyfoodweak",
+          "description": "1,000; the weak-food threshold used by the hunger update.",
+          "source_links": [
+            [
+              "AngbandOS.Core/_Deprecated/Constants.cs#L54",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 1000
+        }
+      ],
+      "id": 6308,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6308&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "BoolValuesEnum",
+      "slug": "bool-values-enum",
+      "decl": "public enum BoolValuesEnum",
+      "path": "AngbandOS.Interface/Enums/BoolValuesEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "2f39f7831ec6d0fa382aaec33a674f46f899b2d2",
+      "summary": "Names Boolean fields, functions and a timer exposed as configurable lookups.",
+      "remarks": "These are keys for values calculated or stored at runtime, not toggles that set player state. Tracked-monster tests require a tracked target. The dead test checks health strictly below zero, not at or below zero.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/BoolValuesEnum.cs#L9",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L161-L178",
+          "Enum-to-key resolution"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/CanStudyBoolFunction.cs#L10",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/CurrentGridTileIsSelfLitBoolFunction.cs#L16",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/ExperienceLevelAtMaxBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/ExperienceLevelsLostBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/ExperiencePointsLostBoolFunction.cs#L14",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/HasBlindnessResistanceBoolFunction.cs#L10",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/HasConfusionResistanceBoolFunction.cs#L10",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/HasFreeActionBoolFunction.cs#L10",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFields/HasLightResistanceBoolField.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Timers/InvulnerabilityTimer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Timer.cs#L108-L115",
+          "Boolean contract"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/IsAboveGroundBoolFunction.cs#L10",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/IsCarryingItemThatProvidesSunlightBoolFunction.cs#L10",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/IsDaytimeBoolFunction.cs#L16",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFields/IsWinnerBoolField.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFields/IsWizardBoolField.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/PlayerIsHallucinatingBoolFunction.cs#L14",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/PlayerIsTrackingMonsterBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsAfraidBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsDeadBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsFriendlyBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsInvisibleBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsSleepingBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/TrapsDetectedBoolFunction.cs#L13",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/BoolFunctions/UsesManaBoolFunction.cs#L10",
+          "Runtime implementation"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CanStudyBoolFunction",
+          "line": 11,
+          "signature": "CanStudyBoolFunction",
+          "kind": "enum value",
+          "anchor": "canstudyboolfunction",
+          "description": "True if the spare spell-slot count is nonzero.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/CanStudyBoolFunction.cs#L10",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 0
+        },
+        {
+          "title": "CurrentGridTileIsSelfLitBoolFunction",
+          "line": 12,
+          "signature": "CurrentGridTileIsSelfLitBoolFunction",
+          "kind": "enum value",
+          "anchor": "currentgridtileisselflitboolfunction",
+          "description": "Reads the self-lit flag of the current grid tile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/CurrentGridTileIsSelfLitBoolFunction.cs#L16",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 1
+        },
+        {
+          "title": "ExperienceLevelAtMaxBoolFunction",
+          "line": 13,
+          "signature": "ExperienceLevelAtMaxBoolFunction",
+          "kind": "enum value",
+          "anchor": "experiencelevelatmaxboolfunction",
+          "description": "True when the current level reaches or exceeds the engine’s maximum.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/ExperienceLevelAtMaxBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 2
+        },
+        {
+          "title": "ExperienceLevelsLostBoolFunction",
+          "line": 14,
+          "signature": "ExperienceLevelsLostBoolFunction",
+          "kind": "enum value",
+          "anchor": "experiencelevelslostboolfunction",
+          "description": "True when the current level is below the highest level previously gained.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/ExperienceLevelsLostBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 3
+        },
+        {
+          "title": "ExperiencePointsLostBoolFunction",
+          "line": 15,
+          "signature": "ExperiencePointsLostBoolFunction",
+          "kind": "enum value",
+          "anchor": "experiencepointslostboolfunction",
+          "description": "True when current experience is below the highest experienced value.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/ExperiencePointsLostBoolFunction.cs#L14",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 4
+        },
+        {
+          "title": "HasBlindnessResistanceBoolFunction",
+          "line": 16,
+          "signature": "HasBlindnessResistanceBoolFunction",
+          "kind": "enum value",
+          "anchor": "hasblindnessresistanceboolfunction",
+          "description": "Reads the current blindness-resistance result.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/HasBlindnessResistanceBoolFunction.cs#L10",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 5
+        },
+        {
+          "title": "HasConfusionResistanceBoolFunction",
+          "line": 17,
+          "signature": "HasConfusionResistanceBoolFunction",
+          "kind": "enum value",
+          "anchor": "hasconfusionresistanceboolfunction",
+          "description": "Reads the current confusion-resistance result.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/HasConfusionResistanceBoolFunction.cs#L10",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 6
+        },
+        {
+          "title": "HasFreeActionBoolFunction",
+          "line": 18,
+          "signature": "HasFreeActionBoolFunction",
+          "kind": "enum value",
+          "anchor": "hasfreeactionboolfunction",
+          "description": "Reads the current Free Action result.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/HasFreeActionBoolFunction.cs#L10",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 7
+        },
+        {
+          "title": "HasLightResistanceBoolField",
+          "line": 19,
+          "signature": "HasLightResistanceBoolField",
+          "kind": "enum value",
+          "anchor": "haslightresistanceboolfield",
+          "description": "Stored Boolean field for light resistance.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFields/HasLightResistanceBoolField.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 8
+        },
+        {
+          "title": "InvulnerabilityTimer",
+          "line": 20,
+          "signature": "InvulnerabilityTimer",
+          "kind": "enum value",
+          "anchor": "invulnerabilitytimer",
+          "description": "Timer used as a Boolean lookup for whether invulnerability is active, rather than an immunity declaration.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/InvulnerabilityTimer.cs#L9",
+              "Runtime implementation"
+            ],
+            [
+              "AngbandOS.Core/Singletons/Timer.cs#L108-L115",
+              "Boolean contract"
+            ]
+          ],
+          "value": 9
+        },
+        {
+          "title": "IsAboveGroundBoolFunction",
+          "line": 21,
+          "signature": "IsAboveGroundBoolFunction",
+          "kind": "enum value",
+          "anchor": "isabovegroundboolfunction",
+          "description": "True when dungeon depth is zero or less.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/IsAboveGroundBoolFunction.cs#L10",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 10
+        },
+        {
+          "title": "IsCarryingItemThatProvidesSunlightBoolFunction",
+          "line": 22,
+          "signature": "IsCarryingItemThatProvidesSunlightBoolFunction",
+          "kind": "enum value",
+          "anchor": "iscarryingitemthatprovidessunlightboolfunction",
+          "description": "Scans inventory containers and returns true if a carried item supplies sunlight.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/IsCarryingItemThatProvidesSunlightBoolFunction.cs#L10",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 11
+        },
+        {
+          "title": "IsDaytimeBoolFunction",
+          "line": 23,
+          "signature": "IsDaytimeBoolFunction",
+          "kind": "enum value",
+          "anchor": "isdaytimeboolfunction",
+          "description": "True from calculated dawn through calculated dusk, inclusive.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/IsDaytimeBoolFunction.cs#L16",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 12
+        },
+        {
+          "title": "IsWinnerBoolField",
+          "line": 24,
+          "signature": "IsWinnerBoolField",
+          "kind": "enum value",
+          "anchor": "iswinnerboolfield",
+          "description": "Stored Boolean for the player’s winner state.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFields/IsWinnerBoolField.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 13
+        },
+        {
+          "title": "IsWizardBoolField",
+          "line": 25,
+          "signature": "IsWizardBoolField",
+          "kind": "enum value",
+          "anchor": "iswizardboolfield",
+          "description": "Stored Boolean for wizard-mode state.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFields/IsWizardBoolField.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 14
+        },
+        {
+          "title": "PlayerIsHallucinatingBoolFunction",
+          "line": 26,
+          "signature": "PlayerIsHallucinatingBoolFunction",
+          "kind": "enum value",
+          "anchor": "playerishallucinatingboolfunction",
+          "description": "True when the hallucination timer is nonzero.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/PlayerIsHallucinatingBoolFunction.cs#L14",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 15
+        },
+        {
+          "title": "PlayerIsTrackingMonsterBoolFunction",
+          "line": 27,
+          "signature": "PlayerIsTrackingMonsterBoolFunction",
+          "kind": "enum value",
+          "anchor": "playeristrackingmonsterboolfunction",
+          "description": "True when the tracked monster reference is non-null.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/PlayerIsTrackingMonsterBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 16
+        },
+        {
+          "title": "TrackedMonsterIsAfraidBoolFunction",
+          "line": 28,
+          "signature": "TrackedMonsterIsAfraidBoolFunction",
+          "kind": "enum value",
+          "anchor": "trackedmonsterisafraidboolfunction",
+          "description": "True when a tracked monster exists and its fear level is nonzero.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/TrackedMonsterIsAfraidBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 17
+        },
+        {
+          "title": "TrackedMonsterIsDeadBoolFunction",
+          "line": 29,
+          "signature": "TrackedMonsterIsDeadBoolFunction",
+          "kind": "enum value",
+          "anchor": "trackedmonsterisdeadboolfunction",
+          "description": "True when a tracked monster exists and its health is strictly below zero.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/TrackedMonsterIsDeadBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 18
+        },
+        {
+          "title": "TrackedMonsterIsFriendlyBoolFunction",
+          "line": 30,
+          "signature": "TrackedMonsterIsFriendlyBoolFunction",
+          "kind": "enum value",
+          "anchor": "trackedmonsterisfriendlyboolfunction",
+          "description": "True when a tracked monster exists and is marked as a pet.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/TrackedMonsterIsFriendlyBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 19
+        },
+        {
+          "title": "TrackedMonsterIsInvisibleBoolFunction",
+          "line": 31,
+          "signature": "TrackedMonsterIsInvisibleBoolFunction",
+          "kind": "enum value",
+          "anchor": "trackedmonsterisinvisibleboolfunction",
+          "description": "True when a tracked monster exists and is not currently visible.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/TrackedMonsterIsInvisibleBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 20
+        },
+        {
+          "title": "TrackedMonsterIsSleepingBoolFunction",
+          "line": 32,
+          "signature": "TrackedMonsterIsSleepingBoolFunction",
+          "kind": "enum value",
+          "anchor": "trackedmonsterissleepingboolfunction",
+          "description": "True when a tracked monster exists and its sleep level is nonzero.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/TrackedMonsterIsSleepingBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 21
+        },
+        {
+          "title": "TrapsDetectedBoolFunction",
+          "line": 33,
+          "signature": "TrapsDetectedBoolFunction",
+          "kind": "enum value",
+          "anchor": "trapsdetectedboolfunction",
+          "description": "Reads the current tile’s TrapsDetected flag; not a claim that a trap is present.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/TrapsDetectedBoolFunction.cs#L13",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 22
+        },
+        {
+          "title": "UsesManaBoolFunction",
+          "line": 34,
+          "signature": "UsesManaBoolFunction",
+          "kind": "enum value",
+          "anchor": "usesmanaboolfunction",
+          "description": "Reads the current game result for whether the character uses mana.",
+          "source_links": [
+            [
+              "AngbandOS.Core/BoolFunctions/UsesManaBoolFunction.cs#L10",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 23
+        }
+      ],
+      "id": 6312,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6312&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "DateTimeValuesEnum",
+      "slug": "date-time-values-enum",
+      "decl": "public enum DateTimeValuesEnum",
+      "path": "AngbandOS.Interface/Enums/DateTimeValuesEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "bb3919cd4e221b9623f6d2326ced013f423b1a49",
+      "summary": "Names three values on the in-game calendar: current time, dawn and dusk.",
+      "remarks": "Date widgets bind an IDateAndTimeValue by key and display its date portion. Dawn and dusk come from the game’s sunrise/sunset calculation rather than the device clock.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/DateTimeValuesEnum.cs#L12",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/DateWidget.cs#L33-L41",
+          "Widget binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/DateWidget.cs#L77-L86",
+          "Date rendering"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L10671-L10685",
+          "Dawn and dusk calculation"
+        ],
+        [
+          "AngbandOS.Core/DateTimeFields/CurrentGameDateTimeField.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/DateTimeFields/DawnDateTimeField.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/DateTimeFields/DuskDateTimeField.cs#L9",
+          "Runtime implementation"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CurrentGameDateTimeField",
+          "line": 14,
+          "signature": "CurrentGameDateTimeField",
+          "kind": "enum value",
+          "anchor": "currentgamedatetimefield",
+          "description": "Current date and time in the game world.",
+          "source_links": [
+            [
+              "AngbandOS.Core/DateTimeFields/CurrentGameDateTimeField.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 0
+        },
+        {
+          "title": "DawnDateTimeField",
+          "line": 15,
+          "signature": "DawnDateTimeField",
+          "kind": "enum value",
+          "anchor": "dawndatetimefield",
+          "description": "Calculated sunrise time for the current in-game date.",
+          "source_links": [
+            [
+              "AngbandOS.Core/DateTimeFields/DawnDateTimeField.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 1
+        },
+        {
+          "title": "DuskDateTimeField",
+          "line": 16,
+          "signature": "DuskDateTimeField",
+          "kind": "enum value",
+          "anchor": "duskdatetimefield",
+          "description": "Calculated sunset time for the current in-game date.",
+          "source_links": [
+            [
+              "AngbandOS.Core/DateTimeFields/DuskDateTimeField.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 2
+        }
+      ],
+      "id": 6311,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6311&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "EquipmentInventoryContainersEnum",
+      "slug": "equipment-inventory-containers-enum",
+      "decl": "public enum EquipmentInventoryContainersEnum",
+      "path": "AngbandOS.Interface/Enums/EquipmentInventoryContainersEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "1a916659782b028c794e557f846e022f451095da",
+      "summary": "Names the built-in equipment containers by their registration keys.",
+      "remarks": "The enum is not the InventorySlotEnum and does not identify a backpack position. Each listed container maps to its own runtime equipment slot and carries role-specific properties.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/EquipmentInventoryContainersEnum.cs#L9",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/InventoryContainer.cs#L19-L35",
+          "Inventory container abstraction"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L3289-L3305",
+          "How equipped items contribute their attributes"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/AboutBodyEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/ArmEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/DiggerEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/FeetEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/HandsEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/HeadEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/LeftHandEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/LightsourceEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/MeleeWeaponEquipmentInventoryContainer.cs#L11",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/NeckEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/OnBodyEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/RangedWeaponEquipmentInventoryContainer.cs#L11",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/EquipmentInventoryContainers/RightHandEquipmentInventoryContainer.cs#L9",
+          "Runtime implementation"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AboutBodyEquipmentInventoryContainer",
+          "line": 11,
+          "signature": "AboutBodyEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "aboutbodyequipmentinventorycontainer",
+          "description": "Outer armor or cloak slot, distinct from body armor.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/AboutBodyEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 0
+        },
+        {
+          "title": "ArmEquipmentInventoryContainer",
+          "line": 12,
+          "signature": "ArmEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "armequipmentinventorycontainer",
+          "description": "Arm-worn armor or shield slot.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/ArmEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 1
+        },
+        {
+          "title": "DiggerEquipmentInventoryContainer",
+          "line": 13,
+          "signature": "DiggerEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "diggerequipmentinventorycontainer",
+          "description": "Dedicated digging equipment slot.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/DiggerEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 2
+        },
+        {
+          "title": "FeetEquipmentInventoryContainer",
+          "line": 14,
+          "signature": "FeetEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "feetequipmentinventorycontainer",
+          "description": "Worn equipment on the feet.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/FeetEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 3
+        },
+        {
+          "title": "HandsEquipmentInventoryContainer",
+          "line": 15,
+          "signature": "HandsEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "handsequipmentinventorycontainer",
+          "description": "Worn equipment on both hands, such as gloves; distinct from the left and right accessory slots.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/HandsEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 4
+        },
+        {
+          "title": "HeadEquipmentInventoryContainer",
+          "line": 16,
+          "signature": "HeadEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "headequipmentinventorycontainer",
+          "description": "Worn head equipment slot.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/HeadEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 5
+        },
+        {
+          "title": "LeftHandEquipmentInventoryContainer",
+          "line": 17,
+          "signature": "LeftHandEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "lefthandequipmentinventorycontainer",
+          "description": "Left-hand accessory slot.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/LeftHandEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 6
+        },
+        {
+          "title": "LightsourceEquipmentInventoryContainer",
+          "line": 18,
+          "signature": "LightsourceEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "lightsourceequipmentinventorycontainer",
+          "description": "Worn or carried light-source equipment slot; its container provides light.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/LightsourceEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 7
+        },
+        {
+          "title": "MeleeWeaponEquipmentInventoryContainer",
+          "line": 19,
+          "signature": "MeleeWeaponEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "meleeweaponequipmentinventorycontainer",
+          "description": "Equipped melee weapon position.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/MeleeWeaponEquipmentInventoryContainer.cs#L11",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 8
+        },
+        {
+          "title": "NeckEquipmentInventoryContainer",
+          "line": 20,
+          "signature": "NeckEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "neckequipmentinventorycontainer",
+          "description": "Neck-worn equipment slot.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/NeckEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 9
+        },
+        {
+          "title": "OnBodyEquipmentInventoryContainer",
+          "line": 21,
+          "signature": "OnBodyEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "onbodyequipmentinventorycontainer",
+          "description": "Body armor position, distinct from the about-body layer.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/OnBodyEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 10
+        },
+        {
+          "title": "RangedWeaponEquipmentInventoryContainer",
+          "line": 22,
+          "signature": "RangedWeaponEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "rangedweaponequipmentinventorycontainer",
+          "description": "Equipped ranged weapon position; not an ammunition container.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/RangedWeaponEquipmentInventoryContainer.cs#L11",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 11
+        },
+        {
+          "title": "RightHandEquipmentInventoryContainer",
+          "line": 23,
+          "signature": "RightHandEquipmentInventoryContainer",
+          "kind": "enum value",
+          "anchor": "righthandequipmentinventorycontainer",
+          "description": "Right-hand accessory slot.",
+          "source_links": [
+            [
+              "AngbandOS.Core/EquipmentInventoryContainers/RightHandEquipmentInventoryContainer.cs#L9",
+              "Runtime implementation"
+            ]
+          ],
+          "value": 12
+        }
+      ],
+      "id": 6313,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6313&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    }
+  ],
+  "navigation": {
+    "hash": "8050ef27500d8be414e58f02fb7d3bd704f7485b",
+    "api_index_id": 4613,
+    "linked_ids": [
+      6310,
+      6309,
+      6308,
+      6312,
+      6311,
+      6313
+    ]
+  }
+}
