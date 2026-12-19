@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T12:16:58.504Z",
+  "verified_at": "2026-12-19T12:41:24.139Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "776af7169ee1af4388e69fcf361ba79e2998b84f",
+    "sidebar_hash": "38152b31fe8dd618e73c4abb01047ce9f9b107cd",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "776af7169ee1af4388e69fcf361ba79e2998b84f"
+    "sidebar_content_hash": "38152b31fe8dd618e73c4abb01047ce9f9b107cd"
   },
   "legacy_templates": {
     "888": "article",
@@ -1592,7 +1592,9 @@
           "AngbandOS.Core/Singletons/RacePower.cs",
           "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
-        ]
+        ],
+        "supplemental_source_artifact": "wiki/api-reference/system-script-player-command-keys.json",
+        "supplemental_verified_commit": "b0e3861c09108441df42a3eec23e3579900249c6"
       },
       {
         "title": "RacialPowerTestGameConfiguration",
@@ -4159,6 +4161,60 @@
           "AngbandOS.Core/Singletons/Patron.cs",
           "AngbandOS.Core/Singletons/Reward.cs"
         ]
+      },
+      {
+        "title": "SystemScriptsEnum",
+        "slug": "systemscriptsenum",
+        "wp_id": 6631,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6631&preview=true",
+        "status": "draft",
+        "members": 33,
+        "declared_members": 660,
+        "coverage_scope": "Reusable player-command handlers, 33 of 660 values; other entries explicitly not covered.",
+        "source_artifact": "wiki/api-reference/system-script-player-command-keys.json",
+        "SourceCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
+        "VerifiedCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
+        "source_files": [
+          "AngbandOS.Interface/Enums/SystemScriptsEnum.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/AlterScript.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/BashScript.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/CloseScript.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/DisarmScript.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/OpenScript.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/RestInPlaceScript.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/RunScript.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/TunnelScript.cs",
+          "AngbandOS.Core/Scripts/GameCommandScripts/WalkAndPickupScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/ActivateScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/AimWandScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/BrowseScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/CastScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/DropScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/EatScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/EquipScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/ExamineScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/GoDownStairsScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/GoUpStairsScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/InventoryScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/LookScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/MessagesScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/QuaffScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/ReadScrollScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/RefillScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/StayAndPickupScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/StayScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/TakeOffScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/TargetScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/ThrowScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/UseStaffScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs",
+          "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/GameCommand.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj"
+        ]
       }
     ],
     "staged_inventory": {
@@ -4167,9 +4223,8 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Classify reusable command, script dispatch and projectile keys in SystemScriptsEnum without presenting named content presets",
-      "Check whether the generic race-power configuration already documents class-first lookup and race-only fallback",
-      "Reconcile remaining public framework declarations"
+      "Classify the remaining 627 mixed SystemScripts keys from the inventory into reusable Core mechanics, internal helpers, and named presets. Continue reusable system and script configuration surfaces rather than importing a raw roster.",
+      "Reconcile remaining public declarations in Core, Interface, Configuration, Annotations, Metadata and Expressions."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4211,16 +4266,17 @@
       "wiki/api-reference/attack-item-effect-and-timer-enums.json",
       "wiki/api-reference/monster-race-filter-and-player-effect-enums.json",
       "wiki/api-reference/monster-effect-scripts-enum.json",
-      "wiki/api-reference/rewards-enum-and-content-roster-scope.json"
+      "wiki/api-reference/rewards-enum-and-content-roster-scope.json",
+      "wiki/api-reference/system-script-player-command-keys.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/rewards-enum-and-content-roster-scope.json",
-      "verified_at": "2026-12-19T12:16:58.504Z",
+      "source": "wiki/api-reference/system-script-player-command-keys.json",
+      "verified_at": "2026-12-19T12:41:24.139Z",
       "new_types": 1,
-      "new_members": 31,
-      "type_count": 191,
-      "member_count": 1884,
-      "scope": "31 public patron outcome keys; exact handler evidence and positional binding. Four enum roster decisions and mixed SystemScripts inventory."
+      "new_members": 33,
+      "type_count": 192,
+      "member_count": 1917,
+      "scope": "33 reusable SystemScripts player command keys with runtime binding and original ordinals; RacePower type remarks updated with class-first and race-only dispatch."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
