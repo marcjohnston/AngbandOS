@@ -1,4 +1,9 @@
-# CoffeeBand
+# CoffeeBand (Jackalband’s early test branch)
+
+**Canonical profile:** [Jackalband](https://angbandos.skarstech.com/wiki-qa/?page_id=2984&preview=true). CoffeeBand QA #6606 is an unlisted pointer. The archive claim and source comparison do not prove which 2019 edits survived.
+
+- [Tangaria records the earlier name](https://tangaria.com/variants/)
+- [First preserved Jackalband gameplay commit](https://github.com/MichaelCourtney/Jackalband/commit/cad9b4885763bff86bba56b232262edadf1c6511)
 
 Wobbly’s experimental Angband branch used a revised melee blows calculation to narrow the gap between very light and heavy weapons.
 
