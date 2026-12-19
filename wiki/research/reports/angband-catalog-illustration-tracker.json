@@ -3212,10 +3212,124 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "Create one transparent standalone PNG for Angband Catalog Set of Mithril Gauntlets. A single dominant elegantly tapered mithril gauntlet with its mate behind it, foreshortened from an upper side angle. Light, slim leaf-shaped overlapping finger plates, precisely engraved edges and sleek cuffs, lighter hatching than steel but exclusively sepia, no magical effects or added color. The lantern reference is for pencil/charcoal line quality only, do not draw a lantern. Leonardo da Vinci-inspired equipment notebook study. Hard-pencil lines, short crisp tight hatching, deep shadows in clean strokes, legible defined silhouette at 220 pixels, exclusively subdued warm sepia shades. No typography or labels, no border, no parchment, matte, shadows on the ground or extraneous marks outside the silhouette. Transparent exterior and negative spaces. Center subject; preserve full native resolution."
       }
+    },
+    {
+      "title": "Set of Caestus of Fingolfin",
+      "page_id": 3443,
+      "media_id": 6100,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fingolfin.png",
+      "master_commit": "402cbb65b595c76c49cef02688f54701626ec1bb",
+      "master_sha256": "d898b3a8db17d3b6e7ca8f37a13d30acc23148e9784ab5525cde71e3fa7fd1bc",
+      "master_blob": "abc68f416542d1cde514cc98b78b0adb5acd468c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 384 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog Set of Caestus of Fingolfin, a fictional game Artifact equipment study. An original fantasy Elven king’s pair of padded leather handguards, empty and set on their sides, with seven subtle decorative stitch motifs across a broad cuff, low curved soft knuckle padding, and overlapping non-sharp flourishes. No weapons, points, arrows or action. Make it recognizably different from a simple pair of boxing gloves. The attached approved lantern is a line-work reference ONLY: no lantern. Leonardo da Vinci-style hard-pencil charcoal stroke technique, crisp engraved edges and short precise hatching, tight shadow through crosshatching. All strictly neutral warm sepia; the name has no color exception. No title, signature, borders, labels, ground shadow, parchment, paper, opaque matte, scene or extraneous marks. True exterior and negative-space transparency with clean readable silhouette. Center, leave clear margins all around, native full resolution, legible at 220px."
+      }
+    },
+    {
+      "title": "Set of Gauntlets ‘Camlost’",
+      "page_id": 3441,
+      "media_id": 6102,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-camlost.png",
+      "master_commit": "402cbb65b595c76c49cef02688f54701626ec1bb",
+      "master_sha256": "7e12127eb00bf3c795032c326e7c347d63728c83099a9877077619f04c5bd160",
+      "master_blob": "7afbf7f291ccc9dcefac0752381d4f18b4020571",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1905 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog Set of Gauntlets ‘Camlost’, a fictional game Artifact equipment study. A somber pair of unoccupied medieval metal gauntlets laid separately. One is turned palm up and the other rests on its side. Dark recessed panels, one small empty circular setting on a cuff as a subtle reminder of a lost jewel. Complete gloves, no person, no missing fingers, no injury. The attached approved lantern is a line-work reference ONLY: no lantern. Leonardo da Vinci-style hard-pencil charcoal stroke technique, crisp engraved edges and short precise hatching, tight shadow through crosshatching. All strictly neutral warm sepia; the name has no color exception. No title, signature, borders, labels, ground shadow, parchment, paper, opaque matte, scene or extraneous marks. True exterior and negative-space transparency with clean readable silhouette. Center, leave clear margins all around, native full resolution, legible at 220px."
+      }
+    },
+    {
+      "title": "Set of Gauntlets of Eöl",
+      "page_id": 3444,
+      "media_id": 6097,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-eol.png",
+      "master_commit": "402cbb65b595c76c49cef02688f54701626ec1bb",
+      "master_sha256": "ca26955dbff74a29fbafe2920f33828e197d6f5a21c2924f3e452162619167e9",
+      "master_blob": "3a090a4befc81e46a4e3aad0effad16d6dc6054c",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 2255 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog Set of Gauntlets of Eöl, a fictional game Artifact equipment study. Two iron-shod empty gauntlets of a master fantasy smith. One stands tall at a slight angle on its cuff and the other lies on its side with a strong narrow silhouette. Severe geometric ironwork, overlapping dark plates, forged bands and sparse matte patterned inlay. No glow or weapons. The attached approved lantern is a line-work reference ONLY: no lantern. Leonardo da Vinci-style hard-pencil charcoal stroke technique, crisp engraved edges and short precise hatching, tight shadow through crosshatching. All strictly neutral warm sepia; the name has no color exception. No title, signature, borders, labels, ground shadow, parchment, paper, opaque matte, scene or extraneous marks. True exterior and negative-space transparency with clean readable silhouette. Center, leave clear margins all around, native full resolution, legible at 220px."
+      }
+    },
+    {
+      "title": "Set of Gauntlets ‘Pauraegen’",
+      "page_id": 3437,
+      "media_id": 6104,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-pauraegen.png",
+      "master_commit": "402cbb65b595c76c49cef02688f54701626ec1bb",
+      "master_sha256": "f74b8ced455082fc60a0dffaec866f4c6160c86a5cadc9fe53571b3a967988ef",
+      "master_blob": "da217585bcd2a1c9321c15d05d68a082d590179a",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 3868 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog Set of Gauntlets ‘Pauraegen’, a fictional game Artifact equipment study. An unoccupied pair of copper-working-style medieval plate gauntlets, arranged in a loose shallow V, with plain metal finger plates and a few minuscule stylized pencil sparks contained within the knuckle silhouette only. The composition is a self-contained artifact, not a burst of special effects. No color, including no metallic tint. The attached approved lantern is a line-work reference ONLY: no lantern. Leonardo da Vinci-style hard-pencil charcoal stroke technique, crisp engraved edges and short precise hatching, tight shadow through crosshatching. All strictly neutral warm sepia; the name has no color exception. No title, signature, borders, labels, ground shadow, parchment, paper, opaque matte, scene or extraneous marks. True exterior and negative-space transparency with clean readable silhouette. Center, leave clear margins all around, native full resolution, legible at 220px."
+      }
+    },
+    {
+      "title": "Set of Gauntlets ‘Paurhach’",
+      "page_id": 3439,
+      "media_id": 6099,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-paurhach.png",
+      "master_commit": "402cbb65b595c76c49cef02688f54701626ec1bb",
+      "master_sha256": "4c9b1b2aa22cca94e656932b64ad87c089b364956acaa37ac4a03805e08c33c2",
+      "master_blob": "48fc0f9f62fb72eb5aba35ee37b0d8d4601daa7c",
+      "width": 1401,
+      "height": 1123,
+      "alpha": "Removed 874 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog Set of Gauntlets ‘Paurhach’, a fictional game Artifact equipment study. A pair of fantasy gauntlets with squat rounded cuffs and hammer-textured gauntlet plates; show one from the side and one front-on. Engrave two subtly curling flame motifs into the actual cuff metal, not real flames or smoke; tongues remain cleanly inside the outline. Dark warm-sepia pencil hatch only. The attached approved lantern is a line-work reference ONLY: no lantern. Leonardo da Vinci-style hard-pencil charcoal stroke technique, crisp engraved edges and short precise hatching, tight shadow through crosshatching. All strictly neutral warm sepia; the name has no color exception. No title, signature, borders, labels, ground shadow, parchment, paper, opaque matte, scene or extraneous marks. True exterior and negative-space transparency with clean readable silhouette. Center, leave clear margins all around, native full resolution, legible at 220px."
+      }
+    },
+    {
+      "title": "Set of Gauntlets ‘Paurnen’",
+      "page_id": 3442,
+      "media_id": 6098,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-paurnen.png",
+      "master_commit": "402cbb65b595c76c49cef02688f54701626ec1bb",
+      "master_sha256": "cb794bde54b707e3a97f6b493e25c379e4d68e2050cdb363818ed8a8c2bf4b60",
+      "master_blob": "572557e5b2993484115f08a0bde27a6c91b19ac9",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 861 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog Set of Gauntlets ‘Paurnen’, a fictional game Artifact equipment study. A poised pair of pristine smooth medieval gauntlets with unusually unblemished, plain rounded plate contours. The facing cuff leans against the back of its mate; elegant drop-shaped decorative intaglio integrated into the cuffs, short leather lower edge, no liquid or flask. Polished character through hatch density rather than glossy rendering. The attached approved lantern is a line-work reference ONLY: no lantern. Leonardo da Vinci-style hard-pencil charcoal stroke technique, crisp engraved edges and short precise hatching, tight shadow through crosshatching. All strictly neutral warm sepia; the name has no color exception. No title, signature, borders, labels, ground shadow, parchment, paper, opaque matte, scene or extraneous marks. True exterior and negative-space transparency with clean readable silhouette. Center, leave clear margins all around, native full resolution, legible at 220px."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Continue Gloves fixed-artifact entries after reconciling basic and overview images; preserve approved art and launcher holds.",
+  "next_in_order": "Next remaining Gloves fixed artifacts: Paurnimmen #3438, Cambeleg #3436, Cammithrim #3440 in live TOC order. Then Gods and Hafted Weapons; preserve approved art and launcher holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3260,16 +3374,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T05:00:57.567Z",
+    "verified_at": "2026-12-19T05:30:30.151Z",
     "pages": [
-      2675,
-      3431,
-      3434,
-      3433,
-      3435,
-      3432
+      3443,
+      3441,
+      3444,
+      3437,
+      3439,
+      3442
     ],
-    "art_commit": "76b328fb6044c68d99f2671dfa6483a2ca9c4145",
+    "art_commit": "402cbb65b595c76c49cef02688f54701626ec1bb",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
