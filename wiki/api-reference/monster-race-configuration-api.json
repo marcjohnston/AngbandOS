@@ -1,0 +1,1310 @@
+{
+  "schema": 1,
+  "scope": "Public monster race configuration type with all 102 directly declared properties. WordPress QA only.",
+  "SourceCommitSha": "119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd",
+  "VerifiedCommitSha": "119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd",
+  "verified_source_blobs": {
+    "AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs": "ea7e2135513e3bbb04fa13d6aec83bbffb724a83",
+    "AngbandOS.Core/Singletons/MonsterRace.cs": "5aac8a2393573893ff9d21224b593d7f05ccd4ba",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/Models/Monster.cs": "0213c82270b91e9bff8943c2fe8ffb0295404b57",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9"
+  },
+  "owner_standard_blobs": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "findings": [
+    "102 declared properties are copied by the runtime constructor. MultilineName is read and used in runtime wrapping but omitted from ToJson export.",
+    "ForceSleep sets the temporary MflagNice player-directed spell restriction; spawnAsleep and Sleep determine the initial sleep level.",
+    "FreqInate and FreqSpell are denominators; Bind averages their integer-converted percentages before casting applies further conditions.",
+    "CharMulti is stored/exported, but the inspected multi-color map-glyph branch checks Shapechanger.",
+    "If both random movement flags are enabled, the combined RNG check may fall through to the separate checks."
+  ],
+  "runtime_gameplay_tested": false,
+  "types": [
+    {
+      "title": "MonsterRaceGameConfiguration",
+      "slug": "monster-race-game-configuration",
+      "decl": "public class MonsterRaceGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "ea7e2135513e3bbb04fa13d6aec83bbffb724a83",
+      "summary": "Defines one monster race’s display, attacks, spell keys, generation, defenses and behavioral traits.",
+      "remarks": "The internal runtime constructor copies all 102 explicitly declared properties. Bind resolves spells, the display symbol, attack methods and effects, and the gold item factory. The configuration declaration enforces neither ranges nor cross-field consistency. The runtime export omits MultilineName. ForceSleep sets temporary spell restraint rather than the initial sleep level. The exact name FreqInate is retained. Public visibility describes configuration access, not a stable SDK.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MonsterRace.cs#L403-L510",
+          "Runtime construction"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MonsterRace.cs#L513-L545",
+          "Binding and derived fields"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MonsterRace.cs#L629-L737",
+          "Configuration export"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L71-L85",
+          "Missing singleton key handling"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L201-L212",
+          "Nullable binding arrays"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L403-L413",
+          "Race registration"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L4858-L4916",
+          "Generated drops"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L15199-L15239",
+          "Group and escort placement"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L15400-L15426",
+          "Spawn state"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L14540-L14617",
+          "Monster glyph and color"
+        ],
+        [
+          "AngbandOS.Core/Models/Monster.cs#L841-L885",
+          "Random movement branches"
+        ],
+        [
+          "AngbandOS.Core/Models/Monster.cs#L1494-L1539",
+          "Player-directed spell gates"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CanTeleportSelf",
+          "anchor": "canteleportself",
+          "line": 16,
+          "signature": "public virtual bool CanTeleportSelf { get; set; } = false;",
+          "description": "Authored capability flag copied onto the runtime race. It does not add a teleport spell or make matching spell keys unnecessary.",
+          "runtime_copy": 407,
+          "runtime_export": 635,
+          "effects": [
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L405-L409"
+          ]
+        },
+        {
+          "title": "MonsterSpellBindingKeys",
+          "anchor": "monsterspellbindingkeys",
+          "line": 22,
+          "signature": "public virtual string[]? MonsterSpellBindingKeys { get; set; } = null;",
+          "description": "Optional array of singleton keys resolved to MonsterSpell instances during Bind. A null array stays null; an empty array contains no bound spells. Missing non-null keys fail repository resolution.",
+          "runtime_copy": 409,
+          "runtime_export": 636,
+          "effects": [
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L519-L524"
+          ]
+        },
+        {
+          "title": "MultilineName",
+          "anchor": "multilinename",
+          "line": 27,
+          "signature": "public virtual string? MultilineName { get; set; }",
+          "description": "Optional display name with explicit newline breaks. Runtime uses FriendlyName when this is null, then wraps text to 12 characters. The current ToJson export omits this field even though the constructor copies it.",
+          "runtime_copy": 411,
+          "runtime_export": null,
+          "effects": [
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L370-L409",
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L629-L737"
+          ]
+        },
+        {
+          "title": "SymbolName",
+          "anchor": "symbolname",
+          "line": 33,
+          "signature": "public virtual string SymbolName { get; set; }",
+          "description": "Key for the required Symbol singleton. Bind resolves it to the symbol object used for display; it is a key, not a literal map character.",
+          "runtime_copy": 410,
+          "runtime_export": 637,
+          "effects": [
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L519-L524"
+          ]
+        },
+        {
+          "title": "Color",
+          "anchor": "color",
+          "line": 38,
+          "signature": "public virtual ColorEnum Color { get; set; } = ColorEnum.White;",
+          "description": "Base ColorEnum of the race. The normal render path can be modified by multi-color, clear rendering or hallucination; White is the configuration default.",
+          "runtime_copy": 412,
+          "runtime_export": 638,
+          "effects": []
+        },
+        {
+          "title": "Animal",
+          "anchor": "animal",
+          "line": 43,
+          "signature": "public virtual bool Animal { get; set; } = false;",
+          "description": "Marks the race as an animal for systems that test this category, including the movement branch that distinguishes animals from other monsters.",
+          "runtime_copy": 413,
+          "runtime_export": 639,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1214"
+          ]
+        },
+        {
+          "title": "ArmorClass",
+          "anchor": "armorclass",
+          "line": 48,
+          "signature": "public virtual int ArmorClass { get; set; }",
+          "description": "Authored armor class carried into monster characteristics and checked by combat. It is distinct from hit dice and does not enforce a range in this declaration.",
+          "runtime_copy": 414,
+          "runtime_export": 640,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1349"
+          ]
+        },
+        {
+          "title": "AttackDefinitions",
+          "anchor": "attackdefinitions",
+          "line": 62,
+          "signature": "public virtual (string MethodName, string? EffectName, int Dice, int Sides)[]? AttackDefinitions { get; set; } = null;",
+          "description": "Optional ordered tuples of attack method key, optional effect key, dice count and side count. Bind resolves the method and any non-null effect; null produces an empty bound attack array. This does not remove spell actions.",
+          "runtime_copy": 415,
+          "runtime_export": 641,
+          "effects": [
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L526-L541"
+          ]
+        },
+        {
+          "title": "AttrAny",
+          "anchor": "attrany",
+          "line": 67,
+          "signature": "public virtual bool AttrAny { get; set; } = false;",
+          "description": "Selects the wider random color selection only inside the AttrMulti rendering branch; it does not activate that branch on its own.",
+          "runtime_copy": 416,
+          "runtime_export": 642,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14562"
+          ]
+        },
+        {
+          "title": "AttrClear",
+          "anchor": "attrclear",
+          "line": 72,
+          "signature": "public virtual bool AttrClear { get; set; } = false;",
+          "description": "Suppresses drawing the race color in the ordinary clear-rendering branch so the underlying color can survive. Not equivalent to Invisible.",
+          "runtime_copy": 417,
+          "runtime_export": 643,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14600"
+          ]
+        },
+        {
+          "title": "AttrMulti",
+          "anchor": "attrmulti",
+          "line": 77,
+          "signature": "public virtual bool AttrMulti { get; set; } = false;",
+          "description": "Enables the multi-color branch in map rendering. AttrAny selects its color range and Shapechanger can change the displayed glyph there.",
+          "runtime_copy": 418,
+          "runtime_export": 644,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L954"
+          ]
+        },
+        {
+          "title": "BashDoor",
+          "anchor": "bashdoor",
+          "line": 82,
+          "signature": "public virtual bool BashDoor { get; set; } = false;",
+          "description": "Capability checked by monster movement when handling some closed doors. It is distinct from the OpenDoor capability.",
+          "runtime_copy": 419,
+          "runtime_export": 645,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1014"
+          ]
+        },
+        {
+          "title": "CharClear",
+          "anchor": "charclear",
+          "line": 87,
+          "signature": "public virtual bool CharClear { get; set; } = false;",
+          "description": "Retains the underlying map character in the regular clear-rendering branch. It is not a universal rule that the monster can never be detected.",
+          "runtime_copy": 420,
+          "runtime_export": 646,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14600"
+          ]
+        },
+        {
+          "title": "CharMulti",
+          "anchor": "charmulti",
+          "line": 92,
+          "signature": "public virtual bool CharMulti { get; set; } = false;",
+          "description": "The constructor and export preserve this authored character-variation flag. The verified MapInfo glyph-change branch reads Shapechanger, not CharMulti.",
+          "runtime_copy": 421,
+          "runtime_export": 647,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14545-L14615"
+          ]
+        },
+        {
+          "title": "ColdBlood",
+          "anchor": "coldblood",
+          "line": 97,
+          "signature": "public virtual bool ColdBlood { get; set; } = false;",
+          "description": "Cold-blooded detection characteristic. The visibility code checks it when evaluating infravision; it does not control cold damage resistance.",
+          "runtime_copy": 422,
+          "runtime_export": 648,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15544"
+          ]
+        },
+        {
+          "title": "Cthuloid",
+          "anchor": "cthuloid",
+          "line": 102,
+          "signature": "public virtual bool Cthuloid { get; set; } = false;",
+          "description": "A named classification flag used by runtime creature tests, including the default death wording. It does not register a spell or content pack.",
+          "runtime_copy": 423,
+          "runtime_export": 649,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L11758",
+            "AngbandOS.Core/Models/Monster.cs#L1900"
+          ]
+        },
+        {
+          "title": "Demon",
+          "anchor": "demon",
+          "line": 107,
+          "signature": "public virtual bool Demon { get; set; } = false;",
+          "description": "Demon classification used in creature tests and default death wording.",
+          "runtime_copy": 424,
+          "runtime_export": 650,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L11754",
+            "AngbandOS.Core/Models/Monster.cs#L1206"
+          ]
+        },
+        {
+          "title": "Description",
+          "anchor": "description",
+          "line": 112,
+          "signature": "public virtual string Description { get; set; }",
+          "description": "Reader-facing race description stored separately from the friendly name, symbol and singleton key.",
+          "runtime_copy": 425,
+          "runtime_export": 651,
+          "effects": []
+        },
+        {
+          "title": "Dragon",
+          "anchor": "dragon",
+          "line": 117,
+          "signature": "public virtual bool Dragon { get; set; } = false;",
+          "description": "Dragon classification used by systems that check race traits, including item interactions during monster movement.",
+          "runtime_copy": 426,
+          "runtime_export": 652,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1190"
+          ]
+        },
+        {
+          "title": "Drop_1D2",
+          "anchor": "drop_1d2",
+          "line": 122,
+          "signature": "public virtual bool Drop_1D2 { get; set; } = false;",
+          "description": "Adds one roll of one two-sided die to the generated drop count. The dice flags are independent and additive.",
+          "runtime_copy": 427,
+          "runtime_export": 653,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4895"
+          ]
+        },
+        {
+          "title": "Drop_2D2",
+          "anchor": "drop_2d2",
+          "line": 127,
+          "signature": "public virtual bool Drop_2D2 { get; set; } = false;",
+          "description": "Adds a roll of two two-sided dice to the generated drop count, from two to four.",
+          "runtime_copy": 428,
+          "runtime_export": 654,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4899"
+          ]
+        },
+        {
+          "title": "Drop_3D2",
+          "anchor": "drop_3d2",
+          "line": 132,
+          "signature": "public virtual bool Drop_3D2 { get; set; } = false;",
+          "description": "Adds a roll of three two-sided dice to the generated drop count, from three to six.",
+          "runtime_copy": 429,
+          "runtime_export": 655,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4903"
+          ]
+        },
+        {
+          "title": "Drop_4D2",
+          "anchor": "drop_4d2",
+          "line": 137,
+          "signature": "public virtual bool Drop_4D2 { get; set; } = false;",
+          "description": "Adds a roll of four two-sided dice to the generated drop count, from four to eight.",
+          "runtime_copy": 430,
+          "runtime_export": 656,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4907"
+          ]
+        },
+        {
+          "title": "Drop60",
+          "anchor": "drop60",
+          "line": 142,
+          "signature": "public virtual bool Drop60 { get; set; } = false;",
+          "description": "Adds one to the generated drop count on a separate 60-in-100 check when enabled.",
+          "runtime_copy": 431,
+          "runtime_export": 657,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4887"
+          ]
+        },
+        {
+          "title": "Drop90",
+          "anchor": "drop90",
+          "line": 147,
+          "signature": "public virtual bool Drop90 { get; set; } = false;",
+          "description": "Adds one to the generated drop count on a separate 90-in-100 check when enabled.",
+          "runtime_copy": 432,
+          "runtime_export": 658,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4891"
+          ]
+        },
+        {
+          "title": "DropGood",
+          "anchor": "dropgood",
+          "line": 152,
+          "signature": "public virtual bool DropGood { get; set; } = false;",
+          "description": "Supplies the good-quality flag to normal drop generation. It is a quality input rather than a number of drops.",
+          "runtime_copy": 433,
+          "runtime_export": 659,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4847"
+          ]
+        },
+        {
+          "title": "DropGreat",
+          "anchor": "dropgreat",
+          "line": 157,
+          "signature": "public virtual bool DropGreat { get; set; } = false;",
+          "description": "Supplies the great-quality flag to normal drop generation. It is a separate input from DropGood and the count flags.",
+          "runtime_copy": 434,
+          "runtime_export": 660,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4851"
+          ]
+        },
+        {
+          "title": "EldritchHorror",
+          "anchor": "eldritchhorror",
+          "line": 162,
+          "signature": "public virtual bool EldritchHorror { get; set; } = false;",
+          "description": "Marks the horror trait checked by the monster-visibility update. Distinct from the Cthuloid and GreatOldOne classifications.",
+          "runtime_copy": 435,
+          "runtime_export": 661,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15648",
+            "AngbandOS.Core/Models/Monster.cs#L595"
+          ]
+        },
+        {
+          "title": "EmptyMind",
+          "anchor": "emptymind",
+          "line": 167,
+          "signature": "public virtual bool EmptyMind { get; set; } = false;",
+          "description": "Creature-mind trait checked during telepathic detection and knowledge handling.",
+          "runtime_copy": 436,
+          "runtime_export": 662,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15569"
+          ]
+        },
+        {
+          "title": "Escorted",
+          "anchor": "escorted",
+          "line": 172,
+          "signature": "public virtual bool Escorted { get; set; } = false;",
+          "description": "Enables the escort placement loop after the main monster spawns. The loop checks eligible grids and uses its placement filter; the number successfully placed can vary.",
+          "runtime_copy": 437,
+          "runtime_export": 663,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15221"
+          ]
+        },
+        {
+          "title": "EscortsGroup",
+          "anchor": "escortsgroup",
+          "line": 177,
+          "signature": "public virtual bool EscortsGroup { get; set; } = false;",
+          "description": "Allows eligible escorts to receive accompanying groups within the escort placement branch. Does not turn on Escorted by itself.",
+          "runtime_copy": 438,
+          "runtime_export": 664,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14643"
+          ]
+        },
+        {
+          "title": "Evil",
+          "anchor": "evil",
+          "line": 182,
+          "signature": "public virtual bool Evil { get; set; } = false;",
+          "description": "Moral classification consumed by systems that test whether a monster is evil.",
+          "runtime_copy": 439,
+          "runtime_export": 665,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1218"
+          ]
+        },
+        {
+          "title": "Female",
+          "anchor": "female",
+          "line": 187,
+          "signature": "public virtual bool Female { get; set; } = false;",
+          "description": "Flag considered by monster pronoun selection. It does not alter the singleton key or display name.",
+          "runtime_copy": 440,
+          "runtime_export": 666,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L11930",
+            "AngbandOS.Core/Models/Monster.cs#L419"
+          ]
+        },
+        {
+          "title": "FireAura",
+          "anchor": "fireaura",
+          "line": 192,
+          "signature": "public virtual bool FireAura { get; set; } = false;",
+          "description": "Flag checked by the monster contact-aura path for fire effects. It is not the same as fire immunity.",
+          "runtime_copy": 441,
+          "runtime_export": 667,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1425"
+          ]
+        },
+        {
+          "title": "ForceMaxHp",
+          "anchor": "forcemaxhp",
+          "line": 197,
+          "signature": "public virtual bool ForceMaxHp { get; set; } = false;",
+          "description": "Spawns the monster with Hdice multiplied by Hside instead of rolling those dice for maximum health.",
+          "runtime_copy": 442,
+          "runtime_export": 668,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15410"
+          ]
+        },
+        {
+          "title": "ForceSleep",
+          "anchor": "forcesleep",
+          "line": 202,
+          "signature": "public virtual bool ForceSleep { get; set; } = false;",
+          "description": "At spawn, sets the MflagNice temporary restraint and schedules its repair. The separate spawnAsleep argument plus Sleep decides initial SleepLevel. This flag is not a guarantee that the monster starts asleep.",
+          "runtime_copy": 443,
+          "runtime_export": 669,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15400-L15426",
+            "AngbandOS.Core/Models/Monster.cs#L1500-L1515"
+          ]
+        },
+        {
+          "title": "FreqInate",
+          "anchor": "freqinate",
+          "line": 207,
+          "signature": "public virtual int FreqInate { get; set; }",
+          "description": "One-in-X authored denominator for the innate component, with exact API spelling. Bind maps zero to zero and otherwise uses integer 100 divided by it; the engine averages this with the spell component.",
+          "runtime_copy": 444,
+          "runtime_export": 670,
+          "effects": [
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L513-L518",
+            "AngbandOS.Core/Models/Monster.cs#L1516-L1532"
+          ]
+        },
+        {
+          "title": "FreqSpell",
+          "anchor": "freqspell",
+          "line": 212,
+          "signature": "public virtual int FreqSpell { get; set; }",
+          "description": "One-in-X authored denominator for the spell component. Bind converts it like FreqInate and averages the two results. Further gates govern whether or what the monster casts.",
+          "runtime_copy": 445,
+          "runtime_export": 671,
+          "effects": [
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L513-L518",
+            "AngbandOS.Core/Models/Monster.cs#L1516-L1532"
+          ]
+        },
+        {
+          "title": "FriendlyName",
+          "anchor": "friendlyname",
+          "line": 217,
+          "signature": "public virtual string FriendlyName { get; set; }",
+          "description": "Player-facing display name. It is also the fallback for the multiline display and is distinct from the inherited Key.",
+          "runtime_copy": 446,
+          "runtime_export": 672,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L12317",
+            "AngbandOS.Core/Models/Monster.cs#L303"
+          ]
+        },
+        {
+          "title": "Friends",
+          "anchor": "friends",
+          "line": 222,
+          "signature": "public virtual bool Friends { get; set; } = false;",
+          "description": "Permits placement of a same-race group after successful initial placement; group size and placement are handled elsewhere.",
+          "runtime_copy": 447,
+          "runtime_export": 673,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15207",
+            "AngbandOS.Core/Models/Monster.cs#L582"
+          ]
+        },
+        {
+          "title": "Giant",
+          "anchor": "giant",
+          "line": 227,
+          "signature": "public virtual bool Giant { get; set; } = false;",
+          "description": "Giant race classification used by trait-aware gameplay.",
+          "runtime_copy": 448,
+          "runtime_export": 674,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1198"
+          ]
+        },
+        {
+          "title": "GoldItemFactoryBindingKey",
+          "anchor": "golditemfactorybindingkey",
+          "line": 233,
+          "signature": "public virtual string GoldItemFactoryBindingKey { get; set; }",
+          "description": "Required singleton key for the ItemFactory bound as GoldItemFactory. For example, the death handler uses it for stolen money returned as an item; it is not a literal currency amount.",
+          "runtime_copy": 449,
+          "runtime_export": 675,
+          "effects": [
+            "AngbandOS.Core/Singletons/MonsterRace.cs#L541-L544",
+            "AngbandOS.Core/Game.cs#L4878-L4885"
+          ]
+        },
+        {
+          "title": "Good",
+          "anchor": "good",
+          "line": 238,
+          "signature": "public virtual bool Good { get; set; } = false;",
+          "description": "Good-alignment classification stored independently of Evil. The setter does not enforce that these flags are mutually exclusive.",
+          "runtime_copy": 450,
+          "runtime_export": 676,
+          "effects": []
+        },
+        {
+          "title": "GreatOldOne",
+          "anchor": "greatoldone",
+          "line": 243,
+          "signature": "public virtual bool GreatOldOne { get; set; } = false;",
+          "description": "Named category used by engine checks when evaluating particular monsters. The flag does not add an identity or spell by itself.",
+          "runtime_copy": 451,
+          "runtime_export": 677,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14804"
+          ]
+        },
+        {
+          "title": "HasLegs",
+          "anchor": "haslegs",
+          "line": 248,
+          "signature": "public virtual bool HasLegs { get; set; } = false;",
+          "description": "Legs characteristic used by combat rules that distinguish monsters with and without legs; it is not a general permission to move.",
+          "runtime_copy": 452,
+          "runtime_export": 678,
+          "effects": []
+        },
+        {
+          "title": "Hdice",
+          "anchor": "hdice",
+          "line": 253,
+          "signature": "public virtual int Hdice { get; set; }",
+          "description": "Number of dice used to determine initial maximum health. With ForceMaxHp, the engine multiplies this count by Hside instead of rolling.",
+          "runtime_copy": 453,
+          "runtime_export": 679,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15410"
+          ]
+        },
+        {
+          "title": "Hside",
+          "anchor": "hside",
+          "line": 258,
+          "signature": "public virtual int Hside { get; set; }",
+          "description": "Number of sides per hit die used for health. With ForceMaxHp, the engine multiplies it by Hdice.",
+          "runtime_copy": 454,
+          "runtime_export": 680,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15410"
+          ]
+        },
+        {
+          "title": "HurtByCold",
+          "anchor": "hurtbycold",
+          "line": 263,
+          "signature": "public virtual bool HurtByCold { get; set; } = false;",
+          "description": "Authored cold-vulnerability flag. The declaration carries the trait and does not define a universal damage multiplier.",
+          "runtime_copy": 455,
+          "runtime_export": 681,
+          "effects": []
+        },
+        {
+          "title": "HurtByFire",
+          "anchor": "hurtbyfire",
+          "line": 268,
+          "signature": "public virtual bool HurtByFire { get; set; } = false;",
+          "description": "Authored fire-vulnerability flag. It is stored independently from ImmuneFire.",
+          "runtime_copy": 456,
+          "runtime_export": 682,
+          "effects": []
+        },
+        {
+          "title": "HurtByLight",
+          "anchor": "hurtbylight",
+          "line": 273,
+          "signature": "public virtual bool HurtByLight { get; set; } = false;",
+          "description": "Authored light-vulnerability flag. It is separate from how the glyph is displayed or detected.",
+          "runtime_copy": 457,
+          "runtime_export": 683,
+          "effects": []
+        },
+        {
+          "title": "HurtByRock",
+          "anchor": "hurtbyrock",
+          "line": 278,
+          "signature": "public virtual bool HurtByRock { get; set; } = false;",
+          "description": "Authored vulnerability flag for applicable rock-removal or rock-affecting effects.",
+          "runtime_copy": 458,
+          "runtime_export": 684,
+          "effects": []
+        },
+        {
+          "title": "ImmuneAcid",
+          "anchor": "immuneacid",
+          "line": 283,
+          "signature": "public virtual bool ImmuneAcid { get; set; } = false;",
+          "description": "Acid defense flag; applicable effect paths decide how it changes damage. The configuration type does not implement damage resolution.",
+          "runtime_copy": 459,
+          "runtime_export": 685,
+          "effects": []
+        },
+        {
+          "title": "ImmuneCold",
+          "anchor": "immunecold",
+          "line": 288,
+          "signature": "public virtual bool ImmuneCold { get; set; } = false;",
+          "description": "Cold defense flag, separate from ColdBlood and HurtByCold.",
+          "runtime_copy": 460,
+          "runtime_export": 686,
+          "effects": []
+        },
+        {
+          "title": "ImmuneConfusion",
+          "anchor": "immuneconfusion",
+          "line": 293,
+          "signature": "public virtual bool ImmuneConfusion { get; set; } = false;",
+          "description": "Status defense consulted by confusion effect paths.",
+          "runtime_copy": 461,
+          "runtime_export": 687,
+          "effects": []
+        },
+        {
+          "title": "ImmuneFear",
+          "anchor": "immunefear",
+          "line": 298,
+          "signature": "public virtual bool ImmuneFear { get; set; } = false;",
+          "description": "Status defense consulted when a monster would be frightened.",
+          "runtime_copy": 462,
+          "runtime_export": 688,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14901",
+            "AngbandOS.Core/Models/Monster.cs#L1933"
+          ]
+        },
+        {
+          "title": "ImmuneFire",
+          "anchor": "immunefire",
+          "line": 303,
+          "signature": "public virtual bool ImmuneFire { get; set; } = false;",
+          "description": "Fire defense flag, separate from FireAura and HurtByFire.",
+          "runtime_copy": 463,
+          "runtime_export": 689,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1425"
+          ]
+        },
+        {
+          "title": "ImmuneLightning",
+          "anchor": "immunelightning",
+          "line": 308,
+          "signature": "public virtual bool ImmuneLightning { get; set; } = false;",
+          "description": "Lightning defense flag, separate from LightningAura.",
+          "runtime_copy": 464,
+          "runtime_export": 690,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1441"
+          ]
+        },
+        {
+          "title": "ImmunePoison",
+          "anchor": "immunepoison",
+          "line": 313,
+          "signature": "public virtual bool ImmunePoison { get; set; } = false;",
+          "description": "Poison defense flag for applicable effects.",
+          "runtime_copy": 465,
+          "runtime_export": 691,
+          "effects": []
+        },
+        {
+          "title": "ImmuneSleep",
+          "anchor": "immunesleep",
+          "line": 318,
+          "signature": "public virtual bool ImmuneSleep { get; set; } = false;",
+          "description": "Status defense checked by sleep effects; it does not set the starting sleep level.",
+          "runtime_copy": 466,
+          "runtime_export": 692,
+          "effects": []
+        },
+        {
+          "title": "ImmuneStun",
+          "anchor": "immunestun",
+          "line": 323,
+          "signature": "public virtual bool ImmuneStun { get; set; } = false;",
+          "description": "Stun defense trait checked by applicable effect paths.",
+          "runtime_copy": 467,
+          "runtime_export": 693,
+          "effects": []
+        },
+        {
+          "title": "Invisible",
+          "anchor": "invisible",
+          "line": 328,
+          "signature": "public virtual bool Invisible { get; set; } = false;",
+          "description": "Invisibility trait tested in perception code, separate from the map-character and color overlay flags.",
+          "runtime_copy": 468,
+          "runtime_export": 694,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L6512"
+          ]
+        },
+        {
+          "title": "KillBody",
+          "anchor": "killbody",
+          "line": 333,
+          "signature": "public virtual bool KillBody { get; set; } = false;",
+          "description": "Allows a movement attempt to kill a qualifying weaker monster in the destination. Passability and pet checks can still block it.",
+          "runtime_copy": 469,
+          "runtime_export": 695,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1112"
+          ]
+        },
+        {
+          "title": "KillItem",
+          "anchor": "killitem",
+          "line": 338,
+          "signature": "public virtual bool KillItem { get; set; } = false;",
+          "description": "Enables destruction of eligible floor items encountered during monster movement. Item-specific protection then applies.",
+          "runtime_copy": 470,
+          "runtime_export": 696,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1185"
+          ]
+        },
+        {
+          "title": "KillWall",
+          "anchor": "killwall",
+          "line": 343,
+          "signature": "public virtual bool KillWall { get; set; } = false;",
+          "description": "Enables a movement branch that can remove eligible walls. It does not imply PassWall or override every terrain restriction.",
+          "runtime_copy": 471,
+          "runtime_export": 697,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L6809",
+            "AngbandOS.Core/Models/Monster.cs#L970"
+          ]
+        },
+        {
+          "title": "LevelFound",
+          "anchor": "levelfound",
+          "line": 348,
+          "signature": "public virtual int LevelFound { get; set; }",
+          "description": "Authored allocation depth. Bind keeps values from 0 through 100 and substitutes 0 outside that range. Separate from rarity or current dungeon depth.",
+          "runtime_copy": 472,
+          "runtime_export": 698,
+          "effects": []
+        },
+        {
+          "title": "LightningAura",
+          "anchor": "lightningaura",
+          "line": 353,
+          "signature": "public virtual bool LightningAura { get; set; } = false;",
+          "description": "Flag checked by the contact-aura path for electricity. It does not set lightning immunity.",
+          "runtime_copy": 473,
+          "runtime_export": 699,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1441"
+          ]
+        },
+        {
+          "title": "Male",
+          "anchor": "male",
+          "line": 358,
+          "signature": "public virtual bool Male { get; set; } = false;",
+          "description": "Flag considered by monster pronoun selection. It does not alter the display name or singleton key.",
+          "runtime_copy": 474,
+          "runtime_export": 700,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L11934",
+            "AngbandOS.Core/Models/Monster.cs#L423"
+          ]
+        },
+        {
+          "title": "Mexp",
+          "anchor": "mexp",
+          "line": 363,
+          "signature": "public virtual int Mexp { get; set; }",
+          "description": "Base experience value used when awarding experience and in some relative-strength comparisons during movement.",
+          "runtime_copy": 475,
+          "runtime_export": 701,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14856",
+            "AngbandOS.Core/Models/Monster.cs#L1112"
+          ]
+        },
+        {
+          "title": "MoveBody",
+          "anchor": "movebody",
+          "line": 368,
+          "signature": "public virtual bool MoveBody { get; set; } = false;",
+          "description": "Allows a qualifying stronger monster to push past another monster when both relevant cells are passable. It does not itself kill the other monster.",
+          "runtime_copy": 476,
+          "runtime_export": 702,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1135"
+          ]
+        },
+        {
+          "title": "Multiply",
+          "anchor": "multiply",
+          "line": 373,
+          "signature": "public virtual bool Multiply { get; set; } = false;",
+          "description": "Allows race reproduction in the applicable processing path. The engine also applies placement and global reproduction limits.",
+          "runtime_copy": 477,
+          "runtime_export": 703,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L950",
+            "AngbandOS.Core/Models/Monster.cs#L785"
+          ]
+        },
+        {
+          "title": "NeverAttack",
+          "anchor": "neverattack",
+          "line": 378,
+          "signature": "public virtual bool NeverAttack { get; set; } = false;",
+          "description": "Blocks ordinary attacks on the player in the movement/melee paths. Not a general removal of spells or other configured abilities.",
+          "runtime_copy": 478,
+          "runtime_export": 704,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1045"
+          ]
+        },
+        {
+          "title": "NeverMove",
+          "anchor": "nevermove",
+          "line": 383,
+          "signature": "public virtual bool NeverMove { get; set; } = false;",
+          "description": "Marks a race that does not make ordinary movement steps. It can still have attacks or spell definitions.",
+          "runtime_copy": 479,
+          "runtime_export": 705,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L6812",
+            "AngbandOS.Core/Models/Monster.cs#L1142"
+          ]
+        },
+        {
+          "title": "Nonliving",
+          "anchor": "nonliving",
+          "line": 388,
+          "signature": "public virtual bool Nonliving { get; set; } = false;",
+          "description": "Nonliving classification used by creature effects and default death wording.",
+          "runtime_copy": 480,
+          "runtime_export": 706,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L11762",
+            "AngbandOS.Core/Models/Monster.cs#L1901"
+          ]
+        },
+        {
+          "title": "NoticeRange",
+          "anchor": "noticerange",
+          "line": 393,
+          "signature": "public virtual int NoticeRange { get; set; }",
+          "description": "Race awareness-distance input checked during monster processing; terrain, line of sight and other conditions remain separate.",
+          "runtime_copy": 481,
+          "runtime_export": 707,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L2485"
+          ]
+        },
+        {
+          "title": "OnlyDropGold",
+          "anchor": "onlydropgold",
+          "line": 398,
+          "signature": "public virtual bool OnlyDropGold { get; set; } = false;",
+          "description": "Disables ordinary generated item drops. Does not erase held items or stolen property returned by other death-handling branches.",
+          "runtime_copy": 482,
+          "runtime_export": 708,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4858-L4886"
+          ]
+        },
+        {
+          "title": "OnlyDropItem",
+          "anchor": "onlydropitem",
+          "line": 403,
+          "signature": "public virtual bool OnlyDropItem { get; set; } = false;",
+          "description": "Disables ordinary generated gold drops. Does not erase previously stolen gold handled elsewhere.",
+          "runtime_copy": 483,
+          "runtime_export": 709,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4858-L4886"
+          ]
+        },
+        {
+          "title": "OpenDoor",
+          "anchor": "opendoor",
+          "line": 408,
+          "signature": "public virtual bool OpenDoor { get; set; } = false;",
+          "description": "Capability used where a monster attempts to open a door rather than bash it down.",
+          "runtime_copy": 484,
+          "runtime_export": 710,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L994"
+          ]
+        },
+        {
+          "title": "Orc",
+          "anchor": "orc",
+          "line": 413,
+          "signature": "public virtual bool Orc { get; set; } = false;",
+          "description": "Orc race classification used in trait-aware gameplay, not a required relation to any particular symbol.",
+          "runtime_copy": 485,
+          "runtime_export": 711,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1202"
+          ]
+        },
+        {
+          "title": "PassWall",
+          "anchor": "passwall",
+          "line": 418,
+          "signature": "public virtual bool PassWall { get; set; } = false;",
+          "description": "Allows movement into eligible wall terrain without destroying it; wall and permanent-terrain restrictions are still separate.",
+          "runtime_copy": 486,
+          "runtime_export": 712,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L6809",
+            "AngbandOS.Core/Models/Monster.cs#L964"
+          ]
+        },
+        {
+          "title": "BallAndBreatheProjectileBonusRadius",
+          "anchor": "ballandbreatheprojectilebonusradius",
+          "line": 423,
+          "signature": "public virtual int BallAndBreatheProjectileBonusRadius { get; set; } = 0;",
+          "description": "Authored radius bonus copied into the runtime ProjectileBonusRadius property, and exported under this configuration name. It is not a standalone projectile definition.",
+          "runtime_copy": 487,
+          "runtime_export": 713,
+          "effects": []
+        },
+        {
+          "title": "RandomMove25",
+          "anchor": "randommove25",
+          "line": 428,
+          "signature": "public virtual bool RandomMove25 { get; set; } = false;",
+          "description": "Enables a 25-in-100 random-movement selection branch. When both random flags are set, the movement code tries a 75-in-100 branch first and can fall through to the individual checks.",
+          "runtime_copy": 488,
+          "runtime_export": 714,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L847"
+          ]
+        },
+        {
+          "title": "RandomMove50",
+          "anchor": "randommove50",
+          "line": 433,
+          "signature": "public virtual bool RandomMove50 { get; set; } = false;",
+          "description": "Enables a 50-in-100 random-movement selection branch. With both flags set, the combined check is attempted before the individual branches.",
+          "runtime_copy": 489,
+          "runtime_export": 715,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L847"
+          ]
+        },
+        {
+          "title": "Rarity",
+          "anchor": "rarity",
+          "line": 438,
+          "signature": "public virtual int Rarity { get; set; }",
+          "description": "Allocation rarity, not a percentage. Zero is excluded from the ordinary allocation table; nonzero entries use integer 100 divided by rarity as the base weight.",
+          "runtime_copy": 490,
+          "runtime_export": 716,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L5569-L5583"
+          ]
+        },
+        {
+          "title": "Reflecting",
+          "anchor": "reflecting",
+          "line": 443,
+          "signature": "public virtual bool Reflecting { get; set; } = false;",
+          "description": "Reflection characteristic for applicable projectile rules. The field does not mean every incoming attack is reflected.",
+          "runtime_copy": 492,
+          "runtime_export": 718,
+          "effects": []
+        },
+        {
+          "title": "Reaver",
+          "anchor": "reaver",
+          "line": 448,
+          "signature": "public virtual bool Reaver { get; set; } = false;",
+          "description": "Stores and exports the named reaver classification. It does not assign a specific attack, spell, or runtime implementation by itself.",
+          "runtime_copy": 491,
+          "runtime_export": 717,
+          "effects": []
+        },
+        {
+          "title": "Regenerate",
+          "anchor": "regenerate",
+          "line": 453,
+          "signature": "public virtual bool Regenerate { get; set; } = false;",
+          "description": "Enables the enhanced monster regeneration behavior checked by the runtime regeneration routine.",
+          "runtime_copy": 493,
+          "runtime_export": 719,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L6137"
+          ]
+        },
+        {
+          "title": "ResistDisenchant",
+          "anchor": "resistdisenchant",
+          "line": 458,
+          "signature": "public virtual bool ResistDisenchant { get; set; } = false;",
+          "description": "Disenchantment resistance trait. Its effect on a particular attack comes from that effect’s resolution path.",
+          "runtime_copy": 494,
+          "runtime_export": 720,
+          "effects": []
+        },
+        {
+          "title": "ResistNether",
+          "anchor": "resistnether",
+          "line": 463,
+          "signature": "public virtual bool ResistNether { get; set; } = false;",
+          "description": "Nether resistance trait distinct from Undead; the effect handler can distinguish these conditions.",
+          "runtime_copy": 495,
+          "runtime_export": 721,
+          "effects": []
+        },
+        {
+          "title": "ResistNexus",
+          "anchor": "resistnexus",
+          "line": 468,
+          "signature": "public virtual bool ResistNexus { get; set; } = false;",
+          "description": "Nexus resistance trait consumed by applicable effects; not a general teleport immunity flag.",
+          "runtime_copy": 496,
+          "runtime_export": 722,
+          "effects": []
+        },
+        {
+          "title": "ResistPlasma",
+          "anchor": "resistplasma",
+          "line": 473,
+          "signature": "public virtual bool ResistPlasma { get; set; } = false;",
+          "description": "Plasma resistance trait for applicable effects.",
+          "runtime_copy": 497,
+          "runtime_export": 723,
+          "effects": []
+        },
+        {
+          "title": "ResistTeleport",
+          "anchor": "resistteleport",
+          "line": 478,
+          "signature": "public virtual bool ResistTeleport { get; set; } = false;",
+          "description": "Teleport-resistance trait checked during forced monster teleportation, separately from the CanTeleportSelf capability.",
+          "runtime_copy": 498,
+          "runtime_export": 724,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L7406"
+          ]
+        },
+        {
+          "title": "ResistWater",
+          "anchor": "resistwater",
+          "line": 483,
+          "signature": "public virtual bool ResistWater { get; set; } = false;",
+          "description": "Water resistance trait for applicable effects.",
+          "runtime_copy": 499,
+          "runtime_export": 725,
+          "effects": []
+        },
+        {
+          "title": "Shapechanger",
+          "anchor": "shapechanger",
+          "line": 488,
+          "signature": "public virtual bool Shapechanger { get; set; } = false;",
+          "description": "When AttrMulti is enabled, checked by MapInfo to substitute a randomly selected display glyph. The shown branch changes the glyph, not the race object.",
+          "runtime_copy": 500,
+          "runtime_export": 726,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L14549-L14564"
+          ]
+        },
+        {
+          "title": "Sleep",
+          "anchor": "sleep",
+          "line": 493,
+          "signature": "public virtual int Sleep { get; set; }",
+          "description": "Sleep strength used to calculate initial SleepLevel when the caller spawns the monster asleep. Zero yields no initial sleep roll.",
+          "runtime_copy": 501,
+          "runtime_export": 727,
+          "effects": []
+        },
+        {
+          "title": "Smart",
+          "anchor": "smart",
+          "line": 498,
+          "signature": "public virtual bool Smart { get; set; } = false;",
+          "description": "Marks a race for applicable spell-choice and learning logic. The actual action depends on available spells, current state and targeting.",
+          "runtime_copy": 502,
+          "runtime_export": 728,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L7536",
+            "AngbandOS.Core/Models/Monster.cs#L1556"
+          ]
+        },
+        {
+          "title": "Speed",
+          "anchor": "speed",
+          "line": 503,
+          "signature": "public virtual int Speed { get; set; }",
+          "description": "Authored base speed, where 110 is the normal gameplay reference. Nonunique monsters can receive a placement-time variation.",
+          "runtime_copy": 503,
+          "runtime_export": 729,
+          "effects": []
+        },
+        {
+          "title": "Stupid",
+          "anchor": "stupid",
+          "line": 508,
+          "signature": "public virtual bool Stupid { get; set; } = false;",
+          "description": "Trait read by AI and other engine decisions, including some casting behavior; does not remove the configured spell list.",
+          "runtime_copy": 504,
+          "runtime_export": 730,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L7532",
+            "AngbandOS.Core/Models/Monster.cs#L1577"
+          ]
+        },
+        {
+          "title": "TakeItem",
+          "anchor": "takeitem",
+          "line": 513,
+          "signature": "public virtual bool TakeItem { get; set; } = false;",
+          "description": "Allows eligible floor items to be picked up during monster movement, subject to item and race-specific rules.",
+          "runtime_copy": 505,
+          "runtime_export": 731,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1185"
+          ]
+        },
+        {
+          "title": "Troll",
+          "anchor": "troll",
+          "line": 518,
+          "signature": "public virtual bool Troll { get; set; } = false;",
+          "description": "Troll race classification used by trait-aware gameplay.",
+          "runtime_copy": 506,
+          "runtime_export": 732,
+          "effects": [
+            "AngbandOS.Core/Models/Monster.cs#L1194"
+          ]
+        },
+        {
+          "title": "Undead",
+          "anchor": "undead",
+          "line": 523,
+          "signature": "public virtual bool Undead { get; set; } = false;",
+          "description": "Undead classification used by creature-effect checks and death wording; distinct from the resistance flags.",
+          "runtime_copy": 507,
+          "runtime_export": 733,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L11753",
+            "AngbandOS.Core/Models/Monster.cs#L1210"
+          ]
+        },
+        {
+          "title": "Unique",
+          "anchor": "unique",
+          "line": 528,
+          "signature": "public virtual bool Unique { get; set; } = false;",
+          "description": "Unique-race classification. Many allocation, count and drop rules test it; it does not derive from the friendly name or symbol.",
+          "runtime_copy": 508,
+          "runtime_export": 734,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L4126",
+            "AngbandOS.Core/Models/Monster.cs#L410"
+          ]
+        },
+        {
+          "title": "WeirdMind",
+          "anchor": "weirdmind",
+          "line": 533,
+          "signature": "public virtual bool WeirdMind { get; set; } = false;",
+          "description": "Mind trait checked by telepathy-related detection rules, distinct from the EmptyMind flag.",
+          "runtime_copy": 509,
+          "runtime_export": 735,
+          "effects": [
+            "AngbandOS.Core/Game.cs#L15573"
+          ]
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MonsterRaceGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines one monster race’s display, attacks, spell keys, generation, defenses and behavioral traits.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class MonsterRaceGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The internal runtime constructor copies all 102 explicitly declared properties. Bind resolves spells, the display symbol, attack methods and effects, and the gold item factory. The configuration declaration enforces neither ranges nor cross-field consistency. The runtime export omits MultilineName. ForceSleep sets temporary spell restraint rather than the initial sleep level. The exact name FreqInate is retained. Public visibility describes configuration access, not a stable SDK.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#canteleportself\">CanTeleportSelf</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#monsterspellbindingkeys\">MonsterSpellBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#multilinename\">MultilineName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#symbolname\">SymbolName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#animal\">Animal</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#armorclass\">ArmorClass</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#attackdefinitions\">AttackDefinitions</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#attrany\">AttrAny</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#attrclear\">AttrClear</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#attrmulti\">AttrMulti</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#bashdoor\">BashDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#charclear\">CharClear</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#charmulti\">CharMulti</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#coldblood\">ColdBlood</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#cthuloid\">Cthuloid</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#demon\">Demon</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#description\">Description</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dragon\">Dragon</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#drop_1d2\">Drop_1D2</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#drop_2d2\">Drop_2D2</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#drop_3d2\">Drop_3D2</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#drop_4d2\">Drop_4D2</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#drop60\">Drop60</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#drop90\">Drop90</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dropgood\">DropGood</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dropgreat\">DropGreat</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#eldritchhorror\">EldritchHorror</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#emptymind\">EmptyMind</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#escorted\">Escorted</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#escortsgroup\">EscortsGroup</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#evil\">Evil</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#female\">Female</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#fireaura\">FireAura</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#forcemaxhp\">ForceMaxHp</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#forcesleep\">ForceSleep</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#freqinate\">FreqInate</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#freqspell\">FreqSpell</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#friendlyname\">FriendlyName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#friends\">Friends</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#giant\">Giant</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#golditemfactorybindingkey\">GoldItemFactoryBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#good\">Good</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#greatoldone\">GreatOldOne</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#haslegs\">HasLegs</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hdice\">Hdice</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hside\">Hside</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hurtbycold\">HurtByCold</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hurtbyfire\">HurtByFire</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hurtbylight\">HurtByLight</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hurtbyrock\">HurtByRock</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immuneacid\">ImmuneAcid</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immunecold\">ImmuneCold</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immuneconfusion\">ImmuneConfusion</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immunefear\">ImmuneFear</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immunefire\">ImmuneFire</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immunelightning\">ImmuneLightning</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immunepoison\">ImmunePoison</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immunesleep\">ImmuneSleep</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immunestun\">ImmuneStun</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#invisible\">Invisible</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#killbody\">KillBody</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#killitem\">KillItem</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#killwall\">KillWall</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#levelfound\">LevelFound</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#lightningaura\">LightningAura</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#male\">Male</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#mexp\">Mexp</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#movebody\">MoveBody</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#multiply\">Multiply</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#neverattack\">NeverAttack</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#nevermove\">NeverMove</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#nonliving\">Nonliving</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#noticerange\">NoticeRange</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#onlydropgold\">OnlyDropGold</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#onlydropitem\">OnlyDropItem</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#opendoor\">OpenDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#orc\">Orc</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#passwall\">PassWall</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#ballandbreatheprojectilebonusradius\">BallAndBreatheProjectileBonusRadius</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#randommove25\">RandomMove25</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#randommove50\">RandomMove50</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#rarity\">Rarity</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#reflecting\">Reflecting</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#reaver\">Reaver</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#regenerate\">Regenerate</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resistdisenchant\">ResistDisenchant</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resistnether\">ResistNether</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resistnexus\">ResistNexus</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resistplasma\">ResistPlasma</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resistteleport\">ResistTeleport</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resistwater\">ResistWater</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#shapechanger\">Shapechanger</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#sleep\">Sleep</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#smart\">Smart</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#speed\">Speed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#stupid\">Stupid</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#takeitem\">TakeItem</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#troll\">Troll</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#undead\">Undead</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#unique\">Unique</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#weirdmind\">WeirdMind</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canteleportself\"} -->\n<h3 class=\"wp-block-heading\" id=\"canteleportself\">CanTeleportSelf</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool CanTeleportSelf { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored capability flag copied onto the runtime race. It does not add a teleport spell or make matching spell keys unnecessary.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L16\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L407\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L405-L409\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"monsterspellbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"monsterspellbindingkeys\">MonsterSpellBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? MonsterSpellBindingKeys { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional array of singleton keys resolved to MonsterSpell instances during Bind. A null array stays null; an empty array contains no bound spells. Missing non-null keys fail repository resolution.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L22\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L409\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L519-L524\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"multilinename\"} -->\n<h3 class=\"wp-block-heading\" id=\"multilinename\">MultilineName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? MultilineName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display name with explicit newline breaks. Runtime uses FriendlyName when this is null, then wraps text to 12 characters. The current ToJson export omits this field even though the constructor copies it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L27\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L411\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L370-L409\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L629-L737\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"symbolname\"} -->\n<h3 class=\"wp-block-heading\" id=\"symbolname\">SymbolName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string SymbolName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Key for the required Symbol singleton. Bind resolves it to the symbol object used for display; it is a key, not a literal map character.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L33\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L410\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L519-L524\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Base ColorEnum of the race. The normal render path can be modified by multi-color, clear rendering or hallucination; White is the configuration default.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L38\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L412\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"animal\"} -->\n<h3 class=\"wp-block-heading\" id=\"animal\">Animal</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Animal { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks the race as an animal for systems that test this category, including the movement branch that distinguishes animals from other monsters.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L43\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L413\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1214\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"armorclass\"} -->\n<h3 class=\"wp-block-heading\" id=\"armorclass\">ArmorClass</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int ArmorClass { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored armor class carried into monster characteristics and checked by combat. It is distinct from hit dice and does not enforce a range in this declaration.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L48\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L414\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1349\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attackdefinitions\"} -->\n<h3 class=\"wp-block-heading\" id=\"attackdefinitions\">AttackDefinitions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string MethodName, string? EffectName, int Dice, int Sides)[]? AttackDefinitions { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional ordered tuples of attack method key, optional effect key, dice count and side count. Bind resolves the method and any non-null effect; null produces an empty bound attack array. This does not remove spell actions.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L62\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L415\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L526-L541\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attrany\"} -->\n<h3 class=\"wp-block-heading\" id=\"attrany\">AttrAny</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AttrAny { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the wider random color selection only inside the AttrMulti rendering branch; it does not activate that branch on its own.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L67\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L416\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14562\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attrclear\"} -->\n<h3 class=\"wp-block-heading\" id=\"attrclear\">AttrClear</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AttrClear { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Suppresses drawing the race color in the ordinary clear-rendering branch so the underlying color can survive. Not equivalent to Invisible.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L72\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L417\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14600\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attrmulti\"} -->\n<h3 class=\"wp-block-heading\" id=\"attrmulti\">AttrMulti</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AttrMulti { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables the multi-color branch in map rendering. AttrAny selects its color range and Shapechanger can change the displayed glyph there.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L77\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L418\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L954\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"bashdoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"bashdoor\">BashDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool BashDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Capability checked by monster movement when handling some closed doors. It is distinct from the OpenDoor capability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L82\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L419\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1014\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"charclear\"} -->\n<h3 class=\"wp-block-heading\" id=\"charclear\">CharClear</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool CharClear { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Retains the underlying map character in the regular clear-rendering branch. It is not a universal rule that the monster can never be detected.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L87\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L420\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14600\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"charmulti\"} -->\n<h3 class=\"wp-block-heading\" id=\"charmulti\">CharMulti</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool CharMulti { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The constructor and export preserve this authored character-variation flag. The verified MapInfo glyph-change branch reads Shapechanger, not CharMulti.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L92\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L421\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14545-L14615\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"coldblood\"} -->\n<h3 class=\"wp-block-heading\" id=\"coldblood\">ColdBlood</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ColdBlood { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Cold-blooded detection characteristic. The visibility code checks it when evaluating infravision; it does not control cold damage resistance.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L97\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L422\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15544\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"cthuloid\"} -->\n<h3 class=\"wp-block-heading\" id=\"cthuloid\">Cthuloid</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Cthuloid { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>A named classification flag used by runtime creature tests, including the default death wording. It does not register a spell or content pack.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L102\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L423\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L11758\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1900\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"demon\"} -->\n<h3 class=\"wp-block-heading\" id=\"demon\">Demon</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Demon { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Demon classification used in creature tests and default death wording.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L107\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L424\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L11754\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1206\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"description\"} -->\n<h3 class=\"wp-block-heading\" id=\"description\">Description</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Description { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Reader-facing race description stored separately from the friendly name, symbol and singleton key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L112\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L425\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dragon\"} -->\n<h3 class=\"wp-block-heading\" id=\"dragon\">Dragon</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Dragon { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Dragon classification used by systems that check race traits, including item interactions during monster movement.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L117\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L426\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1190\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"drop_1d2\"} -->\n<h3 class=\"wp-block-heading\" id=\"drop_1d2\">Drop_1D2</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Drop_1D2 { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds one roll of one two-sided die to the generated drop count. The dice flags are independent and additive.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L122\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L427\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4895\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"drop_2d2\"} -->\n<h3 class=\"wp-block-heading\" id=\"drop_2d2\">Drop_2D2</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Drop_2D2 { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds a roll of two two-sided dice to the generated drop count, from two to four.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L127\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L428\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4899\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"drop_3d2\"} -->\n<h3 class=\"wp-block-heading\" id=\"drop_3d2\">Drop_3D2</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Drop_3D2 { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds a roll of three two-sided dice to the generated drop count, from three to six.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L132\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L429\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4903\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"drop_4d2\"} -->\n<h3 class=\"wp-block-heading\" id=\"drop_4d2\">Drop_4D2</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Drop_4D2 { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds a roll of four two-sided dice to the generated drop count, from four to eight.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L137\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L430\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4907\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"drop60\"} -->\n<h3 class=\"wp-block-heading\" id=\"drop60\">Drop60</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Drop60 { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds one to the generated drop count on a separate 60-in-100 check when enabled.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L142\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L431\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4887\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"drop90\"} -->\n<h3 class=\"wp-block-heading\" id=\"drop90\">Drop90</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Drop90 { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds one to the generated drop count on a separate 90-in-100 check when enabled.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L147\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L432\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4891\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dropgood\"} -->\n<h3 class=\"wp-block-heading\" id=\"dropgood\">DropGood</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool DropGood { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Supplies the good-quality flag to normal drop generation. It is a quality input rather than a number of drops.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L152\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L433\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4847\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dropgreat\"} -->\n<h3 class=\"wp-block-heading\" id=\"dropgreat\">DropGreat</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool DropGreat { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Supplies the great-quality flag to normal drop generation. It is a separate input from DropGood and the count flags.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L157\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L434\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4851\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"eldritchhorror\"} -->\n<h3 class=\"wp-block-heading\" id=\"eldritchhorror\">EldritchHorror</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool EldritchHorror { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks the horror trait checked by the monster-visibility update. Distinct from the Cthuloid and GreatOldOne classifications.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L162\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L435\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15648\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L595\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"emptymind\"} -->\n<h3 class=\"wp-block-heading\" id=\"emptymind\">EmptyMind</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool EmptyMind { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Creature-mind trait checked during telepathic detection and knowledge handling.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L167\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L436\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15569\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"escorted\"} -->\n<h3 class=\"wp-block-heading\" id=\"escorted\">Escorted</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Escorted { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables the escort placement loop after the main monster spawns. The loop checks eligible grids and uses its placement filter; the number successfully placed can vary.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L172\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L437\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15221\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"escortsgroup\"} -->\n<h3 class=\"wp-block-heading\" id=\"escortsgroup\">EscortsGroup</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool EscortsGroup { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows eligible escorts to receive accompanying groups within the escort placement branch. Does not turn on Escorted by itself.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L177\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L438\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14643\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"evil\"} -->\n<h3 class=\"wp-block-heading\" id=\"evil\">Evil</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Evil { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Moral classification consumed by systems that test whether a monster is evil.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L182\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L439\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1218\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"female\"} -->\n<h3 class=\"wp-block-heading\" id=\"female\">Female</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Female { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Flag considered by monster pronoun selection. It does not alter the singleton key or display name.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L187\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L440\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L11930\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L419\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"fireaura\"} -->\n<h3 class=\"wp-block-heading\" id=\"fireaura\">FireAura</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool FireAura { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Flag checked by the monster contact-aura path for fire effects. It is not the same as fire immunity.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L192\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L441\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1425\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"forcemaxhp\"} -->\n<h3 class=\"wp-block-heading\" id=\"forcemaxhp\">ForceMaxHp</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ForceMaxHp { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Spawns the monster with Hdice multiplied by Hside instead of rolling those dice for maximum health.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L197\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L442\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15410\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"forcesleep\"} -->\n<h3 class=\"wp-block-heading\" id=\"forcesleep\">ForceSleep</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ForceSleep { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>At spawn, sets the MflagNice temporary restraint and schedules its repair. The separate spawnAsleep argument plus Sleep decides initial SleepLevel. This flag is not a guarantee that the monster starts asleep.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L202\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L443\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15400-L15426\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1500-L1515\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"freqinate\"} -->\n<h3 class=\"wp-block-heading\" id=\"freqinate\">FreqInate</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int FreqInate { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>One-in-X authored denominator for the innate component, with exact API spelling. Bind maps zero to zero and otherwise uses integer 100 divided by it; the engine averages this with the spell component.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L207\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L444\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L513-L518\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1516-L1532\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"freqspell\"} -->\n<h3 class=\"wp-block-heading\" id=\"freqspell\">FreqSpell</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int FreqSpell { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>One-in-X authored denominator for the spell component. Bind converts it like FreqInate and averages the two results. Further gates govern whether or what the monster casts.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L212\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L445\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L513-L518\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1516-L1532\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"friendlyname\"} -->\n<h3 class=\"wp-block-heading\" id=\"friendlyname\">FriendlyName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string FriendlyName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Player-facing display name. It is also the fallback for the multiline display and is distinct from the inherited Key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L217\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L446\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L12317\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L303\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"friends\"} -->\n<h3 class=\"wp-block-heading\" id=\"friends\">Friends</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Friends { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Permits placement of a same-race group after successful initial placement; group size and placement are handled elsewhere.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L222\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L447\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15207\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L582\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"giant\"} -->\n<h3 class=\"wp-block-heading\" id=\"giant\">Giant</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Giant { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Giant race classification used by trait-aware gameplay.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L227\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L448\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1198\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"golditemfactorybindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"golditemfactorybindingkey\">GoldItemFactoryBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string GoldItemFactoryBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required singleton key for the ItemFactory bound as GoldItemFactory. For example, the death handler uses it for stolen money returned as an item; it is not a literal currency amount.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L233\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L449\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L541-L544\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4878-L4885\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"good\"} -->\n<h3 class=\"wp-block-heading\" id=\"good\">Good</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Good { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Good-alignment classification stored independently of Evil. The setter does not enforce that these flags are mutually exclusive.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L238\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L450\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"greatoldone\"} -->\n<h3 class=\"wp-block-heading\" id=\"greatoldone\">GreatOldOne</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool GreatOldOne { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Named category used by engine checks when evaluating particular monsters. The flag does not add an identity or spell by itself.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L243\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L451\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14804\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"haslegs\"} -->\n<h3 class=\"wp-block-heading\" id=\"haslegs\">HasLegs</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool HasLegs { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Legs characteristic used by combat rules that distinguish monsters with and without legs; it is not a general permission to move.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L248\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L452\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hdice\"} -->\n<h3 class=\"wp-block-heading\" id=\"hdice\">Hdice</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Hdice { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Number of dice used to determine initial maximum health. With ForceMaxHp, the engine multiplies this count by Hside instead of rolling.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L253\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L453\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15410\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hside\"} -->\n<h3 class=\"wp-block-heading\" id=\"hside\">Hside</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Hside { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Number of sides per hit die used for health. With ForceMaxHp, the engine multiplies it by Hdice.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L258\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L454\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15410\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hurtbycold\"} -->\n<h3 class=\"wp-block-heading\" id=\"hurtbycold\">HurtByCold</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool HurtByCold { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored cold-vulnerability flag. The declaration carries the trait and does not define a universal damage multiplier.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L263\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L455\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hurtbyfire\"} -->\n<h3 class=\"wp-block-heading\" id=\"hurtbyfire\">HurtByFire</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool HurtByFire { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored fire-vulnerability flag. It is stored independently from ImmuneFire.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L268\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L456\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hurtbylight\"} -->\n<h3 class=\"wp-block-heading\" id=\"hurtbylight\">HurtByLight</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool HurtByLight { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored light-vulnerability flag. It is separate from how the glyph is displayed or detected.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L273\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L457\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hurtbyrock\"} -->\n<h3 class=\"wp-block-heading\" id=\"hurtbyrock\">HurtByRock</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool HurtByRock { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored vulnerability flag for applicable rock-removal or rock-affecting effects.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L278\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L458\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immuneacid\"} -->\n<h3 class=\"wp-block-heading\" id=\"immuneacid\">ImmuneAcid</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmuneAcid { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Acid defense flag; applicable effect paths decide how it changes damage. The configuration type does not implement damage resolution.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L283\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L459\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immunecold\"} -->\n<h3 class=\"wp-block-heading\" id=\"immunecold\">ImmuneCold</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmuneCold { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Cold defense flag, separate from ColdBlood and HurtByCold.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L288\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L460\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immuneconfusion\"} -->\n<h3 class=\"wp-block-heading\" id=\"immuneconfusion\">ImmuneConfusion</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmuneConfusion { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Status defense consulted by confusion effect paths.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L293\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L461\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immunefear\"} -->\n<h3 class=\"wp-block-heading\" id=\"immunefear\">ImmuneFear</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmuneFear { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Status defense consulted when a monster would be frightened.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L298\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L462\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14901\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1933\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immunefire\"} -->\n<h3 class=\"wp-block-heading\" id=\"immunefire\">ImmuneFire</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmuneFire { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Fire defense flag, separate from FireAura and HurtByFire.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L303\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L463\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1425\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immunelightning\"} -->\n<h3 class=\"wp-block-heading\" id=\"immunelightning\">ImmuneLightning</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmuneLightning { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Lightning defense flag, separate from LightningAura.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L308\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L464\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1441\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immunepoison\"} -->\n<h3 class=\"wp-block-heading\" id=\"immunepoison\">ImmunePoison</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmunePoison { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Poison defense flag for applicable effects.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L313\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L465\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immunesleep\"} -->\n<h3 class=\"wp-block-heading\" id=\"immunesleep\">ImmuneSleep</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmuneSleep { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Status defense checked by sleep effects; it does not set the starting sleep level.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L318\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L466\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immunestun\"} -->\n<h3 class=\"wp-block-heading\" id=\"immunestun\">ImmuneStun</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ImmuneStun { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stun defense trait checked by applicable effect paths.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L323\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L467\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"invisible\"} -->\n<h3 class=\"wp-block-heading\" id=\"invisible\">Invisible</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Invisible { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Invisibility trait tested in perception code, separate from the map-character and color overlay flags.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L328\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L468\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L6512\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"killbody\"} -->\n<h3 class=\"wp-block-heading\" id=\"killbody\">KillBody</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool KillBody { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows a movement attempt to kill a qualifying weaker monster in the destination. Passability and pet checks can still block it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L333\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L469\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1112\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"killitem\"} -->\n<h3 class=\"wp-block-heading\" id=\"killitem\">KillItem</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool KillItem { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables destruction of eligible floor items encountered during monster movement. Item-specific protection then applies.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L338\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L470\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1185\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"killwall\"} -->\n<h3 class=\"wp-block-heading\" id=\"killwall\">KillWall</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool KillWall { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables a movement branch that can remove eligible walls. It does not imply PassWall or override every terrain restriction.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L343\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L471\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L6809\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L970\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"levelfound\"} -->\n<h3 class=\"wp-block-heading\" id=\"levelfound\">LevelFound</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int LevelFound { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored allocation depth. Bind keeps values from 0 through 100 and substitutes 0 outside that range. Separate from rarity or current dungeon depth.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L348\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L472\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"lightningaura\"} -->\n<h3 class=\"wp-block-heading\" id=\"lightningaura\">LightningAura</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool LightningAura { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Flag checked by the contact-aura path for electricity. It does not set lightning immunity.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L353\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L473\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1441\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"male\"} -->\n<h3 class=\"wp-block-heading\" id=\"male\">Male</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Male { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Flag considered by monster pronoun selection. It does not alter the display name or singleton key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L358\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L474\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L11934\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L423\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"mexp\"} -->\n<h3 class=\"wp-block-heading\" id=\"mexp\">Mexp</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Mexp { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Base experience value used when awarding experience and in some relative-strength comparisons during movement.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L363\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L475\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14856\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1112\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"movebody\"} -->\n<h3 class=\"wp-block-heading\" id=\"movebody\">MoveBody</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool MoveBody { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows a qualifying stronger monster to push past another monster when both relevant cells are passable. It does not itself kill the other monster.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L368\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L476\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1135\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"multiply\"} -->\n<h3 class=\"wp-block-heading\" id=\"multiply\">Multiply</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Multiply { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows race reproduction in the applicable processing path. The engine also applies placement and global reproduction limits.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L373\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L477\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L950\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L785\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"neverattack\"} -->\n<h3 class=\"wp-block-heading\" id=\"neverattack\">NeverAttack</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool NeverAttack { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Blocks ordinary attacks on the player in the movement/melee paths. Not a general removal of spells or other configured abilities.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L378\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L478\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1045\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nevermove\"} -->\n<h3 class=\"wp-block-heading\" id=\"nevermove\">NeverMove</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool NeverMove { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a race that does not make ordinary movement steps. It can still have attacks or spell definitions.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L383\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L479\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L6812\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1142\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nonliving\"} -->\n<h3 class=\"wp-block-heading\" id=\"nonliving\">Nonliving</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Nonliving { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Nonliving classification used by creature effects and default death wording.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L388\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L480\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L11762\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1901\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"noticerange\"} -->\n<h3 class=\"wp-block-heading\" id=\"noticerange\">NoticeRange</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int NoticeRange { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Race awareness-distance input checked during monster processing; terrain, line of sight and other conditions remain separate.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L393\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L481\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L2485\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"onlydropgold\"} -->\n<h3 class=\"wp-block-heading\" id=\"onlydropgold\">OnlyDropGold</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool OnlyDropGold { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Disables ordinary generated item drops. Does not erase held items or stolen property returned by other death-handling branches.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L398\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L482\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4858-L4886\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"onlydropitem\"} -->\n<h3 class=\"wp-block-heading\" id=\"onlydropitem\">OnlyDropItem</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool OnlyDropItem { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Disables ordinary generated gold drops. Does not erase previously stolen gold handled elsewhere.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L403\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L483\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4858-L4886\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"opendoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"opendoor\">OpenDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool OpenDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Capability used where a monster attempts to open a door rather than bash it down.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L408\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L484\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L994\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"orc\"} -->\n<h3 class=\"wp-block-heading\" id=\"orc\">Orc</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Orc { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Orc race classification used in trait-aware gameplay, not a required relation to any particular symbol.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L413\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L485\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1202\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"passwall\"} -->\n<h3 class=\"wp-block-heading\" id=\"passwall\">PassWall</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool PassWall { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows movement into eligible wall terrain without destroying it; wall and permanent-terrain restrictions are still separate.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L418\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L486\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L6809\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L964\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ballandbreatheprojectilebonusradius\"} -->\n<h3 class=\"wp-block-heading\" id=\"ballandbreatheprojectilebonusradius\">BallAndBreatheProjectileBonusRadius</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int BallAndBreatheProjectileBonusRadius { get; set; } = 0;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored radius bonus copied into the runtime ProjectileBonusRadius property, and exported under this configuration name. It is not a standalone projectile definition.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L423\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L487\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"randommove25\"} -->\n<h3 class=\"wp-block-heading\" id=\"randommove25\">RandomMove25</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool RandomMove25 { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables a 25-in-100 random-movement selection branch. When both random flags are set, the movement code tries a 75-in-100 branch first and can fall through to the individual checks.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L428\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L488\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L847\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"randommove50\"} -->\n<h3 class=\"wp-block-heading\" id=\"randommove50\">RandomMove50</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool RandomMove50 { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables a 50-in-100 random-movement selection branch. With both flags set, the combined check is attempted before the individual branches.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L433\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L489\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L847\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"rarity\"} -->\n<h3 class=\"wp-block-heading\" id=\"rarity\">Rarity</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Rarity { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allocation rarity, not a percentage. Zero is excluded from the ordinary allocation table; nonzero entries use integer 100 divided by rarity as the base weight.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L438\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L490\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L5569-L5583\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"reflecting\"} -->\n<h3 class=\"wp-block-heading\" id=\"reflecting\">Reflecting</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Reflecting { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Reflection characteristic for applicable projectile rules. The field does not mean every incoming attack is reflected.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L443\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L492\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"reaver\"} -->\n<h3 class=\"wp-block-heading\" id=\"reaver\">Reaver</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Reaver { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stores and exports the named reaver classification. It does not assign a specific attack, spell, or runtime implementation by itself.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L448\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L491\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"regenerate\"} -->\n<h3 class=\"wp-block-heading\" id=\"regenerate\">Regenerate</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Regenerate { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables the enhanced monster regeneration behavior checked by the runtime regeneration routine.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L453\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L493\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L6137\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resistdisenchant\"} -->\n<h3 class=\"wp-block-heading\" id=\"resistdisenchant\">ResistDisenchant</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ResistDisenchant { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Disenchantment resistance trait. Its effect on a particular attack comes from that effect’s resolution path.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L458\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L494\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resistnether\"} -->\n<h3 class=\"wp-block-heading\" id=\"resistnether\">ResistNether</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ResistNether { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Nether resistance trait distinct from Undead; the effect handler can distinguish these conditions.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L463\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L495\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resistnexus\"} -->\n<h3 class=\"wp-block-heading\" id=\"resistnexus\">ResistNexus</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ResistNexus { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Nexus resistance trait consumed by applicable effects; not a general teleport immunity flag.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L468\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L496\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resistplasma\"} -->\n<h3 class=\"wp-block-heading\" id=\"resistplasma\">ResistPlasma</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ResistPlasma { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Plasma resistance trait for applicable effects.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L473\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L497\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resistteleport\"} -->\n<h3 class=\"wp-block-heading\" id=\"resistteleport\">ResistTeleport</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ResistTeleport { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Teleport-resistance trait checked during forced monster teleportation, separately from the CanTeleportSelf capability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L478\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L498\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L7406\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resistwater\"} -->\n<h3 class=\"wp-block-heading\" id=\"resistwater\">ResistWater</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ResistWater { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Water resistance trait for applicable effects.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L483\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L499\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"shapechanger\"} -->\n<h3 class=\"wp-block-heading\" id=\"shapechanger\">Shapechanger</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Shapechanger { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>When AttrMulti is enabled, checked by MapInfo to substitute a randomly selected display glyph. The shown branch changes the glyph, not the race object.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L488\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L500\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14549-L14564\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"sleep\"} -->\n<h3 class=\"wp-block-heading\" id=\"sleep\">Sleep</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Sleep { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Sleep strength used to calculate initial SleepLevel when the caller spawns the monster asleep. Zero yields no initial sleep roll.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L493\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L501\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"smart\"} -->\n<h3 class=\"wp-block-heading\" id=\"smart\">Smart</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Smart { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a race for applicable spell-choice and learning logic. The actual action depends on available spells, current state and targeting.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L498\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L502\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L7536\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1556\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"speed\"} -->\n<h3 class=\"wp-block-heading\" id=\"speed\">Speed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Speed { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Authored base speed, where 110 is the normal gameplay reference. Nonunique monsters can receive a placement-time variation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L503\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L503\">Runtime copy</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"stupid\"} -->\n<h3 class=\"wp-block-heading\" id=\"stupid\">Stupid</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Stupid { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Trait read by AI and other engine decisions, including some casting behavior; does not remove the configured spell list.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L508\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L504\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L7532\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1577\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"takeitem\"} -->\n<h3 class=\"wp-block-heading\" id=\"takeitem\">TakeItem</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool TakeItem { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows eligible floor items to be picked up during monster movement, subject to item and race-specific rules.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L513\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L505\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1185\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"troll\"} -->\n<h3 class=\"wp-block-heading\" id=\"troll\">Troll</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Troll { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Troll race classification used by trait-aware gameplay.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L518\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L506\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1194\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"undead\"} -->\n<h3 class=\"wp-block-heading\" id=\"undead\">Undead</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Undead { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Undead classification used by creature-effect checks and death wording; distinct from the resistance flags.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L523\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L507\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L11753\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1210\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"unique\"} -->\n<h3 class=\"wp-block-heading\" id=\"unique\">Unique</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Unique { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Unique-race classification. Many allocation, count and drop rules test it; it does not derive from the friendly name or symbol.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L528\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L508\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4126\">Runtime behavior 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L410\">Runtime behavior 2</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"weirdmind\"} -->\n<h3 class=\"wp-block-heading\" id=\"weirdmind\">WeirdMind</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool WeirdMind { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Mind trait checked by telepathy-related detection rules, distinct from the EmptyMind flag.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L533\">Member declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L509\">Runtime copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15573\">Runtime behavior</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/MonsterRaceGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L403-L510\">Runtime construction</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L513-L545\">Binding and derived fields</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Singletons/MonsterRace.cs#L629-L737\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/SingletonRepository.cs#L71-L85\">Missing singleton key handling</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/SingletonRepository.cs#L201-L212\">Nullable binding arrays</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/SingletonRepository.cs#L403-L413\">Race registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L4858-L4916\">Generated drops</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15199-L15239\">Group and escort placement</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L15400-L15426\">Spawn state</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Game.cs#L14540-L14617\">Monster glyph and color</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L841-L885\">Random movement branches</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core/Models/Monster.cs#L1494-L1539\">Player-directed spell gates</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/119fb6f6d41d73b1fb406efcc6fb463cf3aa4fbd/AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. No gameplay execution or compatibility guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/MonsterRace.cs",
+      "id": 5860,
+      "proof": "Exact serialized draft and rendered template breadcrumb, definition table, links to all 102 members and native member anchors verified."
+    }
+  ]
+}
