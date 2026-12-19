@@ -1,0 +1,535 @@
+{
+  "source_commit": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+  "verified_commit": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+  "scope": "Seven configuration types spanning gender, physical characteristics, spells, realms, innate limits, and sustenance. Checked declaration signatures, defaults, and runtime consumers without executing gameplay.",
+  "wordpress_parent": 4613,
+  "types": [
+    {
+      "title": "GenderGameConfiguration",
+      "slug": "gender-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs#L11",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "b90769833a5d9af128452325bf146702b578011e",
+      "kind": "Class",
+      "decl": "public class GenderGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines a character gender’s display label, random-selection eligibility and language strings.",
+      "remarks": "The runtime copies and exports all five declared values. Winner is stored, but the implementation itself marks its dedicated winner title as not currently rendered.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/Gender.cs#L12-L20",
+          "Runtime construction"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Gender.cs#L29-L56",
+          "Export, retained values and winner note"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Title",
+          "anchor": "title",
+          "line": 16,
+          "signature": "public virtual string Title { get; set; }",
+          "description": "Display label of this gender."
+        },
+        {
+          "title": "Winner",
+          "anchor": "winner",
+          "line": 24,
+          "signature": "public virtual string Winner { get; set; }",
+          "description": "Stored winner title. The runtime comment marks the separate winner title as not rendered."
+        },
+        {
+          "title": "CanBeRandomlySelected",
+          "anchor": "canberandomlyselected",
+          "line": 29,
+          "signature": "public virtual bool CanBeRandomlySelected { get; set; } = true;",
+          "description": "Whether random selection may choose the gender. Initialized to true."
+        },
+        {
+          "title": "Pronoun",
+          "anchor": "pronoun",
+          "line": 37,
+          "signature": "public virtual string Pronoun { get; set; } = \"it\";",
+          "description": "Pronoun text, initialized to “it”."
+        },
+        {
+          "title": "PossessiveAdjective",
+          "anchor": "possessiveadjective",
+          "line": 45,
+          "signature": "public virtual string PossessiveAdjective { get; set; } = \"its\";",
+          "description": "Possessive wording, initialized to “its”."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › GenderGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a character gender’s display label, random-selection eligibility and language strings.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class GenderGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#title\">Title</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#winner\">Winner</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canberandomlyselected\">CanBeRandomlySelected</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#pronoun\">Pronoun</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#possessiveadjective\">PossessiveAdjective</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"title\"} -->\n<h3 class=\"wp-block-heading\" id=\"title\">Title</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Title { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Display label of this gender.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"winner\"} -->\n<h3 class=\"wp-block-heading\" id=\"winner\">Winner</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Winner { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stored winner title. The runtime comment marks the separate winner title as not rendered.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs#L24\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canberandomlyselected\"} -->\n<h3 class=\"wp-block-heading\" id=\"canberandomlyselected\">CanBeRandomlySelected</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool CanBeRandomlySelected { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Whether random selection may choose the gender. Initialized to true.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs#L29\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"pronoun\"} -->\n<h3 class=\"wp-block-heading\" id=\"pronoun\">Pronoun</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Pronoun { get; set; } = \"it\";</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Pronoun text, initialized to “it”.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs#L37\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"possessiveadjective\"} -->\n<h3 class=\"wp-block-heading\" id=\"possessiveadjective\">PossessiveAdjective</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string PossessiveAdjective { get; set; } = \"its\";</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Possessive wording, initialized to “its”.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs#L45\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime copies and exports all five declared values. Winner is stored, but the implementation itself marks its dedicated winner title as not currently rendered.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/Gender.cs#L12-L20\">Runtime construction</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/Gender.cs#L29-L56\">Export, retained values and winner note</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1cc9e15d0c1834798fd66034dcaaf63092c8e303\">1cc9e15</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5477,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "PhysicalAttributeSetGameConfiguration",
+      "slug": "physical-attribute-set-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs#L5",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "f76cd528d2a5445a5610068943f0b3ca3764e7a2",
+      "kind": "Class",
+      "decl": "public class PhysicalAttributeSetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Contains the mean height and weight, and the variation inputs used to generate a character’s measurements.",
+      "remarks": "At character generation the engine selects an attribute set through the selected race/gender’s weighted list, then passes each base/variation pair to RandomNormal. Despite the Range suffix, variation is the standard-deviation input, not a hard symmetric limit. A variation below one returns the base value unchanged.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/PhysicalAttributeSet.cs#L12-L19",
+          "Values retained by the runtime object"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L10718-L10724",
+          "Selection and distribution inputs"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L15862-L15894",
+          "RandomNormal mean and variation behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "BaseHeight",
+          "anchor": "baseheight",
+          "line": 10,
+          "signature": "public virtual int BaseHeight { get; set; }",
+          "description": "Mean input when rolling height."
+        },
+        {
+          "title": "HeightRange",
+          "anchor": "heightrange",
+          "line": 15,
+          "signature": "public virtual int HeightRange { get; set; }",
+          "description": "Standard-deviation input for the character’s height roll; not the maximum difference from the mean."
+        },
+        {
+          "title": "BaseWeight",
+          "anchor": "baseweight",
+          "line": 20,
+          "signature": "public virtual int BaseWeight { get; set; }",
+          "description": "Mean input when rolling weight."
+        },
+        {
+          "title": "WeightRange",
+          "anchor": "weightrange",
+          "line": 25,
+          "signature": "public virtual int WeightRange { get; set; }",
+          "description": "Standard-deviation input for the weight roll; not a bound."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › PhysicalAttributeSetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Contains the mean height and weight, and the variation inputs used to generate a character’s measurements.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class PhysicalAttributeSetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#baseheight\">BaseHeight</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#heightrange\">HeightRange</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#baseweight\">BaseWeight</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#weightrange\">WeightRange</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"baseheight\"} -->\n<h3 class=\"wp-block-heading\" id=\"baseheight\">BaseHeight</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int BaseHeight { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Mean input when rolling height.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"heightrange\"} -->\n<h3 class=\"wp-block-heading\" id=\"heightrange\">HeightRange</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int HeightRange { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Standard-deviation input for the character’s height roll; not the maximum difference from the mean.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"baseweight\"} -->\n<h3 class=\"wp-block-heading\" id=\"baseweight\">BaseWeight</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int BaseWeight { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Mean input when rolling weight.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"weightrange\"} -->\n<h3 class=\"wp-block-heading\" id=\"weightrange\">WeightRange</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int WeightRange { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Standard-deviation input for the weight roll; not a bound.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>At character generation the engine selects an attribute set through the selected race/gender’s weighted list, then passes each base/variation pair to RandomNormal. Despite the Range suffix, variation is the standard-deviation input, not a hard symmetric limit. A variation below one returns the base value unchanged.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For example, a height base of 70 and variation of 0 produces exactly 70 in the generator’s height units.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/PhysicalAttributeSet.cs#L12-L19\">Values retained by the runtime object</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Game.cs#L10718-L10724\">Selection and distribution inputs</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Game.cs#L15862-L15894\">RandomNormal mean and variation behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1cc9e15d0c1834798fd66034dcaaf63092c8e303\">1cc9e15</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5478,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "SpellGameConfiguration",
+      "slug": "spell-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs#L5",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "ba3f68c71c4558261232bdf7516c196e09a74a01",
+      "kind": "Class",
+      "decl": "public class SpellGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Declares a spell’s name and optionally overrides its displayed learned details.",
+      "remarks": "Name is separate from the inherited singleton key. When LearnedDetails is null, the runtime selects the matching successful script mapping, collects distinct script detail strings in their original order, and joins them with spaces. An empty string suppresses details without requesting that lookup. Spell costs, minimum levels and first-cast experience come from the separate class association.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/Spell.cs#L13-L18",
+          "Constructor and distinct singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Spell.cs#L194-L204",
+          "Class-specific spell association"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Spell.cs#L216-L245",
+          "Details override and fallback"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L785-L818",
+          "Successful mapping selection and ambiguity checks"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Name",
+          "anchor": "name",
+          "line": 10,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Configured spell name, copied and exported by the runtime. It does not replace the inherited configuration key."
+        },
+        {
+          "title": "LearnedDetails",
+          "anchor": "learneddetails",
+          "line": 15,
+          "signature": "public virtual string? LearnedDetails { get; set; } = null;",
+          "description": "Optional direct display string. Null resolves successful script details; empty means no detail text. Resolving a null value can report a missing or ambiguous script mapping."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › SpellGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Declares a spell’s name and optionally overrides its displayed learned details.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class SpellGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#learneddetails\">LearnedDetails</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Configured spell name, copied and exported by the runtime. It does not replace the inherited configuration key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"learneddetails\"} -->\n<h3 class=\"wp-block-heading\" id=\"learneddetails\">LearnedDetails</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? LearnedDetails { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional direct display string. Null resolves successful script details; empty means no detail text. Resolving a null value can report a missing or ambiguous script mapping.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Name is separate from the inherited singleton key. When LearnedDetails is null, the runtime selects the matching successful script mapping, collects distinct script detail strings in their original order, and joins them with spaces. An empty string suppresses details without requesting that lookup. Spell costs, minimum levels and first-cast experience come from the separate class association.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/Spell.cs#L13-L18\">Constructor and distinct singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/Spell.cs#L194-L204\">Class-specific spell association</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/Spell.cs#L216-L245\">Details override and fallback</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Game.cs#L785-L818\">Successful mapping selection and ambiguity checks</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1cc9e15d0c1834798fd66034dcaaf63092c8e303\">1cc9e15</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5479,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RealmGameConfiguration",
+      "slug": "realm-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs#L11",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "cf11e7aabf964bfa15b2981a87b8dda5e5d3847e",
+      "kind": "Class",
+      "decl": "public class RealmGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines a spell realm’s display name, explanatory text, ordered book keys and projectile-affinity flags.",
+      "remarks": "The book field uses ItemFactory repository keys, not just display strings. The two projectile affinity flags are stored separately and both default to false. This class does not itself apply a projectile damage formula.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/Realm.cs#L12-L21",
+          "Runtime fields"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Realm.cs#L40-L62",
+          "Export and ItemFactory binding"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "SpellBookNames",
+          "anchor": "spellbooknames",
+          "line": 16,
+          "signature": "public virtual string[] SpellBookNames { get; set; }",
+          "description": "Ordered spell-book ItemFactory keys. The runtime resolves them at bind time."
+        },
+        {
+          "title": "Info",
+          "anchor": "info",
+          "line": 21,
+          "signature": "public virtual string[] Info { get; set; }",
+          "description": "Explanatory text lines passed through to the realm instance."
+        },
+        {
+          "title": "Name",
+          "anchor": "name",
+          "line": 26,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Realm name stored separately from its inherited configuration key."
+        },
+        {
+          "title": "ResistantToHolyAndHellProjectiles",
+          "anchor": "resistanttoholyandhellprojectiles",
+          "line": 31,
+          "signature": "public virtual bool ResistantToHolyAndHellProjectiles { get; set; } = false;",
+          "description": "Resistance flag for holy and hell projectiles, initialized to false."
+        },
+        {
+          "title": "SusceptibleToHolyAndHellProjectiles",
+          "anchor": "susceptibletoholyandhellprojectiles",
+          "line": 36,
+          "signature": "public virtual bool SusceptibleToHolyAndHellProjectiles { get; set; } = false;",
+          "description": "Susceptibility flag for holy and hell projectiles, initialized to false."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RealmGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a spell realm’s display name, explanatory text, ordered book keys and projectile-affinity flags.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RealmGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#spellbooknames\">SpellBookNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#info\">Info</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resistanttoholyandhellprojectiles\">ResistantToHolyAndHellProjectiles</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#susceptibletoholyandhellprojectiles\">SusceptibleToHolyAndHellProjectiles</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"spellbooknames\"} -->\n<h3 class=\"wp-block-heading\" id=\"spellbooknames\">SpellBookNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[] SpellBookNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Ordered spell-book ItemFactory keys. The runtime resolves them at bind time.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"info\"} -->\n<h3 class=\"wp-block-heading\" id=\"info\">Info</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[] Info { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Explanatory text lines passed through to the realm instance.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Realm name stored separately from its inherited configuration key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resistanttoholyandhellprojectiles\"} -->\n<h3 class=\"wp-block-heading\" id=\"resistanttoholyandhellprojectiles\">ResistantToHolyAndHellProjectiles</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ResistantToHolyAndHellProjectiles { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Resistance flag for holy and hell projectiles, initialized to false.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs#L31\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"susceptibletoholyandhellprojectiles\"} -->\n<h3 class=\"wp-block-heading\" id=\"susceptibletoholyandhellprojectiles\">SusceptibleToHolyAndHellProjectiles</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool SusceptibleToHolyAndHellProjectiles { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Susceptibility flag for holy and hell projectiles, initialized to false.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs#L36\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The book field uses ItemFactory repository keys, not just display strings. The two projectile affinity flags are stored separately and both default to false. This class does not itself apply a projectile damage formula.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/Realm.cs#L12-L21\">Runtime fields</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/Realm.cs#L40-L62\">Export and ItemFactory binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1cc9e15d0c1834798fd66034dcaaf63092c8e303\">1cc9e15</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5480,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RealmCharacterClassGameConfiguration",
+      "slug": "realm-character-class-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs#L5",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "9aeee9fa3dfa57199f64cbe6fd1734492756f9a0",
+      "kind": "Class",
+      "decl": "public class RealmCharacterClassGameConfiguration : CompositeSingletonGameConfiguration",
+      "summary": "Associates a spell realm with a character class and optional title and deity.",
+      "remarks": "The configuration and runtime use the same realm-then-class key order. Binding requires the realm and class references and resolves an optional deity key as God.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/RealmCharacterClass.cs#L13-L19",
+          "Field construction"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RealmCharacterClass.cs#L39-L52",
+          "Binding and key order"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CompositeKeys",
+          "anchor": "compositekeys",
+          "line": 7,
+          "signature": "public sealed override string?[] CompositeKeys { get; }",
+          "description": "Returns RealmBindingKey first, then CharacterClassBindingKey."
+        },
+        {
+          "title": "CharacterClassBindingKey",
+          "anchor": "characterclassbindingkey",
+          "line": 12,
+          "signature": "public virtual string CharacterClassBindingKey { get; set; }",
+          "description": "Repository key for the selected character class."
+        },
+        {
+          "title": "RealmBindingKey",
+          "anchor": "realmbindingkey",
+          "line": 17,
+          "signature": "public virtual string RealmBindingKey { get; set; }",
+          "description": "Repository key for the selected realm."
+        },
+        {
+          "title": "CharacterClassTitle",
+          "anchor": "characterclasstitle",
+          "line": 22,
+          "signature": "public virtual string? CharacterClassTitle { get; set; } = null;",
+          "description": "Optional title text stored with this realm-class combination; initially null."
+        },
+        {
+          "title": "DeityBindingKey",
+          "anchor": "deitybindingkey",
+          "line": 27,
+          "signature": "public virtual string? DeityBindingKey { get; set; } = null;",
+          "description": "Optional deity key resolved as a God reference; initially null."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RealmCharacterClassGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Associates a spell realm with a character class and optional title and deity.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RealmCharacterClassGameConfiguration : CompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassbindingkey\">CharacterClassBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#realmbindingkey\">RealmBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclasstitle\">CharacterClassTitle</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#deitybindingkey\">DeityBindingKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed override string?[] CompositeKeys { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns RealmBindingKey first, then CharacterClassBindingKey.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassbindingkey\">CharacterClassBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string CharacterClassBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key for the selected character class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"realmbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"realmbindingkey\">RealmBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string RealmBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key for the selected realm.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclasstitle\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclasstitle\">CharacterClassTitle</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? CharacterClassTitle { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional title text stored with this realm-class combination; initially null.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs#L22\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"deitybindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"deitybindingkey\">DeityBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? DeityBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional deity key resolved as a God reference; initially null.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs#L27\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The configuration and runtime use the same realm-then-class key order. Binding requires the realm and class references and resolves an optional deity key as God.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/RealmCharacterClass.cs#L13-L19\">Field construction</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/RealmCharacterClass.cs#L39-L52\">Binding and key order</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1cc9e15d0c1834798fd66034dcaaf63092c8e303\">1cc9e15</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5482,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "InnateTotalsGameConfiguration",
+      "slug": "innate-totals-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs#L5",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "0cc4a41e95b731485d7e72eee5f1f5ff3de39e83",
+      "kind": "Class",
+      "decl": "public class InnateTotalsGameConfiguration : CompositeSingletonGameConfiguration",
+      "summary": "Specifies the maximum innate counts for a character-class and race combination.",
+      "remarks": "Null class or race keys are allowed and become wildcard components in the composite key. Runtime Bind is empty at this revision; the visible method that resolves those references and computes the specificity rank is RestoreGame. Runtime JSON export throws NotImplementedException.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/InnateTotals.cs#L12-L29",
+          "Construction and empty Bind"
+        ],
+        [
+          "AngbandOS.Core/Singletons/InnateTotals.cs#L30-L43",
+          "Restore-time resolution, rank and export"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44",
+          "String-key wildcard encoding"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CompositeKeys",
+          "anchor": "compositekeys",
+          "line": 7,
+          "signature": "public override string?[] CompositeKeys { get; }",
+          "description": "Returns CharacterClassBindingKey followed by RaceBindingKey. This override is not sealed."
+        },
+        {
+          "title": "CharacterClassBindingKey",
+          "anchor": "characterclassbindingkey",
+          "line": 12,
+          "signature": "public virtual string? CharacterClassBindingKey { get; set; } = null;",
+          "description": "Optional character-class key. Null is represented as a wildcard component."
+        },
+        {
+          "title": "RaceBindingKey",
+          "anchor": "racebindingkey",
+          "line": 17,
+          "signature": "public virtual string? RaceBindingKey { get; set; } = null;",
+          "description": "Optional race key. Null is represented as a wildcard component."
+        },
+        {
+          "title": "MaxInnates",
+          "anchor": "maxinnates",
+          "line": 22,
+          "signature": "public virtual int[] MaxInnates { get; set; }",
+          "description": "Maximum counts indexed by innate category. This configuration field is an array of integers, not a scalar total."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › InnateTotalsGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Specifies the maximum innate counts for a character-class and race combination.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class InnateTotalsGameConfiguration : CompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassbindingkey\">CharacterClassBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#racebindingkey\">RaceBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#maxinnates\">MaxInnates</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override string?[] CompositeKeys { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns CharacterClassBindingKey followed by RaceBindingKey. This override is not sealed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassbindingkey\">CharacterClassBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? CharacterClassBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional character-class key. Null is represented as a wildcard component.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"racebindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"racebindingkey\">RaceBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? RaceBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional race key. Null is represented as a wildcard component.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"maxinnates\"} -->\n<h3 class=\"wp-block-heading\" id=\"maxinnates\">MaxInnates</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int[] MaxInnates { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Maximum counts indexed by innate category. This configuration field is an array of integers, not a scalar total.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs#L22\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Null class or race keys are allowed and become wildcard components in the composite key. Runtime Bind is empty at this revision; the visible method that resolves those references and computes the specificity rank is RestoreGame. Runtime JSON export throws NotImplementedException.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/InnateTotals.cs#L12-L29\">Construction and empty Bind</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/InnateTotals.cs#L30-L43\">Restore-time resolution, rank and export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44\">String-key wildcard encoding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1cc9e15d0c1834798fd66034dcaaf63092c8e303\">1cc9e15</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5483,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "SustenanceScriptGameConfiguration",
+      "slug": "sustenance-script-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs#L14",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "a25fdebb29ef992462391a553f59823708a6da1f",
+      "kind": "Class",
+      "decl": "public class SustenanceScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures a consumption script’s nourishment, messages and optional one-item preservation behavior.",
+      "remarks": "The runtime divides the percentage by 100 using integer arithmetic before multiplying by the item’s nutritional value. Consequently a setting such as 50 adds zero nourishment at this revision; zero and negative settings skip the food adjustment. The alert threshold is checked after the food adjustment.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/SustenanceScript.cs#L12-L30",
+          "Constructor and persisted configuration values"
+        ],
+        [
+          "AngbandOS.Core/Singletons/SustenanceScript.cs#L32-L53",
+          "Integer nourishment, messages and dropping a preserved copy"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "NutritionalValuePercentage",
+          "anchor": "nutritionalvaluepercentage",
+          "line": 20,
+          "signature": "public virtual int NutritionalValuePercentage { get; set; } = 100;",
+          "description": "Percentage input initialized to 100. The runtime truncates percentage divided by 100 before multiplying."
+        },
+        {
+          "title": "Message",
+          "anchor": "message",
+          "line": 26,
+          "signature": "public virtual string? Message { get; set; } = null;",
+          "description": "Optional ordinary consumption message, printed when non-null."
+        },
+        {
+          "title": "AlertMessage",
+          "anchor": "alertmessage",
+          "line": 32,
+          "signature": "public virtual string? AlertMessage { get; set; } = null;",
+          "description": "Optional warning printed when food remains below the configured engine alert threshold."
+        },
+        {
+          "title": "PreserveAfterConsumptionMessage",
+          "anchor": "preserveafterconsumptionmessage",
+          "line": 38,
+          "signature": "public virtual string? PreserveAfterConsumptionMessage { get; set; } = null;",
+          "description": "Optional message whose presence enables preservation: the runtime takes one item from the stack and drops that item near the player."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › SustenanceScriptGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a consumption script’s nourishment, messages and optional one-item preservation behavior.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class SustenanceScriptGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#nutritionalvaluepercentage\">NutritionalValuePercentage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#message\">Message</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#alertmessage\">AlertMessage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#preserveafterconsumptionmessage\">PreserveAfterConsumptionMessage</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nutritionalvaluepercentage\"} -->\n<h3 class=\"wp-block-heading\" id=\"nutritionalvaluepercentage\">NutritionalValuePercentage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int NutritionalValuePercentage { get; set; } = 100;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Percentage input initialized to 100. The runtime truncates percentage divided by 100 before multiplying.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"message\"} -->\n<h3 class=\"wp-block-heading\" id=\"message\">Message</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? Message { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional ordinary consumption message, printed when non-null.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"alertmessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"alertmessage\">AlertMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? AlertMessage { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional warning printed when food remains below the configured engine alert threshold.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs#L32\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"preserveafterconsumptionmessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"preserveafterconsumptionmessage\">PreserveAfterConsumptionMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? PreserveAfterConsumptionMessage { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional message whose presence enables preservation: the runtime takes one item from the stack and drops that item near the player.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs#L38\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime divides the percentage by 100 using integer arithmetic before multiplying by the item’s nutritional value. Consequently a setting such as 50 adds zero nourishment at this revision; zero and negative settings skip the food adjustment. The alert threshold is checked after the food adjustment.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>At this revision, 150 uses a multiplier of 1 and 50 uses a multiplier of 0. These are source behaviors, not recommended settings.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs#L14\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/SustenanceScript.cs#L12-L30\">Constructor and persisted configuration values</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core/Singletons/SustenanceScript.cs#L32-L53\">Integer nourishment, messages and dropping a preserved copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1cc9e15d0c1834798fd66034dcaaf63092c8e303/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1cc9e15d0c1834798fd66034dcaaf63092c8e303\">1cc9e15</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5481,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    }
+  ]
+}
