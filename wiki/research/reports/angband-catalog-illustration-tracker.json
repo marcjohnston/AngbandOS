@@ -1788,10 +1788,124 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "New original standalone fantasy catalog specimen on truly transparent background, one centered item only. The attached lantern is ONLY a pencil stroke and tonal reference, not a composition, and disregard any stray particles on the reference. The Massive Iron Crown of Morgoth: monumental heavy forged charcoal iron open band with squared shoulders and immense plain thickness, broad and dark rather than decorative, no extra objects. Precisely TWO bright faceted pale gems present as the two remaining jewels, with a third vacant attachment socket distinctly empty. Restrained severe square contours, no face, costume, helmet, spikes or weapon. Fantasy artifact study. Draw in antique Leonardo da Vinci–inspired warm-neutral sepia hard pencil and charcoal linework: sharp short hatch strokes, overlapping crosshatching, clean outer contour and negative spaces, strong small-size silhouette, no black digital fill, no diffuse smudges, no photographs or gloss. No lettering, scene, floor, cast shadows, mat, baked parchment, speckle, halo or backdrop. Blank margin at least 12% on every edge, and all four corners and interior open spaces fully transparent (true zero alpha). Sparse interior tonal variety only within the object. Native resolution transparent PNG."
       }
+    },
+    {
+      "title": "Digging Tools",
+      "page_id": 1806,
+      "media_id": 5471,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-digging-tools.png",
+      "master_commit": "1e6d79e4429a4761aab6b8c3e1cedbe3267f3ff1",
+      "master_sha256": "b5cc48bbb6b3d964c7f93d30ff3c813c53f35b1dc1734834e49f2b141b67d35c",
+      "master_blob": "2ddacc244b3f9018288f52a286ef21f211a20aae",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixels are exact; featured media ID verified in edit and view.",
+      "proof": "Native detail and intended display size viewed over the Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Original illustrated natural-history antique fantasy codex specimen of an ordinary hand-powered excavation implement for a mining kit. The attached lantern is ONLY an example of close, sharp hard-pencil hatch texture and sepia values; disregard its subject and any stray flecks. A visually tidy compact still-life group of a short mining shovel, one double-ended miner’s pick, and a blunt earth-breaking mattock together with a tiny uncut rock sample (no scene). Three distinct silhouettes and minimal clear stacking. Renaissance Leonardo da Vinci style sepia graphite and charcoal pencil, dark crisp short directional strokes, short cross-hatching, solid clean contour, no smudge or glossy rendering. Clear object read at 210px. Entire subject fits well inside canvas with generous empty margin on all four sides. Completely transparent background and corners (true zero alpha) and no paper, surface, shadow, halos, speckles, signs, framing, lettering, or stray marks. Isolated stationary historical utility equipment, not being used. High-resolution transparent PNG and strictly neutral warm sepia only."
+      }
+    },
+    {
+      "title": "Mattock",
+      "page_id": 2793,
+      "media_id": 5465,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mattock.png",
+      "master_commit": "1e6d79e4429a4761aab6b8c3e1cedbe3267f3ff1",
+      "master_sha256": "2e0e0a910a57767749ce8a3c34fb26185c92e918a26057b259cd052cf4bb70f8",
+      "master_blob": "90bb227847411fef3a5fb7179dd187c899656d18",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixels are exact; featured media ID verified in edit and view.",
+      "proof": "Native detail and intended display size viewed over the Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Original illustrated natural-history antique fantasy codex specimen of an ordinary hand-powered excavation implement for a mining kit. The attached lantern is ONLY an example of close, sharp hard-pencil hatch texture and sepia values; disregard its subject and any stray flecks. A single rustic archaeological mining mattock for trenching soil: worn wood, a compact broad transverse hoe blade, and a much smaller opposite cutter, pictured diagonally as found in a museum tool collection. A blunt heavy agricultural implement, no action. Renaissance Leonardo da Vinci style sepia graphite and charcoal pencil, dark crisp short directional strokes, short cross-hatching, solid clean contour, no smudge or glossy rendering. Clear object read at 210px. Entire subject fits well inside canvas with generous empty margin on all four sides. Completely transparent background and corners (true zero alpha) and no paper, surface, shadow, halos, speckles, signs, framing, lettering, or stray marks. Isolated stationary historical utility equipment, not being used. High-resolution transparent PNG and strictly neutral warm sepia only."
+      }
+    },
+    {
+      "title": "Pick",
+      "page_id": 2792,
+      "media_id": 5467,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-pick.png",
+      "master_commit": "1e6d79e4429a4761aab6b8c3e1cedbe3267f3ff1",
+      "master_sha256": "f9b651cb6d72b425a00dbd10f633729116859cb9d83ae62dfe02ead67a581788",
+      "master_blob": "a3d568c2736b7d3f2344cffd76c82331bd2d130c",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixels are exact; featured media ID verified in edit and view.",
+      "proof": "Native detail and intended display size viewed over the Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Original illustrated natural-history antique fantasy codex specimen of an ordinary hand-powered excavation implement for a mining kit. The attached lantern is ONLY an example of close, sharp hard-pencil hatch texture and sepia values; disregard its subject and any stray flecks. One plain antique miner’s pick, curved iron cross-head with two modest chisel tips and a well-worn unadorned ash haft. Triangular composition, shown at an angle, used for loosening rock. Museum tool study, not held. Renaissance Leonardo da Vinci style sepia graphite and charcoal pencil, dark crisp short directional strokes, short cross-hatching, solid clean contour, no smudge or glossy rendering. Clear object read at 210px. Entire subject fits well inside canvas with generous empty margin on all four sides. Completely transparent background and corners (true zero alpha) and no paper, surface, shadow, halos, speckles, signs, framing, lettering, or stray marks. Isolated stationary historical utility equipment, not being used. High-resolution transparent PNG and strictly neutral warm sepia only."
+      }
+    },
+    {
+      "title": "Shovel",
+      "page_id": 2791,
+      "media_id": 5466,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shovel.png",
+      "master_commit": "1e6d79e4429a4761aab6b8c3e1cedbe3267f3ff1",
+      "master_sha256": "6615f45c17d0e0a8d356f88c770985403540d65fd1f3bc08c5e4db680cfc9672",
+      "master_blob": "3e600c1ca99fdfc8e935081bb45ed77255b53781",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixels are exact; featured media ID verified in edit and view.",
+      "proof": "Native detail and intended display size viewed over the Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Original illustrated natural-history antique fantasy codex specimen of an ordinary hand-powered excavation implement for a mining kit. The attached lantern is ONLY an example of close, sharp hard-pencil hatch texture and sepia values; disregard its subject and any stray flecks. One compact sturdy medieval miner’s shovel, broad rounded shallow steel scoop, dull edges, straight short wooden shaft terminating in a simple horizontal grip. Show face-up angled engraving so the curved bowl is legible. Renaissance Leonardo da Vinci style sepia graphite and charcoal pencil, dark crisp short directional strokes, short cross-hatching, solid clean contour, no smudge or glossy rendering. Clear object read at 210px. Entire subject fits well inside canvas with generous empty margin on all four sides. Completely transparent background and corners (true zero alpha) and no paper, surface, shadow, halos, speckles, signs, framing, lettering, or stray marks. Isolated stationary historical utility equipment, not being used. High-resolution transparent PNG and strictly neutral warm sepia only."
+      }
+    },
+    {
+      "title": "Mattock of Náin",
+      "page_id": 2795,
+      "media_id": 5472,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mattock-of-nain.png",
+      "master_commit": "1e6d79e4429a4761aab6b8c3e1cedbe3267f3ff1",
+      "master_sha256": "ede0fcefcd08015547e24a1e72281c87236ae37ba290595023b525dd467f047e",
+      "master_blob": "862c45f81881717a7386393852f1ad9264a9e5d4",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixels are exact; featured media ID verified in edit and view.",
+      "proof": "Native detail and intended display size viewed over the Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Original illustrated natural-history antique fantasy codex specimen of an ordinary hand-powered excavation implement for a mining kit. The attached lantern is ONLY an example of close, sharp hard-pencil hatch texture and sepia values; disregard its subject and any stray flecks. A single cherished dwarven historical excavation mattock displayed as an archaeological soil-working tool. Thick weathered ash shaft, a broad blunt weathered hoe blade, a short opposed earth-cutting stub and geometric decorative bands inspired by fantasy dwarf craftsmanship. Closed engraved bands, no letters, no person or scene. Renaissance Leonardo da Vinci style sepia graphite and charcoal pencil, dark crisp short directional strokes, short cross-hatching, solid clean contour, no smudge or glossy rendering. Clear object read at 210px. Entire subject fits well inside canvas with generous empty margin on all four sides. Completely transparent background and corners (true zero alpha) and no paper, surface, shadow, halos, speckles, signs, framing, lettering, or stray marks. Isolated stationary historical utility equipment, not being used. High-resolution transparent PNG and strictly neutral warm sepia only."
+      }
+    },
+    {
+      "title": "Pick of Erebor",
+      "page_id": 2794,
+      "media_id": 5469,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-pick-of-erebor.png",
+      "master_commit": "1e6d79e4429a4761aab6b8c3e1cedbe3267f3ff1",
+      "master_sha256": "345d9f519c93d160fbbf01ad54367e36d83566a88b5e84e0495f3a200b35c1cf",
+      "master_blob": "dbcd5a72c2358e504fbe6c897b04e584cf053893",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixels are exact; featured media ID verified in edit and view.",
+      "proof": "Native detail and intended display size viewed over the Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Original illustrated natural-history antique fantasy codex specimen of an ordinary hand-powered excavation implement for a mining kit. The attached lantern is ONLY an example of close, sharp hard-pencil hatch texture and sepia values; disregard its subject and any stray flecks. An heirloom dwarven mine worker’s curved-head rock pick, presented as a static collectible excavation artifact. Fine small geometric step motifs engraved near the eye, maker’s decorative diamond border around the reinforced wood fitting, darker hand-forged head with modest two rock-chiseling ends. No lettering and no use action. Renaissance Leonardo da Vinci style sepia graphite and charcoal pencil, dark crisp short directional strokes, short cross-hatching, solid clean contour, no smudge or glossy rendering. Clear object read at 210px. Entire subject fits well inside canvas with generous empty margin on all four sides. Completely transparent background and corners (true zero alpha) and no paper, surface, shadow, halos, speckles, signs, framing, lettering, or stray marks. Isolated stationary historical utility equipment, not being used. High-resolution transparent PNG and strictly neutral warm sepia only."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Crowns complete. Start Digging Tools in the live TOC, testing only non-weapon mining equipment illustrations; previously recorded launcher holds unchanged.",
+  "next_in_order": "Digging Tools complete. Start Divine Books in current TOC order; unchanged launcher holds remain separate.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
