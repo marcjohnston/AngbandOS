@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T04:41:32.515Z",
+  "verified_at": "2026-12-19T05:08:53.525Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "938c8dfd713f410090444964ae2e6ce24c6997ee",
+    "sidebar_hash": "bec3c697cbde0e678e533985a9ee6fc6ecb06abf",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "938c8dfd713f410090444964ae2e6ce24c6997ee"
+    "sidebar_content_hash": "bec3c697cbde0e678e533985a9ee6fc6ecb06abf"
   },
   "legacy_templates": {
     "888": "article",
@@ -2647,6 +2647,95 @@
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
           "AngbandOS.Core/SingletonRepository.cs"
         ]
+      },
+      {
+        "title": "ItemEnhancementWeightedRandomGameConfiguration",
+        "slug": "item-enhancement-weighted-random-game-configuration",
+        "wp_id": 6090,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6090&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
+        "SourceCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+        "VerifiedCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs",
+          "AngbandOS.Core/Singletons/WeightedRandom.cs",
+          "AngbandOS.Core/Models/Item.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ItemFactoryWeightedRandomGameConfiguration",
+        "slug": "item-factory-weighted-random-game-configuration",
+        "wp_id": 6092,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6092&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
+        "SourceCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+        "VerifiedCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/ItemFactoryWeightedRandom.cs",
+          "AngbandOS.Core/Singletons/WeightedRandom.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ArtifactBiasWeightedRandomGameConfiguration",
+        "slug": "artifact-bias-weighted-random-game-configuration",
+        "wp_id": 6093,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6093&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
+        "SourceCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+        "VerifiedCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs",
+          "AngbandOS.Core/Singletons/WeightedRandom.cs",
+          "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+          "AngbandOS.Core/Singletons/ItemFactory.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "MappedItemEnhancementGameConfiguration",
+        "slug": "mapped-item-enhancement-game-configuration",
+        "wp_id": 6091,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6091&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
+        "SourceCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+        "VerifiedCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Singletons/MappedItemEnhancement.cs",
+          "AngbandOS.Core/Models/Item.cs",
+          "AngbandOS.Core/Singletons/FixedArtifact.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2655,9 +2744,9 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ItemEnhancementWeightedRandomGameConfiguration",
-      "ItemFactoryWeightedRandomGameConfiguration",
-      "FixedArtifactGameConfiguration"
+      "ProjectileScriptWeightedRandomGameConfiguration",
+      "SummonWeightedRandomGameConfiguration",
+      "remaining verified public configuration types and inventory reconciliation"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -2687,16 +2776,17 @@
       "wiki/api-reference/monster-race-configuration-api.json",
       "wiki/api-reference/attack-martial-arts-ranged-bonus-and-item-class-configuration-api.json",
       "wiki/api-reference/item-factory-configuration-api.json",
-      "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json"
+      "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
+      "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
-      "verified_at": "2026-12-19T04:41:32.515Z",
+      "source": "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
+      "verified_at": "2026-12-19T05:08:53.525Z",
       "new_types": 4,
-      "new_members": 37,
-      "type_count": 137,
-      "member_count": 1365,
-      "scope": "Four item configuration types; verified assignment, identification output, item matchers, and generated enhancement behavior."
+      "new_members": 6,
+      "type_count": 141,
+      "member_count": 1371,
+      "scope": "Weighted item enhancements, weighted item factories, artifact-bias selectors, and fixed-artifact mappings. Internal FixedArtifact excluded."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -2720,6 +2810,17 @@
         "reason": "The nested declaration is public within an internal containing type, so it is not accessible outside the assembly as part of the public API.",
         "support": "AngbandOS.Core/GameStateBag/SaveGameState.cs#L14",
         "verified_commit": "ce45351558f7fe2d1db4aec8bb057d7799b683c9"
+      },
+      {
+        "symbol": "AngbandOS.Core.FixedArtifact",
+        "path": "AngbandOS.Core/Singletons/FixedArtifact.cs",
+        "lines": [
+          9,
+          9
+        ],
+        "reason": "Internal abstract runtime class, not part of the accessible framework API. No public FixedArtifactGameConfiguration declaration or corresponding configured loader was found; the public MappedItemEnhancementGameConfiguration is documented separately.",
+        "support": "AngbandOS.Core/SingletonRepository.cs#L322",
+        "verified_commit": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d"
       }
     ]
   },
