@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T13:52:03.489Z",
+  "verified_at": "2026-12-19T14:22:56.196Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "a14ad485a69cfcc20c79c924d7562218dc81eb6e",
+    "sidebar_hash": "ca16aa97deee39f02c51f69a82f5dd9bd485d196",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "a14ad485a69cfcc20c79c924d7562218dc81eb6e"
+    "sidebar_content_hash": "ca16aa97deee39f02c51f69a82f5dd9bd485d196"
   },
   "legacy_templates": {
     "888": "article",
@@ -4220,7 +4220,10 @@
         "supplemental_source_artifacts": [
           "wiki/api-reference/system-script-utility-and-view-keys.json",
           "wiki/api-reference/core-result-enums-and-reusable-world-keys.json"
-        ]
+        ],
+        "preset_scope_artifact": "wiki/api-reference/system-script-preset-scope-review.json",
+        "excluded_preset_members": 132,
+        "remaining_mixed_members": 451
       },
       {
         "title": "DestroysContentsEnum",
@@ -4275,6 +4278,40 @@
           "AngbandOS.Core/Game.cs",
           "AngbandOS.Core/AngbandOS.Core.csproj"
         ]
+      },
+      {
+        "title": "SystemRandomGenerator",
+        "slug": "systemrandomgenerator",
+        "wp_id": 6691,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6691&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/gameplay-random-generator-types.json",
+        "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
+        "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
+        "source_files": [
+          "AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs",
+          "AngbandOS.Core/AngbandOS.Core.csproj"
+        ]
+      },
+      {
+        "title": "Xoshiro256RandomGenerator",
+        "slug": "xoshiro256randomgenerator",
+        "wp_id": 6692,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6692&preview=true",
+        "status": "draft",
+        "members": 10,
+        "source_artifact": "wiki/api-reference/gameplay-random-generator-types.json",
+        "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
+        "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
+        "source_files": [
+          "AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs",
+          "AngbandOS.Core/AngbandOS.Core.csproj"
+        ]
       }
     ],
     "staged_inventory": {
@@ -4283,8 +4320,7 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Document SystemRandomGenerator and Xoshiro256RandomGenerator as gameplay-facing functional interfaces only, then reconcile the pinned source-declaration inventory.",
-      "Classify the remaining 583 mixed SystemScripts keys. Do not inflate the reference with named presets or internal-only wrappers."
+      "Classify the 451 mixed SystemScripts entries using typed caller and implementation evidence, keeping named content presets and internal helpers out. Then reconcile draft/index links and tracker before stopping."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4330,16 +4366,18 @@
       "wiki/api-reference/system-script-player-command-keys.json",
       "wiki/api-reference/system-script-utility-and-view-keys.json",
       "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
-      "wiki/api-reference/framework-public-declaration-inventory.json"
+      "wiki/api-reference/framework-public-declaration-inventory.json",
+      "wiki/api-reference/gameplay-random-generator-types.json",
+      "wiki/api-reference/system-script-preset-scope-review.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
-      "verified_at": "2026-12-19T13:52:03.489Z",
-      "new_types": 3,
-      "new_members": 24,
-      "type_count": 195,
-      "member_count": 1967,
-      "scope": "Three public Core result enums, 18 more SystemScripts keys, and scoped source declaration inventory."
+      "source": "wiki/api-reference/gameplay-random-generator-types.json",
+      "verified_at": "2026-12-19T14:22:56.196Z",
+      "new_types": 2,
+      "new_members": 14,
+      "type_count": 197,
+      "member_count": 1981,
+      "scope": "Both public gameplay generator types verified, completing the scoped public-type source inventory. Excluded 132 named SystemScripts presets; 451 mixed entries remain to classify."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -4469,19 +4507,17 @@
       "source": "wiki/api-reference/framework-public-declaration-inventory.json",
       "scoped_lexical_count": 297,
       "counts": {
-        "verified-reference": 193,
+        "verified-reference": 195,
         "generated-metadata-excluded": 92,
-        "source-review-needed": 2,
+        "source-review-needed": 0,
         "content-roster-excluded": 10
       },
-      "remaining_types": [
-        "SystemRandomGenerator",
-        "Xoshiro256RandomGenerator"
-      ],
+      "remaining_types": [],
       "auxiliary_tracked_types": [
         "ExpiringDictionary",
         "StringLibrary"
-      ]
+      ],
+      "status": "reconciled"
     }
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
