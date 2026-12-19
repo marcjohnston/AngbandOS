@@ -8717,10 +8717,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Unusual oxlike mythical creature at natural rest, legs sturdy and hooved, drooping narrow neck supports a large long heavy head close to the ground, small blunt horns, shaggy dorsal stripe. Full side three-quarter figure. No extra objects."
       }
+    },
+    {
+      "title": "cave bear",
+      "page_id": 5522,
+      "media_id": 6874,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cave-bear.png",
+      "master_commit": "fee1729eeb02491e03cdbff9ae8cd7a856e500ff",
+      "master_sha256": "b6296c08111ea8e8daa671534da66204679f461b350939e4dfaf4d13349bf1c9",
+      "master_blob": "35dae9e8da1c98ca698d5cd86f2b00f1f391c816",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1911 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified. Added 18px clear padding; preserved all subject pixels.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Full-body three-quarter view of a primeval cave bear, settled on four feet; heavy head low, broad paws, thick shaggy shoulder fur, attentive closed-mouth look. Balanced landscape silhouette."
+      }
+    },
+    {
+      "title": "cave lizard",
+      "page_id": 5397,
+      "media_id": 6870,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cave-lizard.png",
+      "master_commit": "fee1729eeb02491e03cdbff9ae8cd7a856e500ff",
+      "master_sha256": "5a84deb6d0b918983242a9c21b86cf88f201a2b7e227042dbef6e22304a0230b",
+      "master_blob": "0af19a8cb29afd7fbc4f1f4759cea69445fbaac7",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 3029 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. A squat armored cave lizard in side three-quarter portrait, climbing gently with no visible rock, its lower body weight supported by bent feet; broad skull, overlapping dorsal bony plates and a curl in the tapering tail. Full animal in landscape, distinct true scales."
+      }
+    },
+    {
+      "title": "cave ogre",
+      "page_id": 5808,
+      "media_id": 6871,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cave-ogre.png",
+      "master_commit": "fee1729eeb02491e03cdbff9ae8cd7a856e500ff",
+      "master_sha256": "8d367b96ac0f7d7d32f9ad21386ddd043b653f0b542032a9612bf3edf8bdb3bb",
+      "master_blob": "6cb6f33f570f8f8bc86b4e16a19c84b5515a6449",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 14146 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified. Added 18px clear padding; preserved all subject pixels.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Full-body neutral portrait of a hulking orclike cave ogre; squat neck, powerful broad shoulders, little curled ears, simple rough hide tunic, relaxed hands by its sides. Study of form, not confrontation."
+      }
+    },
+    {
+      "title": "cave orc",
+      "page_id": 5486,
+      "media_id": 6869,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cave-orc.png",
+      "master_commit": "fee1729eeb02491e03cdbff9ae8cd7a856e500ff",
+      "master_sha256": "3e51fbe92f064b48485cfdd799267af58f12db6a2b8cdb512c59e2df2d11fac7",
+      "master_blob": "5910ae242ea402a9f4f1e2303086c7a5e0170a4b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 3769 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified. Added 18px clear padding; preserved all subject pixels.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Lean sinewy cave orc in a quiet standing pose, wary face with distinct pointed ears peeking out of a short patched hood, frayed cloth and cloth satchel, unarmed open hands, entire figure. Smaller and more wiry than an ogre."
+      }
+    },
+    {
+      "title": "cave spider",
+      "page_id": 5351,
+      "media_id": 6872,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cave-spider.png",
+      "master_commit": "fee1729eeb02491e03cdbff9ae8cd7a856e500ff",
+      "master_sha256": "6b57d6087c4ad82923ccbcec9ad37bf5d9b2853dc65a17a5227b1a4c5687f8ae",
+      "master_blob": "4d94b79b7262fc31e4d6150f0e50cc51e4bbb011",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 5298 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. A compact dark cave spider, naturalistic arachnid anatomy with eight well separated bent bristled legs, gently rounded abdomen and hint of clustered eyes, at rest. Broad horizontal composition; make hatchwork dark but preserve detail in lighter areas."
+      }
+    },
+    {
+      "title": "cave troll",
+      "page_id": 5914,
+      "media_id": 6873,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cave-troll.png",
+      "master_commit": "fee1729eeb02491e03cdbff9ae8cd7a856e500ff",
+      "master_sha256": "f873a0773bbeaa7809401ea41226501cf0fa37587c394ef89f0f9a0aee4a0698",
+      "master_blob": "b10573be58662f8ea243234df7a9fae8a7114330",
+      "width": 1241,
+      "height": 1341,
+      "alpha": "Removed 4430 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified. Added 18px clear padding; preserved all subject pixels.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Quiet full-figure profile of a broad, hunched cave troll, uneven craggy slate-like skin drawn in sepia only, very long heavy arms almost touching feet, oversized knuckles, low brow and wide nostrils, simply draped handwoven cloth around its waist. No rock platform."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: cave bear #5522, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: chaos drake #5916, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -8808,16 +8922,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T22:58:30.642Z",
+    "verified_at": "2026-12-19T23:28:55.663Z",
     "pages": [
-      5411,
-      6275,
-      6283,
-      5782,
-      5993,
-      5839
+      5522,
+      5397,
+      5808,
+      5486,
+      5351,
+      5914
     ],
-    "art_commit": "725bb77580eed8a30b5eb939336a0e20e9813e0c",
+    "art_commit": "fee1729eeb02491e03cdbff9ae8cd7a856e500ff",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
