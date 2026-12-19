@@ -6571,6 +6571,108 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5659&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "AVABand",
+      "slug": "avaband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 5876,
+      "author": "Lonnie Watson (Harlock123)",
+      "current_maintainer": "Harlock123 (maintainer of the official repository)",
+      "current_version": "1.1.1 (latest verified stable release)",
+      "release_date": "2026-09-30",
+      "release_date_precision": "By this date; author announced downloadable builds, but initial package timestamp was not established.",
+      "last_maintained_date": "2026-12-17",
+      "last_maintenance_evidence": "December 17, 2026 (latest verified stable release)",
+      "parent_variant": "Angband 4.2 series, principally 4.2.5 as the documented gameplay reference",
+      "classification": "Independent C# implementation with variant gameplay, not an AngbandOS client or a presentation-only port",
+      "official_website": null,
+      "github_repository": "https://github.com/Harlock123/AVABand",
+      "source_commit": "500a8199dc4c80a268247b5841c2f4b521df4a74",
+      "description": "An independent C# and Avalonia reimplementation of Angband 4.2 with new quest, companion, and challenge systems for desktop play.",
+      "notable_differences": [
+        "Town quests and companions - The Prancing Pony offers quests and, when enabled for the run, recruits hirelings with their own turns. These allies are not available in the daily and weekly challenge modes.",
+        "Seeded challenges - The daily dungeon and weekly challenges use seeded runs and keep their outcomes apart from the ordinary game’s records. The weekly challenge can also alter a rule for that run.",
+        "Replay and graveyard - The game records play for replays; the graveyard can return to the final part of a fallen character’s run. The documentation also describes saving challenge replays as files to share."
+      ],
+      "sources": [
+        {
+          "label": "Author’s first public download announcement",
+          "url": "https://www.reddit.com/r/roguelikes/comments/1wu7e93/i_have_created_a_new_angbandrogue_like_variant/"
+        },
+        {
+          "label": "Author’s public GitHub profile",
+          "url": "https://github.com/Harlock123"
+        },
+        {
+          "label": "Versioned project documentation and feature descriptions",
+          "url": "https://github.com/Harlock123/AVABand/blob/500a8199dc4c80a268247b5841c2f4b521df4a74/README.md"
+        },
+        {
+          "label": "First retained stable release",
+          "url": "https://github.com/Harlock123/AVABand/releases/tag/v1.0.0"
+        },
+        {
+          "label": "Latest verified stable release and platform downloads",
+          "url": "https://github.com/Harlock123/AVABand/releases/tag/v1.1.1"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/avaband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5876&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "RubberBand",
+      "slug": "rubberband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 5875,
+      "author": "will_asher (GitHub: will2asher)",
+      "current_maintainer": "Not verified; will_asher is the last documented developer",
+      "current_version": "4.2.2-114-g8dcbb761 (latest packaged prerelease verified)",
+      "release_date": "2021-07-13",
+      "release_date_precision": "Earliest retained package in original GitHub releases; public development predates it.",
+      "last_maintained_date": "2021-10-11",
+      "last_maintenance_evidence": "October 11, 2021 (last verified project commit)",
+      "parent_variant": "Angband 4.2 development line",
+      "classification": "Direct gameplay fork of Angband with archived downloadable prereleases",
+      "official_website": null,
+      "github_repository": "https://github.com/will2asher/RubberBand",
+      "source_commit": "c0f5b2728e376ea8b16e04b10c919032849f43ca",
+      "description": "A direct Angband fork by will_asher that experiments with monsters, items and throwing, built on the 4.2 development line rather than the earlier DaJAngband codebase.",
+      "notable_differences": [
+        "Reworked bestiary - The first public source already introduced monster families such as golems and wall monsters, and the October code continued adjusting monster armor and behavior.",
+        "Throwing gear - A July build treats dedicated throwing items as a separate item category. Later source also revisits quiver behavior and thrown item availability.",
+        "Dungeon and monster behavior - The October source adds dead trees left by tree monsters and changes the project’s canine-scent mechanic. These are source changes after the packaged July builds, not claims about what those archives contain."
+      ],
+      "sources": [
+        {
+          "label": "Original developer thread and public source announcement",
+          "url": "https://angband.live/forums/forum/angband/development/9914-help-me-make-my-new-variant-please/page2"
+        },
+        {
+          "label": "Initial project commit and changed game data",
+          "url": "https://github.com/will2asher/RubberBand/commit/820fbec145a3926edc7c43fb5271eef4255a0a49"
+        },
+        {
+          "label": "Earliest retained packaged prerelease and throwing changes",
+          "url": "https://github.com/will2asher/RubberBand/releases/tag/4.2.2-111-g8b52d607"
+        },
+        {
+          "label": "Latest retained package",
+          "url": "https://github.com/will2asher/RubberBand/releases/tag/4.2.2-114-g8dcbb761"
+        },
+        {
+          "label": "Latest verified development commit",
+          "url": "https://github.com/will2asher/RubberBand/commit/c0f5b2728e376ea8b16e04b10c919032849f43ca"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/rubberband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5875&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -6612,7 +6714,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "144 canonical linked profiles including AngbandOS; PosChengband-QOLB and Sil-Morë verified in edit/view and linked in the expected positions. Genealogy unchanged; no production promotion.",
+  "last_qa_verification": "146 canonical linked profiles including AngbandOS. AVABand and RubberBand were read back in edit and rendered QA, both alphabetical lists verified, no production promotion.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -7602,6 +7704,49 @@
     "next_lead": {
       "name": "Independent gameplay forks in public source and original releases",
       "basis": "Investigate Android packages only when they contain independently named gameplay changes rather than bundling existing variants, and continue unresolved historical author archive leads."
+    }
+  },
+  "batch_64": {
+    "scope": "Verified and linked AVABand and RubberBand; reconciled modern forks vs front ends and existing profiles.",
+    "page_ids": [
+      5876,
+      5875
+    ],
+    "sidebar_content_hash_at_write": "49effe33c80d80c790a699ce19341f236959bf93",
+    "verification": "146 canonical linked profiles including AngbandOS. AVABand and RubberBand were read back in edit and rendered QA, both alphabetical lists verified, no production promotion.",
+    "candidate_notes": {
+      "TOband2 PR10 fork": {
+        "resolution": "Same continuity as TOband-R3 #3729, not another profile; early maintenance releases and October R3 name are already recorded.",
+        "source": "https://github.com/rmgames0-eng/Toband2-PR10-fork/releases"
+      },
+      "Tangband": {
+        "resolution": "Same official author and game as Tanguband, not a duplicate listing.",
+        "source": "https://tanguband.github.io/tangband.html"
+      },
+      "100 Deep": {
+        "resolution": "Released browser prototype October 27, 2026. Author describes the authentic underlying mechanics with first-person controls and thematic presentation. Substantial distinct rules still unverified; hold separate profile.",
+        "source": "https://chiefkweav.itch.io/100deep"
+      },
+      "Hengband HD": {
+        "resolution": "Official project describes a presentation layer that selects multiple named game cores and tracks their releases. No independently modified game rules established.",
+        "source": "https://higesho.github.io/index.html"
+      },
+      "AngAndroid": {
+        "resolution": "An Android port and bundle of existing known variants; no independent gameplay identity verified.",
+        "source": "https://github.com/Cuboideb/angbandroid"
+      },
+      "Hengband mod": {
+        "resolution": "Source has separate mod branches; project-site distribution could not be loaded and release/tag evidence did not verify a playable independently versioned package. Investigate branch differences and the author’s release index before adding.",
+        "source": "https://github.com/tanguband/hengband_mod"
+      },
+      "Zangband RVIP": {
+        "resolution": "Original repo moved to roguelikes/zangband. Author calls it a port of jjnoo 2.7.6 and documents auto-exploration and interface gameplay affordances, while saying core game code is nearly unchanged. Track as a frontend lead, not yet a new gameplay profile.",
+        "source": "https://github.com/roguelikes/zangband"
+      }
+    },
+    "next_lead": {
+      "name": "Hengband mod branches and independently playable projects beyond known aliases",
+      "basis": "Recover original author’s change log or distribution artifact; a separate branch or frontend alone is not enough."
     }
   }
 }
