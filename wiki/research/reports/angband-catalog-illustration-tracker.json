@@ -3554,10 +3554,86 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Create a transparent-background illustration for an Angband fantasy game inventory article. One static object, centered in the frame, no people, no action, no how-to or labels. A compact, square ritual hammer fantasy inventory prop lying still, stubby smooth wooden handle, two plain bevelled faces, faint geometric decoration in the side of the head, short clean proportions compared with an oversized fantasy mallet. Do not depict flight or action. Original Leonardo da Vinci inspired graphite/charcoal field-study style, short hard-pencil crosshatching, precise clean silhouette, dark packed strokes, small detail still readable at 220 pixels. Use reference only for pencil line quality if included; never copy the lantern or its fittings. Sepia monochrome only, entirely clear background, no paper, cast shadow, stray strokes or background objects. Return native high-resolution true RGBA PNG."
       }
+    },
+    {
+      "title": "Maul",
+      "page_id": 4884,
+      "media_id": 6301,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maul.png",
+      "master_commit": "ade8d59d3cb0d138b842b81bef631cb5c62a08c2",
+      "master_sha256": "65dcf1dee3385750c725cac0f27c6fc468e1d138b1db571dde12f42e5926d6dc",
+      "master_blob": "58a4a99355d62664bc67195fcf26eccc3fd783cf",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 257 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single spot illustration for the Angband fantasy game wiki. A single enormous, plainly rustic medieval fantasy maul with a heavy cylindrical weathered head and a long gently tapered unadorned handle, posed at 45 degrees, dark wood and restrained iron bands. Plain appearance, no engravings or decoration. Clear transparent corners and exterior, not an old painted canvas or paper. Leonardo da Vinci–inspired short hard-pencil and charcoal crosshatching, dark tight precise strokes, clear legible silhouette at small article size, warm sepia gray/brown only. Treat supplied reference as LINEWORK ONLY, never duplicate its lantern silhouette or ornaments. No scene, text, background matte, paper, outlying hatching, construction diagrams or measurements. Actual isolated RGBA cutout on true transparent background with zero-alpha corners and no cast shadow. Leave generous room around all sides."
+      }
+    },
+    {
+      "title": "War Hammer",
+      "page_id": 4882,
+      "media_id": 6300,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-war-hammer.png",
+      "master_commit": "ade8d59d3cb0d138b842b81bef631cb5c62a08c2",
+      "master_sha256": "9b8c890a3ea807362cf0342962eefe6e03fd313525cbfd195d8db6978c3dd9b2",
+      "master_blob": "37501e65d24cb8bf286ddfcad6ab7b23b37301ea",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 300605 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single spot illustration for the Angband fantasy game wiki. A single ceremonial fantasy war hammer at rest, long slender haft, tapered blunt chisel-like stone head balanced by a square counterface, dark band below the head, a few fine period carvings. Show its own distinct silhouette and no action or diagrams. Leonardo da Vinci–inspired short hard-pencil and charcoal crosshatching, dark tight precise strokes, clear legible silhouette at small article size, warm sepia gray/brown only. Treat supplied reference as LINEWORK ONLY, never duplicate its lantern silhouette or ornaments. No scene, text, background matte, paper, outlying hatching, construction diagrams or measurements. Actual isolated RGBA cutout on true transparent background with zero-alpha corners and no cast shadow. Leave generous room around all sides."
+      }
+    },
+    {
+      "title": "Whip",
+      "page_id": 4874,
+      "media_id": 6303,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-whip.png",
+      "master_commit": "ade8d59d3cb0d138b842b81bef631cb5c62a08c2",
+      "master_sha256": "f136ba36d894b2591d1cad435bb42d2978999d7cc061121599172fd6524e43d0",
+      "master_blob": "22cfa9f2e6353748879823e1cd5d3b1295b483d0",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1193 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single spot illustration for the Angband fantasy game wiki. A heavy coiled leather whip as a stationary fantasy inventory object. Make it look like a neatly laid museum specimen, braided texture, substantial rounded folds, small old stitched handle, exact clear transparent gaps, no action or figures. Leonardo da Vinci–inspired short hard-pencil and charcoal crosshatching, dark tight precise strokes, clear legible silhouette at small article size, warm sepia gray/brown only. Treat supplied reference as LINEWORK ONLY, never duplicate its lantern silhouette or ornaments. No scene, text, background matte, paper, outlying hatching, construction diagrams or measurements. Actual isolated RGBA cutout on true transparent background with zero-alpha corners and no cast shadow. Leave generous room around all sides."
+      }
+    },
+    {
+      "title": "Great Hammer of Aulë",
+      "page_id": 4895,
+      "media_id": 6302,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-hammer-of-aule.png",
+      "master_commit": "ade8d59d3cb0d138b842b81bef631cb5c62a08c2",
+      "master_sha256": "b548a72d2445e5609d7e38a79791588c0f4e12a02a050c7404b906b1b0bff304",
+      "master_blob": "e6abf54c0e075dda6f79fdefc048f112e0807dba",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 509 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original single spot illustration for the Angband fantasy game wiki. One massive ceremonial fantasy smith's hammer of Aulë lying still at a modest diagonal, distinctive broad octagonal head, entirely round softened edges, embossed contour bands suggesting a mountain and inset angular forge ornament, dark hardwood haft. Scholarship illustration, no forged replicas or technical cuts. Leonardo da Vinci–inspired short hard-pencil and charcoal crosshatching, dark tight precise strokes, clear legible silhouette at small article size, warm sepia gray/brown only. Treat supplied reference as LINEWORK ONLY, never duplicate its lantern silhouette or ornaments. No scene, text, background matte, paper, outlying hatching, construction diagrams or measurements. Actual isolated RGBA cutout on true transparent background with zero-alpha corners and no cast shadow. Leave generous room around all sides."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Maul #4884 needs clean actual transparency; first proof failed the corner-alpha check. Then Two-Handed Great Flail #4876 and War Hammer #4882. Preserve launcher, Ball-and-Chain and closely matching held subjects.",
+  "next_in_order": "Lead-Filled Mace ‘Turmil’ #4898, Mace ‘Taratol’ #4892, and the subsequent eligible fixed artifacts in live TOC order. Preserve all documented illustration holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3610,6 +3686,21 @@
       ],
       "state": "Unattempted. The native visual description is a haft, chain and steel ball, directly overlapping the prior declined Ball-and-Chain appearance. No featured media assigned.",
       "next": "Preserve leave-blank hold; continue independent entries."
+    },
+    "hafted_flails": {
+      "last_checked": "2026-12-19",
+      "page_ids": [
+        4876,
+        4888,
+        4891
+      ],
+      "titles": [
+        "Two-Handed Great Flail",
+        "Flail ‘Totila’",
+        "Two-Handed Great Flail ‘Thunderfist’"
+      ],
+      "state": "Built-in ImageGen declined the Great Flail and Totila subjects. Closely matching Thunderfist was not attempted. No featured media or archived masters for held subjects.",
+      "next": "Preserve the hold; continue independent entries without retrying or bypassing declined artwork."
     }
   },
   "dragon_armor": {
@@ -3626,14 +3717,14 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T06:59:12.032Z",
+    "verified_at": "2026-12-19T07:30:08.455Z",
     "pages": [
-      4877,
-      4886,
-      4879,
-      4878
+      4884,
+      4882,
+      4874,
+      4895
     ],
-    "art_commit": "809ffae056e91c56fa763f48b3c1eb31872fade9",
+    "art_commit": "ade8d59d3cb0d138b842b81bef631cb5c62a08c2",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
