@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T02:11:21.697Z",
+  "verified_at": "2026-12-19T02:43:13.140Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "390c70e58af26dfca9543df751924d70882137cc",
+    "sidebar_hash": "14c478372c11ea2ab1a52f6116527f2764c4d71c",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "390c70e58af26dfca9543df751924d70882137cc"
+    "sidebar_content_hash": "14c478372c11ea2ab1a52f6116527f2764c4d71c"
   },
   "legacy_templates": {
     "888": "article",
@@ -2346,6 +2346,73 @@
           "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
         ]
+      },
+      {
+        "title": "TileGameConfiguration",
+        "slug": "tile-game-configuration",
+        "wp_id": 5787,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5787&preview=true",
+        "status": "draft",
+        "members": 61,
+        "source_artifact": "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json",
+        "SourceCommitSha": "b354301581a72c33a110bb0dcfd76fdba6add8d1",
+        "VerifiedCommitSha": "610df1c2cded9ce1ea4a36247c8218257926f89f",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Tile.cs",
+          "AngbandOS.Core/FlaggedActions/UpdateScentFlaggedAction.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+          "AngbandOS.Core/GridTileScripts/JamDoorGridTileScript.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "SymbolGameConfiguration",
+        "slug": "symbol-game-configuration",
+        "wp_id": 5786,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5786&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json",
+        "SourceCommitSha": "b354301581a72c33a110bb0dcfd76fdba6add8d1",
+        "VerifiedCommitSha": "610df1c2cded9ce1ea4a36247c8218257926f89f",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Symbol.cs",
+          "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "MonsterRaceFilterGameConfiguration",
+        "slug": "monster-race-filter-game-configuration",
+        "wp_id": 5785,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5785&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json",
+        "SourceCommitSha": "b354301581a72c33a110bb0dcfd76fdba6add8d1",
+        "VerifiedCommitSha": "610df1c2cded9ce1ea4a36247c8218257926f89f",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/MonsterRaceFilter.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2354,10 +2421,8 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "TileGameConfiguration",
-      "SymbolGameConfiguration",
-      "MonsterRaceFilterGameConfiguration",
-      "MonsterRaceGameConfiguration"
+      "MonsterRaceGameConfiguration",
+      "Reconcile remaining staged public types and member inventory"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -2382,16 +2447,17 @@
       "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
       "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
       "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
-      "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json"
+      "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
+      "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
-      "verified_at": "2026-12-19T02:11:21.697Z",
-      "new_types": 6,
-      "new_members": 28,
-      "type_count": 124,
-      "member_count": 1040,
-      "scope": "Dungeon, guardian, town, vault, view, and help configuration sources and runtime verified. Checked unused town flags, difference between authored dungeon difficulty and randomized state, and which vault metadata is only stored."
+      "source": "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json",
+      "verified_at": "2026-12-19T02:43:13.140Z",
+      "new_types": 3,
+      "new_members": 67,
+      "type_count": 127,
+      "member_count": 1107,
+      "scope": "Verified tile storage, sight/scent and key semantics; symbol lookup; and runtime versus declared race-filter reachability."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
