@@ -4390,10 +4390,86 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Create a standalone illustrated fantasy collector catalog image for Angband: Steel Helm of Hammerhand. A weathered broad steel great helm with a sharply creased crown and thick cheek plates, narrow unadorned eye slit, scattered wear marks, shallow stylized horse-head engraving on the brow and short heavy mail at the base. Distinct broad squat war helm silhouette. Display empty head armor only, no face, person, background, mannequin or stand. Show the entire subject in three-quarter museum study view with padding on every side. Leonardo-inspired Renaissance hard-pencil and charcoal, short crisp strokes, carefully defined edges, dark close hatching, restrained antiquarian realism. Warm monochrome graphite-sepia only; no saturated pigments. Sharp and legible at thumbnail scale. No loose marks, smudges, lighting glow, frame, caption, writing, parchment texture, ground shadow, gradient, or simulated checkerboard. Require genuine transparent exterior alpha. No crop."
       }
+    },
+    {
+      "title": "Light Sources",
+      "page_id": 1773,
+      "media_id": 6582,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-light-sources.png",
+      "master_commit": "7d79354b8c9a7ba1bb9813e19b339eb99841ddbe",
+      "master_sha256": "84271afa8929d22f041e8a324900425627d4696b5ccd609b1b0cffb1b3eedc31",
+      "master_blob": "31e02f0d577b16ea7b508ca8fb9aceef631f5613",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 5564 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A distinctive still-life study of a rough medieval wooden torch with bound fabric head, an enclosed small brass lantern with a loop handle and a single faceted glass phial. The three shapes sit close in a compact triangular grouping with the lantern centered, bare torch unlit and no cast shadow."
+      }
+    },
+    {
+      "title": "Monsters",
+      "page_id": 1890,
+      "media_id": 6583,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-monsters.png",
+      "master_commit": "7d79354b8c9a7ba1bb9813e19b339eb99841ddbe",
+      "master_sha256": "b007e785d19c53d531b9ac961418196f9f63a63bee3f9e1cdd5e8aae3da748b8",
+      "master_blob": "2379834a19716f273bfac4c10f9a388a3592c52f",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 2327 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Bestiary overview, a compact triangular arrangement of three separately recognizable calm, fantastical creature portrait studies: a large-eared bat with its wings raised near the top, a coiled small lindworm at the right, and a squat mossy stone golem head and shoulders at left. Keep them separate with clean negative space, grouped as one emblem; no props, frames, labels or book."
+      }
+    },
+    {
+      "title": "2-headed hydra",
+      "page_id": 5692,
+      "media_id": 6580,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-2-headed-hydra.png",
+      "master_commit": "7d79354b8c9a7ba1bb9813e19b339eb99841ddbe",
+      "master_sha256": "df37fa81399d91ec45896c9029c052cf7a8ad51b31eccd6c0ffe774433f25365",
+      "master_blob": "2923f942bd71962db88a023cfbab91d03ea02b50",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 5403 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "ONE two-headed hydra, a heavy four-legged terrestrial reptile with one long tail curved around the foreground. EXACTLY TWO separate snake-like necks and TWO clearly visible reptilian heads, both necks emerging from the same shoulders, one head tilted right and the other upright. Mouths closed, calm alert pose, full animal in a distinctive low reclining three-quarter side view, no wings or other faces."
+      }
+    },
+    {
+      "title": "3-headed hydra",
+      "page_id": 5732,
+      "media_id": 6581,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-3-headed-hydra.png",
+      "master_commit": "7d79354b8c9a7ba1bb9813e19b339eb99841ddbe",
+      "master_sha256": "041389e4d76c15f46acd9bdf1ff726fa7092041e4f81b21948f46668b1da65fe",
+      "master_blob": "d0e584d91dbb26842a0ab6e46636e567601fae98",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2095 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "ONE three-headed hydra, a sturdy four-legged reptile and a single long tail extending left. EXACTLY THREE clearly visible long necks and THREE separate reptilian heads emerging from ONE body, staggered up-left, center, and up-right. A tiny clear bead of venom on one lip, not an attack. Standing in deep left-facing three-quarter profile with one forefoot lifted, no wings."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: Light Sources overview #1773 missing; all five detail images verified live. Then Monsters #1890 in live TOC order. Keep existing holds.",
+  "next_in_order": "Revisit eligible proofs for 4-headed hydra #5770, 5-headed hydra #5824. Continue Monsters in live sidebar order; skip any image already verified. Retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -4481,16 +4557,14 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T11:00:24.869Z",
+    "verified_at": "2026-12-19T11:31:38.964Z",
     "pages": [
-      3504,
-      3501,
-      3503,
-      3502,
-      3500,
-      3505
+      1773,
+      1890,
+      5692,
+      5732
     ],
-    "art_commit": "aa4aa49d8b3c760d43335d44756d52d205fa1740",
+    "art_commit": "7d79354b8c9a7ba1bb9813e19b339eb99841ddbe",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
