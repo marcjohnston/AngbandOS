@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T07:18:00.507Z",
+  "verified_at": "2026-12-19T07:38:26.159Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "c4a9d76f1f2225a18b6b2c2355943be7a352d215",
+    "sidebar_hash": "8050ef27500d8be414e58f02fb7d3bd704f7485b",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "c4a9d76f1f2225a18b6b2c2355943be7a352d215"
+    "sidebar_content_hash": "8050ef27500d8be414e58f02fb7d3bd704f7485b"
   },
   "legacy_templates": {
     "888": "article",
@@ -3269,6 +3269,167 @@
           "AngbandOS.Core/AlterActions/OpenAlterAction.cs",
           "AngbandOS.Core/AlterActions/TunnelAlterAction.cs"
         ]
+      },
+      {
+        "title": "ChangeTrackersEnum",
+        "slug": "change-trackers-enum",
+        "wp_id": 6310,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6310&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/state-lookups-equipment-and-food-api.json",
+        "SourceCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "VerifiedCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "source_files": [
+          "AngbandOS.Interface/Enums/ChangeTrackersEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/Singletons/Widget.cs",
+          "AngbandOS.Core/ChangeTrackers/ChangeTracker.cs",
+          "AngbandOS.Core/ChangeTrackers/RefreshMapChangeTracker.cs",
+          "AngbandOS.Core/ChangeTrackers/TrackedMonsterChangeTracker.cs",
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsAfraidBoolFunction.cs",
+          "AngbandOS.Core/ChangeTrackers/TrapsDetectedChangeTracker.cs"
+        ]
+      },
+      {
+        "title": "SystemAttributes",
+        "slug": "system-attributes",
+        "wp_id": 6309,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6309&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/state-lookups-equipment-and-food-api.json",
+        "SourceCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "VerifiedCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "source_files": [
+          "AngbandOS.Interface/Enums/SystemAttributes.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Attributes/ActivationAttribute.cs",
+          "AngbandOS.Core/Attributes/ArtifactBiasAttribute.cs",
+          "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs"
+        ]
+      },
+      {
+        "title": "Constants",
+        "slug": "constants",
+        "wp_id": 6308,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6308&preview=true",
+        "status": "draft",
+        "members": 6,
+        "source_artifact": "wiki/api-reference/state-lookups-equipment-and-food-api.json",
+        "SourceCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "VerifiedCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "source_files": [
+          "AngbandOS.Interface/Enums/Constants.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/_Deprecated/Constants.cs"
+        ]
+      },
+      {
+        "title": "BoolValuesEnum",
+        "slug": "bool-values-enum",
+        "wp_id": 6312,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6312&preview=true",
+        "status": "draft",
+        "members": 24,
+        "source_artifact": "wiki/api-reference/state-lookups-equipment-and-food-api.json",
+        "SourceCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "VerifiedCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "source_files": [
+          "AngbandOS.Interface/Enums/BoolValuesEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/BoolFunctions/CanStudyBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/CurrentGridTileIsSelfLitBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/ExperienceLevelAtMaxBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/ExperienceLevelsLostBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/ExperiencePointsLostBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/HasBlindnessResistanceBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/HasConfusionResistanceBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/HasFreeActionBoolFunction.cs",
+          "AngbandOS.Core/BoolFields/HasLightResistanceBoolField.cs",
+          "AngbandOS.Core/Timers/InvulnerabilityTimer.cs",
+          "AngbandOS.Core/Singletons/Timer.cs",
+          "AngbandOS.Core/BoolFunctions/IsAboveGroundBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/IsCarryingItemThatProvidesSunlightBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/IsDaytimeBoolFunction.cs",
+          "AngbandOS.Core/BoolFields/IsWinnerBoolField.cs",
+          "AngbandOS.Core/BoolFields/IsWizardBoolField.cs",
+          "AngbandOS.Core/BoolFunctions/PlayerIsHallucinatingBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/PlayerIsTrackingMonsterBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsAfraidBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsDeadBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsFriendlyBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsInvisibleBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/TrackedMonsterIsSleepingBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/TrapsDetectedBoolFunction.cs",
+          "AngbandOS.Core/BoolFunctions/UsesManaBoolFunction.cs"
+        ]
+      },
+      {
+        "title": "DateTimeValuesEnum",
+        "slug": "date-time-values-enum",
+        "wp_id": 6311,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6311&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/state-lookups-equipment-and-food-api.json",
+        "SourceCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "VerifiedCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "source_files": [
+          "AngbandOS.Interface/Enums/DateTimeValuesEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/Singletons/DateWidget.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/DateTimeFields/CurrentGameDateTimeField.cs",
+          "AngbandOS.Core/DateTimeFields/DawnDateTimeField.cs",
+          "AngbandOS.Core/DateTimeFields/DuskDateTimeField.cs"
+        ]
+      },
+      {
+        "title": "EquipmentInventoryContainersEnum",
+        "slug": "equipment-inventory-containers-enum",
+        "wp_id": 6313,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6313&preview=true",
+        "status": "draft",
+        "members": 13,
+        "source_artifact": "wiki/api-reference/state-lookups-equipment-and-food-api.json",
+        "SourceCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "VerifiedCommitSha": "a1287488b5fea85e70597b3680cd6249eb53409f",
+        "source_files": [
+          "AngbandOS.Interface/Enums/EquipmentInventoryContainersEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/Singletons/InventoryContainer.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/AboutBodyEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/ArmEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/DiggerEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/FeetEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/HandsEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/HeadEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/LeftHandEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/LightsourceEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/MeleeWeaponEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/NeckEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/OnBodyEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/RangedWeaponEquipmentInventoryContainer.cs",
+          "AngbandOS.Core/EquipmentInventoryContainers/RightHandEquipmentInventoryContainer.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -3277,13 +3438,16 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ChangeTrackersEnum",
-      "SystemAttributes",
-      "Constants",
-      "BoolValuesEnum",
-      "DateTimeValuesEnum",
-      "EquipmentInventoryContainersEnum",
-      "Reconcile remaining public Core and Interface declarations and classify mixed/pack-bound enum members and generated files explicitly."
+      "FieldsEnum",
+      "IntFieldsEnum",
+      "IntFunctionsEnum",
+      "MapFunctionsEnum",
+      "NullableIntFieldsEnum",
+      "NullableMonsterFieldsEnum",
+      "StringFieldsEnum",
+      "StringFunctionsEnum",
+      "TextFunctionsEnum",
+      "Reconcile remaining mixed or pack-bound enum types against actual consumers and source."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -3318,16 +3482,17 @@
       "wiki/api-reference/weighted-projectile-summon-scripts-api.json",
       "wiki/api-reference/attribute-definitions-and-filter-api.json",
       "wiki/api-reference/ability-chest-patron-text-and-talent-api.json",
-      "wiki/api-reference/store-and-framework-choice-api.json"
+      "wiki/api-reference/store-and-framework-choice-api.json",
+      "wiki/api-reference/state-lookups-equipment-and-food-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/store-and-framework-choice-api.json",
-      "verified_at": "2026-12-19T07:18:00.507Z",
-      "new_types": 5,
-      "new_members": 61,
-      "type_count": 165,
-      "member_count": 1478,
-      "scope": "StoreFactory and Shopkeeper public configuration plus three framework-native enums, totaling 61 declared members; source verification, no build or gameplay tests."
+      "source": "wiki/api-reference/state-lookups-equipment-and-food-api.json",
+      "verified_at": "2026-12-19T07:38:26.159Z",
+      "new_types": 6,
+      "new_members": 52,
+      "type_count": 171,
+      "member_count": 1530,
+      "scope": "Five framework-native enums and one public constants class: 52 declared members. Source verification only."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -3370,13 +3535,8 @@
         "AngbandOS.Interface/Enums/ActivationsEnum.cs",
         "AngbandOS.Interface/Enums/ArtifactBiasesEnum.cs",
         "AngbandOS.Interface/Enums/AttackEffectsEnum.cs",
-        "AngbandOS.Interface/Enums/BoolValuesEnum.cs",
-        "AngbandOS.Interface/Enums/ChangeTrackersEnum.cs",
         "AngbandOS.Interface/Enums/CharacterClassesEnum.cs",
         "AngbandOS.Interface/Enums/ChestTrapsEnum.cs",
-        "AngbandOS.Interface/Enums/Constants.cs",
-        "AngbandOS.Interface/Enums/DateTimeValuesEnum.cs",
-        "AngbandOS.Interface/Enums/EquipmentInventoryContainersEnum.cs",
         "AngbandOS.Interface/Enums/FieldsEnum.cs",
         "AngbandOS.Interface/Enums/FixedArtifactsEnum.cs",
         "AngbandOS.Interface/Enums/GridTileScriptsEnum.cs",
@@ -3400,7 +3560,6 @@
         "AngbandOS.Interface/Enums/StringFieldsEnum.cs",
         "AngbandOS.Interface/Enums/StringFunctionsEnum.cs",
         "AngbandOS.Interface/Enums/SummonScriptsEnum.cs",
-        "AngbandOS.Interface/Enums/SystemAttributes.cs",
         "AngbandOS.Interface/Enums/SystemScriptsEnum.cs",
         "AngbandOS.Interface/Enums/TextFunctionsEnum.cs",
         "AngbandOS.Interface/Enums/TimersEnum.cs"
