@@ -4162,10 +4162,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Mithril Plate Mail of Celeborn: subject-specific isolated Renaissance notebook plate, source-described materials and features, nine-swatch sepia with true exterior alpha."
       }
+    },
+    {
+      "title": "Helms",
+      "page_id": 2674,
+      "media_id": 6551,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-helms.png",
+      "master_commit": "9f11d44194611ac9e4941e4ada545ea2d1c926bf",
+      "master_sha256": "51d5b2a8dbe7c7fb7b991ca20c7bd3961f9955bfd9bc95055226193329bd7136",
+      "master_blob": "e277c79b117a33a70b05282fd75666caff748ffa",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 2578 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated Angband fantasy catalog ink-free pencil illustration, Helms. A curated illustrated museum grouping of three distinct medieval helmet forms, a padded leather cap, a rounded iron helmet and a great helm in triangular composition. Treat them as one category vignette, three small neatly spaced silhouettes, no shelf or backdrop. Armor is empty, no person, no head, no display stand, no text. Single vignette, whole silhouette centered with spacious margin. Renaissance Leonardo-style antiquarian hard pencil and charcoal, crisp line edges, short fine dark tightly spaced hatching for shadow, warm sepia grayscale throughout. Fine visible stitched or engraved detail sharp enough for small size. No loose strokes, smudging, floor or projected shadow, border, props, no vignette, no baked paper or checkerboard: actual true alpha exterior. Centered three-quarter view, show the whole object without cropping."
+      }
+    },
+    {
+      "title": "Hard Leather Cap",
+      "page_id": 3495,
+      "media_id": 6553,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hard-leather-cap.png",
+      "master_commit": "9f11d44194611ac9e4941e4ada545ea2d1c926bf",
+      "master_sha256": "a00975288aa2fdf27d15020df528a494510d6c8fed1248b20116f37f4d1a3eae",
+      "master_blob": "e17c992c01cb0c091dd12a93899c20e89e7d76ea",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 1852 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated Angband fantasy catalog ink-free pencil illustration, Hard Leather Cap. Sculpted close-fitting thick hardened leather cap with stitched leather panel seams and thick padding visible inside a rolled rim, simple ear flaps, minimal hardware. Armor is empty, no person, no head, no display stand, no text. Single vignette, whole silhouette centered with spacious margin. Renaissance Leonardo-style antiquarian hard pencil and charcoal, crisp line edges, short fine dark tightly spaced hatching for shadow, warm sepia grayscale throughout. Fine visible stitched or engraved detail sharp enough for small size. No loose strokes, smudging, floor or projected shadow, border, props, no vignette, no baked paper or checkerboard: actual true alpha exterior. Centered three-quarter view, show the whole object without cropping."
+      }
+    },
+    {
+      "title": "Iron Helm",
+      "page_id": 3498,
+      "media_id": 6552,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-iron-helm.png",
+      "master_commit": "9f11d44194611ac9e4941e4ada545ea2d1c926bf",
+      "master_sha256": "6abacb348bc4a919bf0ac85f882a303650ded63fefd283174b3f9d6d7d1823e4",
+      "master_blob": "2dee028bea8ce48b79e82402c6b57980cba6387b",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 551 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated Angband fantasy catalog ink-free pencil illustration, Iron Helm. Weighty forged iron helmet for enclosing the head, rounded conical silhouette, broad cheek plates and a narrow opening rendered as deep charcoal, with rough metal hammer marks and rivets, no plume. Armor is empty, no person, no head, no display stand, no text. Single vignette, whole silhouette centered with spacious margin. Renaissance Leonardo-style antiquarian hard pencil and charcoal, crisp line edges, short fine dark tightly spaced hatching for shadow, warm sepia grayscale throughout. Fine visible stitched or engraved detail sharp enough for small size. No loose strokes, smudging, floor or projected shadow, border, props, no vignette, no baked paper or checkerboard: actual true alpha exterior. Centered three-quarter view, show the whole object without cropping."
+      }
+    },
+    {
+      "title": "Metal Cap",
+      "page_id": 3497,
+      "media_id": 6550,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-metal-cap.png",
+      "master_commit": "9f11d44194611ac9e4941e4ada545ea2d1c926bf",
+      "master_sha256": "5c79a718a2090ca7e40d08bfef2b5d62d9445cf1a89f6a8c98405eafca4506d0",
+      "master_blob": "067613fa11b6dc33fd080c5cfff68f4b9d80e96e",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2356 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated Angband fantasy catalog ink-free pencil illustration, Metal Cap. Simple shallow rounded skullcap forged from steel with a subtly turned rim, raised center ridge, very few rivets, minimal low silhouette, shown upside angled to reveal thickness and inside. Armor is empty, no person, no head, no display stand, no text. Single vignette, whole silhouette centered with spacious margin. Renaissance Leonardo-style antiquarian hard pencil and charcoal, crisp line edges, short fine dark tightly spaced hatching for shadow, warm sepia grayscale throughout. Fine visible stitched or engraved detail sharp enough for small size. No loose strokes, smudging, floor or projected shadow, border, props, no vignette, no baked paper or checkerboard: actual true alpha exterior. Centered three-quarter view, show the whole object without cropping."
+      }
+    },
+    {
+      "title": "Steel Helm",
+      "page_id": 3499,
+      "media_id": 6549,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-steel-helm.png",
+      "master_commit": "9f11d44194611ac9e4941e4ada545ea2d1c926bf",
+      "master_sha256": "2cd22d6c4a701b0630f95088c4549595f74f9da29dbadc22dfcdb1ea2eaa4ad7",
+      "master_blob": "78f42bee7c461d2a5bbeafea68f03033e1b10ae8",
+      "width": 1310,
+      "height": 1200,
+      "alpha": "Removed 644 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated Angband fantasy catalog ink-free pencil illustration, Steel Helm. Tall historically grounded medieval steel great helm with a long draped mail aventail protecting the shoulders, barrel shape and narrow eye slit, neatly punched ventilation holes, no horns, no crest. Armor is empty, no person, no head, no display stand, no text. Single vignette, whole silhouette centered with spacious margin. Renaissance Leonardo-style antiquarian hard pencil and charcoal, crisp line edges, short fine dark tightly spaced hatching for shadow, warm sepia grayscale throughout. Fine visible stitched or engraved detail sharp enough for small size. No loose strokes, smudging, floor or projected shadow, border, props, no vignette, no baked paper or checkerboard: actual true alpha exterior. Centered three-quarter view, show the whole object without cropping."
+      }
+    },
+    {
+      "title": "Hard Leather Cap of Thranduil",
+      "page_id": 3496,
+      "media_id": 6548,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-thranduil.png",
+      "master_commit": "9f11d44194611ac9e4941e4ada545ea2d1c926bf",
+      "master_sha256": "8cc76dde652daa1c1e6a7907169b7176c086482ed5b8e16c82e939bef36ddd61",
+      "master_blob": "f4c6fe940891976ab208f76345d363e7d6088598",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 375 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated Angband fantasy catalog ink-free pencil illustration, Hard Leather Cap of Thranduil. Noble forest hunter’s hardened leather cap, layered soft interior and slightly pointed raised forehead, understated leaf seam embossing and leather ear tabs, tiny ornamental clasp, all entirely monochrome. Elegant, functional and distinctly lower and more tailored than a battle helm. Armor is empty, no person, no head, no display stand, no text. Single vignette, whole silhouette centered with spacious margin. Renaissance Leonardo-style antiquarian hard pencil and charcoal, crisp line edges, short fine dark tightly spaced hatching for shadow, warm sepia grayscale throughout. Fine visible stitched or engraved detail sharp enough for small size. No loose strokes, smudging, floor or projected shadow, border, props, no vignette, no baked paper or checkerboard: actual true alpha exterior. Centered three-quarter view, show the whole object without cropping."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next inspect Helms #2674 in live Catalog TOC order and skip any verified images; retain documented holds.",
+  "next_in_order": "Continue Helms #2674 with the six remaining fixed artifact helms in the live TOC; retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -4253,16 +4367,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T10:00:30.520Z",
+    "verified_at": "2026-12-19T10:29:51.994Z",
     "pages": [
-      3678,
-      3680,
-      3683,
-      3684,
-      3686,
-      3687
+      2674,
+      3495,
+      3498,
+      3497,
+      3499,
+      3496
     ],
-    "art_commit": "830e8d848d4f5daf3e2335d6052202f432c0cdf6",
+    "art_commit": "9f11d44194611ac9e4941e4ada545ea2d1c926bf",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
