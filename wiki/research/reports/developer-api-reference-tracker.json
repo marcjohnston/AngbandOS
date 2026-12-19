@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T00:40:36.423Z",
+  "verified_at": "2026-12-19T01:07:39.963Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "fc680f2cbb2454408e3b8d1bcea90afb69641a04",
+    "sidebar_hash": "7b8455db89342aad6e308ca046c7235b8185fbd9",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "fc680f2cbb2454408e3b8d1bcea90afb69641a04"
+    "sidebar_content_hash": "7b8455db89342aad6e308ca046c7235b8185fbd9"
   },
   "legacy_templates": {
     "888": "article",
@@ -1933,6 +1933,141 @@
           "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
         ]
+      },
+      {
+        "title": "ProjectileGameConfiguration",
+        "slug": "projectile-game-configuration",
+        "wp_id": 5597,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5597&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Projectile.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ProjectileGraphicGameConfiguration",
+        "slug": "projectile-graphic-game-configuration",
+        "wp_id": 5598,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5598&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ProjectileGraphicGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ProjectileGraphic.cs",
+          "AngbandOS.Core/Singletons/Projectile.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ProjectileMonsterSpellGameConfiguration",
+        "slug": "projectile-monster-spell-game-configuration",
+        "wp_id": 5599,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5599&preview=true",
+        "status": "draft",
+        "members": 51,
+        "source_artifact": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+          "AngbandOS.Core/Singletons/MonsterSpell.cs",
+          "AngbandOS.Core/Models/Monster.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "CauseWoundsMonsterSpellGameConfiguration",
+        "slug": "cause-wounds-monster-spell-game-configuration",
+        "wp_id": 5600,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5600&preview=true",
+        "status": "draft",
+        "members": 42,
+        "source_artifact": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+          "AngbandOS.Core/Singletons/MonsterSpell.cs",
+          "AngbandOS.Core/Models/Monster.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ScriptMonsterSpellGameConfiguration",
+        "slug": "script-monster-spell-game-configuration",
+        "wp_id": 5601,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5601&preview=true",
+        "status": "draft",
+        "members": 40,
+        "source_artifact": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+          "AngbandOS.Core/Singletons/MonsterSpell.cs",
+          "AngbandOS.Core/Models/Monster.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "SummonMonsterSpellGameConfiguration",
+        "slug": "summon-monster-spell-game-configuration",
+        "wp_id": 5603,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5603&preview=true",
+        "status": "draft",
+        "members": 43,
+        "source_artifact": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+          "AngbandOS.Core/Singletons/MonsterSpell.cs",
+          "AngbandOS.Core/Models/Monster.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "SummonScriptGameConfiguration",
+        "slug": "summon-script-game-configuration",
+        "wp_id": 5602,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5602&preview=true",
+        "status": "draft",
+        "members": 9,
+        "source_artifact": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+        "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "VerifiedCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/SummonScript.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -1941,13 +2076,14 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ProjectileGameConfiguration",
-      "ProjectileGraphicGameConfiguration",
-      "ProjectileMonsterSpellGameConfiguration",
-      "CauseWoundsMonsterSpellGameConfiguration",
-      "ScriptMonsterSpellGameConfiguration",
-      "SummonMonsterSpellGameConfiguration",
-      "SummonScriptGameConfiguration"
+      "DamageLearnedKnowledgeGameConfiguration",
+      "DurationLearnedKnowledgeGameConfiguration",
+      "ExperienceLearnedKnowledgeGameConfiguration",
+      "RangeLearnedKnowledgeGameConfiguration",
+      "RechargeItemScriptGameConfiguration",
+      "RenderMessageScriptGameConfiguration",
+      "TeleportSelfScriptGameConfiguration",
+      "TimerScriptGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -1969,16 +2105,17 @@
       "wiki/api-reference/specialized-widget-activation-animation-api.json",
       "wiki/api-reference/race-class-and-outfit-configuration-api.json",
       "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
-      "wiki/api-reference/conditional-projectile-and-command-configuration-api.json"
+      "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
+      "wiki/api-reference/projectile-and-monster-spell-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
-      "verified_at": "2026-12-19T00:40:36.423Z",
+      "source": "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
+      "verified_at": "2026-12-19T01:07:39.963Z",
       "new_types": 7,
-      "new_members": 41,
-      "type_count": 103,
-      "member_count": 799,
-      "scope": "Seven source-verified configuration types: mapped spells, projectile scripts, Boolean conditionals, conditional scripts, and standard, store, and wizard commands. Validated against the C# declarations and consumers; no gameplay execution."
+      "new_members": 194,
+      "type_count": 110,
+      "member_count": 993,
+      "scope": "Seven source-verified projectile, graphic, monster spell and summoning configuration types. Checked exact declarations, shared monster casting metadata, target paths and runtime differences, without executing gameplay."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
