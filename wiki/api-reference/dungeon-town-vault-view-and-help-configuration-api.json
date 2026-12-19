@@ -1,0 +1,551 @@
+{
+  "schema": 1,
+  "scope": "Six framework dungeon, guardian, town, vault, view, and help configuration types. Public declarations, verified storage and runtime use; no stable SDK claim.",
+  "SourceCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+  "VerifiedCommitSha": "caee6e98ba9f9d19f989d16a234ec8eb95685e57",
+  "verified_source_blobs": {
+    "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs": "007fe3eba3e18369cb0669af115741514205b5ec",
+    "AngbandOS.Core/Singletons/Dungeon.cs": "bed552072f252d0eaf40ba7b7615f316f06d3de3",
+    "AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs": "411329479dd017d1790af4839b966bdf0d29edaf",
+    "AngbandOS.Core/Singletons/DungeonGuardian.cs": "0e1551c81238227153e14825b10c12c8ef6b3085",
+    "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs": "c85db25971f3ba61502f7beda70215123481ea25",
+    "AngbandOS.Core/Singletons/Town.cs": "bf20a6467b6d5bee213ef3c7ffb53be0b9f96ed5",
+    "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs": "18465e3cf8a539b1babff06b0f1d04b3d40123a3",
+    "AngbandOS.Core/Singletons/Vault.cs": "ba49a502bc3a7bf6fae13d0a3a37a088ebf53ef6",
+    "AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs": "408a33f01eb129060490ece6954978efb10f2716",
+    "AngbandOS.Core/Singletons/View.cs": "7cf8d409cb87b41a35c60ed34d8cfa7ec079e084",
+    "AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs": "f01fc5b75b6b2dd022e77ff91da36386dd97b766",
+    "AngbandOS.Core/Singletons/HelpGroup.cs": "93ad25386b4fa1862189cff16588f9c1ad07f809",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/DungeonGenerator.cs": "08348f0f0b0bdfaa5a6a22f57c99fee575eb8fa5",
+    "AngbandOS.Core/Models/StandardDungeonGenerator.cs": "fbc25a449fc3d43daa5e0453c6afe9b472eb9c75",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9"
+  },
+  "findings": [
+    "Town escort eligibility and unused-store-graveyard configuration values are not read by the constructor; runtime properties return constants true and false respectively.",
+    "Dungeon difficulty uses authored BaseOffset plus or minus a bounded random adjustment; actual runtime offset is separate from definition export.",
+    "Vault singleton copies all properties and uses an empty Bind; no arbitrary numeric category meanings inferred."
+  ],
+  "runtime_gameplay_tested": false,
+  "types": [
+    {
+      "title": "DungeonGameConfiguration",
+      "slug": "dungeon-game-configuration",
+      "decl": "public class DungeonGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "007fe3eba3e18369cb0669af115741514205b5ec",
+      "summary": "Configures a dungeon’s identity, relative difficulty, wilderness marker, and optional guardian and monster filter references.",
+      "remarks": "Binding resolves named dependencies. The actual offset is separately randomized and maintained as runtime state; JSON exports the authored BaseOffset. A base offset of four can produce an actual offset from zero through eight.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Dungeon.cs#L19-L31",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Dungeon.cs#L48-L63",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Dungeon.cs#L109-L143",
+          "Runtime implementation 3"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L4367-L4408",
+          "Wilderness identity and learned depth"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L4976-L4994",
+          "Depth and stair orientation"
+        ],
+        [
+          "AngbandOS.Core/Models/StandardDungeonGenerator.cs#L84-L92",
+          "Monster filter bias"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "BaseOffset",
+          "anchor": "baseoffset",
+          "line": 19,
+          "signature": "public virtual int BaseOffset { get; set; }",
+          "description": "Base difficulty offset before per-game variation. For a nonnegative base, the runtime rolls a magnitude from zero through the lesser of the base or 10, then chooses whether to add or subtract it."
+        },
+        {
+          "title": "BiasMonsterFilterName",
+          "anchor": "biasmonsterfiltername",
+          "line": 28,
+          "signature": "public virtual string? BiasMonsterFilterName { get; set; } = null;",
+          "description": "Optional repository key of a MonsterRaceFilter. Binding resolves it, and the dungeon generator supplies the bound filter as its dungeon bias. Null leaves no configured bias."
+        },
+        {
+          "title": "DungeonGuardianNames",
+          "anchor": "dungeonguardiannames",
+          "line": 36,
+          "signature": "public virtual string[]? DungeonGuardianNames { get; set; } = null;",
+          "description": "Optional array of dungeon guardian keys. Binding resolves each into a DungeonGuardian in the configured order."
+        },
+        {
+          "title": "MapSymbol",
+          "anchor": "mapsymbol",
+          "line": 44,
+          "signature": "public virtual string MapSymbol { get; set; }",
+          "description": "String used for the discovered dungeon’s wilderness marker; undiscovered entries use a question mark in the map renderer."
+        },
+        {
+          "title": "MaxLevel",
+          "anchor": "maxlevel",
+          "line": 52,
+          "signature": "public virtual int MaxLevel { get; set; }",
+          "description": "Maximum configured dungeon level, checked by stair and generation logic."
+        },
+        {
+          "title": "Name",
+          "anchor": "name",
+          "line": 60,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Full display name of the dungeon, separate from its repository key."
+        },
+        {
+          "title": "Shortname",
+          "anchor": "shortname",
+          "line": 68,
+          "signature": "public virtual string Shortname { get; set; }",
+          "description": "Short display name stored and exported separately from Name."
+        },
+        {
+          "title": "Tower",
+          "anchor": "tower",
+          "line": 76,
+          "signature": "public virtual bool Tower { get; set; } = false;",
+          "description": "Defaults to false. Tower orientation affects stair choice and the direction described for recall."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DungeonGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a dungeon’s identity, relative difficulty, wilderness marker, and optional guardian and monster filter references.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class DungeonGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#baseoffset\">BaseOffset</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#biasmonsterfiltername\">BiasMonsterFilterName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dungeonguardiannames\">DungeonGuardianNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#mapsymbol\">MapSymbol</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#maxlevel\">MaxLevel</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#shortname\">Shortname</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#tower\">Tower</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"baseoffset\"} -->\n<h3 class=\"wp-block-heading\" id=\"baseoffset\">BaseOffset</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int BaseOffset { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Base difficulty offset before per-game variation. For a nonnegative base, the runtime rolls a magnitude from zero through the lesser of the base or 10, then chooses whether to add or subtract it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L19\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"biasmonsterfiltername\"} -->\n<h3 class=\"wp-block-heading\" id=\"biasmonsterfiltername\">BiasMonsterFilterName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? BiasMonsterFilterName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional repository key of a MonsterRaceFilter. Binding resolves it, and the dungeon generator supplies the bound filter as its dungeon bias. Null leaves no configured bias.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L28\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dungeonguardiannames\"} -->\n<h3 class=\"wp-block-heading\" id=\"dungeonguardiannames\">DungeonGuardianNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? DungeonGuardianNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional array of dungeon guardian keys. Binding resolves each into a DungeonGuardian in the configured order.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L36\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"mapsymbol\"} -->\n<h3 class=\"wp-block-heading\" id=\"mapsymbol\">MapSymbol</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string MapSymbol { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>String used for the discovered dungeon’s wilderness marker; undiscovered entries use a question mark in the map renderer.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L44\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"maxlevel\"} -->\n<h3 class=\"wp-block-heading\" id=\"maxlevel\">MaxLevel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int MaxLevel { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Maximum configured dungeon level, checked by stair and generation logic.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L52\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Full display name of the dungeon, separate from its repository key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L60\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"shortname\"} -->\n<h3 class=\"wp-block-heading\" id=\"shortname\">Shortname</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Shortname { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Short display name stored and exported separately from Name.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L68\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"tower\"} -->\n<h3 class=\"wp-block-heading\" id=\"tower\">Tower</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Tower { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defaults to false. Tower orientation affects stair choice and the direction described for recall.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L76\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Binding resolves named dependencies. The actual offset is separately randomized and maintained as runtime state; JSON exports the authored BaseOffset. A base offset of four can produce an actual offset from zero through eight.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/Dungeon.cs#L19-L31\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/Dungeon.cs#L48-L63\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/Dungeon.cs#L109-L143\">Runtime implementation 3</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Game.cs#L4367-L4408\">Wilderness identity and learned depth</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Game.cs#L4976-L4994\">Depth and stair orientation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L84-L92\">Monster filter bias</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/08c2bce10b16e4b17cdb28be9ce89188b80772e7\">08c2bce</a>. C# visibility does not imply a stable SDK.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/Dungeon.cs",
+      "id": 5712,
+      "proof": {
+        "exact": true,
+        "source": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "draft": true,
+        "parent": true,
+        "template": true
+      }
+    },
+    {
+      "title": "DungeonGuardianGameConfiguration",
+      "slug": "dungeon-guardian-game-configuration",
+      "decl": "public class DungeonGuardianGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "411329479dd017d1790af4839b966bdf0d29edaf",
+      "summary": "Pairs a monster race with the level of a dungeon’s fixed guardian quest.",
+      "remarks": "A dungeon references guardian records by key. The guardian configuration is not a separate monster instance. Fixed quest setup uses the bound monster race and stores the configured level; random quest planning also checks fixed guardian depths relative to the dungeon offset.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/DungeonGuardian.cs#L12-L17",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/DungeonGuardian.cs#L38-L53",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L12213-L12226",
+          "Fixed guardian quest setup"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L12280-L12295",
+          "Random quest overlap check"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "MonsterRaceName",
+          "anchor": "monsterracename",
+          "line": 19,
+          "signature": "public virtual string MonsterRaceName { get; set; }",
+          "description": "Repository key resolved to a MonsterRace when the guardian is bound. This is a reference, not the displayed race name."
+        },
+        {
+          "title": "LevelFound",
+          "anchor": "levelfound",
+          "line": 27,
+          "signature": "public virtual int LevelFound { get; set; }",
+          "description": "Configured dungeon level recorded for the fixed quest. It is a level coordinate, not a spawn percentage."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DungeonGuardianGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Pairs a monster race with the level of a dungeon’s fixed guardian quest.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class DungeonGuardianGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#monsterracename\">MonsterRaceName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#levelfound\">LevelFound</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"monsterracename\"} -->\n<h3 class=\"wp-block-heading\" id=\"monsterracename\">MonsterRaceName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string MonsterRaceName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key resolved to a MonsterRace when the guardian is bound. This is a reference, not the displayed race name.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs#L19\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"levelfound\"} -->\n<h3 class=\"wp-block-heading\" id=\"levelfound\">LevelFound</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int LevelFound { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Configured dungeon level recorded for the fixed quest. It is a level coordinate, not a spawn percentage.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs#L27\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A dungeon references guardian records by key. The guardian configuration is not a separate monster instance. Fixed quest setup uses the bound monster race and stores the configured level; random quest planning also checks fixed guardian depths relative to the dungeon offset.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/DungeonGuardian.cs#L12-L17\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/DungeonGuardian.cs#L38-L53\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Game.cs#L12213-L12226\">Fixed guardian quest setup</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Game.cs#L12280-L12295\">Random quest overlap check</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/08c2bce10b16e4b17cdb28be9ce89188b80772e7\">08c2bce</a>. C# visibility does not imply a stable SDK.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/DungeonGuardian.cs",
+      "id": 5711,
+      "proof": {
+        "exact": true,
+        "source": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "draft": true,
+        "parent": true,
+        "template": true
+      }
+    },
+    {
+      "title": "TownGameConfiguration",
+      "slug": "town-game-configuration",
+      "decl": "public class TownGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "c85db25971f3ba61502f7beda70215123481ea25",
+      "summary": "Configures a town’s name, map character, starting eligibility, stores, and associated dungeon.",
+      "remarks": "Both unconsumed flags are retained here because they are public declarations. Setting either in a configuration does not change runtime behavior at this source pin.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Town.cs#L14-L24",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Town.cs#L85-L106",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Town.cs#L117-L149",
+          "Runtime implementation 3"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L4217-L4225",
+          "Initial town eligibility"
+        ],
+        [
+          "AngbandOS.Core/Models/StandardDungeonGenerator.cs#L1574-L1594",
+          "Unused lots consult runtime flag"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Char",
+          "anchor": "char",
+          "line": 16,
+          "signature": "public virtual char Char { get; set; }",
+          "description": "Configured ASCII character representing the town. Stored and exported as a char."
+        },
+        {
+          "title": "HousePrice",
+          "anchor": "houseprice",
+          "line": 21,
+          "signature": "public virtual int HousePrice { get; set; }",
+          "description": "Configured house price. The singleton stores and exports the integer; this declaration does not specify a purchase algorithm."
+        },
+        {
+          "title": "Name",
+          "anchor": "name",
+          "line": 26,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "The town’s display name."
+        },
+        {
+          "title": "StoreFactoryNames",
+          "anchor": "storefactorynames",
+          "line": 32,
+          "signature": "public virtual string[] StoreFactoryNames { get; set; }",
+          "description": "Ordered array of store factory keys. Binding resolves each one. Initialization creates corresponding stores, and export takes factory keys from the actual Stores array."
+        },
+        {
+          "title": "CanBeEscortedHere",
+          "anchor": "canbeescortedhere",
+          "line": 37,
+          "signature": "public virtual bool CanBeEscortedHere { get; set; } = true;",
+          "description": "Declared with default true. The pinned runtime does not consume the configuration value and instead exposes a constant true."
+        },
+        {
+          "title": "AllowStartupTown",
+          "anchor": "allowstartuptown",
+          "line": 42,
+          "signature": "public virtual bool AllowStartupTown { get; set; } = true;",
+          "description": "Defaults to true and is copied into the runtime. The initial town picker filters on this value."
+        },
+        {
+          "title": "DungeonName",
+          "anchor": "dungeonname",
+          "line": 48,
+          "signature": "public virtual string DungeonName { get; set; }",
+          "description": "Repository key of the dungeon associated with the town. The runtime resolves it during binding."
+        },
+        {
+          "title": "UnusedStoreLotsAreGraveyards",
+          "anchor": "unusedstorelotsaregraveyards",
+          "line": 53,
+          "signature": "public virtual bool UnusedStoreLotsAreGraveyards { get; set; } = false;",
+          "description": "Declared with default false. The current runtime hard-codes false rather than reading the configured value; JSON export therefore records the runtime value."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › TownGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a town’s name, map character, starting eligibility, stores, and associated dungeon.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class TownGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#char\">Char</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#houseprice\">HousePrice</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#storefactorynames\">StoreFactoryNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbeescortedhere\">CanBeEscortedHere</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#allowstartuptown\">AllowStartupTown</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dungeonname\">DungeonName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#unusedstorelotsaregraveyards\">UnusedStoreLotsAreGraveyards</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"char\"} -->\n<h3 class=\"wp-block-heading\" id=\"char\">Char</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual char Char { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Configured ASCII character representing the town. Stored and exported as a char.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"houseprice\"} -->\n<h3 class=\"wp-block-heading\" id=\"houseprice\">HousePrice</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int HousePrice { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Configured house price. The singleton stores and exports the integer; this declaration does not specify a purchase algorithm.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The town’s display name.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"storefactorynames\"} -->\n<h3 class=\"wp-block-heading\" id=\"storefactorynames\">StoreFactoryNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[] StoreFactoryNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Ordered array of store factory keys. Binding resolves each one. Initialization creates corresponding stores, and export takes factory keys from the actual Stores array.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L32\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbeescortedhere\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbeescortedhere\">CanBeEscortedHere</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool CanBeEscortedHere { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declared with default true. The pinned runtime does not consume the configuration value and instead exposes a constant true.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L37\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"allowstartuptown\"} -->\n<h3 class=\"wp-block-heading\" id=\"allowstartuptown\">AllowStartupTown</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AllowStartupTown { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defaults to true and is copied into the runtime. The initial town picker filters on this value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L42\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dungeonname\"} -->\n<h3 class=\"wp-block-heading\" id=\"dungeonname\">DungeonName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string DungeonName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key of the dungeon associated with the town. The runtime resolves it during binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L48\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"unusedstorelotsaregraveyards\"} -->\n<h3 class=\"wp-block-heading\" id=\"unusedstorelotsaregraveyards\">UnusedStoreLotsAreGraveyards</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool UnusedStoreLotsAreGraveyards { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declared with default false. The current runtime hard-codes false rather than reading the configured value; JSON export therefore records the runtime value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L53\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Both unconsumed flags are retained here because they are public declarations. Setting either in a configuration does not change runtime behavior at this source pin.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/Town.cs#L14-L24\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/Town.cs#L85-L106\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/Town.cs#L117-L149\">Runtime implementation 3</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Game.cs#L4217-L4225\">Initial town eligibility</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L1574-L1594\">Unused lots consult runtime flag</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/08c2bce10b16e4b17cdb28be9ce89188b80772e7\">08c2bce</a>. C# visibility does not imply a stable SDK.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/Town.cs",
+      "id": 5710,
+      "proof": {
+        "exact": true,
+        "source": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "draft": true,
+        "parent": true,
+        "template": true
+      }
+    },
+    {
+      "title": "VaultGameConfiguration",
+      "slug": "vault-game-configuration",
+      "decl": "public class VaultGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "18465e3cf8a539b1babff06b0f1d04b3d40123a3",
+      "summary": "Defines the public configuration data stored by the framework’s Vault singleton.",
+      "remarks": "The singleton copies all seven declared properties and serializes them again. Its Bind method is empty; validation and use of layout glyphs or rating are not established by this storage class.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Vault.cs#L12-L22",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Vault.cs#L25-L54",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Color",
+          "anchor": "color",
+          "line": 16,
+          "signature": "public virtual ColorEnum Color { get; set; } = ColorEnum.White;",
+          "description": "Display color metadata, initialized to ColorEnum.White. The runtime copies and re-exports it."
+        },
+        {
+          "title": "Name",
+          "anchor": "name",
+          "line": 21,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Name carried by the vault definition and JSON export."
+        },
+        {
+          "title": "Category",
+          "anchor": "category",
+          "line": 26,
+          "signature": "public virtual int Category { get; set; }",
+          "description": "Integer category metadata. The declaration does not define a public numeric enum or a universal category map."
+        },
+        {
+          "title": "Height",
+          "anchor": "height",
+          "line": 31,
+          "signature": "public virtual int Height { get; set; }",
+          "description": "Configured height of the layout. The runtime record stores the supplied integer as written."
+        },
+        {
+          "title": "Rating",
+          "anchor": "rating",
+          "line": 36,
+          "signature": "public virtual int Rating { get; set; }",
+          "description": "Integer vault difficulty rating metadata. This declaration does not establish how a generator weights it."
+        },
+        {
+          "title": "Text",
+          "anchor": "text",
+          "line": 41,
+          "signature": "public virtual string Text { get; set; }",
+          "description": "Text of the vault layout. The singleton preserves the string; the role of specific glyphs is not defined by this declaration."
+        },
+        {
+          "title": "Width",
+          "anchor": "width",
+          "line": 46,
+          "signature": "public virtual int Width { get; set; }",
+          "description": "Configured width of the layout. The runtime record stores the supplied integer as written."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › VaultGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines the public configuration data stored by the framework’s Vault singleton.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class VaultGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#category\">Category</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#height\">Height</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#rating\">Rating</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#text\">Text</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Display color metadata, initialized to ColorEnum.White. The runtime copies and re-exports it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Name carried by the vault definition and JSON export.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"category\"} -->\n<h3 class=\"wp-block-heading\" id=\"category\">Category</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Category { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Integer category metadata. The declaration does not define a public numeric enum or a universal category map.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"height\"} -->\n<h3 class=\"wp-block-heading\" id=\"height\">Height</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Height { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Configured height of the layout. The runtime record stores the supplied integer as written.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L31\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"rating\"} -->\n<h3 class=\"wp-block-heading\" id=\"rating\">Rating</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Rating { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Integer vault difficulty rating metadata. This declaration does not establish how a generator weights it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L36\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"text\"} -->\n<h3 class=\"wp-block-heading\" id=\"text\">Text</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Text { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text of the vault layout. The singleton preserves the string; the role of specific glyphs is not defined by this declaration.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L41\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Width { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Configured width of the layout. The runtime record stores the supplied integer as written.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L46\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The singleton copies all seven declared properties and serializes them again. Its Bind method is empty; validation and use of layout glyphs or rating are not established by this storage class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/Vault.cs#L12-L22\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/Vault.cs#L25-L54\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/08c2bce10b16e4b17cdb28be9ce89188b80772e7\">08c2bce</a>. C# visibility does not imply a stable SDK.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/Vault.cs",
+      "id": 5714,
+      "proof": {
+        "exact": true,
+        "source": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "draft": true,
+        "parent": true,
+        "template": true
+      }
+    },
+    {
+      "title": "ViewGameConfiguration",
+      "slug": "view-game-configuration",
+      "decl": "public class ViewGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "408a33f01eb129060490ece6954978efb10f2716",
+      "summary": "Configures which widgets participate in a framework view.",
+      "remarks": "The view uses the bound widget array for refresh and invalidation. It stores the original names and re-exports those references, rather than embedding widget definitions in its JSON.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/View.cs#L25-L52",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/View.cs#L56-L84",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/View.cs#L89-L144",
+          "Runtime implementation 3"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "WidgetNames",
+          "anchor": "widgetnames",
+          "line": 13,
+          "signature": "public virtual string[] WidgetNames { get; set; }",
+          "description": "Array of widget repository keys. Binding resolves them to widget instances and selects those with CanPoke for the focused rendering and cursor-update paths."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ViewGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures which widgets participate in a framework view.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ViewGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#widgetnames\">WidgetNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"widgetnames\"} -->\n<h3 class=\"wp-block-heading\" id=\"widgetnames\">WidgetNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[] WidgetNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Array of widget repository keys. Binding resolves them to widget instances and selects those with CanPoke for the focused rendering and cursor-update paths.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The view uses the bound widget array for refresh and invalidation. It stores the original names and re-exports those references, rather than embedding widget definitions in its JSON.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/View.cs#L25-L52\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/View.cs#L56-L84\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/View.cs#L89-L144\">Runtime implementation 3</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/08c2bce10b16e4b17cdb28be9ce89188b80772e7\">08c2bce</a>. C# visibility does not imply a stable SDK.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/View.cs",
+      "id": 5716,
+      "proof": {
+        "exact": true,
+        "source": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "draft": true,
+        "parent": true,
+        "template": true
+      }
+    },
+    {
+      "title": "HelpGroupGameConfiguration",
+      "slug": "help-group-game-configuration",
+      "decl": "public class HelpGroupGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "f01fc5b75b6b2dd022e77ff91da36386dd97b766",
+      "summary": "Carries the display title and sort metadata for a group of help entries.",
+      "remarks": "The runtime copies both values and re-exports them through the same configuration type. There is no additional dependency resolution in the group’s Bind method.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/HelpGroup.cs#L12-L24",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/HelpGroup.cs#L28-L40",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "SortIndex",
+          "anchor": "sortindex",
+          "line": 16,
+          "signature": "public virtual int SortIndex { get; set; }",
+          "description": "Integer display-order metadata exposed by the runtime group. The storage class does not define tie behavior."
+        },
+        {
+          "title": "Title",
+          "anchor": "title",
+          "line": 21,
+          "signature": "public virtual string Title { get; set; }",
+          "description": "Display title for the help group, distinct from the singleton key."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › HelpGroupGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Carries the display title and sort metadata for a group of help entries.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class HelpGroupGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#sortindex\">SortIndex</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#title\">Title</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"sortindex\"} -->\n<h3 class=\"wp-block-heading\" id=\"sortindex\">SortIndex</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int SortIndex { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Integer display-order metadata exposed by the runtime group. The storage class does not define tie behavior.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"title\"} -->\n<h3 class=\"wp-block-heading\" id=\"title\">Title</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Title { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Display title for the help group, distinct from the singleton key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime copies both values and re-exports them through the same configuration type. There is no additional dependency resolution in the group’s Bind method.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/HelpGroup.cs#L12-L24\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core/Singletons/HelpGroup.cs#L28-L40\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/08c2bce10b16e4b17cdb28be9ce89188b80772e7/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/08c2bce10b16e4b17cdb28be9ce89188b80772e7\">08c2bce</a>. C# visibility does not imply a stable SDK.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/HelpGroup.cs",
+      "id": 5715,
+      "proof": {
+        "exact": true,
+        "source": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "draft": true,
+        "parent": true,
+        "template": true
+      }
+    }
+  ]
+}
