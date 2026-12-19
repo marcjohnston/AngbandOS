@@ -5194,10 +5194,518 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "An immense ancient green dragon, one calm reptile in a low profile facing left, heavy crocodilian face and long exposed sinuous flank, wing bent high and back exposing the shoulder and hip. Tail curves diagonally upward on the right. The outer scale faces of cheek, neck, shoulder, torso, hind leg and tail have a readily identifiable but restrained fern-green pencil wash somewhat more clearly green than the highlights. Warm gray-brown sepia everywhere else, including horns, claws, underside and wings. A slender wisp near the nostril may suggest vapor in sepia, no colored cloud or scenery. Entire animal visible."
       }
+    },
+    {
+      "title": "ancient multi-hued dragon",
+      "page_id": 6137,
+      "media_id": 6680,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancient-multi-hued-dragon.png",
+      "master_commit": "ebd5d1c311fb0f202e022330d0d55417abf05d28",
+      "master_sha256": "e115e586b94e8227081d9759f9f808189a6cb511bacf9f1cef8c89d0b28e227a",
+      "master_blob": "31900687b4ed5d5f764769a7033bff2d37fe2b76",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 3326 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Multi-Hued exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 5655/6336 (89.3%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Multi-Hued",
+        "swatches": [
+          "#D0C0AF",
+          "#BFA36E",
+          "#AA8B54",
+          "#8C7044",
+          "#6C5835",
+          "#CBADA5",
+          "#B98777",
+          "#A26F5F",
+          "#835646",
+          "#6C4640",
+          "#C9B7CB",
+          "#AB92B0",
+          "#947899",
+          "#765E7B",
+          "#5A4863",
+          "#BECBD0",
+          "#A3B5BF",
+          "#879EAE",
+          "#6E8293",
+          "#566774",
+          "#C3C8A5",
+          "#A9B48D",
+          "#929E77",
+          "#79865F",
+          "#606D4D",
+          "#D5C7AC"
+        ],
+        "mask_polygons_native": "55,245 101,206 170,170 230,165 276,170 324,197 307,261 245,290 192,281 158,285 113,307 55,317|312,165 372,113 430,115 478,144 528,194 569,252 583,321 566,391 542,446 521,499 504,552 468,612 418,679 360,707 310,681 283,640 281,566 300,496 353,408 398,333 384,266 346,235|528,501 593,477 655,460 725,434 797,420 895,403 989,417 1092,420 1166,456 1248,487 1313,525 1370,573 1438,607 1483,667 1514,729 1519,808 1488,878 1447,926 1378,971 1298,1000 1217,1012 1116,1010 996,998 890,983 794,950 722,923 648,916 569,938 538,964 538,983 502,962 506,918 545,868 610,839 713,825 809,837 917,863 1025,871 1116,866 1219,823 1298,782 1361,736 1361,683 1303,667 1255,657 1205,657 1176,698 1169,746 1123,782 1085,811 991,832 960,806 1001,765 1018,727 979,671 960,631 898,636 840,657 780,681 725,719 665,734 612,693 562,669 538,621|278,710 358,691 422,664 478,631 526,633 578,655 617,705 650,753 646,796 600,830 554,851 461,859 370,885 283,909 226,914 192,897 226,839 245,770|74,791 113,760 149,722 187,719 235,734 240,770 209,815 185,844 120,866 55,880 34,861",
+        "source_classifier": "(u.r-u.b<41/255 || (2*u.g-u.r-u.b)>-1/255 || u.g-u.b<15/255 || u.r-u.b>63/255)",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 89.3,
+        "representative_samples": [
+          [
+            "24x24+377+153",
+            575,
+            576
+          ],
+          [
+            "24x24+456+240",
+            489,
+            576
+          ],
+          [
+            "24x24+350+537",
+            515,
+            576
+          ],
+          [
+            "24x24+504+640",
+            567,
+            576
+          ],
+          [
+            "24x24+722+544",
+            430,
+            576
+          ],
+          [
+            "24x24+787+602",
+            556,
+            576
+          ],
+          [
+            "24x24+1001+607",
+            576,
+            576
+          ],
+          [
+            "24x24+1154+525",
+            450,
+            576
+          ],
+          [
+            "24x24+1315+647",
+            399,
+            576
+          ],
+          [
+            "24x24+1313+854",
+            576,
+            576
+          ],
+          [
+            "24x24+926+904",
+            522,
+            576
+          ]
+        ],
+        "individual_scale_face_hue_samples": [
+          {
+            "points": [
+              [
+                437,
+                216
+              ],
+              [
+                478,
+                213
+              ],
+              [
+                506,
+                235
+              ],
+              [
+                521,
+                283
+              ],
+              [
+                494,
+                297
+              ],
+              [
+                463,
+                281
+              ]
+            ],
+            "counts": {
+              "gold": 313,
+              "russet": 1914,
+              "green": 595,
+              "neutral": 7,
+              "base_sepialine": 420,
+              "violet": 1099,
+              "blue": 33
+            }
+          },
+          {
+            "points": [
+              [
+                660,
+                540
+              ],
+              [
+                701,
+                530
+              ],
+              [
+                756,
+                535
+              ],
+              [
+                785,
+                566
+              ],
+              [
+                751,
+                585
+              ],
+              [
+                684,
+                592
+              ]
+            ],
+            "counts": {
+              "green": 923,
+              "violet": 768,
+              "russet": 2086,
+              "blue": 97,
+              "base_sepialine": 682,
+              "gold": 870,
+              "neutral": 30
+            }
+          },
+          {
+            "points": [
+              [
+                960,
+                578
+              ],
+              [
+                986,
+                559
+              ],
+              [
+                1027,
+                571
+              ],
+              [
+                1056,
+                604
+              ],
+              [
+                1049,
+                643
+              ],
+              [
+                1022,
+                645
+              ],
+              [
+                991,
+                616
+              ]
+            ],
+            "counts": {
+              "russet": 1661,
+              "base_sepialine": 147,
+              "green": 1330,
+              "violet": 1059,
+              "gold": 210,
+              "blue": 497,
+              "neutral": 3
+            }
+          },
+          {
+            "points": [
+              [
+                1238,
+                866
+              ],
+              [
+                1279,
+                842
+              ],
+              [
+                1325,
+                827
+              ],
+              [
+                1339,
+                851
+              ],
+              [
+                1332,
+                887
+              ],
+              [
+                1279,
+                916
+              ],
+              [
+                1248,
+                904
+              ]
+            ],
+            "counts": {
+              "base_sepialine": 1014,
+              "russet": 1409,
+              "gold": 1393,
+              "green": 965,
+              "neutral": 89,
+              "violet": 639,
+              "blue": 354
+            }
+          }
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One immense multi-hued dragon from an original fantasy bestiary, peacefully resting on a low crouch with broad diamond-shaped scales, fanlike wings held behind it, its head to the left, a thick curving neck and looping tail. Render overlapping LARGE scales with distinctive inked edges to make the colors visible at thumbnail size. In EVERY outer scale face at once, quietly mingle diluted pigments of dusty blue, dull violet, small muted russet, weathered gold and moss green. Each individual scale contains blurred interwoven specks and feathered washes of several recognizable hues, like several crushed mineral pigments touched together on wet paper, not a smooth rainbow stripe, not solid blue on one scale and orange on the next, no hard borders, no iridescent gloss. Do not mix all the pigments to mud. Allow the small hues to alternate placement within individual scales. All wings, belly plates, horns, claws and spines remain warm brown sepia pencil. No sparks or objects around it."
+      }
+    },
+    {
+      "title": "ancient red dragon",
+      "page_id": 6129,
+      "media_id": 6677,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancient-red-dragon.png",
+      "master_commit": "ebd5d1c311fb0f202e022330d0d55417abf05d28",
+      "master_sha256": "a6e9c7f0d4f40fd5e25058dd7e659abbe92233520c28ba63688177f609f60913",
+      "master_blob": "f3c190426f1bfb1e47be46071dbf80f374078a51",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 4183 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Red exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 5280/5760 (91.7%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "mask_polygons_native": "47,371 75,305 130,249 188,188 252,164 327,150 410,119 482,119 538,152 585,211 629,297 621,346 557,416 499,474 438,502 419,457 444,394 463,308 449,244 402,238 346,258 305,286 261,327 183,360 116,399 61,419|491,371 585,308 649,322 729,371 784,444 796,496 757,538 773,593 801,657 796,726 707,740 618,754 521,746 449,773 355,796 288,782 280,743 324,687 402,643 455,604 468,554 463,493|784,374 854,338 931,316 1026,319 1128,341 1181,388 1231,416 1258,468 1270,521 1233,579 1239,635 1292,676 1267,704 1184,707 1078,707 992,699 942,671 962,646 1045,626 1062,596 1037,563 987,552 945,499 912,510 859,593 798,638 773,582 779,516 759,457|1245,419 1303,457 1378,460 1452,468 1547,499 1635,532 1696,577 1744,640 1752,704 1727,759 1677,807 1588,843 1508,865 1391,865 1272,854 1159,832 1037,812 915,798 782,826 729,848 771,807 859,773 959,751 1059,746 1150,762 1264,762 1375,768 1483,748 1574,721 1633,685 1608,662 1522,657 1447,640 1380,621 1311,615 1250,601|44,740 86,690 152,640 202,610 241,590 272,532 302,507 330,535 322,604 286,660 258,696 186,721 141,757 64,762",
+        "source_classifier": "u.r-u.g>=28/255 && (u.r+u.b-2*u.g)>=11/255",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 91.7,
+        "representative_samples": [
+          [
+            "24x24+154+296",
+            499,
+            576
+          ],
+          [
+            "24x24+451+215",
+            546,
+            576
+          ],
+          [
+            "24x24+501+340",
+            478,
+            576
+          ],
+          [
+            "24x24+548+526",
+            572,
+            576
+          ],
+          [
+            "24x24+639+623",
+            534,
+            576
+          ],
+          [
+            "24x24+892+445",
+            405,
+            576
+          ],
+          [
+            "24x24+1075+498",
+            564,
+            576
+          ],
+          [
+            "24x24+1199+434",
+            548,
+            576
+          ],
+          [
+            "24x24+1526+553",
+            569,
+            576
+          ],
+          [
+            "24x24+1501+778",
+            565,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One ancient red dragon in original natural-history style: a broad neck leaning forward, deep-backed body resting along the ground, heavy forelegs, enormous folded wings angled backward and tail swept in an S arc. The cheeks, thick neck, shoulder, flank and outside tail scales carry a muted light rust-red or brick-rose wash, with pencil scale edges and detailed hatching. Belly scutes, horns, claws and thin wing membrane stay warm gray sepia. Quiet animal pose, no flame or attack; heat can be implied by shape and not by a halo."
+      }
+    },
+    {
+      "title": "ancient spider",
+      "page_id": 6075,
+      "media_id": 6675,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancient-spider.png",
+      "master_commit": "ebd5d1c311fb0f202e022330d0d55417abf05d28",
+      "master_sha256": "ddf3e9e1bec764db9b27c31eee65c9343f478b0bdc10ac456f7409765b8826fe",
+      "master_blob": "b0a6437b668bb4998d43c8b7aed18180dc427cf4",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 82748 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Single vast ancient spider as a Renaissance animal study, with exactly eight long gnarled hairy legs and aged patterned carapace with a slightly worn, ridged texture. A view from above and slightly from the side, unlike a symmetrical frontal spider. Legs extend in an uneven arrangement in quiet stillness with each joint drawn clearly. The silhouette alone should convey great age. No web, ruins, prey or surroundings. Warm gray-brown sepia only."
+      }
+    },
+    {
+      "title": "ancient white dragon",
+      "page_id": 6082,
+      "media_id": 6678,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancient-white-dragon.png",
+      "master_commit": "ebd5d1c311fb0f202e022330d0d55417abf05d28",
+      "master_sha256": "17618688432eda64130213cd8dd50cfe90313326907d0e04cfb4036f6d27086f",
+      "master_blob": "c73136606603f962f3ce3e31bd4b688ffd1ba604",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 11879 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; White exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 5116/5760 (88.8%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "mask_polygons_native": "763,199 794,120 835,84 883,65 946,58 1015,74 1066,103 1106,125 1104,165 1073,170 1034,173 996,175 943,197 910,225 886,257 888,283 924,341 962,374 979,429 950,475 917,508 859,523 823,494 802,463 797,422 814,377 816,324 790,285 763,276|766,456 826,427 881,429 941,468 960,530 934,590 902,609 876,647 890,700 917,767 948,827 996,871 998,906 948,914 888,899 842,873 816,815 797,755 768,703 749,659 725,604 727,537|674,549 739,540 766,592 761,650 744,700 722,760 670,820 650,861 677,885 698,909 655,914 595,911 535,899 504,863 506,811 523,741 554,686 581,633 619,585|1054,432 1094,448 1106,516 1085,573 1075,638 1073,698 1092,770 1123,839 1174,875 1186,904 1145,921 1087,909 1037,885 1010,837 1003,777 989,722 994,652 1006,590 1022,525|168,815 206,767 264,741 331,727 403,693 473,664 528,652 566,645 581,688 542,741 478,787 422,823 353,842 286,851 242,873 233,904 286,928 360,947 434,952 521,957 581,945 658,930 739,926 823,933 890,954 953,986 977,1012 914,988 842,976 763,981 679,990 581,1007 478,1014 394,1017 302,1010 233,998 180,976 144,933 132,875",
+        "source_classifier": "u.r-u.b<=21/255 && u.r-u.g<=13/255",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 88.8,
+        "representative_samples": [
+          [
+            "24x24+977+89",
+            558,
+            576
+          ],
+          [
+            "24x24+809+237",
+            568,
+            576
+          ],
+          [
+            "24x24+859+357",
+            567,
+            576
+          ],
+          [
+            "24x24+835+480",
+            530,
+            576
+          ],
+          [
+            "24x24+821+647",
+            542,
+            576
+          ],
+          [
+            "24x24+588+724",
+            566,
+            576
+          ],
+          [
+            "24x24+307+770",
+            547,
+            576
+          ],
+          [
+            "24x24+247+899",
+            168,
+            576
+          ],
+          [
+            "24x24+586+957",
+            552,
+            576
+          ],
+          [
+            "24x24+1030+712",
+            518,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One immense ancient WHITE dragon in a fresh original graphite study. High alert sitting pose with two partly spread angled wings, curling neck, a pair of thin curved horns, one long heavy tail, not a recolor of another dragon. The broad outside scales read clearly white and frost-encrusted: light neutral ivory-white frost on the faces with finely etched gray graphite grooves, not blue or reflective metal. Preserve warm gray-brown sepia wing membranes, horns, foot claws and underside. No iceberg or drifting exterior snow, just the animal."
+      }
+    },
+    {
+      "title": "Angamaitë of Umbar",
+      "page_id": 5775,
+      "media_id": 6679,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-angamaite-of-umbar.png",
+      "master_commit": "ebd5d1c311fb0f202e022330d0d55417abf05d28",
+      "master_sha256": "14aa26c322d4c96c00f59516193fca31d8005b4df64b2de923b9f1a1b30ee52c",
+      "master_blob": "a0ebf172c32d6f29835e4aec18056bf8d446c7a7",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 865 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original late-medieval fantasy portrait study of a stern maritime Númenórean sea lord, Angamaitë of Umbar from a Tolkien-inspired game bestiary (no film reference). Standing full figure in a layered travel cloak with rope-knot woven trim and a heavy leather belt. Long weathered coat, wind-swept dark hair, one bare hand holding the cloak closed, side-facing quiet and dignified stance. No weapons, heraldry, ship, or scenery. Warm gray-brown sepia only."
+      }
+    },
+    {
+      "title": "apprentice",
+      "page_id": 5342,
+      "media_id": 6676,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-apprentice.png",
+      "master_commit": "ebd5d1c311fb0f202e022330d0d55417abf05d28",
+      "master_sha256": "cdd2da615fcfb2e2d5b351cd14f3cc0ff24d5afc6ec0085d83dafe6d46629196",
+      "master_blob": "b688cb56ef840a54148a38fb0bca93eb837da2ee",
+      "width": 1226,
+      "height": 1283,
+      "alpha": "Removed 4813 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One young adult wizard apprentice in a simple short wool travel robe and plain soft cap in an original medieval fantasy bestiary. Caught pausing to gather several small sticks, little dried leaves and a pebble spilling from a loose open satchel. A small handful of items lie directly by the shoes, no ground or scenery. Alert concentrated comic expression, unique crooked pose unlike a priest. Use warm gray-brown sepia only, no color accents."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: ancient multi-hued dragon #6137, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: archlich #6170, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -5285,14 +5793,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T13:33:00.370Z",
+    "verified_at": "2026-12-19T14:05:11.431Z",
     "pages": [
-      6127,
-      6081,
-      6128,
-      6084
+      6137,
+      6129,
+      6075,
+      6082,
+      5775,
+      5342
     ],
-    "art_commit": "c0a604289ddc36e462096d5a875b9f77f5338a02",
+    "art_commit": "ebd5d1c311fb0f202e022330d0d55417abf05d28",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
