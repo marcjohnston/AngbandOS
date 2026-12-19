@@ -7779,6 +7779,101 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6751&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Hengband-NJSLYR",
+      "slug": "hengband-njslyr",
+      "wp_id": 6768,
+      "disposition": "qa-draft-linked",
+      "author": "dplusplus",
+      "current_maintainer": null,
+      "current_version": "0.0.1 (last verified public release)",
+      "release_date": "2011-06-24",
+      "release_date_precision": "June 24, 2011 (author’s public 0.0.1 announcement)",
+      "last_maintained_date": "2012-12-02",
+      "last_maintenance_evidence": "December 2, 2012 (latest source commit checked; not a new release)",
+      "parent_variant": "Hengband 1.7.2",
+      "classification": "Distinct source-backed variant with creator release evidence",
+      "github_repository": "https://github.com/dplusplus/hengband_njslyr",
+      "source_commit": "dea42eaf236f4e15ed20a5378ae8884407377695",
+      "description": "A Japanese Ninja Slayer parody patch for Hengband 1.7.2, with renamed towns, two unique monsters, and an additional late-game Ninja ability.",
+      "notable_differences": [
+        "Setting and character flavor: Telmora and Morivant are recast as Neo Saitama and Kyoto. The author also added tailored text for the Combat personality and Ninja class, and a different label for female android characters.",
+        "New encounters and a late-game ability: The author’s release README describes two additional unique monsters and a new technique for a level-50 Ninja. This is more than a translation of existing text."
+      ],
+      "sources": [
+        {
+          "label": "Author’s June 2011 release announcement",
+          "url": "https://dplusplus.hatenablog.com/entry/20110624/p1"
+        },
+        {
+          "label": "Original release commit",
+          "url": "https://github.com/dplusplus/hengband_njslyr/commit/339676307389d2e70d8d0913639c880649d074e7"
+        },
+        {
+          "label": "Project README and documented changes",
+          "url": "https://github.com/dplusplus/hengband_njslyr/blob/dea42eaf236f4e15ed20a5378ae8884407377695/readme_njslyr.txt"
+        },
+        {
+          "label": "Author’s 0.0.2 development note",
+          "url": "https://dplusplus.hatenablog.com/entry/20120110/p1"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/hengband-njslyr.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6768&preview=true",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Ormeq",
+      "slug": "ormeq",
+      "wp_id": 6767,
+      "disposition": "qa-draft-linked",
+      "author": "EliteIntegrity (release announcement)",
+      "current_maintainer": null,
+      "current_version": "0.1.0 (first documented Windows x64 release)",
+      "release_date": "2026-10-21",
+      "release_date_precision": "October 21, 2026 (creator announcement and public source)",
+      "last_maintained_date": "2026-10-21",
+      "last_maintenance_evidence": "October 21, 2026 (latest verified source snapshot)",
+      "parent_variant": "FrogComposband",
+      "classification": "Distinct source-backed variant with creator release evidence",
+      "github_repository": "https://github.com/DonLos1776/Ormeq",
+      "source_commit": "f26f77bdc71203302fbeca5da780f8fea9a2047b",
+      "description": "A FrogComposband fork with an original setting shared with Ammerow, an SDL3 interface, a persistent quest journal, and a panel that explains combat results.",
+      "notable_differences": [
+        "Quest journal and new setting: The journal records actual quest rewards and known failure reasons, and keeps those records across saves. Revised dialogue, place names, and descriptions connect the quests to Ormeq’s own setting.",
+        "The Reckoner: The optional panel and recent history explain recorded combat and other resolved effects. Reviewing a result does not reroll it, reveal hidden information, or spend a turn.",
+        "SDL3 presentation: The project offers ASCII, hybrid, and full-tile modes with glyph fallbacks. Mouse and keyboard navigation, resizable windows, zoom and independent sound controls are part of the documented release."
+      ],
+      "sources": [
+        {
+          "label": "Creator’s October 21 release announcement",
+          "url": "https://www.reddit.com/r/roguelikes/comments/1x1msio/ammerow_lands_beyond_a_free_angband_fork_with/"
+        },
+        {
+          "label": "Initial public source snapshot",
+          "url": "https://github.com/DonLos1776/Ormeq/commit/88daa67bacec602810b1e60ac98ef05e17792076"
+        },
+        {
+          "label": "0.1.0 release notes",
+          "url": "https://github.com/DonLos1776/Ormeq/blob/f26f77bdc71203302fbeca5da780f8fea9a2047b/RELEASE_NOTES.md"
+        },
+        {
+          "label": "Official play guide at the source revision",
+          "url": "https://github.com/DonLos1776/Ormeq/blob/f26f77bdc71203302fbeca5da780f8fea9a2047b/PLAYING.md"
+        },
+        {
+          "label": "Ormeq quest source record",
+          "url": "https://github.com/DonLos1776/Ormeq/blob/f26f77bdc71203302fbeca5da780f8fea9a2047b/lib/edit/q_ormeq.txt"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/ormeq.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6767&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7820,7 +7915,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T19:35:59.036Z",
+  "last_qa_verification": "2026-12-19T20:05:53.670Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -9195,6 +9290,23 @@
     ],
     "next": [
       "Continue source-discovery roster checks without making separate profiles for ports, aliases, or unverified plans."
+    ]
+  },
+  "batch_81": {
+    "scope": "Verified and linked Hengband-NJSLYR and Ormeq from creator announcements and source",
+    "page_ids": [
+      6768,
+      6767
+    ],
+    "canonical_count": 166,
+    "sidebar_content_hash_at_write": "3ec46b93e744d5b75431fbbd8b71e0a94d482c34",
+    "verification": "Exact QA drafts and rendered text verified, both indexes read back. Ormeq original Windows link not separately verified; no runtime play claimed.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/hengband-njslyr.md",
+      "wiki/articles/angband-variants-directory/ormeq.md"
+    ],
+    "next": [
+      "Compare source and author evidence for MITZEband-Old, siegband, frogcustom, rhengband and keigensouband. Keep Borg-only and add-on projects out of the game-variant count unless independent game changes are proven."
     ]
   }
 }
