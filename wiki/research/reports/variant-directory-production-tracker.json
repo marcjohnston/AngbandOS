@@ -7590,6 +7590,60 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6687&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Bakabakaband",
+      "slug": "bakabakaband",
+      "wp_id": 6707,
+      "disposition": "qa-draft-linked",
+      "author": "Deskull / Sikabane Works",
+      "current_maintainer": "Deskull (deskull-m)",
+      "current_version": "0.0.4.1 Alpha, December 19, 2026",
+      "release_date": "2021-03-31",
+      "release_date_precision": "Exact day, creator’s listing and first packaged alpha match.",
+      "last_maintained_date": "2026-12-19",
+      "last_maintenance_evidence": "December 19, 2026 (verified release)",
+      "parent_variant": "Hengband 3.0.0-era source; experiments revisit earlier D’angband",
+      "classification": "Distinct Hengband fork with developer packages.",
+      "official_website": "https://deskull-m.github.io/bakabakaband/",
+      "github_repository": "https://github.com/deskull-m/bakabakaband",
+      "source_commit": "be02c6ba47520661505d8d9ffe76b31d3f075d2f",
+      "description": "Deskull’s experimental Hengband variant mixes crossover comedy with resurrections after defeat and the option to play as a monster.",
+      "notable_differences": [
+        "Defeat is not necessarily permanent: The author describes an optional resurrection mechanic with a progress penalty. Alpha 0.0.4.0 makes the revived character resume three days later at the starting time.",
+        "Playable monsters: Alpha 0.0.2.0 introduced an option to start the dungeon as a monster, separate from the usual character creation route."
+      ],
+      "sources": [
+        {
+          "label": "Deskull’s project description, history and debut date",
+          "url": "https://game-creators.camp/games/47568561/Bakabakaband"
+        },
+        {
+          "label": "First packaged alpha",
+          "url": "https://github.com/deskull-m/bakabakaband/releases/tag/0.0.0.Alpha1"
+        },
+        {
+          "label": "Playable monsters announcement",
+          "url": "https://github.com/deskull-m/bakabakaband/releases/tag/0.0.2.0"
+        },
+        {
+          "label": "Resurrection timing change",
+          "url": "https://github.com/deskull-m/bakabakaband/releases/tag/0.0.4.0"
+        },
+        {
+          "label": "Latest verified alpha",
+          "url": "https://github.com/deskull-m/bakabakaband/releases/tag/0.0.4.1"
+        },
+        {
+          "label": "Pinned release source",
+          "url": "https://github.com/deskull-m/bakabakaband/tree/be02c6ba47520661505d8d9ffe76b31d3f075d2f"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/bakabakaband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6707&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7631,7 +7685,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T14:16:45.969Z",
+  "last_qa_verification": "2026-12-19T17:32:17.922Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -8932,6 +8986,21 @@
     ],
     "next": [
       "Review Bakabakaband’s author material for a surviving source, and the remaining Tangaria lead rows (including CAngband, iband, GeorgePits, Quenta and Yakband) before closing the scoped roster."
+    ]
+  },
+  "batch_76": {
+    "scope": "Rescued relocated primary source and package history for Bakabakaband",
+    "page_ids": [
+      6707
+    ],
+    "canonical_count": 162,
+    "sidebar_content_hash_at_write": "a00982dd75ea87dbcc07f98be1f183bcc6323051",
+    "verification": "Draft and breadcrumb rendered, index and sidebar exact readback. Creator’s listing matches March 2021 packaged alpha; current 0.0.4.1 Alpha checked and tag peeled to source commit.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/bakabakaband.md"
+    ],
+    "next": [
+      "Review CAngband, iband, GeorgePits, Quenta and Yakband from Tangaria’s candidate table. Record other unsupported roster leads explicitly instead of inventing playable changes."
     ]
   }
 }
