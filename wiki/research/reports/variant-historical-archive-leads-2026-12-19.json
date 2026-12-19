@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T21:39:14.463Z",
+  "checked": "2026-12-19T22:06:45.835Z",
   "method": "Creator-controlled branch compare for MITZEband; repository identities and branch evidence; archive and legacy-link checks for held candidates.",
   "documented": {
     "name": "MITZEband",
@@ -11,12 +11,6 @@
     "diff_commits": 42
   },
   "holds": [
-    {
-      "name": "FFVIIband",
-      "source": "https://www.roguebasin.com/index.php/FFVIIband",
-      "lead": "RogueBasin attributes the fork to Ambigore and describes its reskinned ancestry and item mechanics from the README. Its external FFVII Citadel download page did not resolve. The 1.03 and 1.0.3 strings differ across secondary pages; defer date/version and publication until original package or a contemporary archive is reachable.",
-      "historical_url": "http://www.ff7citadel.com/downloads/games.shtml"
-    },
     {
       "name": "Flavorband",
       "source": "https://www.roguebasin.com/index.php/Flavor_Angband",
@@ -32,6 +26,16 @@
       "name": "keigensouband",
       "source": "https://github.com/Cryomaniac13/hengband-touhou-katteban-en/compare/main...Jailbear:main",
       "lead": "Comparison confirms only two fork commits: Windows build scripts and the author-labeled experimental experience factor. No independently verified game package or version identifier. Retain as a source experiment, not a completed release/profile."
+    }
+  ],
+  "recovered": [
+    {
+      "name": "FFVIIband",
+      "id": 6833,
+      "source": "https://web.archive.org/web/20260628002837id_/http://www.ff7citadel.com/downloads/games.shtml#angband",
+      "package": "https://web.archive.org/web/20240324063813id_/http://www.ff7citadel.com/downloads/games/ff7ang.zip",
+      "sha256": "f0013236c4ca8865918084086b12aed601882fda93deccc9a5a126f90c39e93c",
+      "match_basis": "The original ZIP includes the 1.0.3 title screen, Ambigore's 1999 credit and Angband 2.8.3 base, game README and CHANGES.txt. Archive timestamps not promoted to release dates."
     }
   ]
 }

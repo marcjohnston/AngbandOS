@@ -168,9 +168,8 @@
     ],
     "angband_plus_catalogue": {
       "labels": 127,
-      "matched_to_page_labels": 121,
+      "matched_to_page_labels": 122,
       "open": [
-        "FFVIIband",
         "Flavorband",
         "Smutiband"
       ],
@@ -1877,13 +1876,40 @@
     },
     {
       "name": "FFVIIband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "slug": "ffviiband",
+      "wp_id": 6833,
+      "disposition": "qa-draft-linked",
+      "author": "Ambigore",
+      "current_maintainer": null,
+      "current_version": "1.0.3 (archived Windows package)",
       "release_date": null,
-      "research_files": [
-        "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
+      "release_date_precision": "1999 (project year in the original title screen; initial release day not verified)",
+      "last_maintained_date": null,
+      "parent_variant": "Angband 2.8.3",
+      "classification": "A distinct packaged historical Angband derivative verified from the original creator documentation. Binary not executed.",
+      "repository_url": null,
+      "website_url": "https://web.archive.org/web/20260628002837id_/http://www.ff7citadel.com/downloads/games.shtml#angband",
+      "description": "A Final Fantasy VII-themed Angband 2.8.3 fork by Ambigore. It reworks the setting, character races and shops, while materia keeps Angband’s spellbook rules.",
+      "notable_differences": [
+        "Materia takes the place of spellbooks. Each orb still holds a collection of spells rather than granting a single ability. Mages and Rangers use offensive materia; Priests (renamed Healers) and Paladins use defensive materia.",
+        "Character races are recast. The readme lists Half-Ancient, Mutant, Cyborg, Jenova and Ancient and explains which Angband races they were based on.",
+        "Themed creatures, equipment and shops. The change log records new monsters, shopkeepers, armor and artifacts. The author notes that some creatures from the original Angband remain."
       ],
-      "latest_evidence_gap": "RogueBasin attributes the fork to Ambigore and describes its reskinned ancestry and item mechanics from the README. Its external FFVII Citadel download page did not resolve. The 1.03 and 1.0.3 strings differ across secondary pages; defer date/version and publication until original package or a contemporary archive is reachable.",
+      "sources": [
+        {
+          "label": "Final Fantasy VII Citadel release listing for 1.0.3",
+          "url": "https://web.archive.org/web/20260628002837id_/http://www.ff7citadel.com/downloads/games.shtml#angband"
+        },
+        {
+          "label": "Archived 1.0.3 ZIP: original readme, title screen and change log",
+          "url": "https://web.archive.org/web/20240324063813id_/http://www.ff7citadel.com/downloads/games/ff7ang.zip"
+        }
+      ],
+      "original_package_sha256": "f0013236c4ca8865918084086b12aed601882fda93deccc9a5a126f90c39e93c",
+      "research_files": [
+        "wiki/articles/angband-variants-directory/ffviiband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6833&preview=true",
       "last_checked": "2026-12-19"
     },
     {
@@ -9587,5 +9613,14 @@
       "Try archival mirrors and original distribution filenames for FFVIIband, Flavorband and Smutiband. Keep unresolved without primary sources.",
       "Reconcile remaining named leads and compare all scoped labels before a completion notice."
     ]
+  },
+  "batch_85": {
+    "verified_at": "2026-12-19T22:06:45.835Z",
+    "linked": [
+      6833
+    ],
+    "classification": "Historical FFVIIband recovered through the original author's archived Citadel listing and ZIP",
+    "linked_profile_count": 171,
+    "sidebar_hash": "50d00a3cb6a3bfb5277518e181071cf64e494320"
   }
 }
