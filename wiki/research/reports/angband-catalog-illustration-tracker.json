@@ -4048,10 +4048,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Angband Catalog single-item spot illustration: Soulkeeper, a fictional Angband suit of adamantite plate mail, an empty display arrangement of a heavy old fantastical breastplate with broad angular overlapping plates, small engraved subdued shield-shaped medallion at the sternum, shoulders and joined waist guards. Artifact looks ancient and deliberate, no glowing effects. Renaissance antique hard-pencil object study with sepia/neutral warm graphite, tight short hatching, crisp contours, deeply contrasted graphite creases, no smudges. Distinct silhouette and readable at 220px. Entire empty armor object floats on true transparent PNG background, centered with generous transparent margins around all four sides, corners must contain absolutely no pixels. No person, no text, no border, no table, no mannequin, no base, no floor, no environmental shadows or background texture."
       }
+    },
+    {
+      "title": "Augmented Chain Mail of Caspanion",
+      "page_id": 3678,
+      "media_id": 6531,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-caspanion.png",
+      "master_commit": "830e8d848d4f5daf3e2335d6052202f432c0cdf6",
+      "master_sha256": "a55559e5408b861d76b97154e577643fa25476aac617868d091eabe6edb462c9",
+      "master_blob": "d37100cb294b91681b550f93fd5169110046166c",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 953 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Augmented Chain Mail of Caspanion: subject-specific isolated Renaissance notebook plate, source-described materials and features, nine-swatch sepia with true exterior alpha."
+      }
+    },
+    {
+      "title": "Chain Mail of Arvedui",
+      "page_id": 3680,
+      "media_id": 6536,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-arvedui.png",
+      "master_commit": "830e8d848d4f5daf3e2335d6052202f432c0cdf6",
+      "master_sha256": "5d331533d24042ca4138a3cad4d93ae296e7601f210dbae95f49638d2af3aaf5",
+      "master_blob": "b89efa9b4c65a44211e6a4573a855d441fead939",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 1061 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Chain Mail of Arvedui: subject-specific isolated Renaissance notebook plate, source-described materials and features, nine-swatch sepia with true exterior alpha."
+      }
+    },
+    {
+      "title": "Full Plate Armour of Isildur",
+      "page_id": 3683,
+      "media_id": 6528,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-isildur.png",
+      "master_commit": "830e8d848d4f5daf3e2335d6052202f432c0cdf6",
+      "master_sha256": "fb2c5bda1c5ae90bdaeebe3d6d2acc13c6389fc16ddff2de045d05e300d01a7a",
+      "master_blob": "69a8bf0e9bafc803bb3f4eeaa40131d095ab55f1",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 589 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Full Plate Armour of Isildur: subject-specific isolated Renaissance notebook plate, source-described materials and features, nine-swatch sepia with true exterior alpha."
+      }
+    },
+    {
+      "title": "Metal Brigandine Armour of the Rohirrim",
+      "page_id": 3684,
+      "media_id": 6529,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rohirrim.png",
+      "master_commit": "830e8d848d4f5daf3e2335d6052202f432c0cdf6",
+      "master_sha256": "b9778ac4aab823ab03b49961a20c4fa323129a4418423f1c9d97a138177abdce",
+      "master_blob": "f42f7287a1d9b6b6ca07c56a909a72242f480a8b",
+      "width": 1159,
+      "height": 1356,
+      "alpha": "Removed 921 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Metal Brigandine Armour of the Rohirrim: subject-specific isolated Renaissance notebook plate, source-described materials and features, nine-swatch sepia with true exterior alpha."
+      }
+    },
+    {
+      "title": "Mithril Chain Mail ‘Belegennon’",
+      "page_id": 3686,
+      "media_id": 6535,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-belegennon.png",
+      "master_commit": "830e8d848d4f5daf3e2335d6052202f432c0cdf6",
+      "master_sha256": "236b9d5ef11ff737363b13dcf389875ef5e25bb5656a3b0572b97e7ac9ee5a7a",
+      "master_blob": "c46a62ca427110d07139f5bf4acbfa9681c6e17d",
+      "width": 1122,
+      "height": 1402,
+      "alpha": "Removed 2861 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Mithril Chain Mail ‘Belegennon’: subject-specific isolated Renaissance notebook plate, source-described materials and features, nine-swatch sepia with true exterior alpha."
+      }
+    },
+    {
+      "title": "Mithril Plate Mail of Celeborn",
+      "page_id": 3687,
+      "media_id": 6533,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-celeborn.png",
+      "master_commit": "830e8d848d4f5daf3e2335d6052202f432c0cdf6",
+      "master_sha256": "fb1f586abef596eb4d41eb7c9cfd158bd0ec3f65e8651f799b5a3495f2786d23",
+      "master_blob": "b0a9d1d556b2a5a13728edd25d3bde6332673eaa",
+      "width": 1218,
+      "height": 1291,
+      "alpha": "Removed 842 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Mithril Plate Mail of Celeborn: subject-specific isolated Renaissance notebook plate, source-described materials and features, nine-swatch sepia with true exterior alpha."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Continue remaining Hard Armor in live TOC order; preserve documented prohibited-image holds.",
+  "next_in_order": "Next inspect Helms #2674 in live Catalog TOC order and skip any verified images; retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -4139,16 +4253,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T09:30:21.184Z",
+    "verified_at": "2026-12-19T10:00:30.520Z",
     "pages": [
-      3670,
-      3681,
-      3677,
-      3675,
-      3682,
-      3685
+      3678,
+      3680,
+      3683,
+      3684,
+      3686,
+      3687
     ],
-    "art_commit": "dfb3288610fa6e67cd960aa8d7393d2cfc0a9520",
+    "art_commit": "830e8d848d4f5daf3e2335d6052202f432c0cdf6",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
