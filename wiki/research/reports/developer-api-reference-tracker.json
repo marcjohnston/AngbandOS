@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T11:40:36.605Z",
+  "verified_at": "2026-12-19T12:16:58.504Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "a127d46d2f362e97f002f688ba287032eae6b55b",
+    "sidebar_hash": "776af7169ee1af4388e69fcf361ba79e2998b84f",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "a127d46d2f362e97f002f688ba287032eae6b55b"
+    "sidebar_content_hash": "776af7169ee1af4388e69fcf361ba79e2998b84f"
   },
   "legacy_templates": {
     "888": "article",
@@ -4108,6 +4108,57 @@
           "AngbandOS.Core/Singletons/Projectile.cs",
           "AngbandOS.Interface/AngbandOS.Core.Interface.csproj"
         ]
+      },
+      {
+        "title": "RewardsEnum",
+        "slug": "rewardsenum",
+        "wp_id": 6612,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6612&preview=true",
+        "status": "draft",
+        "members": 31,
+        "source_artifact": "wiki/api-reference/rewards-enum-and-content-roster-scope.json",
+        "SourceCommitSha": "26c6cfe2904fe77421b9fa12fe02dfa232c4f409",
+        "VerifiedCommitSha": "26c6cfe2904fe77421b9fa12fe02dfa232c4f409",
+        "source_files": [
+          "AngbandOS.Interface/Enums/RewardsEnum.cs",
+          "AngbandOS.Core/Rewards/AugmAblReward.cs",
+          "AngbandOS.Core/Rewards/CarnageReward.cs",
+          "AngbandOS.Core/Rewards/ChaosWpReward.cs",
+          "AngbandOS.Core/Rewards/CurseArReward.cs",
+          "AngbandOS.Core/Rewards/CurseWpReward.cs",
+          "AngbandOS.Core/Rewards/DestructReward.cs",
+          "AngbandOS.Core/Rewards/DispelCReward.cs",
+          "AngbandOS.Core/Rewards/DoHavocReward.cs",
+          "AngbandOS.Core/Rewards/DreadCurseReward.cs",
+          "AngbandOS.Core/Rewards/GainAblReward.cs",
+          "AngbandOS.Core/Rewards/GainExpReward.cs",
+          "AngbandOS.Core/Rewards/GoodObjReward.cs",
+          "AngbandOS.Core/Rewards/GoodObsReward.cs",
+          "AngbandOS.Core/Rewards/GreaObjReward.cs",
+          "AngbandOS.Core/Rewards/GreaObsReward.cs",
+          "AngbandOS.Core/Rewards/HealFulReward.cs",
+          "AngbandOS.Core/Rewards/HSummonReward.cs",
+          "AngbandOS.Core/Rewards/HurtLotReward.cs",
+          "AngbandOS.Core/Rewards/IgnoreReward.cs",
+          "AngbandOS.Core/Rewards/LoseAblReward.cs",
+          "AngbandOS.Core/Rewards/LoseExpReward.cs",
+          "AngbandOS.Core/Rewards/MassGenReward.cs",
+          "AngbandOS.Core/Rewards/PissOffReward.cs",
+          "AngbandOS.Core/Rewards/PolySlfReward.cs",
+          "AngbandOS.Core/Rewards/PolyWndReward.cs",
+          "AngbandOS.Core/Rewards/RuinAblReward.cs",
+          "AngbandOS.Core/Rewards/SerDemoReward.cs",
+          "AngbandOS.Core/Rewards/SerMonsReward.cs",
+          "AngbandOS.Core/Rewards/SerUndeReward.cs",
+          "AngbandOS.Core/Rewards/SummonMReward.cs",
+          "AngbandOS.Core/Rewards/WrathReward.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Patron.cs",
+          "AngbandOS.Core/Singletons/Reward.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -4116,7 +4167,8 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Classify CharacterClassesEnum, FixedArtifactsEnum, RacialPowerScriptsEnum, RewardsEnum, SummonScriptsEnum, and SystemScriptsEnum by reusable implementation versus pack rosters",
+      "Classify reusable command, script dispatch and projectile keys in SystemScriptsEnum without presenting named content presets",
+      "Check whether the generic race-power configuration already documents class-first lookup and race-only fallback",
       "Reconcile remaining public framework declarations"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
@@ -4158,16 +4210,17 @@
       "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json",
       "wiki/api-reference/attack-item-effect-and-timer-enums.json",
       "wiki/api-reference/monster-race-filter-and-player-effect-enums.json",
-      "wiki/api-reference/monster-effect-scripts-enum.json"
+      "wiki/api-reference/monster-effect-scripts-enum.json",
+      "wiki/api-reference/rewards-enum-and-content-roster-scope.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/monster-effect-scripts-enum.json",
-      "verified_at": "2026-12-19T11:40:36.605Z",
+      "source": "wiki/api-reference/rewards-enum-and-content-roster-scope.json",
+      "verified_at": "2026-12-19T12:16:58.504Z",
       "new_types": 1,
-      "new_members": 71,
-      "type_count": 190,
-      "member_count": 1853,
-      "scope": "All 71 public projectile monster-effect keys with corresponding runtime handlers; independent terrain, player, and monster stages distinguished."
+      "new_members": 31,
+      "type_count": 191,
+      "member_count": 1884,
+      "scope": "31 public patron outcome keys; exact handler evidence and positional binding. Four enum roster decisions and mixed SystemScripts inventory."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -4263,6 +4316,34 @@
         "declared": 256,
         "disposition": "GamePack-only named entries; no framework runtime singleton filenames match these names in the pinned tree. Exclude the roster from reader-facing framework reference.",
         "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json"
+      },
+      {
+        "title": "CharacterClassesEnum",
+        "declared": 16,
+        "disposition": "Concrete character definitions, not reusable behavior contracts. Example source defines Warrior's own stats and enhancement links. Keep the generic configuration/reference separate.",
+        "path": "AngbandOS.Interface/Enums/CharacterClassesEnum.cs",
+        "source_artifact": "wiki/api-reference/rewards-enum-and-content-roster-scope.json"
+      },
+      {
+        "title": "FixedArtifactsEnum",
+        "declared": 115,
+        "disposition": "Named artifact content roster, not an API behavior catalogue. Source classes provide per-artifact names, rarity and item-factory definitions. Do not bring specific artifacts into the framework reference.",
+        "path": "AngbandOS.Interface/Enums/FixedArtifactsEnum.cs",
+        "source_artifact": "wiki/api-reference/rewards-enum-and-content-roster-scope.json"
+      },
+      {
+        "title": "SummonScriptsEnum",
+        "declared": 15,
+        "disposition": "Non-framework content roster: 13 matched pack script files and two no same-named file matches; no Core implementation files match.",
+        "path": "AngbandOS.Interface/Enums/SummonScriptsEnum.cs",
+        "source_artifact": "wiki/api-reference/rewards-enum-and-content-roster-scope.json"
+      },
+      {
+        "title": "RacialPowerScriptsEnum",
+        "declared": 3,
+        "disposition": "Mixed roster deferred as a public enum article: two concrete race-specific scripts and one reusable dispatcher. Document the reusable lookup rule under the generic race-power configuration rather than publishing race-specific presets.",
+        "path": "AngbandOS.Interface/Enums/RacialPowerScriptsEnum.cs",
+        "source_artifact": "wiki/api-reference/rewards-enum-and-content-roster-scope.json"
       }
     ]
   },
