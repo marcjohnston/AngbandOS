@@ -7932,6 +7932,109 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6785&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Angstband",
+      "slug": "angstband",
+      "wp_id": 6800,
+      "disposition": "qa-draft-linked",
+      "author": "rtmf (source importer; original authorship not independently verified)",
+      "current_maintainer": "No active maintainer verified",
+      "current_version": "0.0.8 (version defined in source)",
+      "release_date": null,
+      "release_date_precision": "Source and Windows executable preserved in August 2016; original release date unverified.",
+      "earliest_verified_source_date": "2016-08-24",
+      "last_maintained_date": "2016-08-24",
+      "parent_variant": "Angband 3.2.0",
+      "classification": "Verified source fork with distinct runtime or game data; original release date unverified.",
+      "github_repository": "https://github.com/rtmf/angstband",
+      "source_commit": "5020798abdc18a9c4fcfd646579c56187da26878",
+      "description": "An Angband 3.2.0 fork with animal character races, revised classes, and changes to starting equipment and shops.",
+      "notable_differences": [
+        "Animal character races: Wolf, Cat, Fox, Ringtail, Hawk and Rabbit are playable choices, replacing many of the inherited humanoid race entries. Their ability bonuses and class restrictions are defined separately.",
+        "Reworked class lineup: Archer and Oracle are added alongside familiar classes. Starting equipment changes for several classes, and stores carry a revised selection of stock."
+      ],
+      "sources": [
+        {
+          "label": "Archived source import",
+          "url": "https://github.com/rtmf/angstband/commit/02c7108f3bddd98ecada7d0b3ef0c8b579be9783"
+        },
+        {
+          "label": "Angstband 0.0.8 version declaration",
+          "url": "https://github.com/rtmf/angstband/blob/5020798abdc18a9c4fcfd646579c56187da26878/src/defines.h"
+        },
+        {
+          "label": "Playable races",
+          "url": "https://github.com/rtmf/angstband/blob/5020798abdc18a9c4fcfd646579c56187da26878/lib/edit/p_race.txt"
+        },
+        {
+          "label": "Class rules and starting equipment",
+          "url": "https://github.com/rtmf/angstband/blob/5020798abdc18a9c4fcfd646579c56187da26878/lib/edit/p_class.txt"
+        },
+        {
+          "label": "Shop stock definitions",
+          "url": "https://github.com/rtmf/angstband/blob/5020798abdc18a9c4fcfd646579c56187da26878/lib/edit/store.txt"
+        },
+        {
+          "label": "Angband 3.2.0 comparison baseline",
+          "url": "https://github.com/angband/angband/tree/6e81b4a3da6bd6ad63747ed792488c6d6a95ec4a"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/angstband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6800&preview=true",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Siegband",
+      "slug": "siegband",
+      "wp_id": 6801,
+      "disposition": "qa-draft-linked",
+      "author": "sigkaiser",
+      "current_maintainer": "sigkaiser (last verified repository activity)",
+      "current_version": "Source snapshot 6723d08 (no separate numbered release verified)",
+      "release_date": null,
+      "release_date_precision": "Public development recorded in October 2023; first packaged release unverified.",
+      "earliest_verified_source_date": "2023-10-02",
+      "last_maintained_date": "2026-04-01",
+      "parent_variant": "FrogComposband",
+      "classification": "Verified source fork with distinct runtime or game data; original release date unverified.",
+      "github_repository": "https://github.com/sigkaiser/siegband",
+      "source_commit": "6723d08bed172db3ecc1d9e5fb99a069bf2f0d68",
+      "description": "A FrogComposband fork that adds the playable Hyperborean, reports pet experience, and experiments with character subraces.",
+      "notable_differences": [
+        "Hyperborean characters: The new playable race has its own character creation entry, level-based speed gains and resistances, and access to a demigod talent.",
+        "Pet advancement: When a friendly or pet monster earns experience, the game can display its total and how much remains before it evolves.",
+        "Experimental character subraces: Later source adds Astartes chapter choices. Some descriptions are explicitly placeholders, so the code does not establish a finished set of chapter-specific rules."
+      ],
+      "sources": [
+        {
+          "label": "First Siegband gameplay changes",
+          "url": "https://github.com/sigkaiser/siegband/commit/3b7cd6c1f9a37ff5d6e3a68be573a623a86d70a6"
+        },
+        {
+          "label": "Hyperborean implementation",
+          "url": "https://github.com/sigkaiser/siegband/blob/6723d08bed172db3ecc1d9e5fb99a069bf2f0d68/src/hyperborean.c"
+        },
+        {
+          "label": "Chapter subrace change",
+          "url": "https://github.com/sigkaiser/siegband/commit/3c3c71754dd3ee1f4d978f673e9df9cb3561aaa6"
+        },
+        {
+          "label": "Upstream FrogComposband source baseline",
+          "url": "https://github.com/sulkasormi/frogcomposband/commit/3d28f6b1d28a0246a1c4923414455eb669ea34b8"
+        },
+        {
+          "label": "Latest verified revision",
+          "url": "https://github.com/sigkaiser/siegband/commit/6723d08bed172db3ecc1d9e5fb99a069bf2f0d68"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/siegband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6801&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7973,7 +8076,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T20:39:39.689Z",
+  "last_qa_verification": "2026-12-19T21:08:08.360Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -9381,6 +9484,24 @@
     ],
     "next": [
       "Compare actual inherited baselines for MITZEband, siegband and Angstband; review separate keigensouband distribution evidence."
+    ]
+  },
+  "batch_83": {
+    "scope": "Compared upstream game sources and linked Angstband and Siegband; reconciled the two MITZEband repository names.",
+    "page_ids": [
+      6800,
+      6801
+    ],
+    "canonical_count": 169,
+    "sidebar_content_hash_at_write": "fedee8594d7a2720ffbc5f857b8189fdb387874d",
+    "verification": "Both drafts and rendered bodies, exact index and shared TOC verified; no runtime execution claimed.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/angstband.md",
+      "wiki/articles/angband-variants-directory/siegband.md",
+      "wiki/research/reports/variant-upstream-comparisons-2026-12-19.json"
+    ],
+    "next": [
+      "Resolve any fork-specific MITZEband changes; seek independent keigensouband distribution. Recheck held historical labels and do not create profiles for pure translations or tool-only repositories."
     ]
   }
 }
