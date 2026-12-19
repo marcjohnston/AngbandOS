@@ -1,0 +1,37 @@
+{
+  "checked": "2026-12-19T21:39:14.463Z",
+  "method": "Creator-controlled branch compare for MITZEband; repository identities and branch evidence; archive and legacy-link checks for held candidates.",
+  "documented": {
+    "name": "MITZEband",
+    "id": 6818,
+    "repository_id": 338101162,
+    "default_branch": "mitzeband-master",
+    "documented_branch": "mitzeband-0.0.official",
+    "documented_revision": "d4cad86bc1f6b19ee765096be1737d7c497a3cf7",
+    "diff_commits": 42
+  },
+  "holds": [
+    {
+      "name": "FFVIIband",
+      "source": "https://www.roguebasin.com/index.php/FFVIIband",
+      "lead": "RogueBasin attributes the fork to Ambigore and describes its reskinned ancestry and item mechanics from the README. Its external FFVII Citadel download page did not resolve. The 1.03 and 1.0.3 strings differ across secondary pages; defer date/version and publication until original package or a contemporary archive is reachable.",
+      "historical_url": "http://www.ff7citadel.com/downloads/games.shtml"
+    },
+    {
+      "name": "Flavorband",
+      "source": "https://www.roguebasin.com/index.php/Flavor_Angband",
+      "lead": "RogueBasin identifies Jens Baader, PernAngband 5.0.1 and the Punk modifier, with r2 dated September 30, 2001. The author URL redirects to generic hosting and the Blueyonder page is unavailable; treat the precise date and implementation as secondary-only until a primary archive is found.",
+      "historical_url": "https://people.freenet.de/skid2001"
+    },
+    {
+      "name": "Smutiband",
+      "source": "https://nickmcconnell.github.io/AngbandPlus/#download-most-recent-source",
+      "lead": "AngbandPlus lists the name without a link. Arkham Manor lists Smutiband 3.0 and SmutiZAngband separately, but identity/ancestry cannot be disambiguated from those names. The available FUNET archive root has no candidate package listed; SUNET is an unverified historical lead."
+    },
+    {
+      "name": "keigensouband",
+      "source": "https://github.com/Cryomaniac13/hengband-touhou-katteban-en/compare/main...Jailbear:main",
+      "lead": "Comparison confirms only two fork commits: Windows build scripts and the author-labeled experimental experience factor. No independently verified game package or version identifier. Retain as a source experiment, not a completed release/profile."
+    }
+  ]
+}

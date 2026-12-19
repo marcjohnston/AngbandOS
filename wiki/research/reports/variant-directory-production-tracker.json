@@ -158,6 +158,12 @@
         "source": "https://tangaria.com/variants/",
         "original_preview_id": 6606,
         "canonical_id": 2984
+      },
+      {
+        "alias": "MITZEband-Old",
+        "canonical": "MITZEband",
+        "basis": "Same GitHub repository identity as old MITZEband URL; 0.0.official branch supplies separable version and content evidence.",
+        "source": "https://github.com/ThatGitMITZE/MITZEband-Old"
       }
     ],
     "angband_plus_catalogue": {
@@ -1874,18 +1880,22 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": [],
-      "latest_evidence_gap": "AngbandPlus catalogue supplies no current download; RogueBasin index lists Angband 2.8.3 and 1.0.3 (1999), but source or author notes still needed.",
-      "last_checked": "2026-12-18"
+      "research_files": [
+        "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
+      ],
+      "latest_evidence_gap": "RogueBasin attributes the fork to Ambigore and describes its reskinned ancestry and item mechanics from the README. Its external FFVII Citadel download page did not resolve. The 1.03 and 1.0.3 strings differ across secondary pages; defer date/version and publication until original package or a contemporary archive is reachable.",
+      "last_checked": "2026-12-19"
     },
     {
       "name": "Flavorband",
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": [],
-      "latest_evidence_gap": "AngbandPlus catalogue supplies no current download; RogueBasin index names Flavor Angband r2 as a PernAngband 5.0.1 offshoot; locate old Blueyonder archive or original author material.",
-      "last_checked": "2026-12-18"
+      "research_files": [
+        "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
+      ],
+      "latest_evidence_gap": "RogueBasin identifies Jens Baader, PernAngband 5.0.1 and the Punk modifier, with r2 dated September 30, 2001. The author URL redirects to generic hosting and the Blueyonder page is unavailable; treat the precise date and implementation as secondary-only until a primary archive is found.",
+      "last_checked": "2026-12-19"
     },
     {
       "name": "Frazband",
@@ -7268,12 +7278,15 @@
       "wp_id": null,
       "release_date": null,
       "last_checked": "2026-12-19",
-      "latest_evidence_gap": "AngbandPlus lists the name without a source link. Targeted search did not produce an author, original archive, runnable build or distinctive feature.",
+      "latest_evidence_gap": "AngbandPlus lists the name without a link. Arkham Manor lists Smutiband 3.0 and SmutiZAngband separately, but identity/ancestry cannot be disambiguated from those names. The available FUNET archive root has no candidate package listed; SUNET is an unverified historical lead.",
       "sources": [
         {
           "label": "AngbandPlus catalogue label",
           "url": "https://nickmcconnell.github.io/AngbandPlus/"
         }
+      ],
+      "research_files": [
+        "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
       ]
     },
     {
@@ -8035,6 +8048,60 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6801&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "MITZEband",
+      "slug": "mitzeband",
+      "wp_id": 6818,
+      "disposition": "qa-draft-linked",
+      "author": "MITZE (Mark I. T. Z. Eckenrode)",
+      "current_maintainer": null,
+      "current_version": "0.0.official (source branch; packaged release not verified)",
+      "release_date": null,
+      "release_date_precision": "Public development recorded in February 2021; first packaged release unverified.",
+      "earliest_verified_source_date": "2021-02-11",
+      "last_maintained_date": "2023-06-05",
+      "parent_variant": "FrogComposband (7.1.salmiak source line)",
+      "classification": "Named source fork with distinct package identity, revised monster dialogue and a runtime behavior correction. No packaged release or play test claimed.",
+      "github_repository": "https://github.com/ThatGitMITZE/MITZEband-Old",
+      "source_commit": "d4cad86bc1f6b19ee765096be1737d7c497a3cf7",
+      "description": "A small FrogComposband fork with its own build identity, rewritten monster dialogue, and a correction to artifact sensing.",
+      "notable_differences": [
+        "Monster dialogue: Rewrites and adds several messages shown when named monsters die, while retaining FrogComposband’s underlying encounters.",
+        "Artifact sensing: Corrects the floor-location check used during artifact sensing, so the test compares the item’s location rather than assigning to it.",
+        "Build identity: Names the executable and source distribution MITZEband and records its own 0.0.official version."
+      ],
+      "sources": [
+        {
+          "label": "FrogComposband base compared with the 0.0.official branch",
+          "url": "https://github.com/ThatGitMITZE/MITZEband-Old/compare/46db75f898189beeb49d64d735cc3a39e9a843e8...d4cad86bc1f6b19ee765096be1737d7c497a3cf7"
+        },
+        {
+          "label": "First February 2021 build branch merge",
+          "url": "https://github.com/ThatGitMITZE/MITZEband-Old/commit/8bb2250b2054963d54844644362f192325783351"
+        },
+        {
+          "label": "Project credits",
+          "url": "https://github.com/ThatGitMITZE/MITZEband-Old/blob/d4cad86bc1f6b19ee765096be1737d7c497a3cf7/lib/file/credits.txt"
+        },
+        {
+          "label": "Version declaration",
+          "url": "https://github.com/ThatGitMITZE/MITZEband-Old/blob/d4cad86bc1f6b19ee765096be1737d7c497a3cf7/src/defines.h"
+        },
+        {
+          "label": "Monster messages",
+          "url": "https://github.com/ThatGitMITZE/MITZEband-Old/blob/d4cad86bc1f6b19ee765096be1737d7c497a3cf7/lib/file/mondeath.txt"
+        },
+        {
+          "label": "Pinned artifact-sensing logic",
+          "url": "https://github.com/ThatGitMITZE/MITZEband-Old/blob/d4cad86bc1f6b19ee765096be1737d7c497a3cf7/src/object1.c"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/mitzeband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6818&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -8076,7 +8143,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T21:08:08.360Z",
+  "last_qa_verification": "2026-12-19T21:39:14.463Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -9502,6 +9569,23 @@
     ],
     "next": [
       "Resolve any fork-specific MITZEband changes; seek independent keigensouband distribution. Recheck held historical labels and do not create profiles for pure translations or tool-only repositories."
+    ]
+  },
+  "batch_84": {
+    "scope": "MITZEband’s non-default branch verified and linked; four archive leads reconciled",
+    "canonical_count": 170,
+    "page_ids": [
+      6818
+    ],
+    "sidebar_content_hash_at_write": "c365712f370360ae37cb138f7bd18be2242e70b4",
+    "verification": "Exact QA draft and rendered body; verified directory and sidebar links.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/mitzeband.md",
+      "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
+    ],
+    "next": [
+      "Try archival mirrors and original distribution filenames for FFVIIband, Flavorband and Smutiband. Keep unresolved without primary sources.",
+      "Reconcile remaining named leads and compare all scoped labels before a completion notice."
     ]
   }
 }
