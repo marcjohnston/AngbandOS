@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T04:16:57.258Z",
+  "verified_at": "2026-12-19T04:41:32.515Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "fc3c47ab469e6c909ad8f463a4bb052fa1c8f706",
+    "sidebar_hash": "938c8dfd713f410090444964ae2e6ce24c6997ee",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "fc3c47ab469e6c909ad8f463a4bb052fa1c8f706"
+    "sidebar_content_hash": "938c8dfd713f410090444964ae2e6ce24c6997ee"
   },
   "legacy_templates": {
     "888": "article",
@@ -2546,6 +2546,107 @@
           "AngbandOS.Core/Models/Item.cs",
           "AngbandOS.Core/Singletons/ItemClass.cs"
         ]
+      },
+      {
+        "title": "ItemFlavorGameConfiguration",
+        "slug": "item-flavor-game-configuration",
+        "wp_id": 6019,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6019&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
+        "SourceCommitSha": "008a1e976037415c041911084194bb3f83900644",
+        "VerifiedCommitSha": "008a1e976037415c041911084194bb3f83900644",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ItemFlavor.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/Singletons/ItemClass.cs",
+          "AngbandOS.Core/SingletonRepository.cs"
+        ]
+      },
+      {
+        "title": "ItemIdentificationGameConfiguration",
+        "slug": "item-identification-game-configuration",
+        "wp_id": 6020,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6020&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
+        "SourceCommitSha": "008a1e976037415c041911084194bb3f83900644",
+        "VerifiedCommitSha": "008a1e976037415c041911084194bb3f83900644",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ItemIdentification.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core/Models/Item.cs",
+          "AngbandOS.Core/SingletonRepository.cs"
+        ]
+      },
+      {
+        "title": "ItemFilterGameConfiguration",
+        "slug": "item-filter-game-configuration",
+        "wp_id": 6022,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6022&preview=true",
+        "status": "draft",
+        "members": 22,
+        "source_artifact": "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
+        "SourceCommitSha": "008a1e976037415c041911084194bb3f83900644",
+        "VerifiedCommitSha": "008a1e976037415c041911084194bb3f83900644",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ItemFilter.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+          "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/GetItemProperties/CanBeActivatedBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/CanBeAimedBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/CanBeFiredBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/CanBeQuaffedBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/CanBeReadBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/CanBeUsedBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/CanBeZappedBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/CanProjectArrowsBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/IsKnownBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/IsOfValueBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/IsTooHeavyToWieldBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/IsUsableSpellBookBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/ArtifactBiasCanSlayBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/ArtifactBiasBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/IsCursedBooleanGetItemProperty.cs",
+          "AngbandOS.Core/GetItemProperties/HeavyCurseBooleanGetItemProperty.cs"
+        ]
+      },
+      {
+        "title": "ItemEnhancementGameConfiguration",
+        "slug": "item-enhancement-game-configuration",
+        "wp_id": 6021,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6021&preview=true",
+        "status": "draft",
+        "members": 8,
+        "source_artifact": "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
+        "SourceCommitSha": "008a1e976037415c041911084194bb3f83900644",
+        "VerifiedCommitSha": "008a1e976037415c041911084194bb3f83900644",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2554,9 +2655,9 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ItemFlavorGameConfiguration",
-      "ItemIdentificationGameConfiguration",
-      "ItemFilterGameConfiguration"
+      "ItemEnhancementWeightedRandomGameConfiguration",
+      "ItemFactoryWeightedRandomGameConfiguration",
+      "FixedArtifactGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -2585,16 +2686,17 @@
       "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json",
       "wiki/api-reference/monster-race-configuration-api.json",
       "wiki/api-reference/attack-martial-arts-ranged-bonus-and-item-class-configuration-api.json",
-      "wiki/api-reference/item-factory-configuration-api.json"
+      "wiki/api-reference/item-factory-configuration-api.json",
+      "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/item-factory-configuration-api.json",
-      "verified_at": "2026-12-19T04:16:57.258Z",
-      "new_types": 1,
-      "new_members": 95,
-      "type_count": 133,
-      "member_count": 1328,
-      "scope": "Item Factory: 95 declared properties, verified construction, export, binding and runtime discrepancies."
+      "source": "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
+      "verified_at": "2026-12-19T04:41:32.515Z",
+      "new_types": 4,
+      "new_members": 37,
+      "type_count": 137,
+      "member_count": 1365,
+      "scope": "Four item configuration types; verified assignment, identification output, item matchers, and generated enhancement behavior."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
