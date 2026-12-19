@@ -1902,10 +1902,124 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Original illustrated natural-history antique fantasy codex specimen of an ordinary hand-powered excavation implement for a mining kit. The attached lantern is ONLY an example of close, sharp hard-pencil hatch texture and sepia values; disregard its subject and any stray flecks. An heirloom dwarven mine worker’s curved-head rock pick, presented as a static collectible excavation artifact. Fine small geometric step motifs engraved near the eye, maker’s decorative diamond border around the reinforced wood fitting, darker hand-forged head with modest two rock-chiseling ends. No lettering and no use action. Renaissance Leonardo da Vinci style sepia graphite and charcoal pencil, dark crisp short directional strokes, short cross-hatching, solid clean contour, no smudge or glossy rendering. Clear object read at 210px. Entire subject fits well inside canvas with generous empty margin on all four sides. Completely transparent background and corners (true zero alpha) and no paper, surface, shadow, halos, speckles, signs, framing, lettering, or stray marks. Isolated stationary historical utility equipment, not being used. High-resolution transparent PNG and strictly neutral warm sepia only."
       }
+    },
+    {
+      "title": "Divine Books",
+      "page_id": 2682,
+      "media_id": 5530,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-divine-books.png",
+      "master_commit": "fd33282fcbf3f4484407ba6a02528eda5444b784",
+      "master_sha256": "aab0743644cece9e9e3ada698c9de0aea4af54aff36155c32c4a13adb6e6e10a",
+      "master_blob": "756d60b28dc9402aa8ec6dee1046fd06fcb2559a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "Create one original centered Angband Catalog subject illustration, referencing the attached lantern only for its fine pencil and contrast, never for subject or composition. Renaissance Leonardo da Vinci hard-pencil and charcoal object study, tightly spaced short crisp cross-hatching and strong clean dark outlines, warm monochrome sepia graphite. Palette restricted to light parchment-like graphite highlights and warm dark sepia graphite. On a truly transparent PNG background with transparent margin at every edge; absolutely no paper, platform, terrain, shadow, detached marks, smoke, graphics, labels or legible text. Restrict all marks to the cohesive object silhouette, use ample breathing room. Readable when very small. Square composition. Subject: Small collection of medieval devotional books: a tabletop-free arrangement of an open prayer manuscript propped on two differently bound closed books, three objects tightly grouped, distinct stitched spine and ribbon, small abstract page illuminations."
+      }
+    },
+    {
+      "title": "Battle Blessings",
+      "page_id": 3993,
+      "media_id": 5531,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-battle-blessings.png",
+      "master_commit": "fd33282fcbf3f4484407ba6a02528eda5444b784",
+      "master_sha256": "f0d172d7e5148e1c8aacf405d4cc7797a560b41b08d5cf5b8c45b98594c95552",
+      "master_blob": "d7a8af095370640163ae7eee5d0705c79f423000",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "Create one original centered Angband Catalog subject illustration, referencing the attached lantern only for its fine pencil and contrast, never for subject or composition. Renaissance Leonardo da Vinci hard-pencil and charcoal object study, tightly spaced short crisp cross-hatching and strong clean dark outlines, warm monochrome sepia graphite. Palette restricted to light parchment-like graphite highlights and warm dark sepia graphite. On a truly transparent PNG background with transparent margin at every edge; absolutely no paper, platform, terrain, shadow, detached marks, smoke, graphics, labels or legible text. Restrict all marks to the cohesive object silhouette, use ample breathing room. Readable when very small. Square composition. Subject: A compact reinforced late-medieval prayer book standing diagonally, thick leather with octagonal ornamental boss, four small corner fittings, pairs of embossed sun-ray arcs; stout brass-coloured but strictly sepia clasp. Battered but carefully cared for. No weapons or armour."
+      }
+    },
+    {
+      "title": "Cleansing Power",
+      "page_id": 3992,
+      "media_id": 5528,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cleansing-power.png",
+      "master_commit": "fd33282fcbf3f4484407ba6a02528eda5444b784",
+      "master_sha256": "98dc50eaefa6346686f993e53959a85fc225bd46210bf6228f95357659a912e0",
+      "master_blob": "76ff82a915ae87336c56ef4f9d931824d3a63985",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "Create one original centered Angband Catalog subject illustration, referencing the attached lantern only for its fine pencil and contrast, never for subject or composition. Renaissance Leonardo da Vinci hard-pencil and charcoal object study, tightly spaced short crisp cross-hatching and strong clean dark outlines, warm monochrome sepia graphite. Palette restricted to light parchment-like graphite highlights and warm dark sepia graphite. On a truly transparent PNG background with transparent margin at every edge; absolutely no paper, platform, terrain, shadow, detached marks, smoke, graphics, labels or legible text. Restrict all marks to the cohesive object silhouette, use ample breathing room. Readable when very small. Square composition. Subject: A square plain leather town prayer book, three-quarter view, with hand-pressed flowing water ripple and droplet medallion on its closed cover, soft turned edges and one simple pale linen ribbon."
+      }
+    },
+    {
+      "title": "Healing and Sanctuary",
+      "page_id": 3991,
+      "media_id": 5526,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-healing-and-sanctuary.png",
+      "master_commit": "fd33282fcbf3f4484407ba6a02528eda5444b784",
+      "master_sha256": "057c3c1055fb7233d4ad590315864e0d2969b8bca59e711ac3b27b23c0356a00",
+      "master_blob": "fefe3578d7effbbb40f03b9681aaee9d7d9e63f2",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "Create one original centered Angband Catalog subject illustration, referencing the attached lantern only for its fine pencil and contrast, never for subject or composition. Renaissance Leonardo da Vinci hard-pencil and charcoal object study, tightly spaced short crisp cross-hatching and strong clean dark outlines, warm monochrome sepia graphite. Palette restricted to light parchment-like graphite highlights and warm dark sepia graphite. On a truly transparent PNG background with transparent margin at every edge; absolutely no paper, platform, terrain, shadow, detached marks, smoke, graphics, labels or legible text. Restrict all marks to the cohesive object silhouette, use ample breathing room. Readable when very small. Square composition. Subject: One thick, partly open prayer codex at three-quarter view with page decorated by a scalloped arch sheltering a small leaf, subtle patterns in margins, silk bookmark. The arch is illustrated on the page, nothing floating around it."
+      }
+    },
+    {
+      "title": "Novice's Handbook",
+      "page_id": 3990,
+      "media_id": 5525,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-novices-handbook.png",
+      "master_commit": "fd33282fcbf3f4484407ba6a02528eda5444b784",
+      "master_sha256": "d493f94a11fa80c10af2ca6dbb3593884051e407383f13fc28e98c96cd34065e",
+      "master_blob": "0b7808b17bdef5161e403206f643fc5d40004eb1",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "Create one original centered Angband Catalog subject illustration, referencing the attached lantern only for its fine pencil and contrast, never for subject or composition. Renaissance Leonardo da Vinci hard-pencil and charcoal object study, tightly spaced short crisp cross-hatching and strong clean dark outlines, warm monochrome sepia graphite. Palette restricted to light parchment-like graphite highlights and warm dark sepia graphite. On a truly transparent PNG background with transparent margin at every edge; absolutely no paper, platform, terrain, shadow, detached marks, smoke, graphics, labels or legible text. Restrict all marks to the cohesive object silhouette, use ample breathing room. Readable when very small. Square composition. Subject: A single modest pocket prayer handbook with hand-sewn spine and loop tie, rounded cover corners, a very simple small blind-stamped ring, slightly fanned pages at the bottom. Workaday rather than ornate."
+      }
+    },
+    {
+      "title": "Wrath of the Valar",
+      "page_id": 3994,
+      "media_id": 5534,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wrath-of-the-valar.png",
+      "master_commit": "fd33282fcbf3f4484407ba6a02528eda5444b784",
+      "master_sha256": "11b6df76261a4f6972c86cd90679e4257fb5bf5f17843f4e3c27c3b36fcc1d28",
+      "master_blob": "d0e7a67cb3fa74638befa8395a3d224da96c6a10",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "Create one original centered Angband Catalog subject illustration, referencing the attached lantern only for its fine pencil and contrast, never for subject or composition. Renaissance Leonardo da Vinci hard-pencil and charcoal object study, tightly spaced short crisp cross-hatching and strong clean dark outlines, warm monochrome sepia graphite. Palette restricted to light parchment-like graphite highlights and warm dark sepia graphite. On a truly transparent PNG background with transparent margin at every edge; absolutely no paper, platform, terrain, shadow, detached marks, smoke, graphics, labels or legible text. Restrict all marks to the cohesive object silhouette, use ample breathing room. Readable when very small. Square composition. Subject: A single large ornate elder prayer codex with raised sundisk within a ring of compact storm-cloud engravings on the closed leather cover, chased corner bands and textured page block; noble severe shape uncluttered by physical props."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Digging Tools complete. Start Divine Books in current TOC order; unchanged launcher holds remain separate.",
+  "next_in_order": "Divine Books complete. Begin Dragon Armor in current TOC order; skip existing illustrated pages, including Blue and Multi-Hued Dragon Scale Mail. Launcher holds unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
