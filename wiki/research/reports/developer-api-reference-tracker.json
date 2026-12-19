@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T01:41:58.084Z",
+  "verified_at": "2026-12-19T02:11:21.697Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "e9ed709ae984a44470341e0ea3872b9251397079",
+    "sidebar_hash": "390c70e58af26dfca9543df751924d70882137cc",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "e9ed709ae984a44470341e0ea3872b9251397079"
+    "sidebar_content_hash": "390c70e58af26dfca9543df751924d70882137cc"
   },
   "legacy_templates": {
     "888": "article",
@@ -2227,6 +2227,125 @@
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
           "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
         ]
+      },
+      {
+        "title": "DungeonGameConfiguration",
+        "slug": "dungeon-game-configuration",
+        "wp_id": 5712,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5712&preview=true",
+        "status": "draft",
+        "members": 8,
+        "source_artifact": "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
+        "SourceCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "VerifiedCommitSha": "caee6e98ba9f9d19f989d16a234ec8eb95685e57",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Dungeon.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "DungeonGuardianGameConfiguration",
+        "slug": "dungeon-guardian-game-configuration",
+        "wp_id": 5711,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5711&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
+        "SourceCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "VerifiedCommitSha": "caee6e98ba9f9d19f989d16a234ec8eb95685e57",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/DungeonGuardian.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "TownGameConfiguration",
+        "slug": "town-game-configuration",
+        "wp_id": 5710,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5710&preview=true",
+        "status": "draft",
+        "members": 8,
+        "source_artifact": "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
+        "SourceCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "VerifiedCommitSha": "caee6e98ba9f9d19f989d16a234ec8eb95685e57",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Town.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "VaultGameConfiguration",
+        "slug": "vault-game-configuration",
+        "wp_id": 5714,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5714&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
+        "SourceCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "VerifiedCommitSha": "caee6e98ba9f9d19f989d16a234ec8eb95685e57",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Vault.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ViewGameConfiguration",
+        "slug": "view-game-configuration",
+        "wp_id": 5716,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5716&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
+        "SourceCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "VerifiedCommitSha": "caee6e98ba9f9d19f989d16a234ec8eb95685e57",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/View.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "HelpGroupGameConfiguration",
+        "slug": "help-group-game-configuration",
+        "wp_id": 5715,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5715&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
+        "SourceCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+        "VerifiedCommitSha": "caee6e98ba9f9d19f989d16a234ec8eb95685e57",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/HelpGroup.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2235,13 +2354,10 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "DungeonGameConfiguration",
-      "DungeonGuardianGameConfiguration",
-      "TownGameConfiguration",
-      "VaultGameConfiguration",
       "TileGameConfiguration",
-      "ViewGameConfiguration",
-      "HelpGroupGameConfiguration"
+      "SymbolGameConfiguration",
+      "MonsterRaceFilterGameConfiguration",
+      "MonsterRaceGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -2265,16 +2381,17 @@
       "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
       "wiki/api-reference/conditional-projectile-and-command-configuration-api.json",
       "wiki/api-reference/projectile-and-monster-spell-configuration-api.json",
-      "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json"
+      "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
+      "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/learned-knowledge-and-utility-script-configuration-api.json",
-      "verified_at": "2026-12-19T01:41:58.084Z",
-      "new_types": 8,
-      "new_members": 19,
-      "type_count": 118,
-      "member_count": 1012,
-      "scope": "Learned damage, duration, experience routing and range configurations; rechargeable-item, message, player-teleport, and timer scripts. Checked exact declarations, persisted defaults, adapter behavior, and readbacks."
+      "source": "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
+      "verified_at": "2026-12-19T02:11:21.697Z",
+      "new_types": 6,
+      "new_members": 28,
+      "type_count": 124,
+      "member_count": 1040,
+      "scope": "Dungeon, guardian, town, vault, view, and help configuration sources and runtime verified. Checked unused town flags, difference between authored dungeon difficulty and randomized state, and which vault metadata is only stored."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
