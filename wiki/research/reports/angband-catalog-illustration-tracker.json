@@ -4694,10 +4694,180 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A single autonomous upright aether vortex, narrow below and wider at the top, isolated and not touching any ground. Draw intersecting tiers of etched spiral bands, some tight coils and some thin broken rings, with small angular shapes caught inside suggesting varied elemental debris. No face, limbs, colored light, scene or motion blur. Keep contour readable as a compact carved whorl."
       }
+    },
+    {
+      "title": "aimless-looking merchant",
+      "page_id": 5197,
+      "media_id": 6638,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-aimless-looking-merchant.png",
+      "master_commit": "dfdfdfe6700fec8892ca3137a26a3e6b8bf1df8a",
+      "master_sha256": "ec1bb1695817d02b1fb4ca07ff0640de08ab3322986273813498e0fd47d777a9",
+      "master_blob": "20f2e4c14e5bc07e5901e6abe46f17c9f943096a",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 4411 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A wandering middle-aged medieval merchant depicted as an original fantasy bestiary townsfolk study. Full figure, feet angled in two directions as though undecided, one hand idly on a heavy hanging coin purse, a small pair of plain decorative pendants hanging on the edge of his open coat. Quiet unarmed pose, worn coat with short pencil stitch detail, a gently distracted expression. No floor, stall, text or scenery."
+      }
+    },
+    {
+      "title": "air elemental",
+      "page_id": 5931,
+      "media_id": 6639,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-air-elemental.png",
+      "master_commit": "dfdfdfe6700fec8892ca3137a26a3e6b8bf1df8a",
+      "master_sha256": "13196bd9a2fe91736474f75ea1b12b234206ba01cf767eff9c7427bb69507ef2",
+      "master_blob": "a56f70d88ed16c94862c542eab3bdcc4750e419b",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 50335 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single living air elemental: powerful upright torso and outstretched arms suggested by compact interlocking whirlwinds; lower body tapers into one bold corkscrew. Broad shoulders and an almost featureless face defined by three simple crisp air contours. Distinguish it from a ribbon tornado: give it a muscular humanoid silhouette made entirely of thick curling air filaments and negative space, no physical clothing, weapons, debris or accessories."
+      }
+    },
+    {
+      "title": "air hound",
+      "page_id": 5736,
+      "media_id": 6637,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-air-hound.png",
+      "master_commit": "dfdfdfe6700fec8892ca3137a26a3e6b8bf1df8a",
+      "master_sha256": "06ece19f528faaa0201a8515165844c59cf7b5993870f3814d976db7409d2bf9",
+      "master_blob": "56a77bd08a4d677d8ae06a4e5f4a1af8f9ce9e0a",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 219283 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single lean long-legged fantasy air hound in a lively floating trot, seen three-quarters from the left, its four paws lifted just off the imagined ground. A real, anatomically distinct hound body with short coarse fur and long ears, as opposed to a dog made of fabric ribbons. A handful of small compact vapor curls attached visually near paws and muzzle, no exterior haze, no floor."
+      }
+    },
+    {
+      "title": "air spirit",
+      "page_id": 5565,
+      "media_id": 6636,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-air-spirit.png",
+      "master_commit": "dfdfdfe6700fec8892ca3137a26a3e6b8bf1df8a",
+      "master_sha256": "dd5c97c52483212216fe11b60f692c802a98f41b9143f05e1621dced0690c19c",
+      "master_blob": "1fd1c605feedf110b42a4c156fdec4f07d425f17",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 32752 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One sentient air spirit viewed as a slender vertical ribbon of wind with a gentle face hidden in the curling streamlines, like an expressive face found in a cloud. No limbs, solid body, fabric, clothing or debris. A curved taper and one subtle loop form a graceful question-mark shape. Its sparse, incisive linework distinguishes it from a full tornado or an armored air elemental."
+      }
+    },
+    {
+      "title": "Akhorahil the Blind",
+      "page_id": 6239,
+      "media_id": 6640,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-akhorahil-the-blind.png",
+      "master_commit": "dfdfdfe6700fec8892ca3137a26a3e6b8bf1df8a",
+      "master_sha256": "fe3b268248964496d8b6f3b7155d1ffa34e4b72e4398584c7e0e48ae28b3e5a0",
+      "master_blob": "1363198e7542d9c88fe35263cb82537e05a77154",
+      "width": 1064,
+      "height": 1478,
+      "alpha": "Removed 2796 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original hooded fantasy wraith, from a quiet side-three-quarter view, body entirely covered by folded layers of weathered linen and densely hatched narrow hood. A unique facial feature: two modest pale, smooth spherical enchanted eye lenses clearly visible inside dark hood, no glowing beams. Hands hidden in robe, drapery gathered around waist. No weapons, film likeness, props or scenery."
+      }
+    },
+    {
+      "title": "Ancalagon the Black",
+      "page_id": 6278,
+      "media_id": 6635,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ancalagon-the-black.png",
+      "master_commit": "dfdfdfe6700fec8892ca3137a26a3e6b8bf1df8a",
+      "master_sha256": "ff21be627ecf9c38ace8a0325052cef6fda424e089c4c776d06e2a33d37a0737",
+      "master_blob": "02e7e5c3dff33faede8c41b14c57ce5e8fc82791",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 60402 tiny exterior alpha=1 flecks; other alpha unchanged. Transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 3525/4032 (87.4%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#D4D4D4",
+          "#B8B8B8",
+          "#9E9E9E",
+          "#838383",
+          "#686868",
+          "#505050",
+          "#3D3D3D",
+          "#303030",
+          "#242424"
+        ],
+        "mask_polygons_native": "850,170 908,140 964,136 1010,154 1062,140 1132,158 1150,192 1118,210 1070,218 1006,264 1004,308 980,328 940,360 900,408 842,478 810,458 838,408 852,350 842,278|804,462 866,422 940,438 950,506 934,568 898,628 872,686 888,746 892,828 904,894 906,942 854,962 812,940 798,876 780,816 776,744 770,684 742,636 714,594 734,530|734,536 774,558 784,612 758,652 722,678 698,690 672,730 652,766 592,798 516,840 484,858 460,900 456,934 372,946 370,898 394,846 422,794 444,738 482,666 528,620 590,578 654,544|350,650 322,670 266,686 208,700 152,730 100,782 70,826 98,854 142,854 212,850 276,824 328,792 372,744 420,698 484,674 500,716 452,760 396,820 334,878 246,922 172,936 98,924 54,892 28,858 20,810 56,756 106,710 158,674 224,654 294,644|1076,510 1110,542 1114,588 1102,648 1092,692 1102,756 1112,818 1140,874 1182,916 1170,936 1112,932 1078,902 1048,846 1036,780 1022,716 1018,664 1056,618|706,708 736,682 762,716 750,762 734,804 732,846 756,890 772,906 752,922 702,914 672,878 648,830 652,786 672,744",
+        "source_classifier": "u.r-u.b<=25/255 && u.r-u.b>=8/255 && u.g-u.b<=13/255",
+        "scope": "Representative samples across outer torso and limb scale faces; ventral plates, membranes, horn tips and claws are outside the tested tint.",
+        "sample_coverage_pct": 87.4,
+        "representative_samples": [
+          [
+            "24x24+1064+164",
+            343,
+            576
+          ],
+          [
+            "24x24+890+280",
+            477,
+            576
+          ],
+          [
+            "24x24+862+516",
+            547,
+            576
+          ],
+          [
+            "24x24+538+686",
+            537,
+            576
+          ],
+          [
+            "24x24+154+868",
+            566,
+            576
+          ],
+          [
+            "24x24+834+778",
+            545,
+            576
+          ],
+          [
+            "24x24+1064+716",
+            510,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A vast dragon from an original fantasy bestiary, powerful draconic body in three-quarter view, wide raised batlike wings and long tail curling to one side. Entire creature visible. Apply restrained neutral cool graphite gray-black specifically to the body's visible overlapping scales, while claws, horns, eye ridges and translucent pleated wing membrane remain warm brown sepia. The scales should read cooler and darker than the membranes even in short hatching, but never solid black or heavy airbrush. Make exactly the scaled cheek, chest, flank and tail readable as contiguous islands of cool shading, with clear thin scale edges. No flame, attack, people or other objects, just animal at rest. Evenly lit with defined dark pencil detail."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: aimless-looking merchant #5197, then continue Monsters in live sidebar order. Skip any verified images; retain documented holds.",
+  "next_in_order": "Next: ancient black dragon #6127, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -4785,16 +4955,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T12:31:38.493Z",
+    "verified_at": "2026-12-19T13:03:21.600Z",
     "pages": [
-      5997,
-      5803,
-      5307,
-      6238,
-      6225,
-      6159
+      5197,
+      5931,
+      5736,
+      5565,
+      6239,
+      6278
     ],
-    "art_commit": "74b9d2286f2f6378575d8516058e1fdec3f34823",
+    "art_commit": "dfdfdfe6700fec8892ca3137a26a3e6b8bf1df8a",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
