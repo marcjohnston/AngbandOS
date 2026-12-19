@@ -116,6 +116,12 @@
         "canonical": "Sil-Morë",
         "basis": "Original author’s 0.7 forum announcement points to the same repo and first release as the later title; the release explicitly notes a rename.",
         "source": "https://angband.live/forums/forum/angband/sil/252302-silq-heroes-%E2%80%93-a-new-version-of-silq-by-me"
+      },
+      {
+        "alias": "LegendBand",
+        "canonical": "TGCAngband",
+        "basis": "Design-document name in the same repository, not verified as a separate project or released game.",
+        "source": "https://github.com/danaris/tgcangband/commit/3febe4c58d6502221f4b76ff987e90e64793dd03"
       }
     ]
   },
@@ -7010,6 +7016,68 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6575&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "TGCAngband",
+      "slug": "tgcangband",
+      "wp_id": 6588,
+      "disposition": "qa-draft-linked",
+      "author": "danaris (fork repository); Angband contributors (base game)",
+      "current_maintainer": "No active fork maintainer verified",
+      "current_version": "May 2015 development source snapshot (no numbered fork release verified)",
+      "release_date": null,
+      "release_date_precision": "Unknown; development notes date to April 2013",
+      "last_maintained_date": "2015-05-31",
+      "last_maintenance_evidence": "May 2015 (latest verified activity on the inspected master branch)",
+      "parent_variant": "Angband development source (exact founding base not verified)",
+      "classification": "Distinct source fork with implemented gameplay changes; no packaged release or build verified",
+      "official_website": null,
+      "github_repository": "https://github.com/danaris/tgcangband",
+      "source_commit": "2bc6e46ccc0fda5e310ff7ab6fa2ca34708c74f8",
+      "description": "An experimental Angband source fork that implemented new status effects and mage spells while exploring a Legend-inspired class system.",
+      "notable_differences": [
+        "Entanglement: The fork adds an Entangled status to the player display and blocks ordinary walking while it is active. This is implemented code, not just a proposed effect in the design notes.",
+        "Dazzle Monsters: An added mage spell applies two effects to monsters in sight, reducing their chance to hit and the damage they can deal. The spell record and the two monster-status handlers are present in the archived source."
+      ],
+      "sources": [
+        {
+          "label": "Original repository",
+          "url": "https://github.com/danaris/tgcangband"
+        },
+        {
+          "label": "April 2013 design-notes commit",
+          "url": "https://github.com/danaris/tgcangband/commit/3febe4c58d6502221f4b76ff987e90e64793dd03"
+        },
+        {
+          "label": "September 2014 status-effect changes",
+          "url": "https://github.com/danaris/tgcangband/commit/2c3cff0c33ca39508a8671dd408b0e1daaac03ef"
+        },
+        {
+          "label": "May 2015 source snapshot",
+          "url": "https://github.com/danaris/tgcangband/tree/2bc6e46ccc0fda5e310ff7ab6fa2ca34708c74f8"
+        },
+        {
+          "label": "TGCAngband app target",
+          "url": "https://github.com/danaris/tgcangband/blob/2bc6e46ccc0fda5e310ff7ab6fa2ca34708c74f8/TGCAngband/TGCAngband.xcodeproj/project.pbxproj#L2838-L2865"
+        },
+        {
+          "label": "Entangled walking check",
+          "url": "https://github.com/danaris/tgcangband/blob/2bc6e46ccc0fda5e310ff7ab6fa2ca34708c74f8/src/cmd-cave.c#L1175-L1181"
+        },
+        {
+          "label": "Dazzle Monsters spell data",
+          "url": "https://github.com/danaris/tgcangband/blob/2bc6e46ccc0fda5e310ff7ab6fa2ca34708c74f8/lib/edit/class.txt#L166-L179"
+        },
+        {
+          "label": "Monster hit and damage adjustment handlers",
+          "url": "https://github.com/danaris/tgcangband/blob/2bc6e46ccc0fda5e310ff7ab6fa2ca34708c74f8/src/project-mon.c#L763-L772"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/tgcangband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6588&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7051,7 +7119,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T11:07:09.934Z",
+  "last_qa_verification": "2026-12-19T11:37:56.338Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -8233,6 +8301,20 @@
       "FFVIIband": "AngbandPlus lists name without a source link; branch API supplied no usable tree.",
       "Flavorband": "AngbandPlus lists name without a source link; branch API supplied no usable tree.",
       "Xutumno": "Verified and described as an X11 port in existing Utumno profile."
+    }
+  },
+  "batch_70": {
+    "scope": "TGCAngband source-fork identity and gameplay verification",
+    "page_ids": [
+      6588
+    ],
+    "sidebar_content_hash_at_write": "ba4f5a36e263394bcd037e8876b8ac7b5203741e",
+    "verification": "153 canonical profiles; exact draft, rendered breadcrumb and features, index and scoped sidebar verified. Source tree only; no build or release inferred.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/tgcangband.md"
+    ],
+    "candidate_notes": {
+      "CoffeeBand": "Angband Forums retains an April 2019 gameplay discussion and historical coffeeband branch lead; recover the actual fork or dated author distribution rather than equating it with FrogComposband Coffeebreak."
     }
   }
 }
