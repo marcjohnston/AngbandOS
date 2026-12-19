@@ -1,0 +1,698 @@
+{
+  "schema": 1,
+  "scope": "Tile, Symbol and MonsterRaceFilter public configuration declarations and verified runtime distinctions; QA drafts only.",
+  "SourceCommitSha": "b354301581a72c33a110bb0dcfd76fdba6add8d1",
+  "VerifiedCommitSha": "610df1c2cded9ce1ea4a36247c8218257926f89f",
+  "verified_source_blobs": {
+    "AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs": "96193744025a45496f856ef5bbf674c4610a2f05",
+    "AngbandOS.Core/Singletons/Tile.cs": "2da65b2695a2c7af8492aeecd3e2aa6677f74137",
+    "AngbandOS.Core/FlaggedActions/UpdateScentFlaggedAction.cs": "ea6132f4a8bce4e962289b385eb2de70068b48d7",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/Models/StandardDungeonGenerator.cs": "fbc25a449fc3d43daa5e0453c6afe9b472eb9c75",
+    "AngbandOS.Core/GridTileScripts/JamDoorGridTileScript.cs": "f0fc67d313e2b3d300287ae3c5747b75ee6f425d",
+    "AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs": "af5cfef0665073e5814492d01dcb85d7c191a5be",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs": "efc8d440917efe0679c2f27c25fc2a5cfdbf7241",
+    "AngbandOS.Core/Singletons/Symbol.cs": "0aa2dd20a177d793adea7449041d6f2c7cc87b06",
+    "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs": "25b878fa9b2bf12a62239ce35d7f72995bc07e2c",
+    "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs": "67ef1d2f2a89b0aee7ee7cb41abe2371111ae44c",
+    "AngbandOS.Core/Singletons/MonsterRaceFilter.cs": "b87e5b1ce58a857a0aaab4ca414af440f1bfbed8",
+    "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs": "2a302b5f587dbf31f04aba573f7e6bacd054277f"
+  },
+  "findings": [
+    "Tile copies and re-exports all 61 declarations. BlocksScent is nullable; the scent update uses BlocksScent ?? BlocksLos.",
+    "Symbol query accepts the display Character or configured alternate QueryCharacter; the alternate does not change rendering.",
+    "Internal MonsterRaceFilter requires every non-null group and any included spell within the spell group. The checked configuration root and loader expose no direct registration for MonsterRaceFilterGameConfiguration."
+  ],
+  "runtime_gameplay_tested": false,
+  "types": [
+    {
+      "title": "TileGameConfiguration",
+      "slug": "tile-game-configuration",
+      "decl": "public class TileGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "96193744025a45496f856ef5bbf674c4610a2f05",
+      "summary": "Defines a map tile’s symbol, appearance, classifications, and optional behavior bindings.",
+      "remarks": "The internal Tile runtime copies all 61 properties, binds keys to actual symbols, tiles, alter actions and scripts, and re-exports these values. Nullable tile and script bindings are optional; SymbolName is resolved as a required Symbol. Most classifications are independent flags, not an enumeration or a complete behavior definition. The public type is a configuration shape, not the runtime Tile type. Example: BlocksLos = true and BlocksScent = false configure terrain that blocks sight without blocking the scent update. Gameplay was not executed for this reference.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Tile.cs#L12-L76",
+          "Runtime construction"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Tile.cs#L85-L164",
+          "Runtime export and key binding"
+        ],
+        [
+          "AngbandOS.Core/FlaggedActions/UpdateScentFlaggedAction.cs#L29-L48",
+          "Scent and fallback"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L622-L642",
+          "Canonical terrain selections"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L14421-L14504",
+          "Map and lighting rendering"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L6570-L6646",
+          "Detection handlers"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L9670-L9730",
+          "Door interaction"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L11443-L11478",
+          "Wilderness paths"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L9832-L9841",
+          "Stepping on a trap"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L2835-L2854",
+          "Running stop checks"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L6814-L6835",
+          "Earthquake selection"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L13800-L13810",
+          "Grid passability"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L15296-L15347",
+          "Monster placement"
+        ],
+        [
+          "AngbandOS.Core/Models/StandardDungeonGenerator.cs#L719-L786",
+          "Dungeon wall classes"
+        ],
+        [
+          "AngbandOS.Core/GridTileScripts/JamDoorGridTileScript.cs#L14-L25",
+          "Jammed tile replacement"
+        ],
+        [
+          "AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs#L94-L123",
+          "Compact map priorities"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L434-L450",
+          "Tile loading"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "IsEarthquakeResistant",
+          "anchor": "isearthquakeresistant",
+          "line": 10,
+          "signature": "public virtual bool IsEarthquakeResistant { get; set; } = false;",
+          "description": "When true, the earthquake routine skips this tile when selecting affected cells."
+        },
+        {
+          "title": "IsPathBase",
+          "anchor": "ispathbase",
+          "line": 15,
+          "signature": "public virtual bool IsPathBase { get; set; } = false;",
+          "description": "Marks a wilderness cell the path-building routine can consider changing into a path."
+        },
+        {
+          "title": "CanBeClosed",
+          "anchor": "canbeclosed",
+          "line": 20,
+          "signature": "public virtual bool CanBeClosed { get; set; } = false;",
+          "description": "Carries the closeable-tile marker. It is stored and exported independently of whether the current tile is an open door; setting it alone does not define a replacement tile."
+        },
+        {
+          "title": "IsInvisibleTrap",
+          "anchor": "isinvisibletrap",
+          "line": 25,
+          "signature": "public virtual bool IsInvisibleTrap { get; set; } = false;",
+          "description": "Marks a trap whose feature is initially hidden. The engine checks this marker separately from an unidentified or known trap."
+        },
+        {
+          "title": "OnJammedTileName",
+          "anchor": "onjammedtilename",
+          "line": 30,
+          "signature": "public virtual string? OnJammedTileName { get; set; } = null;",
+          "description": "Optional key of the replacement Tile resolved at bind time. The jam-door grid script uses that replacement, and a null key leaves no jammed replacement."
+        },
+        {
+          "title": "VisibleTreasureForTileName",
+          "anchor": "visibletreasurefortilename",
+          "line": 35,
+          "signature": "public virtual string? VisibleTreasureForTileName { get; set; } = null;",
+          "description": "Optional key resolved as a Tile and exposed as VisibleTreasureForTile. It is distinct from the hidden-feature replacement used by DetectTreasure; the binding alone does not reveal treasure."
+        },
+        {
+          "title": "IsYellowSignSigil",
+          "anchor": "isyellowsignsigil",
+          "line": 40,
+          "signature": "public virtual bool IsYellowSignSigil { get; set; } = false;",
+          "description": "Marks the Yellow Sign sigil. Gameplay checks this marker explicitly; monster-occupancy permission is a separate field."
+        },
+        {
+          "title": "StepOnScriptName",
+          "anchor": "steponscriptname",
+          "line": 45,
+          "signature": "public virtual string? StepOnScriptName { get; set; }",
+          "description": "Optional key bound to an IScript. The step-on-trap path executes the resolved script; a trap that reaches that path needs a usable script."
+        },
+        {
+          "title": "SymbolName",
+          "anchor": "symbolname",
+          "line": 50,
+          "signature": "public virtual string SymbolName { get; set; }",
+          "description": "Key of a required Symbol resolved by the singleton repository. The map uses its Character for display; this field contains the key, not the character."
+        },
+        {
+          "title": "Color",
+          "anchor": "color",
+          "line": 55,
+          "signature": "public virtual ColorEnum Color { get; set; } = ColorEnum.White;",
+          "description": "Base map color for the visible tile. Map rendering can override or dim it for visibility, lighting, and other overlays."
+        },
+        {
+          "title": "IsWildPath",
+          "anchor": "iswildpath",
+          "line": 60,
+          "signature": "public virtual bool IsWildPath { get; set; } = false;",
+          "description": "Stores the wild-path classification independently of IsPath and IsPathBase. Its presence is not itself a path-generation rule."
+        },
+        {
+          "title": "IsPath",
+          "anchor": "ispath",
+          "line": 65,
+          "signature": "public virtual bool IsPath { get; set; } = false;",
+          "description": "Identifies existing path cells during adjacent wilderness path checks."
+        },
+        {
+          "title": "IsTreasure",
+          "anchor": "istreasure",
+          "line": 70,
+          "signature": "public virtual bool IsTreasure { get; set; } = false;",
+          "description": "Identifies a treasure-bearing feature in the terrain interaction path. Independent of the visibility and replacement fields."
+        },
+        {
+          "title": "BlocksScent",
+          "anchor": "blocksscent",
+          "line": 75,
+          "signature": "public virtual bool? BlocksScent { get; set; }",
+          "description": "Overrides whether the scent update skips the tile. True blocks scent, false permits scent, and null uses BlocksLos."
+        },
+        {
+          "title": "HiddenTreasureForTileName",
+          "anchor": "hiddentreasurefortilename",
+          "line": 80,
+          "signature": "public virtual string? HiddenTreasureForTileName { get; set; } = null;",
+          "description": "Optional tile key for the visible replacement. DetectTreasure swaps a feature with a bound HiddenTreasureForTile reference before testing IsVisibleTreasure."
+        },
+        {
+          "title": "IsVisibleTreasure",
+          "anchor": "isvisibletreasure",
+          "line": 85,
+          "signature": "public virtual bool IsVisibleTreasure { get; set; } = false;",
+          "description": "Marks exposed treasure. The detect-treasure routine can memorize and redraw a feature with this flag."
+        },
+        {
+          "title": "IsBorder",
+          "anchor": "isborder",
+          "line": 90,
+          "signature": "public virtual bool IsBorder { get; set; } = false;",
+          "description": "Selects special border handling during player movement; separate from wall and passability classification."
+        },
+        {
+          "title": "IsMagma",
+          "anchor": "ismagma",
+          "line": 95,
+          "signature": "public virtual bool IsMagma { get; set; } = false;",
+          "description": "Marks magma for terrain handling, including the tunneling branch that checks for magma-bearing veins."
+        },
+        {
+          "title": "IsWallOuter",
+          "anchor": "iswallouter",
+          "line": 100,
+          "signature": "public virtual bool IsWallOuter { get; set; } = false;",
+          "description": "Marks an outer room wall for dungeon tunneling logic, independently of the solid and permanent markers."
+        },
+        {
+          "title": "IsWallPermanentOuter",
+          "anchor": "iswallpermanentouter",
+          "line": 105,
+          "signature": "public virtual bool IsWallPermanentOuter { get; set; } = false;",
+          "description": "Marks a permanent outer room wall checked separately by the dungeon tunneling routine."
+        },
+        {
+          "title": "IsWallPermanentSolid",
+          "anchor": "iswallpermanentsolid",
+          "line": 110,
+          "signature": "public virtual bool IsWallPermanentSolid { get; set; } = false;",
+          "description": "Marks permanent solid wall terrain checked by dungeon tunneling while considering a path."
+        },
+        {
+          "title": "IsWallSolid",
+          "anchor": "iswallsolid",
+          "line": 115,
+          "signature": "public virtual bool IsWallSolid { get; set; } = false;",
+          "description": "Marks a solid wall checked separately by dungeon tunneling, including where a path can pierce an outer wall."
+        },
+        {
+          "title": "AlterActionName",
+          "anchor": "alteractionname",
+          "line": 120,
+          "signature": "public virtual string? AlterActionName { get; set; } = null;",
+          "description": "Optional singleton key resolved as AlterAction; a null key leaves no action bound."
+        },
+        {
+          "title": "MimicTileName",
+          "anchor": "mimictilename",
+          "line": 125,
+          "signature": "public virtual string? MimicTileName { get; set; } = null;",
+          "description": "Optional key of an appearance substitute. MapInfo can use the substitute glyph and color for memorized non-open-floor terrain without changing the actual feature."
+        },
+        {
+          "title": "BlocksLos",
+          "anchor": "blockslos",
+          "line": 130,
+          "signature": "public virtual bool BlocksLos { get; set; } = false;",
+          "description": "Marks terrain that blocks line of sight. It is also the scent-blocking fallback when BlocksScent is null."
+        },
+        {
+          "title": "Description",
+          "anchor": "description",
+          "line": 135,
+          "signature": "public virtual string Description { get; set; }",
+          "description": "Feature description used in player-facing messages, such as identifying the terrain that blocks movement."
+        },
+        {
+          "title": "DimsOutsideLOS",
+          "anchor": "dimsoutsidelos",
+          "line": 140,
+          "signature": "public virtual bool DimsOutsideLOS { get; set; } = false;",
+          "description": "Enables the map-rendering branch that adjusts color for visibility, light and blindness; it does not block line of sight."
+        },
+        {
+          "title": "IsBasicWall",
+          "anchor": "isbasicwall",
+          "line": 145,
+          "signature": "public virtual bool IsBasicWall { get; set; } = false;",
+          "description": "Stores the basic-wall classification. It is independent from the wider IsWall flag and does not imply a computed value for IsPermanent."
+        },
+        {
+          "title": "IsVisibleDoor",
+          "anchor": "isvisibledoor",
+          "line": 150,
+          "signature": "public virtual bool IsVisibleDoor { get; set; } = false;",
+          "description": "Identifies a visible door where detection and interaction check that marker. Does not itself set the open, closed or jammed state."
+        },
+        {
+          "title": "LockLevel",
+          "anchor": "locklevel",
+          "line": 155,
+          "signature": "public virtual int LockLevel { get; set; } = 0;",
+          "description": "Integer used by door handling to distinguish a closed unlocked door from one requiring a lock check. Zero is the default."
+        },
+        {
+          "title": "IsInteresting",
+          "anchor": "isinteresting",
+          "line": 160,
+          "signature": "public virtual bool IsInteresting { get; set; } = false;",
+          "description": "Flags the feature for terrain-interest checks used when looking at a location."
+        },
+        {
+          "title": "IsOpenFloor",
+          "anchor": "isopenfloor",
+          "line": 165,
+          "signature": "public virtual bool IsOpenFloor { get; set; } = false;",
+          "description": "Open-floor classification used by rendering and other floor-only operations. It is not a synonym for general passability."
+        },
+        {
+          "title": "IsPassable",
+          "anchor": "ispassable",
+          "line": 170,
+          "signature": "public virtual bool IsPassable { get; set; } = false;",
+          "description": "Supplies the feature property checked by GridPassable. Occupancy and other gameplay conditions are separate."
+        },
+        {
+          "title": "IsPermanent",
+          "anchor": "ispermanent",
+          "line": 175,
+          "signature": "public virtual bool IsPermanent { get; set; } = false;",
+          "description": "Marks terrain that subsystems such as tunneling and terrain modification test as permanent."
+        },
+        {
+          "title": "IsShop",
+          "anchor": "isshop",
+          "line": 180,
+          "signature": "public virtual bool IsShop { get; set; } = false;",
+          "description": "Marks shop terrain; the movement handler has a dedicated shop-entry branch."
+        },
+        {
+          "title": "IsTrap",
+          "anchor": "istrap",
+          "line": 185,
+          "signature": "public virtual bool IsTrap { get; set; } = false;",
+          "description": "Marks a trap for known-trap tests; invisible and unidentified trap indicators are separate fields."
+        },
+        {
+          "title": "IsWall",
+          "anchor": "iswall",
+          "line": 190,
+          "signature": "public virtual bool IsWall { get; set; } = false;",
+          "description": "General wall classification read by wall-specific path and interaction checks; does not determine line-of-sight blocking by itself."
+        },
+        {
+          "title": "IsWater",
+          "anchor": "iswater",
+          "line": 195,
+          "signature": "public virtual bool IsWater { get; set; } = false;",
+          "description": "Marks the canonical water tile selected by the engine and selects water-specific terrain handling. Compare HasWater, which is a separate movement cue."
+        },
+        {
+          "title": "IsRock",
+          "anchor": "isrock",
+          "line": 200,
+          "signature": "public virtual bool IsRock { get; set; } = false;",
+          "description": "Identifies the canonical rock tile in engine initialization. Exactly one registered tile must meet this selection in the verified initialization path."
+        },
+        {
+          "title": "IsDownStaircase",
+          "anchor": "isdownstaircase",
+          "line": 205,
+          "signature": "public virtual bool IsDownStaircase { get; set; } = false;",
+          "description": "Identifies the canonical down-stair tile selected in initialization. Exactly one registered tile must match."
+        },
+        {
+          "title": "IsUpStaircase",
+          "anchor": "isupstaircase",
+          "line": 210,
+          "signature": "public virtual bool IsUpStaircase { get; set; } = false;",
+          "description": "Identifies the canonical up-stair tile selected in initialization. Exactly one registered tile must match."
+        },
+        {
+          "title": "IsGrass",
+          "anchor": "isgrass",
+          "line": 215,
+          "signature": "public virtual bool IsGrass { get; set; } = false;",
+          "description": "Identifies the canonical grass tile selected in initialization. Exactly one registered tile must match."
+        },
+        {
+          "title": "HasWater",
+          "anchor": "haswater",
+          "line": 220,
+          "signature": "public virtual bool HasWater { get; set; } = false;",
+          "description": "Separate water-presence flag used in movement feedback. It need not be the canonical tile selected by IsWater."
+        },
+        {
+          "title": "MapPriority",
+          "anchor": "mappriority",
+          "line": 225,
+          "signature": "public virtual int MapPriority { get; set; }",
+          "description": "Integer compared when choosing compact map representation, distinct from the normal tile glyph and color."
+        },
+        {
+          "title": "RunPast",
+          "anchor": "runpast",
+          "line": 230,
+          "signature": "public virtual bool RunPast { get; set; } = false;",
+          "description": "When true, this memorized tile does not itself cause the running notice check to stop. Monsters, items and other running conditions still apply."
+        },
+        {
+          "title": "YellowInTorchlight",
+          "anchor": "yellowintorchlight",
+          "line": 235,
+          "signature": "public virtual bool YellowInTorchlight { get; set; } = false;",
+          "description": "Allows the visibility-aware map rendering branch to substitute yellow under player light; floor and non-floor terrain can use different yellow values."
+        },
+        {
+          "title": "IsRevealedWithDetectStairsScript",
+          "anchor": "isrevealedwithdetectstairsscript",
+          "line": 240,
+          "signature": "public virtual bool IsRevealedWithDetectStairsScript { get; set; } = false;",
+          "description": "Opt-in used by the stair-detection routine when deciding which terrain to reveal, independently of up/down stair markers."
+        },
+        {
+          "title": "AllowMonsterToOccupy",
+          "anchor": "allowmonstertooccupy",
+          "line": 245,
+          "signature": "public virtual bool AllowMonsterToOccupy { get; set; } = true;",
+          "description": "Permission checked by monster placement and related occupancy paths. Defaults to true; setting it does not bypass other eligibility checks."
+        },
+        {
+          "title": "IsSecretDoor",
+          "anchor": "issecretdoor",
+          "line": 250,
+          "signature": "public virtual bool IsSecretDoor { get; set; } = false;",
+          "description": "Identifies a secret door in detection and search paths. Its appearance and sight blocking are separately configurable."
+        },
+        {
+          "title": "IsClosedDoor",
+          "anchor": "iscloseddoor",
+          "line": 255,
+          "signature": "public virtual bool IsClosedDoor { get; set; } = false;",
+          "description": "Identifies a closed door. The monster door-handling path also checks lock level and the jammed marker."
+        },
+        {
+          "title": "IsJammedClosedDoor",
+          "anchor": "isjammedcloseddoor",
+          "line": 260,
+          "signature": "public virtual bool IsJammedClosedDoor { get; set; } = false;",
+          "description": "Selects the jammed branch in door handling. Distinct from the replacement key used by a jamming effect."
+        },
+        {
+          "title": "IsTrapDoor",
+          "anchor": "istrapdoor",
+          "line": 265,
+          "signature": "public virtual bool IsTrapDoor { get; set; } = false;",
+          "description": "Stores the trap-door classification. This property does not itself attach a script or define the outcome of stepping on the tile."
+        },
+        {
+          "title": "IsRubble",
+          "anchor": "isrubble",
+          "line": 270,
+          "signature": "public virtual bool IsRubble { get; set; } = false;",
+          "description": "Marks rubble for terrain interaction and obstruction handling."
+        },
+        {
+          "title": "IsBrokenDoor",
+          "anchor": "isbrokendoor",
+          "line": 275,
+          "signature": "public virtual bool IsBrokenDoor { get; set; } = false;",
+          "description": "Marks a broken door, which the door interaction distinguishes from intact door states."
+        },
+        {
+          "title": "IsBush",
+          "anchor": "isbush",
+          "line": 280,
+          "signature": "public virtual bool IsBush { get; set; } = false;",
+          "description": "Stores the bush terrain classification; it does not derive passability, sight or scent behavior."
+        },
+        {
+          "title": "IsPillar",
+          "anchor": "ispillar",
+          "line": 285,
+          "signature": "public virtual bool IsPillar { get; set; } = false;",
+          "description": "Marks a pillar for dedicated movement feedback and tunneling handling."
+        },
+        {
+          "title": "IsElderSignSigil",
+          "anchor": "iseldersignsigil",
+          "line": 290,
+          "signature": "public virtual bool IsElderSignSigil { get; set; } = false;",
+          "description": "Marks the Elder Sign sigil where the engine checks that marker specifically; occupancy is configured independently."
+        },
+        {
+          "title": "IsOpenDoor",
+          "anchor": "isopendoor",
+          "line": 295,
+          "signature": "public virtual bool IsOpenDoor { get; set; } = false;",
+          "description": "Marks open-door terrain for door visibility and interaction checks, separate from the CanBeClosed metadata."
+        },
+        {
+          "title": "IsVein",
+          "anchor": "isvein",
+          "line": 300,
+          "signature": "public virtual bool IsVein { get; set; } = false;",
+          "description": "Marks a mineral vein for the tunneling routine; magma and treasure are additional independent classifications."
+        },
+        {
+          "title": "IsUnidentifiedTrap",
+          "anchor": "isunidentifiedtrap",
+          "line": 305,
+          "signature": "public virtual bool IsUnidentifiedTrap { get; set; } = false;",
+          "description": "Distinguishes the unidentified trap state in trap detection; separate from invisible and known-trap flags."
+        },
+        {
+          "title": "IsTree",
+          "anchor": "istree",
+          "line": 310,
+          "signature": "public virtual bool IsTree { get; set; } = false;",
+          "description": "Marks a tree for obstruction feedback and terrain-specific tunneling behavior."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › TileGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a map tile’s symbol, appearance, classifications, and optional behavior bindings.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class TileGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#isearthquakeresistant\">IsEarthquakeResistant</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#ispathbase\">IsPathBase</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbeclosed\">CanBeClosed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isinvisibletrap\">IsInvisibleTrap</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#onjammedtilename\">OnJammedTileName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#visibletreasurefortilename\">VisibleTreasureForTileName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isyellowsignsigil\">IsYellowSignSigil</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#steponscriptname\">StepOnScriptName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#symbolname\">SymbolName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iswildpath\">IsWildPath</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#ispath\">IsPath</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#istreasure\">IsTreasure</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#blocksscent\">BlocksScent</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hiddentreasurefortilename\">HiddenTreasureForTileName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isvisibletreasure\">IsVisibleTreasure</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isborder\">IsBorder</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#ismagma\">IsMagma</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iswallouter\">IsWallOuter</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iswallpermanentouter\">IsWallPermanentOuter</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iswallpermanentsolid\">IsWallPermanentSolid</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iswallsolid\">IsWallSolid</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#alteractionname\">AlterActionName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#mimictilename\">MimicTileName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#blockslos\">BlocksLos</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#description\">Description</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dimsoutsidelos\">DimsOutsideLOS</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isbasicwall\">IsBasicWall</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isvisibledoor\">IsVisibleDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#locklevel\">LockLevel</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isinteresting\">IsInteresting</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isopenfloor\">IsOpenFloor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#ispassable\">IsPassable</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#ispermanent\">IsPermanent</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isshop\">IsShop</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#istrap\">IsTrap</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iswall\">IsWall</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iswater\">IsWater</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isrock\">IsRock</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isdownstaircase\">IsDownStaircase</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isupstaircase\">IsUpStaircase</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isgrass\">IsGrass</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#haswater\">HasWater</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#mappriority\">MapPriority</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#runpast\">RunPast</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#yellowintorchlight\">YellowInTorchlight</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isrevealedwithdetectstairsscript\">IsRevealedWithDetectStairsScript</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#allowmonstertooccupy\">AllowMonsterToOccupy</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#issecretdoor\">IsSecretDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iscloseddoor\">IsClosedDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isjammedcloseddoor\">IsJammedClosedDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#istrapdoor\">IsTrapDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isrubble\">IsRubble</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isbrokendoor\">IsBrokenDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isbush\">IsBush</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#ispillar\">IsPillar</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iseldersignsigil\">IsElderSignSigil</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isopendoor\">IsOpenDoor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isvein\">IsVein</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isunidentifiedtrap\">IsUnidentifiedTrap</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#istree\">IsTree</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isearthquakeresistant\"} -->\n<h3 class=\"wp-block-heading\" id=\"isearthquakeresistant\">IsEarthquakeResistant</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsEarthquakeResistant { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>When true, the earthquake routine skips this tile when selecting affected cells.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ispathbase\"} -->\n<h3 class=\"wp-block-heading\" id=\"ispathbase\">IsPathBase</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsPathBase { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a wilderness cell the path-building routine can consider changing into a path.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbeclosed\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbeclosed\">CanBeClosed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool CanBeClosed { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Carries the closeable-tile marker. It is stored and exported independently of whether the current tile is an open door; setting it alone does not define a replacement tile.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isinvisibletrap\"} -->\n<h3 class=\"wp-block-heading\" id=\"isinvisibletrap\">IsInvisibleTrap</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsInvisibleTrap { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a trap whose feature is initially hidden. The engine checks this marker separately from an unidentified or known trap.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"onjammedtilename\"} -->\n<h3 class=\"wp-block-heading\" id=\"onjammedtilename\">OnJammedTileName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? OnJammedTileName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional key of the replacement Tile resolved at bind time. The jam-door grid script uses that replacement, and a null key leaves no jammed replacement.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"visibletreasurefortilename\"} -->\n<h3 class=\"wp-block-heading\" id=\"visibletreasurefortilename\">VisibleTreasureForTileName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? VisibleTreasureForTileName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional key resolved as a Tile and exposed as VisibleTreasureForTile. It is distinct from the hidden-feature replacement used by DetectTreasure; the binding alone does not reveal treasure.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isyellowsignsigil\"} -->\n<h3 class=\"wp-block-heading\" id=\"isyellowsignsigil\">IsYellowSignSigil</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsYellowSignSigil { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks the Yellow Sign sigil. Gameplay checks this marker explicitly; monster-occupancy permission is a separate field.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L40\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"steponscriptname\"} -->\n<h3 class=\"wp-block-heading\" id=\"steponscriptname\">StepOnScriptName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? StepOnScriptName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional key bound to an IScript. The step-on-trap path executes the resolved script; a trap that reaches that path needs a usable script.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L45\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"symbolname\"} -->\n<h3 class=\"wp-block-heading\" id=\"symbolname\">SymbolName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string SymbolName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Key of a required Symbol resolved by the singleton repository. The map uses its Character for display; this field contains the key, not the character.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L50\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Base map color for the visible tile. Map rendering can override or dim it for visibility, lighting, and other overlays.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L55\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iswildpath\"} -->\n<h3 class=\"wp-block-heading\" id=\"iswildpath\">IsWildPath</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsWildPath { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stores the wild-path classification independently of IsPath and IsPathBase. Its presence is not itself a path-generation rule.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L60\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ispath\"} -->\n<h3 class=\"wp-block-heading\" id=\"ispath\">IsPath</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsPath { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies existing path cells during adjacent wilderness path checks.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L65\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"istreasure\"} -->\n<h3 class=\"wp-block-heading\" id=\"istreasure\">IsTreasure</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsTreasure { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies a treasure-bearing feature in the terrain interaction path. Independent of the visibility and replacement fields.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L70\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"blocksscent\"} -->\n<h3 class=\"wp-block-heading\" id=\"blocksscent\">BlocksScent</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? BlocksScent { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Overrides whether the scent update skips the tile. True blocks scent, false permits scent, and null uses BlocksLos.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L75\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hiddentreasurefortilename\"} -->\n<h3 class=\"wp-block-heading\" id=\"hiddentreasurefortilename\">HiddenTreasureForTileName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? HiddenTreasureForTileName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional tile key for the visible replacement. DetectTreasure swaps a feature with a bound HiddenTreasureForTile reference before testing IsVisibleTreasure.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L80\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isvisibletreasure\"} -->\n<h3 class=\"wp-block-heading\" id=\"isvisibletreasure\">IsVisibleTreasure</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsVisibleTreasure { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks exposed treasure. The detect-treasure routine can memorize and redraw a feature with this flag.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L85\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isborder\"} -->\n<h3 class=\"wp-block-heading\" id=\"isborder\">IsBorder</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsBorder { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects special border handling during player movement; separate from wall and passability classification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L90\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ismagma\"} -->\n<h3 class=\"wp-block-heading\" id=\"ismagma\">IsMagma</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsMagma { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks magma for terrain handling, including the tunneling branch that checks for magma-bearing veins.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L95\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iswallouter\"} -->\n<h3 class=\"wp-block-heading\" id=\"iswallouter\">IsWallOuter</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsWallOuter { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks an outer room wall for dungeon tunneling logic, independently of the solid and permanent markers.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L100\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iswallpermanentouter\"} -->\n<h3 class=\"wp-block-heading\" id=\"iswallpermanentouter\">IsWallPermanentOuter</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsWallPermanentOuter { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a permanent outer room wall checked separately by the dungeon tunneling routine.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L105\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iswallpermanentsolid\"} -->\n<h3 class=\"wp-block-heading\" id=\"iswallpermanentsolid\">IsWallPermanentSolid</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsWallPermanentSolid { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks permanent solid wall terrain checked by dungeon tunneling while considering a path.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L110\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iswallsolid\"} -->\n<h3 class=\"wp-block-heading\" id=\"iswallsolid\">IsWallSolid</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsWallSolid { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a solid wall checked separately by dungeon tunneling, including where a path can pierce an outer wall.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L115\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"alteractionname\"} -->\n<h3 class=\"wp-block-heading\" id=\"alteractionname\">AlterActionName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? AlterActionName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional singleton key resolved as AlterAction; a null key leaves no action bound.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L120\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"mimictilename\"} -->\n<h3 class=\"wp-block-heading\" id=\"mimictilename\">MimicTileName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? MimicTileName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional key of an appearance substitute. MapInfo can use the substitute glyph and color for memorized non-open-floor terrain without changing the actual feature.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L125\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"blockslos\"} -->\n<h3 class=\"wp-block-heading\" id=\"blockslos\">BlocksLos</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool BlocksLos { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks terrain that blocks line of sight. It is also the scent-blocking fallback when BlocksScent is null.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L130\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"description\"} -->\n<h3 class=\"wp-block-heading\" id=\"description\">Description</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Description { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Feature description used in player-facing messages, such as identifying the terrain that blocks movement.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L135\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dimsoutsidelos\"} -->\n<h3 class=\"wp-block-heading\" id=\"dimsoutsidelos\">DimsOutsideLOS</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool DimsOutsideLOS { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables the map-rendering branch that adjusts color for visibility, light and blindness; it does not block line of sight.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L140\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isbasicwall\"} -->\n<h3 class=\"wp-block-heading\" id=\"isbasicwall\">IsBasicWall</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsBasicWall { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stores the basic-wall classification. It is independent from the wider IsWall flag and does not imply a computed value for IsPermanent.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L145\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isvisibledoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"isvisibledoor\">IsVisibleDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsVisibleDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies a visible door where detection and interaction check that marker. Does not itself set the open, closed or jammed state.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L150\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"locklevel\"} -->\n<h3 class=\"wp-block-heading\" id=\"locklevel\">LockLevel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int LockLevel { get; set; } = 0;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Integer used by door handling to distinguish a closed unlocked door from one requiring a lock check. Zero is the default.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L155\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isinteresting\"} -->\n<h3 class=\"wp-block-heading\" id=\"isinteresting\">IsInteresting</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsInteresting { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Flags the feature for terrain-interest checks used when looking at a location.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L160\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isopenfloor\"} -->\n<h3 class=\"wp-block-heading\" id=\"isopenfloor\">IsOpenFloor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsOpenFloor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Open-floor classification used by rendering and other floor-only operations. It is not a synonym for general passability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L165\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ispassable\"} -->\n<h3 class=\"wp-block-heading\" id=\"ispassable\">IsPassable</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsPassable { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Supplies the feature property checked by GridPassable. Occupancy and other gameplay conditions are separate.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L170\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ispermanent\"} -->\n<h3 class=\"wp-block-heading\" id=\"ispermanent\">IsPermanent</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsPermanent { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks terrain that subsystems such as tunneling and terrain modification test as permanent.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L175\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isshop\"} -->\n<h3 class=\"wp-block-heading\" id=\"isshop\">IsShop</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsShop { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks shop terrain; the movement handler has a dedicated shop-entry branch.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L180\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"istrap\"} -->\n<h3 class=\"wp-block-heading\" id=\"istrap\">IsTrap</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsTrap { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a trap for known-trap tests; invisible and unidentified trap indicators are separate fields.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L185\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iswall\"} -->\n<h3 class=\"wp-block-heading\" id=\"iswall\">IsWall</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsWall { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>General wall classification read by wall-specific path and interaction checks; does not determine line-of-sight blocking by itself.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L190\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iswater\"} -->\n<h3 class=\"wp-block-heading\" id=\"iswater\">IsWater</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsWater { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks the canonical water tile selected by the engine and selects water-specific terrain handling. Compare HasWater, which is a separate movement cue.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L195\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isrock\"} -->\n<h3 class=\"wp-block-heading\" id=\"isrock\">IsRock</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsRock { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies the canonical rock tile in engine initialization. Exactly one registered tile must meet this selection in the verified initialization path.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L200\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isdownstaircase\"} -->\n<h3 class=\"wp-block-heading\" id=\"isdownstaircase\">IsDownStaircase</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsDownStaircase { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies the canonical down-stair tile selected in initialization. Exactly one registered tile must match.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L205\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isupstaircase\"} -->\n<h3 class=\"wp-block-heading\" id=\"isupstaircase\">IsUpStaircase</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsUpStaircase { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies the canonical up-stair tile selected in initialization. Exactly one registered tile must match.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L210\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isgrass\"} -->\n<h3 class=\"wp-block-heading\" id=\"isgrass\">IsGrass</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsGrass { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies the canonical grass tile selected in initialization. Exactly one registered tile must match.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L215\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"haswater\"} -->\n<h3 class=\"wp-block-heading\" id=\"haswater\">HasWater</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool HasWater { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Separate water-presence flag used in movement feedback. It need not be the canonical tile selected by IsWater.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L220\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"mappriority\"} -->\n<h3 class=\"wp-block-heading\" id=\"mappriority\">MapPriority</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int MapPriority { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Integer compared when choosing compact map representation, distinct from the normal tile glyph and color.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L225\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"runpast\"} -->\n<h3 class=\"wp-block-heading\" id=\"runpast\">RunPast</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool RunPast { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>When true, this memorized tile does not itself cause the running notice check to stop. Monsters, items and other running conditions still apply.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L230\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"yellowintorchlight\"} -->\n<h3 class=\"wp-block-heading\" id=\"yellowintorchlight\">YellowInTorchlight</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool YellowInTorchlight { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows the visibility-aware map rendering branch to substitute yellow under player light; floor and non-floor terrain can use different yellow values.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L235\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isrevealedwithdetectstairsscript\"} -->\n<h3 class=\"wp-block-heading\" id=\"isrevealedwithdetectstairsscript\">IsRevealedWithDetectStairsScript</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsRevealedWithDetectStairsScript { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Opt-in used by the stair-detection routine when deciding which terrain to reveal, independently of up/down stair markers.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L240\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"allowmonstertooccupy\"} -->\n<h3 class=\"wp-block-heading\" id=\"allowmonstertooccupy\">AllowMonsterToOccupy</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AllowMonsterToOccupy { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Permission checked by monster placement and related occupancy paths. Defaults to true; setting it does not bypass other eligibility checks.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L245\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"issecretdoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"issecretdoor\">IsSecretDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsSecretDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies a secret door in detection and search paths. Its appearance and sight blocking are separately configurable.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L250\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iscloseddoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"iscloseddoor\">IsClosedDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsClosedDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Identifies a closed door. The monster door-handling path also checks lock level and the jammed marker.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L255\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isjammedcloseddoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"isjammedcloseddoor\">IsJammedClosedDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsJammedClosedDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the jammed branch in door handling. Distinct from the replacement key used by a jamming effect.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L260\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"istrapdoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"istrapdoor\">IsTrapDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsTrapDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stores the trap-door classification. This property does not itself attach a script or define the outcome of stepping on the tile.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L265\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isrubble\"} -->\n<h3 class=\"wp-block-heading\" id=\"isrubble\">IsRubble</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsRubble { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks rubble for terrain interaction and obstruction handling.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L270\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isbrokendoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"isbrokendoor\">IsBrokenDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsBrokenDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a broken door, which the door interaction distinguishes from intact door states.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L275\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isbush\"} -->\n<h3 class=\"wp-block-heading\" id=\"isbush\">IsBush</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsBush { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stores the bush terrain classification; it does not derive passability, sight or scent behavior.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L280\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ispillar\"} -->\n<h3 class=\"wp-block-heading\" id=\"ispillar\">IsPillar</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsPillar { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a pillar for dedicated movement feedback and tunneling handling.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L285\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iseldersignsigil\"} -->\n<h3 class=\"wp-block-heading\" id=\"iseldersignsigil\">IsElderSignSigil</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsElderSignSigil { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks the Elder Sign sigil where the engine checks that marker specifically; occupancy is configured independently.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L290\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isopendoor\"} -->\n<h3 class=\"wp-block-heading\" id=\"isopendoor\">IsOpenDoor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsOpenDoor { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks open-door terrain for door visibility and interaction checks, separate from the CanBeClosed metadata.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L295\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isvein\"} -->\n<h3 class=\"wp-block-heading\" id=\"isvein\">IsVein</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsVein { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a mineral vein for the tunneling routine; magma and treasure are additional independent classifications.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L300\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isunidentifiedtrap\"} -->\n<h3 class=\"wp-block-heading\" id=\"isunidentifiedtrap\">IsUnidentifiedTrap</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsUnidentifiedTrap { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Distinguishes the unidentified trap state in trap detection; separate from invisible and known-trap flags.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L305\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"istree\"} -->\n<h3 class=\"wp-block-heading\" id=\"istree\">IsTree</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsTree { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a tree for obstruction feedback and terrain-specific tunneling behavior.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L310\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The internal Tile runtime copies all 61 properties, binds keys to actual symbols, tiles, alter actions and scripts, and re-exports these values. Nullable tile and script bindings are optional; SymbolName is resolved as a required Symbol. Most classifications are independent flags, not an enumeration or a complete behavior definition. The public type is a configuration shape, not the runtime Tile type. Example: BlocksLos = true and BlocksScent = false configure terrain that blocks sight without blocking the scent update. Gameplay was not executed for this reference.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Singletons/Tile.cs#L12-L76\">Runtime construction</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Singletons/Tile.cs#L85-L164\">Runtime export and key binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/FlaggedActions/UpdateScentFlaggedAction.cs#L29-L48\">Scent and fallback</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L622-L642\">Canonical terrain selections</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L14421-L14504\">Map and lighting rendering</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L6570-L6646\">Detection handlers</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L9670-L9730\">Door interaction</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L11443-L11478\">Wilderness paths</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L9832-L9841\">Stepping on a trap</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L2835-L2854\">Running stop checks</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L6814-L6835\">Earthquake selection</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L13800-L13810\">Grid passability</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Game.cs#L15296-L15347\">Monster placement</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L719-L786\">Dungeon wall classes</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/GridTileScripts/JamDoorGridTileScript.cs#L14-L25\">Jammed tile replacement</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs#L94-L123\">Compact map priorities</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/SingletonRepository.cs#L434-L450\">Tile loading</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/Tile.cs",
+      "id": 5787,
+      "proof": "Exact editable draft; rendered breadcrumb, definition table, and all linked member anchors verified."
+    },
+    {
+      "title": "SymbolGameConfiguration",
+      "slug": "symbol-game-configuration",
+      "decl": "public class SymbolGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "efc8d440917efe0679c2f27c25fc2a5cfdbf7241",
+      "summary": "Defines a display character, optional alternate query character, and readable name for a registered symbol.",
+      "remarks": "The runtime copies and exports all three values. Symbol queries accept either the display character or the alternate QueryCharacter and report the matching Name. The alternate is useful for a glyph that is difficult to type. Example: a middle-dot display symbol can use a plain period as its alternate lookup character without changing the map glyph.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Symbol.cs#L5-L22",
+          "Runtime storage"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Symbol.cs#L26-L43",
+          "Runtime export"
+        ],
+        [
+          "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs#L20-L39",
+          "Query matching"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L434-L450",
+          "Symbol loading"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Character",
+          "anchor": "character",
+          "line": 10,
+          "signature": "public virtual char Character { get; set; }",
+          "description": "The map’s display character for this symbol. The query command also accepts it, even when an alternate QueryCharacter is configured."
+        },
+        {
+          "title": "QueryCharacter",
+          "anchor": "querycharacter",
+          "line": 15,
+          "signature": "public virtual char? QueryCharacter { get; set; } = null;",
+          "description": "Optional additional character accepted by the symbol-query command. Null leaves only Character as the query key; this property does not change which glyph is drawn."
+        },
+        {
+          "title": "Name",
+          "anchor": "name",
+          "line": 20,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Human-readable text displayed when the query resolves this symbol. It is distinct from the inherited singleton Key."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › SymbolGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a display character, optional alternate query character, and readable name for a registered symbol.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class SymbolGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#character\">Character</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#querycharacter\">QueryCharacter</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"character\"} -->\n<h3 class=\"wp-block-heading\" id=\"character\">Character</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual char Character { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The map’s display character for this symbol. The query command also accepts it, even when an alternate QueryCharacter is configured.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"querycharacter\"} -->\n<h3 class=\"wp-block-heading\" id=\"querycharacter\">QueryCharacter</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual char? QueryCharacter { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional additional character accepted by the symbol-query command. Null leaves only Character as the query key; this property does not change which glyph is drawn.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Human-readable text displayed when the query resolves this symbol. It is distinct from the inherited singleton Key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime copies and exports all three values. Symbol queries accept either the display character or the alternate QueryCharacter and report the matching Name. The alternate is useful for a glyph that is difficult to type. Example: a middle-dot display symbol can use a plain period as its alternate lookup character without changing the map glyph.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Singletons/Symbol.cs#L5-L22\">Runtime storage</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Singletons/Symbol.cs#L26-L43\">Runtime export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs#L20-L39\">Query matching</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/SingletonRepository.cs#L434-L450\">Symbol loading</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/Symbol.cs",
+      "id": 5786,
+      "proof": "Exact editable draft; rendered breadcrumb, definition table, and all linked member anchors verified."
+    },
+    {
+      "title": "MonsterRaceFilterGameConfiguration",
+      "slug": "monster-race-filter-game-configuration",
+      "decl": "public class MonsterRaceFilterGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "67ef1d2f2a89b0aee7ee7cb41abe2371111ae44c",
+      "summary": "Declares optional symbol, monster race, and spell key groups for a monster-race filter.",
+      "remarks": "All three properties are getter-only virtual members returning null by default. The separate internal selector resolves configured binding arrays and requires every non-null group to succeed. A null group imposes no restriction; an empty non-null group cannot match. Within the spell group, one overlapping spell is enough. The checked GameConfiguration and singleton-loading code do not expose a corresponding configuration collection or a direct loader for this public shape. Do not assume that instantiating or subclassing it registers an active filter.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MonsterRaceFilter.cs#L24-L33",
+          "Internal selector key binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MonsterRaceFilter.cs#L36-L66",
+          "Internal selector matching"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L325-L339",
+          "Internal filter registration index"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L411-L455",
+          "Configuration loading"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "Top-level configuration shape"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AnySymbolBindingKeys",
+          "anchor": "anysymbolbindingkeys",
+          "line": 10,
+          "signature": "public virtual string[]? AnySymbolBindingKeys => null;",
+          "description": "Optional symbol-key criterion declared by the configuration shape. The corresponding internal selector rejects races whose bound symbol is not in this group."
+        },
+        {
+          "title": "AnyMonsterRaceBindingKeys",
+          "anchor": "anymonsterracebindingkeys",
+          "line": 15,
+          "signature": "public virtual string[]? AnyMonsterRaceBindingKeys => null;",
+          "description": "Optional explicit race-key criterion declared by the configuration shape. The corresponding internal selector checks membership of the race in this group."
+        },
+        {
+          "title": "AnyMonsterSpellBindingKeys",
+          "anchor": "anymonsterspellbindingkeys",
+          "line": 20,
+          "signature": "public virtual string[]? AnyMonsterSpellBindingKeys => null;",
+          "description": "Optional spell-key criterion declared by the configuration shape. The corresponding internal selector requires an overlap with the race’s spell set."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MonsterRaceFilterGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Declares optional symbol, monster race, and spell key groups for a monster-race filter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class MonsterRaceFilterGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#anysymbolbindingkeys\">AnySymbolBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#anymonsterracebindingkeys\">AnyMonsterRaceBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#anymonsterspellbindingkeys\">AnyMonsterSpellBindingKeys</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"anysymbolbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"anysymbolbindingkeys\">AnySymbolBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? AnySymbolBindingKeys =&gt; null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional symbol-key criterion declared by the configuration shape. The corresponding internal selector rejects races whose bound symbol is not in this group.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"anymonsterracebindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"anymonsterracebindingkeys\">AnyMonsterRaceBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? AnyMonsterRaceBindingKeys =&gt; null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional explicit race-key criterion declared by the configuration shape. The corresponding internal selector checks membership of the race in this group.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"anymonsterspellbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"anymonsterspellbindingkeys\">AnyMonsterSpellBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? AnyMonsterSpellBindingKeys =&gt; null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional spell-key criterion declared by the configuration shape. The corresponding internal selector requires an overlap with the race’s spell set.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>All three properties are getter-only virtual members returning null by default. The separate internal selector resolves configured binding arrays and requires every non-null group to succeed. A null group imposes no restriction; an empty non-null group cannot match. Within the spell group, one overlapping spell is enough. The checked GameConfiguration and singleton-loading code do not expose a corresponding configuration collection or a direct loader for this public shape. Do not assume that instantiating or subclassing it registers an active filter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Singletons/MonsterRaceFilter.cs#L24-L33\">Internal selector key binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/Singletons/MonsterRaceFilter.cs#L36-L66\">Internal selector matching</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/SingletonRepository.cs#L325-L339\">Internal filter registration index</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core/SingletonRepository.cs#L411-L455\">Configuration loading</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs\">Top-level configuration shape</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/b354301581a72c33a110bb0dcfd76fdba6add8d1/AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/MonsterRaceFilter.cs",
+      "id": 5785,
+      "proof": "Exact editable draft; rendered breadcrumb, definition table, and all linked member anchors verified."
+    }
+  ]
+}
