@@ -7547,10 +7547,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original fictional Angband bestiary illustration, Leonardo natural-history hard-pencil study with short crisp graphite strokes, dark tight crosshatching with texture and no smudge. Single fully visible subject, centered, transparent PNG (no paper, no floor, no shadow, no marks outside subject), clean contours, no borders, no text, no combat, no weapons. Warm sepia pencil except named Black region below, portrayed as near-neutral charcoal with some pale graphite highlights. Black reaver, original fantasy lich silhouette, a gaunt undead scholar emerging halfway through a single upright warm-sepia stone slab; empty hands at rest, skeletal suggestion only, no exposed wounds. Scoped charcoal-black on heavy cloak wrapped around torso with folds and small pale highlights; stone, hands and face remain sepia."
       }
+    },
+    {
+      "title": "blackguard",
+      "page_id": 5698,
+      "media_id": 6792,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blackguard.png",
+      "master_commit": "4fbbdf3f0b014bb85a5b444cd3641cd15fc0a867",
+      "master_sha256": "d3af442277447aaca73202104b9551565d45b05a8b51a0afcefbedbfc2a6a001",
+      "master_blob": "8eddf6def443dd42e20d2e8444c20d0c2a9702ff",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 1536 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original fantasy bestiary figure in a Leonardo-inspired graphite and hard pencil natural-history illustration. Only warm muted sepia graphite with crisp tight short crosshatching; no colored pigments. Transparent PNG cutout, no background, ground, shadow, text, stage or marks outside the silhouette. Entire subject within canvas. Nonviolent scene, no injuries, no weapons, no film likeness. A bulky adult blackguard in dark medieval fantasy stage-costume armor, standing at ease with arms folded. Broad blocky front silhouette, prominent worn breastplate, raised collar, helmetless scowling flat-featured face. Sepia dark armor, no black tint. No weapons or attachments."
+      }
+    },
+    {
+      "title": "black-hearted huorn",
+      "page_id": 6047,
+      "media_id": 6793,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-hearted-huorn.png",
+      "master_commit": "4fbbdf3f0b014bb85a5b444cd3641cd15fc0a867",
+      "master_sha256": "7780230b040da0bc8325418334daef3bb2bd0cda8b3ab585d0c8589ea5bff9ea",
+      "master_blob": "711808713b3a688d4e6097759dbbc9579fc1e801",
+      "width": 1214,
+      "height": 1295,
+      "alpha": "Removed 82803 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original fantasy bestiary figure in a Leonardo-inspired graphite and hard pencil natural-history illustration. Only warm muted sepia graphite with crisp tight short crosshatching; no colored pigments. Transparent PNG cutout, no background, ground, shadow, text, stage or marks outside the silhouette. Entire subject within canvas. Nonviolent scene, no injuries, no weapons, no film likeness. A sinister walking old tree spirit, its knotted trunk suggesting a stern face and leaning forward on broad root feet. Two twisted branch arms and sparse leaf clusters. Charcoal hatching concentrated among natural knots and bark ridges, all sepia. No other trees."
+      }
+    },
+    {
+      "title": "blacklock mage",
+      "page_id": 5538,
+      "media_id": 6790,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blacklock-mage.png",
+      "master_commit": "4fbbdf3f0b014bb85a5b444cd3641cd15fc0a867",
+      "master_sha256": "5c99eac7b7d7b52405fc00e45f7205c2ff493345f808c8eb1b97be30a680157b",
+      "master_blob": "dabb294e7263cbfc311fbe2289602cdea58aed0b",
+      "width": 1145,
+      "height": 1373,
+      "alpha": "Removed 1439 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original fantasy bestiary figure in a Leonardo-inspired graphite and hard pencil natural-history illustration. Only warm muted sepia graphite with crisp tight short crosshatching; no colored pigments. Transparent PNG cutout, no background, ground, shadow, text, stage or marks outside the silhouette. Entire subject within canvas. Nonviolent scene, no injuries, no weapons, no film likeness. A stocky, close-cropped fantasy dwarf mage, wearing a dark finely knotted mail shirt under a simple floorless traveling robe. Adult, bald crown with close side hair and forked beard, one empty hand held open in concentration, the other gripping a fold in a sleeve. No staff and no floating effects. Warm sepia only."
+      }
+    },
+    {
+      "title": "blink dog",
+      "page_id": 5703,
+      "media_id": 6791,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blink-dog.png",
+      "master_commit": "4fbbdf3f0b014bb85a5b444cd3641cd15fc0a867",
+      "master_sha256": "b82b6aec67b5d6ba69cfaaea48c00af54aea1ef67aed21b3acc6904c767573b6",
+      "master_blob": "9b0ba49077c93b2b844317839db231393cfcb111",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 61289 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original fantasy bestiary figure in a Leonardo-inspired graphite and hard pencil natural-history illustration. Only warm muted sepia graphite with crisp tight short crosshatching; no colored pigments. Transparent PNG cutout, no background, ground, shadow, text, stage or marks outside the silhouette. Entire subject within canvas. Nonviolent scene, no injuries, no weapons, no film likeness. A long-legged hound caught mid-step, one forepaw lifted and attentive ears. Suggests blinking away through tapering faint tightly grouped graphite strokes strictly within the outline near hindquarters. Keep head, fur, eyes and front feet crisp. No separate afterimage, no mist or halos."
+      }
+    },
+    {
+      "title": "blood falcon",
+      "page_id": 5731,
+      "media_id": 6788,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blood-falcon.png",
+      "master_commit": "4fbbdf3f0b014bb85a5b444cd3641cd15fc0a867",
+      "master_sha256": "25d7c5b80c80ece4428012085c29ecdcbce424e926a4048ed2f9351f2bb05cca",
+      "master_blob": "a4b67c3d4a730d5e0cd7de107543191ee2d61478",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2353 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original fantasy bestiary figure in a Leonardo-inspired graphite and hard pencil natural-history illustration. Only warm muted sepia graphite with crisp tight short crosshatching; no colored pigments. Transparent PNG cutout, no background, ground, shadow, text, stage or marks outside the silhouette. Entire subject within canvas. Nonviolent scene, no injuries, no weapons, no film likeness. An original fantasy falcon shown gliding alone, wings swept gracefully forward and feet tucked. Personal silhouette with sharply hooked beak and individual flight feathers. Cool-looking feather shading made only from warm sepia graphite. No prey, injuries, or action."
+      }
+    },
+    {
+      "title": "bloodshot eye",
+      "page_id": 5488,
+      "media_id": 6789,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bloodshot-eye.png",
+      "master_commit": "4fbbdf3f0b014bb85a5b444cd3641cd15fc0a867",
+      "master_sha256": "c88549e63e8459e45e5a040d1f66e81ad16145c15f4be42615cbf14534429682",
+      "master_blob": "cc79de367d9798c6ae94f31de9f3209b5a816d3d",
+      "width": 1398,
+      "height": 1125,
+      "alpha": "Removed 1048 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original fantasy bestiary figure in a Leonardo-inspired graphite and hard pencil natural-history illustration. Only warm muted sepia graphite with crisp tight short crosshatching; no colored pigments. Transparent PNG cutout, no background, ground, shadow, text, stage or marks outside the silhouette. Entire subject within canvas. Nonviolent scene, no injuries, no weapons, no film likeness. One strange round magical floating eye from an original fantasy bestiary, with a dense pattern of fine pencil veins on its pale outer surface and a large shaded iris. Crisp oval silhouette, no attached tissue, no wound, no droplets or trails. Entire image neutral sepia. Slightly off-center pupil for personality."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: blackguard #5698, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: bloodshot icky thing #5509, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -7638,16 +7752,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T20:30:32.344Z",
+    "verified_at": "2026-12-19T20:59:29.124Z",
     "pages": [
-      5364,
-      5558,
-      5621,
-      5755,
-      6080,
-      6226
+      5698,
+      6047,
+      5538,
+      5703,
+      5731,
+      5488
     ],
-    "art_commit": "44344590d74a24ad1fd24d19af882f6675fec3be",
+    "art_commit": "4fbbdf3f0b014bb85a5b444cd3641cd15fc0a867",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
