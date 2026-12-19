@@ -43056,14 +43056,511 @@
       ],
       "state": "complete-native-source-verified-drafts",
       "native_total": 163
+    },
+    {
+      "class": "Character Classes",
+      "parent_id": 1774,
+      "articles": 9,
+      "native_total": 9,
+      "state": "complete",
+      "records": [
+        {
+          "item": "Warrior",
+          "wp_id": 6330,
+          "slug": "warrior",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            136,
+            168
+          ],
+          "source_directive_occurrences": 33,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/warrior/"
+        },
+        {
+          "item": "Mage",
+          "wp_id": 6329,
+          "slug": "mage",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            172,
+            445
+          ],
+          "source_directive_occurrences": 238,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/mage/"
+        },
+        {
+          "item": "Druid",
+          "wp_id": 6333,
+          "slug": "druid",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            449,
+            683
+          ],
+          "source_directive_occurrences": 202,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/druid/"
+        },
+        {
+          "item": "Priest",
+          "wp_id": 6331,
+          "slug": "priest",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            687,
+            952
+          ],
+          "source_directive_occurrences": 232,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/priest/"
+        },
+        {
+          "item": "Necromancer",
+          "wp_id": 6334,
+          "slug": "necromancer",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            956,
+            1210
+          ],
+          "source_directive_occurrences": 221,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/necromancer/"
+        },
+        {
+          "item": "Paladin",
+          "wp_id": 6332,
+          "slug": "paladin",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1213,
+            1371
+          ],
+          "source_directive_occurrences": 139,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/paladin/"
+        },
+        {
+          "item": "Rogue",
+          "wp_id": 6335,
+          "slug": "rogue",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1375,
+            1477
+          ],
+          "source_directive_occurrences": 90,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/rogue/"
+        },
+        {
+          "item": "Ranger",
+          "wp_id": 6340,
+          "slug": "ranger",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1481,
+            1587
+          ],
+          "source_directive_occurrences": 92,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/ranger/"
+        },
+        {
+          "item": "Blackguard",
+          "wp_id": 6337,
+          "slug": "blackguard",
+          "status": "draft",
+          "kind": "character-class",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1591,
+            1738
+          ],
+          "source_directive_occurrences": 129,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/character-classes/blackguard/"
+        }
+      ],
+      "batches": [
+        "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json"
+      ]
+    },
+    {
+      "class": "Races",
+      "parent_id": 1805,
+      "articles": 11,
+      "native_total": 11,
+      "state": "complete",
+      "records": [
+        {
+          "item": "Human",
+          "wp_id": 6339,
+          "slug": "human",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            67,
+            85
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/human/"
+        },
+        {
+          "item": "Half-Elf",
+          "wp_id": 6338,
+          "slug": "half-elf",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            87,
+            106
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/half-elf/"
+        },
+        {
+          "item": "Elf",
+          "wp_id": 6336,
+          "slug": "elf",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            108,
+            128
+          ],
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/elf/"
+        },
+        {
+          "item": "Hobbit",
+          "wp_id": 6341,
+          "slug": "hobbit",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            130,
+            150
+          ],
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/hobbit/"
+        },
+        {
+          "item": "Gnome",
+          "wp_id": 6342,
+          "slug": "gnome",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            152,
+            172
+          ],
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/gnome/"
+        },
+        {
+          "item": "Dwarf",
+          "wp_id": 6343,
+          "slug": "dwarf",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            174,
+            194
+          ],
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/dwarf/"
+        },
+        {
+          "item": "Half-Orc",
+          "wp_id": 6346,
+          "slug": "half-orc",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            196,
+            215
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/half-orc/"
+        },
+        {
+          "item": "Half-Troll",
+          "wp_id": 6345,
+          "slug": "half-troll",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            217,
+            236
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/half-troll/"
+        },
+        {
+          "item": "Dunadan",
+          "wp_id": 6344,
+          "slug": "dunadan",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            238,
+            257
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/dunadan/"
+        },
+        {
+          "item": "High-Elf",
+          "wp_id": 6347,
+          "slug": "high-elf",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            259,
+            279
+          ],
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/high-elf/"
+        },
+        {
+          "item": "Kobold",
+          "wp_id": 6351,
+          "slug": "kobold",
+          "status": "draft",
+          "kind": "race",
+          "source_file": "lib/gamedata/p_race.txt",
+          "source_lines": [
+            281,
+            300
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/races/kobold/"
+        }
+      ],
+      "batches": [
+        "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json"
+      ]
+    },
+    {
+      "class": "Stores",
+      "parent_id": 1804,
+      "articles": 8,
+      "native_total": 8,
+      "state": "complete",
+      "records": [
+        {
+          "item": "General Store",
+          "wp_id": 6349,
+          "slug": "general-store",
+          "status": "draft",
+          "kind": "store",
+          "source_file": "lib/gamedata/store.txt",
+          "source_lines": [
+            21,
+            51
+          ],
+          "source_directive_occurrences": 31,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/stores/general-store/"
+        },
+        {
+          "item": "Armoury",
+          "wp_id": 6348,
+          "slug": "armoury",
+          "status": "draft",
+          "kind": "store",
+          "source_file": "lib/gamedata/store.txt",
+          "source_lines": [
+            54,
+            87
+          ],
+          "source_directive_occurrences": 34,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/stores/armoury/"
+        },
+        {
+          "item": "Weapon Smiths",
+          "wp_id": 6352,
+          "slug": "weapon-smiths",
+          "status": "draft",
+          "kind": "store",
+          "source_file": "lib/gamedata/store.txt",
+          "source_lines": [
+            90,
+            132
+          ],
+          "source_directive_occurrences": 43,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/stores/weapon-smiths/"
+        },
+        {
+          "item": "Bookseller",
+          "wp_id": 6350,
+          "slug": "bookseller",
+          "status": "draft",
+          "kind": "store",
+          "source_file": "lib/gamedata/store.txt",
+          "source_lines": [
+            136,
+            150
+          ],
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/stores/bookseller/"
+        },
+        {
+          "item": "Alchemy Shop",
+          "wp_id": 6353,
+          "slug": "alchemy-shop",
+          "status": "draft",
+          "kind": "store",
+          "source_file": "lib/gamedata/store.txt",
+          "source_lines": [
+            153,
+            180
+          ],
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/stores/alchemy-shop/"
+        },
+        {
+          "item": "Magic Shop",
+          "wp_id": 6356,
+          "slug": "magic-shop",
+          "status": "draft",
+          "kind": "store",
+          "source_file": "lib/gamedata/store.txt",
+          "source_lines": [
+            183,
+            212
+          ],
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/stores/magic-shop/"
+        },
+        {
+          "item": "Black Market",
+          "wp_id": 6355,
+          "slug": "black-market",
+          "status": "draft",
+          "kind": "store",
+          "source_file": "lib/gamedata/store.txt",
+          "source_lines": [
+            215,
+            221
+          ],
+          "source_directive_occurrences": 7,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/stores/black-market/"
+        },
+        {
+          "item": "Home",
+          "wp_id": 6358,
+          "slug": "home",
+          "status": "draft",
+          "kind": "store",
+          "source_file": "lib/gamedata/store.txt",
+          "source_lines": [
+            223,
+            227
+          ],
+          "source_directive_occurrences": 5,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/stores/home/"
+        }
+      ],
+      "batches": [
+        "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json"
+      ]
+    },
+    {
+      "class": "Quests",
+      "parent_id": 1772,
+      "articles": 2,
+      "native_total": 2,
+      "state": "complete",
+      "records": [
+        {
+          "item": "Sauron",
+          "wp_id": 6357,
+          "slug": "sauron",
+          "status": "draft",
+          "kind": "quest",
+          "source_file": "lib/gamedata/quest.txt",
+          "source_lines": [
+            10,
+            13
+          ],
+          "source_directive_occurrences": 4,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/quests/sauron/"
+        },
+        {
+          "item": "Morgoth",
+          "wp_id": 6354,
+          "slug": "morgoth",
+          "status": "draft",
+          "kind": "quest",
+          "source_file": "lib/gamedata/quest.txt",
+          "source_lines": [
+            15,
+            18
+          ],
+          "source_directive_occurrences": 4,
+          "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+          "planned_path": "/angband-catalog/quests/morgoth/"
+        }
+      ],
+      "batches": [
+        "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json"
+      ]
     }
   ],
   "queue_next": [
-    "Character Classes, Races, Stores, and Quests",
-    "Reconcile fixed artifact item-class filing and other native entries/exclusions",
-    "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
+    "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts.",
+    "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "29 new depth 80–100 details verified in QA. 623 linked native Monster details total. Cumulative native detail drafts: 1320. No promotion.",
+  "verification": "30 new structured native Catalog drafts verified across Character Classes, Races, Stores, and Quests. Cumulative native detail drafts: 1350, including 623 monsters and 163 class-specific spells. No promotion.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -44175,13 +44672,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Monsters: native depths 80–100",
-    "linked_drafts": 29,
-    "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json",
+    "title": "Character Classes, Races, Stores, and Quests",
+    "linked_drafts": 30,
+    "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "sidebar_content_hash": "4f3df3eba329a9e300c26fcb4ca3f9aafaee4c3e",
-    "dated": "2026-12-19",
-    "inventory_reconciled": "623 of 623, excluding <player>; Wolf-Sauron #3020 kept"
+    "sidebar_content_hash": "0b61e48e1ad1ed65f1295af37cd1868e6bdc5d80",
+    "dated": "2026-12-19"
   },
   "qa_editorial_corrections": [
     {
