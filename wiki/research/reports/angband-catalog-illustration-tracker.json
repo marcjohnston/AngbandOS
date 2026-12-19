@@ -2130,10 +2130,86 @@
         "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
         "prompt": "One isolated original Angband Catalog illustration. The supplied lantern shows line quality only, no lantern in this artwork. Renaissance Leonardo da Vinci hard-pencil and charcoal, strong clean outlines, densely spaced short crisp hatch marks, tiny material details; no strays or overspray or airbrush. Fantasy book collectible, no wearer, no characters, no scene or action, no weapons, text, labels, cast shadows, frame, logos or backdrop. PNG, fully transparent exterior with unmarked margins at all four edges, no paper or matte. Separate knit/leather trim from the scale faces clearly, with visible boundary. Square composition, readable at article thumbnail. Warm monochrome sepia unless the subject explicitly defines one scale-face tint. Green Dragon Scale Mail: a medium-length short-sleeve collectible fantasy scale vest with tightly layered pointed leaf-shaped scales. A muted, clearly recognizable pale leaf-green pencil tint over approximately 90 percent of the scale faces only, with neutral charcoal hatch shading and some untinted edges. Outline of neck, waist and sleeves, seams, bindings and stitching all plain warm sepia, distinct from green scales. No green beyond the scales, no venom or effects. Front view."
       }
+    },
+    {
+      "title": "Law Dragon Scale Mail",
+      "page_id": 3388,
+      "media_id": 5650,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-law-dragon-scale-mail.png",
+      "master_commit": "64176a7f00d0d6e6f46e23ef6e042623edb3350e",
+      "master_sha256": "4c0c14af1b5624e081c33a1a442344752a869899bd1d3506a65acff8726221ff",
+      "master_blob": "998ec92c9b58a07249bb9a62da31c17b334f6f4f",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "A unique isolated inkless Renaissance graphite and firm charcoal object study of Law Dragon Scale Mail, a historical fantasy torso garment of overlapping non-glowing dragon scales with no wearer: a single centered three-quarter view from collar to below waist, no mannequin or props. Law: formal, disciplined armor, squared shoulder caps, exceptionally orderly geometric courses with broad mid-sized pointed scales, double leather edge and paired matching collar clasps; absolutely no color accents. Graphite pattern illustration, concise carefully controlled short firm pencil hatching, fine dark lines, crisp defined silhouette, clean unfussy construction, tactile detail. Match ONLY the attached lantern illustration's hard pencil linework, edge weight and limited dark sepia/graphite values. DO NOT copy the attached lantern, its background or any outside dots/fragments. Use neutral very warm charcoal/beige sepia in material except permitted named red scales only for the Red item. Truly transparent background and transparent holes, no paper, cast shadow, glow, mist, caption, symbols, separate objects, errant marks or floor. Full shape in the middle, with a margin all around it."
+      }
+    },
+    {
+      "title": "Power Dragon Scale Mail",
+      "page_id": 3387,
+      "media_id": 5653,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-power-dragon-scale-mail.png",
+      "master_commit": "64176a7f00d0d6e6f46e23ef6e042623edb3350e",
+      "master_sha256": "edcc6394ae8319be47db27acd70e8f6183f7247a848973d8231eda077847ecec",
+      "master_blob": "9df2c8e4dcf9efde6f2e6c421dbab0b9c291ef69",
+      "width": 1168,
+      "height": 1347,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "A unique isolated inkless Renaissance graphite and firm charcoal object study of Power Dragon Scale Mail, a historical fantasy torso garment of overlapping non-glowing dragon scales with no wearer: a single centered three-quarter view from collar to below waist, no mannequin or props. Power: imposing deep overlapping shield-shaped dorsal scales across a rounded torso, sculpted heavy collar, one wide waist belt, pronounced heavy pauldrons, distinctive diagonal profile; no color accents. Graphite pattern illustration, concise carefully controlled short firm pencil hatching, fine dark lines, crisp defined silhouette, clean unfussy construction, tactile detail. Match ONLY the attached lantern illustration's hard pencil linework, edge weight and limited dark sepia/graphite values. DO NOT copy the attached lantern, its background or any outside dots/fragments. Use neutral very warm charcoal/beige sepia in material except permitted named red scales only for the Red item. Truly transparent background and transparent holes, no paper, cast shadow, glow, mist, caption, symbols, separate objects, errant marks or floor. Full shape in the middle, with a margin all around it."
+      }
+    },
+    {
+      "title": "Red Dragon Scale Mail",
+      "page_id": 3348,
+      "media_id": 5652,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-red-dragon-scale-mail.png",
+      "master_commit": "64176a7f00d0d6e6f46e23ef6e042623edb3350e",
+      "master_sha256": "28b484e553d4c438f6f43498d09a32d91524dacf7c0d8ec74db9139fced5dc32",
+      "master_blob": "5e089e4543386b5a1c16194c31cb660416e0b3f6",
+      "width": 1158,
+      "height": 1359,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Red (one named-color exception, scale faces only): approved base sepia plus #62413B, #87574E, #A66F63, #BB8A7C, #CAA696, #E2C6B7 in the recorded scale-face mask. Representative native-coordinate samples 18x18+385+394 271/324; 18x18+502+465 229/324; 18x18+583+705 324/324; 18x18+802+274 251/324; 18x18+610+1053 324/324; 18x18+313+1080 274/324; 18x18+613+1119 324/324 average 88.1% tint pixels by exact RGB membership. Source-color classifier confines the tint and retains light highlights in sepia above the 67% grayscale cutoff; alpha preserved. Mask vertices: 85,329 297,205 389,210 481,235 587,221 650,187 779,182 912,212 1064,313 1041,403 857,461 802,583 788,772 756,818 696,838 606,864 481,857 373,836 293,804 223,608 138,523 85,417|290,901 382,933 431,963 493,963 553,965 643,942 735,912 785,887 857,963 958,1200 908,1248 730,1299 537,1306 504,1258 440,1269 389,1290 274,1260 170,1200 200,1078 237,958.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "A unique isolated inkless Renaissance graphite and firm charcoal object study of Red Dragon Scale Mail, a historical fantasy torso garment of overlapping non-glowing dragon scales with no wearer: a single centered three-quarter view from collar to below waist, no mannequin or props. Red: distinctive broad tapered chest with alternating rows of small rounded scales, swept-back shoulder shape and handsome small side buckles, two or three restrained dusty red terracotta washes on the scale faces ONLY, covering about 90% of the visible scale face pixels. Preserve pale ground and dark graphite hatching. Neckline, sleeve rims, pauldrons' edge, trim, stitching, belt, buckles, leather, and the background must NOT be red.. Graphite pattern illustration, concise carefully controlled short firm pencil hatching, fine dark lines, crisp defined silhouette, clean unfussy construction, tactile detail. Match ONLY the attached lantern illustration's hard pencil linework, edge weight and limited dark sepia/graphite values. DO NOT copy the attached lantern, its background or any outside dots/fragments. Use neutral very warm charcoal/beige sepia in material except permitted named red scales only for the Red item. Truly transparent background and transparent holes, no paper, cast shadow, glow, mist, caption, symbols, separate objects, errant marks or floor. Full shape in the middle, with a margin all around it."
+      }
+    },
+    {
+      "title": "Shining Dragon Scale Mail",
+      "page_id": 3390,
+      "media_id": 5651,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shining-dragon-scale-mail.png",
+      "master_commit": "64176a7f00d0d6e6f46e23ef6e042623edb3350e",
+      "master_sha256": "73eae8b92af9fe81ad4ad665dfe14c5a4ab84da641bb019adb3335467fc90634",
+      "master_blob": "346ea90b21471c9831d1ff0b06ea8f5a0d3517ea",
+      "width": 1086,
+      "height": 1448,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "A unique isolated inkless Renaissance graphite and firm charcoal object study of Shining Dragon Scale Mail, a historical fantasy torso garment of overlapping non-glowing dragon scales with no wearer: a single centered three-quarter view from collar to below waist, no mannequin or props. Shining: unusually pale polished scale faces catching clean subtle reflected light, narrow shoulder wings and alternating pear-shaped small scales; sharply rendered graphite etched spark of reflection INSIDE the metal edges, no sparkles, mark or ray outside silhouette, no color. Graphite pattern illustration, concise carefully controlled short firm pencil hatching, fine dark lines, crisp defined silhouette, clean unfussy construction, tactile detail. Match ONLY the attached lantern illustration's hard pencil linework, edge weight and limited dark sepia/graphite values. DO NOT copy the attached lantern, its background or any outside dots/fragments. Use neutral very warm charcoal/beige sepia in material except permitted named red scales only for the Red item. Truly transparent background and transparent holes, no paper, cast shadow, glow, mist, caption, symbols, separate objects, errant marks or floor. Full shape in the middle, with a margin all around it."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Dragon Armor underway: overview, Balance, Black, Chaos, Gold and Green verified. Continue in TOC order starting at Law Dragon Scale Mail; already-installed Blue and Multi-Hued remain untouched. Launcher holds unchanged.",
+  "next_in_order": "Dragon Armor underway: new Law, Power, Red, and Shining verified. Continue in TOC order from White Dragon Scale Mail; then Balance ‘Mediator’, Multi-Hued ‘Razorback’, and Power ‘Bladeturner’. Keep approved Blue/Multi-Hued and launcher holds unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
