@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T18:35:44.645Z",
+  "checked_at": "2026-12-19T23:08:56.237Z",
   "method": "Secondary historical indexes used only as leads. Links to inaccessible or ambiguous artifacts are recorded as leads, not treated as confirmed. Contemporary self-identification and archived code distinguish platform history from a game variant.",
   "records": [
     {
@@ -23,13 +23,15 @@
     },
     {
       "name": "GeorgePits",
-      "disposition": "hold-historical-patch",
+      "disposition": "qa-draft-linked",
       "evidence": [
+        "https://web.archive.org/web/20240618214951id_/http://sikabane-works.net/monzetsu_diary/?date=20130630#p01",
         "http://sikabane-works.net/viryautumno/band_variants",
         "http://sikabane-works.net/monzetsu_diary/?date=20130630",
         "https://angband.live/forums/forum/angband/variants/10299-new-variant-i-ve-found-%E5%A4%89%E6%84%9A%E8%9B%AE%E6%80%92%E6%9D%B1%E6%96%B9%E5%8B%9D%E6%89%8B%E7%89%88-touhou-project-themed-hengband-variant-japanese"
       ],
-      "reason": "Cached forum posts #12–13 preserve a report of an author diary and describe a Hengband 1.7.2 room-generation patch: unusual rooms use pits/nests rather than vaults. The forum is evidence of the reported distinction, not a retrievable original package. Original diary and download not concurrently verifiable; 2013-06-30 is a diary lead, not a verified release date."
+      "reason": "Binary posted March 31, 2012 and source patch April 6, 2012 in attributable creator posts preserved in Deskull’s 2013 diary. Separate download files not recovered; original forum alias unverified beyond post 467.",
+      "wp_id": 6862
     },
     {
       "name": "Quenta",

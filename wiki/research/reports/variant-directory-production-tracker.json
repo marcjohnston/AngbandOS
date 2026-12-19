@@ -2,11 +2,11 @@
   "schema_version": 1,
   "updated": "2026-12-19",
   "parent_page": 1677,
-  "queue_state": "in-progress",
+  "queue_state": "qa-ready-for-editorial-review-with-evidence-holds",
   "sidebar_seed_count": 115,
   "authority": "Markdowns/wiki-angband-flavors.md and Markdowns/angband-flavors.md; source-supported identity and dates, AngbandOS first, then other variants alphabetically by displayed name; no unverified candidate published",
   "roster_reconciliation": {
-    "status": "in-progress",
+    "status": "scoped-queue-reconciled-with-explicit-holds",
     "sources": [
       "https://nickmcconnell.github.io/AngbandPlus/",
       "https://angband.live/ladder/",
@@ -174,7 +174,8 @@
       ],
       "report": "wiki/research/reports/variant-angbandplus-roster-reconciliation-2026-12-19.json"
     },
-    "historical_candidate_boundary_report": "wiki/research/reports/variant-historical-candidate-reconciliation-2026-12-19.json"
+    "historical_candidate_boundary_report": "wiki/research/reports/variant-historical-candidate-reconciliation-2026-12-19.json",
+    "completion_report": "wiki/research/reports/wiki-content-buildout-review-2026-12-19.json"
   },
   "entries": [
     {
@@ -1230,7 +1231,7 @@
     },
     {
       "name": "Dangband",
-      "disposition": "candidate",
+      "disposition": "hold-design-proposal",
       "wp_id": null,
       "release_date": null,
       "research_files": [],
@@ -1913,13 +1914,13 @@
     },
     {
       "name": "Flavorband",
-      "disposition": "candidate",
+      "disposition": "hold-primary-evidence",
       "wp_id": null,
       "release_date": null,
       "research_files": [
         "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
       ],
-      "latest_evidence_gap": "RogueBasin identifies Jens Baader, PernAngband 5.0.1 and the Punk modifier, with r2 dated September 30, 2001. The author URL redirects to generic hosting and the Blueyonder page is unavailable; treat the precise date and implementation as secondary-only until a primary archive is found.",
+      "latest_evidence_gap": "Archived Blueyonder reference describes R2 and links original Windows ZIP; original ZIP, author page and attributable announcement not verified.",
       "last_checked": "2026-12-19",
       "evidence_status": "Held for original package or attributable first-party record.",
       "historical_mirror": "https://web.archive.org/web/20120502033413id_/http://www.angband.pwp.blueyonder.co.uk:80/flavor.html",
@@ -8199,6 +8200,41 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6847&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "GeorgePits",
+      "slug": "georgepits",
+      "wp_id": 6862,
+      "disposition": "qa-draft-linked",
+      "author": "Anonymous developer posting as no. 467; preserved in Deskull’s diary",
+      "current_maintainer": null,
+      "current_version": "Unnumbered Hengband 1.7.2 modification; source patch posted April 6, 2012",
+      "release_date": "2012-03-31",
+      "release_date_precision": "Binary announcement preserved in the original thread transcript; original ZIP not recovered.",
+      "last_maintained_date": "2012-04",
+      "parent_variant": "Hengband 1.7.2",
+      "classification": "Named historical Hengband gameplay patch; original release and patch announcements preserved in Deskull’s diary. No executable downloaded or run.",
+      "description": "A Hengband 1.7.2 gameplay patch that replaces the always-vaults option with monster pits and nests.",
+      "notable_differences": [
+        "Monster pits and nests in place of vaults: With the always-vaults option enabled, rooms instead favor pits and nests. The developer says its existing dungeon exceptions still apply, including Yeek Cave.",
+        "Nests at shallower depths: The patch description says nest depth thresholds were lowered so nests could appear from the first floor.",
+        "More crowded floors: The patch removed the former combined cap on pit, nest and trap-pit rooms, and enlarged the monster and object arrays to reduce generation restarts."
+      ],
+      "sources": [
+        {
+          "label": "Archived diary preserving the original developer’s posts 467, 474, 482 and 491",
+          "url": "https://web.archive.org/web/20240618214951id_/http://sikabane-works.net/monzetsu_diary/?date=20130630#p01"
+        },
+        {
+          "label": "Later historical community discussion and archive trail",
+          "url": "https://angband.live/forums/forum/angband/variants/10299-new-variant-i-ve-found-%E5%A4%89%E6%84%9A%E8%9B%AE%E6%80%92%E6%9D%B1%E6%96%B9%E5%8B%9D%E6%89%8B%E7%89%88-touhou-project-themed-hengband-variant-japanese"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/georgepits.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6862&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -9703,5 +9739,14 @@
     "classification": "Two distinct Kortkamp archival projects; original creator Usenet posts and game data",
     "linked_profile_count": 173,
     "sidebar_hash": "1ca621c95dcda9f72bfeaac34acd8fd685364c8f"
+  },
+  "batch_87": {
+    "verified_at": "2026-12-19T23:08:56.237Z",
+    "linked": [
+      6862
+    ],
+    "linked_profile_count": 174,
+    "sidebar_hash": "9dfa9edd47e429724abc661f93def7ebd34ca2db",
+    "review_report": "wiki/research/reports/wiki-content-buildout-review-2026-12-19.json"
   }
 }

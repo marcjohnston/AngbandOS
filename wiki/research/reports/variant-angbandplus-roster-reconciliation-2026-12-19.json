@@ -3,11 +3,9 @@
   "verified_at": "2026-12-19",
   "scope": "Every displayed label in the archive’s Download Most Recent Source list; not a claim about the whole Angband ecosystem.",
   "total_labels": 127,
-  "matched_to_page_labels": 121,
+  "matched_to_page_labels": 123,
   "unresolved_labels": [
-    "FFVIIband",
-    "Flavorband",
-    "Smutiband"
+    "Flavorband"
   ],
   "rows": [
     {
@@ -223,16 +221,16 @@
     {
       "label": "FFVIIband",
       "canonical": "FFVIIband",
-      "wp_id": null,
-      "disposition": "explicitly unresolved",
-      "evidence_gap": "Listed by the archive but no source link or primary implementer material located during this pass."
+      "wp_id": 6833,
+      "disposition": "qa-draft-linked",
+      "primary_source": "https://web.archive.org/web/20260628002837id_/http://www.ff7citadel.com/downloads/games.shtml#angband"
     },
     {
       "label": "Flavorband",
       "canonical": "Flavorband",
       "wp_id": null,
-      "disposition": "explicitly unresolved",
-      "evidence_gap": "Listed by the archive but no source link or primary implementer material located during this pass."
+      "disposition": "hold-primary-evidence",
+      "evidence_gap": "Archived Blueyonder reference describes R2 and links original Windows ZIP; original ZIP, author page and attributable announcement not verified."
     },
     {
       "label": "Frazband",
@@ -632,10 +630,10 @@
     },
     {
       "label": "Smutiband",
-      "canonical": null,
-      "wp_id": null,
-      "disposition": "explicitly unresolved",
-      "evidence_gap": "Listed by the archive but no source link or primary implementer material located during this pass."
+      "canonical": "Smutiband",
+      "wp_id": 6846,
+      "disposition": "qa-draft-linked",
+      "primary_source": "https://groups.google.com/g/rec.games.roguelike.angband/c/hQQmSAz1tok"
     },
     {
       "label": "STAngband",
