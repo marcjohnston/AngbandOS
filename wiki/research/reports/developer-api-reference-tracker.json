@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T03:44:19.538Z",
+  "verified_at": "2026-12-19T04:16:57.258Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "4a59c07860bbda175f62fcfc2e756bd7d6dd43bb",
+    "sidebar_hash": "fc3c47ab469e6c909ad8f463a4bb052fa1c8f706",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "4a59c07860bbda175f62fcfc2e756bd7d6dd43bb"
+    "sidebar_content_hash": "fc3c47ab469e6c909ad8f463a4bb052fa1c8f706"
   },
   "legacy_templates": {
     "888": "article",
@@ -2523,6 +2523,29 @@
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
           "AngbandOS.Core/Singletons/ItemClass.cs"
         ]
+      },
+      {
+        "title": "ItemFactoryGameConfiguration",
+        "slug": "item-factory-game-configuration",
+        "wp_id": 5947,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5947&preview=true",
+        "status": "draft",
+        "members": 95,
+        "source_artifact": "wiki/api-reference/item-factory-configuration-api.json",
+        "SourceCommitSha": "6e6add6131ff516cd932e2fa6c3cb7e891e97e79",
+        "VerifiedCommitSha": "6e6add6131ff516cd932e2fa6c3cb7e891e97e79",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ItemFactoryGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ItemFactory.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core/Models/Item.cs",
+          "AngbandOS.Core/Singletons/ItemClass.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2531,7 +2554,6 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ItemFactoryGameConfiguration",
       "ItemFlavorGameConfiguration",
       "ItemIdentificationGameConfiguration",
       "ItemFilterGameConfiguration"
@@ -2562,16 +2584,17 @@
       "wiki/api-reference/dungeon-town-vault-view-and-help-configuration-api.json",
       "wiki/api-reference/tile-symbol-and-monster-filter-configuration-api.json",
       "wiki/api-reference/monster-race-configuration-api.json",
-      "wiki/api-reference/attack-martial-arts-ranged-bonus-and-item-class-configuration-api.json"
+      "wiki/api-reference/attack-martial-arts-ranged-bonus-and-item-class-configuration-api.json",
+      "wiki/api-reference/item-factory-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/attack-martial-arts-ranged-bonus-and-item-class-configuration-api.json",
-      "verified_at": "2026-12-19T03:44:19.538Z",
-      "new_types": 4,
-      "new_members": 24,
-      "type_count": 132,
-      "member_count": 1233,
-      "scope": "Verified attack rendering divergences, martial-arts selection, ranged bonus matching and item-class flavor assignment."
+      "source": "wiki/api-reference/item-factory-configuration-api.json",
+      "verified_at": "2026-12-19T04:16:57.258Z",
+      "new_types": 1,
+      "new_members": 95,
+      "type_count": 133,
+      "member_count": 1328,
+      "scope": "Item Factory: 95 declared properties, verified construction, export, binding and runtime discrepancies."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
