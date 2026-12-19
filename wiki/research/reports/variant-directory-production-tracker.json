@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "parent_page": 1677,
   "queue_state": "in-progress",
   "sidebar_seed_count": 115,
@@ -5928,41 +5928,59 @@
     },
     {
       "name": "Tanguband",
-      "research_files": [],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/tanguband.md"
+      ],
       "disposition": "qa-draft-linked",
       "wp_id": 3728,
       "author": "tanguband",
-      "current_version": "16.05.02 (documented Windows build)",
+      "current_version": "26.0.4 (current numbered line; 16.05.02 archived)",
       "release_date": null,
-      "release_date_precision": "Author’s site documents play by April 2016; first release unverified",
-      "last_maintained_date": null,
+      "release_date_precision": "Test version documented February 12, 2016; exact first public release unverified",
+      "last_maintained_date": "2026-03-22",
       "archive_commit": "720f388dc2e6cf461adc213395e3227131856b9b",
-      "classification": "Short-form Hengband variant",
+      "classification": "Short-form Hengband variant; one identity across classic and modern editions",
       "parent_variant": "Hengband",
-      "description": "A Japanese Hengband variant that shortens its dungeons and accelerates character growth and item discovery.",
+      "description": "A fast-progression Japanese Hengband variant, with a shortened historical edition and a newer line built around an optional in-game deadline.",
       "notable_differences": [
-        "A compressed dungeon - The author describes the main descent as shortened to 25 floors with smaller maps. Other dungeons are shortened as well.",
-        "Faster advancement - The guide describes experience from kills as ten times the Hengband rate, with random quests on even-numbered floors from 2 through 20.",
-        "Better loot earlier - The game raises the frequency of ego items and random artifacts and revises midgame ego gear to reduce the need to grind for equipment."
+        "The original short dungeon - The historical build shrinks the main dungeon to 25 floors and uses smaller maps, with random quests on alternating depths through level 20. These are documented properties of the older edition, not claims about the newer line.",
+        "A countdown in the newer edition - A birth option controls whether failing to win within 14 in-game days triggers a world-ending event.",
+        "Faster growth and easier resupply - The newer guide states that growth is ten times faster, strong loot appears more frequently, and early quests provide useful exploration supplies. Free inn rumors make travel to towns and the main dungeon easier."
       ],
       "sources": [
         {
-          "label": "Original project site, features and Windows version",
+          "label": "Creator’s index distinguishing both lines",
+          "url": "https://tanguband.github.io/"
+        },
+        {
+          "label": "Historical change log and test dates",
+          "url": "https://tanguband.github.io/change.html"
+        },
+        {
+          "label": "Archived Hengband 2.x version and old dungeon rules",
           "url": "https://tanguband.github.io/tang.html"
         },
         {
-          "label": "Creator’s versioned player guide",
-          "url": "https://github.com/tanguband/tanguband/blob/720f388dc2e6cf461adc213395e3227131856b9b/readme.txt"
+          "label": "Modern rules and project page",
+          "url": "https://tanguband.github.io/tangband.html"
         },
         {
-          "label": "Main dungeon and other dungeon data",
-          "url": "https://github.com/tanguband/tanguband/blob/720f388dc2e6cf461adc213395e3227131856b9b/lib/edit/d_info.txt"
+          "label": "Earliest retained newer-repository package",
+          "url": "https://github.com/tanguband/tangband/releases/tag/24.0.0"
+        },
+        {
+          "label": "Latest numbered release and language variants",
+          "url": "https://github.com/tanguband/tangband/releases/tag/v26.0.4"
         }
       ],
-      "current_maintainer": null,
-      "official_website": "https://tanguband.github.io/tang.html",
+      "current_maintainer": "tanguband (last verified developer)",
+      "official_website": "https://tanguband.github.io/tangband.html",
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3728&preview=true",
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-19",
+      "slug": "tanguband",
+      "last_maintenance_evidence": "March 22, 2026 (latest verified release)",
+      "github_repository": "https://github.com/tanguband/tangband",
+      "source_commit": "8d8e1f2cd74fe467a153d7dbdb0b2c5ed0ab72e2"
     },
     {
       "name": "TOband-R3",
@@ -6673,6 +6691,104 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5875&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "gourmandoAngband",
+      "slug": "gourmandoangband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 6111,
+      "author": "dos350",
+      "current_maintainer": "dos350 (last verified developer)",
+      "current_version": "0.0.1 (packaged build 0.0.1-10690-gcf30135a7)",
+      "release_date": "2026-11-02",
+      "release_date_precision": "November 2, 2026 (earliest verified package)",
+      "last_maintained_date": "2026-11-02",
+      "last_maintenance_evidence": "November 2, 2026 (verified source and package)",
+      "parent_variant": "Angband 4.2.6",
+      "classification": "Direct gameplay fork with downloadable release",
+      "official_website": null,
+      "github_repository": "https://github.com/dos350/gourmandoangband",
+      "source_commit": "cf30135a79c42de971edce273693ca78838bd1aa",
+      "description": "An Angband 4.2.6 fork with a food-powered Gourmand class, a classic class roster and a reworked bestiary.",
+      "notable_differences": [
+        "Food as a class resource - Gourmands digest food faster, take periodic damage when poorly fed, and shed their class’s speed penalty when fed or full. Food and mushrooms can grant experience; qualifying foods can also heal, hasten or remove a harmful effect.",
+        "A different opening - The fork restores its classic class list apart from the new Gourmand and changes the default to random artifacts. A new diner, themed foods and equipment support the new class.",
+        "A more demanding no-selling economy - The release notes lower the no-selling gold multiplier and cap ordinary gold drops, while increasing prices of some starting consumables."
+      ],
+      "sources": [
+        {
+          "label": "First archived release and platform assets",
+          "url": "https://github.com/dos350/gourmandoangband/releases/tag/0.0.1-10690-gcf30135a7"
+        },
+        {
+          "label": "Developer’s baseline and release changes",
+          "url": "https://github.com/dos350/gourmandoangband/blob/cf30135a79c42de971edce273693ca78838bd1aa/changes.txt"
+        },
+        {
+          "label": "Pinned Gourmand class notes",
+          "url": "https://github.com/dos350/gourmandoangband/blob/cf30135a79c42de971edce273693ca78838bd1aa/GOURMAND.md"
+        },
+        {
+          "label": "Food bonuses in the release code",
+          "url": "https://github.com/dos350/gourmandoangband/blob/cf30135a79c42de971edce273693ca78838bd1aa/src/cmd-obj.c#L404-L439"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/gourmandoangband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6111&preview=true",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "SWangband",
+      "slug": "swangband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 6110,
+      "author": "swares",
+      "current_maintainer": "swares (last verified developer)",
+      "current_version": "1.0.0 (Windows package)",
+      "release_date": "2026-06-20",
+      "release_date_precision": "June 20, 2026 (earliest verified package)",
+      "last_maintained_date": "2026-06-20",
+      "last_maintenance_evidence": "June 20, 2026 (verified release and source)",
+      "parent_variant": "Angband 4.2.6",
+      "classification": "Direct gameplay fork with downloadable release",
+      "official_website": null,
+      "github_repository": "https://github.com/swares/SWangband",
+      "source_commit": "3ce94ad91ec626166c20a3d20f921d54e3c1c888",
+      "description": "Second Wind Angband is a 4.2.6 fork with optional survival charges, depth-sensitive shops and a visible threat meter.",
+      "notable_differences": [
+        "A second chance after a fatal hit - With the birth option enabled and a charge available, a fatal hit spends one charge, restores half maximum health and clears several harmful statuses. The Bookseller can restore a spent charge for gold and experience, with a deeper-exploration requirement between recharges.",
+        "Three initial presets - Wanderer starts with three charges and no selling, Adventurer with one charge and the standard economy, and Legend with no charge or threat meter. The preset is a starting point rather than a claim that the Legend ruleset removes the fork’s other changes.",
+        "A changing town and threat readout - Living Stores cycles merchandise and uses dungeon progress when stocking, while the optional sidebar threat meter gauges visible monsters and current health."
+      ],
+      "sources": [
+        {
+          "label": "Original Windows release",
+          "url": "https://github.com/swares/SWangband/releases/tag/v1.0.0"
+        },
+        {
+          "label": "Developer’s overview and presets",
+          "url": "https://github.com/swares/SWangband/blob/3ce94ad91ec626166c20a3d20f921d54e3c1c888/README.md"
+        },
+        {
+          "label": "Death interception and relocation",
+          "url": "https://github.com/swares/SWangband/blob/3ce94ad91ec626166c20a3d20f921d54e3c1c888/src/player-util.c#L199-L252"
+        },
+        {
+          "label": "Recharge costs and depth gate",
+          "url": "https://github.com/swares/SWangband/blob/3ce94ad91ec626166c20a3d20f921d54e3c1c888/src/ui-store.c#L425-L480"
+        },
+        {
+          "label": "Living Stores implementation",
+          "url": "https://github.com/swares/SWangband/blob/3ce94ad91ec626166c20a3d20f921d54e3c1c888/src/store.c#L58-L195"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/swangband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6110&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7747,6 +7863,40 @@
     "next_lead": {
       "name": "Hengband mod branches and independently playable projects beyond known aliases",
       "basis": "Recover original author’s change log or distribution artifact; a separate branch or frontend alone is not enough."
+    }
+  },
+  "batch_65": {
+    "scope": "Two packaged gameplay forks and a verified update to an existing historical profile.",
+    "page_ids": [
+      6111,
+      6110
+    ],
+    "updated_page_ids": [
+      3728
+    ],
+    "sidebar_content_hash_at_write": "52b601217e1bfd9a910295fee932d43e0096805e",
+    "verification": "148 canonical linked profiles including AngbandOS. Two new drafts verified in edit and rendered QA; Tanguband legacy and modern lines reconciled in place. Entire affected navigation read back; genealogy and production unchanged.",
+    "candidate_notes": {
+      "Fancyband": {
+        "resolution": "Independent named releases (0.3.2 November 7, 2026) but maintainer explicitly says gameplay remains vanilla. Record as presentation/client fork; no gameplay variant profile added.",
+        "source": "https://github.com/mmatis/fancyband/blob/62f83781f8300a854bf8c4300f4954e3eb70d579/README.md"
+      },
+      "Legendband": {
+        "resolution": "Author's 2013 source identifies a Legend-inspired variant and implements a rogue sneak attack, but public packaged release or playable announcement is not verified. Keep separate from Danaris's tgcangband development fork.",
+        "source": "https://github.com/danaris/legendband/commit/712439af645778818ab1096abb74260391e85ea7"
+      },
+      "Hengband_mod": {
+        "resolution": "Pinned mod branch sets an independent in-game name and changes multiple stock quest layouts, including alarm traps and supplies in Thieves Hideout. This is more than a platform port. Neither author root index nor GitHub Releases yielded original distribution; retain separate source-backed candidate and seek first public evidence.",
+        "source": "https://github.com/tanguband/hengband_mod/compare/6c27d1f6c3c351b30900ac81595e8b1bffdb5ec7...b6acf4e74dc0a926e3871b83e6e2840229acf118"
+      },
+      "Kamband-termux": {
+        "resolution": "Already documented as a port in Kamband; no separate release asset or proof that historical game changes are new to the port.",
+        "source": "https://github.com/RatScratcher/Kamband-termux"
+      }
+    },
+    "next_lead": {
+      "name": "Hengband_mod original release and Legendband playable evidence",
+      "basis": "Use author archive and source metadata before assigning date or status; continue locating distinct gameplay packages from the Angband forks search."
     }
   }
 }
