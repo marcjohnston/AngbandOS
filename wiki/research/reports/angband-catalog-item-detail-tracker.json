@@ -24570,7 +24570,7 @@
     {
       "class": "Monsters",
       "parent_id": 1890,
-      "articles": 544,
+      "articles": 594,
       "state": "partially-linked-source-verified-drafts",
       "native_records": 623,
       "source_file": "lib/gamedata/monster.txt",
@@ -32728,6 +32728,756 @@
           "base_record_start": 245,
           "source_directive_occurrences": 25,
           "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-51-64-2026-12-19.json"
+        },
+        {
+          "item": "Maia of Ulmo",
+          "kind": "monster",
+          "wp_id": 6192,
+          "slug": "maia-of-ulmo",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/maia-of-ulmo/",
+          "source_lines": [
+            12465,
+            12493
+          ],
+          "base_record_start": 45,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great water elemental",
+          "kind": "monster",
+          "wp_id": 6191,
+          "slug": "great-water-elemental",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-water-elemental/",
+          "source_lines": [
+            12495,
+            12517
+          ],
+          "base_record_start": 135,
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "The Mouth of Sauron",
+          "kind": "monster",
+          "wp_id": 6195,
+          "slug": "the-mouth-of-sauron",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/the-mouth-of-sauron/",
+          "source_lines": [
+            12519,
+            12547
+          ],
+          "base_record_start": 338,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "osyluth",
+          "kind": "monster",
+          "wp_id": 6196,
+          "slug": "osyluth",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/osyluth/",
+          "source_lines": [
+            12549,
+            12575
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Fëanorian raider",
+          "kind": "monster",
+          "wp_id": 6194,
+          "slug": "feanorian-raider",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/feanorian-raider/",
+          "source_lines": [
+            12577,
+            12599
+          ],
+          "base_record_start": 179,
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "eye druj",
+          "kind": "monster",
+          "wp_id": 6193,
+          "slug": "eye-druj",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/eye-druj/",
+          "source_lines": [
+            12603,
+            12624
+          ],
+          "base_record_start": 379,
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "greater titan",
+          "kind": "monster",
+          "wp_id": 6198,
+          "slug": "greater-titan",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/greater-titan/",
+          "source_lines": [
+            12626,
+            12651
+          ],
+          "base_record_start": 163,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Tevildo, Prince of Cats",
+          "kind": "monster",
+          "wp_id": 6197,
+          "slug": "tevildo-prince-of-cats",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/tevildo-prince-of-cats/",
+          "source_lines": [
+            12653,
+            12682
+          ],
+          "base_record_start": 144,
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Thuringwethil, the Vampire Messenger",
+          "kind": "monster",
+          "wp_id": 6200,
+          "slug": "thuringwethil-the-vampire-messenger",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/thuringwethil-the-vampire-messenger/",
+          "source_lines": [
+            12686,
+            12712
+          ],
+          "base_record_start": 430,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "beholder hive-mother",
+          "kind": "monster",
+          "wp_id": 6202,
+          "slug": "beholder-hive-mother",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/beholder-hive-mother/",
+          "source_lines": [
+            12714,
+            12739
+          ],
+          "base_record_start": 128,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "jabberwock",
+          "kind": "monster",
+          "wp_id": 6201,
+          "slug": "jabberwock",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/jabberwock/",
+          "source_lines": [
+            12743,
+            12768
+          ],
+          "base_record_start": 186,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Tselakus, the Dreadlord",
+          "kind": "monster",
+          "wp_id": 6199,
+          "slug": "tselakus-the-dreadlord",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/tselakus-the-dreadlord/",
+          "source_lines": [
+            12770,
+            12797
+          ],
+          "base_record_start": 152,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "bone golem",
+          "kind": "monster",
+          "wp_id": 6203,
+          "slug": "bone-golem",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/bone-golem/",
+          "source_lines": [
+            12799,
+            12826
+          ],
+          "base_record_start": 171,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "hound of Tindalos",
+          "kind": "monster",
+          "wp_id": 6204,
+          "slug": "hound-of-tindalos",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/hound-of-tindalos/",
+          "source_lines": [
+            12830,
+            12855
+          ],
+          "base_record_start": 495,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Nan, the Giant",
+          "kind": "monster",
+          "wp_id": 6205,
+          "slug": "nan-the-giant",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/nan-the-giant/",
+          "source_lines": [
+            12857,
+            12884
+          ],
+          "base_record_start": 163,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "nightcrawler",
+          "kind": "monster",
+          "wp_id": 6206,
+          "slug": "nightcrawler",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/nightcrawler/",
+          "source_lines": [
+            12886,
+            12919
+          ],
+          "base_record_start": 387,
+          "source_directive_occurrences": 34,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "gelugon",
+          "kind": "monster",
+          "wp_id": 6208,
+          "slug": "gelugon",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/gelugon/",
+          "source_lines": [
+            12921,
+            12950
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great storm wyrm",
+          "kind": "monster",
+          "wp_id": 6207,
+          "slug": "great-storm-wyrm",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-storm-wyrm/",
+          "source_lines": [
+            12958,
+            12985
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great ice wyrm",
+          "kind": "monster",
+          "wp_id": 6210,
+          "slug": "great-ice-wyrm",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-ice-wyrm/",
+          "source_lines": [
+            12987,
+            13013
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great swamp wyrm",
+          "kind": "monster",
+          "wp_id": 6209,
+          "slug": "great-swamp-wyrm",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-swamp-wyrm/",
+          "source_lines": [
+            13015,
+            13041
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Maia of Manwë",
+          "kind": "monster",
+          "wp_id": 6211,
+          "slug": "maia-of-manwe",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/maia-of-manwe/",
+          "source_lines": [
+            13045,
+            13072
+          ],
+          "base_record_start": 45,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Maia of Varda",
+          "kind": "monster",
+          "wp_id": 6213,
+          "slug": "maia-of-varda",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/maia-of-varda/",
+          "source_lines": [
+            13074,
+            13102
+          ],
+          "base_record_start": 45,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "greater demonic quylthulg",
+          "kind": "monster",
+          "wp_id": 6214,
+          "slug": "greater-demonic-quylthulg",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/greater-demonic-quylthulg/",
+          "source_lines": [
+            13104,
+            13120
+          ],
+          "base_record_start": 352,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "greater draconic quylthulg",
+          "kind": "monster",
+          "wp_id": 6212,
+          "slug": "greater-draconic-quylthulg",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/greater-draconic-quylthulg/",
+          "source_lines": [
+            13122,
+            13138
+          ],
+          "base_record_start": 352,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "greater rotting quylthulg",
+          "kind": "monster",
+          "wp_id": 6217,
+          "slug": "greater-rotting-quylthulg",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/greater-rotting-quylthulg/",
+          "source_lines": [
+            13140,
+            13157
+          ],
+          "base_record_start": 352,
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "horned reaper",
+          "kind": "monster",
+          "wp_id": 6215,
+          "slug": "horned-reaper",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/horned-reaper/",
+          "source_lines": [
+            13161,
+            13186
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Ossë, Herald of Ulmo",
+          "kind": "monster",
+          "wp_id": 6219,
+          "slug": "osse-herald-of-ulmo",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/osse-herald-of-ulmo/",
+          "source_lines": [
+            13188,
+            13218
+          ],
+          "base_record_start": 45,
+          "source_directive_occurrences": 31,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great hell wyrm",
+          "kind": "monster",
+          "wp_id": 6216,
+          "slug": "great-hell-wyrm",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-hell-wyrm/",
+          "source_lines": [
+            13223,
+            13250
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great bile wyrm",
+          "kind": "monster",
+          "wp_id": 6220,
+          "slug": "great-bile-wyrm",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-bile-wyrm/",
+          "source_lines": [
+            13252,
+            13278
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great wyrm of thunder",
+          "kind": "monster",
+          "wp_id": 6218,
+          "slug": "great-wyrm-of-thunder",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-wyrm-of-thunder/",
+          "source_lines": [
+            13280,
+            13307
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "nightwalker",
+          "kind": "monster",
+          "wp_id": 6221,
+          "slug": "nightwalker",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/nightwalker/",
+          "source_lines": [
+            13309,
+            13337
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Omarax, the Eye Tyrant",
+          "kind": "monster",
+          "wp_id": 6222,
+          "slug": "omarax-the-eye-tyrant",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/omarax-the-eye-tyrant/",
+          "source_lines": [
+            13339,
+            13365
+          ],
+          "base_record_start": 128,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "skull druj",
+          "kind": "monster",
+          "wp_id": 6224,
+          "slug": "skull-druj",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/skull-druj/",
+          "source_lines": [
+            13369,
+            13390
+          ],
+          "base_record_start": 379,
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "black reaver",
+          "kind": "monster",
+          "wp_id": 6226,
+          "slug": "black-reaver",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/black-reaver/",
+          "source_lines": [
+            13392,
+            13416
+          ],
+          "base_record_start": 245,
+          "source_directive_occurrences": 25,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "aether hound",
+          "kind": "monster",
+          "wp_id": 6225,
+          "slug": "aether-hound",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/aether-hound/",
+          "source_lines": [
+            13418,
+            13446
+          ],
+          "base_record_start": 495,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great wyrm of chaos",
+          "kind": "monster",
+          "wp_id": 6223,
+          "slug": "great-wyrm-of-chaos",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-wyrm-of-chaos/",
+          "source_lines": [
+            13450,
+            13477
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great wyrm of law",
+          "kind": "monster",
+          "wp_id": 6227,
+          "slug": "great-wyrm-of-law",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-wyrm-of-law/",
+          "source_lines": [
+            13479,
+            13507
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Ungoliant, the Unlight",
+          "kind": "monster",
+          "wp_id": 6228,
+          "slug": "ungoliant-the-unlight",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/ungoliant-the-unlight/",
+          "source_lines": [
+            13510,
+            13540
+          ],
+          "base_record_start": 397,
+          "source_directive_occurrences": 31,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "bronze golem",
+          "kind": "monster",
+          "wp_id": 6232,
+          "slug": "bronze-golem",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/bronze-golem/",
+          "source_lines": [
+            13542,
+            13573
+          ],
+          "base_record_start": 171,
+          "source_directive_occurrences": 32,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Glaurung, Father of the Dragons",
+          "kind": "monster",
+          "wp_id": 6230,
+          "slug": "glaurung-father-of-the-dragons",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/glaurung-father-of-the-dragons/",
+          "source_lines": [
+            13575,
+            13603
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "master quylthulg",
+          "kind": "monster",
+          "wp_id": 6231,
+          "slug": "master-quylthulg",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/master-quylthulg/",
+          "source_lines": [
+            13607,
+            13624
+          ],
+          "base_record_start": 352,
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Makar, the Warrior",
+          "kind": "monster",
+          "wp_id": 6229,
+          "slug": "makar-the-warrior",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/makar-the-warrior/",
+          "source_lines": [
+            13626,
+            13647
+          ],
+          "base_record_start": 45,
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Feagwath, the Undead Sorcerer",
+          "kind": "monster",
+          "wp_id": 6233,
+          "slug": "feagwath-the-undead-sorcerer",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/feagwath-the-undead-sorcerer/",
+          "source_lines": [
+            13651,
+            13681
+          ],
+          "base_record_start": 245,
+          "source_directive_occurrences": 31,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "pit fiend",
+          "kind": "monster",
+          "wp_id": 6234,
+          "slug": "pit-fiend",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/pit-fiend/",
+          "source_lines": [
+            13683,
+            13711
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Uvatha the Horseman",
+          "kind": "monster",
+          "wp_id": 6237,
+          "slug": "uvatha-the-horseman",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/uvatha-the-horseman/",
+          "source_lines": [
+            13713,
+            13737
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 25,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "serpent of chaos",
+          "kind": "monster",
+          "wp_id": 6235,
+          "slug": "serpent-of-chaos",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/serpent-of-chaos/",
+          "source_lines": [
+            13741,
+            13763
+          ],
+          "base_record_start": 387,
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Adunaphel the Quiet",
+          "kind": "monster",
+          "wp_id": 6238,
+          "slug": "adunaphel-the-quiet",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/adunaphel-the-quiet/",
+          "source_lines": [
+            13765,
+            13790
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Qlzqqlzuup, the Emperor Quylthulg",
+          "kind": "monster",
+          "wp_id": 6236,
+          "slug": "qlzqqlzuup-the-emperor-quylthulg",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/qlzqqlzuup-the-emperor-quylthulg/",
+          "source_lines": [
+            13794,
+            13813
+          ],
+          "base_record_start": 352,
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "Akhorahil the Blind",
+          "kind": "monster",
+          "wp_id": 6239,
+          "slug": "akhorahil-the-blind",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/akhorahil-the-blind/",
+          "source_lines": [
+            13815,
+            13841
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "fury",
+          "kind": "monster",
+          "wp_id": 6240,
+          "slug": "fury",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/fury/",
+          "source_lines": [
+            13849,
+            13872
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 24,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
         }
       ],
       "batches": [
@@ -32744,7 +33494,8 @@
         "wiki/research/reports/angband-catalog-monsters-depth-31-35-2026-12-18.json",
         "wiki/research/reports/angband-catalog-monsters-depth-36-40-2026-12-18.json",
         "wiki/research/reports/angband-catalog-monsters-depth-41-50-2026-12-19.json",
-        "wiki/research/reports/angband-catalog-monsters-depth-51-64-2026-12-19.json"
+        "wiki/research/reports/angband-catalog-monsters-depth-51-64-2026-12-19.json",
+        "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
       ]
     },
     {
@@ -41871,12 +42622,12 @@
     }
   ],
   "queue_next": [
-    "Monsters (79 remaining native records; next native depth 65 starting with Maia of Ulmo, line 12465.)",
+    "Monsters (29 remaining native records; next native depth 80 starting with great wyrm of annihilation, line 13874.)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "45 new depth 51–64 details verified in QA. 544 linked native Monster details total. Cumulative native detail drafts: 1241. No promotion.",
+  "verification": "50 new depth 65–80 details verified in QA. 594 linked native Monster details total. Cumulative native detail drafts: 1291. No promotion.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -42988,11 +43739,11 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Monsters: native depths 51–64",
-    "linked_drafts": 45,
-    "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-51-64-2026-12-19.json",
+    "title": "Monsters: native depths 65–80",
+    "linked_drafts": 50,
+    "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "sidebar_content_hash": "9240ad1b5b673b91dff3c84ffd3df26c5dbcd713",
+    "sidebar_content_hash": "9fa7dad79a8ee74734a469b2402c7e7b23135715",
     "dated": "2026-12-19"
   },
   "qa_editorial_corrections": [
