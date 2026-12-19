@@ -4466,10 +4466,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "ONE three-headed hydra, a sturdy four-legged reptile and a single long tail extending left. EXACTLY THREE clearly visible long necks and THREE separate reptilian heads emerging from ONE body, staggered up-left, center, and up-right. A tiny clear bead of venom on one lip, not an attack. Standing in deep left-facing three-quarter profile with one forefoot lifted, no wings."
       }
+    },
+    {
+      "title": "4-headed hydra",
+      "page_id": 5770,
+      "media_id": 6598,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-4-headed-hydra.png",
+      "master_commit": "f48ada8b7679b17e6cb75d6f014308657d5b7cba",
+      "master_sha256": "91af862d0999ca39bef0430a8ccae6126ed76ad33097fa7f0ec8652c213e2e9d",
+      "master_blob": "b7293be7422e42e0d94002af882475aed8498c32",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 35378 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single four-headed hydra, seen slightly from above with four short reptile legs and one long tail curled behind. Four and only four separate reptilian heads on four distinct necks all rising from the one body; two on the left, two on the right, spaced apart for silhouette clarity. One nostril has a faint wisp of smoldering vapor, never fire. The creature rests in a crouch, looking a little left."
+      }
+    },
+    {
+      "title": "5-headed hydra",
+      "page_id": 5824,
+      "media_id": 6600,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-5-headed-hydra.png",
+      "master_commit": "f48ada8b7679b17e6cb75d6f014308657d5b7cba",
+      "master_sha256": "8f761511b055fe39828d5e9ec0c7fea8238a69d1614443db1d0ca5587f12e7bd",
+      "master_blob": "3ab6561ac5387c63f80d465d391920a7547aa492",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 19904 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single five-headed hydra in a low rear-three-quarter turn, with one scaly body on four legs and one curling tail. Exactly five reptilian heads on five identifiable necks, in a clean arc: two heads at left, one higher at center, two heads at right. The five heads are all visible, and the outer right head exhales a faint wisp of steam. Calm bestiary pose."
+      }
+    },
+    {
+      "title": "6-headed hydra",
+      "page_id": 6004,
+      "media_id": 6602,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-6-headed-hydra.png",
+      "master_commit": "f48ada8b7679b17e6cb75d6f014308657d5b7cba",
+      "master_sha256": "ff62f24af1ac9725195d8bded3a06d7163c9c54233cf0768120f8c9dcd2c3a97",
+      "master_blob": "b0c4b7b1b2ad7a522b1e6dd31e64daaff6ca390e",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 32816 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single six-headed hydra from a close right three-quarter angled view: one lizard body, one tail, exactly six reptile heads on six articulated necks. Three heads curve to the left and three to the right; give all six a visibly separate silhouette. One lower head peers out from near the shoulder, but is clearly countable. The forefeet are planted and the tail arches around the rear."
+      }
+    },
+    {
+      "title": "7-headed hydra",
+      "page_id": 6007,
+      "media_id": 6594,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-7-headed-hydra.png",
+      "master_commit": "f48ada8b7679b17e6cb75d6f014308657d5b7cba",
+      "master_sha256": "b80b63638d1da34633459ae7f6def88108da7600bea042fc2494b426fa3701f0",
+      "master_blob": "b82c93f13a5c2e2750522b56cbbf679379661759",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 5144 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single seven-headed hydra, one four-legged reptile body, scaly belly, one tail laid to the left. Seven clearly separated reptilian heads on seven long unmistakably distinct necks. Arrange three heads left, one highest near center, and three right; one of these seven necks is curved in an elegant S, as if swaying. Wide side-three-quarter pose facing right, creature at rest."
+      }
+    },
+    {
+      "title": "8-headed hydra",
+      "page_id": 6059,
+      "media_id": 6597,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-8-headed-hydra.png",
+      "master_commit": "f48ada8b7679b17e6cb75d6f014308657d5b7cba",
+      "master_sha256": "2d592cdea1f948a023282f4b581b6928090854bf3b97f3fd230894a1a8e67435",
+      "master_blob": "86d1f0d5eed00a3b1f4de98f02db247abe6afe49",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 18272 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single eight-headed hydra in a weighty frontal bestiary pose. One body and one long tail visible to the right and exactly eight separate reptilian heads on eight stalk-like necks from one shoulder. Four heads are staggered on the left of the fan and four are staggered on the right. Leave visible negative space around each nose. One head lower and more skeletal in character, no injuries or carcasses."
+      }
+    },
+    {
+      "title": "9-headed hydra",
+      "page_id": 6154,
+      "media_id": 6595,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-9-headed-hydra.png",
+      "master_commit": "f48ada8b7679b17e6cb75d6f014308657d5b7cba",
+      "master_sha256": "2577d8ae94c89659ed8b991847c1948f4a7a32555c3e9c13c7d638e87807a28f",
+      "master_blob": "bf5a0a4419e3ac5af28d7a5856ac47598c52e7ba",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 26540 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single formidable nine-headed hydra, with just one broad reptilian body and long crocodilian tail trailing to the left. Put four heads to the left, one above center, and four heads to the right. Exactly nine visible and recognizable lizard heads on nine long necks all connected to the central body. Lively varied profiles but a quiet upright natural-history pose, no action or flame."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Revisit eligible proofs for 4-headed hydra #5770, 5-headed hydra #5824. Continue Monsters in live sidebar order; skip any image already verified. Retain documented holds.",
+  "next_in_order": "Next: abyss spider #5997, then continue Monsters in live sidebar order; skip any image already verified. Retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -4557,14 +4671,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T11:31:38.964Z",
+    "verified_at": "2026-12-19T12:00:37.700Z",
     "pages": [
-      1773,
-      1890,
-      5692,
-      5732
+      5770,
+      5824,
+      6004,
+      6007,
+      6059,
+      6154
     ],
-    "art_commit": "7d79354b8c9a7ba1bb9813e19b339eb99841ddbe",
+    "art_commit": "f48ada8b7679b17e6cb75d6f014308657d5b7cba",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
