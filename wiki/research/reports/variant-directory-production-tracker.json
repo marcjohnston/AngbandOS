@@ -72,6 +72,16 @@
         "name": "Weird",
         "basis": "All 144 file blobs in the Weird snapshot exactly match vanilla Angband 2.9.1 by path, content and mode. Only four vanilla auxiliary files are absent. No separate profile for this archive.",
         "source": "https://github.com/NickMcConnell/AngbandPlus/tree/e46397ce3e66a92de5506b8e6438b57f17249ce9"
+      },
+      {
+        "name": "JavaMAngband",
+        "basis": "The maintainer’s SourceForge project description identifies it as a Java Swing client connecting to MAngband, not a separate gameplay engine.",
+        "source": "https://sourceforge.net/projects/javamangband/"
+      },
+      {
+        "name": "Starband",
+        "basis": "OwenGHB’s repository calls this a sci-fi project based on Steamband; its only commit after the Steamband 0.4.1L snapshot changes character export formatting. No distinct released gameplay independently established; withhold rather than equating the upstream Steamband package with Starband.",
+        "source": "https://github.com/OwenGHB/starband/compare/3d25b8b9672e1a3a536b3ccc5c44b093c60f2ff8...be8fd89e54040ff42f6f2a4dce6d862e980d45db"
       }
     ],
     "verified_aliases": [
@@ -7488,6 +7498,98 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6664&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Rocketband",
+      "slug": "rocketband",
+      "wp_id": 6688,
+      "disposition": "qa-draft-linked",
+      "author": "Chris Weisiger (fork); Angband contributors (base game)",
+      "current_maintainer": "No active maintainer verified",
+      "current_version": "10000.0 in the April 2016 source, an in-game version string rather than a packaged release",
+      "release_date": null,
+      "release_date_precision": "Unknown; fork-specific commits are dated March–April 2016",
+      "last_maintained_date": "2016-04",
+      "last_maintenance_evidence": "April 2016 (latest verified activity on the rockets branch)",
+      "parent_variant": "Angband 4.0.4-era development source",
+      "classification": "Distinct experimental source fork with observed game-data changes.",
+      "official_website": null,
+      "github_repository": "https://github.com/ChrisWeisiger/angband/tree/0c5dac7d77dd5cbd2a4400d6dc91884e1e51fc17",
+      "source_commit": "0c5dac7d77dd5cbd2a4400d6dc91884e1e51fc17",
+      "description": "A small experimental Angband fork with a distinct title screen and new in-game projectile and terrain interactions.",
+      "notable_differences": [
+        "Updated randomized dungeon encounters: The branch adds the new in-game effect to both item data and monster spell data.",
+        "Destructible dungeon walls: An April 2016 follow-up changes how the new effect interacts with walls on the dungeon map."
+      ],
+      "sources": [
+        {
+          "label": "Original source branch",
+          "url": "https://github.com/ChrisWeisiger/angband/tree/0c5dac7d77dd5cbd2a4400d6dc91884e1e51fc17"
+        },
+        {
+          "label": "Preserved version declaration",
+          "url": "https://github.com/ChrisWeisiger/angband/blob/0c5dac7d77dd5cbd2a4400d6dc91884e1e51fc17/src/buildid.h#L19-L35"
+        },
+        {
+          "label": "March 2016 game-data addition",
+          "url": "https://github.com/ChrisWeisiger/angband/commit/e19d5a1df549e81db45ab67581b394287bceb3a5"
+        },
+        {
+          "label": "April 2016 dungeon-map interaction change",
+          "url": "https://github.com/ChrisWeisiger/angband/commit/5fe81ddcb98e2fe71c88740b06a00d5655091b73"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/rocketband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6688&preview=true",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "PseudoElliPosChengband",
+      "slug": "pseudoelliposchengband",
+      "wp_id": 6687,
+      "disposition": "qa-draft-linked",
+      "author": "GenericPseudonym (fork); inherited PosChengband-line contributors",
+      "current_maintainer": "No active maintainer verified",
+      "current_version": "Builds in the PosChengband 5.0.x era are attested in Ladder submissions; exact last fork version unverified",
+      "release_date": null,
+      "release_date_precision": "Unknown; documented in play in December 2016",
+      "last_maintained_date": null,
+      "last_maintenance_evidence": "Unknown; later player runs do not prove maintenance dates",
+      "parent_variant": "PosChengband line; exact founding branch unverified",
+      "classification": "Distinct playable fork documented by author and player reports; source unavailable.",
+      "official_website": null,
+      "github_repository": "https://github.com/GenericPseudonym/pseudoelliposchengband",
+      "source_commit": null,
+      "description": "GenericPseudonym’s PosChengband-line fork is documented in contemporary play, with a distinctive stat display and differences in early shop stock.",
+      "notable_differences": [
+        "Stat display: The author attributes the different on-screen statistics to an option added by the fork.",
+        "Early black market stock: A player who completed a run described useful detection and utility items appearing unusually early compared with their vanilla PosChengband experience. This is firsthand play evidence, not a reconstructed stock table."
+      ],
+      "sources": [
+        {
+          "label": "Fork author’s December 2016 note on the stat display",
+          "url": "https://angband.live/ladder/ladder-show.php?id=19960"
+        },
+        {
+          "label": "Contemporary completed run using the fork",
+          "url": "https://angband.live/ladder/ladder-show.php?id=19978"
+        },
+        {
+          "label": "Later run identifying carried-over and reverted rules separately",
+          "url": "https://angband.live/ladder/ladder-show.php?id=20546"
+        },
+        {
+          "label": "Historical project repository link (unavailable)",
+          "url": "https://github.com/GenericPseudonym/pseudoelliposchengband"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/pseudoelliposchengband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6687&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7529,7 +7631,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T13:43:51.215Z",
+  "last_qa_verification": "2026-12-19T14:16:45.969Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -8813,6 +8915,23 @@
       "Rocketband branch (ChrisWeisiger/angband rockets), exact 2016 cosmetic version and simulation branches verified in first-party commit list; inspect before profile.",
       "Starband and upstream Steamband snapshot comparison (OwenGHB/starband first-party source). Verify more than packaging and initial work before writing.",
       "Recover Bakabakaband and PseudoElliPosChengband through alternate author archives where available; continue CAngband, iband and JavaMAngband."
+    ]
+  },
+  "batch_75": {
+    "scope": "Rocketband and PseudoElliPosChengband; Starband and JavaMAngband evidence decisions",
+    "page_ids": [
+      6688,
+      6687
+    ],
+    "canonical_count": 161,
+    "sidebar_content_hash_at_write": "3c51904674a7a3e073e9df4ebcc4138fb9b33ca9",
+    "verification": "Both QA drafts, rendered breadcrumbs, scoped index and sidebar exact readback. Separate repository and play-record evidence.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/rocketband.md",
+      "wiki/articles/angband-variants-directory/pseudoelliposchengband.md"
+    ],
+    "next": [
+      "Review Bakabakaband’s author material for a surviving source, and the remaining Tangaria lead rows (including CAngband, iband, GeorgePits, Quenta and Yakband) before closing the scoped roster."
     ]
   }
 }
