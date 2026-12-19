@@ -6211,10 +6211,390 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband fantasy bestiary side-quarter illustration of a mature balance drake, a slender four-legged winged dragon devoted to preserving cosmic equilibrium. Long graceful tail curving back beneath its feet, body athletic not bulky, raised head at rest, nearly symmetrical poised wings with organic overlap; no icons, esoteric marks, balances, props or magic effects. Leonardo da Vinci inspired natural history graphite engraver in dark tight sepia, hard pencil with crisp short strokes, legible at 220 pixels, clean contours. One unique transparent PNG cutout isolated with full silhouette, no paper, no ground, no background, no stray marks, no typography. Solely warm grayscale sepia."
       }
+    },
+    {
+      "title": "baby multi-hued dragon",
+      "page_id": 5553,
+      "media_id": 6730,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-baby-multi-hued-dragon.png",
+      "master_commit": "ca6c62b9cd1706ebec61da469159c095d490cd51",
+      "master_sha256": "fc6b1e193edbfa8426cba0b2e4cc1ab776dafde80c4bd89e18dec5a0d94622fa",
+      "master_blob": "04279c5b987b3d8f94e2307de0c8db03127c21a1",
+      "width": 1262,
+      "height": 1246,
+      "alpha": "Removed 445 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Multi-Hued exception within recorded scale-face geometry and source classifier. Representative visible scale-face samples: 7388/8064 (91.6%). Two preliminary geometric samples crossing the wing overlap and underside tail plating were excluded as unrelated material.",
+      "color_exception": {
+        "word": "Multi-Hued",
+        "swatches": [
+          "#D0C0AF",
+          "#BFA36E",
+          "#AA8B54",
+          "#8C7044",
+          "#6C5835",
+          "#CBADA5",
+          "#B98777",
+          "#A26F5F",
+          "#835646",
+          "#6C4640",
+          "#C9B7CB",
+          "#AB92B0",
+          "#947899",
+          "#765E7B",
+          "#5A4863",
+          "#BECBD0",
+          "#A3B5BF",
+          "#879EAE",
+          "#6E8293",
+          "#566774",
+          "#C3C8A5",
+          "#A9B48D",
+          "#929E77",
+          "#79865F",
+          "#606D4D",
+          "#D5C7AC"
+        ],
+        "mask_polygons_native": "101,322 187,192 292,135 286,95 351,91 398,116 465,99 547,130 583,162 614,261 593,326 549,312 490,305 454,255 412,227 372,242 368,290 410,322 450,349 402,373 316,370 292,396 255,391 223,368 194,404 158,444 133,493 118,438|284,396 358,391 404,417 425,459 524,440 553,455 509,493 486,537 429,564 402,602 486,577 583,566 646,615 711,699 753,716 782,743 747,777 724,798 747,838 774,903 764,974 772,1021 498,1033 459,1006 507,991 532,956 509,903 509,842 475,808 459,886 440,953 400,1021 326,1082 261,1073 252,1040 326,951 353,867 368,770 341,692 305,638 284,564 265,484|130,482 162,461 183,499 164,551 162,602 198,671 248,730 292,802 292,869 267,962 236,1048 160,1050 166,991 187,935 185,880 164,802 166,728 143,695 109,638 101,587|791,716 852,741 909,808 951,850 972,924 997,863 1054,869 1144,905 1214,939 1233,1002 1239,1052 1201,1126 1140,1164 1075,1191 978,1221 883,1242 747,1231 599,1246 591,1198 660,1155 753,1126 873,1128 963,1082 1031,1059 1083,1054 1117,1002 1071,985 989,977 919,977 839,1006 778,1029 764,996 801,941 808,884 789,829 764,779",
+        "source_classifier": "((r-b<42/255 || (2*g-r-b)>-1/255 || g-b<15/255 || r-b>61/255))",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 91.6,
+        "representative_samples": [
+          [
+            "24x24+327+148",
+            546,
+            576
+          ],
+          [
+            "24x24+386+186",
+            512,
+            576
+          ],
+          [
+            "24x24+493+226",
+            523,
+            576
+          ],
+          [
+            "24x24+320+312",
+            551,
+            576
+          ],
+          [
+            "24x24+360+476",
+            541,
+            576
+          ],
+          [
+            "24x24+539+624",
+            546,
+            576
+          ],
+          [
+            "24x24+592+680",
+            398,
+            576
+          ],
+          [
+            "24x24+648+824",
+            507,
+            576
+          ],
+          [
+            "24x24+602+897",
+            565,
+            576
+          ],
+          [
+            "24x24+377+878",
+            536,
+            576
+          ],
+          [
+            "24x24+215+853",
+            534,
+            576
+          ],
+          [
+            "24x24+1025+920",
+            556,
+            576
+          ],
+          [
+            "24x24+1126+1099",
+            516,
+            576
+          ],
+          [
+            "24x24+928+1171",
+            557,
+            576
+          ]
+        ],
+        "individual_scale_face_hue_samples": [
+          {
+            "points": [
+              [
+                652,
+                803
+              ],
+              [
+                673,
+                812
+              ],
+              [
+                700,
+                835
+              ],
+              [
+                700,
+                856
+              ],
+              [
+                686,
+                869
+              ],
+              [
+                656,
+                862
+              ],
+              [
+                642,
+                841
+              ]
+            ],
+            "counts": {
+              "gold": 326,
+              "russet": 1031,
+              "violet": 260,
+              "blue": 37,
+              "green": 556,
+              "neutral": 54,
+              "visible_total": 2616
+            }
+          },
+          {
+            "points": [
+              [
+                547,
+                864
+              ],
+              [
+                562,
+                837
+              ],
+              [
+                589,
+                831
+              ],
+              [
+                597,
+                864
+              ],
+              [
+                589,
+                894
+              ],
+              [
+                572,
+                915
+              ],
+              [
+                555,
+                911
+              ]
+            ],
+            "counts": {
+              "gold": 117,
+              "russet": 1430,
+              "violet": 745,
+              "blue": 39,
+              "green": 447,
+              "neutral": 18,
+              "visible_total": 3057
+            }
+          },
+          {
+            "points": [
+              [
+                1138,
+                1113
+              ],
+              [
+                1165,
+                1090
+              ],
+              [
+                1182,
+                1092
+              ],
+              [
+                1174,
+                1119
+              ],
+              [
+                1153,
+                1140
+              ],
+              [
+                1123,
+                1138
+              ]
+            ],
+            "counts": {
+              "gold": 57,
+              "russet": 664,
+              "violet": 506,
+              "blue": 39,
+              "green": 283,
+              "neutral": 0,
+              "visible_total": 1614
+            }
+          },
+          {
+            "points": [
+              [
+                339,
+                175
+              ],
+              [
+                372,
+                166
+              ],
+              [
+                398,
+                175
+              ],
+              [
+                412,
+                189
+              ],
+              [
+                387,
+                198
+              ],
+              [
+                353,
+                196
+              ]
+            ],
+            "counts": {
+              "gold": 124,
+              "russet": 658,
+              "violet": 417,
+              "blue": 28,
+              "green": 195,
+              "neutral": 22,
+              "visible_total": 1558
+            }
+          }
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen scoped edit of held proof; lossless exact-palette export",
+        "prompt": "Edit only the hue on outer body, face, limb, and tail scale faces, retaining original soft-scale hatchling silhouette, graphite hatching, pose, alpha, wing membranes, pale belly plates, claws and horns untouched. Existing clear panels are insufficient: replace one-hue-per-scale with an opal-like color play INSIDE each individual scale face. Think abalone shell sheen or a thin watercolor wash dabbed five ways within every scale: muted russet, antique gold, leaf green, slate blue and violet. In the same scale all five recognizably intermingle with visibly feathered edges, never solid patches, clean stripes, or a gray muddy blend. Keep the color contrast weak within each scale and keep dark boundary hatching. Keep the PNG with the same transparent exterior as the original."
+      }
+    },
+    {
+      "title": "banshee",
+      "page_id": 5774,
+      "media_id": 6724,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-banshee.png",
+      "master_commit": "ca6c62b9cd1706ebec61da469159c095d490cd51",
+      "master_sha256": "e35ca5a4c9d391dd1ebd3989483aa0f90a493987238fcb760dea54e87d566fe1",
+      "master_blob": "84174188f771c1215c66547ddf28f383cedf8696",
+      "width": 1049,
+      "height": 1500,
+      "alpha": "Removed 14221 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Single original fantasy Angband bestiary hard-pencil graphite and charcoal study, Da Vinci natural-history, sharp clean silhouettes, short tight dark hatch marks. Whole subject quiet distinct readable silhouette at 220 pixels, centered comfortably, straight transparent cutout PNG, no ground, no paper, no frame, no lettering or extra figures. Classic muted sepia graphite monochrome only. No drawn marks or mist outside the subject, no color. A mournful spectral woman, the banshee, floating with grief and head back just enough to suggest a lament; long wind-drawn hair and slender rippling mantle, dark eye sockets but no gore. Ends of garment taper in clear wisps."
+      }
+    },
+    {
+      "title": "Baphomet the Minotaur Lord",
+      "page_id": 6155,
+      "media_id": 6726,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-baphomet-the-minotaur-lord.png",
+      "master_commit": "ca6c62b9cd1706ebec61da469159c095d490cd51",
+      "master_sha256": "c18132e3729be7a5dcadbc4d01ed1c87cd80ddef9b91c30c1f668c143602450d",
+      "master_blob": "e2f91fcc122d4851a2ad7569fd7fe26ff2368a3f",
+      "width": 1108,
+      "height": 1420,
+      "alpha": "Removed 5860 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Single original fantasy Angband bestiary hard-pencil graphite and charcoal study, Da Vinci natural-history, sharp clean silhouettes, short tight dark hatch marks. Whole subject quiet distinct readable silhouette at 220 pixels, centered comfortably, straight transparent cutout PNG, no ground, no paper, no frame, no lettering or extra figures. Classic muted sepia graphite monochrome only. No drawn marks or mist outside the subject, no color. The Minotaur Lord, Baphomet: fantastical massive broad-shouldered biped, bull’s head, heavy curling horns, split hooves, stern demeanor and a rough mantle. Standing at ease with hands empty, no action, gear or weapon. Old natural-history plate."
+      }
+    },
+    {
+      "title": "barbazu",
+      "page_id": 6148,
+      "media_id": 6725,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-barbazu.png",
+      "master_commit": "ca6c62b9cd1706ebec61da469159c095d490cd51",
+      "master_sha256": "01ba3a7802a6650dc9df58aaa75ff8bd77aa1419ffec94897dda1f3bdcccf70e",
+      "master_blob": "c4d403d55e526f758b4d0b6e9d3410138fd91355",
+      "width": 1241,
+      "height": 1267,
+      "alpha": "Removed 13963 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Single original fantasy Angband bestiary hard-pencil graphite and charcoal study, Da Vinci natural-history, sharp clean silhouettes, short tight dark hatch marks. Whole subject quiet distinct readable silhouette at 220 pixels, centered comfortably, straight transparent cutout PNG, no ground, no paper, no frame, no lettering or extra figures. Classic muted sepia graphite monochrome only. No drawn marks or mist outside the subject, no color. One fictional barbazu: lean bearded demon with an unruly long forked bristly beard, ridged cheeks, tall ears and a thin tail, slightly hunched in attentive stance, empty hands, no weapons, no fighting."
+      }
+    },
+    {
+      "title": "barrow wight",
+      "page_id": 5919,
+      "media_id": 6731,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-barrow-wight.png",
+      "master_commit": "ca6c62b9cd1706ebec61da469159c095d490cd51",
+      "master_sha256": "8e077b826fc0e69f8ef712976fd6517cbefef2cc995f44333465b2d6244af4d7",
+      "master_blob": "c6d2d3335310496dcbd705313ff941eeb70e68e7",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 2984 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Single original fantasy Angband bestiary hard-pencil graphite and charcoal study, Da Vinci natural-history, sharp clean silhouettes, short tight dark hatch marks. Whole subject quiet distinct readable silhouette at 220 pixels, centered comfortably, straight transparent cutout PNG, no ground, no paper, no frame, no lettering or extra figures. Classic muted sepia graphite monochrome only. No drawn marks or mist outside the subject, no color. One barrow wight: spectral draped figure in old grave robes and a tattered hood without features other than faint deep-set eyes; hands folded, a weathered clasp, no material scenery, taper into ragged fabric edges."
+      }
+    },
+    {
+      "title": "basilisk",
+      "page_id": 5829,
+      "media_id": 6727,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-basilisk.png",
+      "master_commit": "ca6c62b9cd1706ebec61da469159c095d490cd51",
+      "master_sha256": "dbb8edae52e4f81eeb035eefc25e9946c0db2d43ce584e4f4d5ac5e21cd8914f",
+      "master_blob": "f48b9b73a73099b68677f20e0d88cc34d47c593d",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 5608 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Single original fantasy Angband bestiary hard-pencil graphite and charcoal study, Da Vinci natural-history, sharp clean silhouettes, short tight dark hatch marks. Whole subject quiet distinct readable silhouette at 220 pixels, centered comfortably, straight transparent cutout PNG, no ground, no paper, no frame, no lettering or extra figures. Classic muted sepia graphite monochrome only. No drawn marks or mist outside the subject, no color. Basilisk, a low heavy-bodied reptile with an unnerving fixed stare, crown-like horned ridge, splayed claws, dark hatching on scale overlaps, curled visible tail. No magic beams, no wings; anatomically coherent in three-quarter view."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Revisit eligible proofs for baby multi-hued dragon #5553. Next: continue Monsters in live sidebar order. Baby multi-hued dragon #5553 is held until its illustration shows the approved blend within individual scales. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: bat of Gorgoroth #5833, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -6302,15 +6682,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T18:31:59.957Z",
+    "verified_at": "2026-12-19T19:01:18.503Z",
     "pages": [
-      5521,
-      5512,
-      5520,
-      5515,
-      5920
+      5553,
+      5774,
+      6155,
+      6148,
+      5919,
+      5829
     ],
-    "art_commit": "44af47f53ba85d529f06485ca82b687fbb5eec20",
+    "art_commit": "ca6c62b9cd1706ebec61da469159c095d490cd51",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
