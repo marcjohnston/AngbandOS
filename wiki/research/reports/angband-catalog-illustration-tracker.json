@@ -4580,10 +4580,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A single formidable nine-headed hydra, with just one broad reptilian body and long crocodilian tail trailing to the left. Put four heads to the left, one above center, and four heads to the right. Exactly nine visible and recognizable lizard heads on nine long necks all connected to the central body. Lively varied profiles but a quiet upright natural-history pose, no action or flame."
       }
+    },
+    {
+      "title": "abyss spider",
+      "page_id": 5997,
+      "media_id": 6616,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-abyss-spider.png",
+      "master_commit": "74b9d2286f2f6378575d8516058e1fdec3f34823",
+      "master_sha256": "b344fc58df4ea9eb0a3f6ea9e9bc707ff43783ad5f1c0edd1e587b22dca0a7f5",
+      "master_blob": "f8e773db12d562fb7368a196c8134a5aefefc02b",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 22634 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One massive fantastical abyss spider observed nearly front-on from low on the ground, its heavy swollen abdomen borne between precisely eight long, angular and finely jointed spider legs. Keep visual separation between legs, a low suspended silhouette and very fine detail in the body. Entire animal visible, no web, prey, attack or scenery."
+      }
+    },
+    {
+      "title": "abyss worm mass",
+      "page_id": 5803,
+      "media_id": 6619,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-abyss-worm-mass.png",
+      "master_commit": "74b9d2286f2f6378575d8516058e1fdec3f34823",
+      "master_sha256": "c5af74a76466031efe49ffb19b03e2a98c65b2344ebdd219421336b1e6e17c29",
+      "master_blob": "ef638b648b6935122cf4304da2c2e4f0ff57c087",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 3156 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One arm-sized, densely tangled mass of very slender dark worms, many individual soft segmented bodies visible, coiling past one another. A thumb-sized broken bit of rock is partly enclosed in the knot to suggest the creature passing through stone; rock confined to the silhouette, no ground or background. Crisp readable outer edges, variations in depth between coils, no gore, not a regular ball of rope."
+      }
+    },
+    {
+      "title": "acolyte",
+      "page_id": 5307,
+      "media_id": 6618,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-acolyte.png",
+      "master_commit": "74b9d2286f2f6378575d8516058e1fdec3f34823",
+      "master_sha256": "18658f09679c59daf384c6600807993eee0b4ecaf6e45b223e19268193b8f554",
+      "master_blob": "209f3cb51a1d25d1e7287e114b6e062dedff2643",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 886 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One young medieval fantasy acolyte, a humble priest in comically overlong layered linen vestments and wide cuffs who bunches the hem slightly so it doesn't trip him. Full figure in quiet standing pose, thoughtful expression, plain cloth head covering, hem folds and seam stitches in detail. No symbols, weapon, furniture or scenery."
+      }
+    },
+    {
+      "title": "Adunaphel the Quiet",
+      "page_id": 6238,
+      "media_id": 6622,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-adunaphel-the-quiet.png",
+      "master_commit": "74b9d2286f2f6378575d8516058e1fdec3f34823",
+      "master_sha256": "3e38e8ee5021700993143224aa9aa46eafc1612490d6e1754b5ca91a3f3dca28",
+      "master_blob": "2b91e5f782cdc7a4aec0970ecf69ca585f3b4003",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 3211 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original grim fantasy figure for the Angband bestiary: a long-forgotten sorceress who has faded into a silent spectral wraith. Full height hooded silhouette, face obscured by the hood's interior rather than skull, weighty layered travel cloak with weathered seams and an asymmetrical woven collar, bare folded sleeves, slightly turned head and still ceremonial stance. No weapon, jewelry, symbols, film costume or likeness, not a reference to any visual adaptation."
+      }
+    },
+    {
+      "title": "aether hound",
+      "page_id": 6225,
+      "media_id": 6617,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-aether-hound.png",
+      "master_commit": "74b9d2286f2f6378575d8516058e1fdec3f34823",
+      "master_sha256": "d1bba8343d96d5a9db2058599bdb7b6a02b1473035f6dd830ceef46b6c1e5a9a",
+      "master_blob": "49cfa4b05c6c21c94b49beba206dc6c0dbf45e6e",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 8664 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One large lean dog-like magical creature in profile, standing on four legs with ears lifted. Its silhouette is recognizable as a hound, but its neck, tail and legs are formed by overlapping curls of air and short etched flowing ribbons that dissolve just at the edges. Each wisp crisply defined and part of the silhouette, no luminous haze spreading outward. A quiet animal study rather than a lunging pose."
+      }
+    },
+    {
+      "title": "aether vortex",
+      "page_id": 6159,
+      "media_id": 6620,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-aether-vortex.png",
+      "master_commit": "74b9d2286f2f6378575d8516058e1fdec3f34823",
+      "master_sha256": "5df670b33fd2e3ecc2888087bb97922dc72b7cf7ffa1ebc49a5f7bb46dea1944",
+      "master_blob": "f29ebb775357c163a17db7e70c0a88df509b902f",
+      "width": 1278,
+      "height": 1230,
+      "alpha": "Removed 4665 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single autonomous upright aether vortex, narrow below and wider at the top, isolated and not touching any ground. Draw intersecting tiers of etched spiral bands, some tight coils and some thin broken rings, with small angular shapes caught inside suggesting varied elemental debris. No face, limbs, colored light, scene or motion blur. Keep contour readable as a compact carved whorl."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: abyss spider #5997, then continue Monsters in live sidebar order; skip any image already verified. Retain documented holds.",
+  "next_in_order": "Next: aimless-looking merchant #5197, then continue Monsters in live sidebar order. Skip any verified images; retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -4671,16 +4785,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T12:00:37.700Z",
+    "verified_at": "2026-12-19T12:31:38.493Z",
     "pages": [
-      5770,
-      5824,
-      6004,
-      6007,
-      6059,
-      6154
+      5997,
+      5803,
+      5307,
+      6238,
+      6225,
+      6159
     ],
-    "art_commit": "f48ada8b7679b17e6cb75d6f014308657d5b7cba",
+    "art_commit": "74b9d2286f2f6378575d8516058e1fdec3f34823",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
