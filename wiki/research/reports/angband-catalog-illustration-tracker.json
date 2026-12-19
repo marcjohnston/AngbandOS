@@ -2509,10 +2509,124 @@
         "method": "Built-in ImageGen with approved lantern line reference; exact-palette PNG rendition",
         "prompt": "Draw one standalone illustration specifically for Power Dragon Scale Mail ‘Bladeturner’, a medieval high-fantasy dragon-scale torso garment studied from solid material. BLADETURNER: imposing thick scaly torso armor with deep inward overlapping tiers and outward flared shoulder armor, long high collar, prominent layered shield-shaped chest and an integrated angled rib. This is armor only, no weapons, no blade or surrounding props. A unique monochrome warm sepia and neutral graphite study throughout with no color accents. Match the provided already approved lantern illustration only for its fine, controlled, short hard-pencil and graphite hatchwork and crisp deep dark edges. Do not draw a lantern, no paper matte, stray marks, caption, shadow or figure. Show one standalone unoccupied piece of armor with nothing inside or around it, full silhouette with true exterior transparency, visible open holes, native PNG. Warm muted sepia charcoal paper-free default unless the item-specific brief above stipulates the single scoped named-color exception."
       }
+    },
+    {
+      "title": "Dungeons",
+      "page_id": 4188,
+      "media_id": 5722,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dungeons.png",
+      "master_commit": "15b6efa77920c6454d123b7b2bb242765ee6587a",
+      "master_sha256": "69725adae18126b1dd5e662171aebb6c756aedbc045e2ef5230821892e47c4f1",
+      "master_blob": "bfca485eef0fd950073703e36fc3b395b79fc49b",
+      "width": 1284,
+      "height": 1225,
+      "alpha": "Original alpha unchanged, transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Downloaded PNG compared pixel-identical. QA preview and edit readbacks verified the featured ID and unchanged slug, parent, template and draft status.",
+      "proof": "Inspected at 590 and 220 pixel presentation on Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; lossless exact-palette export",
+        "prompt": "An antiquarian cartographer’s compact three-tier cutaway drawing of the single dungeon under a tiny medieval town: two modest rooftops above a line of stone, then a sequence of underground rooms and downward stair flights winding through exposed rock, as if an antique architectural study of different generated floor layouts. No text, no paper roll, no circles, no figures, no numbered lines. The outer silhouette is the cutaway chunk of stone and buildings, compact and clean."
+      }
+    },
+    {
+      "title": "The Dungeon",
+      "page_id": 4190,
+      "media_id": 5723,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-the-dungeon.png",
+      "master_commit": "15b6efa77920c6454d123b7b2bb242765ee6587a",
+      "master_sha256": "385f531e809fd020a03698b3f5ee0ef1ac97a2c98ec14aab9032b1f9d66d5931",
+      "master_blob": "93204b3a2cde8eef8d9d38269a63624dad6bd043",
+      "width": 1448,
+      "height": 1086,
+      "alpha": "Original alpha unchanged, transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Downloaded PNG compared pixel-identical. QA preview and edit readbacks verified the featured ID and unchanged slug, parent, template and draft status.",
+      "proof": "Inspected at 590 and 220 pixel presentation on Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; lossless exact-palette export",
+        "prompt": "An atmospheric perspective from just inside a single underground room: irregular flagstones leading toward a flight of stairs that turns down within a rough stone chamber, walls from dry-laid old granite and rough rock; a side opening to a corridor for depth. Tight cropped architectural section/vignette with a clearly drawn outer contour, approach from low three-quarter viewpoint. No exterior arch silhouette as subject, maps, words, characters, lamps, weapons or portals."
+      }
+    },
+    {
+      "title": "Flasks and Fuel",
+      "page_id": 1785,
+      "media_id": 5721,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-flasks-and-fuel.png",
+      "master_commit": "15b6efa77920c6454d123b7b2bb242765ee6587a",
+      "master_sha256": "20137d24c88b0efc525b723a43c3da759bbd953979427608dd6bdd3d48d150c8",
+      "master_blob": "942c3affaa25dc90c19237534c06a598def6a80d",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Original alpha unchanged, transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Downloaded PNG compared pixel-identical. QA preview and edit readbacks verified the featured ID and unchanged slug, parent, template and draft status.",
+      "proof": "Inspected at 590 and 220 pixel presentation on Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; lossless exact-palette export",
+        "prompt": "A still life of a stocky ordinary bellied oil jug with cork next to an unlit open iron lantern, with the jug tipped slightly toward the lantern's open reservoir to illustrate refilling, no flame, no liquid stain beyond the outline, no diagram arrows or labels. Unlike the style reference, use a plain squat rectangular lantern with a hinged open side as a supporting object. An old general store’s supply study, as a single compact group."
+      }
+    },
+    {
+      "title": "Flask of Oil",
+      "page_id": 2486,
+      "media_id": 5719,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-flask-of-oil.png",
+      "master_commit": "15b6efa77920c6454d123b7b2bb242765ee6587a",
+      "master_sha256": "4e54c93f62db95fd039a07d50dd50377aae03504ff67b864cbd389d26690ef68",
+      "master_blob": "5e5208792256ce490d40d38eca0519069013f2f2",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Original alpha unchanged, transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Downloaded PNG compared pixel-identical. QA preview and edit readbacks verified the featured ID and unchanged slug, parent, template and draft status.",
+      "proof": "Inspected at 590 and 220 pixel presentation on Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; lossless exact-palette export",
+        "prompt": "A single unlit, upright lantern oil flask; a distinct flattened pear-shaped glazed earthenware vessel, short neck, visible cork stopper, tight loop handle, a small woven binding around the neck only. Rustic neutral sepia. No label, lettering, wick, flame, lamp, spill, cast shadow, or secondary object. A self-contained artifact study in three-quarter view."
+      }
+    },
+    {
+      "title": "Food",
+      "page_id": 1862,
+      "media_id": 5724,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-food.png",
+      "master_commit": "15b6efa77920c6454d123b7b2bb242765ee6587a",
+      "master_sha256": "50bfdded79d8be29f1011501ec626749f2685962b6ac5eb9152f34668c36befc",
+      "master_blob": "3b94160631bfcdea44aff36412ae40b1cfdec997",
+      "width": 1278,
+      "height": 1230,
+      "alpha": "Original alpha unchanged, transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Downloaded PNG compared pixel-identical. QA preview and edit readbacks verified the featured ID and unchanged slug, parent, template and draft status.",
+      "proof": "Inspected at 590 and 220 pixel presentation on Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; lossless exact-palette export",
+        "prompt": "A small tidy group of medieval traveling provisions: one folded cloth bundle holding an oblong cut bread ration, a single hard biscuit, small gathering of dried fruit, and a plain closed drinking vessel softly in back. No plate, scenery, apple, table, individual mushrooms, notes or frame. Clear compact outlines and miniature object separations even at thumbnail size."
+      }
+    },
+    {
+      "title": "Apple",
+      "page_id": 3758,
+      "media_id": 5725,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-apple.png",
+      "master_commit": "15b6efa77920c6454d123b7b2bb242765ee6587a",
+      "master_sha256": "9b8ac3022934683d1cb7d9c2025e19741d66c8b38a4b0421e2676a3fe461120f",
+      "master_blob": "81aa527d96f0ba82f780af50049c22cdc3935f91",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Original alpha unchanged, transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Downloaded PNG compared pixel-identical. QA preview and edit readbacks verified the featured ID and unchanged slug, parent, template and draft status.",
+      "proof": "Inspected at 590 and 220 pixel presentation on Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; lossless exact-palette export",
+        "prompt": "A single small wrinkled but sound apple: real antique fruit shape slightly flattened on one side, subtle wrinkles in the skin and a short stem in a dimple, three-quarter botanical specimen view, no leaf, slices, or extra fruit. No cast shadow, no table, no props. All warm neutral sepia, not red."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Dragon Armor complete. Continue from Dungeons overview #4188 and The Dungeon #4190, then Flasks and Fuel overview #1785 and Flask of Oil #2486, then Food in live TOC order. Keep launcher holds and the approved Blue/Multi-Hued pair unchanged.",
+  "next_in_order": "Dungeons and Flasks and Fuel complete. Food overview and Apple done. Continue with Draught of the Ents #3767, Flask of Whisky #3764, Handful of Dried Fruits #3757, Hard Biscuit #3755, Honey-cake #3759, and Piece of Elvish Waybread #3768 in live TOC order. Preserve launcher holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -2555,5 +2669,25 @@
     },
     "verified_at": "2026-12-19T01:59:39.734Z",
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
+  },
+  "latest_batch": {
+    "verified_at": "2026-12-19T02:31:07.179Z",
+    "pages": [
+      4188,
+      4190,
+      1785,
+      2486,
+      1862,
+      3758
+    ],
+    "art_commit": "15b6efa77920c6454d123b7b2bb242765ee6587a",
+    "standards_blobs": [
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
+      "0b7c7eee215ebd1a852ee739036fae8407f16c65",
+      "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1",
+      "70dbb36272138f10175ef21548ece0f19cd4fb48"
+    ],
+    "index_blob": "c522d4fc128cb66899096940590eecae63975886"
   }
 }
