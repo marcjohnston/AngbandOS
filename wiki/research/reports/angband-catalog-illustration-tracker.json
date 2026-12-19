@@ -3402,10 +3402,86 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "An original pencil-and-charcoal isolated illustration of a small anonymous stone wayside shrine with a low heavy pitched slate roof, an alcove with an empty stone shelf, worn wide stone steps, an unlit plain ceramic offering bowl and a small trail of carved abstract foliage at the corners of rectangular ashlar blocks. It is built masonry, low and broad like a Romanesque arch, open to the front, absolutely no handle or loop, no metal framework, not a lantern or portable box. No life, named figures, religious symbols, text, or scenic landscape. Leonardo da Vinci inspired antiquarian object study, precisely defined contours, hard-pencil short strokes and tightly spaced fine crosshatching in dark warm sepia with a few pale highlights, no smudge or mark outside silhouette. Clear at 220 pixels on cream parchment. Actual transparent exterior including corners, no paper, no texture background, no cast shadow, native RGBA PNG."
       }
+    },
+    {
+      "title": "Hafted Weapons",
+      "page_id": 2665,
+      "media_id": 6183,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hafted-weapons.png",
+      "master_commit": "916f27e002628c09ca82435eeb0d4f8db92752fc",
+      "master_sha256": "1bd2877c0ab29433875d97294c279721a6c34efaefb83523766ab854e02b62be",
+      "master_blob": "d9e5c61768af984deaf7aa68dffb04636818ba38",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 977 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original static fantasy game encyclopedia illustration, one centered subject, generous clear space, no use or action, no figures. A medieval fantasy heraldic roundel, shallow stone relief depicting a stylized ceremonial round mace and square hammer as crossed symbols only. A rough carved oaken-leaf halo contained within the roundel. No text. Leonardo da Vinci inspired hard pencil, dense fine hatchwork, precisely defined edges; use supplied reference only for pencil line quality, not its metal parts, profile or lantern shape. Keep strictly warm-gray brown sepia. No paper, matte, opaque white, outside strokes, diffuse shadows, glows, scene, measurements, labels, or alternate views. True transparent RGBA PNG including gaps and corners, legible at 220 pixels on wiki parchment."
+      }
+    },
+    {
+      "title": "Great Hammer",
+      "page_id": 4885,
+      "media_id": 6185,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-hammer.png",
+      "master_commit": "916f27e002628c09ca82435eeb0d4f8db92752fc",
+      "master_sha256": "c888338790c30bc4a89ed193a3a7cc3ca2e9c859fa2ef74520213e7df3148c07",
+      "master_blob": "1c1e3e78fb068238e83afafa004a4b0f9ad568ec",
+      "width": 1278,
+      "height": 1230,
+      "alpha": "Removed 2863 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original static fantasy game encyclopedia illustration, one centered subject, generous clear space, no use or action, no figures. One static oversized square-headed fantasy hammer set at a slight diagonal. Hammer head with rounded square edges and carved concentric cloud forms, thick old wood haft, an exaggerated game icon silhouette. No dimensions or assembly details. Leonardo da Vinci inspired hard pencil, dense fine hatchwork, precisely defined edges; use supplied reference only for pencil line quality, not its metal parts, profile or lantern shape. Keep strictly warm-gray brown sepia. No paper, matte, opaque white, outside strokes, diffuse shadows, glows, scene, measurements, labels, or alternate views. True transparent RGBA PNG including gaps and corners, legible at 220 pixels on wiki parchment."
+      }
+    },
+    {
+      "title": "Lead-Filled Mace",
+      "page_id": 4881,
+      "media_id": 6184,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lead-filled-mace.png",
+      "master_commit": "916f27e002628c09ca82435eeb0d4f8db92752fc",
+      "master_sha256": "c39f85c5ce8f90fe05dd3898ddc62108a0ecdfffb97ee987ae08e4ca7ae3569c",
+      "master_blob": "456fcf9ad96d1b1060720d45f06af6aaf400c904",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 792 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original static fantasy game encyclopedia illustration, one centered subject, generous clear space, no use or action, no figures. One static medieval game inventory object: bulbous smooth teardrop silhouette of a sealed mace head, narrow decorative collar below, exquisitely engraved scalloped panels on its fully closed exterior, independently drawn diagonal haft. No cross-section, interior material, or construction detail. Leonardo da Vinci inspired hard pencil, dense fine hatchwork, precisely defined edges; use supplied reference only for pencil line quality, not its metal parts, profile or lantern shape. Keep strictly warm-gray brown sepia. No paper, matte, opaque white, outside strokes, diffuse shadows, glows, scene, measurements, labels, or alternate views. True transparent RGBA PNG including gaps and corners, legible at 220 pixels on wiki parchment."
+      }
+    },
+    {
+      "title": "Mace",
+      "page_id": 4875,
+      "media_id": 6186,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mace.png",
+      "master_commit": "916f27e002628c09ca82435eeb0d4f8db92752fc",
+      "master_sha256": "c3cf7dc95adf0304431c6dd1f4550fa7783de22fa8806dacba9906da6a8ea249",
+      "master_blob": "60d02d6fe295bfdf5a73afbe32b231b30c32a4fd",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 371 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Original static fantasy game encyclopedia illustration, one centered subject, generous clear space, no use or action, no figures. One static stylized single fantasy mace icon, small round iron head with six rounded lobes like a stone flower, simple scuffed leather-wrapped lower shaft, pronounced diagonal from upper left to lower right. No spiky attachments, no diagrams. Leonardo da Vinci inspired hard pencil, dense fine hatchwork, precisely defined edges; use supplied reference only for pencil line quality, not its metal parts, profile or lantern shape. Keep strictly warm-gray brown sepia. No paper, matte, opaque white, outside strokes, diffuse shadows, glows, scene, measurements, labels, or alternate views. True transparent RGBA PNG including gaps and corners, legible at 220 pixels on wiki parchment."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: Hafted Weapons in live Catalog TOC order. Preserve approved art and launcher holds.",
+  "next_in_order": "Flail #4877 needs a new art proof matching its native record (two wooden bars; first generated proof had extra heads). Then Mace of Disruption #4886, Maul #4884 and subsequent independent pages in TOC order. Preserve launcher and Ball-and-Chain holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3434,6 +3510,19 @@
       ],
       "state": "Built-in image generation declined this illustration. No master or featured media assigned.",
       "next": "Do not retry via alternative generation tool. Continue independent pages."
+    },
+    "hafted_ball_and_chain": {
+      "last_checked": "2026-12-19",
+      "page_ids": [
+        4873,
+        4887
+      ],
+      "titles": [
+        "Ball-and-Chain",
+        "Ball-and-Chain of Fundin Bluecloak"
+      ],
+      "state": "Built-in ImageGen declined the ordinary Ball-and-Chain; related fixed artifact not attempted. No masters or featured images were assigned.",
+      "next": "Preserve hold. Continue independent entries; do not retry or bypass the declined artwork."
     }
   },
   "dragon_armor": {
@@ -3450,17 +3539,14 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T06:00:08.063Z",
+    "verified_at": "2026-12-19T06:29:55.960Z",
     "pages": [
-      3436,
-      3438,
-      3440,
-      1747
+      2665,
+      4885,
+      4881,
+      4875
     ],
-    "art_commits": [
-      "687fb8975e18cf060d7f397074b4e1546fd11834",
-      "a40842a9c77128ce386724807992395ce1f30e19"
-    ],
+    "art_commit": "916f27e002628c09ca82435eeb0d4f8db92752fc",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
