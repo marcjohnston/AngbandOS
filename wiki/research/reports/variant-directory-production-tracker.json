@@ -110,6 +110,12 @@
         "canonical": "Nangband",
         "basis": "Historical roster capitalization; the recovered BerliOS archive identifies the game as Nangband.",
         "source": "https://github.com/BackupTheBerlios/nangband/tree/195366f67c44a4daca708439fa856168a029b2f6"
+      },
+      {
+        "alias": "SilQ Heroes",
+        "canonical": "Sil-Morë",
+        "basis": "Original author’s 0.7 forum announcement points to the same repo and first release as the later title; the release explicitly notes a rename.",
+        "source": "https://angband.live/forums/forum/angband/sil/252302-silq-heroes-%E2%80%93-a-new-version-of-silq-by-me"
       }
     ]
   },
@@ -6455,6 +6461,116 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5450&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "PosChengband-QOLB",
+      "slug": "poschengband-qolb",
+      "disposition": "qa-draft-linked",
+      "wp_id": 5658,
+      "author": "ThatGitMITZE",
+      "current_maintainer": "Historical source branch; no current maintainer verified",
+      "current_version": "7.3.5 (archived QOLB source version)",
+      "release_date": null,
+      "release_date_precision": "Exact date of recorded source-release commit only; first binary or separate wider debut not verified.",
+      "last_maintained_date": "2023-10-19",
+      "last_maintenance_evidence": "October 2023 (latest visible commit in this archive)",
+      "parent_variant": "PosChengband 7.3.5",
+      "classification": "Independently versioned bug-fix and quality-of-life gameplay branch of PosChengband",
+      "official_website": null,
+      "github_repository": "https://github.com/ThatGitMITZE/PosChengband-QOLB-Old",
+      "source_commit": "fb33c2abe97362555cd07b9a6f4afa170505c556",
+      "description": "A separately versioned PosChengband branch that kept the 7.3.5 base while fixing spell behavior and expanding the character sheet.",
+      "notable_differences": [
+        "Character sheet - Character summaries include the full home and museum inventories rather than omitting part of those collections.",
+        "Spell behavior - Nature Awareness explicitly detects invisible monsters in this branch, and the Haste Monster handling no longer falls through into the next spell case.",
+        "Conservative scope - The evidence supports quality-of-life changes and bug fixes on the inherited 7.3.5 rules and content. The repository’s general description of PosChengband does not make those inherited races, classes, or worlds new QOLB features."
+      ],
+      "sources": [
+        {
+          "label": "Maintainer’s archive description and inherited README",
+          "url": "https://github.com/ThatGitMITZE/PosChengband-QOLB-Old"
+        },
+        {
+          "label": "Versioned QOLB source release commit",
+          "url": "https://github.com/ThatGitMITZE/PosChengband-QOLB-Old/commit/fb33c2abe97362555cd07b9a6f4afa170505c556"
+        },
+        {
+          "label": "Full home inventory",
+          "url": "https://github.com/ThatGitMITZE/PosChengband-QOLB-Old/commit/054d0376085e9ac8697050e99251e0837642c762"
+        },
+        {
+          "label": "Full museum inventory",
+          "url": "https://github.com/ThatGitMITZE/PosChengband-QOLB-Old/commit/4ba63261081861c96aaea0c39be7cefc11466dc9"
+        },
+        {
+          "label": "Nature Awareness correction",
+          "url": "https://github.com/ThatGitMITZE/PosChengband-QOLB-Old/commit/b923966e6f822397cbb8245b260b310cb70cedf7"
+        },
+        {
+          "label": "Haste Monster correction",
+          "url": "https://github.com/ThatGitMITZE/PosChengband-QOLB-Old/commit/6099d21fd1fed5a9b9c45a12a1fe7f825e8c10e1"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/poschengband-qolb.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5658&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Sil-Morë",
+      "slug": "sil-more",
+      "disposition": "qa-draft-linked",
+      "wp_id": 5659,
+      "author": "k0rtes (GitHub: k0rtesss)",
+      "current_maintainer": "k0rtesss, maintainer of the official repository",
+      "current_version": "0.9.9 (GitHub tag; package filenames end in 0.9.9.9)",
+      "release_date": "2025-08-01",
+      "release_date_precision": "Author identified 0.7 as the first published build; GitHub published_at August 1 UTC. The retained asset was updated to 0.74.",
+      "last_maintained_date": "2026-10-29",
+      "last_maintenance_evidence": "October 29, 2026 (latest verified published tag)",
+      "parent_variant": "Sil-Q",
+      "classification": "Distinct Sil-Q gameplay fork with released alpha and subsequent desktop/mobile builds",
+      "official_website": "https://k0rtess.itch.io/sil-mor-shining-darkness",
+      "github_repository": "https://github.com/k0rtesss/Sil-More",
+      "source_commit": "412583c61da4b4eefd5b37bd0f1d047879d3010e",
+      "description": "A Sil-Q fork that follows named Tolkien heroes across multiple runs, with story progression, curses that carry forward, and later desktop and touch controls.",
+      "notable_differences": [
+        "Heroes and the Doom - Instead of relying on a string of disconnected characters, the story follows named heroes such as Fëanor and Beren. Their distinct abilities change how each plays, while the Doom of the Noldor makes later runs harder rather than simply handing down better equipment.",
+        "Quests and oaths - The 0.87 beta introduced quests from the Valar. Completing one can unlock an oath in later runs; breaking one can remove benefits and affect other heroes in the story.",
+        "Desktop and touch - The 0.9.6 line added full mouse controls and redesigned touch input, with alternate movement controls, minimap zoom, and a changed system for torches and lantern oil."
+      ],
+      "sources": [
+        {
+          "label": "Author’s original SilQ Heroes announcement",
+          "url": "https://angband.live/forums/forum/angband/sil/252302-silq-heroes-%E2%80%93-a-new-version-of-silq-by-me"
+        },
+        {
+          "label": "First published alpha and subsequent 0.7 updates",
+          "url": "https://github.com/k0rtesss/Sil-More/releases/tag/v0.7-alpha"
+        },
+        {
+          "label": "Official Sil-Morë repository and Sil-Q fork relationship",
+          "url": "https://github.com/k0rtesss/Sil-More"
+        },
+        {
+          "label": "0.87 Valar quests and oaths",
+          "url": "https://github.com/k0rtesss/Sil-More/releases/tag/v0.87-beta"
+        },
+        {
+          "label": "Mouse and touch release",
+          "url": "https://github.com/k0rtesss/Sil-More/releases/tag/v0.9.6"
+        },
+        {
+          "label": "Latest verified release and downloads",
+          "url": "https://github.com/k0rtesss/Sil-More/releases/tag/v0.9.9"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/sil-more.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5659&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -6496,7 +6612,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "142 canonical linked profiles including AngbandOS. Two new historical profiles, both sidebar aliases, and separate genealogy verified; no promotion.",
+  "last_qa_verification": "144 canonical linked profiles including AngbandOS; PosChengband-QOLB and Sil-Morë verified in edit/view and linked in the expected positions. Genealogy unchanged; no production promotion.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -7466,6 +7582,26 @@
     "next_lead": {
       "name": "NewAngband, OmnibandTk, and PrfnoffZangband",
       "basis": "Reconcile archive-listed names against signed author notes and existing project articles; do not turn renames or frontend-only releases without separate identity into duplicates."
+    }
+  },
+  "batch_63": {
+    "scope": "Two independently versioned gameplay forks; rechecked NewAngband, OmnibandTk and PrfnoffZangband as already reconciled aliases or bundle.",
+    "page_ids": [
+      5658,
+      5659
+    ],
+    "sidebar_content_hash_at_write": "3778fd89a49fdc4d5dd4b7dfbada7283fa91d4e6",
+    "verification": "144 canonical linked profiles including AngbandOS; PosChengband-QOLB and Sil-Morë verified in edit/view and linked in the expected positions. Genealogy unchanged; no production promotion.",
+    "candidate_notes": {
+      "NewAngband": "Previously reconciled to Portralis #2128, not a new article.",
+      "OmnibandTk": "A bundle, not a fifth game; its separately identified Tcl/Tk ports are already profiled.",
+      "PrfnoffZangband": "Already reconciled to ZAngbaA #3629.",
+      "RISC OS Angband": "Musus Umbra's first-person coverage identifies a platform port; original release notes credit the merged Acorn frontend. No separate gameplay branch established.",
+      "PosChengband-QOLB": "Release commit for 7.3.5 is exact; separate binaries and a current maintained continuation not verified."
+    },
+    "next_lead": {
+      "name": "Independent gameplay forks in public source and original releases",
+      "basis": "Investigate Android packages only when they contain independently named gameplay changes rather than bundling existing variants, and continue unresolved historical author archive leads."
     }
   }
 }
