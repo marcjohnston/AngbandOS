@@ -3934,6 +3934,120 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Isolated historical-fantasy object study: Metal Lamellar Armour. Renaissance hard pencil, clear contours and tight short hatching, sepia, transparent with generous margins, no text or cast shadows."
       }
+    },
+    {
+      "title": "Metal Scale Mail",
+      "page_id": 3670,
+      "media_id": 6508,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-metal-scale-mail.png",
+      "master_commit": "dfb3288610fa6e67cd960aa8d7393d2cfc0a9520",
+      "master_sha256": "f5bf00bf50f607c7d608d3b2f5f0926e66f8749f90d9b10c99bd02e1a77ce385",
+      "master_blob": "7ce7e055eb5f1d46dc73d6296661df7d07d8eec5",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 358 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Angband Catalog single-item spot illustration: Ancient metal scale mail, an empty torso tunic with many small rounded overlapping fish-scale-shaped steel plates on a strong backing, reinforced leather edges, clearly distinguish small scalloped scales from chain links. Renaissance antique hard-pencil object study with sepia/neutral warm graphite, tight short hatching, crisp contours, deeply contrasted graphite creases, no smudges. Distinct silhouette and readable at 220px. Entire empty armor object floats on true transparent PNG background, centered with generous transparent margins around all four sides, corners must contain absolutely no pixels. No person, no text, no border, no table, no mannequin, no base, no floor, no environmental shadows or background texture."
+      }
+    },
+    {
+      "title": "Mithril Chain Mail",
+      "page_id": 3681,
+      "media_id": 6512,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mithril-chain-mail.png",
+      "master_commit": "dfb3288610fa6e67cd960aa8d7393d2cfc0a9520",
+      "master_sha256": "97d16e137caa678490ddd672ed1562a208034948d10598cd22542e1b877edab6",
+      "master_blob": "ac9778f7185ee66e4f764d3be4e84443e38ee77b",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 1168 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Angband Catalog single-item spot illustration: Mithril chain mail, fantastical lightweight long tunic of especially fine small interlocking pale-metal rings. Diagonal posture with a split hem, slender sleeves, intricate borders, no actual whitewash or color. Renaissance antique hard-pencil object study with sepia/neutral warm graphite, tight short hatching, crisp contours, deeply contrasted graphite creases, no smudges. Distinct silhouette and readable at 220px. Entire empty armor object floats on true transparent PNG background, centered with generous transparent margins around all four sides, corners must contain absolutely no pixels. No person, no text, no border, no table, no mannequin, no base, no floor, no environmental shadows or background texture."
+      }
+    },
+    {
+      "title": "Mithril Plate Mail",
+      "page_id": 3677,
+      "media_id": 6515,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mithril-plate-mail.png",
+      "master_commit": "dfb3288610fa6e67cd960aa8d7393d2cfc0a9520",
+      "master_sha256": "2bcd526f8f23a3ca386299976c098197eca7fea3db905cf44406fb05ea1b5901",
+      "master_blob": "82e5fb108ce74f031bb28b5f7cc0584381aeca49",
+      "width": 1216,
+      "height": 1293,
+      "alpha": "Removed 3814 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Angband Catalog single-item spot illustration: Mithril plate mail, a museum stand-free grouping of pale fine metal ribless breastplate, two graceful pauldrons, articulated tassets, and fitted arm vambraces, engraved with restrained fine leaf scrollwork. No helmet, no body. Renaissance antique hard-pencil object study with sepia/neutral warm graphite, tight short hatching, crisp contours, deeply contrasted graphite creases, no smudges. Distinct silhouette and readable at 220px. Entire empty armor object floats on true transparent PNG background, centered with generous transparent margins around all four sides, corners must contain absolutely no pixels. No person, no text, no border, no table, no mannequin, no base, no floor, no environmental shadows or background texture."
+      }
+    },
+    {
+      "title": "Partial Plate Armour",
+      "page_id": 3675,
+      "media_id": 6509,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-partial-plate-armour.png",
+      "master_commit": "dfb3288610fa6e67cd960aa8d7393d2cfc0a9520",
+      "master_sha256": "adc940af6903efb71981346a4192c07fc3cc39734a4c760d7f7d3431b528e504",
+      "master_blob": "d976074878710db5899fb8f5cd8295a45e305245",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 326 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Angband Catalog single-item spot illustration: Partial plate armour, a practical mixed breastplate and backplate torso assembly with bolted shoulder caps, over a visibly flexible padded and mail foundation. Open lower edge, clearly only partial torso armor, no limb or helmet components. Renaissance antique hard-pencil object study with sepia/neutral warm graphite, tight short hatching, crisp contours, deeply contrasted graphite creases, no smudges. Distinct silhouette and readable at 220px. Entire empty armor object floats on true transparent PNG background, centered with generous transparent margins around all four sides, corners must contain absolutely no pixels. No person, no text, no border, no table, no mannequin, no base, no floor, no environmental shadows or background texture."
+      }
+    },
+    {
+      "title": "Ribbed Plate Armour",
+      "page_id": 3682,
+      "media_id": 6511,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ribbed-plate-armour.png",
+      "master_commit": "dfb3288610fa6e67cd960aa8d7393d2cfc0a9520",
+      "master_sha256": "f4087033483975b9e3a1d37d93133d9be663697fbce6afbe6824f6551f29f301",
+      "master_blob": "8448d2a3589f80eedde8482fb28794d093c2a42a",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 1160 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Angband Catalog single-item spot illustration: Ribbed plate armour, robust torso armor with pronounced parallel raised ridges controlling the silhouette, unusually deep ribs following the chest and flanks, segmented steel waist, angular plain shoulders. Do not use fine parallel engravings in lieu of raised ribs. Renaissance antique hard-pencil object study with sepia/neutral warm graphite, tight short hatching, crisp contours, deeply contrasted graphite creases, no smudges. Distinct silhouette and readable at 220px. Entire empty armor object floats on true transparent PNG background, centered with generous transparent margins around all four sides, corners must contain absolutely no pixels. No person, no text, no border, no table, no mannequin, no base, no floor, no environmental shadows or background texture."
+      }
+    },
+    {
+      "title": "Adamantite Plate Mail ‘Soulkeeper’",
+      "page_id": 3685,
+      "media_id": 6516,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-soulkeeper.png",
+      "master_commit": "dfb3288610fa6e67cd960aa8d7393d2cfc0a9520",
+      "master_sha256": "4976e57f40031c212d5de17955ca3e3d5e6a1729dde9215eb9f7146778a91536",
+      "master_blob": "3db4125844628ce5fb0b01f744438a3b291f0a28",
+      "width": 1305,
+      "height": 1206,
+      "alpha": "Removed 1480 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Angband Catalog single-item spot illustration: Soulkeeper, a fictional Angband suit of adamantite plate mail, an empty display arrangement of a heavy old fantastical breastplate with broad angular overlapping plates, small engraved subdued shield-shaped medallion at the sternum, shoulders and joined waist guards. Artifact looks ancient and deliberate, no glowing effects. Renaissance antique hard-pencil object study with sepia/neutral warm graphite, tight short hatching, crisp contours, deeply contrasted graphite creases, no smudges. Distinct silhouette and readable at 220px. Entire empty armor object floats on true transparent PNG background, centered with generous transparent margins around all four sides, corners must contain absolutely no pixels. No person, no text, no border, no table, no mannequin, no base, no floor, no environmental shadows or background texture."
+      }
     }
   ],
   "updated": "2026-12-19",
@@ -4025,16 +4139,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T09:00:02.025Z",
+    "verified_at": "2026-12-19T09:30:21.184Z",
     "pages": [
-      4892,
-      3673,
-      3669,
-      3676,
-      3672,
-      3674
+      3670,
+      3681,
+      3677,
+      3675,
+      3682,
+      3685
     ],
-    "art_commit": "42e92a3c9a6c64480db2330b30165d505657009d",
+    "art_commit": "dfb3288610fa6e67cd960aa8d7393d2cfc0a9520",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
