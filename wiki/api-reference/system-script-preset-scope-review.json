@@ -2,7 +2,7 @@
   "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "declared": 660,
-  "already_documented": 134,
+  "already_documented": 156,
   "excluded_this_batch": [
     {
       "name": "AmmoOfBackbitingEnchantmentScript",
@@ -1459,41 +1459,6 @@
   ],
   "remaining_candidates": [
     {
-      "name": "VampireTurnCompletedScript",
-      "line": 44,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/VampireTurnCompletedScript.cs"
-      ]
-    },
-    {
-      "name": "AcidTrapScript",
-      "line": 46,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/AcidTrapScript.cs"
-      ]
-    },
-    {
-      "name": "AcquirementIdentifableAndUsedScript",
-      "line": 47,
-      "core_paths": [
-        "AngbandOS.Core/AcquirementScripts/AcquirementIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "AggravateMonstersScript",
-      "line": 50,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/AggravateMonstersScript.cs"
-      ]
-    },
-    {
-      "name": "AlchemyScript",
-      "line": 52,
-      "core_paths": [
-        "AngbandOS.Core/ActivateItemScripts/AlchemyScript.cs"
-      ]
-    },
-    {
       "name": "AnnihilationScript",
       "line": 56,
       "core_paths": [
@@ -1512,27 +1477,6 @@
       "line": 58,
       "core_paths": [
         "AngbandOS.Core/Scripts/AugmentScript.cs"
-      ]
-    },
-    {
-      "name": "BallOfAcid50r2AndResistAcid1d20p20Script",
-      "line": 60,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BallOfAcid50r2AndResistAcid1d20p20Script.cs"
-      ]
-    },
-    {
-      "name": "BallOfCold50r2AndColdResistance1d20p20Script",
-      "line": 61,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BallOfCold50r2AndColdResistance1d20p20Script.cs"
-      ]
-    },
-    {
-      "name": "BallOfFire50r2AndResistFire1d20p20Script",
-      "line": 62,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BallOfFire50r2AndResistFire1d20p20Script.cs"
       ]
     },
     {
@@ -1571,13 +1515,6 @@
       ]
     },
     {
-      "name": "BuyHouseScript",
-      "line": 99,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BuyHouseScript.cs"
-      ]
-    },
-    {
       "name": "CallDaylightScript",
       "line": 100,
       "core_paths": [
@@ -1606,20 +1543,6 @@
       ]
     },
     {
-      "name": "ChaosBall222R4IdentifableAndUsedScript",
-      "line": 105,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ChaosBall222R4IdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "ChestEnchantmentScript",
-      "line": 107,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ChestEnchantmentScript.cs"
-      ]
-    },
-    {
       "name": "ClairvoyanceScript",
       "line": 108,
       "core_paths": [
@@ -1627,101 +1550,10 @@
       ]
     },
     {
-      "name": "Curing50Script",
-      "line": 129,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Curing50Script.cs"
-      ]
-    },
-    {
-      "name": "CuringIdentifiedAndUsedScriptItemAndDirection",
-      "line": 130,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CuringIdentifiedAndUsedScriptItemAndDirection.cs"
-      ]
-    },
-    {
       "name": "CuringScript",
       "line": 131,
       "core_paths": [
         "AngbandOS.Core/Scripts/CuringScript.cs"
-      ]
-    },
-    {
-      "name": "CurseArmorIdentifableAndUsedScript",
-      "line": 132,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CurseArmorIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "CurseWeaponIdentifableAndUsedScript",
-      "line": 135,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CurseWeaponIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "DarknessIdentifableAndUsedScript",
-      "line": 136,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DarknessIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "DarkScript",
-      "line": 137,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DarkScript.cs"
-      ]
-    },
-    {
-      "name": "DetectEvilMonstersScript",
-      "line": 146,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DetectEvilMonstersScript.cs"
-      ]
-    },
-    {
-      "name": "DetectInvisibilityScript",
-      "line": 147,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DetectInvisibilityScript.cs"
-      ]
-    },
-    {
-      "name": "DetectInvisibleIdentifableAndUsedScript",
-      "line": 148,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DetectInvisibleIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "DetectionIdentifiedAndUsedScriptItemAndDirection",
-      "line": 149,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DetectionIdentifiedAndUsedScriptItemAndDirection.cs"
-      ]
-    },
-    {
-      "name": "DetectNonlivingScript",
-      "line": 152,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DetectNonlivingScript.cs"
-      ]
-    },
-    {
-      "name": "DetectNormalObjectsIdentifableAndUsedScript",
-      "line": 154,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DetectNormalObjectsIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "DetectTrapsIdentifableAndUsedScript",
-      "line": 157,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DetectTrapsIdentifableAndUsedScript.cs"
       ]
     },
     {
@@ -1753,13 +1585,6 @@
       ]
     },
     {
-      "name": "DoorStairLocationIdentifableAndUsedScript",
-      "line": 167,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DoorStairLocationIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
       "name": "EaglesVisionScript",
       "line": 171,
       "core_paths": [
@@ -1767,31 +1592,10 @@
       ]
     },
     {
-      "name": "EarthquakeR10Script",
-      "line": 172,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EarthquakeR10Script.cs"
-      ]
-    },
-    {
       "name": "ElderSignScript",
       "line": 204,
       "core_paths": [
         "AngbandOS.Core/Scripts/ElderSignScript.cs"
-      ]
-    },
-    {
-      "name": "EnlightenmentIdentifiedAndUsedScriptItemAndDirection",
-      "line": 214,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnlightenmentIdentifiedAndUsedScriptItemAndDirection.cs"
-      ]
-    },
-    {
-      "name": "EnlightenmentScript",
-      "line": 215,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EnlightenmentScript.cs"
       ]
     },
     {
@@ -1820,27 +1624,6 @@
       "line": 225,
       "core_paths": [
         "AngbandOS.Core/Scripts/ExtraDimensionalBeingScript.cs"
-      ]
-    },
-    {
-      "name": "FireIdentifableAndUsedScript",
-      "line": 231,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/FireIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "FireItemScript",
-      "line": 232,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs"
-      ]
-    },
-    {
-      "name": "FireTrapScript",
-      "line": 233,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/FireTrapScript.cs"
       ]
     },
     {
@@ -1893,13 +1676,6 @@
       ]
     },
     {
-      "name": "GreatOrbOfLightEnchantmentScript",
-      "line": 274,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GreatOrbOfLightEnchantmentScript.cs"
-      ]
-    },
-    {
       "name": "HasteScript",
       "line": 285,
       "core_paths": [
@@ -1918,27 +1694,6 @@
       "line": 295,
       "core_paths": [
         "AngbandOS.Core/Scripts/HerbalHealingScript.cs"
-      ]
-    },
-    {
-      "name": "Heroism1d25p25RestoreHealth10ResetFearScript",
-      "line": 296,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Heroism1d25p25RestoreHealth10ResetFearScript.cs"
-      ]
-    },
-    {
-      "name": "HireAnEscortScript",
-      "line": 302,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HireAnEscortScript.cs"
-      ]
-    },
-    {
-      "name": "HireRoomScript",
-      "line": 303,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HireRoomScript.cs"
       ]
     },
     {
@@ -1977,34 +1732,6 @@
       ]
     },
     {
-      "name": "Ice175R4IdentifableAndUsedScript",
-      "line": 310,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Ice175R4IdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "IlluminationEvery1d10p10Script",
-      "line": 314,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/IlluminationEvery1d10p10Script.cs"
-      ]
-    },
-    {
-      "name": "IlluminationIdentifiedAndUsedScriptItemAndDirection",
-      "line": 315,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/IlluminationIdentifiedAndUsedScriptItemAndDirection.cs"
-      ]
-    },
-    {
-      "name": "InvocationIdentifableAndUsedScript",
-      "line": 318,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/InvocationIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
       "name": "InvokeChaosScript",
       "line": 319,
       "core_paths": [
@@ -2040,59 +1767,10 @@
       ]
     },
     {
-      "name": "LightArea2D8R2Script",
-      "line": 330,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LightArea2D8R2Script.cs"
-      ]
-    },
-    {
-      "name": "LightAreaRadius3Damage2d15Script",
-      "line": 331,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LightAreaRadius3Damage2d15Script.cs"
-      ]
-    },
-    {
-      "name": "LightAreaScript",
-      "line": 332,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LightAreaScript.cs"
-      ]
-    },
-    {
-      "name": "LightScript",
-      "line": 333,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LightScript.cs"
-      ]
-    },
-    {
-      "name": "LordlyProtectionEnchantmentScript",
-      "line": 337,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LordlyProtectionEnchantmentScript.cs"
-      ]
-    },
-    {
       "name": "LoseMemoriesScript",
       "line": 338,
       "core_paths": [
         "AngbandOS.Core/Scripts/LoseMemoriesScript.cs"
-      ]
-    },
-    {
-      "name": "MagicMappingAndIlluminationScript",
-      "line": 342,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MagicMappingAndIlluminationScript.cs"
-      ]
-    },
-    {
-      "name": "MagicMappingIdentifableAndUsedScript",
-      "line": 343,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MagicMappingIdentifableAndUsedScript.cs"
       ]
     },
     {
@@ -2107,13 +1785,6 @@
       "line": 348,
       "core_paths": [
         "AngbandOS.Core/Scripts/ManaStormScript.cs"
-      ]
-    },
-    {
-      "name": "MassCarnageIdentifableAndUsedScript",
-      "line": 351,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MassCarnageIdentifableAndUsedScript.cs"
       ]
     },
     {
@@ -2135,13 +1806,6 @@
       "line": 356,
       "core_paths": [
         "AngbandOS.Core/Scripts/MeteorStormScript.cs"
-      ]
-    },
-    {
-      "name": "MonsterConfusionIdentifableAndUsedScript",
-      "line": 361,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MonsterConfusionIdentifableAndUsedScript.cs"
       ]
     },
     {
@@ -2201,24 +1865,10 @@
       ]
     },
     {
-      "name": "PhaseDoorIdentifableAndUsedScript",
-      "line": 382,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PhaseDoorIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
       "name": "PhaseDoorScript",
       "line": 383,
       "core_paths": [
         "AngbandOS.Core/Scripts/PhaseDoorScript.cs"
-      ]
-    },
-    {
-      "name": "PitTrapScript",
-      "line": 384,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PitTrapScript.cs"
       ]
     },
     {
@@ -2243,20 +1893,6 @@
       ]
     },
     {
-      "name": "ProbingDetectionAndFullIdScript",
-      "line": 424,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ProbingDetectionAndFullIdScript.cs"
-      ]
-    },
-    {
-      "name": "ProbingScript",
-      "line": 425,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ProbingScript.cs"
-      ]
-    },
-    {
       "name": "QuakeScript",
       "line": 431,
       "core_paths": [
@@ -2268,13 +1904,6 @@
       "line": 434,
       "core_paths": [
         "AngbandOS.Core/Scripts/RaiseTheDeadScript.cs"
-      ]
-    },
-    {
-      "name": "RandomResistance1In3EnchantmentScript",
-      "line": 435,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RandomResistance1In3EnchantmentScript.cs"
       ]
     },
     {
@@ -2292,52 +1921,10 @@
       ]
     },
     {
-      "name": "RecallIdentifiedAndUsedScriptItemAndDirection",
-      "line": 439,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RecallIdentifiedAndUsedScriptItemAndDirection.cs"
-      ]
-    },
-    {
-      "name": "RechargeRodScript",
-      "line": 440,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RechargeRodScript.cs"
-      ]
-    },
-    {
-      "name": "RechargeStaffScript",
-      "line": 441,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RechargeStaffScript.cs"
-      ]
-    },
-    {
-      "name": "RechargeWandScript",
-      "line": 442,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RechargeWandScript.cs"
-      ]
-    },
-    {
       "name": "RemoveAllCurseScript",
       "line": 447,
       "core_paths": [
         "AngbandOS.Core/Scripts/RemoveAllCurseScript.cs"
-      ]
-    },
-    {
-      "name": "RemoveCurseIdentifableAndUsedScript",
-      "line": 448,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RemoveCurseIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "RemoveFearAndHeal30Script",
-      "line": 450,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RemoveFearAndHeal30Script.cs"
       ]
     },
     {
@@ -2362,27 +1949,6 @@
       ]
     },
     {
-      "name": "ResetRecallScript",
-      "line": 460,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResetRecallScript.cs"
-      ]
-    },
-    {
-      "name": "ResistAll20p1d20Script",
-      "line": 461,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResistAll20p1d20Script.cs"
-      ]
-    },
-    {
-      "name": "ResistAll40p1d40Script",
-      "line": 462,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResistAll40p1d40Script.cs"
-      ]
-    },
-    {
       "name": "ResistanceScript",
       "line": 463,
       "core_paths": [
@@ -2397,24 +1963,10 @@
       ]
     },
     {
-      "name": "ResistFire1d10p10Script",
-      "line": 465,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResistFire1d10p10Script.cs"
-      ]
-    },
-    {
       "name": "ResistFireScript",
       "line": 466,
       "core_paths": [
         "AngbandOS.Core/Scripts/ResistFireScript.cs"
-      ]
-    },
-    {
-      "name": "ResistPoisonIn5EnchantmentScript",
-      "line": 467,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResistPoisonIn5EnchantmentScript.cs"
       ]
     },
     {
@@ -2429,20 +1981,6 @@
       "line": 469,
       "core_paths": [
         "AngbandOS.Core/Scripts/RestAllScript.cs"
-      ]
-    },
-    {
-      "name": "RestInRoomScript",
-      "line": 471,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestInRoomScript.cs"
-      ]
-    },
-    {
-      "name": "RestorationIdentifiedAndUsedScriptItemAndDirection",
-      "line": 473,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestorationIdentifiedAndUsedScriptItemAndDirection.cs"
       ]
     },
     {
@@ -2464,20 +2002,6 @@
       "line": 488,
       "core_paths": [
         "AngbandOS.Core/Scripts/RuinationScript.cs"
-      ]
-    },
-    {
-      "name": "RumorIdentifableAndUsedScript",
-      "line": 489,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RumorIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "RuneOfProtectionIdentifableAndUsedScript",
-      "line": 490,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RuneOfProtectionIdentifableAndUsedScript.cs"
       ]
     },
     {
@@ -2509,24 +2033,10 @@
       ]
     },
     {
-      "name": "SatisfyHungerIdentifableAndUsedScript",
-      "line": 497,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SatisfyHungerIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
       "name": "SatisfyHungerScript",
       "line": 498,
       "core_paths": [
         "AngbandOS.Core/Scripts/SatisfyHungerScript.cs"
-      ]
-    },
-    {
-      "name": "SelfKnowledgeScript",
-      "line": 503,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SelfKnowledgeScript.cs"
       ]
     },
     {
@@ -2544,13 +2054,6 @@
       ]
     },
     {
-      "name": "SpecialAcquirementIdentifableAndUsedScript",
-      "line": 513,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpecialAcquirementIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
       "name": "SpecialEnlightenmentScript",
       "line": 514,
       "core_paths": [
@@ -2565,24 +2068,10 @@
       ]
     },
     {
-      "name": "SpecialRemoveAllCurseIdentifableAndUsedScript",
-      "line": 516,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpecialRemoveAllCurseIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
       "name": "SpellOfWonderScript",
       "line": 523,
       "core_paths": [
         "AngbandOS.Core/Scripts/SpellOfWonderScript.cs"
-      ]
-    },
-    {
-      "name": "SpikeClosedDoorScript",
-      "line": 524,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/SpikeClosedDoorScript.cs"
       ]
     },
     {
@@ -2621,20 +2110,6 @@
       ]
     },
     {
-      "name": "SuperHeroism1D25P25ResetFearAndHeal30Script",
-      "line": 553,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SuperHeroism1D25P25ResetFearAndHeal30Script.cs"
-      ]
-    },
-    {
-      "name": "SuperheroismAndBlessing50p1d50Script",
-      "line": 554,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SuperheroismAndBlessing50p1d50Script.cs"
-      ]
-    },
-    {
       "name": "TarotDrawScript",
       "line": 557,
       "core_paths": [
@@ -2642,24 +2117,10 @@
       ]
     },
     {
-      "name": "TelekinesisScript",
-      "line": 559,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TelekinesisScript.cs"
-      ]
-    },
-    {
       "name": "TouchOfConfusionScript",
       "line": 585,
       "core_paths": [
         "AngbandOS.Core/Scripts/TouchOfConfusionScript.cs"
-      ]
-    },
-    {
-      "name": "TrapAndDoorDestructionScript",
-      "line": 586,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TrapAndDoorDestructionScript.cs"
       ]
     },
     {
@@ -2674,27 +2135,6 @@
       "line": 588,
       "core_paths": [
         "AngbandOS.Core/Scripts/TrapezohedronGemstoneScript.cs"
-      ]
-    },
-    {
-      "name": "TrapLocationIdentifiedAndUsedScriptItemAndDirection",
-      "line": 589,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TrapLocationIdentifiedAndUsedScriptItemAndDirection.cs"
-      ]
-    },
-    {
-      "name": "Vampire100Script",
-      "line": 594,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Vampire100Script.cs"
-      ]
-    },
-    {
-      "name": "Vampire50Script",
-      "line": 595,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Vampire50Script.cs"
       ]
     },
     {
@@ -2772,20 +2212,6 @@
       "line": 619,
       "core_paths": [
         "AngbandOS.Core/Scripts/WordOfDestructionScript.cs"
-      ]
-    },
-    {
-      "name": "WordOfRecallIdentifableAndUsedScript",
-      "line": 620,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WordOfRecallIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "WordOfRecallScript",
-      "line": 621,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WordOfRecallScript.cs"
       ]
     },
     {
@@ -4180,6 +3606,96 @@
         "handler_blob": "3dc57d9c741f65f1418aba3a69bb742b9c2c2b45",
         "reason": "internal wizard/debug or privileged game-state helper; not a usual reusable gameplay binding"
       }
+    ]
+  },
+  "detection_lighting_services_batch": {
+    "source": "wiki/api-reference/system-script-detection-lighting-and-services.json",
+    "verified_commit": "4dcb667f78f902a9599d7920959509cf6b9245a4",
+    "documented": [
+      "AggravateMonstersScript",
+      "AlchemyScript",
+      "BuyHouseScript",
+      "DarkScript",
+      "DetectEvilMonstersScript",
+      "DetectInvisibilityScript",
+      "DetectNonlivingScript",
+      "FireItemScript",
+      "HireAnEscortScript",
+      "HireRoomScript",
+      "LightAreaScript",
+      "LightScript",
+      "ProbingScript",
+      "RechargeRodScript",
+      "RechargeStaffScript",
+      "RechargeWandScript",
+      "ResetRecallScript",
+      "RestInRoomScript",
+      "SelfKnowledgeScript",
+      "SpikeClosedDoorScript",
+      "TelekinesisScript",
+      "TrapAndDoorDestructionScript"
+    ],
+    "excluded": [
+      "AcquirementIdentifableAndUsedScript",
+      "DetectInvisibleIdentifableAndUsedScript",
+      "DetectionIdentifiedAndUsedScriptItemAndDirection",
+      "DetectNormalObjectsIdentifableAndUsedScript",
+      "DetectTrapsIdentifableAndUsedScript",
+      "DoorStairLocationIdentifableAndUsedScript",
+      "EnlightenmentIdentifiedAndUsedScriptItemAndDirection",
+      "EnlightenmentScript",
+      "LightArea2D8R2Script",
+      "LightAreaRadius3Damage2d15Script",
+      "MagicMappingAndIlluminationScript",
+      "MagicMappingIdentifableAndUsedScript",
+      "ProbingDetectionAndFullIdScript",
+      "SpecialAcquirementIdentifableAndUsedScript",
+      "TrapLocationIdentifiedAndUsedScriptItemAndDirection",
+      "WordOfRecallIdentifableAndUsedScript",
+      "WordOfRecallScript",
+      "VampireTurnCompletedScript",
+      "AcidTrapScript",
+      "BallOfAcid50r2AndResistAcid1d20p20Script",
+      "BallOfCold50r2AndColdResistance1d20p20Script",
+      "BallOfFire50r2AndResistFire1d20p20Script",
+      "ChaosBall222R4IdentifableAndUsedScript",
+      "ChestEnchantmentScript",
+      "Curing50Script",
+      "CuringIdentifiedAndUsedScriptItemAndDirection",
+      "CurseArmorIdentifableAndUsedScript",
+      "CurseWeaponIdentifableAndUsedScript",
+      "DarknessIdentifableAndUsedScript",
+      "EarthquakeR10Script",
+      "FireIdentifableAndUsedScript",
+      "FireTrapScript",
+      "GreatOrbOfLightEnchantmentScript",
+      "Heroism1d25p25RestoreHealth10ResetFearScript",
+      "Ice175R4IdentifableAndUsedScript",
+      "IlluminationEvery1d10p10Script",
+      "IlluminationIdentifiedAndUsedScriptItemAndDirection",
+      "InvocationIdentifableAndUsedScript",
+      "LordlyProtectionEnchantmentScript",
+      "MassCarnageIdentifableAndUsedScript",
+      "MonsterConfusionIdentifableAndUsedScript",
+      "PhaseDoorIdentifableAndUsedScript",
+      "PitTrapScript",
+      "RandomResistance1In3EnchantmentScript",
+      "RecallIdentifiedAndUsedScriptItemAndDirection",
+      "RemoveCurseIdentifableAndUsedScript",
+      "RemoveFearAndHeal30Script",
+      "ResistAll20p1d20Script",
+      "ResistAll40p1d40Script",
+      "ResistFire1d10p10Script",
+      "ResistPoisonIn5EnchantmentScript",
+      "RestorationIdentifiedAndUsedScriptItemAndDirection",
+      "RumorIdentifableAndUsedScript",
+      "RuneOfProtectionIdentifableAndUsedScript",
+      "SatisfyHungerIdentifableAndUsedScript",
+      "SpecialRemoveAllCurseIdentifableAndUsedScript",
+      "SuperHeroism1D25P25ResetFearAndHeal30Script",
+      "SuperheroismAndBlessing50p1d50Script",
+      "Vampire100Script",
+      "Vampire50Script"
     ]
   }
 }

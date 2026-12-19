@@ -2,7 +2,7 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T14:22:56.196Z",
+  "verified_at": "2026-12-19T20:36:56.023Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
@@ -4170,9 +4170,9 @@
         "assembly": "AngbandOS.Core.Interface",
         "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6631&preview=true",
         "status": "draft",
-        "members": 77,
+        "members": 156,
         "declared_members": 660,
-        "coverage_scope": "77 of 660 script keys: player commands, utility and view handlers, recovery, stores and world operations. Mixed remaining keys are not presented as verified.",
+        "coverage_scope": "156 of 660 keys documented; 394 named presets and internal helpers excluded; 110 unreviewed.",
         "source_artifact": "wiki/api-reference/system-script-player-command-keys.json",
         "SourceCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
         "VerifiedCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
@@ -4216,14 +4216,21 @@
           "AngbandOS.Interface/AngbandOS.Core.Interface.csproj"
         ],
         "supplemental_source_artifact": "wiki/api-reference/system-script-utility-and-view-keys.json",
-        "supplemental_verified_commit": "ba965dac8fec0eceefa718936fb7925e6c6ae1a7",
+        "supplemental_verified_commit": "4dcb667f78f902a9599d7920959509cf6b9245a4",
         "supplemental_source_artifacts": [
           "wiki/api-reference/system-script-utility-and-view-keys.json",
-          "wiki/api-reference/core-result-enums-and-reusable-world-keys.json"
+          "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
+          "wiki/api-reference/system-script-player-command-keys.json",
+          "wiki/api-reference/system-script-preset-scope-review.json",
+          "wiki/api-reference/system-script-monster-spell-keys.json",
+          "wiki/api-reference/system-script-monster-spell-followups.json",
+          "wiki/api-reference/system-script-store-equipment-and-display-keys.json",
+          "wiki/api-reference/system-script-travel-item-and-map-keys.json",
+          "wiki/api-reference/system-script-detection-lighting-and-services.json"
         ],
         "preset_scope_artifact": "wiki/api-reference/system-script-preset-scope-review.json",
-        "excluded_preset_members": 132,
-        "remaining_mixed_members": 451
+        "excluded_preset_members": 394,
+        "remaining_mixed_members": 110
       },
       {
         "title": "DestroysContentsEnum",
@@ -4320,7 +4327,7 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Review the remaining 192 mixed keys, then verify the Framework API Reference index/sidebar and reconcile scoped counts before stopping."
+      "Review the remaining 110 mixed keys, then verify the Framework API Reference index/sidebar and reconcile scoped counts before stopping."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4372,16 +4379,17 @@
       "wiki/api-reference/system-script-monster-spell-keys.json",
       "wiki/api-reference/system-script-monster-spell-followups.json",
       "wiki/api-reference/system-script-store-equipment-and-display-keys.json",
-      "wiki/api-reference/system-script-travel-item-and-map-keys.json"
+      "wiki/api-reference/system-script-travel-item-and-map-keys.json",
+      "wiki/api-reference/system-script-detection-lighting-and-services.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/system-script-travel-item-and-map-keys.json",
-      "verified_at": "2026-12-19T20:07:07.468Z",
+      "source": "wiki/api-reference/system-script-detection-lighting-and-services.json",
+      "verified_at": "2026-12-19T20:36:56.023Z",
       "new_types": 0,
-      "new_members": 8,
+      "new_members": 22,
       "type_count": 197,
-      "member_count": 2038,
-      "scope": "Verified eight movement, item and map operations, including a level-teleport implementation caveat. Classified 49 prewritten or internal debug effects. 192 mixed keys remain."
+      "member_count": 2060,
+      "scope": "Documented 22 detection, map, item and town-service contracts. Classified 60 item-specific adapters and fixed recipes. 110 keys remain."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
