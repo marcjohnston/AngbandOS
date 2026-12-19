@@ -3820,10 +3820,124 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "One isolated static Angband game Wiki inventory illustration. Augmented Chain Mail, an empty mail tunic with padded underside and visibly denser second layers of interlocked rings across shoulder and upper chest regions, simple split hem and matched short sleeves. Natural old rings and visible binding stitches, no rigid breastplate, no person, no display stand. Leonardo da Vinci inspired hard-pencil antique specimen drawing, short crisp lines and densely crosshatched charcoal shading, clean edges, sepia monochrome, no real-world measurement or construction instructions. Reference if supplied is for line quality only, never for shape or component details. True fully transparent RGBA exterior with absolute zero at corners, native PNG, centered and contained, no scenery, paper, frame, swatch, floor, glare, smudges, lettering or loose marks. Readable as 220px feature artwork against the Wiki's parchment."
       }
+    },
+    {
+      "title": "Mace 'Taratol'",
+      "page_id": 4892,
+      "media_id": 6453,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mace-taratol.png",
+      "master_commit": "42e92a3c9a6c64480db2330b30165d505657009d",
+      "master_sha256": "43259dc8618f4c46f2be603c13ea0599c74f3065ef34b74b6e86c79029775b6b",
+      "master_blob": "6d36803cb5284a92298512b28ad7985ef7a143ba",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 302 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated historical-fantasy object study: Mace 'Taratol'. Renaissance hard pencil, clear contours and tight short hatching, sepia, transparent with generous margins, no text or cast shadows."
+      }
+    },
+    {
+      "title": "Bar Chain Mail",
+      "page_id": 3673,
+      "media_id": 6452,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bar-chain-mail.png",
+      "master_commit": "42e92a3c9a6c64480db2330b30165d505657009d",
+      "master_sha256": "006e11338d7c4f6c2ee6d2b166c260deb1c101a8fb42050dee954c0e7fc2d8e6",
+      "master_blob": "10e7505bb4035355f5016ee7d1883d3b3d1993cc",
+      "width": 1214,
+      "height": 1295,
+      "alpha": "Removed 931 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated historical-fantasy object study: Bar Chain Mail. Renaissance hard pencil, clear contours and tight short hatching, sepia, transparent with generous margins, no text or cast shadows."
+      }
+    },
+    {
+      "title": "Chain Mail",
+      "page_id": 3669,
+      "media_id": 6454,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-chain-mail.png",
+      "master_commit": "42e92a3c9a6c64480db2330b30165d505657009d",
+      "master_sha256": "5ab3d86184a7c4e322a4396b5ad884ddd65c3c16b8a827f90c9b827bbb3e9073",
+      "master_blob": "56b6b43430916e3612267893e09e344b4483c91b",
+      "width": 1169,
+      "height": 1345,
+      "alpha": "Removed 838 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated historical-fantasy object study: Chain Mail. Renaissance hard pencil, clear contours and tight short hatching, sepia, transparent with generous margins, no text or cast shadows."
+      }
+    },
+    {
+      "title": "Full Plate Armour",
+      "page_id": 3676,
+      "media_id": 6450,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-full-plate-armour.png",
+      "master_commit": "42e92a3c9a6c64480db2330b30165d505657009d",
+      "master_sha256": "aa338118e2c2273f8a043115e174f3330675dd775f910cb484336e60df634a70",
+      "master_blob": "df92970072b6396f173911ad622ec5bc1aacfa61",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 1342 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated historical-fantasy object study: Full Plate Armour. Renaissance hard pencil, clear contours and tight short hatching, sepia, transparent with generous margins, no text or cast shadows."
+      }
+    },
+    {
+      "title": "Metal Brigandine Armour",
+      "page_id": 3672,
+      "media_id": 6451,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-metal-brigandine-armour.png",
+      "master_commit": "42e92a3c9a6c64480db2330b30165d505657009d",
+      "master_sha256": "a42f0dcceefcb74702e0d590e6b99f692d99e170ca77147d8899557d1418c347",
+      "master_blob": "76e0c90a3e5b6684eab831b82004209c98f936fa",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 651 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated historical-fantasy object study: Metal Brigandine Armour. Renaissance hard pencil, clear contours and tight short hatching, sepia, transparent with generous margins, no text or cast shadows."
+      }
+    },
+    {
+      "title": "Metal Lamellar Armour",
+      "page_id": 3674,
+      "media_id": 6449,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-metal-lamellar-armour.png",
+      "master_commit": "42e92a3c9a6c64480db2330b30165d505657009d",
+      "master_sha256": "b86ab75f1264ec4cd3e4e9acb93aaf6b521e681b5077c31d5f58ee0d3d767460",
+      "master_blob": "0cf44cbfaf7c347cecba93e51a27056535a8140a",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 533 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Isolated historical-fantasy object study: Metal Lamellar Armour. Renaissance hard pencil, clear contours and tight short hatching, sepia, transparent with generous margins, no text or cast shadows."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Taratol #4892 remains the last eligible Hafted Weapons image and needs actual clean exterior alpha; two proofs failed corner checks. Continue Hard Armor at Bar Chain Mail #3673, Chain Mail #3669 and Full Plate Armour #3676. Preserve all documented holds.",
+  "next_in_order": "Continue remaining Hard Armor in live TOC order; preserve documented prohibited-image holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3911,15 +4025,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T08:32:05.166Z",
+    "verified_at": "2026-12-19T09:00:02.025Z",
     "pages": [
-      4897,
-      4883,
-      2677,
-      3679,
-      3671
+      4892,
+      3673,
+      3669,
+      3676,
+      3672,
+      3674
     ],
-    "art_commit": "95dc7fc2b7d99742aadae65180e3b77b586d7895",
+    "art_commit": "42e92a3c9a6c64480db2330b30165d505657009d",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
