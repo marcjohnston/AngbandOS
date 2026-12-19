@@ -169,7 +169,8 @@
         "Smutiband"
       ],
       "report": "wiki/research/reports/variant-angbandplus-roster-reconciliation-2026-12-19.json"
-    }
+    },
+    "historical_candidate_boundary_report": "wiki/research/reports/variant-historical-candidate-reconciliation-2026-12-19.json"
   },
   "entries": [
     {
@@ -7745,7 +7746,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T18:13:37.220Z",
+  "last_qa_verification": "2026-12-19T18:35:44.645Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -9076,6 +9077,18 @@
     ],
     "next": [
       "Recheck CAngband, iband, GeorgePits, Quenta, Yakband and other roster leads against original evidence."
+    ]
+  },
+  "batch_78": {
+    "scope": "Reconciled twelve historical candidate identities and special cases",
+    "canonical_count": 163,
+    "page_ids": [],
+    "verification": "QA directory and sidebar read back unchanged, no unsupported drafts created",
+    "sources": [
+      "wiki/research/reports/variant-historical-candidate-reconciliation-2026-12-19.json"
+    ],
+    "next": [
+      "Continue untouched named leads and primary long-tail roster checks; reopen holds only with stronger evidence."
     ]
   }
 }

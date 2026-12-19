@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-19T18:35:44.645Z",
+  "method": "Secondary historical indexes used only as leads. Links to inaccessible or ambiguous artifacts are recorded as leads, not treated as confirmed. Contemporary self-identification and archived code distinguish platform history from a game variant.",
+  "records": [
+    {
+      "name": "CAngband (Conviction Angband)",
+      "disposition": "hold-primary-evidence",
+      "evidence": [
+        "http://angband.oook.cz/forum/showthread.php?t=3786",
+        "https://angband.live/forums/forum/angband/variants/3786"
+      ],
+      "reason": "Roster and migrated forum lead checked; original discussion not retrieved. No verified author, release, source or game changes."
+    },
+    {
+      "name": "iband",
+      "disposition": "hold-primary-evidence",
+      "evidence": [
+        "http://angband.oook.cz/forum/showthread.php?t=630",
+        "https://angband.live/forums/forum/angband/variants/630"
+      ],
+      "reason": "Original/migrated forum leads not retrieved. Search hits do not identify an Angband derivative. Do not conflate with a similarly spelled band or variant."
+    },
+    {
+      "name": "GeorgePits",
+      "disposition": "hold-historical-patch",
+      "evidence": [
+        "http://sikabane-works.net/viryautumno/band_variants",
+        "http://sikabane-works.net/monzetsu_diary/?date=20130630",
+        "https://angband.live/forums/forum/angband/variants/10299-new-variant-i-ve-found-%E5%A4%89%E6%84%9A%E8%9B%AE%E6%80%92%E6%9D%B1%E6%96%B9%E5%8B%9D%E6%89%8B%E7%89%88-touhou-project-themed-hengband-variant-japanese"
+      ],
+      "reason": "Cached forum posts #12–13 preserve a report of an author diary and describe a Hengband 1.7.2 room-generation patch: unusual rooms use pits/nests rather than vaults. The forum is evidence of the reported distinction, not a retrievable original package. Original diary and download not concurrently verifiable; 2013-06-30 is a diary lead, not a verified release date."
+    },
+    {
+      "name": "Quenta",
+      "disposition": "hold-design-proposal",
+      "evidence": [
+        "https://www.roguebasin.com/index.php/Quenta"
+      ],
+      "reason": "Surviving page attributes a prospective port/refactor to Leon Torres and describes a 3.0.5 plan. Its commentary reports no released code. Keep plan distinct from implementation; no runnable artifact or published change log verified."
+    },
+    {
+      "name": "Yakband",
+      "disposition": "hold-design-proposal",
+      "evidence": [
+        "https://www.roguebasin.com/index.php/Yakband"
+      ],
+      "reason": "Roster stub attributes the idea to Israel Wohlmuth, marks the proposed parent uncertain and lists no release. No original release or source found."
+    },
+    {
+      "name": "TKKband (They Killed Kenny Angband)",
+      "disposition": "hold-design-proposal",
+      "evidence": [
+        "https://www.roguebasin.com/index.php/TKKband"
+      ],
+      "reason": "Roster stub attributes a proposed Kamband derivative to George Quail, not a verified release or source tree. No public alpha found."
+    },
+    {
+      "name": "WoWband (War of Wrath)",
+      "disposition": "hold-design-proposal",
+      "evidence": [
+        "https://www.roguebasin.com/index.php/WoWband"
+      ],
+      "reason": "Roster stub describes a proposed First Age setting and a PernAngband 5.1.1 base, but lists no alpha. Not World of Warcraft and not verified as a shipped variant."
+    },
+    {
+      "name": "Angband for PSP",
+      "disposition": "platform-port-context-only",
+      "evidence": [
+        "https://pdroms.de/miscellaneous/angband-v3-0-6-for-psp-v0-1-psp-game",
+        "https://github.com/PSP-Archive/Angband"
+      ],
+      "reason": "Contemporary July 15, 2005 report reproduces abszero’s original announcement as a PSP port of Angband 3.0.6. Archive preserves a later snapshot headed 3.0.9. No separate rules derivative established. Treat as platform history rather than add a duplicate genealogy article."
+    },
+    {
+      "name": "Terminal Angband",
+      "disposition": "hold-ambiguous-archive",
+      "evidence": [
+        "https://www.roguebasin.com/index.php/Terminal_Angband",
+        "https://se.aminet.net/pub/games/Angband/Variant/TeamAngband/"
+      ],
+      "reason": "Roster describes an experimental multi-terminal display, but official-site link uses a TeamAngband path. Without the distinct package/README, neither a separate release nor an alias is established."
+    },
+    {
+      "name": "Non-Tolkienian Angband",
+      "disposition": "verified-display-alias",
+      "evidence": [
+        "https://www.roguebasin.com/index.php/Non-Tolkienian_Angband"
+      ],
+      "reason": "Roster explicitly pairs the long name with NTAngband, already in the directory as #2166. No additional article."
+    },
+    {
+      "name": "Discworld Angband",
+      "disposition": "verified-display-alias",
+      "evidence": [
+        "https://www.roguebasin.com/index.php/Discworld_Angband"
+      ],
+      "reason": "Roster explicitly describes Discband, already in the directory as #2154. No additional article."
+    },
+    {
+      "name": "DragonLance MAngband",
+      "disposition": "hold-primary-evidence",
+      "evidence": [],
+      "reason": "Exact-name search found no attributable source, developer release, or first-party server record sufficient to distinguish a rules fork from a server label."
+    }
+  ]
+}
