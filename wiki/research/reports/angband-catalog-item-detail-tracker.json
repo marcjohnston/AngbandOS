@@ -24570,7 +24570,7 @@
     {
       "class": "Monsters",
       "parent_id": 1890,
-      "articles": 144,
+      "articles": 181,
       "state": "partially-linked-source-verified-drafts",
       "native_records": 623,
       "source_file": "lib/gamedata/monster.txt",
@@ -26728,6 +26728,561 @@
           "base_record_start": 345,
           "source_directive_occurrences": 19,
           "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-7-9-2026-12-18.json"
+        },
+        {
+          "item": "giant spider",
+          "kind": "monster",
+          "wp_id": 5537,
+          "slug": "giant-spider",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/giant-spider/",
+          "source_lines": [
+            2838,
+            2857
+          ],
+          "base_record_start": 397,
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "blacklock mage",
+          "kind": "monster",
+          "wp_id": 5538,
+          "slug": "blacklock-mage",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/blacklock-mage/",
+          "source_lines": [
+            2859,
+            2881
+          ],
+          "base_record_start": 179,
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "Orfax, Son of Boldor",
+          "kind": "monster",
+          "wp_id": 5541,
+          "slug": "orfax-son-of-boldor",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/orfax-son-of-boldor/",
+          "source_lines": [
+            2883,
+            2909
+          ],
+          "base_record_start": 476,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "stonefoot warrior",
+          "kind": "monster",
+          "wp_id": 5539,
+          "slug": "stonefoot-warrior",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/stonefoot-warrior/",
+          "source_lines": [
+            2911,
+            2926
+          ],
+          "base_record_start": 179,
+          "source_directive_occurrences": 16,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "clear mushroom patch",
+          "kind": "monster",
+          "wp_id": 5542,
+          "slug": "clear-mushroom-patch",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/clear-mushroom-patch/",
+          "source_lines": [
+            2928,
+            2944
+          ],
+          "base_record_start": 305,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "Grishnákh, the Hill Orc",
+          "kind": "monster",
+          "wp_id": 5540,
+          "slug": "grishnakh-the-hill-orc",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/grishnakh-the-hill-orc/",
+          "source_lines": [
+            2946,
+            2967
+          ],
+          "base_record_start": 331,
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "giant white tick",
+          "kind": "monster",
+          "wp_id": 5543,
+          "slug": "giant-white-tick",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/giant-white-tick/",
+          "source_lines": [
+            2969,
+            2984
+          ],
+          "base_record_start": 397,
+          "source_directive_occurrences": 16,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "hairy mold",
+          "kind": "monster",
+          "wp_id": 5544,
+          "slug": "hairy-mold",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/hairy-mold/",
+          "source_lines": [
+            2986,
+            2999
+          ],
+          "base_record_start": 297,
+          "source_directive_occurrences": 14,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "disenchanter mold",
+          "kind": "monster",
+          "wp_id": 5546,
+          "slug": "disenchanter-mold",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/disenchanter-mold/",
+          "source_lines": [
+            3001,
+            3018
+          ],
+          "base_record_start": 297,
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "pseudo-dragon",
+          "kind": "monster",
+          "wp_id": 5545,
+          "slug": "pseudo-dragon",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/pseudo-dragon/",
+          "source_lines": [
+            3020,
+            3041
+          ],
+          "base_record_start": 108,
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "tengu",
+          "kind": "monster",
+          "wp_id": 5547,
+          "slug": "tengu",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/tengu/",
+          "source_lines": [
+            3043,
+            3061
+          ],
+          "base_record_start": 288,
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "creeping gold coins",
+          "kind": "monster",
+          "wp_id": 5548,
+          "slug": "creeping-gold-coins",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/creeping-gold-coins/",
+          "source_lines": [
+            3063,
+            3080
+          ],
+          "base_record_start": 96,
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "wolf",
+          "kind": "monster",
+          "wp_id": 5549,
+          "slug": "wolf",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/wolf/",
+          "source_lines": [
+            3082,
+            3099
+          ],
+          "base_record_start": 80,
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "giant fruit fly",
+          "kind": "monster",
+          "wp_id": 5552,
+          "slug": "giant-fruit-fly",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/giant-fruit-fly/",
+          "source_lines": [
+            3101,
+            3114
+          ],
+          "base_record_start": 211,
+          "source_directive_occurrences": 14,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "panther",
+          "kind": "monster",
+          "wp_id": 5550,
+          "slug": "panther",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/panther/",
+          "source_lines": [
+            3116,
+            3132
+          ],
+          "base_record_start": 144,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "witch",
+          "kind": "monster",
+          "wp_id": 5551,
+          "slug": "witch",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/witch/",
+          "source_lines": [
+            3134,
+            3159
+          ],
+          "base_record_start": 338,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "baby multi-hued dragon",
+          "kind": "monster",
+          "wp_id": 5553,
+          "slug": "baby-multi-hued-dragon",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/baby-multi-hued-dragon/",
+          "source_lines": [
+            3163,
+            3184
+          ],
+          "base_record_start": 108,
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "hippogriff",
+          "kind": "monster",
+          "wp_id": 5556,
+          "slug": "hippogriff",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/hippogriff/",
+          "source_lines": [
+            3186,
+            3202
+          ],
+          "base_record_start": 186,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "zombified orc",
+          "kind": "monster",
+          "wp_id": 5555,
+          "slug": "zombified-orc",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/zombified-orc/",
+          "source_lines": [
+            3204,
+            3220
+          ],
+          "base_record_start": 503,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "drúadan mage",
+          "kind": "monster",
+          "wp_id": 5557,
+          "slug": "druadan-mage",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/druadan-mage/",
+          "source_lines": [
+            3222,
+            3244
+          ],
+          "base_record_start": 338,
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "old forest tree",
+          "kind": "monster",
+          "wp_id": 5554,
+          "slug": "old-forest-tree",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/old-forest-tree/",
+          "source_lines": [
+            3246,
+            3263
+          ],
+          "base_record_start": 412,
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "black mamba",
+          "kind": "monster",
+          "wp_id": 5558,
+          "slug": "black-mamba",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/black-mamba/",
+          "source_lines": [
+            3267,
+            3283
+          ],
+          "base_record_start": 387,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "white wolf",
+          "kind": "monster",
+          "wp_id": 5560,
+          "slug": "white-wolf",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/white-wolf/",
+          "source_lines": [
+            3285,
+            3304
+          ],
+          "base_record_start": 80,
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "grape jelly",
+          "kind": "monster",
+          "wp_id": 5561,
+          "slug": "grape-jelly",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/grape-jelly/",
+          "source_lines": [
+            3306,
+            3325
+          ],
+          "base_record_start": 219,
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "nether worm mass",
+          "kind": "monster",
+          "wp_id": 5559,
+          "slug": "nether-worm-mass",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/nether-worm-mass/",
+          "source_lines": [
+            3327,
+            3343
+          ],
+          "base_record_start": 451,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "Golfimbul, the Hill Orc Chief",
+          "kind": "monster",
+          "wp_id": 5562,
+          "slug": "golfimbul-the-hill-orc-chief",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/golfimbul-the-hill-orc-chief/",
+          "source_lines": [
+            3345,
+            3369
+          ],
+          "base_record_start": 331,
+          "source_directive_occurrences": 25,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "master yeek",
+          "kind": "monster",
+          "wp_id": 5563,
+          "slug": "master-yeek",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/master-yeek/",
+          "source_lines": [
+            3371,
+            3393
+          ],
+          "base_record_start": 476,
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "priest",
+          "kind": "monster",
+          "wp_id": 5566,
+          "slug": "priest",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/priest/",
+          "source_lines": [
+            3395,
+            3424
+          ],
+          "base_record_start": 338,
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "ironfist priest",
+          "kind": "monster",
+          "wp_id": 5564,
+          "slug": "ironfist-priest",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/ironfist-priest/",
+          "source_lines": [
+            3426,
+            3446
+          ],
+          "base_record_start": 179,
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "air spirit",
+          "kind": "monster",
+          "wp_id": 5565,
+          "slug": "air-spirit",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/air-spirit/",
+          "source_lines": [
+            3448,
+            3463
+          ],
+          "base_record_start": 135,
+          "source_directive_occurrences": 16,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "skeleton human",
+          "kind": "monster",
+          "wp_id": 5567,
+          "slug": "skeleton-human",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/skeleton-human/",
+          "source_lines": [
+            3465,
+            3479
+          ],
+          "base_record_start": 379,
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "zombified human",
+          "kind": "monster",
+          "wp_id": 5569,
+          "slug": "zombified-human",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/zombified-human/",
+          "source_lines": [
+            3481,
+            3496
+          ],
+          "base_record_start": 503,
+          "source_directive_occurrences": 16,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "tiger",
+          "kind": "monster",
+          "wp_id": 5568,
+          "slug": "tiger",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/tiger/",
+          "source_lines": [
+            3498,
+            3515
+          ],
+          "base_record_start": 144,
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "moaning spirit",
+          "kind": "monster",
+          "wp_id": 5572,
+          "slug": "moaning-spirit",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/moaning-spirit/",
+          "source_lines": [
+            3517,
+            3535
+          ],
+          "base_record_start": 152,
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "warrior",
+          "kind": "monster",
+          "wp_id": 5571,
+          "slug": "warrior",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/warrior/",
+          "source_lines": [
+            3537,
+            3560
+          ],
+          "base_record_start": 338,
+          "source_directive_occurrences": 24,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "stegocentipede",
+          "kind": "monster",
+          "wp_id": 5570,
+          "slug": "stegocentipede",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/stegocentipede/",
+          "source_lines": [
+            3562,
+            3578
+          ],
+          "base_record_start": 88,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
+        },
+        {
+          "item": "spotted jelly",
+          "kind": "monster",
+          "wp_id": 5573,
+          "slug": "spotted-jelly",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/spotted-jelly/",
+          "source_lines": [
+            3580,
+            3598
+          ],
+          "base_record_start": 219,
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
         }
       ],
       "batches": [
@@ -26735,7 +27290,8 @@
         "wiki/research/reports/angband-catalog-monsters-depth-1-2-2026-12-18.json",
         "wiki/research/reports/angband-catalog-monsters-depth-2-3-2026-12-18.json",
         "wiki/research/reports/angband-catalog-monsters-depth-4-6-2026-12-18.json",
-        "wiki/research/reports/angband-catalog-monsters-depth-7-9-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-monsters-depth-7-9-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json"
       ]
     },
     {
@@ -35862,12 +36418,12 @@
     }
   ],
   "queue_next": [
-    "Monsters (479 remaining native records; Continue native depth 10 with giant spider.)",
+    "Monsters (442 remaining native records; Next: native depths 13–15, starting at killer brown beetle.)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "37 native depth 7–9 monster drafts verified in QA edit and rendering; 144 linked native Monster details. Cumulative native details: 841. No promotion.",
+  "verification": "37 native depth 10–12 monster drafts verified in QA edit and rendering; 181 linked native Monster details. Cumulative native details: 878. No promotion.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -36463,9 +37019,9 @@
       "native_record_count": 623,
       "excluded": "<player> is a sentinel, not a monster article",
       "identity": "native monster name and pinned record",
-      "state": "144 of 623 native monster records linked and verified. Native depths 0–9 complete. Continue native depth 10 with giant spider.",
-      "linked_detail_drafts": 144,
-      "remaining_detail_drafts": 479
+      "state": "181 of 623 native monster records linked and verified. Native depths 0–12 complete. Next: native depths 13–15, starting at killer brown beetle.",
+      "linked_detail_drafts": 181,
+      "remaining_detail_drafts": 442
     },
     "spells": {
       "parent_id": 1891,
@@ -36979,11 +37535,11 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Depth 7 through 9 monster records",
+    "title": "Monsters: native depths 10–12",
     "linked_drafts": 37,
-    "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-7-9-2026-12-18.json",
+    "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-10-12-2026-12-18.json",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "sidebar_content_hash": "3aae6afa7b0d47f1eeb93ebaf7aab1d061c077a6",
+    "sidebar_content_hash": "90c5cb17339c2f1ea4057f4a7c0f39b8cfe6ea2b",
     "dated": "2026-12-18"
   },
   "qa_editorial_corrections": [
