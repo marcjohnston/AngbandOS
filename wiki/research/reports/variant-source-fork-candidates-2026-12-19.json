@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-19T19:35:59.036Z",
+  "records": [
+    {
+      "name": "Fancyband",
+      "repo": "https://github.com/mmatis/fancyband",
+      "disposition": "verified-interface-fork",
+      "basis": "Independently versioned and released, unmodified baseline tagged separately; engine integration for a new client, replicated screens, and gameplay-preserving visual editing."
+    },
+    {
+      "name": "Pathfinderband",
+      "repo": "https://github.com/StukovTTV/Pathfinderband/tree/ce790370a5e9f325b935bb4bcae638c20c4fa670",
+      "disposition": "hold-development-evidence",
+      "basis": "First-party design PDF and home-building screenshots are more than a name-only entry; no engine source or release in this repository, and relationship to the photographed build is not verified."
+    },
+    {
+      "name": "Ages-of-Arda",
+      "repo": "https://github.com/machinepilot/Ages-of-Arda",
+      "disposition": "hold-no-distinct-upstream-diff",
+      "basis": "GitHub compare returned zero commits ahead of Angband master at inspected 8b309d513055554a7a9b0f9eacb5c375b481c30f. Repository description alone is not evidence of playable changes."
+    },
+    {
+      "name": "crawlband-suboptlayout",
+      "repo": "https://github.com/bivalence/crawlband-suboptlayout",
+      "disposition": "hold-upstream-absorbed",
+      "basis": "Head mentions a terminal-layout help change; current comparison returned zero commits ahead of MattyGPT/crawlband main. No separate package found; do not infer independent lineage from the fork name."
+    },
+    {
+      "name": "PocketAngband (Eugene Lesnov)",
+      "repo": "https://github.com/eugene-lesnov/pocketangband",
+      "disposition": "port-context-only",
+      "basis": "Project runs vanilla 4.2.6 engine with portrait touch controls in a browser and offline support. Do not merge identity with the separately developed Analogue Pocket port."
+    },
+    {
+      "name": "PocketAngband (ndease)",
+      "repo": "https://github.com/ndease/PocketAngband",
+      "disposition": "port-context-only",
+      "basis": "Project ports Angband 4.2 to Analogue Pocket and implements handheld controls and save-to-SD support. No independent rules fork established; distinguish from browser mobile project."
+    },
+    {
+      "name": "The Legend of Xenon",
+      "repo": "https://github.com/Kernal77/The_Legend_of_Xenon",
+      "disposition": "hold-ancestry-unverified",
+      "basis": "Angband topic label is a lead only. Project README identifies its own roguelike; direct Angband code ancestry not established in this check."
+    }
+  ]
+}

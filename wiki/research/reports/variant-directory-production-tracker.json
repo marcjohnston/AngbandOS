@@ -7727,6 +7727,58 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6710&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Fancyband",
+      "slug": "fancyband",
+      "wp_id": 6751,
+      "disposition": "qa-draft-linked",
+      "author": "mmatis",
+      "current_maintainer": "mmatis",
+      "current_version": "0.3.2 (Linux x86-64 and source packages)",
+      "release_date": "2026-11-06",
+      "release_date_precision": "Earliest verified package, v0.3.0",
+      "last_maintained_date": "2026-11-07",
+      "parent_variant": "Angband 4.2.6",
+      "classification": "Independently released interface fork with modified engine and new client. No intentional rule changes claimed.",
+      "github_repository": "https://github.com/mmatis/fancyband",
+      "source_commit": "62f83781f8300a854bf8c4300f4954e3eb70d579",
+      "description": "An Angband 4.2.6 interface fork with terminal tiles, mouse-driven screens, and a built-in tile editor. Its stated goal is to preserve vanilla rules.",
+      "notable_differences": [
+        "Tiles and mouse controls: The client renders graphic tiles within a compatible terminal, including over SSH, and replaces a number of keyboard-oriented screens with mouse-friendly layouts.",
+        "Layered tile editing: Choose tiles and effects such as a colored outline or an animation without rewriting the original tile sheet. The source separates shipped defaults, preferences shared across characters, and overrides for one character. Changes show on the map immediately; leaving without saving restores the saved settings."
+      ],
+      "sources": [
+        {
+          "label": "Pinned project README",
+          "url": "https://github.com/mmatis/fancyband/blob/62f83781f8300a854bf8c4300f4954e3eb70d579/README.md"
+        },
+        {
+          "label": "Engine change register and vanilla baseline",
+          "url": "https://github.com/mmatis/fancyband/blob/62f83781f8300a854bf8c4300f4954e3eb70d579/engine/FANCYBAND-CHANGES.md"
+        },
+        {
+          "label": "Tile editor implementation",
+          "url": "https://github.com/mmatis/fancyband/blob/62f83781f8300a854bf8c4300f4954e3eb70d579/client/internal/ui/tileeditor.go"
+        },
+        {
+          "label": "Layering and virtual tiles",
+          "url": "https://github.com/mmatis/fancyband/blob/62f83781f8300a854bf8c4300f4954e3eb70d579/client/internal/tiles/edits.go"
+        },
+        {
+          "label": "Earliest archived release: 0.3.0",
+          "url": "https://github.com/mmatis/fancyband/releases/tag/v0.3.0"
+        },
+        {
+          "label": "Latest verified release: 0.3.2",
+          "url": "https://github.com/mmatis/fancyband/releases/tag/v0.3.2"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/fancyband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6751&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7768,7 +7820,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T19:05:32.889Z",
+  "last_qa_verification": "2026-12-19T19:35:59.036Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -9127,6 +9179,22 @@
     ],
     "next": [
       "Continue original release and source leads for remaining variant identities."
+    ]
+  },
+  "batch_80": {
+    "scope": "Added Fancyband and assessed six related repository leads",
+    "page_ids": [
+      6751
+    ],
+    "canonical_count": 164,
+    "sidebar_content_hash_at_write": "4317d72ea0e3d0afb38f9d445f9ea47defc86536",
+    "verification": "Verified pinned released source and archive assets, draft content and presentation, exact directory/sidebar readback. No runtime play claimed.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/fancyband.md",
+      "wiki/research/reports/variant-source-fork-candidates-2026-12-19.json"
+    ],
+    "next": [
+      "Continue source-discovery roster checks without making separate profiles for ports, aliases, or unverified plans."
     ]
   }
 }
