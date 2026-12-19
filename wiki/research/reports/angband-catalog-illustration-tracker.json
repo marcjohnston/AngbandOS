@@ -8603,10 +8603,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original isolated Angband bestiary drawing. Leonardo notebook hard graphite and charcoal pencil study, delicate dark hatching in short strokes, crisp contours, not smudgy, suitable for a parchment website. Transparent exterior PNG, whole subject in frame, no ground, lettering, scenery or stray marks. Calm, no fighting and no weapon props. Brown mold historical-naturalist study, one low spreading irregular colony of earthy brown mycelial crust and small clustered knobs, no cap mushrooms, no rocks, no dirt or shadow outside silhouette. Distinguishable gentle light cocoa washes underlying short high-contrast pencil hatching, no other hues."
       }
+    },
+    {
+      "title": "Bullroarer the Hobbit",
+      "page_id": 5411,
+      "media_id": 6851,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bullroarer-the-hobbit.png",
+      "master_commit": "725bb77580eed8a30b5eb939336a0e20e9813e0c",
+      "master_sha256": "49bf4b01836ae1a15b6e51a0d2c004fe3622820306e503f1c12c591c85bf890e",
+      "master_blob": "727fe2cd53146886908c209cb46530bfd9bc289b",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 3684 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Sturdy short fantasy halfling at ease, round face and curly mop, open linen vest and rolled sleeves, hands set at waist, bare large feet, full figure, friendly confident look; emphasize robust proportions."
+      }
+    },
+    {
+      "title": "Cantoras, the Skeletal Lord",
+      "page_id": 6275,
+      "media_id": 6852,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cantoras-the-skeletal-lord.png",
+      "master_commit": "725bb77580eed8a30b5eb939336a0e20e9813e0c",
+      "master_sha256": "76b07bb4644529ab0b2d5f5f0ae2de9eee957bc993766474801707da7135d855",
+      "master_blob": "595a81b8f9291b488d033f20231aa11d309934a0",
+      "width": 1224,
+      "height": 1360,
+      "alpha": "18 px transparent padding; no resizing or cropping; exterior alpha=1 flecks only removed.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Skeletal sorcerer lord at rest, seated upright with forearms quietly folded, elongated skull clearly visible over high collar, drooping faded vestments and chipped ornamental circlet. No props or pedestal. Asymmetric draped fabric and hatched dark sockets."
+      }
+    },
+    {
+      "title": "Carcharoth, the Jaws of Thirst",
+      "page_id": 6283,
+      "media_id": 6859,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-carcharoth-the-jaws-of-thirst.png",
+      "master_commit": "725bb77580eed8a30b5eb939336a0e20e9813e0c",
+      "master_sha256": "bdbb3a4c036b965e1ffca52ff92e7af07818c53401854377e58796225c74c2bb",
+      "master_blob": "1321b541721dc0bb0debefda120e439086cb71ba",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2298 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. A single magnificent enormous heavy-bodied wolf, resting in alert sphinx posture with closed muzzle, thick shaggy winter coat and bright gray eyes. Three-quarter low profile, quiet rather than menacing. Sepia only; no colored accent."
+      }
+    },
+    {
+      "title": "carrion crawler",
+      "page_id": 5782,
+      "media_id": 6850,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-carrion-crawler.png",
+      "master_commit": "725bb77580eed8a30b5eb939336a0e20e9813e0c",
+      "master_sha256": "34b59fb109988755ba3d224d6cd98587d42ea3d124ae54083064e68e3448ac2c",
+      "master_blob": "00ee69a08edf5a88db2a99fbff0311eb2f7acf92",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 10596 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. A single unusual low-slung cave invertebrate, elongated rough moist segmented shell with many arched legs. Several pale softly curled feelers encircle the mouth; whiskery tips rendered as unshaded light parchment graphite without any glow beyond their silhouette. Three-quarter entire figure."
+      }
+    },
+    {
+      "title": "Castamir the Usurper",
+      "page_id": 5993,
+      "media_id": 6856,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-castamir-the-usurper.png",
+      "master_commit": "725bb77580eed8a30b5eb939336a0e20e9813e0c",
+      "master_sha256": "1cc9941bc5b6b9414d4342b38a4476d7935bec8ddbc41a4acf9737698fa5b2e8",
+      "master_blob": "d1927e46d43a7288e1f8e2724b786883d4581153",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 1717 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Invented austere medieval coastal monarch with long sea-weathered face and fur-lined mantle, thin plain iron circlet, hands clasped near waist. Quiet waist-up three-quarter posture, a wave motif on his mantle clasp, unmistakably different from generic armored knight, no props."
+      }
+    },
+    {
+      "title": "catoblepas",
+      "page_id": 5839,
+      "media_id": 6854,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catoblepas.png",
+      "master_commit": "725bb77580eed8a30b5eb939336a0e20e9813e0c",
+      "master_sha256": "0dd2ef80225cb5df2f04c5ebfda3b60c0ec864dbad8733f697173ed5077ec947",
+      "master_blob": "9c3be671d27c09a63a3e1591cdf4fc42dfda4da8",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 6866 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband bestiary illustration as if from a Renaissance hard graphite sketchbook: sepia and graphite only, dark crisp contours and short tight crosshatching with warm subtle high values, no graphite smudge or linework beyond the subject. Transparent PNG with all exterior clear, no baked page, objects, lettering, border or shadow. Peaceful subject-study pose, no gore, no violence, no weapons or recognizable film or game franchise designs. Unusual oxlike mythical creature at natural rest, legs sturdy and hooved, drooping narrow neck supports a large long heavy head close to the ground, small blunt horns, shaggy dorsal stripe. Full side three-quarter figure. No extra objects."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: Bullroarer the Hobbit #5411, then continue Monsters in live sidebar order. Bolg #5733 held: no usable image was returned; no upload attempted. Preserve earlier holds.",
+  "next_in_order": "Next: cave bear #5522, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -8694,15 +8808,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T22:30:11.855Z",
+    "verified_at": "2026-12-19T22:58:30.642Z",
     "pages": [
-      6203,
-      5765,
-      5519,
-      6232,
-      5423
+      5411,
+      6275,
+      6283,
+      5782,
+      5993,
+      5839
     ],
-    "art_commit": "327e94239bf36af095be8e2f0f50bd0e336839ff",
+    "art_commit": "725bb77580eed8a30b5eb939336a0e20e9813e0c",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
