@@ -7338,6 +7338,156 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6647&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "mpa-sil",
+      "slug": "mpa-sil",
+      "wp_id": 6663,
+      "disposition": "qa-draft-linked",
+      "author": "semitonal and contributors (fork); Sil contributors (base game)",
+      "current_maintainer": "No active maintainer verified",
+      "current_version": "Preserved older master and Sil 1.3-based branch; no separate packaged version verified",
+      "release_date": null,
+      "release_date_precision": "Unknown; branch history includes changes dated March 2014",
+      "last_maintained_date": "2017-10",
+      "last_maintenance_evidence": "October 2017 (verified mpa-sil-q snapshot); Sil 1.3 branch checked as of May 2016",
+      "parent_variant": "Sil (branch-specific versions)",
+      "classification": "Distinct source fork with observed gameplay changes; packaged first release not established.",
+      "official_website": null,
+      "github_repository": "https://github.com/semitonal/mpa-sil",
+      "source_commit": "5e1c1b2404a6e93cbbb7adec51e4ebc0636c4c23",
+      "description": "A Sil fork with interface and balance changes, including less steep Silmaril extraction and faster travel during the ascent.",
+      "notable_differences": [
+        "Silmaril extraction: On the older branch, the successive Silmarils in the crown use the same protection-dice count instead of the original escalating count.",
+        "Ascent travel: The Sil 1.3 branch makes downstairs, as well as upstairs, cover more distance while the game marks the player as escaping, subject to the code’s depth limit."
+      ],
+      "sources": [
+        {
+          "label": "Original repository and branches",
+          "url": "https://github.com/semitonal/mpa-sil"
+        },
+        {
+          "label": "Silmaril extraction change",
+          "url": "https://github.com/semitonal/mpa-sil/commit/898874cac10c3a71e894b6ce4623cb33205ac4d4"
+        },
+        {
+          "label": "Older master snapshot",
+          "url": "https://github.com/semitonal/mpa-sil/tree/e00f3aebb9fe2952b6c2c0bf2e51c7528e4746dc"
+        },
+        {
+          "label": "Sil 1.3 branch ascent change",
+          "url": "https://github.com/semitonal/mpa-sil/commit/5e1c1b2404a6e93cbbb7adec51e4ebc0636c4c23"
+        },
+        {
+          "label": "Later mpa-sil-q branch snapshot",
+          "url": "https://github.com/semitonal/mpa-sil/commit/c9de15c5f0b42f93dd981c1ec6267a83824b48ed"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/mpa-sil.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6663&preview=true",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "mpa-poschengband",
+      "slug": "mpa-poschengband",
+      "wp_id": 6665,
+      "disposition": "qa-draft-linked",
+      "author": "semitonal, elliptic and contributors (fork); PosChengband contributors (base game)",
+      "current_maintainer": "No active maintainer verified",
+      "current_version": "May 2016 master source snapshot; no packaged fork version verified",
+      "release_date": null,
+      "release_date_precision": "Unknown; original repository opened in 2015",
+      "last_maintained_date": "2016-05",
+      "last_maintenance_evidence": "May 2016 (latest activity verified on master)",
+      "parent_variant": "PosChengband",
+      "classification": "Distinct source fork with observed gameplay changes; packaged first release not established.",
+      "official_website": null,
+      "github_repository": "https://github.com/semitonal/mpa-poschengband",
+      "source_commit": "719459434ea5c3ac7a2e2484a5710b0967039a28",
+      "description": "A PosChengband convenience fork that reduces early spell training and fixes problems in no-wilderness runs.",
+      "notable_differences": [
+        "Spell training: A spell reaches Beginner proficiency on its first qualifying cast rather than requiring repeated low-level practice.",
+        "Wanted monsters: The no-wilderness selection excludes the Chameleon Lord, whose corpse did not drop properly for the relevant objective."
+      ],
+      "sources": [
+        {
+          "label": "Original repository",
+          "url": "https://github.com/semitonal/mpa-poschengband"
+        },
+        {
+          "label": "Beginner spell proficiency change",
+          "url": "https://github.com/semitonal/mpa-poschengband/commit/2f4fbdca00bf718678803bd4ac63fb88041e8c42"
+        },
+        {
+          "label": "No-wilderness wanted-monster fix",
+          "url": "https://github.com/semitonal/mpa-poschengband/commit/366eccee06be1bac2397b585dd33ec10deb49954"
+        },
+        {
+          "label": "May 2016 branch checkpoint",
+          "url": "https://github.com/semitonal/mpa-poschengband/commit/719459434ea5c3ac7a2e2484a5710b0967039a28"
+        },
+        {
+          "label": "Separate ElliPosChengband repository and fork ancestry",
+          "url": "https://github.com/elliptic/elliposchengband"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/mpa-poschengband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6665&preview=true",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "SBband",
+      "slug": "sbband",
+      "wp_id": 6664,
+      "disposition": "qa-draft-linked",
+      "author": "Slimebreath (火炎の飛竜; repository account Slimebreath6078)",
+      "current_maintainer": "Slimebreath (latest verified development branch author)",
+      "current_version": "July 2026 development source snapshot",
+      "release_date": null,
+      "release_date_precision": "Unknown; author documents a June 2024 restart of an older variant",
+      "last_maintained_date": "2026-07",
+      "last_maintenance_evidence": "July 2026 (latest inspected development commit)",
+      "parent_variant": "Hengband",
+      "classification": "Distinct source fork with observed gameplay changes; packaged first release not established.",
+      "official_website": null,
+      "github_repository": "https://github.com/Slimebreath6078/SBband",
+      "source_commit": "f561c76c6cbd56bc22ca682ad5809a2caefb52e8",
+      "description": "Slimebreath’s Hengband variant adds crossover content and replaces the Serpent of Chaos with the Observer as its final objective.",
+      "notable_differences": [
+        "Different final objective: The final quest uses the Observer instead of Hengband’s Serpent of Chaos, and the victory check was updated to match.",
+        "Extended bestiary: The author adds characters and monsters drawn from several settings. The July 2026 source adds a separately defined Berserker monster record."
+      ],
+      "sources": [
+        {
+          "label": "Author’s Japanese notes and restart announcement",
+          "url": "https://github.com/Slimebreath6078/SBband/blob/f561c76c6cbd56bc22ca682ad5809a2caefb52e8/readme.md#L1-L22"
+        },
+        {
+          "label": "SBband version display",
+          "url": "https://github.com/Slimebreath6078/SBband/blob/f561c76c6cbd56bc22ca682ad5809a2caefb52e8/src/system/angband-version.cpp"
+        },
+        {
+          "label": "Observer victory condition",
+          "url": "https://github.com/Slimebreath6078/SBband/commit/adea00ba4af4cbcc7490b82cda32aeb3b51e6288"
+        },
+        {
+          "label": "Berserker record addition",
+          "url": "https://github.com/Slimebreath6078/SBband/commit/f62933a84fda19d05dab7e1fea19d97dd6ecb0ff"
+        },
+        {
+          "label": "July 2026 development source",
+          "url": "https://github.com/Slimebreath6078/SBband/tree/f561c76c6cbd56bc22ca682ad5809a2caefb52e8"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/sbband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6664&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7379,7 +7529,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T13:11:43.500Z",
+  "last_qa_verification": "2026-12-19T13:43:51.215Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -8642,6 +8792,27 @@
     "next": [
       "Verify mpa-sil and mpa-poschengband from original semitonal repositories; ebering-sil and ElliPosChengband already documented separately.",
       "Investigate Bakabakaband, PseudoElliPosChengband, Rocketband, Starband, CAngband, iband, SBband, JavaMAngband, and historical archive leads from Tangaria, withholding release claims until verified."
+    ]
+  },
+  "batch_74": {
+    "scope": "Two mpa source forks and SBband",
+    "page_ids": [
+      6663,
+      6665,
+      6664
+    ],
+    "canonical_count": 159,
+    "sidebar_content_hash_at_write": "9de8f6de0b27e3ca24008e903d6b8fcde3ed9bb8",
+    "verification": "All drafts and final breadcrumbs read back; exact directory and sidebar inserts. Source changes and archive date distinguish version, maintenance and public release.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/mpa-sil.md",
+      "wiki/articles/angband-variants-directory/mpa-poschengband.md",
+      "wiki/articles/angband-variants-directory/sbband.md"
+    ],
+    "next": [
+      "Rocketband branch (ChrisWeisiger/angband rockets), exact 2016 cosmetic version and simulation branches verified in first-party commit list; inspect before profile.",
+      "Starband and upstream Steamband snapshot comparison (OwenGHB/starband first-party source). Verify more than packaging and initial work before writing.",
+      "Recover Bakabakaband and PseudoElliPosChengband through alternate author archives where available; continue CAngband, iband and JavaMAngband."
     ]
   }
 }
