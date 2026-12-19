@@ -1,0 +1,615 @@
+{
+  "source_commit": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+  "verified_commit": "88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3",
+  "scope": "Seven source-verified configuration types: mapped spells, projectile scripts, Boolean conditionals, conditional scripts, and standard, store, and wizard commands. Validated against the C# declarations and consumers; no gameplay execution.",
+  "wordpress_parent": 4613,
+  "types": [
+    {
+      "title": "MappedSpellScriptGameConfiguration",
+      "slug": "mapped-spell-script-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "76555b9dc9dd30d1d820747b750e8c443e92967a",
+      "kind": "Class",
+      "decl": "public class MappedSpellScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures a result-specific mapping from a spell cast to an optional list of scripts.",
+      "remarks": "Non-null spell, realm, class and level bounds each add one point of specificity; the success flag is a filter, not a rank point. The runtime requires one highest-ranked match and throws for no match or a tie. Initialization checks both success values at selected level points, including configured bounds. For example, an otherwise identical mapping with a minimum level outranks an unrestricted fallback only when that bound is met.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/MappedSpellScript.cs#L24-L69",
+          "Runtime binding and behavior"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L785-L818",
+          "Runtime mapping and ambiguity detection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L527-L556",
+          "Initial validation"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "RealmBindingKey",
+          "anchor": "realmbindingkey",
+          "line": 10,
+          "signature": "public virtual string? RealmBindingKey { get; set; }",
+          "description": "Optional realm filter. Null matches any realm; a non-null key resolves a Realm."
+        },
+        {
+          "title": "CharacterClassBindingKey",
+          "anchor": "characterclassbindingkey",
+          "line": 15,
+          "signature": "public virtual string? CharacterClassBindingKey { get; set; }",
+          "description": "Optional character-class filter. Null matches any class; a non-null key resolves a CharacterClass."
+        },
+        {
+          "title": "SpellBindingKey",
+          "anchor": "spellbindingkey",
+          "line": 20,
+          "signature": "public virtual string? SpellBindingKey { get; set; }",
+          "description": "Optional spell filter. Null matches any spell; a non-null key resolves a Spell."
+        },
+        {
+          "title": "Success",
+          "anchor": "success",
+          "line": 25,
+          "signature": "public virtual bool Success { get; set; } = true;",
+          "description": "Matches the cast outcome exactly. True, the default, means success; false means failure."
+        },
+        {
+          "title": "CastSpellScriptBindingKeys",
+          "anchor": "castspellscriptbindingkeys",
+          "line": 30,
+          "signature": "public virtual string[]? CastSpellScriptBindingKeys { get; set; }",
+          "description": "Optional keys for the ICastSpellScript instances applied by this mapping. Null means no scripts; it does not make the mapping ineligible."
+        },
+        {
+          "title": "MinimumExperienceLevel",
+          "anchor": "minimumexperiencelevel",
+          "line": 35,
+          "signature": "public virtual int? MinimumExperienceLevel { get; set; } = null;",
+          "description": "Inclusive minimum character level. Null leaves it unbounded below."
+        },
+        {
+          "title": "MaximumExperienceLevel",
+          "anchor": "maximumexperiencelevel",
+          "line": 40,
+          "signature": "public virtual int? MaximumExperienceLevel { get; set; } = null;",
+          "description": "Inclusive maximum character level. Null leaves it unbounded above."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MappedSpellScriptGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a result-specific mapping from a spell cast to an optional list of scripts.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class MappedSpellScriptGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#realmbindingkey\">RealmBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassbindingkey\">CharacterClassBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#spellbindingkey\">SpellBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#success\">Success</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#castspellscriptbindingkeys\">CastSpellScriptBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#minimumexperiencelevel\">MinimumExperienceLevel</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#maximumexperiencelevel\">MaximumExperienceLevel</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"realmbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"realmbindingkey\">RealmBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? RealmBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional realm filter. Null matches any realm; a non-null key resolves a Realm.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassbindingkey\">CharacterClassBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? CharacterClassBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional character-class filter. Null matches any class; a non-null key resolves a CharacterClass.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"spellbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"spellbindingkey\">SpellBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? SpellBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional spell filter. Null matches any spell; a non-null key resolves a Spell.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"success\"} -->\n<h3 class=\"wp-block-heading\" id=\"success\">Success</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Success { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Matches the cast outcome exactly. True, the default, means success; false means failure.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"castspellscriptbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"castspellscriptbindingkeys\">CastSpellScriptBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? CastSpellScriptBindingKeys { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional keys for the ICastSpellScript instances applied by this mapping. Null means no scripts; it does not make the mapping ineligible.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"minimumexperiencelevel\"} -->\n<h3 class=\"wp-block-heading\" id=\"minimumexperiencelevel\">MinimumExperienceLevel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? MinimumExperienceLevel { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Inclusive minimum character level. Null leaves it unbounded below.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"maximumexperiencelevel\"} -->\n<h3 class=\"wp-block-heading\" id=\"maximumexperiencelevel\">MaximumExperienceLevel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? MaximumExperienceLevel { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Inclusive maximum character level. Null leaves it unbounded above.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs#L40\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Non-null spell, realm, class and level bounds each add one point of specificity; the success flag is a filter, not a rank point. The runtime requires one highest-ranked match and throws for no match or a tie. Initialization checks both success values at selected level points, including configured bounds. For example, an otherwise identical mapping with a minimum level outranks an unrestricted fallback only when that bound is met.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/MappedSpellScript.cs#L24-L69\">Runtime binding and behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Game.cs#L785-L818\">Runtime mapping and ambiguity detection</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/SingletonRepository.cs#L527-L556\">Initial validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3\">88efd8d</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5576,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "ProjectileScriptGameConfiguration",
+      "slug": "projectile-script-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "9d1c10433fa7d425313a0e26381d16f1f406b49a",
+      "kind": "Class",
+      "decl": "public class ProjectileScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines an in-game projectile script’s expressions, targeting, effects and presentation.",
+      "remarks": "The runtime resolves the projectile and parses both expressions during binding. Execution evaluates the expressions to integers; a negative radius is interpreted as a breath and forces the flight visuals off. Unsupported non-directional mode values throw at execution. Explicit zero or false values are not treated as missing.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/ProjectileScript.cs#L38-L367",
+          "Runtime binding and behavior"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Projectile.cs#L126-L215",
+          "Origin, projection geometry and stopping"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Projectile.cs#L411-L459",
+          "Grid, item and creature passes"
+        ],
+        [
+          "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+          "Target mode declarations"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CustomLearnedDetails",
+          "anchor": "customlearneddetails",
+          "line": 10,
+          "signature": "public virtual string? CustomLearnedDetails { get; set; } = null;",
+          "description": "Null generates a damage detail from the minimized damage expression. A non-null value, including an empty string, is returned as written."
+        },
+        {
+          "title": "ProjectileBindingKey",
+          "anchor": "projectilebindingkey",
+          "line": 15,
+          "signature": "public virtual string ProjectileBindingKey { get; set; }",
+          "description": "Required key for a Projectile singleton; a missing or invalid key cannot bind."
+        },
+        {
+          "title": "DamageRollExpression",
+          "anchor": "damagerollexpression",
+          "line": 20,
+          "signature": "public virtual string DamageRollExpression { get; set; }",
+          "description": "Required numeric expression parsed at bind time and evaluated as integer damage when used."
+        },
+        {
+          "title": "RadiusRollExpression",
+          "anchor": "radiusrollexpression",
+          "line": 25,
+          "signature": "public virtual string RadiusRollExpression { get; set; } = \"0\";",
+          "description": "Numeric expression, default “0”. Zero has no radial area; a positive value sets a ball radius and a negative value selects breath geometry. Beam is a separate flag."
+        },
+        {
+          "title": "Stop",
+          "anchor": "stop",
+          "line": 30,
+          "signature": "public virtual bool Stop { get; set; } = false;",
+          "description": "Default false. When enabled, the travel loop stops at a monster reached after leaving its origin. Impassable terrain has separate stopping rules."
+        },
+        {
+          "title": "Kill",
+          "anchor": "kill",
+          "line": 35,
+          "signature": "public virtual bool Kill { get; set; } = false;",
+          "description": "Default false. Enables application to creatures in the affected grids; it does not guarantee a kill."
+        },
+        {
+          "title": "Jump",
+          "anchor": "jump",
+          "line": 40,
+          "signature": "public virtual bool Jump { get; set; } = false;",
+          "description": "Default false. Uses the target grid as the starting position rather than traveling to it from the caster."
+        },
+        {
+          "title": "Beam",
+          "anchor": "beam",
+          "line": 45,
+          "signature": "public virtual bool Beam { get; set; } = false;",
+          "description": "Default false. Adds travelled grids to the affected area, not just the endpoint."
+        },
+        {
+          "title": "Grid",
+          "anchor": "grid",
+          "line": 50,
+          "signature": "public virtual bool Grid { get; set; } = false;",
+          "description": "Default false. Enables the projectile’s grid effect on affected tiles."
+        },
+        {
+          "title": "Item",
+          "anchor": "item",
+          "line": 55,
+          "signature": "public virtual bool Item { get; set; } = false;",
+          "description": "Default false. Enables item effects on affected floor items."
+        },
+        {
+          "title": "Thru",
+          "anchor": "thru",
+          "line": 60,
+          "signature": "public virtual bool Thru { get; set; } = false;",
+          "description": "Default false. Allows travel beyond the chosen destination. Other stopping conditions still apply, and it is disabled when origin and destination coincide."
+        },
+        {
+          "title": "Hide",
+          "anchor": "hide",
+          "line": 65,
+          "signature": "public virtual bool Hide { get; set; } = false;",
+          "description": "Default false. Suppresses projectile visuals rather than the effect; breath also forces this treatment."
+        },
+        {
+          "title": "Identified",
+          "anchor": "identified",
+          "line": 70,
+          "signature": "public virtual bool? Identified { get; set; } = true;",
+          "description": "True by default. Explicit true or false determines identification where applied; null defers to whether the effect was noticed on that path."
+        },
+        {
+          "title": "PreMessage",
+          "anchor": "premessage",
+          "line": 75,
+          "signature": "public virtual string? PreMessage { get; set; } = null;",
+          "description": "Optional text printed before applicable player execution paths; null omits it."
+        },
+        {
+          "title": "PostMessage",
+          "anchor": "postmessage",
+          "line": 80,
+          "signature": "public virtual string? PostMessage { get; set; } = null;",
+          "description": "Optional text printed after applicable player execution paths; null omits it."
+        },
+        {
+          "title": "SmashingOnPetsTurnsUnfriendly",
+          "anchor": "smashingonpetsturnsunfriendly",
+          "line": 85,
+          "signature": "public virtual bool SmashingOnPetsTurnsUnfriendly { get; set; } = true;",
+          "description": "True by default. The unfriendly execution path returns this configured value independently of whether the projection was noticed."
+        },
+        {
+          "title": "NonDirectionalProjectileMode",
+          "anchor": "nondirectionalprojectilemode",
+          "line": 90,
+          "signature": "public virtual NonDirectionalProjectileModeEnum NonDirectionalProjectileMode { get; set; } = NonDirectionalProjectileModeEnum.Default;",
+          "description": "Defaults to Default, an alias for PlayerSpecified. Other values fire in every direction, target monsters on visible grid tiles, or center the effect on the player."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ProjectileScriptGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines an in-game projectile script’s expressions, targeting, effects and presentation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ProjectileScriptGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#customlearneddetails\">CustomLearnedDetails</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#projectilebindingkey\">ProjectileBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#damagerollexpression\">DamageRollExpression</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#radiusrollexpression\">RadiusRollExpression</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#stop\">Stop</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#kill\">Kill</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#jump\">Jump</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#beam\">Beam</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#grid\">Grid</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#item\">Item</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#thru\">Thru</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hide\">Hide</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#identified\">Identified</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#premessage\">PreMessage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#postmessage\">PostMessage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#smashingonpetsturnsunfriendly\">SmashingOnPetsTurnsUnfriendly</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#nondirectionalprojectilemode\">NonDirectionalProjectileMode</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"customlearneddetails\"} -->\n<h3 class=\"wp-block-heading\" id=\"customlearneddetails\">CustomLearnedDetails</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? CustomLearnedDetails { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Null generates a damage detail from the minimized damage expression. A non-null value, including an empty string, is returned as written.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"projectilebindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"projectilebindingkey\">ProjectileBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string ProjectileBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required key for a Projectile singleton; a missing or invalid key cannot bind.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"damagerollexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"damagerollexpression\">DamageRollExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string DamageRollExpression { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required numeric expression parsed at bind time and evaluated as integer damage when used.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"radiusrollexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"radiusrollexpression\">RadiusRollExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string RadiusRollExpression { get; set; } = &quot;0&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric expression, default “0”. Zero has no radial area; a positive value sets a ball radius and a negative value selects breath geometry. Beam is a separate flag.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"stop\"} -->\n<h3 class=\"wp-block-heading\" id=\"stop\">Stop</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Stop { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Default false. When enabled, the travel loop stops at a monster reached after leaving its origin. Impassable terrain has separate stopping rules.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"kill\"} -->\n<h3 class=\"wp-block-heading\" id=\"kill\">Kill</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Kill { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Default false. Enables application to creatures in the affected grids; it does not guarantee a kill.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"jump\"} -->\n<h3 class=\"wp-block-heading\" id=\"jump\">Jump</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Jump { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Default false. Uses the target grid as the starting position rather than traveling to it from the caster.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L40\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"beam\"} -->\n<h3 class=\"wp-block-heading\" id=\"beam\">Beam</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Beam { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Default false. Adds travelled grids to the affected area, not just the endpoint.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L45\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"grid\"} -->\n<h3 class=\"wp-block-heading\" id=\"grid\">Grid</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Grid { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Default false. Enables the projectile’s grid effect on affected tiles.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L50\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"item\"} -->\n<h3 class=\"wp-block-heading\" id=\"item\">Item</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Item { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Default false. Enables item effects on affected floor items.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L55\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"thru\"} -->\n<h3 class=\"wp-block-heading\" id=\"thru\">Thru</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Thru { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Default false. Allows travel beyond the chosen destination. Other stopping conditions still apply, and it is disabled when origin and destination coincide.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L60\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hide\"} -->\n<h3 class=\"wp-block-heading\" id=\"hide\">Hide</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Hide { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Default false. Suppresses projectile visuals rather than the effect; breath also forces this treatment.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L65\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"identified\"} -->\n<h3 class=\"wp-block-heading\" id=\"identified\">Identified</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? Identified { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>True by default. Explicit true or false determines identification where applied; null defers to whether the effect was noticed on that path.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L70\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"premessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"premessage\">PreMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? PreMessage { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional text printed before applicable player execution paths; null omits it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L75\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"postmessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"postmessage\">PostMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? PostMessage { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional text printed after applicable player execution paths; null omits it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L80\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"smashingonpetsturnsunfriendly\"} -->\n<h3 class=\"wp-block-heading\" id=\"smashingonpetsturnsunfriendly\">SmashingOnPetsTurnsUnfriendly</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool SmashingOnPetsTurnsUnfriendly { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>True by default. The unfriendly execution path returns this configured value independently of whether the projection was noticed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L85\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nondirectionalprojectilemode\"} -->\n<h3 class=\"wp-block-heading\" id=\"nondirectionalprojectilemode\">NonDirectionalProjectileMode</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual NonDirectionalProjectileModeEnum NonDirectionalProjectileMode { get; set; } = NonDirectionalProjectileModeEnum.Default;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defaults to Default, an alias for PlayerSpecified. Other values fire in every direction, target monsters on visible grid tiles, or center the effect on the player.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L90\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime resolves the projectile and parses both expressions during binding. Execution evaluates the expressions to integers; a negative radius is interpreted as a breath and forces the flight visuals off. Unsupported non-directional mode values throw at execution. Explicit zero or false values are not treated as missing.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/ProjectileScript.cs#L38-L367\">Runtime binding and behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/Projectile.cs#L126-L215\">Origin, projection geometry and stopping</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/Projectile.cs#L411-L459\">Grid, item and creature passes</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs\">Target mode declarations</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3\">88efd8d</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5578,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "ConditionalGameConfiguration",
+      "slug": "conditional-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/ConditionalGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/ConditionalGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "bc9c49e8b1695fc7f37ca4096b4a6d85d8c08592",
+      "kind": "Class",
+      "decl": "public class ConditionalGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines a reusable Boolean condition as an OR of AND groups.",
+      "remarks": "Binding resolves every name as an IBoolValue. All comparisons in a group must pass; at least one group must pass. An empty array returns false. The evaluator visits every listed comparison before testing the groups; it does not short-circuit by row. For example, group 0 could require two flags to be true while group 1 requires a different flag to be false. Either matching group is enough. Older implementation comments that call this product of sums disagree with the evaluator.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/Conditional.cs#L46-L100",
+          "Runtime binding and behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "EnabledNames",
+          "anchor": "enablednames",
+          "line": 25,
+          "signature": "public virtual (string conditionalName, bool valueConditionalMustBe, int termIndex)[] EnabledNames { get; set; }",
+          "description": "Required array of tuples. conditionalName is a Boolean value key, valueConditionalMustBe is the value to compare against, and termIndex identifies the AND group. Group indices are identifiers, not evaluation priorities."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ConditionalGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a reusable Boolean condition as an OR of AND groups.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ConditionalGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#enablednames\">EnabledNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"enablednames\"} -->\n<h3 class=\"wp-block-heading\" id=\"enablednames\">EnabledNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string conditionalName, bool valueConditionalMustBe, int termIndex)[] EnabledNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required array of tuples. conditionalName is a Boolean value key, valueConditionalMustBe is the value to compare against, and termIndex identifies the AND group. Group indices are identifiers, not evaluation priorities.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ConditionalGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Binding resolves every name as an IBoolValue. All comparisons in a group must pass; at least one group must pass. An empty array returns false. The evaluator visits every listed comparison before testing the groups; it does not short-circuit by row. For example, group 0 could require two flags to be true while group 1 requires a different flag to be false. Either matching group is enough. Older implementation comments that call this product of sums disagree with the evaluator.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ConditionalGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/Conditional.cs#L46-L100\">Runtime binding and behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3\">88efd8d</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5577,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "ConditionalScriptGameConfiguration",
+      "slug": "conditional-script-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "f81e586845670c0394a01a4ddca4a61a7993a7a1",
+      "kind": "Class",
+      "decl": "public class ConditionalScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Runs one of two script lists after evaluating a named conditional.",
+      "remarks": "The runtime binds a Conditional and both optional lists as IScript references. It reads the Boolean result and executes only the selected list, in array order. An absent or empty selected list does nothing; there is no fallback to the opposite branch.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/ConditionalScript.cs#L51-L105",
+          "Runtime binding and behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ConditionalKey",
+          "anchor": "conditionalkey",
+          "line": 16,
+          "signature": "public virtual string ConditionalKey { get; set; }",
+          "description": "Required key of a Conditional singleton. Missing or unresolved keys cause binding failure."
+        },
+        {
+          "title": "TrueScriptBindingKeys",
+          "anchor": "truescriptbindingkeys",
+          "line": 21,
+          "signature": "public virtual string[]? TrueScriptBindingKeys { get; set; } = null;",
+          "description": "Optional ordered IScript keys run when the conditional is true. Null means no action for that branch."
+        },
+        {
+          "title": "FalseScriptBindingKeys",
+          "anchor": "falsescriptbindingkeys",
+          "line": 26,
+          "signature": "public virtual string[]? FalseScriptBindingKeys { get; set; } = null;",
+          "description": "Optional ordered IScript keys run when the conditional is false. Null means no action for that branch."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ConditionalScriptGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Runs one of two script lists after evaluating a named conditional.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ConditionalScriptGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#conditionalkey\">ConditionalKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#truescriptbindingkeys\">TrueScriptBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#falsescriptbindingkeys\">FalseScriptBindingKeys</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"conditionalkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"conditionalkey\">ConditionalKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string ConditionalKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required key of a Conditional singleton. Missing or unresolved keys cause binding failure.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"truescriptbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"truescriptbindingkeys\">TrueScriptBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? TrueScriptBindingKeys { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional ordered IScript keys run when the conditional is true. Null means no action for that branch.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"falsescriptbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"falsescriptbindingkeys\">FalseScriptBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? FalseScriptBindingKeys { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional ordered IScript keys run when the conditional is false. Null means no action for that branch.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime binds a Conditional and both optional lists as IScript references. It reads the Boolean result and executes only the selected list, in array order. An absent or empty selected list does nothing; there is no fallback to the opposite branch.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/ConditionalScript.cs#L51-L105\">Runtime binding and behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3\">88efd8d</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5579,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "GameCommandGameConfiguration",
+      "slug": "game-command-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "0b881ed0f544dd569fc40197b27bccde8616f529",
+      "kind": "Class",
+      "decl": "public class GameCommandGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines a command for the normal game input loop.",
+      "remarks": "The dispatcher matches the character only on enabled entries. It invokes an IGameCommandScript if present, then uses the script’s repeatability result. A non-null Repeat on the first invocation replaces the current command argument when the script is repeatable; null leaves the supplied argument in place. It is not an unconditional repeat count.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/GameCommand.cs#L24-L69",
+          "Runtime binding and behavior"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L7714-L7759",
+          "Normal command dispatch and repeat behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "KeyChar",
+          "anchor": "keychar",
+          "line": 11,
+          "signature": "public virtual char KeyChar { get; set; }",
+          "description": "Command character compared directly against current game input."
+        },
+        {
+          "title": "Repeat",
+          "anchor": "repeat",
+          "line": 16,
+          "signature": "public virtual int? Repeat { get; set; } = 0;",
+          "description": "Nullable repeat setting, initialized to 0. On the initial repeatable invocation, 0 suppresses the repeat count and a positive value sets it. Null preserves the current command argument."
+        },
+        {
+          "title": "IsEnabled",
+          "anchor": "isenabled",
+          "line": 21,
+          "signature": "public virtual bool IsEnabled { get; set; } = true;",
+          "description": "True by default. Disabled entries are skipped by normal dispatch."
+        },
+        {
+          "title": "ExecuteScriptName",
+          "anchor": "executescriptname",
+          "line": 26,
+          "signature": "public virtual string? ExecuteScriptName { get; set; }",
+          "description": "Optional IGameCommandScript key. Null leaves the command without a script; it cannot request repeating."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › GameCommandGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a command for the normal game input loop.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class GameCommandGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#keychar\">KeyChar</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#repeat\">Repeat</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isenabled\">IsEnabled</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#executescriptname\">ExecuteScriptName</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"keychar\"} -->\n<h3 class=\"wp-block-heading\" id=\"keychar\">KeyChar</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual char KeyChar { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Command character compared directly against current game input.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs#L11\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"repeat\"} -->\n<h3 class=\"wp-block-heading\" id=\"repeat\">Repeat</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Repeat { get; set; } = 0;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Nullable repeat setting, initialized to 0. On the initial repeatable invocation, 0 suppresses the repeat count and a positive value sets it. Null preserves the current command argument.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isenabled\"} -->\n<h3 class=\"wp-block-heading\" id=\"isenabled\">IsEnabled</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsEnabled { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>True by default. Disabled entries are skipped by normal dispatch.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"executescriptname\"} -->\n<h3 class=\"wp-block-heading\" id=\"executescriptname\">ExecuteScriptName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? ExecuteScriptName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional IGameCommandScript key. Null leaves the command without a script; it cannot request repeating.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The dispatcher matches the character only on enabled entries. It invokes an IGameCommandScript if present, then uses the script’s repeatability result. A non-null Repeat on the first invocation replaces the current command argument when the script is repeatable; null leaves the supplied argument in place. It is not an unconditional repeat count.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs#L6\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/GameCommand.cs#L24-L69\">Runtime binding and behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Game.cs#L7714-L7759\">Normal command dispatch and repeat behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3\">88efd8d</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5582,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "StoreCommandGameConfiguration",
+      "slug": "store-command-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "cf97f70dbd3ccb714fdb621fab9087620fa3a0eb",
+      "kind": "Class",
+      "decl": "public class StoreCommandGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines an in-store command with optional restriction to named store factories.",
+      "remarks": "The runtime resolves non-null store identifiers and a non-null script key during binding. Eligibility is checked against the current StoreFactory. Null and an empty store array are deliberately different: unrestricted versus no eligible stores.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/StoreCommand.cs#L39-L94",
+          "Runtime binding and behavior"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L325-L358",
+          "Store command dispatch"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "KeyChar",
+          "anchor": "keychar",
+          "line": 16,
+          "signature": "public virtual char KeyChar { get; set; }",
+          "description": "Input character compared by the store command loop."
+        },
+        {
+          "title": "Description",
+          "anchor": "description",
+          "line": 21,
+          "signature": "public virtual string Description { get; set; }",
+          "description": "Description stored with the command and serialized on export."
+        },
+        {
+          "title": "ValidStoreFactoryNames",
+          "anchor": "validstorefactorynames",
+          "line": 26,
+          "signature": "public virtual string[]? ValidStoreFactoryNames { get; set; }",
+          "description": "Optional store factory keys. Null allows any store factory; an empty array permits none."
+        },
+        {
+          "title": "ExecuteScriptName",
+          "anchor": "executescriptname",
+          "line": 31,
+          "signature": "public virtual string? ExecuteScriptName { get; set; }",
+          "description": "Optional IStoreCommandScript key. Null leaves no script to run and the store dispatcher checks for that case."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › StoreCommandGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines an in-store command with optional restriction to named store factories.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class StoreCommandGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#keychar\">KeyChar</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#description\">Description</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#validstorefactorynames\">ValidStoreFactoryNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#executescriptname\">ExecuteScriptName</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"keychar\"} -->\n<h3 class=\"wp-block-heading\" id=\"keychar\">KeyChar</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual char KeyChar { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Input character compared by the store command loop.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"description\"} -->\n<h3 class=\"wp-block-heading\" id=\"description\">Description</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Description { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Description stored with the command and serialized on export.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"validstorefactorynames\"} -->\n<h3 class=\"wp-block-heading\" id=\"validstorefactorynames\">ValidStoreFactoryNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ValidStoreFactoryNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional store factory keys. Null allows any store factory; an empty array permits none.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"executescriptname\"} -->\n<h3 class=\"wp-block-heading\" id=\"executescriptname\">ExecuteScriptName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? ExecuteScriptName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional IStoreCommandScript key. Null leaves no script to run and the store dispatcher checks for that case.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs#L31\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime resolves non-null store identifiers and a non-null script key during binding. Eligibility is checked against the current StoreFactory. Null and an empty store array are deliberately different: unrestricted versus no eligible stores.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/StoreCommand.cs#L39-L94\">Runtime binding and behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Models/Store.cs#L325-L358\">Store command dispatch</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3\">88efd8d</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5581,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "WizardCommandGameConfiguration",
+      "slug": "wizard-command-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "dc96208f906718ea3e59a8a595a2bcee93829c15",
+      "kind": "Class",
+      "decl": "public class WizardCommandGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines a command and optional help entry for the game’s wizard interface.",
+      "remarks": "The configuration describes a game command, not an access-control mechanism. Repository validation rejects duplicate wizard command characters, including disabled entries. The help view lists only enabled entries with a resolved group and nonempty help text.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/WizardCommand.cs#L28-L75",
+          "Runtime binding and behavior"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L495-L504",
+          "Duplicate command validation"
+        ],
+        [
+          "AngbandOS.Core/Scripts/WizardHelpScript.cs#L38-L65",
+          "Help filtering and grouping"
+        ],
+        [
+          "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs#L18-L33",
+          "Wizard command dispatch"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "KeyChar",
+          "anchor": "keychar",
+          "line": 16,
+          "signature": "public virtual char KeyChar { get; set; }",
+          "description": "Command character. The repository checks for duplicates across wizard commands."
+        },
+        {
+          "title": "IsEnabled",
+          "anchor": "isenabled",
+          "line": 21,
+          "signature": "public virtual bool IsEnabled { get; set; } = true;",
+          "description": "True by default. Disabled entries are skipped by wizard dispatch and omitted from wizard help."
+        },
+        {
+          "title": "HelpGroupName",
+          "anchor": "helpgroupname",
+          "line": 26,
+          "signature": "public virtual string? HelpGroupName { get; set; } = null;",
+          "description": "Optional HelpGroup key. Null leaves the command ungrouped and excludes it from the help list."
+        },
+        {
+          "title": "HelpDescription",
+          "anchor": "helpdescription",
+          "line": 31,
+          "signature": "public virtual string HelpDescription { get; set; } = \"\";",
+          "description": "Help text, initialized to an empty string. Empty text is omitted from the help list."
+        },
+        {
+          "title": "ExecuteScriptName",
+          "anchor": "executescriptname",
+          "line": 36,
+          "signature": "public virtual string? ExecuteScriptName { get; set; } = null;",
+          "description": "Optional IScript key. Null leaves the command without a script; a non-null key is resolved during binding."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › WizardCommandGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a command and optional help entry for the game’s wizard interface.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class WizardCommandGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#keychar\">KeyChar</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isenabled\">IsEnabled</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#helpgroupname\">HelpGroupName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#helpdescription\">HelpDescription</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#executescriptname\">ExecuteScriptName</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"keychar\"} -->\n<h3 class=\"wp-block-heading\" id=\"keychar\">KeyChar</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual char KeyChar { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Command character. The repository checks for duplicates across wizard commands.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isenabled\"} -->\n<h3 class=\"wp-block-heading\" id=\"isenabled\">IsEnabled</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsEnabled { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>True by default. Disabled entries are skipped by wizard dispatch and omitted from wizard help.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"helpgroupname\"} -->\n<h3 class=\"wp-block-heading\" id=\"helpgroupname\">HelpGroupName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? HelpGroupName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional HelpGroup key. Null leaves the command ungrouped and excludes it from the help list.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"helpdescription\"} -->\n<h3 class=\"wp-block-heading\" id=\"helpdescription\">HelpDescription</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string HelpDescription { get; set; } = &quot;&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Help text, initialized to an empty string. Empty text is omitted from the help list.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs#L31\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"executescriptname\"} -->\n<h3 class=\"wp-block-heading\" id=\"executescriptname\">ExecuteScriptName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? ExecuteScriptName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional IScript key. Null leaves the command without a script; a non-null key is resolved during binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs#L36\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The configuration describes a game command, not an access-control mechanism. Repository validation rejects duplicate wizard command characters, including disabled entries. The help view lists only enabled entries with a resolved group and nonempty help text.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Singletons/WizardCommand.cs#L28-L75\">Runtime binding and behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/SingletonRepository.cs#L495-L504\">Duplicate command validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Scripts/WizardHelpScript.cs#L38-L65\">Help filtering and grouping</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs#L18-L33\">Wizard command dispatch</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/88efd8d34fbc53cd179ff9f6e1cfe3c2316890c3\">88efd8d</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5580,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    }
+  ]
+}
