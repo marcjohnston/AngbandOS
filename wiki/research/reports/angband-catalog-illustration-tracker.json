@@ -2016,10 +2016,124 @@
         "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
         "prompt": "Create one original centered Angband Catalog subject illustration, referencing the attached lantern only for its fine pencil and contrast, never for subject or composition. Renaissance Leonardo da Vinci hard-pencil and charcoal object study, tightly spaced short crisp cross-hatching and strong clean dark outlines, warm monochrome sepia graphite. Palette restricted to light parchment-like graphite highlights and warm dark sepia graphite. On a truly transparent PNG background with transparent margin at every edge; absolutely no paper, platform, terrain, shadow, detached marks, smoke, graphics, labels or legible text. Restrict all marks to the cohesive object silhouette, use ample breathing room. Readable when very small. Square composition. Subject: A single large ornate elder prayer codex with raised sundisk within a ring of compact storm-cloud engravings on the closed leather cover, chased corner bands and textured page block; noble severe shape uncluttered by physical props."
       }
+    },
+    {
+      "title": "Dragon Armor",
+      "page_id": 2679,
+      "media_id": 5590,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dragon-armor.png",
+      "master_commit": "c1120a8a1d98a3948ef6c4950ed68fd9e494c74b",
+      "master_sha256": "2e75ce9f3074dde343d42ea373c06b4f757a81de0137eaaa5570475b7317ea1f",
+      "master_blob": "c3f86216b1bf1fe17c6bb4e5c9176ad58c3a4a01",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "One isolated original Angband Catalog illustration. The supplied lantern shows line quality only, no lantern in this artwork. Renaissance Leonardo da Vinci hard-pencil and charcoal, strong clean outlines, densely spaced short crisp hatch marks, tiny material details; no strays or overspray or airbrush. Fantasy book collectible, no wearer, no characters, no scene or action, no weapons, text, labels, cast shadows, frame, logos or backdrop. PNG, fully transparent exterior with unmarked margins at all four edges, no paper or matte. Separate knit/leather trim from the scale faces clearly, with visible boundary. Square composition, readable at article thumbnail. Warm monochrome sepia unless the subject explicitly defines one scale-face tint. Dragon Armor catalog overview: a tight natural-history study of three separate detached large overlapping dragon scales, three distinct shapes in a compact arrangement, one oval, one ridged, one scalloped. NO garment, no creature, neutral sepia only."
+      }
+    },
+    {
+      "title": "Balance Dragon Scale Mail",
+      "page_id": 3392,
+      "media_id": 5593,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-balance-dragon-scale-mail.png",
+      "master_commit": "c1120a8a1d98a3948ef6c4950ed68fd9e494c74b",
+      "master_sha256": "d78fbab9795f1e3f9c38e5867d60e67b8ebb6b4ad37530d464ca18b1d51e856b",
+      "master_blob": "6682f351ad2efa4837dd2901ac5a0425f15e8c08",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "One isolated original Angband Catalog illustration. The supplied lantern shows line quality only, no lantern in this artwork. Renaissance Leonardo da Vinci hard-pencil and charcoal, strong clean outlines, densely spaced short crisp hatch marks, tiny material details; no strays or overspray or airbrush. Fantasy book collectible, no wearer, no characters, no scene or action, no weapons, text, labels, cast shadows, frame, logos or backdrop. PNG, fully transparent exterior with unmarked margins at all four edges, no paper or matte. Separate knit/leather trim from the scale faces clearly, with visible boundary. Square composition, readable at article thumbnail. Warm monochrome sepia unless the subject explicitly defines one scale-face tint. Balance Dragon Scale Mail: isolated fantasy collectible scale-mail vest with meticulously paired symmetrical patterns and gently scalloped roundish scales, split modest mid-thigh hem, not worn, restrained neutral sepia only. The structure of the scale texture suggests subtle patterning without color. Frontal with slight view of right edge."
+      }
+    },
+    {
+      "title": "Black Dragon Scale Mail",
+      "page_id": 3351,
+      "media_id": 5585,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-dragon-scale-mail.png",
+      "master_commit": "c1120a8a1d98a3948ef6c4950ed68fd9e494c74b",
+      "master_sha256": "f0c096a9c56665975d2b27a6fa46040b13334ac4dc1f41419088d31155803665",
+      "master_blob": "2bf284129e0ee01af4c658a9ea1a165bd68f43c9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Black (one named-color exception, scale faces only): approved base sepia plus #333638, #505254, #6D6F6E, #8A8D8C, #A8A9A6, #C7C7C3 in the recorded scale-face mask. Representative native-coordinate samples 85x85+384+374 6677/7225; 100x92+720+530 8613/9200; 100x95+420+789 8985/9500; 94x95+700+964 8466/8930 average 93.9% tint pixels by exact RGB membership. Source-color classifier confines the tint and retains light highlights in sepia above the 44% grayscale cutoff; alpha preserved. Mask vertices: 374,258 461,191 577,231 597,278 592,1151 441,1171 301,1159 253,1131 296,920 319,788 293,594 334,534 359,456 364,354|670,276 687,228 775,191 858,243 913,278 913,379 910,459 935,539 978,584 951,770 953,915 1003,1124 956,1154 805,1174 667,1156. Classifier: source normalized R–B < 0.075, alpha > 0.65, Rec. 709 luma < 0.44.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "One isolated original Angband Catalog illustration. The supplied lantern shows line quality only, no lantern in this artwork. Renaissance Leonardo da Vinci hard-pencil and charcoal, strong clean outlines, densely spaced short crisp hatch marks, tiny material details; no strays or overspray or airbrush. Fantasy book collectible, no wearer, no characters, no scene or action, no weapons, text, labels, cast shadows, frame, logos or backdrop. PNG, fully transparent exterior with unmarked margins at all four edges, no paper or matte. Separate knit/leather trim from the scale faces clearly, with visible boundary. Square composition, readable at article thumbnail. Warm monochrome sepia unless the subject explicitly defines one scale-face tint. Black Dragon Scale Mail: a narrow sleeveless collectible fantasy vest, long layered overlapping sleek almond-shaped scales. Render the scale faces as charcoal-black tonal shading with very restrained cool soot-gray edge reflections. The scale fields must visibly read black against the warm sepia visible collars, shoulder edges, waist binding, stitchwork and hem. Keep all of these trim areas neutral warm sepia, distinct from the cool black scales. No black elsewhere. Body shading should read dark but have crisp individual scales even at thumbnail size. Front on."
+      }
+    },
+    {
+      "title": "Chaos Dragon Scale Mail",
+      "page_id": 3389,
+      "media_id": 5586,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-chaos-dragon-scale-mail.png",
+      "master_commit": "c1120a8a1d98a3948ef6c4950ed68fd9e494c74b",
+      "master_sha256": "fa1b76415e756c117f9e8e0a472fca30da98a1d6167888f067cec2e31f05c2d7",
+      "master_blob": "f33157ca5be630e81510ff8fb81f391bf3e841e7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Nine approved discrete sepia swatches; no named-color exception.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "One isolated original Angband Catalog illustration. The supplied lantern shows line quality only, no lantern in this artwork. Renaissance Leonardo da Vinci hard-pencil and charcoal, strong clean outlines, densely spaced short crisp hatch marks, tiny material details; no strays or overspray or airbrush. Fantasy book collectible, no wearer, no characters, no scene or action, no weapons, text, labels, cast shadows, frame, logos or backdrop. PNG, fully transparent exterior with unmarked margins at all four edges, no paper or matte. Separate knit/leather trim from the scale faces clearly, with visible boundary. Square composition, readable at article thumbnail. Warm monochrome sepia unless the subject explicitly defines one scale-face tint. Chaos Dragon Scale Mail: an antique collectible sleeveless fantasy dragon-scale vest in slight left three-quarter view, uneven shapes of overlapping plates, tight whorled markings inside small asymmetric scales, unmistakable premodern sewing at a dropped waist and offset hem. Monochrome sepia only, no colored ink, aura, smoke or magic effects."
+      }
+    },
+    {
+      "title": "Gold Dragon Scale Mail",
+      "page_id": 3352,
+      "media_id": 5588,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gold-dragon-scale-mail.png",
+      "master_commit": "c1120a8a1d98a3948ef6c4950ed68fd9e494c74b",
+      "master_sha256": "6b34dc8f8500bf30056aee597eb2916400431553ec82b492676aa4e6c08b4187",
+      "master_blob": "86530658b679aec711ba5e18a2bd0b96b1ea8316",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Gold (one named-color exception, scale faces only): approved base sepia plus #6D5731, #8D7042, #AB8B53, #C3A66C, #D2B982, #E1CCA2 in the recorded scale-face mask. Representative native-coordinate samples 100x103+423+355 9053/10300; 100x106+471+641 9607/10600; 83x91+823+567 6930/7553; 105x70+480+1077 6324/7350 average 89.1% tint pixels by exact RGB membership. Source-color classifier confines the tint and retains light highlights in sepia above the 85% grayscale cutoff; alpha preserved. Mask vertices: 263,188 424,120 512,176 614,241 675,256 702,331 725,444 735,602 747,760 740,915 642,930 456,908 334,888 319,793 301,720 266,642 261,594 316,564 359,502 379,414 381,329 361,263 321,223|785,334 798,246 853,176 981,238 998,374 993,502 976,594 956,652 946,735 925,860 920,890 868,905 808,920 795,772 790,614 780,477|306,983 399,1011 507,1038 607,1048 725,1036 750,1194 710,1209 589,1201 472,1194 356,1171 261,1131|803,1036 890,1026 953,983 983,1061 1001,1129 938,1164 830,1191 808,1196. Classifier: source normalized R>G, G–B>0.055 and G–B>0.85×(R–G), alpha>0.65, Rec. 709 luma<0.85.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "One isolated original Angband Catalog illustration. The supplied lantern shows line quality only, no lantern in this artwork. Renaissance Leonardo da Vinci hard-pencil and charcoal, strong clean outlines, densely spaced short crisp hatch marks, tiny material details; no strays or overspray or airbrush. Fantasy book collectible, no wearer, no characters, no scene or action, no weapons, text, labels, cast shadows, frame, logos or backdrop. PNG, fully transparent exterior with unmarked margins at all four edges, no paper or matte. Separate knit/leather trim from the scale faces clearly, with visible boundary. Square composition, readable at article thumbnail. Warm monochrome sepia unless the subject explicitly defines one scale-face tint. Gold Dragon Scale Mail: isolated historical-fantasy sleeveless collectible dragon-scale vest with broad overlapping scale fields shaped like small arched fans, softly reflected muted pale honey-gold over roughly 90 percent of the scale faces only, gold visibly distinct from the warm neutral sepia neckline, narrow arm opening bindings, waist belt and stitching. Restrained ochre gold pigment, not yellow paint or gold graphic effects. All trim must stay uncolored sepia. Oblique front view."
+      }
+    },
+    {
+      "title": "Green Dragon Scale Mail",
+      "page_id": 3350,
+      "media_id": 5591,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-dragon-scale-mail.png",
+      "master_commit": "c1120a8a1d98a3948ef6c4950ed68fd9e494c74b",
+      "master_sha256": "28476a1a1baca0e605ae665bcd1f896a38cd3e28b1d0d987cf27623bfdbdf330",
+      "master_blob": "604bcdb7b1c0cff28fffc81acec211439669e45e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated exterior alpha exactly preserved",
+      "palette": "Green (one named-color exception, scale faces only): approved base sepia plus #495344, #616D57, #78866B, #95A184, #B0B99D, #CDD4BA in the recorded scale-face mask. Representative native-coordinate samples 100x100+372+360 9147/10000; 100x105+725+385 9450/10500; 84x88+169+310 6501/7392; 102x101+738+990 9548/10302 average 90.7% tint pixels by exact RGB membership. Source-color classifier confines the tint and retains light highlights in sepia above the 84% grayscale cutoff; alpha preserved. Mask vertices: 50,499 150,291 226,213 286,201 404,113 472,135 589,221 602,311 597,1199 436,1194 231,1144 286,935 349,770 326,637 314,497 276,582 158,547|655,319 677,221 798,148 850,100 996,188 1051,226 1124,283 1201,459 1216,502 1109,544 981,584 941,517 910,655 900,770 951,933 1006,1139 863,1189 660,1194. Classifier: source normalized G>R–0.045 and G>B+0.053, alpha>0.65, Rec. 709 luma<0.84.",
+      "wp_validation": "Exact decoded WordPress PNG pixels and featured metadata verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
+        "prompt": "One isolated original Angband Catalog illustration. The supplied lantern shows line quality only, no lantern in this artwork. Renaissance Leonardo da Vinci hard-pencil and charcoal, strong clean outlines, densely spaced short crisp hatch marks, tiny material details; no strays or overspray or airbrush. Fantasy book collectible, no wearer, no characters, no scene or action, no weapons, text, labels, cast shadows, frame, logos or backdrop. PNG, fully transparent exterior with unmarked margins at all four edges, no paper or matte. Separate knit/leather trim from the scale faces clearly, with visible boundary. Square composition, readable at article thumbnail. Warm monochrome sepia unless the subject explicitly defines one scale-face tint. Green Dragon Scale Mail: a medium-length short-sleeve collectible fantasy scale vest with tightly layered pointed leaf-shaped scales. A muted, clearly recognizable pale leaf-green pencil tint over approximately 90 percent of the scale faces only, with neutral charcoal hatch shading and some untinted edges. Outline of neck, waist and sleeves, seams, bindings and stitching all plain warm sepia, distinct from green scales. No green beyond the scales, no venom or effects. Front view."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Divine Books complete. Begin Dragon Armor in current TOC order; skip existing illustrated pages, including Blue and Multi-Hued Dragon Scale Mail. Launcher holds unchanged.",
+  "next_in_order": "Dragon Armor underway: overview, Balance, Black, Chaos, Gold and Green verified. Continue in TOC order starting at Law Dragon Scale Mail; already-installed Blue and Multi-Hued remain untouched. Launcher holds unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
