@@ -1459,251 +1459,6 @@
   ],
   "remaining_candidates": [
     {
-      "name": "AlcoholRandomMutationScript",
-      "line": 8,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/AlcoholRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "AttAnimalRandomMutationScript",
-      "line": 9,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/AttAnimalRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "AttDemonRandomMutationScript",
-      "line": 10,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/AttDemonRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "AttDragonRandomMutationScript",
-      "line": 11,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/AttDragonRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "BanishAllRandomMutationScript",
-      "line": 12,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/BanishAllRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "BersRageRandomMutationScript",
-      "line": 13,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/BersRageRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "CowardiceRandomMutationScript",
-      "line": 14,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/CowardiceRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "DetectCursesMutationScript",
-      "line": 15,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/DetectCursesMutationScript.cs"
-      ]
-    },
-    {
-      "name": "DisarmRandomMutationScript",
-      "line": 16,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/DisarmRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "EatLightRandomMutationScript",
-      "line": 17,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/EatLightRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "FlatulentRandomMutationScript",
-      "line": 18,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/FlatulentRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "HalluRandomMutationScript",
-      "line": 19,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/HalluRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "HpToSpRandomMutationScript",
-      "line": 20,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/HpToSpRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "HypnoticGazeMutationScript",
-      "line": 21,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/HypnoticGazeMutationScript.cs"
-      ]
-    },
-    {
-      "name": "IlluminateMutationScript",
-      "line": 22,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/IlluminateMutationScript.cs"
-      ]
-    },
-    {
-      "name": "InvulnRandomMutationScript",
-      "line": 23,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/InvulnRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "LaserEyesMutationScript",
-      "line": 24,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/LaserEyesMutationScript.cs"
-      ]
-    },
-    {
-      "name": "NauseaRandomMutationScript",
-      "line": 25,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/NauseaRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "NormalityRandomMutationScript",
-      "line": 26,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/NormalityRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "PolymorphSelfMutationScript",
-      "line": 27,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/PolymorphSelfMutationScript.cs"
-      ]
-    },
-    {
-      "name": "PolyWoundRandomMutationScript",
-      "line": 28,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/PolyWoundRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "ProdManaRandomMutationScript",
-      "line": 29,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/ProdManaRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "RandomTeleportationRandomMutationScript",
-      "line": 30,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/RandomTeleportationRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "RawChaosRandomMutationScript",
-      "line": 31,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/RawChaosRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "ResistElementsMutationScript",
-      "line": 32,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/ResistElementsMutationScript.cs"
-      ]
-    },
-    {
-      "name": "SmellMetalMutationScript",
-      "line": 33,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/SmellMetalMutationScript.cs"
-      ]
-    },
-    {
-      "name": "SpeedFluxRandomMutationScript",
-      "line": 34,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/SpeedFluxRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "SpToHpRandomMutationScript",
-      "line": 35,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/SpToHpRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "SwapPositionMutationScript",
-      "line": 36,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/SwapPositionMutationScript.cs"
-      ]
-    },
-    {
-      "name": "TeleportAtWillMutationScript",
-      "line": 37,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/TeleportAtWillMutationScript.cs"
-      ]
-    },
-    {
-      "name": "WalkShadRandomMutationScript",
-      "line": 38,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/WalkShadRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "WarningRandomMutationScript",
-      "line": 39,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/WarningRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "WastingRandomMutationScript",
-      "line": 40,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/WastingRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "WeirdMindRandomMutationScript",
-      "line": 41,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/WeirdMindRandomMutationScript.cs"
-      ]
-    },
-    {
-      "name": "WraithRandomMutationScript",
-      "line": 42,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/WraithRandomMutationScript.cs"
-      ]
-    },
-    {
       "name": "VampireTurnCompletedScript",
       "line": 44,
       "core_paths": [
@@ -1767,13 +1522,6 @@
       ]
     },
     {
-      "name": "BanishMutationScript",
-      "line": 59,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/BanishMutationScript.cs"
-      ]
-    },
-    {
       "name": "BallOfAcid50r2AndResistAcid1d20p20Script",
       "line": 60,
       "core_paths": [
@@ -1799,13 +1547,6 @@
       "line": 64,
       "core_paths": [
         "AngbandOS.Core/Scripts/BattleFrenzyScript.cs"
-      ]
-    },
-    {
-      "name": "BerserkMutationScript",
-      "line": 65,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/BerserkMutationScript.cs"
       ]
     },
     {
@@ -1869,13 +1610,6 @@
       "line": 94,
       "core_paths": [
         "AngbandOS.Core/Scripts/BrandWeaponWithPoisonScript.cs"
-      ]
-    },
-    {
-      "name": "BrFireMutationScript",
-      "line": 95,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/BrFireMutationScript.cs"
       ]
     },
     {
@@ -1946,13 +1680,6 @@
       "line": 108,
       "core_paths": [
         "AngbandOS.Core/Scripts/ClairvoyanceScript.cs"
-      ]
-    },
-    {
-      "name": "ColdTouchMutationScript",
-      "line": 110,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/ColdTouchMutationScript.cs"
       ]
     },
     {
@@ -2117,13 +1844,6 @@
       ]
     },
     {
-      "name": "DazzleMutationScript",
-      "line": 138,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/DazzleMutationScript.cs"
-      ]
-    },
-    {
       "name": "DestroyAdjacentDoorsScript",
       "line": 139,
       "core_paths": [
@@ -2278,13 +1998,6 @@
       ]
     },
     {
-      "name": "EarthquakeMutationScript",
-      "line": 173,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/EarthquakeMutationScript.cs"
-      ]
-    },
-    {
       "name": "EatBlindnessScript",
       "line": 174,
       "core_paths": [
@@ -2369,13 +2082,6 @@
       ]
     },
     {
-      "name": "EatMagicMutationScript",
-      "line": 186,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/EatMagicMutationScript.cs"
-      ]
-    },
-    {
       "name": "EatNaivetyScript",
       "line": 187,
       "core_paths": [
@@ -2422,13 +2128,6 @@
       "line": 193,
       "core_paths": [
         "AngbandOS.Core/Scripts/EatRestoringScript.cs"
-      ]
-    },
-    {
-      "name": "EatRockMutationScript",
-      "line": 194,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/EatRockMutationScript.cs"
       ]
     },
     {
@@ -2705,13 +2404,6 @@
       ]
     },
     {
-      "name": "GrowMoldMutationScript",
-      "line": 279,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/GrowMoldMutationScript.cs"
-      ]
-    },
-    {
       "name": "HalfGiantRacialPowerScript",
       "line": 280,
       "core_paths": [
@@ -2964,13 +2656,6 @@
       ]
     },
     {
-      "name": "LauncherMutationScript",
-      "line": 326,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/LauncherMutationScript.cs"
-      ]
-    },
-    {
       "name": "LearnScript",
       "line": 327,
       "core_paths": [
@@ -3097,13 +2782,6 @@
       ]
     },
     {
-      "name": "MindBlastMutationScript",
-      "line": 357,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/MindBlastMutationScript.cs"
-      ]
-    },
-    {
       "name": "MindFlayerRacialPowerScript",
       "line": 358,
       "core_paths": [
@@ -3192,13 +2870,6 @@
       "line": 378,
       "core_paths": [
         "AngbandOS.Core/Scripts/OfTheMagiScript.cs"
-      ]
-    },
-    {
-      "name": "PanicHitMutationScript",
-      "line": 380,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/PanicHitMutationScript.cs"
       ]
     },
     {
@@ -3325,13 +2996,6 @@
       "line": 431,
       "core_paths": [
         "AngbandOS.Core/Scripts/QuakeScript.cs"
-      ]
-    },
-    {
-      "name": "RadiationMutationScript",
-      "line": 433,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/RadiationMutationScript.cs"
       ]
     },
     {
@@ -3727,13 +3391,6 @@
       ]
     },
     {
-      "name": "ShriekMutationScript",
-      "line": 507,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/ShriekMutationScript.cs"
-      ]
-    },
-    {
       "name": "SkeletonRacialPowerScript",
       "line": 508,
       "core_paths": [
@@ -3860,13 +3517,6 @@
       ]
     },
     {
-      "name": "SpitAcidMutationScript",
-      "line": 526,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/SpitAcidMutationScript.cs"
-      ]
-    },
-    {
       "name": "StaffEatMagicScript",
       "line": 527,
       "core_paths": [
@@ -3878,13 +3528,6 @@
       "line": 528,
       "core_paths": [
         "AngbandOS.Core/Scripts/StarlightScript.cs"
-      ]
-    },
-    {
-      "name": "SterilityMutationScript",
-      "line": 531,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/SterilityMutationScript.cs"
       ]
     },
     {
@@ -4077,13 +3720,6 @@
       ]
     },
     {
-      "name": "TelekinesMutationScript",
-      "line": 561,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/TelekinesMutationScript.cs"
-      ]
-    },
-    {
       "name": "TeleportLevelScript",
       "line": 562,
       "core_paths": [
@@ -4158,13 +3794,6 @@
       "line": 595,
       "core_paths": [
         "AngbandOS.Core/Scripts/Vampire50Script.cs"
-      ]
-    },
-    {
-      "name": "VampirismMutationScript",
-      "line": 596,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/VampirismMutationScript.cs"
       ]
     },
     {
@@ -4624,5 +4253,436 @@
     "AngbandOS.Core/Scripts/ProjectileScripts/NonMageFireBoltOrBeamOfFireScript.cs": "9f339aa6591387d4f76e7e96c2f705d468fce696",
     "AngbandOS.Core/Scripts/ProjectileScripts/HighMageNetherBoltScript.cs": "36251328c90ca5aeccc9111b8854883959ef8938"
   },
-  "method": "Enumerated public values and repository paths; representative implementations back the scoped exclusion of two preset families. Other names remain open."
+  "method": "Enumerated public values and repository paths; representative implementations back the scoped exclusion of two preset families. Other names remain open.",
+  "excluded_mutation_batch": {
+    "verified_commit": "f368b125f92cb8a7adc9c1c9991f78ab9f564ef1",
+    "enum_blob": "a90babe1dfb0f0f263c81bfca94d73708cd50110",
+    "method": "Matched all 53 exact enum declaration lines and the same-name internal class implementation in the pinned dev snapshot. Public enum literals identify prewritten mutation behavior, not additional public types or reusable API contracts. Raw enum remains source-linked in the QA reference.",
+    "entries": [
+      {
+        "name": "AlcoholRandomMutationScript",
+        "enum_line": 8,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/AlcoholRandomMutationScript.cs",
+        "source_blob": "0da49b27b8e6fb91675afb9d2c6560f66bdf4772",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "AttAnimalRandomMutationScript",
+        "enum_line": 9,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/AttAnimalRandomMutationScript.cs",
+        "source_blob": "3fba7aedf3089226d59256a025c2afd2740c0472",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "AttDemonRandomMutationScript",
+        "enum_line": 10,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/AttDemonRandomMutationScript.cs",
+        "source_blob": "e9111ce59ab26d984484c4f786d49a579fc96d1f",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "AttDragonRandomMutationScript",
+        "enum_line": 11,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/AttDragonRandomMutationScript.cs",
+        "source_blob": "1b753e66c353d2dd930e1899a6fbd6507fbbf68b",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "BanishAllRandomMutationScript",
+        "enum_line": 12,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/BanishAllRandomMutationScript.cs",
+        "source_blob": "31b8633d0a410c7c2fe6f484db330057a6c21196",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "BersRageRandomMutationScript",
+        "enum_line": 13,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/BersRageRandomMutationScript.cs",
+        "source_blob": "c8cb3e2d53ad578460ea111956a26b062d73d309",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "CowardiceRandomMutationScript",
+        "enum_line": 14,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/CowardiceRandomMutationScript.cs",
+        "source_blob": "f5d323f6df0ef42b188c64abc94d0db02920b94c",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "DetectCursesMutationScript",
+        "enum_line": 15,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/DetectCursesMutationScript.cs",
+        "source_blob": "ccef24fda6a4f59f12081beaaa28f70fee904a51",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "DisarmRandomMutationScript",
+        "enum_line": 16,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/DisarmRandomMutationScript.cs",
+        "source_blob": "a9bb8a5d672efb25bace5b1bb4146af8b5ad2219",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "EatLightRandomMutationScript",
+        "enum_line": 17,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/EatLightRandomMutationScript.cs",
+        "source_blob": "3dc0a1806c20d8df04a02fd4bf64498ae616b3b4",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "FlatulentRandomMutationScript",
+        "enum_line": 18,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/FlatulentRandomMutationScript.cs",
+        "source_blob": "9fe651efdd235b266e6271d2ff09299d5f2e4f5b",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "HalluRandomMutationScript",
+        "enum_line": 19,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/HalluRandomMutationScript.cs",
+        "source_blob": "286eac449589525204705584b877458a35388d05",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "HpToSpRandomMutationScript",
+        "enum_line": 20,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/HpToSpRandomMutationScript.cs",
+        "source_blob": "01e8b20512174dc67345a6cad88611c57b2eb566",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "HypnoticGazeMutationScript",
+        "enum_line": 21,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/HypnoticGazeMutationScript.cs",
+        "source_blob": "48c510752011b6efa97d5cb0c34180450e5cdfdc",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "IlluminateMutationScript",
+        "enum_line": 22,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/IlluminateMutationScript.cs",
+        "source_blob": "a64fab4b114fe3fbe3d42cc1c65da58899efa941",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "InvulnRandomMutationScript",
+        "enum_line": 23,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/InvulnRandomMutationScript.cs",
+        "source_blob": "b4a466efcedf19bde2f337e9e455b2dd93d9d171",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "LaserEyesMutationScript",
+        "enum_line": 24,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/LaserEyesMutationScript.cs",
+        "source_blob": "9d5f42f4322d9ed9ab1bb1b11777b237a38a6738",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "NauseaRandomMutationScript",
+        "enum_line": 25,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/NauseaRandomMutationScript.cs",
+        "source_blob": "098974c5c10705a95ab2e0a0c051b50181d66769",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "NormalityRandomMutationScript",
+        "enum_line": 26,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/NormalityRandomMutationScript.cs",
+        "source_blob": "9eccb9a429a27c69e9e6b0a1801b1c88181e6c43",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "PolymorphSelfMutationScript",
+        "enum_line": 27,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/PolymorphSelfMutationScript.cs",
+        "source_blob": "961ebcfd5cce748c8d68ddb44edabe7b30bbc3c4",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "PolyWoundRandomMutationScript",
+        "enum_line": 28,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/PolyWoundRandomMutationScript.cs",
+        "source_blob": "9d970027f5a856ac738f034e20b3c5491c708fd0",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "ProdManaRandomMutationScript",
+        "enum_line": 29,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/ProdManaRandomMutationScript.cs",
+        "source_blob": "b752c570f9b9fe404dccf56cdf3dde5023d99134",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "RandomTeleportationRandomMutationScript",
+        "enum_line": 30,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/RandomTeleportationRandomMutationScript.cs",
+        "source_blob": "5394e70f23c0946a7fd5c3f5f56055fbfccf97dc",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "RawChaosRandomMutationScript",
+        "enum_line": 31,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/RawChaosRandomMutationScript.cs",
+        "source_blob": "44dafff8e28b29548b16492b47faea137cf52d8b",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "ResistElementsMutationScript",
+        "enum_line": 32,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/ResistElementsMutationScript.cs",
+        "source_blob": "5e8f8b4e056972fc5005babe68815b9c704420f9",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "SmellMetalMutationScript",
+        "enum_line": 33,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/SmellMetalMutationScript.cs",
+        "source_blob": "895839322b9ed982c092a1e70de75b30a544f1b2",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "SpeedFluxRandomMutationScript",
+        "enum_line": 34,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/SpeedFluxRandomMutationScript.cs",
+        "source_blob": "300c17e423ae5d7591a0e2e65df2bc6b1ec2b926",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "SpToHpRandomMutationScript",
+        "enum_line": 35,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/SpToHpRandomMutationScript.cs",
+        "source_blob": "a5683a36f03633141edcfaae2893d40e36f4d864",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "SwapPositionMutationScript",
+        "enum_line": 36,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/SwapPositionMutationScript.cs",
+        "source_blob": "30ed41eb13d61cf571c2301ef2748f8c42fb6b0e",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "TeleportAtWillMutationScript",
+        "enum_line": 37,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/TeleportAtWillMutationScript.cs",
+        "source_blob": "67c141dac75101e34f1a5813377d35c81b84f22b",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "WalkShadRandomMutationScript",
+        "enum_line": 38,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/WalkShadRandomMutationScript.cs",
+        "source_blob": "b7be3590e8ff47dc2bc56180d7ef6d5b7d6414a8",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "WarningRandomMutationScript",
+        "enum_line": 39,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/WarningRandomMutationScript.cs",
+        "source_blob": "bc87e8c3a5f45502651a617a009598241a6f627c",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "WastingRandomMutationScript",
+        "enum_line": 40,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/WastingRandomMutationScript.cs",
+        "source_blob": "b2b0c222c4863bdfb786394710beba1453552706",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "WeirdMindRandomMutationScript",
+        "enum_line": 41,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/WeirdMindRandomMutationScript.cs",
+        "source_blob": "18f331b39ac2b15308b42a2e39919ecc28e0f043",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "WraithRandomMutationScript",
+        "enum_line": 42,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/WraithRandomMutationScript.cs",
+        "source_blob": "3006a2a8f6ba455a4ccf1ce87f29302497b8c176",
+        "implementation_base": "UniversalScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "BanishMutationScript",
+        "enum_line": 59,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/BanishMutationScript.cs",
+        "source_blob": "884720bca0cad68e822919778e3e3d783b107c64",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "BerserkMutationScript",
+        "enum_line": 65,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/BerserkMutationScript.cs",
+        "source_blob": "4f9efe87cd4f47e50b48164ceefc69bdccdebea8",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "BrFireMutationScript",
+        "enum_line": 95,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/BrFireMutationScript.cs",
+        "source_blob": "a476ab3ab5d7c95e0131e16ce076f97c31adbbde",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "ColdTouchMutationScript",
+        "enum_line": 110,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/ColdTouchMutationScript.cs",
+        "source_blob": "7c16fb48b6d81aa950b64edb753acafee2459e57",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "DazzleMutationScript",
+        "enum_line": 138,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/DazzleMutationScript.cs",
+        "source_blob": "7ac5d46966dad8590897947235b30a0ae1126201",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "EarthquakeMutationScript",
+        "enum_line": 173,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/EarthquakeMutationScript.cs",
+        "source_blob": "f7ee3dc56d61b2c668bf25fb2c7b12beca559e6e",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "EatMagicMutationScript",
+        "enum_line": 186,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/EatMagicMutationScript.cs",
+        "source_blob": "dc720b76c7fad636d7e79362b135d02d70d35065",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "EatRockMutationScript",
+        "enum_line": 194,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/EatRockMutationScript.cs",
+        "source_blob": "897a694849c1d6fa34e87e6f1b882f9c41269daf",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "GrowMoldMutationScript",
+        "enum_line": 279,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/GrowMoldMutationScript.cs",
+        "source_blob": "a9dd1e7cfdb823f2fed3c5d44e41315804578ede",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "LauncherMutationScript",
+        "enum_line": 326,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/LauncherMutationScript.cs",
+        "source_blob": "cc62b3316cb2bb5b0c3eed9daf45bdeedf0acbed",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "MindBlastMutationScript",
+        "enum_line": 357,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/MindBlastMutationScript.cs",
+        "source_blob": "ed8544f44325353199c744fb007068a370db17ca",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "PanicHitMutationScript",
+        "enum_line": 380,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/PanicHitMutationScript.cs",
+        "source_blob": "d330af5d9b5889c93f04176bf7626913395731fa",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "RadiationMutationScript",
+        "enum_line": 433,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/RadiationMutationScript.cs",
+        "source_blob": "e38ed24bcd5c9fbf75dd598d698c6406065a4c72",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "ShriekMutationScript",
+        "enum_line": 507,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/ShriekMutationScript.cs",
+        "source_blob": "e6b91c92a04f6325276f8a7326000518781c153b",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "SpitAcidMutationScript",
+        "enum_line": 526,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/SpitAcidMutationScript.cs",
+        "source_blob": "00d0b6744c5b2dc04bf46708df2799466a3d2562",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "SterilityMutationScript",
+        "enum_line": 531,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/SterilityMutationScript.cs",
+        "source_blob": "a151f6c418436f40466ca54491d5592c36b6c103",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "TelekinesMutationScript",
+        "enum_line": 561,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/TelekinesMutationScript.cs",
+        "source_blob": "c56a2232f588c0ffb276c31b4d017f25a1afb43d",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      },
+      {
+        "name": "VampirismMutationScript",
+        "enum_line": 596,
+        "source_path": "AngbandOS.Core/Scripts/UniversalScripts/VampirismMutationScript.cs",
+        "source_blob": "3e7ec6200f30e9150fef4d6748f369770b5be54e",
+        "implementation_base": "ActiveMutationScript",
+        "disposition": "prewritten mutation behavior; internal concrete handler"
+      }
+    ]
+  }
 }

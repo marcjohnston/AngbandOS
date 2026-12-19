@@ -4320,7 +4320,7 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Classify the 451 mixed SystemScripts entries using typed caller and implementation evidence, keeping named content presets and internal helpers out. Then reconcile draft/index links and tracker before stopping."
+      "Classify 398 mixed SystemScripts entries using declaration and caller evidence. Then reconcile draft/index links and tracker before stopping."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4371,13 +4371,13 @@
       "wiki/api-reference/system-script-preset-scope-review.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/gameplay-random-generator-types.json",
-      "verified_at": "2026-12-19T14:22:56.196Z",
-      "new_types": 2,
-      "new_members": 14,
+      "source": "wiki/api-reference/system-script-preset-scope-review.json",
+      "verified_at": "2026-12-19T18:13:37.220Z",
+      "new_types": 0,
+      "new_members": 0,
       "type_count": 197,
       "member_count": 1981,
-      "scope": "Both public gameplay generator types verified, completing the scoped public-type source inventory. Excluded 132 named SystemScripts presets; 451 mixed entries remain to classify."
+      "scope": "Verified 53 internal mutation-script implementations behind public enum constants and recorded their rationale for exclusion from the framework contract reference. 398 mixed script keys remain."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",

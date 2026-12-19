@@ -7644,6 +7644,66 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6707&preview=true",
       "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Yanotavar",
+      "slug": "yanotavar",
+      "wp_id": 6710,
+      "disposition": "qa-draft-linked",
+      "author": "Hajo (h_malthaner)",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Hajo (h_malthaner)",
+      "current_version": "r005 (latest numbered package in the project archive)",
+      "release_date": "2013-05-07",
+      "release_date_precision": "Earliest dated public package in first-party files archive",
+      "last_maintained_date": "2013-06-11",
+      "last_maintenance_evidence": "SVN r27 and public package r005; source and package revisions are separate",
+      "classification": "Historical graphical fork with preserved source and game packages",
+      "parent_variant": "Angband 3.4.1 (r1 import statement; inherited README says 3.4.0)",
+      "official_website": "https://sourceforge.net/projects/yanotavar/",
+      "repository_url": "https://sourceforge.net/p/yanotavar/code/27/",
+      "github_repository": null,
+      "source_revision": "SVN r27",
+      "description": "An SDL-focused Angband fork published in 2013, with a custom display layer, torch-lit walls and basic sound.",
+      "notable_differences": [
+        "SDL display layer: The fork added its own display code and bitmap font drawing. Its source history also records torch-lit walls and a change to the on-screen Options button.",
+        "Cursor and sound: The June 2013 revision improved how the display handled the cursor and added basic sound support. The project described its gameplay changes as limited; the surviving evidence supports a display-focused fork rather than a major redesign of Angband’s progression."
+      ],
+      "sources": [
+        {
+          "label": "First-party project summary",
+          "url": "https://sourceforge.net/projects/yanotavar/"
+        },
+        {
+          "label": "Earliest numbered package (r001)",
+          "url": "https://sourceforge.net/projects/yanotavar/files/r001/"
+        },
+        {
+          "label": "Latest numbered package in the archive (r005)",
+          "url": "https://sourceforge.net/projects/yanotavar/files/r005/"
+        },
+        {
+          "label": "Source tree: original import and inherited README",
+          "url": "https://sourceforge.net/p/yanotavar/code/HEAD/tree/yanovatar_source/trunk/"
+        },
+        {
+          "label": "Source tree: rendering and torch-lit wall changes",
+          "url": "https://sourceforge.net/p/yanotavar/code/HEAD/tree/yanovatar_source/trunk/src/"
+        },
+        {
+          "label": "Source revision 27: cursor and sound",
+          "url": "https://sourceforge.net/p/yanotavar/code/27/"
+        },
+        {
+          "label": "Creator profile: Hajo (h_malthaner)",
+          "url": "https://sourceforge.net/u/h_malthaner/profile/"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/yanotavar.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6710&preview=true",
+      "last_checked": "2026-12-19"
     }
   ],
   "batch_1": {
@@ -7685,7 +7745,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T17:32:17.922Z",
+  "last_qa_verification": "2026-12-19T18:13:37.220Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -9001,6 +9061,21 @@
     ],
     "next": [
       "Review CAngband, iband, GeorgePits, Quenta and Yakband from Tangaria’s candidate table. Record other unsupported roster leads explicitly instead of inventing playable changes."
+    ]
+  },
+  "batch_77": {
+    "scope": "Verified Yanotavar from creator’s archival packages and SVN source",
+    "page_ids": [
+      6710
+    ],
+    "canonical_count": 163,
+    "sidebar_content_hash_at_write": "7a475c57d9247cbde89ed212e58e78e7f74acbac",
+    "verification": "Draft edit/template and rendered text, exact directory and sidebar readback; no binary launch",
+    "sources": [
+      "wiki/articles/angband-variants-directory/yanotavar.md"
+    ],
+    "next": [
+      "Recheck CAngband, iband, GeorgePits, Quenta, Yakband and other roster leads against original evidence."
     ]
   }
 }
