@@ -1,0 +1,1562 @@
+{
+  "scope": "Three public Interface enumerations with verified internal runtime links; ordinal values are not effect power, damage or duration. 74 declared members.",
+  "SourceCommitSha": "dc891b0e739073ca0afb516eb110124ac1e6cc9b",
+  "VerifiedCommitSha": "dc891b0e739073ca0afb516eb110124ac1e6cc9b",
+  "verified_against_dev_blobs_at": "e0868f2f73105f669e55c9c71f3dd02f87b0b452",
+  "standards": [
+    {
+      "path": "Markdowns/angbandos-master-standards-index.md",
+      "sha": "c522d4fc128cb66899096940590eecae63975886"
+    },
+    {
+      "path": "Markdowns/github-and-source-control-strategy.md",
+      "sha": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+    },
+    {
+      "path": "Markdowns/wiki-wordpress-rendering-standard.md",
+      "sha": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+    },
+    {
+      "path": "Markdowns/wiki-research-standards.md",
+      "sha": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
+    },
+    {
+      "path": "Markdowns/wiki-table-of-contents-standard.md",
+      "sha": "405893ae5ebc9c7723b92811e1a57448aa40fd32"
+    },
+    {
+      "path": "Markdowns/wiki-content-and-publishing-architecture.md",
+      "sha": "312576853f6d1408e5b682143a3c361baab4348c"
+    },
+    {
+      "path": "Markdowns/wiki-article-versioning.md",
+      "sha": "796f49f4d4b6588c3cdccac12c743364465161d0"
+    }
+  ],
+  "evidence": {
+    "AngbandOS.Interface/Enums/AttackEffectsEnum.cs": "97c37194f6e0f176b4aa019bfff46984e9bbdb78",
+    "AngbandOS.Interface/AngbandOS.Core.Interface.csproj": "85b639a9300b96113bfb717ab666275ca95fc9f5",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Singletons/AttackEffect.cs": "442d26cd1acc390c5cc733f02fe38f6657a6d502",
+    "AngbandOS.Core/AttackEffects/AcidAttackEffect.cs": "e3c7c373b2a1f772c79c0d8b2ae847dc119bc51b",
+    "AngbandOS.Core/AttackEffects/BlindAttackEffect.cs": "711cc67ca3ad37599339c74a33110563387866ab",
+    "AngbandOS.Core/AttackEffects/ColdAttackEffect.cs": "95f4592b0011d08d7543773e477b2db0db3f8f6c",
+    "AngbandOS.Core/AttackEffects/ConfuseAttackEffect.cs": "f2a2f79b4e3ad273dc9ff8f4b3014a7a15f3cccf",
+    "AngbandOS.Core/AttackEffects/DisenchantAttackEffect.cs": "c1202abe5c757c295e0042e0a8fdcbf1b6c28c13",
+    "AngbandOS.Core/AttackEffects/DrainStaffChargesAttackEffect.cs": "5f164725174b9a1688076c1e93e85a72a068a30d",
+    "AngbandOS.Core/AttackEffects/DrainWandChargesAttackEffect.cs": "61d90ee0a385101641fa5d8ae604a6fd4506a68b",
+    "AngbandOS.Core/AttackEffects/EatFoodAttackEffect.cs": "319569ac31f097a651aa8a2120b4c3e85642262b",
+    "AngbandOS.Core/AttackEffects/EatGoldAttackEffect.cs": "04ca3f0f1e2f7ef402680b831cd57cc934381e5e",
+    "AngbandOS.Core/AttackEffects/EatItemAttackEffect.cs": "da2577180f0d00f6b60386c6ee426eed770327f4",
+    "AngbandOS.Core/AttackEffects/EatLightAttackEffect.cs": "e3ed0a71465d93481d2ef676f7d7cc86d7e5cec2",
+    "AngbandOS.Core/AttackEffects/ElectricityAttackEffect.cs": "05fe384b2db070ef79c1bd504c2690042cd2a395",
+    "AngbandOS.Core/AttackEffects/Exp10AttackEffect.cs": "feeb616afa29384592e3e7d67eac36ed9554d6fa",
+    "AngbandOS.Core/AttackEffects/Exp20AttackEffect.cs": "b92b05cf00a88fa3dbb26f828065dbe54a79ddd5",
+    "AngbandOS.Core/AttackEffects/Exp40AttackEffect.cs": "2130ebd97f6c6ac70e322926031127ddce0caa5b",
+    "AngbandOS.Core/AttackEffects/Exp80AttackEffect.cs": "1ac2b7e12e6ce5bfde1a48c12d0bcefbbdc8d7b9",
+    "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs": "17eea178c53fd3a95f23cf4e4f2281075301bcdd",
+    "AngbandOS.Core/AttackEffects/FireAttackEffect.cs": "746760ffa3bd67a84f28941fe4adde38b15ff5fd",
+    "AngbandOS.Core/AttackEffects/HurtAttackEffect.cs": "5e3236cf1470f588ab7845fa039799de7189b797",
+    "AngbandOS.Core/AttackEffects/LoseAllAttackEffect.cs": "f5f793031ad4b49bdb48ae677336c77c83c82058",
+    "AngbandOS.Core/AttackEffects/LoseChaAttackEffect.cs": "e5a4d38bd7f950579570407e56a89587c37ee1dc",
+    "AngbandOS.Core/AttackEffects/LoseConAttackEffect.cs": "f396454d18fa4cff93ed0aa31ea8856c3109820b",
+    "AngbandOS.Core/AttackEffects/LoseDexAttackEffect.cs": "7f9c60c656e915da8a4b75e689a188f6d81db20d",
+    "AngbandOS.Core/AttackEffects/LoseIntAttackEffect.cs": "646485eba32e29150cc896928f2debc1de0308de",
+    "AngbandOS.Core/AttackEffects/LoseStrAttackEffect.cs": "3a45f1de9a3e040b4a5c01b7dad96cd5ccb29f66",
+    "AngbandOS.Core/AttackEffects/LoseWisAttackEffect.cs": "d01a1b7839d7672a2d164da4107ee9f89ef40fcf",
+    "AngbandOS.Core/AttackEffects/ParalyzeAttackEffect.cs": "c8dfc60bc1ac7d5e95ba68a9b34af464f0a41596",
+    "AngbandOS.Core/AttackEffects/PoisonAttackEffect.cs": "f492311da83f3b6e8c5b31122baddf9a772b702b",
+    "AngbandOS.Core/AttackEffects/ShatterAttackEffect.cs": "c3dcf55acc657293121b4b68133f1506c4b67720",
+    "AngbandOS.Core/AttackEffects/TerrifyAttackEffect.cs": "010016c8a29b8ae5bd0cc06d242c959971691516",
+    "AngbandOS.Interface/Enums/ItemEffectScriptsEnum.cs": "b451f4b7c0e63b6d21e86cf425cde24cf37619dd",
+    "AngbandOS.Core/Singletons/ItemEffect.cs": "114e86abdb8ef775b2366170a4a776442890b2a9",
+    "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs": "5c8162c2d35805bc380e343b3c70954edce59052",
+    "AngbandOS.Core/ItemEffects/AcidItemEffect.cs": "c75eed95d91e626569ae919d059aedb5d6d44090",
+    "AngbandOS.Core/ItemEffects/ChaosItemEffect.cs": "7a2f6134cd0fd5b9c3818a97aa94b915ee6a957e",
+    "AngbandOS.Core/ItemEffects/ColdItemEffect.cs": "b0127ec2c87ac82a423ff9502c9cc09bc4290510",
+    "AngbandOS.Core/ItemEffects/DestroyTrapItemEffect.cs": "27ebc0e4deb40b7e64a2a343bd076402c33a427c",
+    "AngbandOS.Core/ItemEffects/DestroyTrapOrDoorItemEffect.cs": "168647ffa3ff2ba4a31b713e8ab930799e75b1c6",
+    "AngbandOS.Core/ItemEffects/DisintegrateItemEffect.cs": "0a9b9c1951f48ed7401ee0366ac550b2189ab6eb",
+    "AngbandOS.Core/ItemEffects/ElectricityItemEffect.cs": "6327b6015eafe0af6533cdf3b80eee38e4aa3c83",
+    "AngbandOS.Core/ItemEffects/ExplodeItemEffect.cs": "4c3ac8f461a77ad6bc6fa5bb16bf9521bc1520cf",
+    "AngbandOS.Core/ItemEffects/FireItemEffect.cs": "1bdabbe74a47fad456f672df8b853a8e7bda0885",
+    "AngbandOS.Core/ItemEffects/ForceItemEffect.cs": "df4dde043961f2cf0bdc9687c2af2232a3859cf0",
+    "AngbandOS.Core/ItemEffects/HellfireItemEffect.cs": "f4dac3478957bd41c297c038544f7b0e250d380f",
+    "AngbandOS.Core/ItemEffects/HolyFireItemEffect.cs": "0d5ef66d1ebe4bcd402e0bc639937a5954a89de9",
+    "AngbandOS.Core/ItemEffects/IceItemEffect.cs": "fb378f65404d8e937f6d67bc65c885be1b8ce96c",
+    "AngbandOS.Core/ItemEffects/ManaItemEffect.cs": "003958c1fbceb498426e29b995daecfec8b778a7",
+    "AngbandOS.Core/ItemEffects/MeteorItemEffect.cs": "100ae317f9997f7247f76b695593461f5b84c384",
+    "AngbandOS.Core/ItemEffects/PlasmaItemEffect.cs": "029b86ac695ab781b7614f051909479b53e8b15b",
+    "AngbandOS.Core/ItemEffects/SoundItemEffect.cs": "a24ca44d9eff248e190c599a575e3ff85b44e36a",
+    "AngbandOS.Core/ItemEffects/UnnoticedItemEffect.cs": "cfc7ac13f3f159b6526ca8ab4fd20aff966c3f9a",
+    "AngbandOS.Core/ItemEffects/WizardBoltItemEffect.cs": "6fdad5ab378ca194f7cad92c271704592661e619",
+    "AngbandOS.Interface/Enums/TimersEnum.cs": "f2c7cb8ec9d3f8f1277335379591fc54b9e46ca6",
+    "AngbandOS.Core/Singletons/Timer.cs": "e3fa857f209addb4e45511dc403e6e6e6efa379f",
+    "AngbandOS.Core/Timers/AcidResistanceTimer.cs": "9b372e79756a4c5dedde4e579d1807770c058a4e",
+    "AngbandOS.Core/Timers/BleedingTimer.cs": "e0da7905163d65b813b29e3672b60f149bc9ceb1",
+    "AngbandOS.Core/Timers/BlessingTimer.cs": "0407397ebcfbda88c57266e2262be8f77f00916d",
+    "AngbandOS.Core/Timers/BlindnessTimer.cs": "4fba369b9ec15b5bf94fe085adffd5b80c994153",
+    "AngbandOS.Core/Timers/ColdResistanceTimer.cs": "9d8d706680b1e7e3604cb8b3be52d9924975165a",
+    "AngbandOS.Core/Timers/ConfusingTimer.cs": "daee26e3b26601fcb23b769e402d346efe0a4a74",
+    "AngbandOS.Core/Timers/EtherealnessTimer.cs": "5bc9c73ae0dc2bc31cef1664cf27695bf26580d0",
+    "AngbandOS.Core/Timers/FearTimer.cs": "f57364c427ac7d8809467d624452611368a771f5",
+    "AngbandOS.Core/Timers/FireResistanceTimer.cs": "4056410c6612dc86fb5827f86fc647594f0eeb3b",
+    "AngbandOS.Core/Timers/HallucinatingTimer.cs": "58b42d96a5161c8a5d978fbd663e98434f35e4be",
+    "AngbandOS.Core/Timers/HasteTimer.cs": "8433bb38d04246d72f7d137c07aa8ee8ee78e70c",
+    "AngbandOS.Core/Timers/HeroismTimer.cs": "b1b8bbd1196f8bde1e433ca0fb41f42faf86c38c",
+    "AngbandOS.Core/Timers/InfravisionTimer.cs": "03e00f22288a641b52854fdcf2ebc85b5ab8ebb6",
+    "AngbandOS.Core/Timers/InvulnerabilityTimer.cs": "a8d927b467e21c6fac709954f213b12dc76b47a5",
+    "AngbandOS.Core/Timers/LightningResistanceTimer.cs": "3c42c00bc69242af59fff37a8f72cb39845e52ba",
+    "AngbandOS.Core/Timers/ParalysisTimer.cs": "6878218f11fd5a9b493ca363883acee96dd32a68",
+    "AngbandOS.Core/Timers/PoisoningTimer.cs": "6d1649df8b5a7c5965afa0b936c04b820c476baa",
+    "AngbandOS.Core/Timers/PoisonResistanceTimer.cs": "668f70be8c663aa5f94e1e760a972c08c9fe543b",
+    "AngbandOS.Core/Timers/ProtectionFromEvilTimer.cs": "34deffc11f97056fa8e164faf05f96822ac41976",
+    "AngbandOS.Core/Timers/SeeInvisibilityTimer.cs": "1d8ada89a129a6965cec42b82e54fedc730b1044",
+    "AngbandOS.Core/Timers/SlowTimer.cs": "484c8b36a571824cf4280b5619884c453c09ff82",
+    "AngbandOS.Core/Timers/StoneskinTimer.cs": "4a8fddc5102ef4cfe40e2b34e3992890f51c0825",
+    "AngbandOS.Core/Timers/StunningTimer.cs": "eb9b882dbd31e6b1f36b3030b6cfe75753a9de15",
+    "AngbandOS.Core/Timers/TelepathyTimer.cs": "db6c4f0a28bd4a4683ff0a377e13c6a487cba672"
+  },
+  "findings": [
+    "AttackEffectsEnum names concrete handlers and one abstract experience-drain base. Despite distinct labels, the shared experience-loss body uses a 10d6 roll for each variant.",
+    "ItemEffectScriptsEnum separates item processing from terrain or actor handling. Its default binds the no-op item effect; the closed trapped container check is the same in both trap-related item handlers.",
+    "TimersEnum has no concrete Core class named SuperheroismTimer in the verified tree. The timer return flag distinguishes activation or expiration from active-band severity increases."
+  ],
+  "types": [
+    {
+      "title": "AttackEffectsEnum",
+      "slug": "attackeffectsenum",
+      "decl": "public enum AttackEffectsEnum",
+      "path": "AngbandOS.Interface/Enums/AttackEffectsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "97c37194f6e0f176b4aa019bfff46984e9bbdb78",
+      "summary": "Names engine handlers for the effect phase of a monster attack.",
+      "remarks": "The numeric enum value is a declaration ordinal, not attack power or damage. The engine has distinct player-facing and monster-facing dispatch methods; a subclass may inherit the default no-op monster route, or set a projectile instead. One declaration names an abstract base rather than a standalone implementation.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/AttackEffectsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L314",
+          "Engine index registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/AttackEffect.cs#L9",
+          "Runtime base contract"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/AcidAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/BlindAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/ColdAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/ConfuseAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/DisenchantAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/DrainStaffChargesAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/DrainWandChargesAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/EatFoodAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/EatGoldAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/EatItemAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/EatLightAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/ElectricityAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/Exp10AttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/Exp20AttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/Exp40AttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/Exp80AttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/FireAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/HurtAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/LoseAllAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/LoseChaAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/LoseConAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/LoseDexAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/LoseIntAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/LoseStrAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/LoseWisAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/ParalyzeAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/PoisonAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/ShatterAttackEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/AttackEffects/TerrifyAttackEffect.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AcidAttackEffect",
+          "signature": "AcidAttackEffect",
+          "anchor": "acidattackeffect",
+          "line": 11,
+          "value": 0,
+          "description": "Display description: “shoot acid”. Handler power: 0. Uses an acid projectile for the monster-facing route.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/AcidAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "BlindAttackEffect",
+          "signature": "BlindAttackEffect",
+          "anchor": "blindattackeffect",
+          "line": 12,
+          "value": 1,
+          "description": "Display description: “blind”. Handler power: 2.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/BlindAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ColdAttackEffect",
+          "signature": "ColdAttackEffect",
+          "anchor": "coldattackeffect",
+          "line": 13,
+          "value": 2,
+          "description": "Display description: “freeze”. Handler power: 10. The monster-facing route sets ColdProjectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/ColdAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ConfuseAttackEffect",
+          "signature": "ConfuseAttackEffect",
+          "anchor": "confuseattackeffect",
+          "line": 14,
+          "value": 3,
+          "description": "Display description: “confuse”. Handler power: 10. The monster-facing route sets ConfusionProjectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/ConfuseAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DisenchantAttackEffect",
+          "signature": "DisenchantAttackEffect",
+          "anchor": "disenchantattackeffect",
+          "line": 15,
+          "value": 4,
+          "description": "Display description: “disenchant”. Handler power: 20. The monster-facing route sets DisenchantProjectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/DisenchantAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DrainStaffChargesAttackEffect",
+          "signature": "DrainStaffChargesAttackEffect",
+          "anchor": "drainstaffchargesattackeffect",
+          "line": 16,
+          "value": 5,
+          "description": "Display description: “drain charges”. Handler power: 15. Attempts to drain staff charges from inventory.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/DrainStaffChargesAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DrainWandChargesAttackEffect",
+          "signature": "DrainWandChargesAttackEffect",
+          "anchor": "drainwandchargesattackeffect",
+          "line": 17,
+          "value": 6,
+          "description": "Display description: “drain charges”. Handler power: 15. Attempts to drain wand charges from inventory.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/DrainWandChargesAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "EatFoodAttackEffect",
+          "signature": "EatFoodAttackEffect",
+          "anchor": "eatfoodattackeffect",
+          "line": 18,
+          "value": 7,
+          "description": "Display description: “eat your food”. Handler power: 5.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/EatFoodAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "EatGoldAttackEffect",
+          "signature": "EatGoldAttackEffect",
+          "anchor": "eatgoldattackeffect",
+          "line": 19,
+          "value": 8,
+          "description": "Display description: “steal gold”. Handler power: 5.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/EatGoldAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "EatItemAttackEffect",
+          "signature": "EatItemAttackEffect",
+          "anchor": "eatitemattackeffect",
+          "line": 20,
+          "value": 9,
+          "description": "Display description: “steal items”. Handler power: 5.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/EatItemAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "EatLightAttackEffect",
+          "signature": "EatLightAttackEffect",
+          "anchor": "eatlightattackeffect",
+          "line": 21,
+          "value": 10,
+          "description": "Display description: “absorb light”. Handler power: 5.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/EatLightAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ElectricityAttackEffect",
+          "signature": "ElectricityAttackEffect",
+          "anchor": "electricityattackeffect",
+          "line": 22,
+          "value": 11,
+          "description": "Display description: “electrocute”. Handler power: 10. The monster-facing route sets ElectricityProjectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/ElectricityAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Exp10AttackEffect",
+          "signature": "Exp10AttackEffect",
+          "anchor": "exp10attackeffect",
+          "line": 23,
+          "value": 12,
+          "description": "Display description: “lower experience (by 10d6+)”. Handler power: 5. Concrete tier; shares the base player drain calculation.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/Exp10AttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Exp20AttackEffect",
+          "signature": "Exp20AttackEffect",
+          "anchor": "exp20attackeffect",
+          "line": 24,
+          "value": 13,
+          "description": "Display description: “lower experience (by 20d6+)”. Handler power: 5. The display label says 20d6+, but the shared player handler rolls 10d6, not the declared tier’s dice count.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/Exp20AttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Exp40AttackEffect",
+          "signature": "Exp40AttackEffect",
+          "anchor": "exp40attackeffect",
+          "line": 25,
+          "value": 14,
+          "description": "Display description: “lower experience (by 40d6+)”. Handler power: 5. The display label says 40d6+, but the shared player handler rolls 10d6, not the declared tier’s dice count.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/Exp40AttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Exp80AttackEffect",
+          "signature": "Exp80AttackEffect",
+          "anchor": "exp80attackeffect",
+          "line": 26,
+          "value": 15,
+          "description": "Display description: “lower experience (by 80d6+)”. Handler power: 5. The display label says 80d6+, but the shared player handler rolls 10d6, not the declared tier’s dice count.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/Exp80AttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ExpAttackEffect",
+          "signature": "ExpAttackEffect",
+          "anchor": "expattackeffect",
+          "line": 27,
+          "value": 16,
+          "description": "Abstract base for the experience-loss handlers; not a concrete singleton. Its monster-facing handler selects a nether projectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "FireAttackEffect",
+          "signature": "FireAttackEffect",
+          "anchor": "fireattackeffect",
+          "line": 28,
+          "value": 17,
+          "description": "Display description: “burn”. Handler power: 10. The monster-facing route sets FireProjectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/FireAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HurtAttackEffect",
+          "signature": "HurtAttackEffect",
+          "anchor": "hurtattackeffect",
+          "line": 29,
+          "value": 18,
+          "description": "Display description: “attack”. Handler power: 60.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/HurtAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LoseAllAttackEffect",
+          "signature": "LoseAllAttackEffect",
+          "anchor": "loseallattackeffect",
+          "line": 30,
+          "value": 19,
+          "description": "Display description: “reduce all stats”. Handler power: 2.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/LoseAllAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LoseChaAttackEffect",
+          "signature": "LoseChaAttackEffect",
+          "anchor": "losechaattackeffect",
+          "line": 31,
+          "value": 20,
+          "description": "Display description: “reduce charisma”. Handler power: 0.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/LoseChaAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LoseConAttackEffect",
+          "signature": "LoseConAttackEffect",
+          "anchor": "loseconattackeffect",
+          "line": 32,
+          "value": 21,
+          "description": "Display description: “reduce constitution”. Handler power: 0.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/LoseConAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LoseDexAttackEffect",
+          "signature": "LoseDexAttackEffect",
+          "anchor": "losedexattackeffect",
+          "line": 33,
+          "value": 22,
+          "description": "Display description: “reduce dexterity”. Handler power: 0.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/LoseDexAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LoseIntAttackEffect",
+          "signature": "LoseIntAttackEffect",
+          "anchor": "loseintattackeffect",
+          "line": 34,
+          "value": 23,
+          "description": "Display description: “reduce intelligence”. Handler power: 0.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/LoseIntAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LoseStrAttackEffect",
+          "signature": "LoseStrAttackEffect",
+          "anchor": "losestrattackeffect",
+          "line": 35,
+          "value": 24,
+          "description": "Display description: “reduce strength”. Handler power: 0.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/LoseStrAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LoseWisAttackEffect",
+          "signature": "LoseWisAttackEffect",
+          "anchor": "losewisattackeffect",
+          "line": 36,
+          "value": 25,
+          "description": "Display description: “reduce wisdom”. Handler power: 0.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/LoseWisAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ParalyzeAttackEffect",
+          "signature": "ParalyzeAttackEffect",
+          "anchor": "paralyzeattackeffect",
+          "line": 37,
+          "value": 26,
+          "description": "Display description: “paralyze”. Handler power: 2. The monster-facing route sets OldSleepProjectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/ParalyzeAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "PoisonAttackEffect",
+          "signature": "PoisonAttackEffect",
+          "anchor": "poisonattackeffect",
+          "line": 38,
+          "value": 27,
+          "description": "Display description: “poison”. Handler power: 5. The monster-facing route sets PoisonGasProjectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/PoisonAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ShatterAttackEffect",
+          "signature": "ShatterAttackEffect",
+          "anchor": "shatterattackeffect",
+          "line": 39,
+          "value": 28,
+          "description": "Display description: “shatter”. Handler power: 60.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/ShatterAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "TerrifyAttackEffect",
+          "signature": "TerrifyAttackEffect",
+          "anchor": "terrifyattackeffect",
+          "line": 40,
+          "value": 29,
+          "description": "Display description: “terrify”. Handler power: 10. The monster-facing route sets TurnAllProjectile.",
+          "source_links": [
+            [
+              "AngbandOS.Core/AttackEffects/TerrifyAttackEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        }
+      ],
+      "id": 6503,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6503&preview=true"
+    },
+    {
+      "title": "ItemEffectScriptsEnum",
+      "slug": "itemeffectscriptsenum",
+      "decl": "public enum ItemEffectScriptsEnum",
+      "path": "AngbandOS.Interface/Enums/ItemEffectScriptsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "b451f4b7c0e63b6d21e86cf425cde24cf37619dd",
+      "summary": "Names engine handlers for items on grids affected by a projectile.",
+      "remarks": "The projectile configuration stores a binding key as a string. The default names the no-op handler. The item-effect pass iterates items at the selected grid and reports whether any item effect was obvious. Terrain and living actors are treated separately.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/ItemEffectScriptsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L327",
+          "Engine index registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemEffect.cs#L9",
+          "Runtime base contract"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs#L15",
+          "Projectile binding default"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/AcidItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/ChaosItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/ColdItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/DestroyTrapItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/DestroyTrapOrDoorItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/DisintegrateItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/ElectricityItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/ExplodeItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/FireItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/ForceItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/HellfireItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/HolyFireItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/IceItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/ManaItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/MeteorItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/PlasmaItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/SoundItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/UnnoticedItemEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/ItemEffects/WizardBoltItemEffect.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AcidItemEffect",
+          "signature": "AcidItemEffect",
+          "anchor": "aciditemeffect",
+          "line": 11,
+          "value": 0,
+          "description": "Checks acid vulnerability; acid-ignore and artifacts protect eligible items.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/AcidItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ChaosItemEffect",
+          "signature": "ChaosItemEffect",
+          "anchor": "chaositemeffect",
+          "line": 12,
+          "value": 1,
+          "description": "Tests each item; artifacts and items with chaos resistance are protected.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/ChaosItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ColdItemEffect",
+          "signature": "ColdItemEffect",
+          "anchor": "colditemeffect",
+          "line": 13,
+          "value": 2,
+          "description": "Checks cold vulnerability; cold-ignore and artifacts protect eligible items.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/ColdItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DestroyTrapItemEffect",
+          "signature": "DestroyTrapItemEffect",
+          "anchor": "destroytrapitemeffect",
+          "line": 14,
+          "value": 3,
+          "description": "Disarms and identifies a closed trapped container. This item pass does not change terrain.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/DestroyTrapItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DestroyTrapOrDoorItemEffect",
+          "signature": "DestroyTrapOrDoorItemEffect",
+          "anchor": "destroytrapordooritemeffect",
+          "line": 15,
+          "value": 4,
+          "description": "Disarms and identifies a closed trapped container, just like the trap-only item pass. Any door effect is separate.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/DestroyTrapOrDoorItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DisintegrateItemEffect",
+          "signature": "DisintegrateItemEffect",
+          "anchor": "disintegrateitemeffect",
+          "line": 16,
+          "value": 5,
+          "description": "Deletes non-artifact items on the grid.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/DisintegrateItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ElectricityItemEffect",
+          "signature": "ElectricityItemEffect",
+          "anchor": "electricityitemeffect",
+          "line": 17,
+          "value": 6,
+          "description": "Checks electricity vulnerability; electricity-ignore and artifacts protect eligible items.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/ElectricityItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ExplodeItemEffect",
+          "signature": "ExplodeItemEffect",
+          "anchor": "explodeitemeffect",
+          "line": 18,
+          "value": 7,
+          "description": "Shatters items marked vulnerable to cold unless they are artifacts; this handler does not check the cold-ignore flag.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/ExplodeItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "FireItemEffect",
+          "signature": "FireItemEffect",
+          "anchor": "fireitemeffect",
+          "line": 19,
+          "value": 8,
+          "description": "Checks fire vulnerability; fire-ignore and artifacts protect eligible items.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/FireItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ForceItemEffect",
+          "signature": "ForceItemEffect",
+          "anchor": "forceitemeffect",
+          "line": 20,
+          "value": 9,
+          "description": "Shatters items marked vulnerable to cold unless they are artifacts; this handler does not check the cold-ignore flag.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/ForceItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HellfireItemEffect",
+          "signature": "HellfireItemEffect",
+          "anchor": "hellfireitemeffect",
+          "line": 21,
+          "value": 10,
+          "description": "Targets cursed items and preserves artifacts.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/HellfireItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HolyFireItemEffect",
+          "signature": "HolyFireItemEffect",
+          "anchor": "holyfireitemeffect",
+          "line": 22,
+          "value": 11,
+          "description": "Targets cursed items and preserves artifacts.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/HolyFireItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "IceItemEffect",
+          "signature": "IceItemEffect",
+          "anchor": "iceitemeffect",
+          "line": 23,
+          "value": 12,
+          "description": "Shatters items marked vulnerable to cold unless they are artifacts; this handler does not check the cold-ignore flag.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/IceItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ManaItemEffect",
+          "signature": "ManaItemEffect",
+          "anchor": "manaitemeffect",
+          "line": 24,
+          "value": 13,
+          "description": "Deletes non-artifact items on the grid.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/ManaItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "MeteorItemEffect",
+          "signature": "MeteorItemEffect",
+          "anchor": "meteoritemeffect",
+          "line": 25,
+          "value": 14,
+          "description": "Checks fire and cold vulnerability. A matching ignore flag for either vulnerability, or artifact status, protects the item.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/MeteorItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "PlasmaItemEffect",
+          "signature": "PlasmaItemEffect",
+          "anchor": "plasmaitemeffect",
+          "line": 26,
+          "value": 15,
+          "description": "Checks fire and electricity vulnerability. A matching ignore flag for either vulnerability, or artifact status, protects the item.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/PlasmaItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "SoundItemEffect",
+          "signature": "SoundItemEffect",
+          "anchor": "sounditemeffect",
+          "line": 27,
+          "value": 16,
+          "description": "Shatters items marked vulnerable to cold unless they are artifacts; this handler does not check the cold-ignore flag.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/SoundItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "UnnoticedItemEffect",
+          "signature": "UnnoticedItemEffect",
+          "anchor": "unnoticeditemeffect",
+          "line": 28,
+          "value": 17,
+          "description": "Inherits the no-op item handler, which returns false.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/UnnoticedItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "WizardBoltItemEffect",
+          "signature": "WizardBoltItemEffect",
+          "anchor": "wizardboltitemeffect",
+          "line": 29,
+          "value": 18,
+          "description": "Deletes non-artifact items on the grid.",
+          "source_links": [
+            [
+              "AngbandOS.Core/ItemEffects/WizardBoltItemEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        }
+      ],
+      "id": 6504,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6504&preview=true"
+    },
+    {
+      "title": "TimersEnum",
+      "slug": "timersenum",
+      "decl": "public enum TimersEnum",
+      "path": "AngbandOS.Interface/Enums/TimersEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "f2c7cb8ec9d3f8f1277335379591fc54b9e46ca6",
+      "summary": "Names built-in engine timer keys for temporary effects and conditions.",
+      "remarks": "The enum stores keys, not durations or percentages. The engine timer clamps values to the permitted range. Most timers have a single active band; some conditions override severity and recovery. A severity increase can emit a message, although the base return value signals the start or end of an effect, not every increase.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/TimersEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L347",
+          "Engine index registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Timer.cs#L9",
+          "Runtime base contract"
+        ],
+        [
+          "AngbandOS.Core/Timers/AcidResistanceTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/BleedingTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/BlessingTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/BlindnessTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/ColdResistanceTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/ConfusingTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/EtherealnessTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/FearTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/FireResistanceTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/HallucinatingTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/HasteTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/HeroismTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/InfravisionTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/InvulnerabilityTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/LightningResistanceTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/ParalysisTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/PoisoningTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/PoisonResistanceTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/ProtectionFromEvilTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/SeeInvisibilityTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/SlowTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/StoneskinTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/StunningTimer.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Timers/TelepathyTimer.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AcidResistanceTimer",
+          "signature": "AcidResistanceTimer",
+          "anchor": "acidresistancetimer",
+          "line": 11,
+          "value": 0,
+          "description": "On activation, reports: “You feel resistant to acid!”",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/AcidResistanceTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "BleedingTimer",
+          "signature": "BleedingTimer",
+          "anchor": "bleedingtimer",
+          "line": 12,
+          "value": 1,
+          "description": "Uses seven severity bands. A mortal wound above 1,000 does not recover through the regular world tick. Race-level bleeding immunity clears the effect.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/BleedingTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "BlessingTimer",
+          "signature": "BlessingTimer",
+          "anchor": "blessingtimer",
+          "line": 13,
+          "value": 2,
+          "description": "On activation, reports: “You feel righteous!” Schedules update bonuses updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/BlessingTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "BlindnessTimer",
+          "signature": "BlindnessTimer",
+          "anchor": "blindnesstimer",
+          "line": 14,
+          "value": 3,
+          "description": "On activation, reports: “You are blind!” Schedules remove light, remove view, update light, update view, update monsters updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/BlindnessTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ColdResistanceTimer",
+          "signature": "ColdResistanceTimer",
+          "anchor": "coldresistancetimer",
+          "line": 15,
+          "value": 4,
+          "description": "On activation, reports: “You feel resistant to cold!”",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/ColdResistanceTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ConfusingTimer",
+          "signature": "ConfusingTimer",
+          "anchor": "confusingtimer",
+          "line": 16,
+          "value": 5,
+          "description": "On activation, reports: “You are confused!”",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/ConfusingTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "EtherealnessTimer",
+          "signature": "EtherealnessTimer",
+          "anchor": "etherealnesstimer",
+          "line": 17,
+          "value": 6,
+          "description": "On activation, reports: “You leave the physical world and turn into a wraith-being!” Schedules update monsters, update bonuses updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/EtherealnessTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "FearTimer",
+          "signature": "FearTimer",
+          "anchor": "feartimer",
+          "line": 18,
+          "value": 7,
+          "description": "On activation, reports: “You are terrified!”",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/FearTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "FireResistanceTimer",
+          "signature": "FireResistanceTimer",
+          "anchor": "fireresistancetimer",
+          "line": 19,
+          "value": 8,
+          "description": "On activation, reports: “You feel resistant to fire!”",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/FireResistanceTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HallucinatingTimer",
+          "signature": "HallucinatingTimer",
+          "anchor": "hallucinatingtimer",
+          "line": 20,
+          "value": 9,
+          "description": "On activation, reports: “Oh, wow! Everything looks so cosmic now!” Schedules update monsters updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/HallucinatingTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HasteTimer",
+          "signature": "HasteTimer",
+          "anchor": "hastetimer",
+          "line": 21,
+          "value": 10,
+          "description": "On activation, reports: “You feel yourself moving faster!” Schedules update bonuses updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/HasteTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HeroismTimer",
+          "signature": "HeroismTimer",
+          "anchor": "heroismtimer",
+          "line": 22,
+          "value": 11,
+          "description": "On activation, reports: “You feel like a hero!” Schedules update bonuses, update health updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/HeroismTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "InfravisionTimer",
+          "signature": "InfravisionTimer",
+          "anchor": "infravisiontimer",
+          "line": 23,
+          "value": 12,
+          "description": "On activation, reports: “Your eyes begin to tingle!” Schedules update bonuses, update monsters updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/InfravisionTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "InvulnerabilityTimer",
+          "signature": "InvulnerabilityTimer",
+          "anchor": "invulnerabilitytimer",
+          "line": 24,
+          "value": 13,
+          "description": "On activation, reports: “Invulnerability!” Schedules update monsters, update bonuses updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/InvulnerabilityTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LightningResistanceTimer",
+          "signature": "LightningResistanceTimer",
+          "anchor": "lightningresistancetimer",
+          "line": 25,
+          "value": 14,
+          "description": "On activation, reports: “You feel resistant to electricity!”",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/LightningResistanceTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ParalysisTimer",
+          "signature": "ParalysisTimer",
+          "anchor": "paralysistimer",
+          "line": 26,
+          "value": 15,
+          "description": "On activation, reports: “You are paralyzed!” Schedules redraw state updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/ParalysisTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "PoisoningTimer",
+          "signature": "PoisoningTimer",
+          "anchor": "poisoningtimer",
+          "line": 27,
+          "value": 16,
+          "description": "Uses Constitution recovery for duration reduction during world ticks.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/PoisoningTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "PoisonResistanceTimer",
+          "signature": "PoisonResistanceTimer",
+          "anchor": "poisonresistancetimer",
+          "line": 28,
+          "value": 17,
+          "description": "On activation, reports: “You feel resistant to poison!”",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/PoisonResistanceTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ProtectionFromEvilTimer",
+          "signature": "ProtectionFromEvilTimer",
+          "anchor": "protectionfromeviltimer",
+          "line": 29,
+          "value": 18,
+          "description": "On activation, reports: “You feel safe from evil!”",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/ProtectionFromEvilTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "SeeInvisibilityTimer",
+          "signature": "SeeInvisibilityTimer",
+          "anchor": "seeinvisibilitytimer",
+          "line": 30,
+          "value": 19,
+          "description": "On activation, reports: “Your eyes feel very sensitive!” Schedules update bonuses, update monsters updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/SeeInvisibilityTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "SlowTimer",
+          "signature": "SlowTimer",
+          "anchor": "slowtimer",
+          "line": 31,
+          "value": 20,
+          "description": "On activation, reports: “You feel yourself moving slower!” Schedules update bonuses updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/SlowTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "StoneskinTimer",
+          "signature": "StoneskinTimer",
+          "anchor": "stoneskintimer",
+          "line": 32,
+          "value": 21,
+          "description": "On activation, reports: “Your skin turns to stone.” Schedules update bonuses updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/StoneskinTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "StunningTimer",
+          "signature": "StunningTimer",
+          "anchor": "stunningtimer",
+          "line": 33,
+          "value": 22,
+          "description": "Uses three positive severity bands. Constitution recovery determines duration reduction during world ticks.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/StunningTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "SuperheroismTimer",
+          "signature": "SuperheroismTimer",
+          "anchor": "superheroismtimer",
+          "line": 34,
+          "value": 23,
+          "description": "Declared enum value. No same-named concrete Core timer is present at the verified commit; do not assume this name resolves.",
+          "source_links": []
+        },
+        {
+          "title": "TelepathyTimer",
+          "signature": "TelepathyTimer",
+          "anchor": "telepathytimer",
+          "line": 35,
+          "value": 24,
+          "description": "On activation, reports: “You feel your consciousness expand!” Schedules update bonuses, update monsters updates.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Timers/TelepathyTimer.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        }
+      ],
+      "id": 6505,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6505&preview=true"
+    }
+  ],
+  "navigation": {
+    "hash": "d000d21cb66cfc777ad53c19abc267bb79fde0f6",
+    "linked": [
+      6503,
+      6504,
+      6505
+    ],
+    "index": 4613
+  }
+}
