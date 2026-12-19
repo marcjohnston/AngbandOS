@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T20:36:56.023Z",
+  "verified_at": "2026-12-19T21:12:37.959Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "ca16aa97deee39f02c51f69a82f5dd9bd485d196",
+    "sidebar_hash": "fedee8594d7a2720ffbc5f857b8189fdb387874d",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "ca16aa97deee39f02c51f69a82f5dd9bd485d196"
+    "sidebar_content_hash": "fedee8594d7a2720ffbc5f857b8189fdb387874d"
   },
   "legacy_templates": {
     "888": "article",
@@ -4170,9 +4170,9 @@
         "assembly": "AngbandOS.Core.Interface",
         "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6631&preview=true",
         "status": "draft",
-        "members": 156,
+        "members": 182,
         "declared_members": 660,
-        "coverage_scope": "156 of 660 keys documented; 394 named presets and internal helpers excluded; 110 unreviewed.",
+        "coverage_scope": "182 of 660 keys documented; 478 named presets and internal helpers excluded; none unreviewed.",
         "source_artifact": "wiki/api-reference/system-script-player-command-keys.json",
         "SourceCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
         "VerifiedCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
@@ -4216,7 +4216,7 @@
           "AngbandOS.Interface/AngbandOS.Core.Interface.csproj"
         ],
         "supplemental_source_artifact": "wiki/api-reference/system-script-utility-and-view-keys.json",
-        "supplemental_verified_commit": "4dcb667f78f902a9599d7920959509cf6b9245a4",
+        "supplemental_verified_commit": "5191aef61bc9ca251705273efb2aca45757acc35",
         "supplemental_source_artifacts": [
           "wiki/api-reference/system-script-utility-and-view-keys.json",
           "wiki/api-reference/core-result-enums-and-reusable-world-keys.json",
@@ -4226,11 +4226,12 @@
           "wiki/api-reference/system-script-monster-spell-followups.json",
           "wiki/api-reference/system-script-store-equipment-and-display-keys.json",
           "wiki/api-reference/system-script-travel-item-and-map-keys.json",
-          "wiki/api-reference/system-script-detection-lighting-and-services.json"
+          "wiki/api-reference/system-script-detection-lighting-and-services.json",
+          "wiki/api-reference/system-script-final-contracts-and-exclusions.json"
         ],
         "preset_scope_artifact": "wiki/api-reference/system-script-preset-scope-review.json",
-        "excluded_preset_members": 394,
-        "remaining_mixed_members": 110
+        "excluded_preset_members": 478,
+        "remaining_mixed_members": 0
       },
       {
         "title": "DestroysContentsEnum",
@@ -4326,9 +4327,7 @@
       "accessible_member_declarations": 1427,
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
-    "next": [
-      "Review the remaining 110 mixed keys, then verify the Framework API Reference index/sidebar and reconcile scoped counts before stopping."
-    ],
+    "next": [],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
       "https://dotnet.github.io/docfx/reference/docfx-json-reference.html",
@@ -4380,16 +4379,17 @@
       "wiki/api-reference/system-script-monster-spell-followups.json",
       "wiki/api-reference/system-script-store-equipment-and-display-keys.json",
       "wiki/api-reference/system-script-travel-item-and-map-keys.json",
-      "wiki/api-reference/system-script-detection-lighting-and-services.json"
+      "wiki/api-reference/system-script-detection-lighting-and-services.json",
+      "wiki/api-reference/system-script-final-contracts-and-exclusions.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/system-script-detection-lighting-and-services.json",
-      "verified_at": "2026-12-19T20:36:56.023Z",
+      "source": "wiki/api-reference/system-script-final-contracts-and-exclusions.json",
+      "verified_at": "2026-12-19T21:12:37.959Z",
       "new_types": 0,
-      "new_members": 22,
+      "new_members": 26,
       "type_count": 197,
-      "member_count": 2060,
-      "scope": "Documented 22 detection, map, item and town-service contracts. Classified 60 item-specific adapters and fixed recipes. 110 keys remain."
+      "member_count": 2086,
+      "scope": "Reconciled all 660 system script keys: 182 documented and 478 source-backed exclusions."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -4530,7 +4530,8 @@
         "StringLibrary"
       ],
       "status": "reconciled"
-    }
+    },
+    "status": "scoped-reference-complete"
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
 }

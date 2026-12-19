@@ -2,7 +2,7 @@
   "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "declared": 660,
-  "already_documented": 156,
+  "already_documented": 182,
   "excluded_this_batch": [
     {
       "name": "AmmoOfBackbitingEnchantmentScript",
@@ -1457,778 +1457,7 @@
       "disposition": "class-specific projectile preset, not a reusable framework contract"
     }
   ],
-  "remaining_candidates": [
-    {
-      "name": "AnnihilationScript",
-      "line": 56,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/AnnihilationScript.cs"
-      ]
-    },
-    {
-      "name": "ApplyDisenchantScript",
-      "line": 57,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/ApplyDisenchantScript.cs"
-      ]
-    },
-    {
-      "name": "AugmentScript",
-      "line": 58,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/AugmentScript.cs"
-      ]
-    },
-    {
-      "name": "BattleFrenzyScript",
-      "line": 64,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BattleFrenzyScript.cs"
-      ]
-    },
-    {
-      "name": "BizarreThingsScript",
-      "line": 66,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BizarreThingsScript.cs"
-      ]
-    },
-    {
-      "name": "BlessWeaponScript",
-      "line": 67,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BlessWeaponScript.cs"
-      ]
-    },
-    {
-      "name": "BoozeScript",
-      "line": 88,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/BoozeScript.cs"
-      ]
-    },
-    {
-      "name": "BurnResistanceScript",
-      "line": 98,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BurnResistanceScript.cs"
-      ]
-    },
-    {
-      "name": "CallDaylightScript",
-      "line": 100,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CallDaylightScript.cs"
-      ]
-    },
-    {
-      "name": "CallSunlightScript",
-      "line": 101,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CallSunlightScript.cs"
-      ]
-    },
-    {
-      "name": "CallTheVoidScript",
-      "line": 102,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CallTheVoidScript.cs"
-      ]
-    },
-    {
-      "name": "CarnageScript",
-      "line": 103,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CarnageScript.cs"
-      ]
-    },
-    {
-      "name": "ClairvoyanceScript",
-      "line": 108,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ClairvoyanceScript.cs"
-      ]
-    },
-    {
-      "name": "CuringScript",
-      "line": 131,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CuringScript.cs"
-      ]
-    },
-    {
-      "name": "DetonationsScript",
-      "line": 160,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DetonationsScript.cs"
-      ]
-    },
-    {
-      "name": "DimensionalGateScript",
-      "line": 162,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DimensionalGateScript.cs"
-      ]
-    },
-    {
-      "name": "DispelUndeadAndDemonsScript",
-      "line": 164,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DispelUndeadAndDemonsScript.cs"
-      ]
-    },
-    {
-      "name": "DivineInterventionScript",
-      "line": 165,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DivineInterventionScript.cs"
-      ]
-    },
-    {
-      "name": "EaglesVisionScript",
-      "line": 171,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EaglesVisionScript.cs"
-      ]
-    },
-    {
-      "name": "ElderSignScript",
-      "line": 204,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ElderSignScript.cs"
-      ]
-    },
-    {
-      "name": "EsoteriaScript",
-      "line": 219,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EsoteriaScript.cs"
-      ]
-    },
-    {
-      "name": "EvocationScript",
-      "line": 220,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EvocationScript.cs"
-      ]
-    },
-    {
-      "name": "ExorcismScript",
-      "line": 224,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ExorcismScript.cs"
-      ]
-    },
-    {
-      "name": "ExtraDimensionalBeingScript",
-      "line": 225,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ExtraDimensionalBeingScript.cs"
-      ]
-    },
-    {
-      "name": "FirstAidScript",
-      "line": 234,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/FirstAidScript.cs"
-      ]
-    },
-    {
-      "name": "GainLevelRewardScript",
-      "line": 239,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GainLevelRewardScript.cs"
-      ]
-    },
-    {
-      "name": "GainMutationScript",
-      "line": 240,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GainMutationScript.cs"
-      ]
-    },
-    {
-      "name": "GenocideScript",
-      "line": 241,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GenocideScript.cs"
-      ]
-    },
-    {
-      "name": "GetawayScript",
-      "line": 242,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GetawayScript.cs"
-      ]
-    },
-    {
-      "name": "GetRumorScript",
-      "line": 243,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/GetRumorScript.cs"
-      ]
-    },
-    {
-      "name": "GoldenCrownOfTheSunScript",
-      "line": 246,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GoldenCrownOfTheSunScript.cs"
-      ]
-    },
-    {
-      "name": "HasteScript",
-      "line": 285,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HasteScript.cs"
-      ]
-    },
-    {
-      "name": "HellfireScript",
-      "line": 294,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HellfireScript.cs"
-      ]
-    },
-    {
-      "name": "HerbalHealingScript",
-      "line": 295,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HerbalHealingScript.cs"
-      ]
-    },
-    {
-      "name": "HolinessScript",
-      "line": 305,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HolinessScript.cs"
-      ]
-    },
-    {
-      "name": "HolyWordScript",
-      "line": 306,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HolyWordScript.cs"
-      ]
-    },
-    {
-      "name": "HorrificVisageScript",
-      "line": 307,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HorrificVisageScript.cs"
-      ]
-    },
-    {
-      "name": "HorrifyScript",
-      "line": 308,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HorrifyScript.cs"
-      ]
-    },
-    {
-      "name": "HypnoticEyesScript",
-      "line": 309,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HypnoticEyesScript.cs"
-      ]
-    },
-    {
-      "name": "InvokeChaosScript",
-      "line": 319,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/InvokeChaosScript.cs"
-      ]
-    },
-    {
-      "name": "InvokeSpiritsScript",
-      "line": 320,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/InvokeSpiritsScript.cs"
-      ]
-    },
-    {
-      "name": "IocaineScript",
-      "line": 321,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/IocaineScript.cs"
-      ]
-    },
-    {
-      "name": "JewelJudgementDrainLifeScript",
-      "line": 322,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/JewelJudgementDrainLifeScript.cs"
-      ]
-    },
-    {
-      "name": "LifeScript",
-      "line": 329,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LifeScript.cs"
-      ]
-    },
-    {
-      "name": "LoseMemoriesScript",
-      "line": 338,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LoseMemoriesScript.cs"
-      ]
-    },
-    {
-      "name": "MaledictionScript",
-      "line": 347,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MaledictionScript.cs"
-      ]
-    },
-    {
-      "name": "ManaStormScript",
-      "line": 348,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ManaStormScript.cs"
-      ]
-    },
-    {
-      "name": "MassCarnageScript",
-      "line": 352,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MassCarnageScript.cs"
-      ]
-    },
-    {
-      "name": "MassSummonsScript",
-      "line": 353,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MassSummonsScript.cs"
-      ]
-    },
-    {
-      "name": "MeteorStormScript",
-      "line": 356,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MeteorStormScript.cs"
-      ]
-    },
-    {
-      "name": "MoveBodyScript",
-      "line": 362,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MoveBodyScript.cs"
-      ]
-    },
-    {
-      "name": "MutantPowerScript",
-      "line": 363,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs"
-      ]
-    },
-    {
-      "name": "MutateBodyScript",
-      "line": 364,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MutateBodyScript.cs"
-      ]
-    },
-    {
-      "name": "NatureAwarenessScript",
-      "line": 365,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/NatureAwarenessScript.cs"
-      ]
-    },
-    {
-      "name": "NaturesWrathScript",
-      "line": 366,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/NaturesWrathScript.cs"
-      ]
-    },
-    {
-      "name": "NewLifeScript",
-      "line": 373,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/NewLifeScript.cs"
-      ]
-    },
-    {
-      "name": "OfTheMagiScript",
-      "line": 378,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/OfTheMagiScript.cs"
-      ]
-    },
-    {
-      "name": "PhantasmalServantScript",
-      "line": 381,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PhantasmalServantScript.cs"
-      ]
-    },
-    {
-      "name": "PhaseDoorScript",
-      "line": 383,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PhaseDoorScript.cs"
-      ]
-    },
-    {
-      "name": "PolymorphSelfScript",
-      "line": 388,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/PolymorphSelfScript.cs"
-      ]
-    },
-    {
-      "name": "PolymorphWoundsScript",
-      "line": 389,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/UniversalScripts/PolymorphWoundsScript.cs"
-      ]
-    },
-    {
-      "name": "PowerDragonScript",
-      "line": 422,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PowerDragonScript.cs"
-      ]
-    },
-    {
-      "name": "QuakeScript",
-      "line": 431,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/QuakeScript.cs"
-      ]
-    },
-    {
-      "name": "RaiseTheDeadScript",
-      "line": 434,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RaiseTheDeadScript.cs"
-      ]
-    },
-    {
-      "name": "RayOfLightScript",
-      "line": 436,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RayOfLightScript.cs"
-      ]
-    },
-    {
-      "name": "RayOfSunlightScript",
-      "line": 437,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RayOfSunlightScript.cs"
-      ]
-    },
-    {
-      "name": "RemoveAllCurseScript",
-      "line": 447,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RemoveAllCurseScript.cs"
-      ]
-    },
-    {
-      "name": "RemoveFearAndPoisonScript",
-      "line": 451,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RemoveFearAndPoisonScript.cs"
-      ]
-    },
-    {
-      "name": "RerollHitPointsScript",
-      "line": 454,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RerollHitPointsScript.cs"
-      ]
-    },
-    {
-      "name": "ResetFearScript",
-      "line": 457,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResetFearScript.cs"
-      ]
-    },
-    {
-      "name": "ResistanceScript",
-      "line": 463,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResistanceScript.cs"
-      ]
-    },
-    {
-      "name": "ResistEnvironmentScript",
-      "line": 464,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResistEnvironmentScript.cs"
-      ]
-    },
-    {
-      "name": "ResistFireScript",
-      "line": 466,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResistFireScript.cs"
-      ]
-    },
-    {
-      "name": "ResistTrueScript",
-      "line": 468,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResistTrueScript.cs"
-      ]
-    },
-    {
-      "name": "RestAllScript",
-      "line": 469,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestAllScript.cs"
-      ]
-    },
-    {
-      "name": "RestorationScript",
-      "line": 474,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestorationScript.cs"
-      ]
-    },
-    {
-      "name": "RodEatMagicScript",
-      "line": 487,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RodEatMagicScript.cs"
-      ]
-    },
-    {
-      "name": "RuinationScript",
-      "line": 488,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RuinationScript.cs"
-      ]
-    },
-    {
-      "name": "RunRandomActivationScript",
-      "line": 491,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RunRandomActivationScript.cs"
-      ]
-    },
-    {
-      "name": "RustProofScript",
-      "line": 493,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RustProofScript.cs"
-      ]
-    },
-    {
-      "name": "SacrificeItemScript",
-      "line": 494,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SacrificeItemScript.cs"
-      ]
-    },
-    {
-      "name": "SaltWaterScript",
-      "line": 495,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SaltWaterScript.cs"
-      ]
-    },
-    {
-      "name": "SatisfyHungerScript",
-      "line": 498,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SatisfyHungerScript.cs"
-      ]
-    },
-    {
-      "name": "SlimeMoldScript",
-      "line": 509,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SlimeMoldScript.cs"
-      ]
-    },
-    {
-      "name": "SlowPoisonScript",
-      "line": 511,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SlowPoisonScript.cs"
-      ]
-    },
-    {
-      "name": "SpecialEnlightenmentScript",
-      "line": 514,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpecialEnlightenmentScript.cs"
-      ]
-    },
-    {
-      "name": "SpecialHealingScript",
-      "line": 515,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpecialHealingScript.cs"
-      ]
-    },
-    {
-      "name": "SpellOfWonderScript",
-      "line": 523,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpellOfWonderScript.cs"
-      ]
-    },
-    {
-      "name": "SpikedPitScript",
-      "line": 525,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpikedPitScript.cs"
-      ]
-    },
-    {
-      "name": "StaffEatMagicScript",
-      "line": 527,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/StaffEatMagicScript.cs"
-      ]
-    },
-    {
-      "name": "StarlightScript",
-      "line": 528,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/StarlightScript.cs"
-      ]
-    },
-    {
-      "name": "StinkingCloudScript",
-      "line": 532,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/StinkingCloudScript.cs"
-      ]
-    },
-    {
-      "name": "StoneToMudScript",
-      "line": 533,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/StoneToMudScript.cs"
-      ]
-    },
-    {
-      "name": "TarotDrawScript",
-      "line": 557,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TarotDrawScript.cs"
-      ]
-    },
-    {
-      "name": "TouchOfConfusionScript",
-      "line": 585,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TouchOfConfusionScript.cs"
-      ]
-    },
-    {
-      "name": "TrapDoorScript",
-      "line": 587,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TrapDoorScript.cs"
-      ]
-    },
-    {
-      "name": "TrapezohedronGemstoneScript",
-      "line": 588,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TrapezohedronGemstoneScript.cs"
-      ]
-    },
-    {
-      "name": "VampiricDrainScript",
-      "line": 598,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/VampiricDrainScript.cs"
-      ]
-    },
-    {
-      "name": "VampirismTrueScript",
-      "line": 599,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/VampirismTrueScript.cs"
-      ]
-    },
-    {
-      "name": "WallOfStoneScript",
-      "line": 605,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WallOfStoneScript.cs"
-      ]
-    },
-    {
-      "name": "WandEatMagicScript",
-      "line": 606,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WandEatMagicScript.cs"
-      ]
-    },
-    {
-      "name": "WhirlpoolScript",
-      "line": 607,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WhirlpoolScript.cs"
-      ]
-    },
-    {
-      "name": "WhirlwindAttackScript",
-      "line": 608,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WhirlwindAttackScript.cs"
-      ]
-    },
-    {
-      "name": "WhirlwindScript",
-      "line": 609,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WhirlwindScript.cs"
-      ]
-    },
-    {
-      "name": "WildChaoticMagicScript",
-      "line": 611,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WildChaoticMagicScript.cs"
-      ]
-    },
-    {
-      "name": "WildDeathMagicScript",
-      "line": 612,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WildDeathMagicScript.cs"
-      ]
-    },
-    {
-      "name": "WinnerScript",
-      "line": 613,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WinnerScript.cs"
-      ]
-    },
-    {
-      "name": "WordOfDestructionScript",
-      "line": 619,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WordOfDestructionScript.cs"
-      ]
-    },
-    {
-      "name": "XtraSpeedScript",
-      "line": 622,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/XtraSpeedScript.cs"
-      ]
-    },
-    {
-      "name": "YellowSignScript",
-      "line": 624,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/YellowSignScript.cs"
-      ]
-    }
-  ],
+  "remaining_candidates": [],
   "evidence_sample": {
     "AngbandOS.Core/EnhancementScripts/AmmoOfBackbitingEnchantmentScript.cs": "0684ea6cec7b879e857fd72f3b83a6546124fe64",
     "AngbandOS.Core/EnhancementScripts/BonusArmorClass1D5P5BEnchantmentScript.cs": "cb4bbd1d01f2ce4650a8dd6bffa1116666359831",
@@ -3697,5 +2926,131 @@
       "Vampire100Script",
       "Vampire50Script"
     ]
+  },
+  "status": "reconciled",
+  "final_contracts_batch": {
+    "source": "wiki/api-reference/system-script-final-contracts-and-exclusions.json",
+    "verified_commit": "5191aef61bc9ca251705273efb2aca45757acc35",
+    "documented": [
+      "ApplyDisenchantScript",
+      "AugmentScript",
+      "BlessWeaponScript",
+      "CuringScript",
+      "GainMutationScript",
+      "GetRumorScript",
+      "HasteScript",
+      "MoveBodyScript",
+      "MutantPowerScript",
+      "PolymorphSelfScript",
+      "RemoveAllCurseScript",
+      "RerollHitPointsScript",
+      "ResetFearScript",
+      "RestorationScript",
+      "RodEatMagicScript",
+      "RustProofScript",
+      "SacrificeItemScript",
+      "SatisfyHungerScript",
+      "SlowPoisonScript",
+      "StaffEatMagicScript",
+      "StoneToMudScript",
+      "TouchOfConfusionScript",
+      "WallOfStoneScript",
+      "WandEatMagicScript",
+      "WhirlwindAttackScript",
+      "WinnerScript"
+    ],
+    "excluded": [
+      "AnnihilationScript",
+      "BattleFrenzyScript",
+      "BizarreThingsScript",
+      "BoozeScript",
+      "BurnResistanceScript",
+      "CallDaylightScript",
+      "CallSunlightScript",
+      "CallTheVoidScript",
+      "CarnageScript",
+      "ClairvoyanceScript",
+      "DetonationsScript",
+      "DimensionalGateScript",
+      "DispelUndeadAndDemonsScript",
+      "DivineInterventionScript",
+      "EaglesVisionScript",
+      "ElderSignScript",
+      "EsoteriaScript",
+      "EvocationScript",
+      "ExorcismScript",
+      "ExtraDimensionalBeingScript",
+      "FirstAidScript",
+      "GainLevelRewardScript",
+      "GenocideScript",
+      "GetawayScript",
+      "GoldenCrownOfTheSunScript",
+      "HellfireScript",
+      "HerbalHealingScript",
+      "HolinessScript",
+      "HolyWordScript",
+      "HorrificVisageScript",
+      "HorrifyScript",
+      "HypnoticEyesScript",
+      "InvokeChaosScript",
+      "InvokeSpiritsScript",
+      "IocaineScript",
+      "JewelJudgementDrainLifeScript",
+      "LifeScript",
+      "LoseMemoriesScript",
+      "MaledictionScript",
+      "ManaStormScript",
+      "MassCarnageScript",
+      "MassSummonsScript",
+      "MeteorStormScript",
+      "MutateBodyScript",
+      "NatureAwarenessScript",
+      "NaturesWrathScript",
+      "NewLifeScript",
+      "OfTheMagiScript",
+      "PhantasmalServantScript",
+      "PhaseDoorScript",
+      "PolymorphWoundsScript",
+      "PowerDragonScript",
+      "QuakeScript",
+      "RaiseTheDeadScript",
+      "RayOfLightScript",
+      "RayOfSunlightScript",
+      "RemoveFearAndPoisonScript",
+      "ResistanceScript",
+      "ResistEnvironmentScript",
+      "ResistFireScript",
+      "ResistTrueScript",
+      "RestAllScript",
+      "RuinationScript",
+      "RunRandomActivationScript",
+      "SaltWaterScript",
+      "SlimeMoldScript",
+      "SpecialEnlightenmentScript",
+      "SpecialHealingScript",
+      "SpellOfWonderScript",
+      "SpikedPitScript",
+      "StarlightScript",
+      "StinkingCloudScript",
+      "TarotDrawScript",
+      "TrapDoorScript",
+      "TrapezohedronGemstoneScript",
+      "VampiricDrainScript",
+      "VampirismTrueScript",
+      "WhirlpoolScript",
+      "WhirlwindScript",
+      "WildChaoticMagicScript",
+      "WildDeathMagicScript",
+      "WordOfDestructionScript",
+      "XtraSpeedScript",
+      "YellowSignScript"
+    ]
+  },
+  "reconciliation": {
+    "declared": 660,
+    "documented": 182,
+    "excluded": 478,
+    "remaining": 0,
+    "verification": "Every enum value matched exactly one verified disposition; WordPress rows checked for duplicate IDs."
   }
 }
