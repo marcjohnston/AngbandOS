@@ -1,0 +1,259 @@
+{
+  "scope": "Two public weighted script configuration types and the learned-details enum. Runtime dispatch and text backed by code, not build or gameplay tests.",
+  "SourceCommitSha": "1a2726d82ee64b9186cb5a860e842fe48e1378f7",
+  "VerifiedCommitSha": "1a2726d82ee64b9186cb5a860e842fe48e1378f7",
+  "verified_against_dev_blobs_at": "037cd8642c2c5238f348ad3f1059875079d66bb0",
+  "standards": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "evidence": {
+    "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs": "4295fea3f0361a0aa88ecb5b056700ac0e735c67",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs": "fdc16beb6778fe2f52b451debbc23050aef795b7",
+    "AngbandOS.Core/Singletons/WeightedRandom.cs": "d95849360653f57cce3c6fbdb523905de32f59e0",
+    "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs": "446b3992ea06636f0dfc65177012b51f5f5db1c0",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs": "b3cc076b28518566acc24e174ffa329404dac791",
+    "AngbandOS.Core/Singletons/SummonWeightedRandom.cs": "fa253d916338361ff315a6d4a83ae75869cdeb0c",
+    "AngbandOS.Interface/AngbandOS.Core.Interface.csproj": "85b639a9300b96113bfb717ab666275ca95fc9f5"
+  },
+  "findings": [
+    "Weighted projectile execution independently draws for each execution entry point. InheritFromFirstDefined resolves display text from the first bound script, regardless of weight; empty options still fall back to configured text for display.",
+    "Summon selector binding accepts required named summon scripts. Configured LearnedDetails is not copied: constructor self-assigns the runtime property; export emits the runtime value rather than the configured input.",
+    "The LearnedDetailsWeightedRandomEnum is in AngbandOS.Core.Interface, not the configuration assembly."
+  ],
+  "types": [
+    {
+      "title": "ProjectileScriptWeightedRandomGameConfiguration",
+      "slug": "projectile-script-weighted-random-game-configuration",
+      "decl": "public class ProjectileScriptWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "4295fea3f0361a0aa88ecb5b056700ac0e735c67",
+      "summary": "Configures a weighted choice of projectile scripts and controls the text shown when the associated spell is learned.",
+      "remarks": "Binding resolves required ProjectileScript keys. Each execution entry point draws separately and forwards its arguments and result to the chosen script. Learned-details lookup does not draw randomly: Default uses the configured string, while InheritFromFirstDefined uses the first bound script even if later scripts have larger weights. With an empty list, that mode falls back to the configured text; executing an empty selector still throws.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L418",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L30-L74",
+          "Binding and delegation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L88-L109",
+          "Learned-details getter"
+        ],
+        [
+          "AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122",
+          "Core weighted selection"
+        ],
+        [
+          "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+          "Learned-details mode enum"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "NameAndWeightBindings",
+          "anchor": "nameandweightbindings",
+          "line": 16,
+          "signature": "public virtual (string Name, int Weight)[] NameAndWeightBindings { get; set; }",
+          "description": "Array of ordered ProjectileScript keys and integer weights. No initializer; supply valid non-null keys before binding. The engine accumulates weights without a positivity check; use positive weights.",
+          "runtime_constructor_line": 14,
+          "export_line": 81,
+          "binding_lines": [
+            32
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "LearnedDetails",
+          "anchor": "learneddetails",
+          "line": 21,
+          "signature": "public virtual string LearnedDetails { get; set; } = \"\";",
+          "description": "Text that defaults to an empty string. It is read in Default mode or used as a fallback if InheritFromFirstDefined sees no bound entries.",
+          "runtime_constructor_line": 15,
+          "export_line": 82,
+          "binding_lines": [],
+          "actualSource": null
+        },
+        {
+          "title": "LearnedDetailsMode",
+          "anchor": "learneddetailsmode",
+          "line": 26,
+          "signature": "public virtual LearnedDetailsWeightedRandomEnum LearnedDetailsMode { get; set; } = LearnedDetailsWeightedRandomEnum.Default;",
+          "description": "Defaults to LearnedDetailsWeightedRandomEnum.Default. InheritFromFirstDefined returns the first bound script’s learned details when the array is nonempty; the draw weights are irrelevant to this lookup.",
+          "runtime_constructor_line": 16,
+          "export_line": 83,
+          "binding_lines": [],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ProjectileScriptWeightedRandomGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a weighted choice of projectile scripts and controls the text shown when the associated spell is learned.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ProjectileScriptWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#nameandweightbindings\">NameAndWeightBindings</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#learneddetails\">LearnedDetails</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#learneddetailsmode\">LearnedDetailsMode</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nameandweightbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"nameandweightbindings\">NameAndWeightBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string Name, int Weight)[] NameAndWeightBindings { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Array of ordered ProjectileScript keys and integer weights. No initializer; supply valid non-null keys before binding. The engine accumulates weights without a positivity check; use positive weights.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs#L16\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L14\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L81\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L32\">Binding line 32</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"learneddetails\"} -->\n<h3 class=\"wp-block-heading\" id=\"learneddetails\">LearnedDetails</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string LearnedDetails { get; set; } = &quot;&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text that defaults to an empty string. It is read in Default mode or used as a fallback if InheritFromFirstDefined sees no bound entries.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs#L21\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L15\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L82\">Configuration export</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"learneddetailsmode\"} -->\n<h3 class=\"wp-block-heading\" id=\"learneddetailsmode\">LearnedDetailsMode</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual LearnedDetailsWeightedRandomEnum LearnedDetailsMode { get; set; } = LearnedDetailsWeightedRandomEnum.Default;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defaults to LearnedDetailsWeightedRandomEnum.Default. InheritFromFirstDefined returns the first bound script’s learned details when the array is nonempty; the draw weights are irrelevant to this lookup.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs#L26\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L16\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L83\">Configuration export</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Binding resolves required ProjectileScript keys. Each execution entry point draws separately and forwards its arguments and result to the chosen script. Learned-details lookup does not draw randomly: Default uses the configured string, while InheritFromFirstDefined uses the first bound script even if later scripts have larger weights. With an empty list, that mode falls back to the configured text; executing an empty selector still throws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>With Spark at weight 1 followed by Frost at weight 3, an execution favors Frost. InheritFromFirstDefined still shows Spark’s learned details.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/SingletonRepository.cs#L418\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L30-L74\">Binding and delegation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L88-L109\">Learned-details getter</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122\">Core weighted selection</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs\">Learned-details mode enum</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
+      "id": 6114,
+      "proof": "Exact draft, rendered breadcrumb, all anchored members and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6114&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6114&amp;preview=true\">ProjectileScriptWeightedRandomGameConfiguration</a>"
+    },
+    {
+      "title": "SummonWeightedRandomGameConfiguration",
+      "slug": "summon-weighted-random-game-configuration",
+      "decl": "public class SummonWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "b3cc076b28518566acc24e174ffa329404dac791",
+      "summary": "Configures a weighted choice among summon scripts exposed through the common script execution interface.",
+      "remarks": "Binding resolves each required SummonScript key. Execution draws a single option for the invoked action, then delegates with the original arguments and returns its result where applicable. An empty selector cannot execute. The current constructor assigns the runtime LearnedDetails property to itself instead of copying the configuration field: configured text is not used or preserved by the checked export path.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L438",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L10-L38",
+          "Constructor, binding and export"
+        ],
+        [
+          "AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L41-L88",
+          "Execution and learned-details default"
+        ],
+        [
+          "AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122",
+          "Core weighted selection"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "NameAndWeightBindings",
+          "anchor": "nameandweightbindings",
+          "line": 16,
+          "signature": "public virtual (string Name, int Weight)[] NameAndWeightBindings { get; set; }",
+          "description": "Array of ordered SummonScript keys and integer weights. The array has no initializer and binding uses a required lookup per key. Use valid names and positive weights.",
+          "runtime_constructor_line": 13,
+          "export_line": 43,
+          "binding_lines": [
+            30
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "LearnedDetails",
+          "anchor": "learneddetails",
+          "line": 21,
+          "signature": "public virtual string LearnedDetails { get; set; } = \"\";",
+          "description": "Configured string defaults to empty. The runtime property also defaults to empty, but construction does not copy this field; the current ToJson exports the runtime value, not a supplied string.",
+          "runtime_constructor_line": 0,
+          "export_line": 44,
+          "binding_lines": [],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › SummonWeightedRandomGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a weighted choice among summon scripts exposed through the common script execution interface.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class SummonWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#nameandweightbindings\">NameAndWeightBindings</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#learneddetails\">LearnedDetails</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nameandweightbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"nameandweightbindings\">NameAndWeightBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string Name, int Weight)[] NameAndWeightBindings { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Array of ordered SummonScript keys and integer weights. The array has no initializer and binding uses a required lookup per key. Use valid names and positive weights.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs#L16\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L13\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L43\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L30\">Binding line 30</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"learneddetails\"} -->\n<h3 class=\"wp-block-heading\" id=\"learneddetails\">LearnedDetails</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string LearnedDetails { get; set; } = &quot;&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Configured string defaults to empty. The runtime property also defaults to empty, but construction does not copy this field; the current ToJson exports the runtime value, not a supplied string.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs#L21\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L14\">Constructor self-assignment</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L44\">Configuration export</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Binding resolves each required SummonScript key. Execution draws a single option for the invoked action, then delegates with the original arguments and returns its result where applicable. An empty selector cannot execute. The current constructor assigns the runtime LearnedDetails property to itself instead of copying the configuration field: configured text is not used or preserved by the checked export path.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A list holding two registered summon scripts at weights 1 and 2 selects the second twice as often in expectation. Setting LearnedDetails here does not currently change the displayed text.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/SingletonRepository.cs#L438\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L10-L38\">Constructor, binding and export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L41-L88\">Execution and learned-details default</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122\">Core weighted selection</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/SummonWeightedRandom.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/SummonWeightedRandom.cs",
+      "id": 6115,
+      "proof": "Exact draft, rendered breadcrumb, all anchored members and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6115&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6115&amp;preview=true\">SummonWeightedRandomGameConfiguration</a>"
+    },
+    {
+      "title": "LearnedDetailsWeightedRandomEnum",
+      "slug": "learned-details-weighted-random-enum",
+      "decl": "public enum LearnedDetailsWeightedRandomEnum",
+      "path": "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "446b3992ea06636f0dfc65177012b51f5f5db1c0",
+      "summary": "Selects how a weighted projectile script exposes learned-details text.",
+      "remarks": "This enum changes only the details shown to the player. It does not influence the weights or which script is executed.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs#L12",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L95-L109",
+          "Runtime learned-details getter"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Default",
+          "line": 17,
+          "anchor": "default",
+          "signature": "Default",
+          "description": "Numeric value 0. Displays the selector’s configured LearnedDetails text."
+        },
+        {
+          "title": "InheritFromFirstDefined",
+          "line": 22,
+          "anchor": "inheritfromfirstdefined",
+          "signature": "InheritFromFirstDefined",
+          "description": "Numeric value 1. Displays the first bound projectile script’s learned details, regardless of its weight. If no script is available, uses the selector’s configured text."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › LearnedDetailsWeightedRandomEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Selects how a weighted projectile script exposes learned-details text.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum LearnedDetailsWeightedRandomEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Enum</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr><tr><td>Underlying type</td><td><code>int</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#default\">Default</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#inheritfromfirstdefined\">InheritFromFirstDefined</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"default\"} -->\n<h3 class=\"wp-block-heading\" id=\"default\">Default</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>Default</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric value 0. Displays the selector’s configured LearnedDetails text.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs#L17\">Declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"inheritfromfirstdefined\"} -->\n<h3 class=\"wp-block-heading\" id=\"inheritfromfirstdefined\">InheritFromFirstDefined</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>InheritFromFirstDefined</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric value 1. Displays the first bound projectile script’s learned details, regardless of its weight. If no script is available, uses the selector’s configured text.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs#L22\">Declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>This enum changes only the details shown to the player. It does not influence the weights or which script is executed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>If two scripts have different tooltips and the first has the smaller weight, InheritFromFirstDefined still shows the first tooltip.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs#L12\">Enum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs#L95-L109\">Runtime learned-details getter</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a2726d82ee64b9186cb5a860e842fe48e1378f7/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Target framework</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
+      "id": 6116,
+      "proof": "Exact draft, rendered breadcrumb, all anchored members and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6116&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6116&amp;preview=true\">LearnedDetailsWeightedRandomEnum</a>"
+    }
+  ],
+  "navigation": {
+    "hash": "ba5e5e9d86afa4b4a26044df344767496764d911",
+    "api_index_id": 4613,
+    "linked_ids": [
+      6114,
+      6115,
+      6116
+    ]
+  }
+}
