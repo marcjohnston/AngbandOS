@@ -2965,10 +2965,143 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "Create one finished transparent Angband Catalog article illustration: emeralds. A distinct unmounted natural emerald crystal cluster, three opaque and translucent hexagonal prisms at slightly different angles emerging from a tight angular matrix, typical flat terminations and lengthwise striations. Show gem faces via contrast alone; strictly neutral sepia, no green. Use the supplied lantern image STRICTLY for its approved hard-pencil stroke and compact old-master rendering, not composition or lantern motifs. Original Leonardo da Vinci-style fantasy naturalist study: precise defined silhouettes, short tightly spaced hatching, graphite and dark built-up charcoal in shadows, crisp not smudged, clear at 220 px. Restrained monochrome ink in a narrow warm gray sepia range (#FDF3E8 through #40372D), no colored hue accents or black fill. All exterior pixels must be transparent alpha; do not draw paper, matte, checkerboard, floor, border, signature, stray construction lines, letters, text or props beyond the specified specimen. Fill the central image well with small clean margin and no clipping. PNG transparency."
       }
+    },
+    {
+      "title": "garnets",
+      "page_id": 2464,
+      "media_id": 5956,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-garnets.png",
+      "master_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
+      "master_sha256": "d33ec499c1ee692fbc3b42d6b134c1bd0aff47dc15f01a430699a1f4d7b618e0",
+      "master_blob": "e2cd57af939b6d4f96f8d4ca87f1571ff5ff6d41",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog article garnets, a medieval lapidary notebook pencil-and-charcoal study. Two near-opaque raw garnet dodecahedral crystals with broad pentagon-like faces emerging side by side from a flaky mica matrix. Use distinct flat faces and shape, not color, for identity. The attached lantern is a line-work reference only: draw no lantern, text, frame, label, border, floor, signature or other objects. Original Leonardo da Vinci-style: hard pencil, well-defined contours, short precise tightly spaced directional hatching, deep neutral warm charcoal shadow worked through texture rather than smudge, monochrome restrained muted warm sepia only. These material names are not color directions. True exterior alpha with clean cutout silhouette and transparent spaces between shapes. No parchment, matte, ground shadow, or random marks outside the subject. Center the compact subject and keep the native full resolution; it should read at a 220 pixel Wiki illustration size."
+      }
+    },
+    {
+      "title": "gold",
+      "page_id": 2468,
+      "media_id": 5955,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gold.png",
+      "master_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
+      "master_sha256": "120682d58ec7da6e4f22e27227aa02a6ef9578092d58abdb1ee1b51ecd4de562",
+      "master_blob": "e81f936da55e21c580d16e695cee264683e97313",
+      "width": 1448,
+      "height": 1086,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog article gold, a medieval lapidary notebook pencil-and-charcoal study. A native gold nugget, an irregular chunky natural lump with folded pebbly lobes and deep channels. Not a coin or bar; no orange or yellow fill. The attached lantern is a line-work reference only: draw no lantern, text, frame, label, border, floor, signature or other objects. Original Leonardo da Vinci-style: hard pencil, well-defined contours, short precise tightly spaced directional hatching, deep neutral warm charcoal shadow worked through texture rather than smudge, monochrome restrained muted warm sepia only. These material names are not color directions. True exterior alpha with clean cutout silhouette and transparent spaces between shapes. No parchment, matte, ground shadow, or random marks outside the subject. Center the compact subject and keep the native full resolution; it should read at a 220 pixel Wiki illustration size."
+      }
+    },
+    {
+      "title": "mithril",
+      "page_id": 2473,
+      "media_id": 5952,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mithril.png",
+      "master_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
+      "master_sha256": "76d9167b7bbbfbcd8ee4f35114083d988685f6f7f33a95329a1c451d0daad207",
+      "master_blob": "c3ad87834b3387bddd8d3b5da54f0f30dc784f8b",
+      "width": 1566,
+      "height": 1005,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog article mithril, a medieval lapidary notebook pencil-and-charcoal study. One original fantasy mithril specimen: a small hand-worked rectangular metal sample with clipped corners and a diagonal polished test cut, beside a much smaller rough offcut. Subtle fine file marks in a sketching palette, no inscriptions, no weapon, not a money denomination. The attached lantern is a line-work reference only: draw no lantern, text, frame, label, border, floor, signature or other objects. Original Leonardo da Vinci-style: hard pencil, well-defined contours, short precise tightly spaced directional hatching, deep neutral warm charcoal shadow worked through texture rather than smudge, monochrome restrained muted warm sepia only. These material names are not color directions. True exterior alpha with clean cutout silhouette and transparent spaces between shapes. No parchment, matte, ground shadow, or random marks outside the subject. Center the compact subject and keep the native full resolution; it should read at a 220 pixel Wiki illustration size."
+      }
+    },
+    {
+      "title": "opals",
+      "page_id": 2467,
+      "media_id": 5953,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-opals.png",
+      "master_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
+      "master_sha256": "98f1a2bc8e23792f36e39bf17cba918d89986ccc66f3c27cb38a48ab6ea93801",
+      "master_blob": "92a0e955915135a8d7e157634a31be933c212477",
+      "width": 1596,
+      "height": 986,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog article opals, a medieval lapidary notebook pencil-and-charcoal study. A low oval polished opal cabochon with uneven cloudy internal ripples, beside a sliver of unpolished host rock. Inner play of light shown in graphite, no rainbow or hue. Smooth rounded forehead and no facets or jewelry. The attached lantern is a line-work reference only: draw no lantern, text, frame, label, border, floor, signature or other objects. Original Leonardo da Vinci-style: hard pencil, well-defined contours, short precise tightly spaced directional hatching, deep neutral warm charcoal shadow worked through texture rather than smudge, monochrome restrained muted warm sepia only. These material names are not color directions. True exterior alpha with clean cutout silhouette and transparent spaces between shapes. No parchment, matte, ground shadow, or random marks outside the subject. Center the compact subject and keep the native full resolution; it should read at a 220 pixel Wiki illustration size."
+      }
+    },
+    {
+      "title": "rubies",
+      "page_id": 2470,
+      "media_id": 5954,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rubies.png",
+      "master_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
+      "master_sha256": "355316cadc6468eab529e357aa7275f4d3c8f38169996f4e2b5ff2c7e4a1531d",
+      "master_blob": "677118416073ebc0654c0d67efcb5373c32d5d16",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Cleared 3408 exterior alpha=1 flecks outside a 4-pixel dilation of alpha≥2. Preserved all other generated alpha; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog article rubies, a medieval lapidary notebook pencil-and-charcoal study. A thick translucent natural ruby corundum crystal with a flat hexagonal barrel silhouette and two fragments of ragged marble clinging to its base. One main broad crystal rather than several long emerald-like prisms; no red coloring. The attached lantern is a line-work reference only: draw no lantern, text, frame, label, border, floor, signature or other objects. Original Leonardo da Vinci-style: hard pencil, well-defined contours, short precise tightly spaced directional hatching, deep neutral warm charcoal shadow worked through texture rather than smudge, monochrome restrained muted warm sepia only. These material names are not color directions. True exterior alpha with clean cutout silhouette and transparent spaces between shapes. No parchment, matte, ground shadow, or random marks outside the subject. Center the compact subject and keep the native full resolution; it should read at a 220 pixel Wiki illustration size."
+      }
+    },
+    {
+      "title": "sapphires",
+      "page_id": 2466,
+      "media_id": 5951,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-sapphires.png",
+      "master_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
+      "master_sha256": "8cac2bc8b614b55548eb0287fc974bb0501019a6352e77202facef80ce7ec7b8",
+      "master_blob": "654594cb12a93523d64f20e3347caa6403c1c3cc",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog article sapphires, a medieval lapidary notebook pencil-and-charcoal study. A single elongated, faceted oval sapphire in an oblique three-quarter view, with a stepped crown, no setting, and an unusually dark interior expressed in pencil. Different geometry from a round diamond brilliance diagram; no blue. The attached lantern is a line-work reference only: draw no lantern, text, frame, label, border, floor, signature or other objects. Original Leonardo da Vinci-style: hard pencil, well-defined contours, short precise tightly spaced directional hatching, deep neutral warm charcoal shadow worked through texture rather than smudge, monochrome restrained muted warm sepia only. These material names are not color directions. True exterior alpha with clean cutout silhouette and transparent spaces between shapes. No parchment, matte, ground shadow, or random marks outside the subject. Center the compact subject and keep the native full resolution; it should read at a 220 pixel Wiki illustration size."
+      }
+    },
+    {
+      "title": "silver",
+      "page_id": 2463,
+      "media_id": 5950,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-silver.png",
+      "master_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
+      "master_sha256": "9aa7d9940934fd835286318b543e6f9c86b79dfc9e84e8149acc72729b464845",
+      "master_blob": "99b2db35b0e7e3f3c21bb426539c4ae040feebd2",
+      "width": 1807,
+      "height": 870,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one standalone transparent PNG for the Angband Catalog article silver, a medieval lapidary notebook pencil-and-charcoal study. Compact native silver on dark stone: thin twisted hairlike metallic wires with compact curled ribbon-like ends, a low horizontal silhouette rather than branching copper, no coin, foil outline clear and sharp. The attached lantern is a line-work reference only: draw no lantern, text, frame, label, border, floor, signature or other objects. Original Leonardo da Vinci-style: hard pencil, well-defined contours, short precise tightly spaced directional hatching, deep neutral warm charcoal shadow worked through texture rather than smudge, monochrome restrained muted warm sepia only. These material names are not color directions. True exterior alpha with clean cutout silhouette and transparent spaces between shapes. No parchment, matte, ground shadow, or random marks outside the subject. Center the compact subject and keep the native full resolution; it should read at a 220 pixel Wiki illustration size."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Continue Gems and Metals in live TOC order, next garnets #2464, gold #2468, mithril #2473, opals #2467, rubies #2470, sapphires #2466, silver #2463 after this batch. Preserve approved art and launcher holds.",
+  "next_in_order": "Continue live Catalog TOC order with Gloves #2675, then standard and fixed-artifact entries; preserve approved art and launcher holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3013,16 +3146,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T04:02:24.613Z",
+    "verified_at": "2026-12-19T04:31:27.329Z",
     "pages": [
-      3770,
-      1803,
-      2472,
-      2158,
-      2471,
-      2469
+      2464,
+      2468,
+      2473,
+      2467,
+      2470,
+      2466,
+      2463
     ],
-    "art_commit": "7ab123aba12e8bd7ebdbbd5e8d73001737b5848c",
+    "art_commit": "0d50363c9fd43f9de340426239de256e3c4f157c",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
