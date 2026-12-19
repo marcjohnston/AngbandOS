@@ -2,7 +2,7 @@
   "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "declared": 660,
-  "already_documented": 77,
+  "already_documented": 92,
   "excluded_this_batch": [
     {
       "name": "AmmoOfBackbitingEnchantmentScript",
@@ -1480,13 +1480,6 @@
       ]
     },
     {
-      "name": "AdrenalineChannelingTalentScript",
-      "line": 49,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/AdrenalineChannelingTalentScript.cs"
-      ]
-    },
-    {
       "name": "AggravateMonstersScript",
       "line": 50,
       "core_paths": [
@@ -1659,13 +1652,6 @@
       "line": 105,
       "core_paths": [
         "AngbandOS.Core/Scripts/ChaosBall222R4IdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "CharacterArmorTalentScript",
-      "line": 106,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CharacterArmorTalentScript.cs"
       ]
     },
     {
@@ -1963,24 +1949,10 @@
       ]
     },
     {
-      "name": "DominationTalentScript",
-      "line": 166,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DominationTalentScript.cs"
-      ]
-    },
-    {
       "name": "DoorStairLocationIdentifableAndUsedScript",
       "line": 167,
       "core_paths": [
         "AngbandOS.Core/Scripts/DoorStairLocationIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "DwarfRacialPowerScript",
-      "line": 170,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DwarfRacialPowerScript.cs"
       ]
     },
     {
@@ -2369,13 +2341,6 @@
       ]
     },
     {
-      "name": "GnomeRacialPowerScript",
-      "line": 244,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GnomeRacialPowerScript.cs"
-      ]
-    },
-    {
       "name": "GoldenCrownOfTheSunScript",
       "line": 246,
       "core_paths": [
@@ -2383,59 +2348,10 @@
       ]
     },
     {
-      "name": "GreatOneRaceDreamingPowerRacialPowerScript",
-      "line": 272,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GreatOneRaceDreamingPowerRacialPowerScript.cs"
-      ]
-    },
-    {
-      "name": "GreatOneRaceTravelRacialPowerScript",
-      "line": 273,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/GreatOneRaceTravelRacialPowerScript.cs"
-      ]
-    },
-    {
       "name": "GreatOrbOfLightEnchantmentScript",
       "line": 274,
       "core_paths": [
         "AngbandOS.Core/Scripts/GreatOrbOfLightEnchantmentScript.cs"
-      ]
-    },
-    {
-      "name": "HalfGiantRacialPowerScript",
-      "line": 280,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HalfGiantRacialPowerScript.cs"
-      ]
-    },
-    {
-      "name": "HalfOgreRacialPowerScript",
-      "line": 281,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HalfOgreRacialPowerScript.cs"
-      ]
-    },
-    {
-      "name": "HalfOrcRacialPowerScript",
-      "line": 282,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HalfOrcRacialPowerScript.cs"
-      ]
-    },
-    {
-      "name": "HalfTitanRacialPowerScript",
-      "line": 283,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HalfTitanRacialPowerScript.cs"
-      ]
-    },
-    {
-      "name": "HalfTrollRacialPowerScript",
-      "line": 284,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HalfTrollRacialPowerScript.cs"
       ]
     },
     {
@@ -2537,13 +2453,6 @@
       ]
     },
     {
-      "name": "HobbitRacialPowerScript",
-      "line": 304,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HobbitRacialPowerScript.cs"
-      ]
-    },
-    {
       "name": "HolinessScript",
       "line": 305,
       "core_paths": [
@@ -2600,13 +2509,6 @@
       ]
     },
     {
-      "name": "ImpRacialPowerScript",
-      "line": 316,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ImpRacialPowerScript.cs"
-      ]
-    },
-    {
       "name": "InvocationIdentifableAndUsedScript",
       "line": 318,
       "core_paths": [
@@ -2646,13 +2548,6 @@
       "line": 324,
       "core_paths": [
         "AngbandOS.Core/Scripts/TeleportToDepthScript.cs"
-      ]
-    },
-    {
-      "name": "KlackonRacialPowerScript",
-      "line": 325,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/KlackonRacialPowerScript.cs"
       ]
     },
     {
@@ -2733,13 +2628,6 @@
       ]
     },
     {
-      "name": "MajorDisplacementTalentScript",
-      "line": 346,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MajorDisplacementTalentScript.cs"
-      ]
-    },
-    {
       "name": "MaledictionScript",
       "line": 347,
       "core_paths": [
@@ -2779,27 +2667,6 @@
       "line": 356,
       "core_paths": [
         "AngbandOS.Core/Scripts/MeteorStormScript.cs"
-      ]
-    },
-    {
-      "name": "MindFlayerRacialPowerScript",
-      "line": 358,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MindFlayerRacialPowerScript.cs"
-      ]
-    },
-    {
-      "name": "MindWaveTalentScript",
-      "line": 359,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MindWaveTalentScript.cs"
-      ]
-    },
-    {
-      "name": "MinorDisplacementTalentScript",
-      "line": 360,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/MinorDisplacementTalentScript.cs"
       ]
     },
     {
@@ -2845,24 +2712,10 @@
       ]
     },
     {
-      "name": "NeuralBlastTalentScript",
-      "line": 367,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/NeuralBlastTalentScript.cs"
-      ]
-    },
-    {
       "name": "NewLifeScript",
       "line": 373,
       "core_paths": [
         "AngbandOS.Core/Scripts/NewLifeScript.cs"
-      ]
-    },
-    {
-      "name": "NiebelungRacialPowerScript",
-      "line": 374,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/NiebelungRacialPowerScript.cs"
       ]
     },
     {
@@ -2943,13 +2796,6 @@
       ]
     },
     {
-      "name": "PrecognitionTalentScript",
-      "line": 423,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PrecognitionTalentScript.cs"
-      ]
-    },
-    {
       "name": "ProbingDetectionAndFullIdScript",
       "line": 424,
       "core_paths": [
@@ -2961,27 +2807,6 @@
       "line": 425,
       "core_paths": [
         "AngbandOS.Core/Scripts/ProbingScript.cs"
-      ]
-    },
-    {
-      "name": "PsychicDrainTalentScript",
-      "line": 426,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PsychicDrainTalentScript.cs"
-      ]
-    },
-    {
-      "name": "PsychometryTalentScript",
-      "line": 427,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PsychometryTalentScript.cs"
-      ]
-    },
-    {
-      "name": "PulveriseTalentScript",
-      "line": 428,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PulveriseTalentScript.cs"
       ]
     },
     {
@@ -3391,13 +3216,6 @@
       ]
     },
     {
-      "name": "SkeletonRacialPowerScript",
-      "line": 508,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SkeletonRacialPowerScript.cs"
-      ]
-    },
-    {
       "name": "SlimeMoldScript",
       "line": 509,
       "core_paths": [
@@ -3451,13 +3269,6 @@
       "line": 516,
       "core_paths": [
         "AngbandOS.Core/Scripts/SpecialRemoveAllCurseIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "SpectreRacialPowerScript",
-      "line": 517,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpectreRacialPowerScript.cs"
       ]
     },
     {
@@ -3549,13 +3360,6 @@
       "line": 534,
       "core_paths": [
         "AngbandOS.Core/Scripts/StrengthDartScript.cs"
-      ]
-    },
-    {
-      "name": "SpriteRacialPowerScript",
-      "line": 535,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpriteRacialPowerScript.cs"
       ]
     },
     {
@@ -3699,24 +3503,10 @@
       ]
     },
     {
-      "name": "TchoTchoRacialPowerScript",
-      "line": 558,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TchoTchoRacialPowerScript.cs"
-      ]
-    },
-    {
       "name": "TelekinesisScript",
       "line": 559,
       "core_paths": [
         "AngbandOS.Core/Scripts/TelekinesisScript.cs"
-      ]
-    },
-    {
-      "name": "TelekineticWaveTalentScript",
-      "line": 560,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/TelekineticWaveTalentScript.cs"
       ]
     },
     {
@@ -3794,13 +3584,6 @@
       "line": 595,
       "core_paths": [
         "AngbandOS.Core/Scripts/Vampire50Script.cs"
-      ]
-    },
-    {
-      "name": "VampireRacialPowerScript",
-      "line": 597,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/VampireRacialPowerScript.cs"
       ]
     },
     {
@@ -3951,13 +3734,6 @@
       ]
     },
     {
-      "name": "YeekRacialPowerScript",
-      "line": 623,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/YeekRacialPowerScript.cs"
-      ]
-    },
-    {
       "name": "YellowSignScript",
       "line": 624,
       "core_paths": [
@@ -3969,13 +3745,6 @@
       "line": 625,
       "core_paths": [
         "AngbandOS.Core/Scripts/ZapRodScript.cs"
-      ]
-    },
-    {
-      "name": "ZombieRacialPowerScript",
-      "line": 629,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ZombieRacialPowerScript.cs"
       ]
     },
     {
@@ -4021,41 +3790,6 @@
       ]
     },
     {
-      "name": "SlowMonsterSpellOnPlayerScript",
-      "line": 637,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SlowMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "SlowMonsterSpellOnMonsterScript",
-      "line": 638,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SlowMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "ShriekMonsterSpellOnPlayerScript",
-      "line": 639,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ShriekMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "ScareMonsterSpellOnPlayerScript",
-      "line": 640,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ScareMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "ScareMonsterSpellOnMonsterScript",
-      "line": 641,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ScareMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
       "name": "MindBlastMonsterSpellOnPlayerScript",
       "line": 642,
       "core_paths": [
@@ -4067,48 +3801,6 @@
       "line": 643,
       "core_paths": [
         "AngbandOS.Core/Scripts/MindBlastMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "HoldMonsterSpellOnPlayerScript",
-      "line": 644,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HoldMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "HoldMonsterSpellOnMonsterScript",
-      "line": 645,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HoldMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "HealMonsterSpellOnPlayerScript",
-      "line": 646,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HealMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "HealMonsterSpellOnMonsterScript",
-      "line": 647,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HealMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "HasteMonsterSpellOnPlayerScript",
-      "line": 648,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HasteMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "HasteMonsterSpellOnMonsterScript",
-      "line": 649,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HasteMonsterSpellOnMonsterScript.cs"
       ]
     },
     {
@@ -4161,20 +3853,6 @@
       ]
     },
     {
-      "name": "ConfuseMonsterSpellOnPlayerScript",
-      "line": 657,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ConfuseMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "ConfuseMonsterSpellOnMonsterScript",
-      "line": 658,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ConfuseMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
       "name": "BrainSmashMonsterSpellOnPlayerScript",
       "line": 659,
       "core_paths": [
@@ -4186,20 +3864,6 @@
       "line": 660,
       "core_paths": [
         "AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnMonsterScript.cs"
-      ]
-    },
-    {
-      "name": "BlinkMonsterSpellOnPlayerScript",
-      "line": 661,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BlinkMonsterSpellOnPlayerScript.cs"
-      ]
-    },
-    {
-      "name": "BlinkMonsterSpellOnMonsterScript",
-      "line": 662,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/BlinkMonsterSpellOnMonsterScript.cs"
       ]
     },
     {
@@ -4682,6 +4346,296 @@
         "source_blob": "3e7ec6200f30e9150fef4d6748f369770b5be54e",
         "implementation_base": "ActiveMutationScript",
         "disposition": "prewritten mutation behavior; internal concrete handler"
+      }
+    ]
+  },
+  "typed_monster_binding_batch": {
+    "verified_commit": "abd9bae51967a92f8d037629c237a3855ba99ed3",
+    "documented": [
+      "SlowMonsterSpellOnPlayerScript",
+      "SlowMonsterSpellOnMonsterScript",
+      "ShriekMonsterSpellOnPlayerScript",
+      "ScareMonsterSpellOnPlayerScript",
+      "ScareMonsterSpellOnMonsterScript",
+      "HoldMonsterSpellOnPlayerScript",
+      "HoldMonsterSpellOnMonsterScript",
+      "HealMonsterSpellOnPlayerScript",
+      "HealMonsterSpellOnMonsterScript",
+      "HasteMonsterSpellOnPlayerScript",
+      "HasteMonsterSpellOnMonsterScript",
+      "ConfuseMonsterSpellOnPlayerScript",
+      "ConfuseMonsterSpellOnMonsterScript",
+      "BlinkMonsterSpellOnPlayerScript",
+      "BlinkMonsterSpellOnMonsterScript"
+    ],
+    "evidence": "wiki/api-reference/system-script-monster-spell-keys.json"
+  },
+  "excluded_racial_and_talent_batch": {
+    "verified_commit": "abd9bae51967a92f8d037629c237a3855ba99ed3",
+    "entries": [
+      {
+        "name": "AdrenalineChannelingTalentScript",
+        "enum_line": 49,
+        "source_path": "AngbandOS.Core/Scripts/AdrenalineChannelingTalentScript.cs",
+        "source_blob": "702f7e4eba803abb03829ad4f44b10daf0a452d8",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "CharacterArmorTalentScript",
+        "enum_line": 106,
+        "source_path": "AngbandOS.Core/Scripts/CharacterArmorTalentScript.cs",
+        "source_blob": "32b055a5345cf52eddbaa6525d916a1d79d5a1b8",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "DominationTalentScript",
+        "enum_line": 166,
+        "source_path": "AngbandOS.Core/Scripts/DominationTalentScript.cs",
+        "source_blob": "0ba59fc2cc28e073b73f66cfcbe39fa09ccd38a2",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "DwarfRacialPowerScript",
+        "enum_line": 170,
+        "source_path": "AngbandOS.Core/Scripts/DwarfRacialPowerScript.cs",
+        "source_blob": "9f2f085e4de4d205109ab15a8f84cb182de59733",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "GnomeRacialPowerScript",
+        "enum_line": 244,
+        "source_path": "AngbandOS.Core/Scripts/GnomeRacialPowerScript.cs",
+        "source_blob": "82d844f81419df035c3d885024026ad7c9fe802e",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "GreatOneRaceDreamingPowerRacialPowerScript",
+        "enum_line": 272,
+        "source_path": "AngbandOS.Core/Scripts/GreatOneRaceDreamingPowerRacialPowerScript.cs",
+        "source_blob": "a73fbaf31c713e694c99cdbe9685333b00f0d225",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "GreatOneRaceTravelRacialPowerScript",
+        "enum_line": 273,
+        "source_path": "AngbandOS.Core/Scripts/GreatOneRaceTravelRacialPowerScript.cs",
+        "source_blob": "eceff2320e6de578d252138fb2db4b8f4e770111",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "HalfGiantRacialPowerScript",
+        "enum_line": 280,
+        "source_path": "AngbandOS.Core/Scripts/HalfGiantRacialPowerScript.cs",
+        "source_blob": "796cf22c47986c9e177027e2a0da8c43eccfdc85",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "HalfOgreRacialPowerScript",
+        "enum_line": 281,
+        "source_path": "AngbandOS.Core/Scripts/HalfOgreRacialPowerScript.cs",
+        "source_blob": "a4cf31ee56524787293c48f0dc55f49e709e8925",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "HalfOrcRacialPowerScript",
+        "enum_line": 282,
+        "source_path": "AngbandOS.Core/Scripts/HalfOrcRacialPowerScript.cs",
+        "source_blob": "66ffe1d2ad54664d8e357d40ba8c3e31488d7b44",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "HalfTitanRacialPowerScript",
+        "enum_line": 283,
+        "source_path": "AngbandOS.Core/Scripts/HalfTitanRacialPowerScript.cs",
+        "source_blob": "af21f45b9bfe0d7eab1ec85c243802cd2e8d15af",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "HalfTrollRacialPowerScript",
+        "enum_line": 284,
+        "source_path": "AngbandOS.Core/Scripts/HalfTrollRacialPowerScript.cs",
+        "source_blob": "f61d6144841936b9ef4be6af37f62c5b3855c6f0",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "HobbitRacialPowerScript",
+        "enum_line": 304,
+        "source_path": "AngbandOS.Core/Scripts/HobbitRacialPowerScript.cs",
+        "source_blob": "043f24aa659a1a059b90816d69c40adfa56375eb",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "ImpRacialPowerScript",
+        "enum_line": 316,
+        "source_path": "AngbandOS.Core/Scripts/ImpRacialPowerScript.cs",
+        "source_blob": "aa01606095a4b2ecbeada4982a964e081070d02f",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "KlackonRacialPowerScript",
+        "enum_line": 325,
+        "source_path": "AngbandOS.Core/Scripts/KlackonRacialPowerScript.cs",
+        "source_blob": "b933127db4f89c80fa954e9868b3436d3b36173f",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "MajorDisplacementTalentScript",
+        "enum_line": 346,
+        "source_path": "AngbandOS.Core/Scripts/MajorDisplacementTalentScript.cs",
+        "source_blob": "51be4d209e97bec7753e8ba9c7112daec0374f3a",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "MindFlayerRacialPowerScript",
+        "enum_line": 358,
+        "source_path": "AngbandOS.Core/Scripts/MindFlayerRacialPowerScript.cs",
+        "source_blob": "7ec15ad4b07bd7c1ef386ba86fd553285419adca",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "MindWaveTalentScript",
+        "enum_line": 359,
+        "source_path": "AngbandOS.Core/Scripts/MindWaveTalentScript.cs",
+        "source_blob": "3d33bc4a7ac2cc1aa0561d7cee174a37f5826e49",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "MinorDisplacementTalentScript",
+        "enum_line": 360,
+        "source_path": "AngbandOS.Core/Scripts/MinorDisplacementTalentScript.cs",
+        "source_blob": "068747673800e1c2e35930a53719f6af8720e897",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "NeuralBlastTalentScript",
+        "enum_line": 367,
+        "source_path": "AngbandOS.Core/Scripts/NeuralBlastTalentScript.cs",
+        "source_blob": "1475d8a160dd4b6b4063b85807b67c6bd265dfc3",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "NiebelungRacialPowerScript",
+        "enum_line": 374,
+        "source_path": "AngbandOS.Core/Scripts/NiebelungRacialPowerScript.cs",
+        "source_blob": "dc70fe142010d319eb85d6af7259e9c0d71c7b8e",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "PrecognitionTalentScript",
+        "enum_line": 423,
+        "source_path": "AngbandOS.Core/Scripts/PrecognitionTalentScript.cs",
+        "source_blob": "110c7c69e165377ef1175874cb67f0377ebdcc68",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "PsychicDrainTalentScript",
+        "enum_line": 426,
+        "source_path": "AngbandOS.Core/Scripts/PsychicDrainTalentScript.cs",
+        "source_blob": "16db97f70f176a85f946a922cb6313139b319ceb",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "PsychometryTalentScript",
+        "enum_line": 427,
+        "source_path": "AngbandOS.Core/Scripts/PsychometryTalentScript.cs",
+        "source_blob": "4967d73e0f9ae316ad4e23a9a9dd64cc855479c6",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "PulveriseTalentScript",
+        "enum_line": 428,
+        "source_path": "AngbandOS.Core/Scripts/PulveriseTalentScript.cs",
+        "source_blob": "365e864980cce15c88a8d66da11952ec1f55beb9",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "SkeletonRacialPowerScript",
+        "enum_line": 508,
+        "source_path": "AngbandOS.Core/Scripts/SkeletonRacialPowerScript.cs",
+        "source_blob": "f49d6ab416223a2eaf6a80c656cb09c41738dfcd",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "SpectreRacialPowerScript",
+        "enum_line": 517,
+        "source_path": "AngbandOS.Core/Scripts/SpectreRacialPowerScript.cs",
+        "source_blob": "5c0d217e5456eafe24ef2df99adc2e81972f3234",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "SpriteRacialPowerScript",
+        "enum_line": 535,
+        "source_path": "AngbandOS.Core/Scripts/SpriteRacialPowerScript.cs",
+        "source_blob": "45caf506c1e54c2dda3a8ef248e57cefe8aad718",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "TchoTchoRacialPowerScript",
+        "enum_line": 558,
+        "source_path": "AngbandOS.Core/Scripts/TchoTchoRacialPowerScript.cs",
+        "source_blob": "828a4808cfd390fea23fd95d47d25839bf7ecbcf",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "TelekineticWaveTalentScript",
+        "enum_line": 560,
+        "source_path": "AngbandOS.Core/Scripts/TelekineticWaveTalentScript.cs",
+        "source_blob": "9948412b6d084789dbb5ad3e09c3a6f3ff3654ab",
+        "implementation_base": "UniversalScript",
+        "disposition": "specific prewritten character talent, not a public reusable contract"
+      },
+      {
+        "name": "VampireRacialPowerScript",
+        "enum_line": 597,
+        "source_path": "AngbandOS.Core/Scripts/VampireRacialPowerScript.cs",
+        "source_blob": "b973b5d40692bd5ba50c9ed730b92d7e05b6bd9a",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "YeekRacialPowerScript",
+        "enum_line": 623,
+        "source_path": "AngbandOS.Core/Scripts/YeekRacialPowerScript.cs",
+        "source_blob": "eb639b78ebaa7174f5b989f08127449839031b80",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
+      },
+      {
+        "name": "ZombieRacialPowerScript",
+        "enum_line": 629,
+        "source_path": "AngbandOS.Core/Scripts/ZombieRacialPowerScript.cs",
+        "source_blob": "94ec229651d0a0fd6fefff3414da2ea1a616f34d",
+        "implementation_base": "Script, IScript",
+        "disposition": "specific prewritten racial power, not a public reusable contract"
       }
     ]
   }
