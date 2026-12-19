@@ -5702,10 +5702,266 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "One young adult wizard apprentice in a simple short wool travel robe and plain soft cap in an original medieval fantasy bestiary. Caught pausing to gather several small sticks, little dried leaves and a pebble spilling from a loose open satchel. A small handful of items lie directly by the shoes, no ground or scenery. Alert concentrated comic expression, unique crooked pose unlike a priest. Use warm gray-brown sepia only, no color accents."
       }
+    },
+    {
+      "title": "archlich",
+      "page_id": 6170,
+      "media_id": 6695,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-archlich.png",
+      "master_commit": "9608d30d9b603831da8a3cdd8a4b051afbaa9643",
+      "master_sha256": "95bd2dbef607348541a1e0675079c213b68f2dac61dbddd4a3d47896ed817162",
+      "master_blob": "39f32b088d708cad3b9b532c17106a9934e61a8b",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 6529 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A fictional archlich, one long-dead arcane monarch in an old fantasy natural history parchment-vignette style, entire figure visible. A bare skull naturally integrated with the dark collar, skeletal hands and upright embroidered robes, one very slowly raised empty hand suggesting arcane authority, no violent action, no spell beams, no staff or weapon. Make the old book-chain tassels and stitching part of the robe; no adjacent objects. Neutral warm brown sepia only."
+      }
+    },
+    {
+      "title": "Ariel, Queen of Air",
+      "page_id": 6055,
+      "media_id": 6696,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ariel-queen-of-air.png",
+      "master_commit": "9608d30d9b603831da8a3cdd8a4b051afbaa9643",
+      "master_sha256": "0c7bb93ebd40d7ff3373480b3ffb85e39329436afdf18dd3225999be67a73cac",
+      "master_blob": "b6859a07eeda201554724d7a8994b35e5e23cc67",
+      "width": 1197,
+      "height": 1314,
+      "alpha": "Removed 112537 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Ariel, a mythic Queen of Air in a fantasy bestiary, entirely original visual. An upright airy regal figure with a distinctive composed feminine countenance, a compact crown of thin curling winds integrated in the head crest, long filaments forming a mantle and one curled arm suggested by air. Use a wide dynamic spiral sweep but no exterior haze. She should look unlike a weighty muscular elemental or small face-shaped breeze. No ornaments separate from the silhouette. Neutral warm brown sepia only."
+      }
+    },
+    {
+      "title": "Ar-Pharazôn the Golden",
+      "page_id": 6150,
+      "media_id": 6699,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ar-pharazon-the-golden.png",
+      "master_commit": "9608d30d9b603831da8a3cdd8a4b051afbaa9643",
+      "master_sha256": "61e9b4d5327941168ba7098a88ae69c41a6a604b3747f4aaf4f4e90004152bc6",
+      "master_blob": "1bfc6b7fadff29b1c16fce9586fa76823033b590",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 1098 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine approved sepia swatches only. The epithet ‘the Golden’ does not name a material or part in the Catalog record; no gold tint inferred.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Ar-Pharazôn, the proud last king of Númenor, original fantasy figure not adapted from screen portrayals. A full standing portrait with weight on one leg, square commanding posture, broad ceremonial crown, finely woven formal cloak, high collar with simple angular patterns, hands relaxed and visible. Pencil engraving with differentiated cloth and metal. All color strictly neutral warm brown sepia, no metallic color, no actual gold tint, no objects or weapons, quiet pose."
+      }
+    },
+    {
+      "title": "Azog, Enemy of the Dwarves",
+      "page_id": 5766,
+      "media_id": 6703,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-azog-enemy-of-the-dwarves.png",
+      "master_commit": "9608d30d9b603831da8a3cdd8a4b051afbaa9643",
+      "master_sha256": "ee0c2bd24bafc6b264595438b4fdcd9aa2f5824f411cde72812bdc61209b29cb",
+      "master_blob": "0ff3ae333ada19bc432cc9b7e0a957a552faa769",
+      "width": 1200,
+      "height": 1310,
+      "alpha": "Removed 3951 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Azog as a completely original old-fantasy orc chieftain character study, not based on any film design or person. A stocky, solemn orc with heavy brows and angular ears, seated low with large hands resting on the knees, simple fitted iron cap covering the top of his head, wearing a rough, heavy dark travel cloak. Face and helmet clearly distinguished by hatching. No fighting, weapons, blood, severed objects, or surroundings. All neutral warm brown sepia."
+      }
+    },
+    {
+      "title": "baby black dragon",
+      "page_id": 5518,
+      "media_id": 6702,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-baby-black-dragon.png",
+      "master_commit": "9608d30d9b603831da8a3cdd8a4b051afbaa9643",
+      "master_sha256": "96602259fec6df50a03ecb5dfc4038f795764a0f69f8eba229cc8faaef4df0e5",
+      "master_blob": "d13215e16870616253c950883415a14a1451cf24",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1807 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Black exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 5105/5760 (88.6%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#D4D4D4",
+          "#B8B8B8",
+          "#9E9E9E",
+          "#838383",
+          "#686868",
+          "#505050",
+          "#3D3D3D",
+          "#303030",
+          "#242424"
+        ],
+        "mask_polygons_native": "230,307 258,213 312,169 372,144 416,89 498,64 575,62 632,87 676,121 716,154 706,179 671,174 664,216 681,273 731,278 748,226 778,260 780,298 758,350 709,379 647,409 577,422 523,461 456,481 389,496 372,533 325,568 287,541 282,481 245,451|600,491 634,471 704,496 768,518 805,570 827,632 795,702 758,756 713,821 657,833 619,850 565,853 518,833 515,781 543,714 567,664 543,617|857,503 919,466 996,469 1070,501 1145,550 1172,541 1226,541 1273,570 1308,615 1325,672 1318,726 1286,783 1291,816 1268,873 1211,922 1137,952 1065,972 971,987 877,984 766,967 671,957 550,962 468,984 436,1004 443,955 491,917 572,885 676,858 751,843 825,831 909,818 984,793 1008,759 961,761 909,771 845,791 778,793 783,756 825,736 870,719 850,662 827,593|292,610 337,575 362,583 377,642 399,692 443,736 491,786 481,821 446,838 394,833 364,828 325,845 280,823 268,764 275,674",
+        "source_classifier": "u.r-u.b<=21/255 && u.r-u.b>=6/255",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 88.6,
+        "representative_samples": [
+          [
+            "24x24+402+152",
+            558,
+            576
+          ],
+          [
+            "24x24+488+122",
+            492,
+            576
+          ],
+          [
+            "24x24+538+372",
+            466,
+            576
+          ],
+          [
+            "24x24+652+238",
+            508,
+            576
+          ],
+          [
+            "24x24+612+538",
+            569,
+            576
+          ],
+          [
+            "24x24+694+648",
+            528,
+            576
+          ],
+          [
+            "24x24+942+623",
+            484,
+            576
+          ],
+          [
+            "24x24+1145+687",
+            558,
+            576
+          ],
+          [
+            "24x24+1026+851",
+            405,
+            576
+          ],
+          [
+            "24x24+590+898",
+            537,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One baby black fantasy dragon hatchling in a small compact curled resting pose, large curious head with short nubs, soft overlapping scale faces, stubby legs, little folded leathery wings and a tail wrapped partway across the front. Distinguish infant anatomy from an adult. Apply a visible light neutral charcoal-black wash only on the outer scale faces of cheek, neck, torso, legs and tail, near-neutral grayscale not blue. The soft graphite grooves remain visible. Wing membranes, claws, nubs and unscaled belly stay warm brown sepia. Entire hatchling visible, alone with no egg, props, flame or floor."
+      }
+    },
+    {
+      "title": "baby blue dragon",
+      "page_id": 5514,
+      "media_id": 6698,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-baby-blue-dragon.png",
+      "master_commit": "9608d30d9b603831da8a3cdd8a4b051afbaa9643",
+      "master_sha256": "dcd951e14fd5f9d2a8c19543f10aa10f3f9c57be98816102a37130d764a66c6e",
+      "master_blob": "541ea4a7c1f8ff80efa803d137bba0a7603ba77f",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 13099 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Blue exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 5196/5760 (90.2%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "mask_polygons_native": "259,225 285,194 329,141 360,151 396,118 432,120 468,110 520,113 590,134 612,180 624,242 609,285 602,333 590,376 535,420 475,436 434,424 377,427 324,417 293,381 278,348 278,297 297,276 297,247|468,408 513,405 549,424 549,482 511,540 532,559 583,554 624,559 669,532 700,499 712,504 696,566 655,604 621,631 597,676 580,748 590,813 576,887 549,930 523,983 506,1053 487,1093 427,1103 377,1093 398,1031 405,959 429,902 451,837 456,763 432,688 413,616 422,549|254,576 283,525 312,511 314,556 300,602 288,671 300,763 319,835 343,897 355,962 348,1038 333,1081 288,1086 240,1067 242,1014 249,957 230,906 204,875 187,842 206,803 230,787 249,758 225,683 233,626|600,664 648,669 684,700 729,760 751,823 782,875 830,906 890,935 945,957 1005,978 1067,971 1123,940 1149,897 1139,866 1115,878 1096,882 1127,875 1158,892 1175,928 1166,974 1127,1014 1051,1050 979,1065 890,1067 808,1065 744,1048 691,1038 669,1081 614,1098 561,1091 544,1065 568,1026 607,1012 643,983 645,954 619,918 592,885 580,820 580,748",
+        "source_classifier": "u.r-u.b<=-3/255 && u.g-u.b<3/255",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 90.2,
+        "representative_samples": [
+          [
+            "24x24+379+185",
+            506,
+            576
+          ],
+          [
+            "24x24+508+343",
+            575,
+            576
+          ],
+          [
+            "24x24+408+158",
+            347,
+            576
+          ],
+          [
+            "24x24+480+499",
+            472,
+            576
+          ],
+          [
+            "24x24+496+679",
+            564,
+            576
+          ],
+          [
+            "24x24+278+873",
+            516,
+            576
+          ],
+          [
+            "24x24+468+890",
+            555,
+            576
+          ],
+          [
+            "24x24+636+858",
+            559,
+            576
+          ],
+          [
+            "24x24+866+981",
+            546,
+            576
+          ],
+          [
+            "24x24+1012+1000",
+            556,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One small baby blue fantasy dragon hatchling in a sitting pose facing slightly left, a pointed baby muzzle, plump chest and round young eyes, a small tail arc trailing right and one diminutive raised wing and the other half-open. Outer overlapping soft scale faces are a visibly restrained pale blue wash with the fine pencil hatching still clear. Neck plates, wings, claw tips and horns are warm sepia without color accents. No lightning, props, scenery or flame. Original figure, unmistakably a hatchling and not the adult design."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: archlich #6170, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: baby gold dragon #5521, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -5793,16 +6049,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T14:05:11.431Z",
+    "verified_at": "2026-12-19T14:57:20.941Z",
     "pages": [
-      6137,
-      6129,
-      6075,
-      6082,
-      5775,
-      5342
+      6170,
+      6055,
+      6150,
+      5766,
+      5518,
+      5514
     ],
-    "art_commit": "ebd5d1c311fb0f202e022330d0d55417abf05d28",
+    "art_commit": "9608d30d9b603831da8a3cdd8a4b051afbaa9643",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
