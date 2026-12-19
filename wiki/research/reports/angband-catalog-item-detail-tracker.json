@@ -33982,9 +33982,9 @@
     {
       "class": "Vaults",
       "parent_id": 4191,
-      "articles": 56,
-      "remaining": 40,
-      "state": "56 verified and linked; 40 (new) layouts pending",
+      "articles": 96,
+      "remaining": 0,
+      "state": "All 96 native vaults verified and linked on Wiki QA; 66 non-vault Interesting rooms excluded",
       "records": [
         {
           "item": "Round",
@@ -34825,11 +34825,612 @@
           "source_directive_occurrences": 23,
           "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
           "planned_path": "/angband-catalog/vaults/the-reward-is-worth-it/"
+        },
+        {
+          "item": "Orc-hold",
+          "kind": "vault",
+          "wp_id": 6461,
+          "slug": "orc-hold",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2795,
+            2816
+          ],
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/orc-hold/"
+        },
+        {
+          "item": "Dragon's Den",
+          "kind": "vault",
+          "wp_id": 6464,
+          "slug": "dragons-den",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2818,
+            2836
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/dragons-den/"
+        },
+        {
+          "item": "Castellated",
+          "kind": "vault",
+          "wp_id": 6465,
+          "slug": "castellated",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2839,
+            2857
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/castellated/"
+        },
+        {
+          "item": "Stars",
+          "kind": "vault",
+          "wp_id": 6463,
+          "slug": "stars",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2860,
+            2880
+          ],
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/stars/"
+        },
+        {
+          "item": "Maze",
+          "kind": "vault",
+          "wp_id": 6462,
+          "slug": "maze",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2883,
+            2900
+          ],
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/maze/"
+        },
+        {
+          "item": "Tower",
+          "kind": "vault",
+          "wp_id": 6466,
+          "slug": "tower",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2903,
+            2921
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/tower/"
+        },
+        {
+          "item": "Celtic",
+          "kind": "vault",
+          "wp_id": 6467,
+          "slug": "celtic",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2925,
+            2948
+          ],
+          "source_directive_occurrences": 24,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/celtic/"
+        },
+        {
+          "item": "Treasure trove",
+          "kind": "vault",
+          "wp_id": 6468,
+          "slug": "treasure-trove",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2951,
+            2967
+          ],
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/treasure-trove/"
+        },
+        {
+          "item": "Script 'L'",
+          "kind": "vault",
+          "wp_id": 6469,
+          "slug": "script-l",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            2971,
+            2997
+          ],
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/script-l/"
+        },
+        {
+          "item": "Diamond",
+          "kind": "vault",
+          "wp_id": 6470,
+          "slug": "diamond",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3000,
+            3019
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/diamond/"
+        },
+        {
+          "item": "Baba Yaga's Rookery -ES-",
+          "kind": "vault",
+          "wp_id": 6471,
+          "slug": "baba-yagas-rookery-es",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3022,
+            3044
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/baba-yagas-rookery-es/"
+        },
+        {
+          "item": "Maltese cross",
+          "kind": "vault",
+          "wp_id": 6473,
+          "slug": "maltese-cross",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3046,
+            3068
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/maltese-cross/"
+        },
+        {
+          "item": "Eagle",
+          "kind": "vault",
+          "wp_id": 6475,
+          "slug": "eagle",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3073,
+            3091
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/eagle/"
+        },
+        {
+          "item": "...and let slip the dogs of war",
+          "kind": "vault",
+          "wp_id": 6474,
+          "slug": "and-let-slip-the-dogs-of-war",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3093,
+            3119
+          ],
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/and-let-slip-the-dogs-of-war/"
+        },
+        {
+          "item": "Graveyard - DRL",
+          "kind": "vault",
+          "wp_id": 6472,
+          "slug": "graveyard-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3122,
+            3150
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/graveyard-drl/"
+        },
+        {
+          "item": "Human Town - DRL",
+          "kind": "vault",
+          "wp_id": 6476,
+          "slug": "human-town-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3152,
+            3180
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/human-town-drl/"
+        },
+        {
+          "item": "Keep - DRL",
+          "kind": "vault",
+          "wp_id": 6478,
+          "slug": "keep-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3182,
+            3210
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/keep-drl/"
+        },
+        {
+          "item": "Greater Forge - DRL",
+          "kind": "vault",
+          "wp_id": 6477,
+          "slug": "greater-forge-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3212,
+            3240
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/greater-forge-drl/"
+        },
+        {
+          "item": "Mage's Workshop - DRL",
+          "kind": "vault",
+          "wp_id": 6480,
+          "slug": "mages-workshop-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3242,
+            3263
+          ],
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/mages-workshop-drl/"
+        },
+        {
+          "item": "Greater Altar - DRL",
+          "kind": "vault",
+          "wp_id": 6479,
+          "slug": "greater-altar-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3265,
+            3290
+          ],
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/greater-altar-drl/"
+        },
+        {
+          "item": "Wild Area - DRL",
+          "kind": "vault",
+          "wp_id": 6482,
+          "slug": "wild-area-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3292,
+            3311
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/wild-area-drl/"
+        },
+        {
+          "item": "Volcanic Area - DRL",
+          "kind": "vault",
+          "wp_id": 6481,
+          "slug": "volcanic-area-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3313,
+            3334
+          ],
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/volcanic-area-drl/"
+        },
+        {
+          "item": "Orc Town -ES-",
+          "kind": "vault",
+          "wp_id": 6484,
+          "slug": "orc-town-es",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3336,
+            3364
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/orc-town-es/"
+        },
+        {
+          "item": "Water-Troll Swamp",
+          "kind": "vault",
+          "wp_id": 6483,
+          "slug": "water-troll-swamp",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3366,
+            3394
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/water-troll-swamp/"
+        },
+        {
+          "item": "Fire Festival",
+          "kind": "vault",
+          "wp_id": 6485,
+          "slug": "fire-festival",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3396,
+            3425
+          ],
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/fire-festival/"
+        },
+        {
+          "item": "Haunted Bat Cave -ES-",
+          "kind": "vault",
+          "wp_id": 6486,
+          "slug": "haunted-bat-cave-es",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3427,
+            3455
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/haunted-bat-cave-es/"
+        },
+        {
+          "item": "The Hall of Eyes -ES-",
+          "kind": "vault",
+          "wp_id": 6487,
+          "slug": "the-hall-of-eyes-es",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3457,
+            3479
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/the-hall-of-eyes-es/"
+        },
+        {
+          "item": "Mirrored script \"B\"s",
+          "kind": "vault",
+          "wp_id": 6488,
+          "slug": "mirrored-script-b-s",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3483,
+            3512
+          ],
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/mirrored-script-b-s/"
+        },
+        {
+          "item": "Huge castle",
+          "kind": "vault",
+          "wp_id": 6490,
+          "slug": "huge-castle",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3515,
+            3552
+          ],
+          "source_directive_occurrences": 38,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/huge-castle/"
+        },
+        {
+          "item": "Town",
+          "kind": "vault",
+          "wp_id": 6489,
+          "slug": "town",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3558,
+            3580
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/town/"
+        },
+        {
+          "item": "Mortuary temple of Set",
+          "kind": "vault",
+          "wp_id": 6491,
+          "slug": "mortuary-temple-of-set",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3585,
+            3616
+          ],
+          "source_directive_occurrences": 32,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/mortuary-temple-of-set/"
+        },
+        {
+          "item": "Chest",
+          "kind": "vault",
+          "wp_id": 6492,
+          "slug": "chest",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3618,
+            3636
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/chest/"
+        },
+        {
+          "item": "The Plains of Air",
+          "kind": "vault",
+          "wp_id": 6494,
+          "slug": "the-plains-of-air",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3639,
+            3687
+          ],
+          "source_directive_occurrences": 49,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/the-plains-of-air/"
+        },
+        {
+          "item": "The Mirrormere",
+          "kind": "vault",
+          "wp_id": 6493,
+          "slug": "the-mirrormere",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3690,
+            3730
+          ],
+          "source_directive_occurrences": 41,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/the-mirrormere/"
+        },
+        {
+          "item": "Large Mine - DRL",
+          "kind": "vault",
+          "wp_id": 6495,
+          "slug": "large-mine-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3734,
+            3784
+          ],
+          "source_directive_occurrences": 51,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/large-mine-drl/"
+        },
+        {
+          "item": "Dungeon City - DRL",
+          "kind": "vault",
+          "wp_id": 6496,
+          "slug": "dungeon-city-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3786,
+            3835
+          ],
+          "source_directive_occurrences": 50,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/dungeon-city-drl/"
+        },
+        {
+          "item": "The Cracks of Doom - DRL",
+          "kind": "vault",
+          "wp_id": 6498,
+          "slug": "the-cracks-of-doom-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3837,
+            3874
+          ],
+          "source_directive_occurrences": 38,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/the-cracks-of-doom-drl/"
+        },
+        {
+          "item": "Small Labyrinth - DRL",
+          "kind": "vault",
+          "wp_id": 6497,
+          "slug": "small-labyrinth-drl",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3877,
+            3904
+          ],
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/small-labyrinth-drl/"
+        },
+        {
+          "item": "High Temple of the Underworld",
+          "kind": "vault",
+          "wp_id": 6500,
+          "slug": "high-temple-of-the-underworld",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3908,
+            3955
+          ],
+          "source_directive_occurrences": 48,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/high-temple-of-the-underworld/"
+        },
+        {
+          "item": "Golden Flower",
+          "kind": "vault",
+          "wp_id": 6499,
+          "slug": "golden-flower",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            3960,
+            3989
+          ],
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/golden-flower/"
         }
       ],
       "native_total": 96,
       "batches": [
-        "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json"
+        "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+        "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json"
       ]
     },
     {
@@ -44402,10 +45003,10 @@
     }
   ],
   "queue_next": [
-    "Vaults: 40 remaining (new) vaults, beginning Orc-hold at native line 2795. Original 56 complete; 66 Interesting room records excluded.",
-    "Reconcile fixed artifact item-class filing and other native entries/exclusions"
+    "Final editorial reconciliation of existing roster collation, class overview presentation and exclusions; no remaining source-backed detail inventory from the current scope.",
+    "Continue separate Catalog illustration schedule; no production promotion."
   ],
-  "verification": "56 new native vault drafts with complete layout text and marker explanation. Cumulative native detail drafts: 1406. Production unchanged.",
+  "verification": "All 1,446 inventoried native detail drafts and the separate Charisma addition are linked on Wiki QA. The 96-vault child roster and ASCII layout text were read back; all 369 player item base kinds and 138 fixed artifacts reconcile against pinned source. Remaining work is presentation audit, not article creation.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -44617,7 +45218,7 @@
       "total": 71
     },
     "verification": "All 31 index/category pages and 21 upgraded item pages verified in rendered QA API output, 19 pre-existing item articles verified in QA edit inventory. No production changes.",
-    "remaining": "Continue source-native per-record expansion of the remaining classes under queue_next. Do not count class overview facts or legacy rosters as completion of individual articles.",
+    "remaining": "Native detail inventory complete; final existing class-overview presentation and collation audit remains. Separate illustration queue remains active.",
     "following_batches": [
       {
         "date": "2026-12-17",
@@ -45001,9 +45602,9 @@
       "native_record_count": 623,
       "excluded": "<player> is a sentinel, not a monster article",
       "identity": "native monster name and pinned record",
-      "state": "209 of 623 native monster records linked and verified. Native depths 0–15 complete. Next: native depth 16, starting at umber hulk.",
-      "linked_detail_drafts": 209,
-      "remaining_detail_drafts": 414
+      "state": "All 623 native monster records linked and verified; player sentinel excluded.",
+      "linked_detail_drafts": 623,
+      "remaining_detail_drafts": 0
     },
     "spells": {
       "parent_id": 1891,
@@ -45513,15 +46114,18 @@
           "type": "Greater vault (new)"
         }
       ],
-      "class_index_id": 4191
+      "class_index_id": 4191,
+      "state": "All 96 native vaults verified and linked on Wiki QA; 66 non-vault Interesting rooms excluded",
+      "linked_detail_drafts": 96,
+      "remaining_detail_drafts": 0
     }
   },
   "last_item_detail_batch": {
-    "title": "Original Vaults",
-    "linked_drafts": 56,
-    "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+    "title": "New-type Vaults",
+    "linked_drafts": 40,
+    "source_artifact": "wiki/research/reports/angband-catalog-vaults-new-layouts-2026-12-19.json",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "sidebar_content_hash": "c9c093e9ad566aac05f0f069866d435285c75b7d",
+    "sidebar_content_hash": "68201d04c4db0b57c4f278e2f0f6cbe7ddfdd912",
     "dated": "2026-12-19"
   },
   "qa_editorial_corrections": [
