@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Archivist · Interactive wizard</title>
+<style>
+:root{color-scheme:light;font:17px/1.35 "Palatino Linotype",Palatino,Georgia,serif;color:#40372D}
+body{margin:0;background:transparent}
+.wizard-demo{margin:0;text-align:center}
+.wizard-stage{position:relative;display:grid;justify-items:center;isolation:isolate;inline-size:100%;block-size:clamp(360px,64vw,600px);box-sizing:border-box}
+.wizard-stage>*{grid-area:1/1;align-self:stretch}
+.wizard-stage>img{inline-size:100%;block-size:100%;object-fit:contain;pointer-events:none}
+.wizard-stage>model-viewer::part(default-progress-bar){display:none}
+.wizard-stage>model-viewer{display:block;inline-size:100%;block-size:100%;background:transparent}
+[hidden]{display:none!important}
+.wizard-toolbar{display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem;margin:.5rem 0 0}
+button{font:inherit;color:inherit;background:#F2E7DC;padding:.4rem .7rem;min-block-size:44px;border:1px solid #797065;border-radius:.25rem;cursor:pointer}
+button:hover{background:#E9DED3}
+:focus-visible{outline:2px solid #40372D;outline-offset:2px}
+.instructions,.status{margin:.45rem 0 0}
+.status{min-block-size:1.35em}
+#load{align-self:end;margin-block-end:.8rem}
+</style>
+</head>
+<body>
+<figure class="wizard-demo">
+<div class="wizard-stage">
+<img id="poster" src="./archivist-wizard-poster.png" alt="Pencil-gray illustration of a white-bearded wizard in a folded travelling hat, leaning on a crooked staff." width="680" height="800">
+<button id="load" type="button" hidden>Meet the Archivist in 3D</button>
+</div>
+<figcaption>
+<p class="instructions" id="instructions" hidden>Drag to turn the wizard. Pinch to zoom, or use the camera buttons.</p>
+<div class="wizard-toolbar" id="toolbar" hidden>
+<button id="wave" type="button">Ask for a wave</button>
+<button type="button" data-camera="left" aria-label="Turn left">↶</button>
+<button type="button" data-camera="right" aria-label="Turn right">↷</button>
+<button type="button" data-camera="in" aria-label="Zoom in">+</button>
+<button type="button" data-camera="out" aria-label="Zoom out">−</button>
+<button type="button" data-camera="reset">Reset view</button>
+</div>
+<p class="status" role="status" id="status"></p>
+</figcaption>
+</figure>
+<noscript><p>The still illustration is shown because JavaScript is disabled.</p></noscript>
+<script type="module">
+const by = id => document.getElementById(id);
+const load = by('load'), poster = by('poster'), toolbar = by('toolbar'), wave = by('wave'), status = by('status');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const initialOrbit = '-10deg 83deg 106%';
+const set = (element, attrs) => Object.entries(attrs).forEach(([key, value]) => element.setAttribute(key, value));
+let viewer, loaded = false, running = false, focusRequest = false;
+function showIdle() {
+  viewer.animationName = 'Idle';
+  if (reduced.matches) { viewer.pause(); viewer.currentTime = 0; }
+  else viewer.play();
+}
+function fail() {
+  if (loaded) return;
+  viewer?.remove();
+  poster.hidden = false;
+  load.hidden = true;
+  by('instructions').hidden = true;
+  status.textContent = '3D is unavailable in this browser. The still illustration remains.';
+  status.tabIndex = -1;
+  if (focusRequest) status.focus();
+}
+load.hidden = false;
+load.addEventListener('click', async () => {
+  focusRequest = document.activeElement === load;
+  load.disabled = true;
+  status.textContent = 'Loading the Archivist…';
+  const timer = setTimeout(fail, 18000);
+  try {
+    await import('./model-viewer.min.js');
+    await customElements.whenDefined('model-viewer');
+    if (load.hidden) return;
+    viewer = document.createElement('model-viewer');
+    set(viewer, {
+      alt:'The Archivist: a grayscale pencil-textured fantasy wizard with a pointed travelling hat, pleated robe, and staff.',
+      src:'./archivist-wizard.glb',
+      loading:'eager',
+      'camera-controls':'',
+      'touch-action':'pan-y',
+      'disable-pan':'',
+      'interaction-prompt':'none',
+      'camera-orbit':initialOrbit,
+      'min-camera-orbit':'auto 25deg 58%',
+      'max-camera-orbit':'auto 140deg 150%',
+      'animation-crossfade-duration':'200',
+      exposure:'.83',
+      'tone-mapping':'neutral',
+      'shadow-intensity':'0'
+    });
+    viewer.addEventListener('load', () => {
+      if (!['Idle','Wave'].every(name => viewer.availableAnimations.includes(name))) {
+        clearTimeout(timer); fail(); return;
+      }
+      clearTimeout(timer);
+      loaded = true;
+      load.hidden = true; poster.hidden = true;
+      toolbar.hidden = false; by('instructions').hidden = false;
+      status.textContent = '';
+      showIdle();
+      if (focusRequest) wave.focus({preventScroll:true});
+    },{once:true});
+    viewer.addEventListener('error', () => { clearTimeout(timer); fail(); },{once:true});
+    viewer.addEventListener('finished', () => {
+      if (!running) return;
+      running = false;
+      wave.removeAttribute('aria-disabled');
+      status.textContent = 'The Archivist has waved.';
+      showIdle();
+    });
+    load.before(viewer);
+  } catch { clearTimeout(timer); fail(); }
+});
+wave.addEventListener('click', async () => {
+  if (!loaded || running) return;
+  running = true;wave.setAttribute('aria-disabled','true');
+  status.textContent = 'The Archivist is waving.';
+  viewer.animationName = 'Wave';
+  await viewer.updateComplete;
+  viewer.currentTime = 0;
+  viewer.play({ repetitions:1 });
+});
+reduced.addEventListener('change', () => { if (loaded && !running) showIdle(); });
+toolbar.addEventListener('click', async event => {
+  const control = event.target.closest('button[data-camera]')?.dataset.camera;
+  if (!control || !loaded) return;
+  const {theta, phi, radius} = viewer.getCameraOrbit();
+  if (control === 'reset') {
+    viewer.cameraOrbit = `${theta}rad ${phi}rad ${radius}m`;
+    viewer.fieldOfView = `${viewer.getFieldOfView()}deg`;
+    await viewer.updateComplete;
+    viewer.cameraOrbit = initialOrbit;
+    viewer.fieldOfView = 'auto';
+    await viewer.updateComplete;
+    viewer.jumpCameraToGoal();
+    return;
+  }
+  const angles = {left:-Math.PI/10,right:Math.PI/10};
+  const scale = {in:.85,out:1.18};
+  viewer.cameraOrbit = `${theta + (angles[control] ?? 0)}rad ${phi}rad ${radius * (scale[control] ?? 1)}m`;
+});
+</script>
+</body>
+</html>
