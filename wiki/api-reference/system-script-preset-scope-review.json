@@ -1,0 +1,4628 @@
+{
+  "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
+  "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
+  "declared": 660,
+  "already_documented": 77,
+  "excluded_this_batch": [
+    {
+      "name": "AmmoOfBackbitingEnchantmentScript",
+      "enum_line": 55,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/AmmoOfBackbitingEnchantmentScript.cs",
+          "0684ea6cec7b879e857fd72f3b83a6546124fe64"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusArmorClass1D5P10BP5EnchantmentScript",
+      "enum_line": 68,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusArmorClass1D5P10BP5EnchantmentScript.cs",
+          "2a2611a1c9f9db3636e0a7477dbdb98d5616746a"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusArmorClass1D5P5BEnchantmentScript",
+      "enum_line": 69,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusArmorClass1D5P5BEnchantmentScript.cs",
+          "cb4bbd1d01f2ce4650a8dd6bffa1116666359831"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusArmorClass1D8P10BP5EnchantmentScript",
+      "enum_line": 70,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusArmorClass1D8P10BP5EnchantmentScript.cs",
+          "f6819291ff99901cdc1e48bbad1ef5664b9a1126"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusAttacks3BEnchantmentScript",
+      "enum_line": 71,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusAttacks3BEnchantmentScript.cs",
+          "a06659a9a9fda4cf10710e0961b409ec8ff4b17a"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusCharisma5BP1EnchantmentScript",
+      "enum_line": 72,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusCharisma5BP1EnchantmentScript.cs",
+          "67ff03f2375262f7ed15723c6ae7af45e20ab049"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusConstitution5BP1EnchantmentScript",
+      "enum_line": 73,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusConstitution5BP1EnchantmentScript.cs",
+          "446d4f6aae26c0bfda44cd387d38cfdf61af2a31"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusDamage10BEnchantmentScript",
+      "enum_line": 74,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusDamage10BEnchantmentScript.cs",
+          "9d81a2e72e2431fb9e0e9c2c8d96a071deaefcf5"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusDamage1D7P10BEnchantmentScript",
+      "enum_line": 75,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusDamage1D7P10BEnchantmentScript.cs",
+          "d244698e5f5c68f9ff2d01da1ac73e8387ce143c"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusDamage1D8P10BP5EnchantmentScript",
+      "enum_line": 76,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusDamage1D8P10BP5EnchantmentScript.cs",
+          "d08de08c2c61775b289471b43f42509a2e363e22"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusDexterity5BP1EnchantmentScript",
+      "enum_line": 77,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusDexterity5BP1EnchantmentScript.cs",
+          "9054a9e57f6de25f2cd46bf312f4d20a6f6d223d"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusHit1D5P5BEnchantmentScript",
+      "enum_line": 78,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusHit1D5P5BEnchantmentScript.cs",
+          "301bce432a5ff8c76ce5320d9514b584c88e915e"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusHit1D7P10BEnchantmentScript",
+      "enum_line": 79,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusHit1D7P10BEnchantmentScript.cs",
+          "b4861c16caf9313e503b63abbe26652ea1148aed"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusHit1D8P10BP5EnchantmentScript",
+      "enum_line": 80,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusHit1D8P10BP5EnchantmentScript.cs",
+          "0b87bcbbca03b68d51caf7e4bbbf365231d9a34c"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusIntelligence5BP1EnchantmentScript",
+      "enum_line": 81,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusIntelligence5BP1EnchantmentScript.cs",
+          "aca740ed78af9b4211fee5ddd03a9336300bbb14"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusSearch1D5P5BEnchantmentScript",
+      "enum_line": 82,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusSearch1D5P5BEnchantmentScript.cs",
+          "213cc144eef2b7a6f9cdf6ec2f4e040cc5b36f20"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusSearch5BP1EnchantmentScript",
+      "enum_line": 83,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusSearch5BP1EnchantmentScript.cs",
+          "3c9ece41b3c836817d9cd19f596302cbb56f7b5a"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusSlowDigest1In3EnchantmentScript",
+      "enum_line": 84,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusSlowDigest1In3EnchantmentScript.cs",
+          "c805f5b24570eee6a93be1c0c3577966ec919a83"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusSpeed1D5P5BEnchantmentScript",
+      "enum_line": 85,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusSpeed1D5P5BEnchantmentScript.cs",
+          "eb710d15622066777c4c1e900f93cfacc199d60f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusStrength5BP1EnchantmentScript",
+      "enum_line": 86,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusStrength5BP1EnchantmentScript.cs",
+          "d5c1f73be46e43a0c49f2d076ec44ab5ae25983b"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BonusWisdomEnchantmentScript",
+      "enum_line": 87,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BonusWisdomEnchantmentScript.cs",
+          "1e607ebb274a29a8ccad1cea75dc6dc71540aa2f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "BrokenAndCursedEnchantmentScript",
+      "enum_line": 96,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/BrokenAndCursedEnchantmentScript.cs",
+          "c9cdf5b158c034fa99cac7f624e723e887f33d28"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "CursedEnchantmentScript",
+      "enum_line": 133,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/CursedEnchantmentScript.cs",
+          "c5cd243597dc216a61d06a313f9cc4a67345f944"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "CursedWeaponEnchantmentScript",
+      "enum_line": 134,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/CursedWeaponEnchantmentScript.cs",
+          "582fc6a988a4da2407fbee9aaee281ae0f675be6"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "DragonResistanceEnchantmentScript",
+      "enum_line": 168,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/DragonResistanceEnchantmentScript.cs",
+          "ba5499345a5b4f762d72afa74c3b7c42906183e0"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "FillLanternEnchantmentScript",
+      "enum_line": 226,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/FillLanternEnchantmentScript.cs",
+          "fcf1bf55daa6dd774ec98748e36a548d8b4d14ab"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "FillTorchEnchantmentScript",
+      "enum_line": 227,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/FillTorchEnchantmentScript.cs",
+          "a0da5d243fc7cadca0a140b2855195e3fbad7298"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageFireBoltOrBeamOfFireScript",
+      "enum_line": 228,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageFireBoltOrBeamOfFireScript.cs",
+          "9f339aa6591387d4f76e7e96c2f705d468fce696"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageFireBoltOrBeamOfFireScript",
+      "enum_line": 229,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageFireBoltOrBeamOfFireScript.cs",
+          "aed8a308ad7f1255f542e141484084f2521ba244"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageFireBoltOrBeamOfFireScript",
+      "enum_line": 230,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageFireBoltOrBeamOfFireScript.cs",
+          "edf3a911c8b3c0d522db49eeadabe2c516f96b04"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageFrostBoltScript",
+      "enum_line": 235,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageFrostBoltScript.cs",
+          "ac2d7a1361d903d6fa9a22553202d7fefdd1e223"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageFrostBoltScript",
+      "enum_line": 236,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageFrostBoltScript.cs",
+          "e319f2b26c7d88f99ae8f916559e6c4e75170223"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageFrostBoltScript",
+      "enum_line": 237,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageFrostBoltScript.cs",
+          "2ee35375a8ea08ffd4e0955c0d986a76a8486573"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodBootsEnchantmentScript",
+      "enum_line": 247,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodBootsEnchantmentScript.cs",
+          "b6933ea0e29411b3c2cd67978de363327ffec65f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodCloakEnchantmentScript",
+      "enum_line": 248,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodCloakEnchantmentScript.cs",
+          "7693cae4b30d9a0e356a2553588b54065250e163"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodCrownEnchantmentScript",
+      "enum_line": 249,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodCrownEnchantmentScript.cs",
+          "f368b61766790bbcd5d7e6f7b5fefcd127c5f77f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodDamage1D5P5BEnchantmentScript",
+      "enum_line": 250,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodDamage1D5P5BEnchantmentScript.cs",
+          "c6f143257bca563a99420c9062ce6f38928ece9b"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodDragonScaleMailEnchantmentScript",
+      "enum_line": 251,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodDragonScaleMailEnchantmentScript.cs",
+          "f2a104bbb60e8be69b2acdec1702a1edd4da056c"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodGlovesEnchantmentScript",
+      "enum_line": 252,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodGlovesEnchantmentScript.cs",
+          "fcad938d727d2449de946dcf4010206f9d3367c7"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodHardArmorEnchantmentScript",
+      "enum_line": 253,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodHardArmorEnchantmentScript.cs",
+          "e9c9e0f9dab5fe59ef837e082e4026b9b3179372"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodHelmEnchantmentScript",
+      "enum_line": 254,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodHelmEnchantmentScript.cs",
+          "90e2b6992b28dcac835c764138f3703acb73ff0b"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodHit1D5P5BEnchantmentScript",
+      "enum_line": 255,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodHit1D5P5BEnchantmentScript.cs",
+          "600f41f0488da191ecf7ff8b180c46552e5fde47"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodOrbOfLightEnchantmentScript",
+      "enum_line": 256,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodOrbOfLightEnchantmentScript.cs",
+          "4b1c284ae646128ea15f75071650ce01bd6165db"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodShieldEnchantmentScript",
+      "enum_line": 257,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodShieldEnchantmentScript.cs",
+          "e40ac51d3edd10b3c33a0d11f5ec6d41c8606f55"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GoodSoftArmorEnchantmentScript",
+      "enum_line": 258,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GoodSoftArmorEnchantmentScript.cs",
+          "60f9dd8831673dd055db1baa3cbd5025eeaf0a94"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatAmmoEnchantmentScript",
+      "enum_line": 260,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatAmmoEnchantmentScript.cs",
+          "a5d12bec28e4ee7c98e3f8fdef30d696ff80574b"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatBootsEnchantmentScript",
+      "enum_line": 261,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatBootsEnchantmentScript.cs",
+          "f05063bac37a4bd91be934f00f61e13d53420d1f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatCloakEnchantmentScript",
+      "enum_line": 262,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatCloakEnchantmentScript.cs",
+          "31a535a3bc84db8c31fc9739dce9c7db97da3e3f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatCrownEnchantmentScript",
+      "enum_line": 263,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatCrownEnchantmentScript.cs",
+          "141bb02e3d77a8e4b280e60bfc9d047f6bd33db7"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatDamage1D5P5BP10BEnchantmentScript",
+      "enum_line": 264,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatDamage1D5P5BP10BEnchantmentScript.cs",
+          "fbaf1ff8465e4b7070aa5bc8c50f14393b423f97"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatDiggerEnchantmentScript",
+      "enum_line": 265,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatDiggerEnchantmentScript.cs",
+          "dd6afc7978a4ae6a84808229f5be09328068f9d0"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatDragonScaleMailEnchantmentScript",
+      "enum_line": 266,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatDragonScaleMailEnchantmentScript.cs",
+          "66f9dbe887679d23836eab85a2bd2bec7762c9a9"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatGlovesEnchantmentScript",
+      "enum_line": 267,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatGlovesEnchantmentScript.cs",
+          "266aa44e9a72927a1c4a6f63ee1705852381693f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatHardArmorEnchantmentScript",
+      "enum_line": 268,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatHardArmorEnchantmentScript.cs",
+          "683819591c7014afeb287ffaf33f7c1c3a1909b2"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatHelmEnchantmentScript",
+      "enum_line": 269,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatHelmEnchantmentScript.cs",
+          "ff3466ddb55e14481c3c53f54da8f20ae86d6049"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatHit1D5P5BP10BEnchantmentScript",
+      "enum_line": 270,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatHit1D5P5BP10BEnchantmentScript.cs",
+          "b08e069aee3cca62a7fc57a394fc18000e4bcafb"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatMeleeWeaponEnchantmentScript",
+      "enum_line": 271,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatMeleeWeaponEnchantmentScript.cs",
+          "c2428df335aeabacae7eca9e2868f4972952ea1b"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatRangedWeaponEnchantmentScript",
+      "enum_line": 275,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatRangedWeaponEnchantmentScript.cs",
+          "273b690bc276aae60a06f8c85ba1175590ee4c1a"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatRobeSoftArmorEnchantmentScript",
+      "enum_line": 276,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatRobeSoftArmorEnchantmentScript.cs",
+          "cc6771f1ce315aa8cbc7d28417fc862ad4690098"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatShieldEnchantmentScript",
+      "enum_line": 277,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatShieldEnchantmentScript.cs",
+          "bd8ab0628d8f08afafe108097071199fca16d69a"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "GreatSoftArmorEnchantmentScript",
+      "enum_line": 278,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/GreatSoftArmorEnchantmentScript.cs",
+          "4509c1e22040b2943107472c27c1ad2937e0fbc2"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageChaosBoltScript",
+      "enum_line": 297,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageChaosBoltScript.cs",
+          "454a5ceb4ebf2d58d4ec9b920f3a3e7b3de23c98"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageDarkBoltScript",
+      "enum_line": 298,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageDarkBoltScript.cs",
+          "ed1643fd803e9030debf9e551327292e25b5aabb"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageLightningBoltScript",
+      "enum_line": 299,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageLightningBoltScript.cs",
+          "98e8b19f74f02ae964debd8498fd54f2da034f6f"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageMagicMissileScript",
+      "enum_line": 300,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageMagicMissileScript.cs",
+          "20c5d43a1dcb39ccf40b177d32111e69b5bfd6da"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageMindBlastScript",
+      "enum_line": 301,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageMindBlastScript.cs",
+          "49c1c9c4156946f3fadc597d91fbbf85f78d0d08"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageChaosBoltScript",
+      "enum_line": 339,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageChaosBoltScript.cs",
+          "12ce0e872a4376fbd4921852451cd7868fb4eea9"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageDarkBoltScript",
+      "enum_line": 340,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageDarkBoltScript.cs",
+          "badb435972f46e2a406483ff1b69484c162a94d7"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageLightningBoltScript",
+      "enum_line": 341,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageLightningBoltScript.cs",
+          "144c8d0968e1347a755c86ae22eb95a18178e02f"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageMagicMissileScript",
+      "enum_line": 344,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageMagicMissileScript.cs",
+          "e2465efc496cac1a39d84407ffed63ee99190661"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageMindBlastScript",
+      "enum_line": 345,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageMindBlastScript.cs",
+          "a02f1933a51c1a0a8e22817a6afd4c7c94fd0967"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageLightningBoltScript",
+      "enum_line": 368,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageLightningBoltScript.cs",
+          "3f78a46065662417eaa53484789af211e338c61a"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageMindBlastScript",
+      "enum_line": 369,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageMindBlastScript.cs",
+          "c35ffc076d53add609e0652d2c48c37d301651eb"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageNetherBoltScript",
+      "enum_line": 370,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageNetherBoltScript.cs",
+          "3de081c0d7e8e8abbe743ed55c4d79b924eb141a"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageNetherBoltScript",
+      "enum_line": 371,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageNetherBoltScript.cs",
+          "32912e3eba396eef3f382eefc93692ec3f1e91d8"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageNetherBoltScript",
+      "enum_line": 372,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageNetherBoltScript.cs",
+          "36251328c90ca5aeccc9111b8854883959ef8938"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageChaosBoltScript",
+      "enum_line": 375,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageChaosBoltScript.cs",
+          "d53ab84c9703a07aaec8c28175374eb59b39f683"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageDarkBoltScript",
+      "enum_line": 376,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageDarkBoltScript.cs",
+          "8a10190d33991a425e0d6b63bda6cf921b656fc9"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageMagicMissileScript",
+      "enum_line": 377,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageMagicMissileScript.cs",
+          "ce168e84a198187f48fdd0e4d66993d6456ac790"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorArmorClass10BP5EnchantmentScript",
+      "enum_line": 390,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorArmorClass10BP5EnchantmentScript.cs",
+          "d4859611dff201627a61996014a3d1a96a894728"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorArmorClass1D5B5EnchantmentScript",
+      "enum_line": 391,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorArmorClass1D5B5EnchantmentScript.cs",
+          "6632921fc287bd42a943db4f5ffcaf21c8c8e528"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorArmorClass1D8P10BP5EnchantmentScript",
+      "enum_line": 392,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorArmorClass1D8P10BP5EnchantmentScript.cs",
+          "9b2b95aba122e965f6875fde32abf9f202c7c83c"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorAttacks3BEnchantmentScript",
+      "enum_line": 393,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorAttacks3BEnchantmentScript.cs",
+          "d737d31d608dc1bd6f4f6cd6340335e409795522"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorBootsEnchantmentScript",
+      "enum_line": 394,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorBootsEnchantmentScript.cs",
+          "b3ea214234f32390b9d6bfd3a243dcbdddc7c031"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorCharisma5BP1EnchantmentScript",
+      "enum_line": 395,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorCharisma5BP1EnchantmentScript.cs",
+          "3aa60df22d2e4a1b9d15cd336454470969dc5dd4"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorCharismaAndWisdom5BP1EnchantmentScript",
+      "enum_line": 396,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorCharismaAndWisdom5BP1EnchantmentScript.cs",
+          "9f48d9f8ab1e56c4a64a97bbfeeaff072b588963"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorCloakEnchantmentScript",
+      "enum_line": 397,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorCloakEnchantmentScript.cs",
+          "3cf5fda4cae5abfddf6213b6667eda7c43aa39aa"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorConstitution5BP1EnchantmentScript",
+      "enum_line": 398,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorConstitution5BP1EnchantmentScript.cs",
+          "6296926d9feb97bb5188337f022e0907267007b6"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorCrownEnchantmentScript",
+      "enum_line": 399,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorCrownEnchantmentScript.cs",
+          "3ade95f393b8a7a398fa748b44a02e19a654e441"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorDamage10BEnchantmentScript",
+      "enum_line": 400,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorDamage10BEnchantmentScript.cs",
+          "4532fce3a57020d72e05f02fe90d0dc89c6fb6c1"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorDamage1D5P5BEnchantmentScript",
+      "enum_line": 401,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorDamage1D5P5BEnchantmentScript.cs",
+          "1950b891d0107cadf73f27de799ededd9bdc5953"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorDamage1D7P10BEnchantmentScript",
+      "enum_line": 402,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorDamage1D7P10BEnchantmentScript.cs",
+          "edcc606636068fba43441e2772e3f4a062ebfc8c"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorDamage1D8P10BP5EnchantmentScript",
+      "enum_line": 403,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorDamage1D8P10BP5EnchantmentScript.cs",
+          "42ca2e746ece131fa839cd91ce63d41a056c807a"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorDexterity5BP1EnchantmentScript",
+      "enum_line": 404,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorDexterity5BP1EnchantmentScript.cs",
+          "8dcd8e42ac9b1fb9b54e3799fdeec09758011600"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorDragonScaleMailEnchantmentScript",
+      "enum_line": 405,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorDragonScaleMailEnchantmentScript.cs",
+          "db1bd61e7272c08e2aca3ad6d5df0b1533ca98ad"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorGlovesEnchantmentScript",
+      "enum_line": 406,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorGlovesEnchantmentScript.cs",
+          "3cb4db6a8748238b372eebe0256630e31cd62adb"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorHardArmorEnchantmentScript",
+      "enum_line": 407,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorHardArmorEnchantmentScript.cs",
+          "84b75189cb86c85f76027b8768df1c40103b38c0"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorHelmEnchantmentScript",
+      "enum_line": 408,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorHelmEnchantmentScript.cs",
+          "25324e8054285fcb243dc3a5266538c2f35479b7"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorHit1D5P5BEnchantmentScript",
+      "enum_line": 409,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorHit1D5P5BEnchantmentScript.cs",
+          "ae4304f7ab847dfac0689d443cd4f5648fdca03b"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorHit1D7P10BEnchantmentScript",
+      "enum_line": 410,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorHit1D7P10BEnchantmentScript.cs",
+          "13b83e0a866c9fb85976e7bd740a584124eda2f6"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorHit1D8P10BP5EnchantmentScript",
+      "enum_line": 411,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorHit1D8P10BP5EnchantmentScript.cs",
+          "408af593b659acfb30fcce625f1eafee44c6f9bf"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorIntelligence5BP1EnchantmentScript",
+      "enum_line": 412,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorIntelligence5BP1EnchantmentScript.cs",
+          "3838b330f0a62bd1742f8ae675557ad4ef13bd0b"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorOrbOfLightEnchantmentScript",
+      "enum_line": 413,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorOrbOfLightEnchantmentScript.cs",
+          "7a8f4fe71282288af8f637fa4e8f86d2a0862e07"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorSearch1D5P5BEnchantmentScript",
+      "enum_line": 414,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorSearch1D5P5BEnchantmentScript.cs",
+          "3c7bda73eed1155d2a249560b29c0c11662fe88d"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorSearch5BP1EnchantmentScript",
+      "enum_line": 415,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorSearch5BP1EnchantmentScript.cs",
+          "e7e6a72e1069db52e168872f9ab2fe314c6cbee3"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorShieldEnchantmentScript",
+      "enum_line": 416,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorShieldEnchantmentScript.cs",
+          "0d5f1d84965187f1e2262f02c9c02187de3d68e5"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorSoftArmorEnchantmentScript",
+      "enum_line": 417,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorSoftArmorEnchantmentScript.cs",
+          "734a3ba488f11ef940a82d8de34e9393bb87adec"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorSpeed1D5P5EnchantmentScript",
+      "enum_line": 418,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorSpeed1D5P5EnchantmentScript.cs",
+          "4c764fd6e0af9786cb18d7bcd8441e14e479c52d"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorStatsEnchantmentScript",
+      "enum_line": 419,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorStatsEnchantmentScript.cs",
+          "60f2ca96e52f2a6efd6ab3e72b56381887ad80d6"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorStrength5BP1EnchantmentScript",
+      "enum_line": 420,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorStrength5BP1EnchantmentScript.cs",
+          "ccd9c87195bc120c42f74d3716cf5347234054ab"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "PoorWisdomEnchantmentScript",
+      "enum_line": 421,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/PoorWisdomEnchantmentScript.cs",
+          "bc818807e4e2a403aae2edc39a4d946e111b1bed"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleBootsEnchantmentScript",
+      "enum_line": 566,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleBootsEnchantmentScript.cs",
+          "4296f29a6713ea508d735ddd57edcb179ee5a29a"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleCloakEnchantmentScript",
+      "enum_line": 567,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleCloakEnchantmentScript.cs",
+          "94822b1c81c0a4949d367f11bcd0a502be315ebc"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleCrownEnchantmentScript",
+      "enum_line": 568,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleCrownEnchantmentScript.cs",
+          "dee4e9d20a90b1c02f38b180e4310e0c9f9edb8d"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleDamage10BEnchantmentScript",
+      "enum_line": 569,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleDamage10BEnchantmentScript.cs",
+          "947748537affef785b142862f13e89f720c64573"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleDamage1D5P5BP10BEnchantmentScript",
+      "enum_line": 570,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleDamage1D5P5BP10BEnchantmentScript.cs",
+          "f8f1e1c51a0771b59644ff046107af8322c477f2"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleDiggerEnchantmentScript",
+      "enum_line": 571,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleDiggerEnchantmentScript.cs",
+          "7317cfadf8ead1663e669c15a20faefc047e5f25"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleDragonScaleMailEnchantmentScript",
+      "enum_line": 572,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleDragonScaleMailEnchantmentScript.cs",
+          "ce2f8ed4dc8b674673cf85aea67eb2e46e9c0d3f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleGlovesEnchantmentScript",
+      "enum_line": 573,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleGlovesEnchantmentScript.cs",
+          "794454e073e2048ccd771ed3aa905aa20f2a425a"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleHardArmorEnchantmentScript",
+      "enum_line": 574,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleHardArmorEnchantmentScript.cs",
+          "4bbbb9521083ed8dbe3a70316191636eb74e6aca"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleHelmEnchantmentScript",
+      "enum_line": 575,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleHelmEnchantmentScript.cs",
+          "97a4c8be02ec3184583827583bcb3c63b5421d9d"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleHit1D5P5BP10BBEnchantmentScript",
+      "enum_line": 576,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleHit1D5P5BP10BBEnchantmentScript.cs",
+          "67f1b0511ea795145f231be1311f20a36089a49f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleHit1D5P5BP10BEnchantmentScript",
+      "enum_line": 577,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleHit1D5P5BP10BEnchantmentScript.cs",
+          "1468dc19be36fb28829a79ab7bdefb63d3589f03"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleMeleeWeaponEnchantmentScript",
+      "enum_line": 578,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleMeleeWeaponEnchantmentScript.cs",
+          "4463842d201efd8159bc0e4c2a750a38ec95d99f"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleShieldEnchantmentScript",
+      "enum_line": 579,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleShieldEnchantmentScript.cs",
+          "c7df73a001d320f77013408a6ae4bd222a9b23f2"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleSoftArmorEnchantmentScript",
+      "enum_line": 580,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleSoftArmorEnchantmentScript.cs",
+          "aed5625dacfd61b7bdceb0e2bbd5f1889c2e15c8"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "TerribleTunnelEnchantmentScript",
+      "enum_line": 581,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/TerribleTunnelEnchantmentScript.cs",
+          "7600ae868e817f70e0848879b624e5ef9739ba89"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "UsedLanternEnchantmentScript",
+      "enum_line": 591,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/UsedLanternEnchantmentScript.cs",
+          "6110df743d66d5de68024fdacdb88692f4da4733"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "UsedTorchEnchantmentScript",
+      "enum_line": 592,
+      "source": [
+        [
+          "AngbandOS.Core/EnhancementScripts/UsedTorchEnchantmentScript.cs",
+          "ce4619370d97901dc37f983daf62f6adb4af6a73"
+        ]
+      ],
+      "disposition": "fixed item enhancement preset, not a reusable framework contract"
+    },
+    {
+      "name": "NonMageZapScript",
+      "enum_line": 626,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/NonMageZapScript.cs",
+          "f2a3c20380168215b98959ab9b30ffd2148a4c94"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "MageZapScript",
+      "enum_line": 627,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/MageZapScript.cs",
+          "c488b70c60b6216ae0c25afd830e7b4ba7cc81db"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    },
+    {
+      "name": "HighMageZapScript",
+      "enum_line": 628,
+      "source": [
+        [
+          "AngbandOS.Core/Scripts/ProjectileScripts/HighMageZapScript.cs",
+          "7fcf12eb336c0161fbdd3bb327ac1c2010acf8f7"
+        ]
+      ],
+      "disposition": "class-specific projectile preset, not a reusable framework contract"
+    }
+  ],
+  "remaining_candidates": [
+    {
+      "name": "AlcoholRandomMutationScript",
+      "line": 8,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/AlcoholRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "AttAnimalRandomMutationScript",
+      "line": 9,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/AttAnimalRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "AttDemonRandomMutationScript",
+      "line": 10,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/AttDemonRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "AttDragonRandomMutationScript",
+      "line": 11,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/AttDragonRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "BanishAllRandomMutationScript",
+      "line": 12,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/BanishAllRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "BersRageRandomMutationScript",
+      "line": 13,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/BersRageRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "CowardiceRandomMutationScript",
+      "line": 14,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/CowardiceRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "DetectCursesMutationScript",
+      "line": 15,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/DetectCursesMutationScript.cs"
+      ]
+    },
+    {
+      "name": "DisarmRandomMutationScript",
+      "line": 16,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/DisarmRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "EatLightRandomMutationScript",
+      "line": 17,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/EatLightRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "FlatulentRandomMutationScript",
+      "line": 18,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/FlatulentRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "HalluRandomMutationScript",
+      "line": 19,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/HalluRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "HpToSpRandomMutationScript",
+      "line": 20,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/HpToSpRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "HypnoticGazeMutationScript",
+      "line": 21,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/HypnoticGazeMutationScript.cs"
+      ]
+    },
+    {
+      "name": "IlluminateMutationScript",
+      "line": 22,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/IlluminateMutationScript.cs"
+      ]
+    },
+    {
+      "name": "InvulnRandomMutationScript",
+      "line": 23,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/InvulnRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "LaserEyesMutationScript",
+      "line": 24,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/LaserEyesMutationScript.cs"
+      ]
+    },
+    {
+      "name": "NauseaRandomMutationScript",
+      "line": 25,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/NauseaRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "NormalityRandomMutationScript",
+      "line": 26,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/NormalityRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "PolymorphSelfMutationScript",
+      "line": 27,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/PolymorphSelfMutationScript.cs"
+      ]
+    },
+    {
+      "name": "PolyWoundRandomMutationScript",
+      "line": 28,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/PolyWoundRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "ProdManaRandomMutationScript",
+      "line": 29,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/ProdManaRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "RandomTeleportationRandomMutationScript",
+      "line": 30,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/RandomTeleportationRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "RawChaosRandomMutationScript",
+      "line": 31,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/RawChaosRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "ResistElementsMutationScript",
+      "line": 32,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/ResistElementsMutationScript.cs"
+      ]
+    },
+    {
+      "name": "SmellMetalMutationScript",
+      "line": 33,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/SmellMetalMutationScript.cs"
+      ]
+    },
+    {
+      "name": "SpeedFluxRandomMutationScript",
+      "line": 34,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/SpeedFluxRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "SpToHpRandomMutationScript",
+      "line": 35,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/SpToHpRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "SwapPositionMutationScript",
+      "line": 36,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/SwapPositionMutationScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportAtWillMutationScript",
+      "line": 37,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/TeleportAtWillMutationScript.cs"
+      ]
+    },
+    {
+      "name": "WalkShadRandomMutationScript",
+      "line": 38,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/WalkShadRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "WarningRandomMutationScript",
+      "line": 39,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/WarningRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "WastingRandomMutationScript",
+      "line": 40,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/WastingRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "WeirdMindRandomMutationScript",
+      "line": 41,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/WeirdMindRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "WraithRandomMutationScript",
+      "line": 42,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/WraithRandomMutationScript.cs"
+      ]
+    },
+    {
+      "name": "VampireTurnCompletedScript",
+      "line": 44,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/VampireTurnCompletedScript.cs"
+      ]
+    },
+    {
+      "name": "AcidTrapScript",
+      "line": 46,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/AcidTrapScript.cs"
+      ]
+    },
+    {
+      "name": "AcquirementIdentifableAndUsedScript",
+      "line": 47,
+      "core_paths": [
+        "AngbandOS.Core/AcquirementScripts/AcquirementIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "AdrenalineChannelingTalentScript",
+      "line": 49,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/AdrenalineChannelingTalentScript.cs"
+      ]
+    },
+    {
+      "name": "AggravateMonstersScript",
+      "line": 50,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/AggravateMonstersScript.cs"
+      ]
+    },
+    {
+      "name": "AlchemyScript",
+      "line": 52,
+      "core_paths": [
+        "AngbandOS.Core/ActivateItemScripts/AlchemyScript.cs"
+      ]
+    },
+    {
+      "name": "AnnihilationScript",
+      "line": 56,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/AnnihilationScript.cs"
+      ]
+    },
+    {
+      "name": "ApplyDisenchantScript",
+      "line": 57,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/ApplyDisenchantScript.cs"
+      ]
+    },
+    {
+      "name": "AugmentScript",
+      "line": 58,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/AugmentScript.cs"
+      ]
+    },
+    {
+      "name": "BanishMutationScript",
+      "line": 59,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/BanishMutationScript.cs"
+      ]
+    },
+    {
+      "name": "BallOfAcid50r2AndResistAcid1d20p20Script",
+      "line": 60,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BallOfAcid50r2AndResistAcid1d20p20Script.cs"
+      ]
+    },
+    {
+      "name": "BallOfCold50r2AndColdResistance1d20p20Script",
+      "line": 61,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BallOfCold50r2AndColdResistance1d20p20Script.cs"
+      ]
+    },
+    {
+      "name": "BallOfFire50r2AndResistFire1d20p20Script",
+      "line": 62,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BallOfFire50r2AndResistFire1d20p20Script.cs"
+      ]
+    },
+    {
+      "name": "BattleFrenzyScript",
+      "line": 64,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BattleFrenzyScript.cs"
+      ]
+    },
+    {
+      "name": "BerserkMutationScript",
+      "line": 65,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/BerserkMutationScript.cs"
+      ]
+    },
+    {
+      "name": "BizarreThingsScript",
+      "line": 66,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BizarreThingsScript.cs"
+      ]
+    },
+    {
+      "name": "BlessWeaponScript",
+      "line": 67,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BlessWeaponScript.cs"
+      ]
+    },
+    {
+      "name": "BoozeScript",
+      "line": 88,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/BoozeScript.cs"
+      ]
+    },
+    {
+      "name": "BrandBoltsScript",
+      "line": 89,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BrandBoltsScript.cs"
+      ]
+    },
+    {
+      "name": "BrandWeaponAsVampiricScript",
+      "line": 90,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BrandWeaponAsVampiricScript.cs"
+      ]
+    },
+    {
+      "name": "BrandWeaponWithAstraScript",
+      "line": 91,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BrandWeaponWithAstraScript.cs"
+      ]
+    },
+    {
+      "name": "BrandWeaponWithChaosScript",
+      "line": 92,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BrandWeaponWithChaosScript.cs"
+      ]
+    },
+    {
+      "name": "BrandWeaponWithFireOrIceScript",
+      "line": 93,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BrandWeaponWithFireOrIceScript.cs"
+      ]
+    },
+    {
+      "name": "BrandWeaponWithPoisonScript",
+      "line": 94,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BrandWeaponWithPoisonScript.cs"
+      ]
+    },
+    {
+      "name": "BrFireMutationScript",
+      "line": 95,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/BrFireMutationScript.cs"
+      ]
+    },
+    {
+      "name": "BurnResistanceScript",
+      "line": 98,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BurnResistanceScript.cs"
+      ]
+    },
+    {
+      "name": "BuyHouseScript",
+      "line": 99,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs"
+      ]
+    },
+    {
+      "name": "CallDaylightScript",
+      "line": 100,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CallDaylightScript.cs"
+      ]
+    },
+    {
+      "name": "CallSunlightScript",
+      "line": 101,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CallSunlightScript.cs"
+      ]
+    },
+    {
+      "name": "CallTheVoidScript",
+      "line": 102,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CallTheVoidScript.cs"
+      ]
+    },
+    {
+      "name": "CarnageScript",
+      "line": 103,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CarnageScript.cs"
+      ]
+    },
+    {
+      "name": "ChaosBall222R4IdentifableAndUsedScript",
+      "line": 105,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ChaosBall222R4IdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "CharacterArmorTalentScript",
+      "line": 106,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CharacterArmorTalentScript.cs"
+      ]
+    },
+    {
+      "name": "ChestEnchantmentScript",
+      "line": 107,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ChestEnchantmentScript.cs"
+      ]
+    },
+    {
+      "name": "ClairvoyanceScript",
+      "line": 108,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ClairvoyanceScript.cs"
+      ]
+    },
+    {
+      "name": "ColdTouchMutationScript",
+      "line": 110,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/ColdTouchMutationScript.cs"
+      ]
+    },
+    {
+      "name": "ConstitutionDartScript",
+      "line": 111,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ConstitutionDartScript.cs"
+      ]
+    },
+    {
+      "name": "CreateDimensionDoorScript",
+      "line": 112,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CreateDimensionDoorScript.cs"
+      ]
+    },
+    {
+      "name": "CreateFixedArtifactScript",
+      "line": 113,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CreateFixedArtifactScript.cs"
+      ]
+    },
+    {
+      "name": "CreateGoodObjectScript",
+      "line": 114,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CreateGoodObjectScript.cs"
+      ]
+    },
+    {
+      "name": "CreateItemScript",
+      "line": 115,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CreateItemScript.cs"
+      ]
+    },
+    {
+      "name": "CreatePhlogistonScript",
+      "line": 116,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CreatePhlogistonScript.cs"
+      ]
+    },
+    {
+      "name": "CreateVeryGoodObjectScript",
+      "line": 119,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CreateVeryGoodObjectScript.cs"
+      ]
+    },
+    {
+      "name": "CureAllScript",
+      "line": 120,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureAllScript.cs"
+      ]
+    },
+    {
+      "name": "CureCriticalWounds6d8Script",
+      "line": 121,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureCriticalWounds6d8Script.cs"
+      ]
+    },
+    {
+      "name": "CureCriticalWounds8d10Script",
+      "line": 122,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureCriticalWounds8d10Script.cs"
+      ]
+    },
+    {
+      "name": "CureLightWounds2d10Script",
+      "line": 123,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureLightWounds2d10Script.cs"
+      ]
+    },
+    {
+      "name": "CureLightWounds2d8Script",
+      "line": 124,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureLightWounds2d8Script.cs"
+      ]
+    },
+    {
+      "name": "CureMediumWounds4d10Script",
+      "line": 125,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureMediumWounds4d10Script.cs"
+      ]
+    },
+    {
+      "name": "CureMediumWounds4d8Script",
+      "line": 126,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureMediumWounds4d8Script.cs"
+      ]
+    },
+    {
+      "name": "CureSeriousWounds4d8Script",
+      "line": 127,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureSeriousWounds4d8Script.cs"
+      ]
+    },
+    {
+      "name": "CureWoundsAndPoisonScript",
+      "line": 128,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CureWoundsAndPoisonScript.cs"
+      ]
+    },
+    {
+      "name": "Curing50Script",
+      "line": 129,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Curing50Script.cs"
+      ]
+    },
+    {
+      "name": "CuringIdentifiedAndUsedScriptItemAndDirection",
+      "line": 130,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CuringIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "CuringScript",
+      "line": 131,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CuringScript.cs"
+      ]
+    },
+    {
+      "name": "CurseArmorIdentifableAndUsedScript",
+      "line": 132,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CurseArmorIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "CurseWeaponIdentifableAndUsedScript",
+      "line": 135,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CurseWeaponIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "DarknessIdentifableAndUsedScript",
+      "line": 136,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DarknessIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "DarkScript",
+      "line": 137,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DarkScript.cs"
+      ]
+    },
+    {
+      "name": "DazzleMutationScript",
+      "line": 138,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/DazzleMutationScript.cs"
+      ]
+    },
+    {
+      "name": "DestroyAdjacentDoorsScript",
+      "line": 139,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DestroyAdjacentDoorsScript.cs"
+      ]
+    },
+    {
+      "name": "DestroyAllWorthlessItemsScript",
+      "line": 140,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/DestroyAllWorthlessItemsScript.cs"
+      ]
+    },
+    {
+      "name": "DestroyAreaR15Script",
+      "line": 141,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DestroyAreaR15Script.cs"
+      ]
+    },
+    {
+      "name": "DestroyItemScript",
+      "line": 142,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/DestroyItemScript.cs"
+      ]
+    },
+    {
+      "name": "DestroyTrapsAndDoorsScript",
+      "line": 143,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DestroyTrapsAndDoorsScript.cs"
+      ]
+    },
+    {
+      "name": "DetectEvilMonstersScript",
+      "line": 146,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DetectEvilMonstersScript.cs"
+      ]
+    },
+    {
+      "name": "DetectInvisibilityScript",
+      "line": 147,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DetectInvisibilityScript.cs"
+      ]
+    },
+    {
+      "name": "DetectInvisibleIdentifableAndUsedScript",
+      "line": 148,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DetectInvisibleIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "DetectionIdentifiedAndUsedScriptItemAndDirection",
+      "line": 149,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DetectionIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "DetectNonlivingScript",
+      "line": 152,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DetectNonlivingScript.cs"
+      ]
+    },
+    {
+      "name": "DetectNormalObjectsIdentifableAndUsedScript",
+      "line": 154,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DetectNormalObjectsIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "DetectTrapsIdentifableAndUsedScript",
+      "line": 157,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DetectTrapsIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "DetonationsScript",
+      "line": 160,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DetonationsScript.cs"
+      ]
+    },
+    {
+      "name": "DexterityDartScript",
+      "line": 161,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DexterityDartScript.cs"
+      ]
+    },
+    {
+      "name": "DimensionalGateScript",
+      "line": 162,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DimensionalGateScript.cs"
+      ]
+    },
+    {
+      "name": "DispelUndeadAndDemonsScript",
+      "line": 164,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DispelUndeadAndDemonsScript.cs"
+      ]
+    },
+    {
+      "name": "DivineInterventionScript",
+      "line": 165,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DivineInterventionScript.cs"
+      ]
+    },
+    {
+      "name": "DominationTalentScript",
+      "line": 166,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DominationTalentScript.cs"
+      ]
+    },
+    {
+      "name": "DoorStairLocationIdentifableAndUsedScript",
+      "line": 167,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DoorStairLocationIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "DwarfRacialPowerScript",
+      "line": 170,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DwarfRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "EaglesVisionScript",
+      "line": 171,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EaglesVisionScript.cs"
+      ]
+    },
+    {
+      "name": "EarthquakeR10Script",
+      "line": 172,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EarthquakeR10Script.cs"
+      ]
+    },
+    {
+      "name": "EarthquakeMutationScript",
+      "line": 173,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/EarthquakeMutationScript.cs"
+      ]
+    },
+    {
+      "name": "EatBlindnessScript",
+      "line": 174,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatBlindnessScript.cs"
+      ]
+    },
+    {
+      "name": "EatConfusionScript",
+      "line": 175,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatConfusionScript.cs"
+      ]
+    },
+    {
+      "name": "EatCureBlindnessScript",
+      "line": 176,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatCureBlindnessScript.cs"
+      ]
+    },
+    {
+      "name": "EatCureConfusionScript",
+      "line": 177,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatCureConfusionScript.cs"
+      ]
+    },
+    {
+      "name": "EatCureParanoiaScript",
+      "line": 178,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatCureParanoiaScript.cs"
+      ]
+    },
+    {
+      "name": "EatCurePoisonScript",
+      "line": 179,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatCurePoisonScript.cs"
+      ]
+    },
+    {
+      "name": "EatCureSeriousWoundsScript",
+      "line": 180,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatCureSeriousWoundsScript.cs"
+      ]
+    },
+    {
+      "name": "EatDiseaseScript",
+      "line": 181,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatDiseaseScript.cs"
+      ]
+    },
+    {
+      "name": "EatDwarfBreadScript",
+      "line": 182,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatDwarfBreadScript.cs"
+      ]
+    },
+    {
+      "name": "EatElvenBreadScript",
+      "line": 183,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatElvenBreadScript.cs"
+      ]
+    },
+    {
+      "name": "EatGoodFoodScript",
+      "line": 184,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatGoodFoodScript.cs"
+      ]
+    },
+    {
+      "name": "EatHallucinationsScript",
+      "line": 185,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatHallucinationsScript.cs"
+      ]
+    },
+    {
+      "name": "EatMagicMutationScript",
+      "line": 186,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/EatMagicMutationScript.cs"
+      ]
+    },
+    {
+      "name": "EatNaivetyScript",
+      "line": 187,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatNaivetyScript.cs"
+      ]
+    },
+    {
+      "name": "EatParalysisScript",
+      "line": 188,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatParalysisScript.cs"
+      ]
+    },
+    {
+      "name": "EatParanoiaScript",
+      "line": 189,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatParanoiaScript.cs"
+      ]
+    },
+    {
+      "name": "EatPoisonScript",
+      "line": 190,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatPoisonScript.cs"
+      ]
+    },
+    {
+      "name": "EatRestoreConstitutionScript",
+      "line": 191,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatRestoreConstitutionScript.cs"
+      ]
+    },
+    {
+      "name": "EatRestoreStrengthScript",
+      "line": 192,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatRestoreStrengthScript.cs"
+      ]
+    },
+    {
+      "name": "EatRestoringScript",
+      "line": 193,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatRestoringScript.cs"
+      ]
+    },
+    {
+      "name": "EatRockMutationScript",
+      "line": 194,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/EatRockMutationScript.cs"
+      ]
+    },
+    {
+      "name": "EatSicknessScript",
+      "line": 196,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatSicknessScript.cs"
+      ]
+    },
+    {
+      "name": "EatSlimeMoldScript",
+      "line": 197,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatSlimeMoldScript.cs"
+      ]
+    },
+    {
+      "name": "EatStupidityScript",
+      "line": 198,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatStupidityScript.cs"
+      ]
+    },
+    {
+      "name": "EatUnhealthScript",
+      "line": 199,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatUnhealthScript.cs"
+      ]
+    },
+    {
+      "name": "EatWarpstoneScript",
+      "line": 200,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatWarpstoneScript.cs"
+      ]
+    },
+    {
+      "name": "EatWeaknessScript",
+      "line": 201,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EatWeaknessScript.cs"
+      ]
+    },
+    {
+      "name": "EditItemScript",
+      "line": 202,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EditItemScript.cs"
+      ]
+    },
+    {
+      "name": "EditStatsScript",
+      "line": 203,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EditStatsScript.cs"
+      ]
+    },
+    {
+      "name": "ElderSignScript",
+      "line": 204,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ElderSignScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantArmor1D3P2IdentifableAndUsedScript",
+      "line": 205,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantArmor1D3P2IdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantArmor1IdentifableAndUsedScript",
+      "line": 206,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantArmor1IdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantArmor4AcScript",
+      "line": 207,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantArmor4AcScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantArmorScript",
+      "line": 208,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantArmorScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantWeapon4h4d0acScript",
+      "line": 209,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantWeapon4h4d0acScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantWeaponScript",
+      "line": 210,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantWeaponScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantWeaponToDamage1D3AndToHit1D3IdentifableAndUsedScript",
+      "line": 211,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantWeaponToDamage1D3AndToHit1D3IdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantWeaponToDamage1IdentifableAndUsedScript",
+      "line": 212,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantWeaponToDamage1IdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "EnchantWeaponToHit1IdentifableAndUsedScript",
+      "line": 213,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnchantWeaponToHit1IdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "EnlightenmentIdentifiedAndUsedScriptItemAndDirection",
+      "line": 214,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnlightenmentIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "EnlightenmentScript",
+      "line": 215,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EnlightenmentScript.cs"
+      ]
+    },
+    {
+      "name": "EnterWizardModeScript",
+      "line": 217,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs"
+      ]
+    },
+    {
+      "name": "EsoteriaScript",
+      "line": 219,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EsoteriaScript.cs"
+      ]
+    },
+    {
+      "name": "EvocationScript",
+      "line": 220,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/EvocationScript.cs"
+      ]
+    },
+    {
+      "name": "ExorcismScript",
+      "line": 224,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ExorcismScript.cs"
+      ]
+    },
+    {
+      "name": "ExtraDimensionalBeingScript",
+      "line": 225,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ExtraDimensionalBeingScript.cs"
+      ]
+    },
+    {
+      "name": "FireIdentifableAndUsedScript",
+      "line": 231,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/FireIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "FireItemScript",
+      "line": 232,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs"
+      ]
+    },
+    {
+      "name": "FireTrapScript",
+      "line": 233,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/FireTrapScript.cs"
+      ]
+    },
+    {
+      "name": "FirstAidScript",
+      "line": 234,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/FirstAidScript.cs"
+      ]
+    },
+    {
+      "name": "GainLevelRewardScript",
+      "line": 239,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GainLevelRewardScript.cs"
+      ]
+    },
+    {
+      "name": "GainMutationScript",
+      "line": 240,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GainMutationScript.cs"
+      ]
+    },
+    {
+      "name": "GenocideScript",
+      "line": 241,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GenocideScript.cs"
+      ]
+    },
+    {
+      "name": "GetawayScript",
+      "line": 242,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GetawayScript.cs"
+      ]
+    },
+    {
+      "name": "GetRumorScript",
+      "line": 243,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/GetRumorScript.cs"
+      ]
+    },
+    {
+      "name": "GnomeRacialPowerScript",
+      "line": 244,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GnomeRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "GoldenCrownOfTheSunScript",
+      "line": 246,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GoldenCrownOfTheSunScript.cs"
+      ]
+    },
+    {
+      "name": "GreatOneRaceDreamingPowerRacialPowerScript",
+      "line": 272,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GreatOneRaceDreamingPowerRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "GreatOneRaceTravelRacialPowerScript",
+      "line": 273,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GreatOneRaceTravelRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "GreatOrbOfLightEnchantmentScript",
+      "line": 274,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/GreatOrbOfLightEnchantmentScript.cs"
+      ]
+    },
+    {
+      "name": "GrowMoldMutationScript",
+      "line": 279,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/GrowMoldMutationScript.cs"
+      ]
+    },
+    {
+      "name": "HalfGiantRacialPowerScript",
+      "line": 280,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HalfGiantRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "HalfOgreRacialPowerScript",
+      "line": 281,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HalfOgreRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "HalfOrcRacialPowerScript",
+      "line": 282,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HalfOrcRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "HalfTitanRacialPowerScript",
+      "line": 283,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HalfTitanRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "HalfTrollRacialPowerScript",
+      "line": 284,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HalfTrollRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "HasteScript",
+      "line": 285,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HasteScript.cs"
+      ]
+    },
+    {
+      "name": "Heal1000Script",
+      "line": 286,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Heal1000Script.cs"
+      ]
+    },
+    {
+      "name": "Heal4d8AndWoundsScript",
+      "line": 287,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Heal4d8AndWoundsScript.cs"
+      ]
+    },
+    {
+      "name": "Heal700Script",
+      "line": 288,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Heal700Script.cs"
+      ]
+    },
+    {
+      "name": "Heal777CuringAndHeroism25pd25Script",
+      "line": 289,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Heal777CuringAndHeroism25pd25Script.cs"
+      ]
+    },
+    {
+      "name": "Healing300ResetBlindnessConfusionPoisonStunAndBleedingScript",
+      "line": 290,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Healing300ResetBlindnessConfusionPoisonStunAndBleedingScript.cs"
+      ]
+    },
+    {
+      "name": "Healing300ResetStunAndBleedingScript",
+      "line": 291,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Healing300ResetStunAndBleedingScript.cs"
+      ]
+    },
+    {
+      "name": "HealingIdentifiedAndUsedScriptItemAndDirection",
+      "line": 292,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HealingIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "HealingTrueScript",
+      "line": 293,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HealingTrueScript.cs"
+      ]
+    },
+    {
+      "name": "HellfireScript",
+      "line": 294,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HellfireScript.cs"
+      ]
+    },
+    {
+      "name": "HerbalHealingScript",
+      "line": 295,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HerbalHealingScript.cs"
+      ]
+    },
+    {
+      "name": "Heroism1d25p25RestoreHealth10ResetFearScript",
+      "line": 296,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Heroism1d25p25RestoreHealth10ResetFearScript.cs"
+      ]
+    },
+    {
+      "name": "HireAnEscortScript",
+      "line": 302,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs"
+      ]
+    },
+    {
+      "name": "HireRoomScript",
+      "line": 303,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HireRoomScript.cs"
+      ]
+    },
+    {
+      "name": "HobbitRacialPowerScript",
+      "line": 304,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HobbitRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "HolinessScript",
+      "line": 305,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HolinessScript.cs"
+      ]
+    },
+    {
+      "name": "HolyWordScript",
+      "line": 306,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HolyWordScript.cs"
+      ]
+    },
+    {
+      "name": "HorrificVisageScript",
+      "line": 307,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HorrificVisageScript.cs"
+      ]
+    },
+    {
+      "name": "HorrifyScript",
+      "line": 308,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HorrifyScript.cs"
+      ]
+    },
+    {
+      "name": "HypnoticEyesScript",
+      "line": 309,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HypnoticEyesScript.cs"
+      ]
+    },
+    {
+      "name": "Ice175R4IdentifableAndUsedScript",
+      "line": 310,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Ice175R4IdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "IlluminationEvery1d10p10Script",
+      "line": 314,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/IlluminationEvery1d10p10Script.cs"
+      ]
+    },
+    {
+      "name": "IlluminationIdentifiedAndUsedScriptItemAndDirection",
+      "line": 315,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/IlluminationIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "ImpRacialPowerScript",
+      "line": 316,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ImpRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "InvocationIdentifableAndUsedScript",
+      "line": 318,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/InvocationIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "InvokeChaosScript",
+      "line": 319,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/InvokeChaosScript.cs"
+      ]
+    },
+    {
+      "name": "InvokeSpiritsScript",
+      "line": 320,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/InvokeSpiritsScript.cs"
+      ]
+    },
+    {
+      "name": "IocaineScript",
+      "line": 321,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/IocaineScript.cs"
+      ]
+    },
+    {
+      "name": "JewelJudgementDrainLifeScript",
+      "line": 322,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/JewelJudgementDrainLifeScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportToDepthScript",
+      "line": 324,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportToDepthScript.cs"
+      ]
+    },
+    {
+      "name": "KlackonRacialPowerScript",
+      "line": 325,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/KlackonRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "LauncherMutationScript",
+      "line": 326,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/LauncherMutationScript.cs"
+      ]
+    },
+    {
+      "name": "LearnScript",
+      "line": 327,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LearnScript.cs"
+      ]
+    },
+    {
+      "name": "LeaveStoreScript",
+      "line": 328,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LeaveStoreScript.cs"
+      ]
+    },
+    {
+      "name": "LifeScript",
+      "line": 329,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LifeScript.cs"
+      ]
+    },
+    {
+      "name": "LightArea2D8R2Script",
+      "line": 330,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LightArea2D8R2Script.cs"
+      ]
+    },
+    {
+      "name": "LightAreaRadius3Damage2d15Script",
+      "line": 331,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LightAreaRadius3Damage2d15Script.cs"
+      ]
+    },
+    {
+      "name": "LightAreaScript",
+      "line": 332,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LightAreaScript.cs"
+      ]
+    },
+    {
+      "name": "LightScript",
+      "line": 333,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LightScript.cs"
+      ]
+    },
+    {
+      "name": "LordlyProtectionEnchantmentScript",
+      "line": 337,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LordlyProtectionEnchantmentScript.cs"
+      ]
+    },
+    {
+      "name": "LoseMemoriesScript",
+      "line": 338,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/LoseMemoriesScript.cs"
+      ]
+    },
+    {
+      "name": "MagicMappingAndIlluminationScript",
+      "line": 342,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MagicMappingAndIlluminationScript.cs"
+      ]
+    },
+    {
+      "name": "MagicMappingIdentifableAndUsedScript",
+      "line": 343,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MagicMappingIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "MajorDisplacementTalentScript",
+      "line": 346,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MajorDisplacementTalentScript.cs"
+      ]
+    },
+    {
+      "name": "MaledictionScript",
+      "line": 347,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MaledictionScript.cs"
+      ]
+    },
+    {
+      "name": "ManaStormScript",
+      "line": 348,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ManaStormScript.cs"
+      ]
+    },
+    {
+      "name": "MassCarnageIdentifableAndUsedScript",
+      "line": 351,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MassCarnageIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "MassCarnageScript",
+      "line": 352,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MassCarnageScript.cs"
+      ]
+    },
+    {
+      "name": "MassSummonsScript",
+      "line": 353,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MassSummonsScript.cs"
+      ]
+    },
+    {
+      "name": "MeteorStormScript",
+      "line": 356,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MeteorStormScript.cs"
+      ]
+    },
+    {
+      "name": "MindBlastMutationScript",
+      "line": 357,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/MindBlastMutationScript.cs"
+      ]
+    },
+    {
+      "name": "MindFlayerRacialPowerScript",
+      "line": 358,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MindFlayerRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "MindWaveTalentScript",
+      "line": 359,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MindWaveTalentScript.cs"
+      ]
+    },
+    {
+      "name": "MinorDisplacementTalentScript",
+      "line": 360,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MinorDisplacementTalentScript.cs"
+      ]
+    },
+    {
+      "name": "MonsterConfusionIdentifableAndUsedScript",
+      "line": 361,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MonsterConfusionIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "MoveBodyScript",
+      "line": 362,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MoveBodyScript.cs"
+      ]
+    },
+    {
+      "name": "MutantPowerScript",
+      "line": 363,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs"
+      ]
+    },
+    {
+      "name": "MutateBodyScript",
+      "line": 364,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MutateBodyScript.cs"
+      ]
+    },
+    {
+      "name": "NatureAwarenessScript",
+      "line": 365,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/NatureAwarenessScript.cs"
+      ]
+    },
+    {
+      "name": "NaturesWrathScript",
+      "line": 366,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/NaturesWrathScript.cs"
+      ]
+    },
+    {
+      "name": "NeuralBlastTalentScript",
+      "line": 367,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/NeuralBlastTalentScript.cs"
+      ]
+    },
+    {
+      "name": "NewLifeScript",
+      "line": 373,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/NewLifeScript.cs"
+      ]
+    },
+    {
+      "name": "NiebelungRacialPowerScript",
+      "line": 374,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/NiebelungRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "OfTheMagiScript",
+      "line": 378,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/OfTheMagiScript.cs"
+      ]
+    },
+    {
+      "name": "PanicHitMutationScript",
+      "line": 380,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/PanicHitMutationScript.cs"
+      ]
+    },
+    {
+      "name": "PhantasmalServantScript",
+      "line": 381,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PhantasmalServantScript.cs"
+      ]
+    },
+    {
+      "name": "PhaseDoorIdentifableAndUsedScript",
+      "line": 382,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PhaseDoorIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "PhaseDoorScript",
+      "line": 383,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PhaseDoorScript.cs"
+      ]
+    },
+    {
+      "name": "PitTrapScript",
+      "line": 384,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PitTrapScript.cs"
+      ]
+    },
+    {
+      "name": "Poison1d5p10Script",
+      "line": 385,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Poison1d5p10Script.cs"
+      ]
+    },
+    {
+      "name": "PoisonGasScript",
+      "line": 386,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PoisonGasScript.cs"
+      ]
+    },
+    {
+      "name": "PoisonPitScript",
+      "line": 387,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PoisonPitScript.cs"
+      ]
+    },
+    {
+      "name": "PolymorphSelfScript",
+      "line": 388,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/PolymorphSelfScript.cs"
+      ]
+    },
+    {
+      "name": "PolymorphWoundsScript",
+      "line": 389,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/PolymorphWoundsScript.cs"
+      ]
+    },
+    {
+      "name": "PowerDragonScript",
+      "line": 422,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PowerDragonScript.cs"
+      ]
+    },
+    {
+      "name": "PrecognitionTalentScript",
+      "line": 423,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PrecognitionTalentScript.cs"
+      ]
+    },
+    {
+      "name": "ProbingDetectionAndFullIdScript",
+      "line": 424,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ProbingDetectionAndFullIdScript.cs"
+      ]
+    },
+    {
+      "name": "ProbingScript",
+      "line": 425,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ProbingScript.cs"
+      ]
+    },
+    {
+      "name": "PsychicDrainTalentScript",
+      "line": 426,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PsychicDrainTalentScript.cs"
+      ]
+    },
+    {
+      "name": "PsychometryTalentScript",
+      "line": 427,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PsychometryTalentScript.cs"
+      ]
+    },
+    {
+      "name": "PulveriseTalentScript",
+      "line": 428,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PulveriseTalentScript.cs"
+      ]
+    },
+    {
+      "name": "PurchaseStoreItemScript",
+      "line": 429,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs"
+      ]
+    },
+    {
+      "name": "QuakeScript",
+      "line": 431,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/QuakeScript.cs"
+      ]
+    },
+    {
+      "name": "RadiationMutationScript",
+      "line": 433,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/RadiationMutationScript.cs"
+      ]
+    },
+    {
+      "name": "RaiseTheDeadScript",
+      "line": 434,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RaiseTheDeadScript.cs"
+      ]
+    },
+    {
+      "name": "RandomResistance1In3EnchantmentScript",
+      "line": 435,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RandomResistance1In3EnchantmentScript.cs"
+      ]
+    },
+    {
+      "name": "RayOfLightScript",
+      "line": 436,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RayOfLightScript.cs"
+      ]
+    },
+    {
+      "name": "RayOfSunlightScript",
+      "line": 437,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RayOfSunlightScript.cs"
+      ]
+    },
+    {
+      "name": "RecallIdentifiedAndUsedScriptItemAndDirection",
+      "line": 439,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RecallIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "RechargeRodScript",
+      "line": 440,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RechargeRodScript.cs"
+      ]
+    },
+    {
+      "name": "RechargeStaffScript",
+      "line": 441,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RechargeStaffScript.cs"
+      ]
+    },
+    {
+      "name": "RechargeWandScript",
+      "line": 442,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RechargeWandScript.cs"
+      ]
+    },
+    {
+      "name": "RedrawScript",
+      "line": 443,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RedrawScript.cs"
+      ]
+    },
+    {
+      "name": "RefillLightSourceFromFlaskScript",
+      "line": 444,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RefillLightSourceFromFlaskScript.cs"
+      ]
+    },
+    {
+      "name": "RefillLightSourceFromTorchScript",
+      "line": 445,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RefillLightSourceFromTorchScript.cs"
+      ]
+    },
+    {
+      "name": "RemoveAllCurseScript",
+      "line": 447,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RemoveAllCurseScript.cs"
+      ]
+    },
+    {
+      "name": "RemoveCurseIdentifableAndUsedScript",
+      "line": 448,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RemoveCurseIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "RemoveFearAndHeal30Script",
+      "line": 450,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RemoveFearAndHeal30Script.cs"
+      ]
+    },
+    {
+      "name": "RemoveFearAndPoisonScript",
+      "line": 451,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RemoveFearAndPoisonScript.cs"
+      ]
+    },
+    {
+      "name": "ReportMagicsScript",
+      "line": 453,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ReportMagicsScript.cs"
+      ]
+    },
+    {
+      "name": "RerollHitPointsScript",
+      "line": 454,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RerollHitPointsScript.cs"
+      ]
+    },
+    {
+      "name": "ResearchItemScript",
+      "line": 455,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResearchItemScript.cs"
+      ]
+    },
+    {
+      "name": "ResearchSpellScript",
+      "line": 456,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResearchSpellScript.cs"
+      ]
+    },
+    {
+      "name": "ResetFearScript",
+      "line": 457,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResetFearScript.cs"
+      ]
+    },
+    {
+      "name": "ResetRecallScript",
+      "line": 460,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResetRecallScript.cs"
+      ]
+    },
+    {
+      "name": "ResistAll20p1d20Script",
+      "line": 461,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResistAll20p1d20Script.cs"
+      ]
+    },
+    {
+      "name": "ResistAll40p1d40Script",
+      "line": 462,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResistAll40p1d40Script.cs"
+      ]
+    },
+    {
+      "name": "ResistanceScript",
+      "line": 463,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResistanceScript.cs"
+      ]
+    },
+    {
+      "name": "ResistEnvironmentScript",
+      "line": 464,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResistEnvironmentScript.cs"
+      ]
+    },
+    {
+      "name": "ResistFire1d10p10Script",
+      "line": 465,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResistFire1d10p10Script.cs"
+      ]
+    },
+    {
+      "name": "ResistFireScript",
+      "line": 466,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResistFireScript.cs"
+      ]
+    },
+    {
+      "name": "ResistPoisonIn5EnchantmentScript",
+      "line": 467,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResistPoisonIn5EnchantmentScript.cs"
+      ]
+    },
+    {
+      "name": "ResistTrueScript",
+      "line": 468,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ResistTrueScript.cs"
+      ]
+    },
+    {
+      "name": "RestAllScript",
+      "line": 469,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestAllScript.cs"
+      ]
+    },
+    {
+      "name": "RestInRoomScript",
+      "line": 471,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestInRoomScript.cs"
+      ]
+    },
+    {
+      "name": "RestorationIdentifiedAndUsedScriptItemAndDirection",
+      "line": 473,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestorationIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "RestorationScript",
+      "line": 474,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestorationScript.cs"
+      ]
+    },
+    {
+      "name": "RestoreCharismaScript",
+      "line": 476,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestoreCharismaScript.cs"
+      ]
+    },
+    {
+      "name": "RestoreConstitutionScript",
+      "line": 477,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestoreConstitutionScript.cs"
+      ]
+    },
+    {
+      "name": "RestoreDexterityScript",
+      "line": 478,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestoreDexterityScript.cs"
+      ]
+    },
+    {
+      "name": "RestoreHealth1d8Script",
+      "line": 479,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestoreHealth1d8Script.cs"
+      ]
+    },
+    {
+      "name": "RestoreIntelligenceScript",
+      "line": 480,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestoreIntelligenceScript.cs"
+      ]
+    },
+    {
+      "name": "RestoreLifeLevelsScript",
+      "line": 482,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestoreLifeLevelsScript.cs"
+      ]
+    },
+    {
+      "name": "RestoreStrengthScript",
+      "line": 484,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestoreStrengthScript.cs"
+      ]
+    },
+    {
+      "name": "RestoreWisdomScript",
+      "line": 485,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RestoreWisdomScript.cs"
+      ]
+    },
+    {
+      "name": "RodEatMagicScript",
+      "line": 487,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RodEatMagicScript.cs"
+      ]
+    },
+    {
+      "name": "RuinationScript",
+      "line": 488,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RuinationScript.cs"
+      ]
+    },
+    {
+      "name": "RumorIdentifableAndUsedScript",
+      "line": 489,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RumorIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "RuneOfProtectionIdentifableAndUsedScript",
+      "line": 490,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RuneOfProtectionIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "RunRandomActivationScript",
+      "line": 491,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RunRandomActivationScript.cs"
+      ]
+    },
+    {
+      "name": "RustProofScript",
+      "line": 493,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/RustProofScript.cs"
+      ]
+    },
+    {
+      "name": "SacrificeItemScript",
+      "line": 494,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SacrificeItemScript.cs"
+      ]
+    },
+    {
+      "name": "SaltWaterScript",
+      "line": 495,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SaltWaterScript.cs"
+      ]
+    },
+    {
+      "name": "SatiateScript",
+      "line": 496,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SatiateScript.cs"
+      ]
+    },
+    {
+      "name": "SatisfyHungerIdentifableAndUsedScript",
+      "line": 497,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SatisfyHungerIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "SatisfyHungerScript",
+      "line": 498,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SatisfyHungerScript.cs"
+      ]
+    },
+    {
+      "name": "ScrollStoreInventoryScript",
+      "line": 501,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ScrollStoreInventoryScript.cs"
+      ]
+    },
+    {
+      "name": "SelfKnowledgeScript",
+      "line": 503,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SelfKnowledgeScript.cs"
+      ]
+    },
+    {
+      "name": "SellScript",
+      "line": 504,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ]
+    },
+    {
+      "name": "SenseInventoryScript",
+      "line": 505,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SenseInventoryScript.cs"
+      ]
+    },
+    {
+      "name": "ShriekMutationScript",
+      "line": 507,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/ShriekMutationScript.cs"
+      ]
+    },
+    {
+      "name": "SkeletonRacialPowerScript",
+      "line": 508,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SkeletonRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "SlimeMoldScript",
+      "line": 509,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SlimeMoldScript.cs"
+      ]
+    },
+    {
+      "name": "SlowDartScript",
+      "line": 510,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SlowDartScript.cs"
+      ]
+    },
+    {
+      "name": "SlowPoisonScript",
+      "line": 511,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SlowPoisonScript.cs"
+      ]
+    },
+    {
+      "name": "SpawnMonsterScript",
+      "line": 512,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpawnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "SpecialAcquirementIdentifableAndUsedScript",
+      "line": 513,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpecialAcquirementIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "SpecialEnlightenmentScript",
+      "line": 514,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpecialEnlightenmentScript.cs"
+      ]
+    },
+    {
+      "name": "SpecialHealingScript",
+      "line": 515,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpecialHealingScript.cs"
+      ]
+    },
+    {
+      "name": "SpecialRemoveAllCurseIdentifableAndUsedScript",
+      "line": 516,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpecialRemoveAllCurseIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "SpectreRacialPowerScript",
+      "line": 517,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpectreRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "Speed1D25P15Or5Script",
+      "line": 518,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Speed1D25P15Or5Script.cs"
+      ]
+    },
+    {
+      "name": "Speed1D30P15Or5Script",
+      "line": 519,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Speed1D30P15Or5Script.cs"
+      ]
+    },
+    {
+      "name": "Speed20p1d20Script",
+      "line": 520,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Speed20p1d20Script.cs"
+      ]
+    },
+    {
+      "name": "Speed75p1d75Script",
+      "line": 521,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Speed75p1d75Script.cs"
+      ]
+    },
+    {
+      "name": "SpeedIdentifiedAndUsedScriptItemAndDirection",
+      "line": 522,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpeedIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "SpellOfWonderScript",
+      "line": 523,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpellOfWonderScript.cs"
+      ]
+    },
+    {
+      "name": "SpikeClosedDoorScript",
+      "line": 524,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/SpikeClosedDoorScript.cs"
+      ]
+    },
+    {
+      "name": "SpikedPitScript",
+      "line": 525,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpikedPitScript.cs"
+      ]
+    },
+    {
+      "name": "SpitAcidMutationScript",
+      "line": 526,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/SpitAcidMutationScript.cs"
+      ]
+    },
+    {
+      "name": "StaffEatMagicScript",
+      "line": 527,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/StaffEatMagicScript.cs"
+      ]
+    },
+    {
+      "name": "StarlightScript",
+      "line": 528,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/StarlightScript.cs"
+      ]
+    },
+    {
+      "name": "SterilityMutationScript",
+      "line": 531,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/SterilityMutationScript.cs"
+      ]
+    },
+    {
+      "name": "StinkingCloudScript",
+      "line": 532,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/StinkingCloudScript.cs"
+      ]
+    },
+    {
+      "name": "StoneToMudScript",
+      "line": 533,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/StoneToMudScript.cs"
+      ]
+    },
+    {
+      "name": "StrengthDartScript",
+      "line": 534,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/StrengthDartScript.cs"
+      ]
+    },
+    {
+      "name": "SpriteRacialPowerScript",
+      "line": 535,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SpriteRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "SummonFriendlyUndead2In3Script",
+      "line": 536,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonFriendlyUndead2In3Script.cs"
+      ]
+    },
+    {
+      "name": "SummonGreaterUndeadScript",
+      "line": 537,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonGreaterUndeadScript.cs"
+      ]
+    },
+    {
+      "name": "SummonHordeScript",
+      "line": 538,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonHordeScript.cs"
+      ]
+    },
+    {
+      "name": "SummonHoundsScript",
+      "line": 539,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonHoundsScript.cs"
+      ]
+    },
+    {
+      "name": "SummoningScript",
+      "line": 540,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummoningScript.cs"
+      ]
+    },
+    {
+      "name": "SummonItemScript",
+      "line": 541,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonItemScript.cs"
+      ]
+    },
+    {
+      "name": "SummonMonsterIdentifableAndUsedScript",
+      "line": 542,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonMonsterIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "SummonMonsterScript",
+      "line": 543,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "SummonNamedMonsterScript",
+      "line": 544,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonNamedMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "SummonNamedPetScript",
+      "line": 545,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonNamedPetScript.cs"
+      ]
+    },
+    {
+      "name": "SummonReaverScript",
+      "line": 546,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonReaverScript.cs"
+      ]
+    },
+    {
+      "name": "SummonReptileScript",
+      "line": 547,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonReptileScript.cs"
+      ]
+    },
+    {
+      "name": "SummonRuneScript",
+      "line": 548,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonRuneScript.cs"
+      ]
+    },
+    {
+      "name": "SummonSpecificMonsterScript",
+      "line": 549,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonSpecificMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "SummonSpiderScript",
+      "line": 550,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonSpiderScript.cs"
+      ]
+    },
+    {
+      "name": "SummonUndeadIdentifableAndUsedScript",
+      "line": 551,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonUndeadIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "SummonUndeadScript",
+      "line": 552,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SummonUndeadScript.cs"
+      ]
+    },
+    {
+      "name": "SuperHeroism1D25P25ResetFearAndHeal30Script",
+      "line": 553,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SuperHeroism1D25P25ResetFearAndHeal30Script.cs"
+      ]
+    },
+    {
+      "name": "SuperheroismAndBlessing50p1d50Script",
+      "line": 554,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SuperheroismAndBlessing50p1d50Script.cs"
+      ]
+    },
+    {
+      "name": "TarotDrawScript",
+      "line": 557,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TarotDrawScript.cs"
+      ]
+    },
+    {
+      "name": "TchoTchoRacialPowerScript",
+      "line": 558,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TchoTchoRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "TelekinesisScript",
+      "line": 559,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TelekinesisScript.cs"
+      ]
+    },
+    {
+      "name": "TelekineticWaveTalentScript",
+      "line": 560,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TelekineticWaveTalentScript.cs"
+      ]
+    },
+    {
+      "name": "TelekinesMutationScript",
+      "line": 561,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/TelekinesMutationScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportLevelScript",
+      "line": 562,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportLevelScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportRuneScript",
+      "line": 563,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportRuneScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportToTargetScript",
+      "line": 564,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportToTargetScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportToAnyTownScript",
+      "line": 565,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportToAnyTownScript.cs"
+      ]
+    },
+    {
+      "name": "TouchOfConfusionScript",
+      "line": 585,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TouchOfConfusionScript.cs"
+      ]
+    },
+    {
+      "name": "TrapAndDoorDestructionScript",
+      "line": 586,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TrapAndDoorDestructionScript.cs"
+      ]
+    },
+    {
+      "name": "TrapDoorScript",
+      "line": 587,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TrapDoorScript.cs"
+      ]
+    },
+    {
+      "name": "TrapezohedronGemstoneScript",
+      "line": 588,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TrapezohedronGemstoneScript.cs"
+      ]
+    },
+    {
+      "name": "TrapLocationIdentifiedAndUsedScriptItemAndDirection",
+      "line": 589,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TrapLocationIdentifiedAndUsedScriptItemAndDirection.cs"
+      ]
+    },
+    {
+      "name": "Vampire100Script",
+      "line": 594,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Vampire100Script.cs"
+      ]
+    },
+    {
+      "name": "Vampire50Script",
+      "line": 595,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/Vampire50Script.cs"
+      ]
+    },
+    {
+      "name": "VampirismMutationScript",
+      "line": 596,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/UniversalScripts/VampirismMutationScript.cs"
+      ]
+    },
+    {
+      "name": "VampireRacialPowerScript",
+      "line": 597,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/VampireRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "VampiricDrainScript",
+      "line": 598,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/VampiricDrainScript.cs"
+      ]
+    },
+    {
+      "name": "VampirismTrueScript",
+      "line": 599,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/VampirismTrueScript.cs"
+      ]
+    },
+    {
+      "name": "WalkWithoutPickupScript",
+      "line": 604,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WalkWithoutPickupScript.cs"
+      ]
+    },
+    {
+      "name": "WallOfStoneScript",
+      "line": 605,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WallOfStoneScript.cs"
+      ]
+    },
+    {
+      "name": "WandEatMagicScript",
+      "line": 606,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WandEatMagicScript.cs"
+      ]
+    },
+    {
+      "name": "WhirlpoolScript",
+      "line": 607,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WhirlpoolScript.cs"
+      ]
+    },
+    {
+      "name": "WhirlwindAttackScript",
+      "line": 608,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WhirlwindAttackScript.cs"
+      ]
+    },
+    {
+      "name": "WhirlwindScript",
+      "line": 609,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WhirlwindScript.cs"
+      ]
+    },
+    {
+      "name": "WieldScript",
+      "line": 610,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WieldScript.cs"
+      ]
+    },
+    {
+      "name": "WildChaoticMagicScript",
+      "line": 611,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WildChaoticMagicScript.cs"
+      ]
+    },
+    {
+      "name": "WildDeathMagicScript",
+      "line": 612,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WildDeathMagicScript.cs"
+      ]
+    },
+    {
+      "name": "WinnerScript",
+      "line": 613,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WinnerScript.cs"
+      ]
+    },
+    {
+      "name": "WizardBoltScript",
+      "line": 614,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WizardBoltScript.cs"
+      ]
+    },
+    {
+      "name": "WizardGainExperienceScript",
+      "line": 615,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WizardGainExperienceScript.cs"
+      ]
+    },
+    {
+      "name": "WizardLoseAllMutationsScript",
+      "line": 616,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WizardLoseAllMutationsScript.cs"
+      ]
+    },
+    {
+      "name": "WizardGainMutationScript",
+      "line": 617,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WizardGainMutationScript.cs"
+      ]
+    },
+    {
+      "name": "WizardHelpScript",
+      "line": 618,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs"
+      ]
+    },
+    {
+      "name": "WordOfDestructionScript",
+      "line": 619,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WordOfDestructionScript.cs"
+      ]
+    },
+    {
+      "name": "WordOfRecallIdentifableAndUsedScript",
+      "line": 620,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WordOfRecallIdentifableAndUsedScript.cs"
+      ]
+    },
+    {
+      "name": "WordOfRecallScript",
+      "line": 621,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WordOfRecallScript.cs"
+      ]
+    },
+    {
+      "name": "XtraSpeedScript",
+      "line": 622,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/XtraSpeedScript.cs"
+      ]
+    },
+    {
+      "name": "YeekRacialPowerScript",
+      "line": 623,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/YeekRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "YellowSignScript",
+      "line": 624,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/YellowSignScript.cs"
+      ]
+    },
+    {
+      "name": "ZapRodScript",
+      "line": 625,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ZapRodScript.cs"
+      ]
+    },
+    {
+      "name": "ZombieRacialPowerScript",
+      "line": 629,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ZombieRacialPowerScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportToMonsterSpellOnPlayerScript",
+      "line": 631,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportToMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportSelfMonsterSpellOnPlayerScript",
+      "line": 632,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportSelfMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportSelfMonsterSpellOnMonsterScript",
+      "line": 633,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportSelfMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportLevelMonsterSpellOnPlayerScript",
+      "line": 634,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportLevelMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportAwayMonsterSpellOnPlayerScript",
+      "line": 635,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "TeleportAwayMonsterSpellOnMonsterScript",
+      "line": 636,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "SlowMonsterSpellOnPlayerScript",
+      "line": 637,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SlowMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "SlowMonsterSpellOnMonsterScript",
+      "line": 638,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/SlowMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "ShriekMonsterSpellOnPlayerScript",
+      "line": 639,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ShriekMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "ScareMonsterSpellOnPlayerScript",
+      "line": 640,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ScareMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "ScareMonsterSpellOnMonsterScript",
+      "line": 641,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ScareMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "MindBlastMonsterSpellOnPlayerScript",
+      "line": 642,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MindBlastMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "MindBlastMonsterSpellOnMonsterScript",
+      "line": 643,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/MindBlastMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "HoldMonsterSpellOnPlayerScript",
+      "line": 644,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HoldMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "HoldMonsterSpellOnMonsterScript",
+      "line": 645,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HoldMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "HealMonsterSpellOnPlayerScript",
+      "line": 646,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HealMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "HealMonsterSpellOnMonsterScript",
+      "line": 647,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HealMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "HasteMonsterSpellOnPlayerScript",
+      "line": 648,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HasteMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "HasteMonsterSpellOnMonsterScript",
+      "line": 649,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/HasteMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "ForgetMonsterSpellOnPlayerScript",
+      "line": 650,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ForgetMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "DreadCurseMonsterSpellOnPlayerScript",
+      "line": 651,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DreadCurseMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "DreadCurseMonsterSpellOnMonsterScript",
+      "line": 652,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DreadCurseMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "DrainManaMonsterSpellOnPlayerScript",
+      "line": 653,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DrainManaMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "DrainManaMonsterSpellOnMonsterScript",
+      "line": 654,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DrainManaMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "CreateTrapsMonsterSpellOnPlayerScript",
+      "line": 655,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CreateTrapsMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "CreateTrapsMonsterSpellOnMonsterScript",
+      "line": 656,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/CreateTrapsMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "ConfuseMonsterSpellOnPlayerScript",
+      "line": 657,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ConfuseMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "ConfuseMonsterSpellOnMonsterScript",
+      "line": 658,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/ConfuseMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "BrainSmashMonsterSpellOnPlayerScript",
+      "line": 659,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "BrainSmashMonsterSpellOnMonsterScript",
+      "line": 660,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "BlinkMonsterSpellOnPlayerScript",
+      "line": 661,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BlinkMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "BlinkMonsterSpellOnMonsterScript",
+      "line": 662,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BlinkMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "BlindnessMonsterSpellOnPlayerScript",
+      "line": 663,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BlindnessMonsterSpellOnPlayerScript.cs"
+      ]
+    },
+    {
+      "name": "BlindnessMonsterSpellOnMonsterScript",
+      "line": 664,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/BlindnessMonsterSpellOnMonsterScript.cs"
+      ]
+    },
+    {
+      "name": "DarknessMonsterSpellOnPlayerPostScript",
+      "line": 665,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DarknessMonsterSpellOnPlayerPostScript.cs"
+      ]
+    },
+    {
+      "name": "DarknessMonsterSpellOnMonsterPostScript",
+      "line": 666,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/DarknessMonsterSpellOnMonsterPostScript.cs"
+      ]
+    },
+    {
+      "name": "WaterBallMonsterSpellOnPlayerPostScript",
+      "line": 667,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WaterBallMonsterSpellOnPlayerPostScript.cs"
+      ]
+    },
+    {
+      "name": "WaterBallMonsterSpellOnMonsterPostScript",
+      "line": 668,
+      "core_paths": [
+        "AngbandOS.Core/Scripts/WaterBallMonsterSpellOnMonsterPostScript.cs"
+      ]
+    }
+  ],
+  "evidence_sample": {
+    "AngbandOS.Core/EnhancementScripts/AmmoOfBackbitingEnchantmentScript.cs": "0684ea6cec7b879e857fd72f3b83a6546124fe64",
+    "AngbandOS.Core/EnhancementScripts/BonusArmorClass1D5P5BEnchantmentScript.cs": "cb4bbd1d01f2ce4650a8dd6bffa1116666359831",
+    "AngbandOS.Core/EnhancementScripts/FillLanternEnchantmentScript.cs": "fcf1bf55daa6dd774ec98748e36a548d8b4d14ab",
+    "AngbandOS.Core/EnhancementScripts/GreatDragonScaleMailEnchantmentScript.cs": "66f9dbe887679d23836eab85a2bd2bec7762c9a9",
+    "AngbandOS.Core/Scripts/ProjectileScripts/NonMageFireBoltOrBeamOfFireScript.cs": "9f339aa6591387d4f76e7e96c2f705d468fce696",
+    "AngbandOS.Core/Scripts/ProjectileScripts/HighMageNetherBoltScript.cs": "36251328c90ca5aeccc9111b8854883959ef8938"
+  },
+  "method": "Enumerated public values and repository paths; representative implementations back the scoped exclusion of two preset families. Other names remain open."
+}
