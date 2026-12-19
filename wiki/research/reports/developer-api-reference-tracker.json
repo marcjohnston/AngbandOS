@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T23:44:09.028Z",
+  "verified_at": "2026-12-19T00:07:37.237Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "c3f62c9b3a0569e1f5faa9cec4cab9155f28bb4a",
+    "sidebar_hash": "b1b4a818cf79a4a01859b7578cb0db9b3290c44f",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "c3f62c9b3a0569e1f5faa9cec4cab9155f28bb4a"
+    "sidebar_content_hash": "b1b4a818cf79a4a01859b7578cb0db9b3290c44f"
   },
   "legacy_templates": {
     "888": "article",
@@ -1668,6 +1668,135 @@
           "AngbandOS.Core/Singletons/OutfitManifest.cs",
           "AngbandOS.Core/Game.cs"
         ]
+      },
+      {
+        "title": "GenderGameConfiguration",
+        "slug": "gender-game-configuration",
+        "wp_id": 5477,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5477&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+        "SourceCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "VerifiedCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Gender.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "PhysicalAttributeSetGameConfiguration",
+        "slug": "physical-attribute-set-game-configuration",
+        "wp_id": 5478,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5478&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+        "SourceCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "VerifiedCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/PhysicalAttributeSet.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "SpellGameConfiguration",
+        "slug": "spell-game-configuration",
+        "wp_id": 5479,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5479&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+        "SourceCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "VerifiedCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Spell.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "RealmGameConfiguration",
+        "slug": "realm-game-configuration",
+        "wp_id": 5480,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5480&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+        "SourceCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "VerifiedCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Realm.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "RealmCharacterClassGameConfiguration",
+        "slug": "realm-character-class-game-configuration",
+        "wp_id": 5482,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5482&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+        "SourceCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "VerifiedCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/RealmCharacterClass.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "InnateTotalsGameConfiguration",
+        "slug": "innate-totals-game-configuration",
+        "wp_id": 5483,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5483&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+        "SourceCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "VerifiedCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/InnateTotals.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "SustenanceScriptGameConfiguration",
+        "slug": "sustenance-script-game-configuration",
+        "wp_id": 5481,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5481&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+        "SourceCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "VerifiedCommitSha": "1cc9e15d0c1834798fd66034dcaaf63092c8e303",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/SustenanceScript.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -1676,13 +1805,13 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "GenderGameConfiguration",
-      "PhysicalAttributeSetGameConfiguration",
-      "SpellGameConfiguration",
-      "RealmGameConfiguration",
-      "RealmCharacterClassGameConfiguration",
-      "InnateTotalsGameConfiguration",
-      "SustenanceScriptGameConfiguration"
+      "MappedSpellScriptGameConfiguration",
+      "ProjectileScriptGameConfiguration",
+      "ConditionalGameConfiguration",
+      "ConditionalScriptGameConfiguration",
+      "GameCommandGameConfiguration",
+      "StoreCommandGameConfiguration",
+      "WizardCommandGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -1702,16 +1831,17 @@
       "wiki/api-reference/core-utility-and-result-types-api.json",
       "wiki/api-reference/widget-configuration-api.json",
       "wiki/api-reference/specialized-widget-activation-animation-api.json",
-      "wiki/api-reference/race-class-and-outfit-configuration-api.json"
+      "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+      "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
-      "verified_at": "2026-12-18T23:44:09.028Z",
-      "new_types": 8,
-      "new_members": 61,
-      "type_count": 89,
-      "member_count": 729,
-      "scope": "Eight accessible race, class, power, spell-association and starting-outfit configuration types, with pinned runtime bindings, ordered keys and initialization semantics. Source and QA rendered checks only; no gameplay testing."
+      "source": "wiki/api-reference/spell-realm-and-character-trait-configuration-api.json",
+      "verified_at": "2026-12-19T00:07:37.237Z",
+      "new_types": 7,
+      "new_members": 29,
+      "type_count": 96,
+      "member_count": 758,
+      "scope": "Seven configuration types spanning gender, physical characteristics, spells, realms, innate limits, and sustenance. Checked declaration signatures, defaults, and runtime consumers without executing gameplay."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
