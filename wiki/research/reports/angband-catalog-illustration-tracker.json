@@ -2851,10 +2851,124 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "Create a single original transparent PNG featured illustration for the AngbandOS Wiki entry Slime Mold. A single unfamiliar small slime-mold colony, like a low creeping, many-lobed patch of gelatinous fungal growth with a handful of raised tiny nodules and veinlike folds, clearly not a capped mushroom. Deliberate contours and short dry pencil striations, isolated biological specimen with no rock, dirt, flooring, debris, broad soft edge or glow. Neutral sepia only. The reference is ONLY for crisp Leonardo da Vinci-inspired short hard-pencil graphite linework, with tightly spaced crosshatching, sharp contours and believable material. Do not copy the lantern or its stray marks. Neutral sepia graphite monochrome only; no added tint, drop shadow, words, paper matte or background. Full silhouette, modest padding, truly transparent exterior, detail visible at 220 pixels. Native PNG size."
       }
+    },
+    {
+      "title": "Swig of Orcish Liquor",
+      "page_id": 3770,
+      "media_id": 5890,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-swig-of-orcish-liquor.png",
+      "master_commit": "7ab123aba12e8bd7ebdbbd5e8d73001737b5848c",
+      "master_sha256": "c151b9e046186d2b819efe81ec8fc098069a4520d4dae5a59f2116b331a45715",
+      "master_blob": "f99c62d11fe4e8b1f4e80f297365c3aa1be076d9",
+      "width": 1287,
+      "height": 1222,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one finished transparent Angband Catalog article illustration: Swig of Orcish Liquor. An isolated rough Orcish tavern cup or small squat tannin-stained drinking vessel, roughly hammered angular dark pewter with an uneven notched lip, crudely riveted side seam and a visible small amount of dubious murky liquor. No invented inscriptions; no steam, no background. Distinct from a flask and from a fancy goblet. Use the supplied lantern image STRICTLY for its approved hard-pencil stroke and compact old-master rendering, not composition or lantern motifs. Original Leonardo da Vinci-style fantasy naturalist study: precise defined silhouettes, short tightly spaced hatching, graphite and dark built-up charcoal in shadows, crisp not smudged, clear at 220 px. Restrained monochrome ink in a narrow warm gray sepia range (#FDF3E8 through #40372D), no colored hue accents or black fill. All exterior pixels must be transparent alpha; do not draw paper, matte, checkerboard, floor, border, signature, stray construction lines, letters, text or props beyond the specified specimen. Fill the central image well with small clean margin and no clipping. PNG transparency."
+      }
+    },
+    {
+      "title": "Gems and Metals",
+      "page_id": 1803,
+      "media_id": 5889,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gems-and-metals.png",
+      "master_commit": "7ab123aba12e8bd7ebdbbd5e8d73001737b5848c",
+      "master_sha256": "f0712b3b0d556f7ac5e284deec14b5dcb48f9f526c654a9bf9a42920e8cf3b25",
+      "master_blob": "9fb6de396ad044ab3c086d0b882408997e974ac4",
+      "width": 1302,
+      "height": 1208,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one finished transparent Angband Catalog article illustration: Gems and Metals. A compact naturalist specimen group of three clearly separate geological objects: a metallic ore nodule, a cluster of rough quartz-like crystals, and one hand-cut faceted gem. An asymmetrical tabletop-study arrangement with no drawn tabletop or cast shadow. This is an overview of gems and metals, not a pile of coins. Use the supplied lantern image STRICTLY for its approved hard-pencil stroke and compact old-master rendering, not composition or lantern motifs. Original Leonardo da Vinci-style fantasy naturalist study: precise defined silhouettes, short tightly spaced hatching, graphite and dark built-up charcoal in shadows, crisp not smudged, clear at 220 px. Restrained monochrome ink in a narrow warm gray sepia range (#FDF3E8 through #40372D), no colored hue accents or black fill. All exterior pixels must be transparent alpha; do not draw paper, matte, checkerboard, floor, border, signature, stray construction lines, letters, text or props beyond the specified specimen. Fill the central image well with small clean margin and no clipping. PNG transparency."
+      }
+    },
+    {
+      "title": "adamantite",
+      "page_id": 2472,
+      "media_id": 5888,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-adamantite.png",
+      "master_commit": "7ab123aba12e8bd7ebdbbd5e8d73001737b5848c",
+      "master_sha256": "a979a31c7be2ea4e5437923e82e0714a2e52140a6303f75b47a4ba9591412d8c",
+      "master_blob": "32aec19fe061d0974b78d83394cc312d0fb7c72e",
+      "width": 1402,
+      "height": 1122,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one finished transparent Angband Catalog article illustration: adamantite. An original fantasy mineral study for adamantite: a single broad rugged dark ore boulder cut through by three pale, thick blocky crystalline seams; close three-quarter angle, crude natural cleaves with striations, decidedly unworked. No invented lettering, no coins and no weapon shapes. Use the supplied lantern image STRICTLY for its approved hard-pencil stroke and compact old-master rendering, not composition or lantern motifs. Original Leonardo da Vinci-style fantasy naturalist study: precise defined silhouettes, short tightly spaced hatching, graphite and dark built-up charcoal in shadows, crisp not smudged, clear at 220 px. Restrained monochrome ink in a narrow warm gray sepia range (#FDF3E8 through #40372D), no colored hue accents or black fill. All exterior pixels must be transparent alpha; do not draw paper, matte, checkerboard, floor, border, signature, stray construction lines, letters, text or props beyond the specified specimen. Fill the central image well with small clean margin and no clipping. PNG transparency."
+      }
+    },
+    {
+      "title": "copper",
+      "page_id": 2158,
+      "media_id": 5886,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-copper.png",
+      "master_commit": "7ab123aba12e8bd7ebdbbd5e8d73001737b5848c",
+      "master_sha256": "97044cacac132eb292dd5ebb8c4518a3f474eab99ae7404e95bc9a5a87b88116",
+      "master_blob": "54dea1e2211aeac74ea0aecc6cab6c2aea943656",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one finished transparent Angband Catalog article illustration: copper. A single natural native copper specimen: an open dendritic branching nodule growing from a small rock matrix, blunt granular tips and wrinkled metallic surfaces. A real lapidary collection silhouette rather than coins or ingots. Render only very neutral sepia; absolutely no orange, green patina, or copper color accent. Use the supplied lantern image STRICTLY for its approved hard-pencil stroke and compact old-master rendering, not composition or lantern motifs. Original Leonardo da Vinci-style fantasy naturalist study: precise defined silhouettes, short tightly spaced hatching, graphite and dark built-up charcoal in shadows, crisp not smudged, clear at 220 px. Restrained monochrome ink in a narrow warm gray sepia range (#FDF3E8 through #40372D), no colored hue accents or black fill. All exterior pixels must be transparent alpha; do not draw paper, matte, checkerboard, floor, border, signature, stray construction lines, letters, text or props beyond the specified specimen. Fill the central image well with small clean margin and no clipping. PNG transparency."
+      }
+    },
+    {
+      "title": "diamonds",
+      "page_id": 2471,
+      "media_id": 5885,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-diamonds.png",
+      "master_commit": "7ab123aba12e8bd7ebdbbd5e8d73001737b5848c",
+      "master_sha256": "7fcceb727c213efae1d5b3ad62192ed10dd811c9a580d45a21c88a85137d6e73",
+      "master_blob": "9256a8f6abb57a5f2489eb9b4cfcaf2b14fc5045",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one finished transparent Angband Catalog article illustration: diamonds. Two unmounted diamond specimens, one clean cut brilliant gemstone with exact bright and dark facets lying beside a smaller intact rough octahedral crystal. No setting, ring, or band; distinguish the small rough crystal from the cut stone. Neutral warm gray sepia only. Use the supplied lantern image STRICTLY for its approved hard-pencil stroke and compact old-master rendering, not composition or lantern motifs. Original Leonardo da Vinci-style fantasy naturalist study: precise defined silhouettes, short tightly spaced hatching, graphite and dark built-up charcoal in shadows, crisp not smudged, clear at 220 px. Restrained monochrome ink in a narrow warm gray sepia range (#FDF3E8 through #40372D), no colored hue accents or black fill. All exterior pixels must be transparent alpha; do not draw paper, matte, checkerboard, floor, border, signature, stray construction lines, letters, text or props beyond the specified specimen. Fill the central image well with small clean margin and no clipping. PNG transparency."
+      }
+    },
+    {
+      "title": "emeralds",
+      "page_id": 2469,
+      "media_id": 5887,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-emeralds.png",
+      "master_commit": "7ab123aba12e8bd7ebdbbd5e8d73001737b5848c",
+      "master_sha256": "7e73ffd0595e1eb3d8a62c68778543ed392576e405402874f84d1b4e022c07a3",
+      "master_blob": "2573978dd425afaa2cb3178b230ec325585cc360",
+      "width": 1292,
+      "height": 1217,
+      "alpha": "Generated alpha unchanged; transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "Create one finished transparent Angband Catalog article illustration: emeralds. A distinct unmounted natural emerald crystal cluster, three opaque and translucent hexagonal prisms at slightly different angles emerging from a tight angular matrix, typical flat terminations and lengthwise striations. Show gem faces via contrast alone; strictly neutral sepia, no green. Use the supplied lantern image STRICTLY for its approved hard-pencil stroke and compact old-master rendering, not composition or lantern motifs. Original Leonardo da Vinci-style fantasy naturalist study: precise defined silhouettes, short tightly spaced hatching, graphite and dark built-up charcoal in shadows, crisp not smudged, clear at 220 px. Restrained monochrome ink in a narrow warm gray sepia range (#FDF3E8 through #40372D), no colored hue accents or black fill. All exterior pixels must be transparent alpha; do not draw paper, matte, checkerboard, floor, border, signature, stray construction lines, letters, text or props beyond the specified specimen. Fill the central image well with small clean margin and no clipping. PNG transparency."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Finish Food with Swig of Orcish Liquor #3770, then proceed to Gems and Metals #1803 and its missing entries in live TOC order. Preserve approved art and launcher holds.",
+  "next_in_order": "Continue Gems and Metals in live TOC order, next garnets #2464, gold #2468, mithril #2473, opals #2467, rubies #2470, sapphires #2466, silver #2463 after this batch. Preserve approved art and launcher holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -2899,16 +3013,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T03:29:57.884Z",
+    "verified_at": "2026-12-19T04:02:24.613Z",
     "pages": [
-      3763,
-      3760,
-      3761,
-      3766,
-      3762,
-      3756
+      3770,
+      1803,
+      2472,
+      2158,
+      2471,
+      2469
     ],
-    "art_commit": "837f84d03813bc2628b7b2252d886593ce81ea51",
+    "art_commit": "7ab123aba12e8bd7ebdbbd5e8d73001737b5848c",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
