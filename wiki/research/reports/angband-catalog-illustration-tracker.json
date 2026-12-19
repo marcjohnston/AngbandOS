@@ -3725,10 +3725,105 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "Original single-object collectible illustration for a medieval fantasy computer game encyclopedia, static study without figures, actions, blueprint, text or practical construction details. Nar-i-vagil, a fantasy quarterstaff with beautifully asymmetrical angular jewel setting near the taller end and leaf-carved hardwood. Two thin grip bands; intact very long staff shape seen diagonally. The central jewel and wood are all sepia, with facets shown through engraved shadows only. Leonardo da Vinci-inspired short hard-pencil lines and close charcoal hatching, precise visible edges and no smudge. Use supplied reference only for line quality, never copy the lantern form. Strict sepia gray and brown monochrome only, not black or chromatic accents. True transparent native RGBA PNG, completely invisible exterior and corner pixels, no background paper, halo, cast shadow or stray marks. Whole subject inside the image with margin and readable over light parchment at 220 pixels."
       }
+    },
+    {
+      "title": "Quarterstaff of Olórin",
+      "page_id": 4897,
+      "media_id": 6375,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quarterstaff-of-olorin.png",
+      "master_commit": "95dc7fc2b7d99742aadae65180e3b77b586d7895",
+      "master_sha256": "9751095aa6fe1c993a2d7e3a440bc2992fb8a6e84e53db2802d5924bd1547d1c",
+      "master_blob": "175eff24612bec2ce9a94f11a960a424d5149385",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 892 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One isolated static Angband game Wiki inventory illustration. Quarterstaff of Olórin, a weathered, long crooked wizard's walking staff formed from a grayish sepia gnarled branch, softly forked hook-shaped crown that cradles an empty gap, fluting barely cut by hand near the grip. No gem, point, metal blades, film prop likeness or glow. Leonardo da Vinci inspired hard-pencil antique specimen drawing, short crisp lines and densely crosshatched charcoal shading, clean edges, sepia monochrome, no real-world measurement or construction instructions. Reference if supplied is for line quality only, never for shape or component details. True fully transparent RGBA exterior with absolute zero at corners, native PNG, centered and contained, no scenery, paper, frame, swatch, floor, glare, smudges, lettering or loose marks. Readable as 220px feature artwork against the Wiki's parchment."
+      }
+    },
+    {
+      "title": "Whip of Gothmog",
+      "page_id": 4883,
+      "media_id": 6378,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-whip-of-gothmog.png",
+      "master_commit": "95dc7fc2b7d99742aadae65180e3b77b586d7895",
+      "master_sha256": "7a597facf6f6c6051d8301bc7c9250c8159b5d9995ebd8ac61c76805daf49f66",
+      "master_blob": "91db154352f287977ac3d287e468b2cdbe79da5a",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 6615 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One isolated static Angband game Wiki inventory illustration. Whip of Gothmog, a large braided dark leather coiled fantasy relic, shown entirely at rest with wide clean oval gaps, distinguish it from a plain whip using charcoal flame engraved grip panels and a worn heavy collar, no actual flame or action, clean Gothic inventory icon. Leonardo da Vinci inspired hard-pencil antique specimen drawing, short crisp lines and densely crosshatched charcoal shading, clean edges, sepia monochrome, no real-world measurement or construction instructions. Reference if supplied is for line quality only, never for shape or component details. True fully transparent RGBA exterior with absolute zero at corners, native PNG, centered and contained, no scenery, paper, frame, swatch, floor, glare, smudges, lettering or loose marks. Readable as 220px feature artwork against the Wiki's parchment."
+      }
+    },
+    {
+      "title": "Hard Armor",
+      "page_id": 2677,
+      "media_id": 6381,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hard-armor.png",
+      "master_commit": "95dc7fc2b7d99742aadae65180e3b77b586d7895",
+      "master_sha256": "514f8dab7eafbd69e495c0a1fc3b4478f8343cb74e3e74ae6e8e4f04db220fa9",
+      "master_blob": "fc1e51538b7e5d0bf9c1605edeefd7efb228b68b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Removed 267 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One isolated static Angband game Wiki inventory illustration. Hard Armor overview, a single compact studio relief of the hard armor family on an unlettered stone roundel: crossed simple plates and recognizable mail links in low relief, an oakleaf border, no text or separate loose items. Unlike specific suits, present a class emblem. Leonardo da Vinci inspired hard-pencil antique specimen drawing, short crisp lines and densely crosshatched charcoal shading, clean edges, sepia monochrome, no real-world measurement or construction instructions. Reference if supplied is for line quality only, never for shape or component details. True fully transparent RGBA exterior with absolute zero at corners, native PNG, centered and contained, no scenery, paper, frame, swatch, floor, glare, smudges, lettering or loose marks. Readable as 220px feature artwork against the Wiki's parchment."
+      }
+    },
+    {
+      "title": "Adamantite Plate Mail",
+      "page_id": 3679,
+      "media_id": 6380,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-adamantite-plate-mail.png",
+      "master_commit": "95dc7fc2b7d99742aadae65180e3b77b586d7895",
+      "master_sha256": "3db8b6f6167a8791bcc98ba44758fead0bf5fccee106860aa92895a56c62b04a",
+      "master_blob": "4a4693aee10619f1e3aa1dfaf39cfd8ab22b7c7c",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 5997 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One isolated static Angband game Wiki inventory illustration. Adamantite Plate Mail, a matching closed torso cuirass, waist fauld and pauldrons displayed together as one armor silhouette in three-quarter view. Faceted breastplate, ornamental etched geometric ribs and tightly joined overlapping metal plates, no head, body, weapon or stand. Leonardo da Vinci inspired hard-pencil antique specimen drawing, short crisp lines and densely crosshatched charcoal shading, clean edges, sepia monochrome, no real-world measurement or construction instructions. Reference if supplied is for line quality only, never for shape or component details. True fully transparent RGBA exterior with absolute zero at corners, native PNG, centered and contained, no scenery, paper, frame, swatch, floor, glare, smudges, lettering or loose marks. Readable as 220px feature artwork against the Wiki's parchment."
+      }
+    },
+    {
+      "title": "Augmented Chain Mail",
+      "page_id": 3671,
+      "media_id": 6376,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-augmented-chain-mail.png",
+      "master_commit": "95dc7fc2b7d99742aadae65180e3b77b586d7895",
+      "master_sha256": "bafedde5c3e14f7eb73bf9a32bf07be6fe738da14e72794d2415a31a2e556ad6",
+      "master_blob": "2bed6c26152c62dbc4ad3d3e3743b985ca7f4b5a",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Removed 10317 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
+        "prompt": "One isolated static Angband game Wiki inventory illustration. Augmented Chain Mail, an empty mail tunic with padded underside and visibly denser second layers of interlocked rings across shoulder and upper chest regions, simple split hem and matched short sleeves. Natural old rings and visible binding stitches, no rigid breastplate, no person, no display stand. Leonardo da Vinci inspired hard-pencil antique specimen drawing, short crisp lines and densely crosshatched charcoal shading, clean edges, sepia monochrome, no real-world measurement or construction instructions. Reference if supplied is for line quality only, never for shape or component details. True fully transparent RGBA exterior with absolute zero at corners, native PNG, centered and contained, no scenery, paper, frame, swatch, floor, glare, smudges, lettering or loose marks. Readable as 220px feature artwork against the Wiki's parchment."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Mace ‘Taratol’ #4892 needs a clean transparency proof. Then Quarterstaff of Olórin #4897 and Whip of Gothmog #4883; after the eligible Hafted Weapons pages, Hard Armor #2677. Preserve launcher, Morning Star, Ball-and-Chain and Flail holds.",
+  "next_in_order": "Taratol #4892 remains the last eligible Hafted Weapons image and needs actual clean exterior alpha; two proofs failed corner checks. Continue Hard Armor at Bar Chain Mail #3673, Chain Mail #3669 and Full Plate Armour #3676. Preserve all documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3816,15 +3911,15 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T08:01:56.234Z",
+    "verified_at": "2026-12-19T08:32:05.166Z",
     "pages": [
-      4898,
-      4899,
-      4896,
-      4893,
-      4894
+      4897,
+      4883,
+      2677,
+      3679,
+      3671
     ],
-    "art_commit": "7a1e0056754f5e34a356901bf6b2d29baa557651",
+    "art_commit": "95dc7fc2b7d99742aadae65180e3b77b586d7895",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
