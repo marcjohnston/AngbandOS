@@ -8426,10 +8426,187 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original single fantasy Angband bestiary illustration, a Leonardo-inspired hard graphite and charcoal pencil study with dark crisp outlines, tight short hatch marks and delicate highlights. Full isolated figure completely within canvas, transparent PNG, no background paper, floor, shadows, smudges, splashes, text or borders. Calm scene, no violence. Warm sepia and graphite unless the named color region is specified. Boldor King of the Yeeks: solitary small fantasy humanoid leader with broad cheekbones and slightly long ears, seated upright without throne, wearing a weathered cloth mantle and simple crown of carved stone, expressive confident face. Sepia only; no hand-held implements, text or further figures."
       }
+    },
+    {
+      "title": "bone golem",
+      "page_id": 6203,
+      "media_id": 6837,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bone-golem.png",
+      "master_commit": "327e94239bf36af095be8e2f0f50bd0e336839ff",
+      "master_sha256": "fc626783e6bf7944a02c68e4de6e7fc3a1bddb7878379525ca82597e37898594",
+      "master_blob": "d27718073cada440c20f16baf05a4f71a3628c33",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 15717 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original isolated Angband bestiary drawing. Leonardo notebook hard graphite and charcoal pencil study, delicate dark hatching in short strokes, crisp contours, not smudgy, suitable for a parchment website. Transparent exterior PNG, whole subject in frame, no ground, lettering, scenery or stray marks. Calm, no fighting and no weapon props. Bone golem, a single broadly built imaginary construct assembled from aged dry bone pieces, big curved ribs locked together like architectural arches, long stocky legs. No gore, no traces of flesh, no weapons. Entirely warm sepia pencil."
+      }
+    },
+    {
+      "title": "brigand",
+      "page_id": 5765,
+      "media_id": 6840,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-brigand.png",
+      "master_commit": "327e94239bf36af095be8e2f0f50bd0e336839ff",
+      "master_sha256": "b9530c110306a5dc1422759b44556caf88073a7281a625f917d9b5375c441294",
+      "master_blob": "9a60031b5498a03149bba0d285fca9c1d26cbe52",
+      "width": 1161,
+      "height": 1355,
+      "alpha": "Removed 1674 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original isolated Angband bestiary drawing. Leonardo notebook hard graphite and charcoal pencil study, delicate dark hatching in short strokes, crisp contours, not smudgy, suitable for a parchment website. Transparent exterior PNG, whole subject in frame, no ground, lettering, scenery or stray marks. Calm, no fighting and no weapon props. Brigand, solitary medieval fantasy traveler with a turned head, weathered short hood over an expressive watchful face and a loose travel cloak, one hand resting at chest holding the cloak clasp only, no weapons or tools. Warm sepia only."
+      }
+    },
+    {
+      "title": "Brodda, the Easterling",
+      "page_id": 5519,
+      "media_id": 6838,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-brodda-the-easterling.png",
+      "master_commit": "327e94239bf36af095be8e2f0f50bd0e336839ff",
+      "master_sha256": "6e9fecaacb4337c7f2fef52fa591b5ad8f2833ac47d85aa15a12873ffadd0f92",
+      "master_blob": "728f83897b49a9f01db53976e2cb93fee81c7a83",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 4928 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original isolated Angband bestiary drawing. Leonardo notebook hard graphite and charcoal pencil study, delicate dark hatching in short strokes, crisp contours, not smudgy, suitable for a parchment website. Transparent exterior PNG, whole subject in frame, no ground, lettering, scenery or stray marks. Calm, no fighting and no weapon props. Brodda the Easterling, fictional imposing northern medieval hall lord, dressed in a heavy embroidered long coat, weathered mantle and simple clasp, arms folded, stern expression. Neutral, not defined by real-world ethnicity, head fully visible. No weapons. Sepia only."
+      }
+    },
+    {
+      "title": "bronze golem",
+      "page_id": 6232,
+      "media_id": 6836,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bronze-golem.png",
+      "master_commit": "327e94239bf36af095be8e2f0f50bd0e336839ff",
+      "master_sha256": "f46faa45bbe9c980c73aa21a32cfe511da6a17b9a8d113157977b8f7ea515723",
+      "master_blob": "7a84f79a8c7a0ca20c92e64a6149a955d2eba581",
+      "width": 1165,
+      "height": 1350,
+      "alpha": "Removed 20736 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original isolated Angband bestiary drawing. Leonardo notebook hard graphite and charcoal pencil study, delicate dark hatching in short strokes, crisp contours, not smudgy, suitable for a parchment website. Transparent exterior PNG, whole subject in frame, no ground, lettering, scenery or stray marks. Calm, no fighting and no weapon props. Bronze golem, four-armed monumental fantasy cast-bronze mechanical statue, two arms relaxed and two lifted palms open, animal-like ridged head and relief plates, isolated full standing figure. The reference is bronze as material, render entirely warm sepia graphite. No weapon props or fire."
+      }
+    },
+    {
+      "title": "brown mold",
+      "page_id": 5423,
+      "media_id": 6841,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-brown-mold.png",
+      "master_commit": "327e94239bf36af095be8e2f0f50bd0e336839ff",
+      "master_sha256": "f0b6d312eee2f9c7f8f589643613f59d7ba59abfc2285e3a71746a13d2d4c34d",
+      "master_blob": "455b17a6a58fbf975f848d70e98fb88a0c764b0c",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 5281 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Brown exception only on the recorded intersection of the named-region geometry and source color classifier. Tinted representative native region samples: 6251/6912 (90.4%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Brown",
+        "swatches": [
+          "#F1E5D9",
+          "#E5D3C1",
+          "#D7BDA4",
+          "#C0A289",
+          "#A68870",
+          "#917159",
+          "#7A5A44",
+          "#654532",
+          "#503726"
+        ],
+        "mask_polygons_native": "5,5 1765,5 1765,878 5,878",
+        "excluded_polygons_native": [],
+        "source_classifier": "u.r-u.b >= 55/255",
+        "scope": "Representative samples across the mold colony and raised brown growths; transparency and top-edge isolated flecks excluded.",
+        "sample_coverage_pct": 90.4,
+        "representative_samples": [
+          [
+            "24x24+273+492",
+            562,
+            576
+          ],
+          [
+            "24x24+399+417",
+            527,
+            576
+          ],
+          [
+            "24x24+506+595",
+            553,
+            576
+          ],
+          [
+            "24x24+679+338",
+            467,
+            576
+          ],
+          [
+            "24x24+721+492",
+            565,
+            576
+          ],
+          [
+            "24x24+926+525",
+            576,
+            576
+          ],
+          [
+            "24x24+1038+217",
+            348,
+            576
+          ],
+          [
+            "24x24+1160+586",
+            576,
+            576
+          ],
+          [
+            "24x24+1276+446",
+            563,
+            576
+          ],
+          [
+            "24x24+1435+413",
+            407,
+            576
+          ],
+          [
+            "24x24+1473+516",
+            573,
+            576
+          ],
+          [
+            "24x24+926+656",
+            534,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original isolated Angband bestiary drawing. Leonardo notebook hard graphite and charcoal pencil study, delicate dark hatching in short strokes, crisp contours, not smudgy, suitable for a parchment website. Transparent exterior PNG, whole subject in frame, no ground, lettering, scenery or stray marks. Calm, no fighting and no weapon props. Brown mold historical-naturalist study, one low spreading irregular colony of earthy brown mycelial crust and small clustered knobs, no cap mushrooms, no rocks, no dirt or shadow outside silhouette. Distinguishable gentle light cocoa washes underlying short high-contrast pencil hatching, no other hues."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: Bolg #5733, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: Bullroarer the Hobbit #5411, then continue Monsters in live sidebar order. Bolg #5733 held: no usable image was returned; no upload attempted. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -8517,16 +8694,15 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T21:59:46.371Z",
+    "verified_at": "2026-12-19T22:30:11.855Z",
     "pages": [
-      5409,
-      5405,
-      5348,
-      5971,
-      5193,
-      5610
+      6203,
+      5765,
+      5519,
+      6232,
+      5423
     ],
-    "art_commit": "411cc45b555f464304886f03cc1be61c9dc4dd52",
+    "art_commit": "327e94239bf36af095be8e2f0f50bd0e336839ff",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
@@ -8535,5 +8711,12 @@
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     ],
     "index_blob": "c522d4fc128cb66899096940590eecae63975886"
+  },
+  "generation_holds": {
+    "5733": {
+      "title": "Bolg, Son of Azog",
+      "reason": "Built-in generation did not return a usable image; the other five targets were unaffected.",
+      "last_checked": "2026-12-19T22:30:11.855Z"
+    }
   }
 }
