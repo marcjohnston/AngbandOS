@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T08:16:02.401Z",
+  "verified_at": "2026-12-19T08:46:00.208Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "5df70eef36990860074053957e23ee013711ebd7",
+    "sidebar_hash": "eb21cc50b18e26277f69a041b02ed5e7db8e82bd",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "5df70eef36990860074053957e23ee013711ebd7"
+    "sidebar_content_hash": "eb21cc50b18e26277f69a041b02ed5e7db8e82bd"
   },
   "legacy_templates": {
     "888": "article",
@@ -3622,6 +3622,147 @@
           "AngbandOS.Core/Singletons/TextWidget.cs",
           "AngbandOS.Core/TextFunctions/TrackedMonsterRaceNameTextFunction.cs"
         ]
+      },
+      {
+        "title": "ArtifactBiasesEnum",
+        "slug": "artifact-biases-enum",
+        "wp_id": 6443,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6443&preview=true",
+        "status": "draft",
+        "members": 19,
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json",
+        "SourceCommitSha": "daa24e157364de4c9acc12dec1d5e95118de62b1",
+        "VerifiedCommitSha": "daa24e157364de4c9acc12dec1d5e95118de62b1",
+        "source_files": [
+          "AngbandOS.Interface/Enums/ArtifactBiasesEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/Singletons/ArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/AcidArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/ChaosArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/CharismaArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/ColdArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/ConstitutionArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/DexterityArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/ElectricityArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/FireArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/IntelligenceArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/LawArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/MageArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/NecromanticArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/PoisonArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/PriestlyArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/RangerArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/RogueArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/StrengthArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/WarriorArtifactBias.cs",
+          "AngbandOS.Core/ArtifactBiases/WisdomArtifactBias.cs"
+        ]
+      },
+      {
+        "title": "GridTileScriptsEnum",
+        "slug": "grid-tile-scripts-enum",
+        "wp_id": 6446,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6446&preview=true",
+        "status": "draft",
+        "members": 20,
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json",
+        "SourceCommitSha": "daa24e157364de4c9acc12dec1d5e95118de62b1",
+        "VerifiedCommitSha": "daa24e157364de4c9acc12dec1d5e95118de62b1",
+        "source_files": [
+          "AngbandOS.Interface/Enums/GridTileScriptsEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/Singletons/GridTileScript.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/GridTileScripts/DarknessGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/DarknessWeakGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/DestroyTrapGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/DestroyTrapOrDoorGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/ExplodeGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/JamDoorGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/LightGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/LightWeakGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/LoseConGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/LoseStrGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/MakeDoorGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/MakeElderSignGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/MakeTrapGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/NoticedGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/ParalyzeGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/PoisonGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/StoneWallGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/SummonGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/UnnoticedGridTileScript.cs",
+          "AngbandOS.Core/GridTileScripts/WallToMudGridTileScript.cs"
+        ]
+      },
+      {
+        "title": "MartialArtsEffectsEnum",
+        "slug": "martial-arts-effects-enum",
+        "wp_id": 6444,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6444&preview=true",
+        "status": "draft",
+        "members": 9,
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json",
+        "SourceCommitSha": "daa24e157364de4c9acc12dec1d5e95118de62b1",
+        "VerifiedCommitSha": "daa24e157364de4c9acc12dec1d5e95118de62b1",
+        "source_files": [
+          "AngbandOS.Interface/Enums/MartialArtsEffectsEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+          "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/KneeMartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/SlowMartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/Stun3p1d3MartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/Stun4p1d4MartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/Stun5p1d5MartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/Stun6p1d6MartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/Stun8p1d8MartialArtsEffect.cs",
+          "AngbandOS.Core/MartialArtsEffects/Stun9p1d9MartialArtsEffect.cs"
+        ]
+      },
+      {
+        "title": "SpellResistantDetectionsEnum",
+        "slug": "spell-resistant-detections-enum",
+        "wp_id": 6445,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6445&preview=true",
+        "status": "draft",
+        "members": 19,
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json",
+        "SourceCommitSha": "daa24e157364de4c9acc12dec1d5e95118de62b1",
+        "VerifiedCommitSha": "daa24e157364de4c9acc12dec1d5e95118de62b1",
+        "source_files": [
+          "AngbandOS.Interface/Enums/SpellResistantDetectionsEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/Singletons/SpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/AcidSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/BlindSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/ChaosSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/ColdSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/ConfSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/DarkSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/DisenSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/ElecSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/FearSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/FireSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/FreeSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/LightSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/ManaSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/NethSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/NexusSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/PoisSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/ReflectSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/ShardSpellResistantDetection.cs",
+          "AngbandOS.Core/SpellResistantDetections/SoundSpellResistantDetection.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -3630,8 +3771,8 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Reconcile remaining 22 public Interface enums against framework-native and pack-only values. Publish verified framework types and explicitly omit pack-only entries from framework documentation.",
-      "Verify public Core/Expressions and metadata inventory against exact declarations and existing 180 linked types before stopping."
+      "Verify core AttackEffectsEnum, ItemEffectScriptsEnum, MonsterEffectScriptsEnum, PlayerEffectScriptsEnum, TimersEnum, and classify remaining mixed or game-content enum rosters.",
+      "Compare public declarations against linked API inventory before completion."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -3668,16 +3809,17 @@
       "wiki/api-reference/ability-chest-patron-text-and-talent-api.json",
       "wiki/api-reference/store-and-framework-choice-api.json",
       "wiki/api-reference/state-lookups-equipment-and-food-api.json",
-      "wiki/api-reference/widget-and-state-value-enums-api.json"
+      "wiki/api-reference/widget-and-state-value-enums-api.json",
+      "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/widget-and-state-value-enums-api.json",
-      "verified_at": "2026-12-19T08:16:02.401Z",
-      "new_types": 9,
-      "new_members": 29,
-      "type_count": 180,
-      "member_count": 1559,
-      "scope": "Nine public widget and state lookup enums with 29 declared enum members. Source verification only."
+      "source": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json",
+      "verified_at": "2026-12-19T08:46:00.208Z",
+      "new_types": 4,
+      "new_members": 67,
+      "type_count": 184,
+      "member_count": 1626,
+      "scope": "Four public framework enums with 67 declared registrations. Six entirely pack-specific rosters classified separately. Source verification only."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -3717,30 +3859,64 @@
     "scope_candidates": {
       "note": "Filename audit is only a review queue; classify actual declarations and exclude pack fixtures and generated build files before final counts.",
       "paths": [
-        "AngbandOS.Interface/Enums/ActivationsEnum.cs",
-        "AngbandOS.Interface/Enums/ArtifactBiasesEnum.cs",
         "AngbandOS.Interface/Enums/AttackEffectsEnum.cs",
         "AngbandOS.Interface/Enums/CharacterClassesEnum.cs",
-        "AngbandOS.Interface/Enums/ChestTrapsEnum.cs",
         "AngbandOS.Interface/Enums/FixedArtifactsEnum.cs",
-        "AngbandOS.Interface/Enums/GridTileScriptsEnum.cs",
         "AngbandOS.Interface/Enums/ItemEffectScriptsEnum.cs",
-        "AngbandOS.Interface/Enums/ItemEnhancementWeightedRandomsEnum.cs",
-        "AngbandOS.Interface/Enums/ItemFiltersEnum.cs",
-        "AngbandOS.Interface/Enums/MartialArtsEffectsEnum.cs",
         "AngbandOS.Interface/Enums/MonsterEffectScriptsEnum.cs",
         "AngbandOS.Interface/Enums/MonsterRaceFiltersEnum.cs",
         "AngbandOS.Interface/Enums/PlayerEffectScriptsEnum.cs",
-        "AngbandOS.Interface/Enums/RacesEnum.cs",
         "AngbandOS.Interface/Enums/RacialPowerScriptsEnum.cs",
         "AngbandOS.Interface/Enums/RewardsEnum.cs",
-        "AngbandOS.Interface/Enums/SpellResistantDetectionsEnum.cs",
-        "AngbandOS.Interface/Enums/SpellsEnum.cs",
         "AngbandOS.Interface/Enums/SummonScriptsEnum.cs",
         "AngbandOS.Interface/Enums/SystemScriptsEnum.cs",
         "AngbandOS.Interface/Enums/TimersEnum.cs"
       ]
-    }
+    },
+    "enum_scope_exclusions": [
+      {
+        "title": "ActivationsEnum",
+        "path": "AngbandOS.Interface/Enums/ActivationsEnum.cs",
+        "declared": 116,
+        "disposition": "GamePack-only named entries; no framework runtime singleton filenames match these names in the pinned tree. Exclude the roster from reader-facing framework reference.",
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json"
+      },
+      {
+        "title": "ChestTrapsEnum",
+        "path": "AngbandOS.Interface/Enums/ChestTrapsEnum.cs",
+        "declared": 6,
+        "disposition": "GamePack-only named entries; no framework runtime singleton filenames match these names in the pinned tree. Exclude the roster from reader-facing framework reference.",
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json"
+      },
+      {
+        "title": "ItemEnhancementWeightedRandomsEnum",
+        "path": "AngbandOS.Interface/Enums/ItemEnhancementWeightedRandomsEnum.cs",
+        "declared": 16,
+        "disposition": "GamePack-only named entries; no framework runtime singleton filenames match these names in the pinned tree. Exclude the roster from reader-facing framework reference.",
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json"
+      },
+      {
+        "title": "ItemFiltersEnum",
+        "path": "AngbandOS.Interface/Enums/ItemFiltersEnum.cs",
+        "declared": 59,
+        "disposition": "GamePack-only named entries; no framework runtime singleton filenames match these names in the pinned tree. Exclude the roster from reader-facing framework reference.",
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json"
+      },
+      {
+        "title": "RacesEnum",
+        "path": "AngbandOS.Interface/Enums/RacesEnum.cs",
+        "declared": 30,
+        "disposition": "GamePack-only named entries; no framework runtime singleton filenames match these names in the pinned tree. Exclude the roster from reader-facing framework reference.",
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json"
+      },
+      {
+        "title": "SpellsEnum",
+        "path": "AngbandOS.Interface/Enums/SpellsEnum.cs",
+        "declared": 256,
+        "disposition": "GamePack-only named entries; no framework runtime singleton filenames match these names in the pinned tree. Exclude the roster from reader-facing framework reference.",
+        "source_artifact": "wiki/api-reference/framework-bias-grid-martial-resistance-enums.json"
+      }
+    ]
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
 }
