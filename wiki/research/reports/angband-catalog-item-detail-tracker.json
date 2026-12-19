@@ -24570,7 +24570,7 @@
     {
       "class": "Monsters",
       "parent_id": 1890,
-      "articles": 594,
+      "articles": 623,
       "state": "partially-linked-source-verified-drafts",
       "native_records": 623,
       "source_file": "lib/gamedata/monster.txt",
@@ -33478,6 +33478,441 @@
           "base_record_start": 265,
           "source_directive_occurrences": 24,
           "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
+        },
+        {
+          "item": "great wyrm of annihilation",
+          "kind": "monster",
+          "wp_id": 6262,
+          "slug": "great-wyrm-of-annihilation",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-wyrm-of-annihilation/",
+          "source_lines": [
+            13874,
+            13901
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "sky dragon",
+          "kind": "monster",
+          "wp_id": 6263,
+          "slug": "sky-dragon",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/sky-dragon/",
+          "source_lines": [
+            13903,
+            13929
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Wiruin, the Maelstrom",
+          "kind": "monster",
+          "wp_id": 6264,
+          "slug": "wiruin-the-maelstrom",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/wiruin-the-maelstrom/",
+          "source_lines": [
+            13931,
+            13954
+          ],
+          "base_record_start": 440,
+          "source_directive_occurrences": 24,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Ren the Unclean",
+          "kind": "monster",
+          "wp_id": 6266,
+          "slug": "ren-the-unclean",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/ren-the-unclean/",
+          "source_lines": [
+            13956,
+            13984
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Maeglin, the Traitor of Gondolin",
+          "kind": "monster",
+          "wp_id": 6267,
+          "slug": "maeglin-the-traitor-of-gondolin",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/maeglin-the-traitor-of-gondolin/",
+          "source_lines": [
+            13988,
+            14013
+          ],
+          "base_record_start": 179,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Ji Indur Dawndeath",
+          "kind": "monster",
+          "wp_id": 6265,
+          "slug": "ji-indur-dawndeath",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/ji-indur-dawndeath/",
+          "source_lines": [
+            14015,
+            14041
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "great wyrm of balance",
+          "kind": "monster",
+          "wp_id": 6268,
+          "slug": "great-wyrm-of-balance",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-wyrm-of-balance/",
+          "source_lines": [
+            14045,
+            14074
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "great wyrm of many colours",
+          "kind": "monster",
+          "wp_id": 6272,
+          "slug": "great-wyrm-of-many-colours",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-wyrm-of-many-colours/",
+          "source_lines": [
+            14076,
+            14101
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Pazuzu, Lord of Air",
+          "kind": "monster",
+          "wp_id": 6271,
+          "slug": "pazuzu-lord-of-air",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/pazuzu-lord-of-air/",
+          "source_lines": [
+            14103,
+            14128
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Dwar, Dog Lord of Waw",
+          "kind": "monster",
+          "wp_id": 6269,
+          "slug": "dwar-dog-lord-of-waw",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/dwar-dog-lord-of-waw/",
+          "source_lines": [
+            14130,
+            14155
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Hoarmurath of Dir",
+          "kind": "monster",
+          "wp_id": 6270,
+          "slug": "hoarmurath-of-dir",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/hoarmurath-of-dir/",
+          "source_lines": [
+            14159,
+            14185
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Draugluin, Sire of All Werewolves",
+          "kind": "monster",
+          "wp_id": 6273,
+          "slug": "draugluin-sire-of-all-werewolves",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/draugluin-sire-of-all-werewolves/",
+          "source_lines": [
+            14187,
+            14214
+          ],
+          "base_record_start": 80,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Khamûl, the Black Easterling",
+          "kind": "monster",
+          "wp_id": 6274,
+          "slug": "khamul-the-black-easterling",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/khamul-the-black-easterling/",
+          "source_lines": [
+            14218,
+            14245
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Cantoras, the Skeletal Lord",
+          "kind": "monster",
+          "wp_id": 6275,
+          "slug": "cantoras-the-skeletal-lord",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/cantoras-the-skeletal-lord/",
+          "source_lines": [
+            14247,
+            14275
+          ],
+          "base_record_start": 379,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "greater Balrog",
+          "kind": "monster",
+          "wp_id": 6279,
+          "slug": "greater-balrog",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/greater-balrog/",
+          "source_lines": [
+            14279,
+            14307
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "The Witch-King of Angmar",
+          "kind": "monster",
+          "wp_id": 6277,
+          "slug": "the-witch-king-of-angmar",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/the-witch-king-of-angmar/",
+          "source_lines": [
+            14309,
+            14339
+          ],
+          "base_record_start": 460,
+          "source_directive_occurrences": 31,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Ancalagon the Black",
+          "kind": "monster",
+          "wp_id": 6278,
+          "slug": "ancalagon-the-black",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/ancalagon-the-black/",
+          "source_lines": [
+            14341,
+            14370
+          ],
+          "base_record_start": 32,
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "The Tarrasque",
+          "kind": "monster",
+          "wp_id": 6276,
+          "slug": "the-tarrasque",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/the-tarrasque/",
+          "source_lines": [
+            14374,
+            14399
+          ],
+          "base_record_start": 362,
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Meássë, the Bloody",
+          "kind": "monster",
+          "wp_id": 6280,
+          "slug": "measse-the-bloody",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/measse-the-bloody/",
+          "source_lines": [
+            14403,
+            14436
+          ],
+          "base_record_start": 45,
+          "source_directive_occurrences": 34,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Lungorthin, the Balrog of White Fire",
+          "kind": "monster",
+          "wp_id": 6281,
+          "slug": "lungorthin-the-balrog-of-white-fire",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/lungorthin-the-balrog-of-white-fire/",
+          "source_lines": [
+            14441,
+            14471
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 31,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Huan, Wolfhound of the Valar",
+          "kind": "monster",
+          "wp_id": 6284,
+          "slug": "huan-wolfhound-of-the-valar",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/huan-wolfhound-of-the-valar/",
+          "source_lines": [
+            14479,
+            14505
+          ],
+          "base_record_start": 80,
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Carcharoth, the Jaws of Thirst",
+          "kind": "monster",
+          "wp_id": 6283,
+          "slug": "carcharoth-the-jaws-of-thirst",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/carcharoth-the-jaws-of-thirst/",
+          "source_lines": [
+            14507,
+            14535
+          ],
+          "base_record_start": 80,
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Vecna, the Emperor Lich",
+          "kind": "monster",
+          "wp_id": 6285,
+          "slug": "vecna-the-emperor-lich",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/vecna-the-emperor-lich/",
+          "source_lines": [
+            14539,
+            14573
+          ],
+          "base_record_start": 245,
+          "source_directive_occurrences": 35,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "storm of Unmagic",
+          "kind": "monster",
+          "wp_id": 6282,
+          "slug": "storm-of-unmagic",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/storm-of-unmagic/",
+          "source_lines": [
+            14577,
+            14599
+          ],
+          "base_record_start": 440,
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Gothmog, the High Captain of Balrogs",
+          "kind": "monster",
+          "wp_id": 6286,
+          "slug": "gothmog-the-high-captain-of-balrogs",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/gothmog-the-high-captain-of-balrogs/",
+          "source_lines": [
+            14601,
+            14636
+          ],
+          "base_record_start": 265,
+          "source_directive_occurrences": 36,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Sauron, the Sorcerer",
+          "kind": "monster",
+          "wp_id": 6287,
+          "slug": "sauron-the-sorcerer",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/sauron-the-sorcerer/",
+          "source_lines": [
+            14640,
+            14676
+          ],
+          "base_record_start": 45,
+          "source_directive_occurrences": 37,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Serpent-Sauron",
+          "kind": "monster",
+          "wp_id": 6290,
+          "slug": "serpent-sauron",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/serpent-sauron/",
+          "source_lines": [
+            14705,
+            14732
+          ],
+          "base_record_start": 387,
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Vampire-Sauron",
+          "kind": "monster",
+          "wp_id": 6289,
+          "slug": "vampire-sauron",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/vampire-sauron/",
+          "source_lines": [
+            14734,
+            14758
+          ],
+          "base_record_start": 430,
+          "source_directive_occurrences": 25,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+        },
+        {
+          "item": "Morgoth, Lord of Darkness",
+          "kind": "monster",
+          "wp_id": 6288,
+          "slug": "morgoth-lord-of-darkness",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/morgoth-lord-of-darkness/",
+          "source_lines": [
+            14762,
+            14798
+          ],
+          "base_record_start": 518,
+          "source_directive_occurrences": 37,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
         }
       ],
       "batches": [
@@ -33495,8 +33930,10 @@
         "wiki/research/reports/angband-catalog-monsters-depth-36-40-2026-12-18.json",
         "wiki/research/reports/angband-catalog-monsters-depth-41-50-2026-12-19.json",
         "wiki/research/reports/angband-catalog-monsters-depth-51-64-2026-12-19.json",
-        "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json"
-      ]
+        "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json",
+        "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json"
+      ],
+      "status": "complete"
     },
     {
       "class": "Dungeons",
@@ -42622,12 +43059,11 @@
     }
   ],
   "queue_next": [
-    "Monsters (29 remaining native records; next native depth 80 starting with great wyrm of annihilation, line 13874.)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "50 new depth 65–80 details verified in QA. 594 linked native Monster details total. Cumulative native detail drafts: 1291. No promotion.",
+  "verification": "29 new depth 80–100 details verified in QA. 623 linked native Monster details total. Cumulative native detail drafts: 1320. No promotion.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -43739,12 +44175,13 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Monsters: native depths 65–80",
-    "linked_drafts": 50,
-    "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-65-80-2026-12-19.json",
+    "title": "Monsters: native depths 80–100",
+    "linked_drafts": 29,
+    "source_artifact": "wiki/research/reports/angband-catalog-monsters-depth-80-100-2026-12-19.json",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "sidebar_content_hash": "9fa7dad79a8ee74734a469b2402c7e7b23135715",
-    "dated": "2026-12-19"
+    "sidebar_content_hash": "4f3df3eba329a9e300c26fcb4ca3f9aafaee4c3e",
+    "dated": "2026-12-19",
+    "inventory_reconciled": "623 of 623, excluding <player>; Wolf-Sauron #3020 kept"
   },
   "qa_editorial_corrections": [
     {
