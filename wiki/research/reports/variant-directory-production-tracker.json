@@ -6940,6 +6940,75 @@
         "wiki/articles/angband-variants-directory/utumno.md"
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6560&preview=true",
+      "last_checked": "2026-12-19",
+      "port_archive": {
+        "name": "Xutumno",
+        "version": "1.0a6",
+        "authors": [
+          "Marcello Sega",
+          "Marco Vecchiocattivi"
+        ],
+        "repository": "https://github.com/NickMcConnell/AngbandPlus/tree/6f7afcf66b0977b488ac86ef2982261f82117b09",
+        "source_commit": "6f7afcf66b0977b488ac86ef2982261f82117b09",
+        "classification": "GNU/Linux X11 port with input-enabled pause, not a separately counted core ruleset"
+      }
+    },
+    {
+      "name": "Hengband Mod",
+      "slug": "hengband-mod",
+      "wp_id": 6575,
+      "disposition": "qa-draft-linked",
+      "author": "Tanguband (mod branch); Hengband developers (base game)",
+      "current_maintainer": "No active maintainer for this mod branch verified",
+      "current_version": "3.0.0 Alpha 44-based source snapshot (December 4, 2022)",
+      "release_date": null,
+      "release_date_precision": "Unknown; source snapshot verified for December 2022",
+      "last_maintained_date": "2022-12-04",
+      "last_maintenance_evidence": "December 4, 2022 (verified mod-specific source snapshot)",
+      "parent_variant": "Hengband 3.0.0 Alpha 44",
+      "classification": "Distinct source fork with modified quest and experience rules",
+      "official_website": null,
+      "github_repository": "https://github.com/tanguband/hengband_mod",
+      "source_commit": "54fe194944d117aae9a7fb4d5c387445c2e7d148",
+      "description": "Tanguband’s modified Hengband branch lowers base experience thresholds and changes quest maps and supplies.",
+      "notable_differences": [
+        "Lower base experience requirements: The mod’s normal level table requires 440 base experience at level 20, compared with 4,400 in the same upstream Alpha 44 snapshot. Race and class adjustments are applied separately.",
+        "Edited quest layouts and supplies: The first thieves’ quest adds rows of Restore Mana potions. The Dump Witness quest adds deep water, a novice mage and supplies including a brass lantern and oil."
+      ],
+      "sources": [
+        {
+          "label": "Maintainer’s fork and project name",
+          "url": "https://github.com/tanguband/hengband_mod"
+        },
+        {
+          "label": "Verified December 2022 mod commit",
+          "url": "https://github.com/tanguband/hengband_mod/commit/54fe194944d117aae9a7fb4d5c387445c2e7d148"
+        },
+        {
+          "label": "Mod version string",
+          "url": "https://github.com/tanguband/hengband_mod/blob/54fe194944d117aae9a7fb4d5c387445c2e7d148/src/system/angband-version.cpp#L4-L12"
+        },
+        {
+          "label": "Modded experience tables",
+          "url": "https://github.com/tanguband/hengband_mod/blob/54fe194944d117aae9a7fb4d5c387445c2e7d148/src/player/player-status-table.cpp#L25-L44"
+        },
+        {
+          "label": "Upstream Alpha 44 experience tables",
+          "url": "https://github.com/tanguband/hengband_mod/blob/d982f95011e780daef1b04f84a06aea44d90f4c9/src/player/player-status-table.cpp#L25-L44"
+        },
+        {
+          "label": "First thieves’ quest",
+          "url": "https://github.com/tanguband/hengband_mod/blob/54fe194944d117aae9a7fb4d5c387445c2e7d148/lib/edit/q0thief1.txt#L62-L84"
+        },
+        {
+          "label": "Dump Witness quest",
+          "url": "https://github.com/tanguband/hengband_mod/blob/54fe194944d117aae9a7fb4d5c387445c2e7d148/lib/edit/q0dumpwitness.txt#L48-L92"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/hengband-mod.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6575&preview=true",
       "last_checked": "2026-12-19"
     }
   ],
@@ -6982,7 +7051,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T10:37:39.135Z",
+  "last_qa_verification": "2026-12-19T11:07:09.934Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -8142,6 +8211,28 @@
       "FFVIIband_and_Flavorband": {
         "decision": "Collection listings point to historical branches but do not alone establish author or actual changes."
       }
+    }
+  },
+  "batch_69": {
+    "scope": "Hengband Mod source comparison and Utumno port relationship",
+    "page_ids": [
+      6575
+    ],
+    "updated_page_ids": [
+      1744,
+      6560
+    ],
+    "sidebar_content_hash_at_write": "e5710fa62a5deaabe8822e6a7fe356cf796833cf",
+    "verification": "152 canonical profiles. Exact QA index, sidebar and reciprocal Hengband paths read back.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/hengband-mod.md",
+      "wiki/articles/angband-variants-directory/utumno.md"
+    ],
+    "candidate_notes": {
+      "Legendband": "Original repository and feature commits present, no distinct playable build or release tags verified; check project file and public documentation before deciding.",
+      "FFVIIband": "AngbandPlus lists name without a source link; branch API supplied no usable tree.",
+      "Flavorband": "AngbandPlus lists name without a source link; branch API supplied no usable tree.",
+      "Xutumno": "Verified and described as an X11 port in existing Utumno profile."
     }
   }
 }
