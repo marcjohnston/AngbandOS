@@ -33982,10 +33982,855 @@
     {
       "class": "Vaults",
       "parent_id": 4191,
-      "articles": 0,
-      "remaining": 96,
-      "state": "linked-class-index-native-roster-verified-detail-drafts-pending",
-      "records": []
+      "articles": 56,
+      "remaining": 40,
+      "state": "56 verified and linked; 40 (new) layouts pending",
+      "records": [
+        {
+          "item": "Round",
+          "kind": "vault",
+          "wp_id": 6385,
+          "slug": "round",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            83,
+            101
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/round/"
+        },
+        {
+          "item": "Octagon1",
+          "kind": "vault",
+          "wp_id": 6386,
+          "slug": "octagon1",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            104,
+            126
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/octagon1/"
+        },
+        {
+          "item": "Octagon2",
+          "kind": "vault",
+          "wp_id": 6387,
+          "slug": "octagon2",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            129,
+            147
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/octagon2/"
+        },
+        {
+          "item": "Square1",
+          "kind": "vault",
+          "wp_id": 6388,
+          "slug": "square1",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            150,
+            168
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/square1/"
+        },
+        {
+          "item": "Square2",
+          "kind": "vault",
+          "wp_id": 6391,
+          "slug": "square2",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            171,
+            191
+          ],
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/square2/"
+        },
+        {
+          "item": "Planet X",
+          "kind": "vault",
+          "wp_id": 6390,
+          "slug": "planet-x",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            194,
+            213
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/planet-x/"
+        },
+        {
+          "item": "Turnabout",
+          "kind": "vault",
+          "wp_id": 6389,
+          "slug": "turnabout",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            216,
+            234
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/turnabout/"
+        },
+        {
+          "item": "Cross",
+          "kind": "vault",
+          "wp_id": 6392,
+          "slug": "cross",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            237,
+            257
+          ],
+          "source_directive_occurrences": 21,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/cross/"
+        },
+        {
+          "item": "Central",
+          "kind": "vault",
+          "wp_id": 6395,
+          "slug": "central",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            260,
+            276
+          ],
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/central/"
+        },
+        {
+          "item": "Camouflaged",
+          "kind": "vault",
+          "wp_id": 6394,
+          "slug": "camouflaged",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            279,
+            293
+          ],
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/camouflaged/"
+        },
+        {
+          "item": "X^2",
+          "kind": "vault",
+          "wp_id": 6393,
+          "slug": "x-2",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            296,
+            315
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/x-2/"
+        },
+        {
+          "item": "Rock-Hard",
+          "kind": "vault",
+          "wp_id": 6397,
+          "slug": "rock-hard",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            317,
+            334
+          ],
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/rock-hard/"
+        },
+        {
+          "item": "Miniature Cell",
+          "kind": "vault",
+          "wp_id": 6396,
+          "slug": "miniature-cell",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            337,
+            348
+          ],
+          "source_directive_occurrences": 12,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/miniature-cell/"
+        },
+        {
+          "item": "Interlock",
+          "kind": "vault",
+          "wp_id": 6398,
+          "slug": "interlock",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            351,
+            369
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/interlock/"
+        },
+        {
+          "item": "Rooms",
+          "kind": "vault",
+          "wp_id": 6399,
+          "slug": "rooms",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            373,
+            392
+          ],
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/rooms/"
+        },
+        {
+          "item": "DiagonalLeft",
+          "kind": "vault",
+          "wp_id": 6400,
+          "slug": "diagonalleft",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            395,
+            413
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/diagonalleft/"
+        },
+        {
+          "item": "DiagonalRight",
+          "kind": "vault",
+          "wp_id": 6405,
+          "slug": "diagonalright",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            416,
+            434
+          ],
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/diagonalright/"
+        },
+        {
+          "item": "Workaround",
+          "kind": "vault",
+          "wp_id": 6404,
+          "slug": "workaround",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            437,
+            462
+          ],
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/workaround/"
+        },
+        {
+          "item": "Snake Maze",
+          "kind": "vault",
+          "wp_id": 6402,
+          "slug": "snake-maze",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            464,
+            491
+          ],
+          "source_directive_occurrences": 28,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/snake-maze/"
+        },
+        {
+          "item": "Crown",
+          "kind": "vault",
+          "wp_id": 6401,
+          "slug": "crown",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            494,
+            519
+          ],
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/crown/"
+        },
+        {
+          "item": "Funnel",
+          "kind": "vault",
+          "wp_id": 6403,
+          "slug": "funnel",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            522,
+            548
+          ],
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/funnel/"
+        },
+        {
+          "item": "Pigeonholed",
+          "kind": "vault",
+          "wp_id": 6406,
+          "slug": "pigeonholed",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            551,
+            574
+          ],
+          "source_directive_occurrences": 24,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/pigeonholed/"
+        },
+        {
+          "item": "Skull",
+          "kind": "vault",
+          "wp_id": 6407,
+          "slug": "skull",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            576,
+            599
+          ],
+          "source_directive_occurrences": 24,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/skull/"
+        },
+        {
+          "item": "Hallway",
+          "kind": "vault",
+          "wp_id": 6410,
+          "slug": "hallway",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            601,
+            618
+          ],
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/hallway/"
+        },
+        {
+          "item": "Lair",
+          "kind": "vault",
+          "wp_id": 6408,
+          "slug": "lair",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            620,
+            641
+          ],
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/lair/"
+        },
+        {
+          "item": "Disguised 2x2",
+          "kind": "vault",
+          "wp_id": 6412,
+          "slug": "disguised-2x2",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            643,
+            660
+          ],
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/disguised-2x2/"
+        },
+        {
+          "item": "Disguised Checkerboard",
+          "kind": "vault",
+          "wp_id": 6411,
+          "slug": "disguised-checkerboard",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            662,
+            679
+          ],
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/disguised-checkerboard/"
+        },
+        {
+          "item": "Infinity",
+          "kind": "vault",
+          "wp_id": 6409,
+          "slug": "infinity",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            681,
+            696
+          ],
+          "source_directive_occurrences": 16,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/infinity/"
+        },
+        {
+          "item": "Pac-Man",
+          "kind": "vault",
+          "wp_id": 6414,
+          "slug": "pac-man",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            698,
+            726
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/pac-man/"
+        },
+        {
+          "item": "Huge",
+          "kind": "vault",
+          "wp_id": 6415,
+          "slug": "huge",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            730,
+            752
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/huge/"
+        },
+        {
+          "item": "Large",
+          "kind": "vault",
+          "wp_id": 6416,
+          "slug": "large",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            754,
+            777
+          ],
+          "source_directive_occurrences": 24,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/large/"
+        },
+        {
+          "item": "Butterfly",
+          "kind": "vault",
+          "wp_id": 6418,
+          "slug": "butterfly",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            780,
+            803
+          ],
+          "source_directive_occurrences": 24,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/butterfly/"
+        },
+        {
+          "item": "Chambers",
+          "kind": "vault",
+          "wp_id": 6413,
+          "slug": "chambers",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            806,
+            827
+          ],
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/chambers/"
+        },
+        {
+          "item": "The I in the Storm",
+          "kind": "vault",
+          "wp_id": 6419,
+          "slug": "the-i-in-the-storm",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            830,
+            862
+          ],
+          "source_directive_occurrences": 33,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/the-i-in-the-storm/"
+        },
+        {
+          "item": "The Bank From Hell",
+          "kind": "vault",
+          "wp_id": 6417,
+          "slug": "the-bank-from-hell",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            865,
+            891
+          ],
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/the-bank-from-hell/"
+        },
+        {
+          "item": "Roundabouts One",
+          "kind": "vault",
+          "wp_id": 6421,
+          "slug": "roundabouts-one",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            894,
+            922
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/roundabouts-one/"
+        },
+        {
+          "item": "Roundabout Two",
+          "kind": "vault",
+          "wp_id": 6425,
+          "slug": "roundabout-two",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            925,
+            955
+          ],
+          "source_directive_occurrences": 31,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/roundabout-two/"
+        },
+        {
+          "item": "Huge - Modified",
+          "kind": "vault",
+          "wp_id": 6426,
+          "slug": "huge-modified",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            958,
+            980
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/huge-modified/"
+        },
+        {
+          "item": "Mirrored Quartet",
+          "kind": "vault",
+          "wp_id": 6424,
+          "slug": "mirrored-quartet",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            982,
+            1008
+          ],
+          "source_directive_occurrences": 27,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/mirrored-quartet/"
+        },
+        {
+          "item": "False Wall",
+          "kind": "vault",
+          "wp_id": 6422,
+          "slug": "false-wall",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1011,
+            1032
+          ],
+          "source_directive_occurrences": 22,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/false-wall/"
+        },
+        {
+          "item": "Divisi",
+          "kind": "vault",
+          "wp_id": 6420,
+          "slug": "divisi",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1035,
+            1072
+          ],
+          "source_directive_occurrences": 38,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/divisi/"
+        },
+        {
+          "item": "Curlicues One",
+          "kind": "vault",
+          "wp_id": 6423,
+          "slug": "curlicues-one",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1075,
+            1103
+          ],
+          "source_directive_occurrences": 29,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/curlicues-one/"
+        },
+        {
+          "item": "Bubbles",
+          "kind": "vault",
+          "wp_id": 6427,
+          "slug": "bubbles",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1106,
+            1137
+          ],
+          "source_directive_occurrences": 32,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/bubbles/"
+        },
+        {
+          "item": "Symmet",
+          "kind": "vault",
+          "wp_id": 6429,
+          "slug": "symmet",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1140,
+            1169
+          ],
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/symmet/"
+        },
+        {
+          "item": "V-vault",
+          "kind": "vault",
+          "wp_id": 6430,
+          "slug": "v-vault",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1172,
+            1201
+          ],
+          "source_directive_occurrences": 30,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/v-vault/"
+        },
+        {
+          "item": "Twisted Cube",
+          "kind": "vault",
+          "wp_id": 6433,
+          "slug": "twisted-cube",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1204,
+            1234
+          ],
+          "source_directive_occurrences": 31,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/twisted-cube/"
+        },
+        {
+          "item": "Jigsaw",
+          "kind": "vault",
+          "wp_id": 6432,
+          "slug": "jigsaw",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1237,
+            1259
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/jigsaw/"
+        },
+        {
+          "item": "Hourglass",
+          "kind": "vault",
+          "wp_id": 6428,
+          "slug": "hourglass",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1262,
+            1305
+          ],
+          "source_directive_occurrences": 44,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/hourglass/"
+        },
+        {
+          "item": "Mazer",
+          "kind": "vault",
+          "wp_id": 6431,
+          "slug": "mazer",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1308,
+            1349
+          ],
+          "source_directive_occurrences": 42,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/mazer/"
+        },
+        {
+          "item": "Orb",
+          "kind": "vault",
+          "wp_id": 6434,
+          "slug": "orb",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1352,
+            1385
+          ],
+          "source_directive_occurrences": 34,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/orb/"
+        },
+        {
+          "item": "Interstices",
+          "kind": "vault",
+          "wp_id": 6436,
+          "slug": "interstices",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1388,
+            1413
+          ],
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/interstices/"
+        },
+        {
+          "item": "Sphere",
+          "kind": "vault",
+          "wp_id": 6435,
+          "slug": "sphere",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1416,
+            1447
+          ],
+          "source_directive_occurrences": 32,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/sphere/"
+        },
+        {
+          "item": "Hellpit",
+          "kind": "vault",
+          "wp_id": 6437,
+          "slug": "hellpit",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1450,
+            1475
+          ],
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/hellpit/"
+        },
+        {
+          "item": "Target Practice",
+          "kind": "vault",
+          "wp_id": 6439,
+          "slug": "target-practice",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1478,
+            1503
+          ],
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/target-practice/"
+        },
+        {
+          "item": "Castle Death",
+          "kind": "vault",
+          "wp_id": 6438,
+          "slug": "castle-death",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1506,
+            1531
+          ],
+          "source_directive_occurrences": 26,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/castle-death/"
+        },
+        {
+          "item": "The Reward is Worth It",
+          "kind": "vault",
+          "wp_id": 6440,
+          "slug": "the-reward-is-worth-it",
+          "status": "draft",
+          "source_file": "lib/gamedata/vault.txt",
+          "source_lines": [
+            1534,
+            1556
+          ],
+          "source_directive_occurrences": 23,
+          "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
+          "planned_path": "/angband-catalog/vaults/the-reward-is-worth-it/"
+        }
+      ],
+      "native_total": 96,
+      "batches": [
+        "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json"
+      ]
     },
     {
       "class": "Potions",
@@ -43557,10 +44402,10 @@
     }
   ],
   "queue_next": [
-    "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts.",
+    "Vaults: 40 remaining (new) vaults, beginning Orc-hold at native line 2795. Original 56 complete; 66 Interesting room records excluded.",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "30 new structured native Catalog drafts verified across Character Classes, Races, Stores, and Quests. Cumulative native detail drafts: 1350, including 623 monsters and 163 class-specific spells. No promotion.",
+  "verification": "56 new native vault drafts with complete layout text and marker explanation. Cumulative native detail drafts: 1406. Production unchanged.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -44672,11 +45517,11 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Character Classes, Races, Stores, and Quests",
-    "linked_drafts": 30,
-    "source_artifact": "wiki/research/reports/angband-catalog-classes-races-stores-quests-2026-12-19.json",
+    "title": "Original Vaults",
+    "linked_drafts": 56,
+    "source_artifact": "wiki/research/reports/angband-catalog-vaults-original-layouts-2026-12-19.json",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "sidebar_content_hash": "0b61e48e1ad1ed65f1295af37cd1868e6bdc5d80",
+    "sidebar_content_hash": "c9c093e9ad566aac05f0f069866d435285c75b7d",
     "dated": "2026-12-19"
   },
   "qa_editorial_corrections": [
