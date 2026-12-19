@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T06:46:14.543Z",
+  "verified_at": "2026-12-19T07:18:00.507Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "8d4c78699c80497c6733f45a335e34f514682ad7",
+    "sidebar_hash": "c4a9d76f1f2225a18b6b2c2355943be7a352d215",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "8d4c78699c80497c6733f45a335e34f514682ad7"
+    "sidebar_content_hash": "c4a9d76f1f2225a18b6b2c2355943be7a352d215"
   },
   "legacy_templates": {
     "888": "article",
@@ -3150,6 +3150,125 @@
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
           "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
         ]
+      },
+      {
+        "title": "ShopkeeperGameConfiguration",
+        "slug": "shopkeeper-game-configuration",
+        "wp_id": 6293,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6293&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/store-and-framework-choice-api.json",
+        "SourceCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "VerifiedCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core/Singletons/Shopkeeper.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Scripts/SellScript.cs",
+          "AngbandOS.Core/Models/Store.cs"
+        ]
+      },
+      {
+        "title": "StoreFactoryGameConfiguration",
+        "slug": "store-factory-game-configuration",
+        "wp_id": 6296,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6296&preview=true",
+        "status": "draft",
+        "members": 43,
+        "source_artifact": "wiki/api-reference/store-and-framework-choice-api.json",
+        "SourceCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "VerifiedCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "AngbandOS.Core/Singletons/StoreFactory.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Models/Store.cs",
+          "AngbandOS.Core/Scripts/SellScript.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/Scripts/ExamineStoreItemScript.cs",
+          "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs"
+        ]
+      },
+      {
+        "title": "AbilitiesEnum",
+        "slug": "abilities-enum",
+        "wp_id": 6295,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6295&preview=true",
+        "status": "draft",
+        "members": 6,
+        "source_artifact": "wiki/api-reference/store-and-framework-choice-api.json",
+        "SourceCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "VerifiedCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "source_files": [
+          "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs",
+          "AngbandOS.Core/Abilities/CharismaAbility.cs",
+          "AngbandOS.Core/Abilities/ConstitutionAbility.cs",
+          "AngbandOS.Core/Abilities/DexterityAbility.cs",
+          "AngbandOS.Core/Abilities/IntelligenceAbility.cs",
+          "AngbandOS.Core/Abilities/StrengthAbility.cs",
+          "AngbandOS.Core/Abilities/WisdomAbility.cs"
+        ]
+      },
+      {
+        "title": "AlignmentsEnum",
+        "slug": "alignments-enum",
+        "wp_id": 6297,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6297&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/store-and-framework-choice-api.json",
+        "SourceCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "VerifiedCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "source_files": [
+          "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Singletons/TextWidget.cs",
+          "AngbandOS.Core/Alignments/TopAlignment.cs",
+          "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+          "AngbandOS.Core/Alignments/BottomAlignment.cs"
+        ]
+      },
+      {
+        "title": "AlterActionsEnum",
+        "slug": "alter-actions-enum",
+        "wp_id": 6294,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6294&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/store-and-framework-choice-api.json",
+        "SourceCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "VerifiedCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+        "source_files": [
+          "AngbandOS.Interface/Enums/AlterActionsEnum.cs",
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+          "AngbandOS.Core/AlterActions/AlterAction.cs",
+          "AngbandOS.Core/AlterActions/BashAlterAction.cs",
+          "AngbandOS.Core/AlterActions/CloseAlterAction.cs",
+          "AngbandOS.Core/AlterActions/DisarmAlterAction.cs",
+          "AngbandOS.Core/AlterActions/OpenAlterAction.cs",
+          "AngbandOS.Core/AlterActions/TunnelAlterAction.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -3158,9 +3277,13 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ShopkeeperGameConfiguration",
-      "StoreFactoryGameConfiguration",
-      "Reconcile remaining public Core and Interface declarations, including framework-native enum and constant types; classify pack-bound member lists and generated files explicitly."
+      "ChangeTrackersEnum",
+      "SystemAttributes",
+      "Constants",
+      "BoolValuesEnum",
+      "DateTimeValuesEnum",
+      "EquipmentInventoryContainersEnum",
+      "Reconcile remaining public Core and Interface declarations and classify mixed/pack-bound enum members and generated files explicitly."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -3194,16 +3317,17 @@
       "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
       "wiki/api-reference/weighted-projectile-summon-scripts-api.json",
       "wiki/api-reference/attribute-definitions-and-filter-api.json",
-      "wiki/api-reference/ability-chest-patron-text-and-talent-api.json"
+      "wiki/api-reference/ability-chest-patron-text-and-talent-api.json",
+      "wiki/api-reference/store-and-framework-choice-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/ability-chest-patron-text-and-talent-api.json",
-      "verified_at": "2026-12-19T06:46:14.543Z",
-      "new_types": 9,
-      "new_members": 33,
-      "type_count": 160,
-      "member_count": 1417,
-      "scope": "Nine public gameplay and text configuration types with 33 declared properties. Source-verified runtime and configuration boundaries, no build or gameplay test."
+      "source": "wiki/api-reference/store-and-framework-choice-api.json",
+      "verified_at": "2026-12-19T07:18:00.507Z",
+      "new_types": 5,
+      "new_members": 61,
+      "type_count": 165,
+      "member_count": 1478,
+      "scope": "StoreFactory and Shopkeeper public configuration plus three framework-native enums, totaling 61 declared members; source verification, no build or gameplay tests."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -3243,12 +3367,7 @@
     "scope_candidates": {
       "note": "Filename audit is only a review queue; classify actual declarations and exclude pack fixtures and generated build files before final counts.",
       "paths": [
-        "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
-        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
-        "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
         "AngbandOS.Interface/Enums/ActivationsEnum.cs",
-        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
-        "AngbandOS.Interface/Enums/AlterActionsEnum.cs",
         "AngbandOS.Interface/Enums/ArtifactBiasesEnum.cs",
         "AngbandOS.Interface/Enums/AttackEffectsEnum.cs",
         "AngbandOS.Interface/Enums/BoolValuesEnum.cs",
