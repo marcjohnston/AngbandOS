@@ -1,0 +1,412 @@
+{
+  "schema": 1,
+  "scope": "Four framework combat and item-class configuration types; exact public declarations and current runtime trace.",
+  "SourceCommitSha": "9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073",
+  "VerifiedCommitSha": "9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073",
+  "verified_source_blobs": {
+    "AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs": "23585d5733c78bb58d00f016dcbf617ee80d2e0d",
+    "AngbandOS.Core/Models/Monster.cs": "0213c82270b91e9bff8943c2fe8ffb0295404b57",
+    "AngbandOS.Core/Models/MonsterKnowledge.cs": "85750dc1fdad60cdaac8d1d8afbc55881bd0b656",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core/Singletons/Attack.cs": "dafde0919183203515674f7d9e6d73b7fd78dd19",
+    "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs": "69118b04fd09fc76177d9dde7dabfd45319403b0",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs": "400a56ba676a55faf4fe53951133395956de6a74",
+    "AngbandOS.Core/Singletons/MartialArtsAttack.cs": "e3f9eb6cbd25fc36d559d4d1d8fcfbffc20634dc",
+    "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs": "6a19c5d3c00bb541854a5b7dae0f34c700871b7c",
+    "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs": "2a302b5f587dbf31f04aba573f7e6bacd054277f",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs": "f336eea642e5ffec64818e93d68d5a0d57a68a46",
+    "AngbandOS.Core/Singletons/RangedWeaponBonus.cs": "b0d35672583b313602f8f1014cc4c721cbb833f7",
+    "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs": "9ef73137bd8d6df22943079a35b2a99cb1c92c25",
+    "AngbandOS.Core/Models/Item.cs": "c023ccb5be79226ffc52d68e04206010e41953ad",
+    "AngbandOS.Core/Singletons/ItemClass.cs": "522bb31af13d75e17fe80f3e255c6ff50623758c"
+  },
+  "owner_standards": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "findings": [
+    "Attack MonsterAction formatted text is discarded in the checked monster-target hit path. The monster-target miss condition negates RendersMissMessage, while player-target uses it directly.",
+    "Martial-arts Chance is an accepted-roll threshold, not a percentage; exactly one default is required by Single.",
+    "Ranged bonus conditions use an inclusive level and nullable wildcards; all matching rows accumulate.",
+    "ItemClass treats null and an empty flavor array differently. New-game generation needs both syllables and a usable pool."
+  ],
+  "runtime_gameplay_tested": false,
+  "types": [
+    {
+      "title": "AttackGameConfiguration",
+      "slug": "attack-game-configuration",
+      "decl": "public class AttackGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "23585d5733c78bb58d00f016dcbf617ee80d2e0d",
+      "summary": "Configures a reusable monster attack method: player and monster text, visible misses, and contact-related traits.",
+      "remarks": "This definition is a method, not a whole damage or effect record. The internal singleton copies and exports all eight values. A monster race pairs a method key with an optional effect and dice. Two call-site details matter: the monster-versus-monster hit path builds MonsterAction text but prints a different expression, and its miss branch tests the negation of RendersMissMessage. The player-target path uses that flag directly.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L10",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Models/Monster.cs#L1383-L1466",
+          "Monster-target hits, contact, and misses"
+        ],
+        [
+          "AngbandOS.Core/Models/Monster.cs#L2780-L2830",
+          "Player-target wording and critical status selection"
+        ],
+        [
+          "AngbandOS.Core/Models/Monster.cs#L2955-L2965",
+          "Player-target miss wording"
+        ],
+        [
+          "AngbandOS.Core/Models/MonsterKnowledge.cs#L900-L915",
+          "Player knowledge text"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L372-L378",
+          "Configuration loading"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Attack.cs#L12-L24",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "MonsterAction",
+          "anchor": "monsteraction",
+          "line": 18,
+          "signature": "public virtual string MonsterAction { get; set; }",
+          "description": "Composite-format action string for a monster target. The caller supplies the local monster name as argument 0, so an invalid positional placeholder can fail formatting. In this revision the computed string is not used in the emitted hit line; do not promise it will appear in play."
+        },
+        {
+          "title": "PlayerActionMessages",
+          "anchor": "playeractionmessages",
+          "line": 28,
+          "signature": "public virtual string[]? PlayerActionMessages { get; set; }",
+          "description": "Optional set of candidate player-target action fragments. The hit branch picks a candidate and prints it only when nonempty; null skips that message selection."
+        },
+        {
+          "title": "KnowledgeAction",
+          "anchor": "knowledgeaction",
+          "line": 37,
+          "signature": "public virtual string KnowledgeAction { get; set; }",
+          "description": "Attack text written in monster knowledge for a known blow. This is separate from both combat-message fields."
+        },
+        {
+          "title": "AttackTouchesTarget",
+          "anchor": "attacktouchestarget",
+          "line": 46,
+          "signature": "public virtual bool AttackTouchesTarget { get; set; } = true;",
+          "description": "Marks a method as contact. The monster-target attack branch uses it when deciding whether a target’s retaliatory aura applies; it is not the entire targeting rule."
+        },
+        {
+          "title": "AttackAwakensTarget",
+          "anchor": "attackawakenstarget",
+          "line": 55,
+          "signature": "public virtual bool AttackAwakensTarget { get; set; } = false;",
+          "description": "On a successful monster-target attack, clears the target’s sleep level when true."
+        },
+        {
+          "title": "AttackStunsTarget",
+          "anchor": "attackstunstarget",
+          "line": 63,
+          "signature": "public virtual bool AttackStunsTarget { get; set; } = false;",
+          "description": "Enables the stun branch for player-target melee; the actual effect depends on critical severity and defenses. When cutting is also enabled, this path randomly picks one of the two."
+        },
+        {
+          "title": "AttackCutsTarget",
+          "anchor": "attackcutstarget",
+          "line": 71,
+          "signature": "public virtual bool AttackCutsTarget { get; set; } = false;",
+          "description": "Enables the cutting branch for player-target melee; the actual effect depends on critical severity. It is not applied together with stunning by that branch."
+        },
+        {
+          "title": "RendersMissMessage",
+          "anchor": "rendersmissmessage",
+          "line": 80,
+          "signature": "public virtual bool RendersMissMessage { get; set; } = true;",
+          "description": "True permits a visible miss line in the player-target path. The checked monster-target path instead requires contact, visibility and this flag false; that discrepancy is current code behavior."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › AttackGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a reusable monster attack method: player and monster text, visible misses, and contact-related traits.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class AttackGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#monsteraction\">MonsterAction</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#playeractionmessages\">PlayerActionMessages</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#knowledgeaction\">KnowledgeAction</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#attacktouchestarget\">AttackTouchesTarget</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#attackawakenstarget\">AttackAwakensTarget</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#attackstunstarget\">AttackStunsTarget</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#attackcutstarget\">AttackCutsTarget</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#rendersmissmessage\">RendersMissMessage</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"monsteraction\"} -->\n<h3 class=\"wp-block-heading\" id=\"monsteraction\">MonsterAction</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string MonsterAction { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Composite-format action string for a monster target. The caller supplies the local monster name as argument 0, so an invalid positional placeholder can fail formatting. In this revision the computed string is not used in the emitted hit line; do not promise it will appear in play.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L18\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"playeractionmessages\"} -->\n<h3 class=\"wp-block-heading\" id=\"playeractionmessages\">PlayerActionMessages</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? PlayerActionMessages { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional set of candidate player-target action fragments. The hit branch picks a candidate and prints it only when nonempty; null skips that message selection.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L28\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"knowledgeaction\"} -->\n<h3 class=\"wp-block-heading\" id=\"knowledgeaction\">KnowledgeAction</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string KnowledgeAction { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Attack text written in monster knowledge for a known blow. This is separate from both combat-message fields.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L37\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attacktouchestarget\"} -->\n<h3 class=\"wp-block-heading\" id=\"attacktouchestarget\">AttackTouchesTarget</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AttackTouchesTarget { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks a method as contact. The monster-target attack branch uses it when deciding whether a target’s retaliatory aura applies; it is not the entire targeting rule.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L46\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attackawakenstarget\"} -->\n<h3 class=\"wp-block-heading\" id=\"attackawakenstarget\">AttackAwakensTarget</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AttackAwakensTarget { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>On a successful monster-target attack, clears the target’s sleep level when true.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L55\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attackstunstarget\"} -->\n<h3 class=\"wp-block-heading\" id=\"attackstunstarget\">AttackStunsTarget</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AttackStunsTarget { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables the stun branch for player-target melee; the actual effect depends on critical severity and defenses. When cutting is also enabled, this path randomly picks one of the two.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L63\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attackcutstarget\"} -->\n<h3 class=\"wp-block-heading\" id=\"attackcutstarget\">AttackCutsTarget</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AttackCutsTarget { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enables the cutting branch for player-target melee; the actual effect depends on critical severity. It is not applied together with stunning by that branch.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L71\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"rendersmissmessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"rendersmissmessage\">RendersMissMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool RendersMissMessage { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>True permits a visible miss line in the player-target path. The checked monster-target path instead requires contact, visibility and this flag false; that discrepancy is current code behavior.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L80\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>This definition is a method, not a whole damage or effect record. The internal singleton copies and exports all eight values. A monster race pairs a method key with an optional effect and dice. Two call-site details matter: the monster-versus-monster hit path builds MonsterAction text but prints a different expression, and its miss branch tests the negation of RendersMissMessage. The player-target path uses that flag directly.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AttackGameConfiguration.cs#L10\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Models/Monster.cs#L1383-L1466\">Monster-target hits, contact, and misses</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Models/Monster.cs#L2780-L2830\">Player-target wording and critical status selection</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Models/Monster.cs#L2955-L2965\">Player-target miss wording</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Models/MonsterKnowledge.cs#L900-L915\">Player knowledge text</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/SingletonRepository.cs#L372-L378\">Configuration loading</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Singletons/Attack.cs#L12-L24\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/Attack.cs",
+      "id": 5881,
+      "proof": "Exact content and rendered breadcrumb, definition and declared member anchors verified."
+    },
+    {
+      "title": "MartialArtsAttackGameConfiguration",
+      "slug": "martial-arts-attack-game-configuration",
+      "decl": "public class MartialArtsAttackGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "69118b04fd09fc76177d9dde7dabfd45319403b0",
+      "summary": "Defines unarmed martial-arts move selection, effect binding, text, and damage dice.",
+      "remarks": "MartialArtsAttack copies and exports the seven public values and binds the effect key to a registered MartialArtsEffect. The engine requires exactly one IsDefault move in the repository when this combat path runs. It draws candidates, rejects them by level or Chance, and can retain the default while the player is stunned or confused. Providing at least one eligible candidate is important: the rejection loop has no attempt cap.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L8814-L8862",
+          "Martial-arts selection and effect execution"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L45-L52",
+          "Repository candidate draw construction"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L405-L412",
+          "Configuration loading"
+        ],
+        [
+          "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs#L14-L28",
+          "Effect consumes message and dice"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MartialArtsAttack.cs#L12-L24",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Chance",
+          "anchor": "chance",
+          "line": 10,
+          "signature": "public virtual int Chance { get; set; }",
+          "description": "Threshold for the rejection roll, not a percentage or repository weight. The caller rejects a candidate when a roll from 1 through the player’s level is below this value."
+        },
+        {
+          "title": "Dd",
+          "anchor": "dd",
+          "line": 15,
+          "signature": "public virtual int Dd { get; set; }",
+          "description": "Number of damage dice supplied to the bound effect. For example, the checked effect calls DiceRoll with Dd and Ds."
+        },
+        {
+          "title": "Desc",
+          "anchor": "desc",
+          "line": 20,
+          "signature": "public virtual string Desc { get; set; }",
+          "description": "Display fragment for the move. The checked formatting effect supplies the target monster name as argument 0."
+        },
+        {
+          "title": "Ds",
+          "anchor": "ds",
+          "line": 25,
+          "signature": "public virtual int Ds { get; set; }",
+          "description": "Number of sides on each damage die supplied to the bound effect."
+        },
+        {
+          "title": "MartialArtsEffectBindingKey",
+          "anchor": "martialartseffectbindingkey",
+          "line": 30,
+          "signature": "public virtual string MartialArtsEffectBindingKey { get; set; }",
+          "description": "Required registered MartialArtsEffect key. Binding calls the singleton repository’s required lookup; an unresolved key fails binding."
+        },
+        {
+          "title": "MinLevel",
+          "anchor": "minlevel",
+          "line": 35,
+          "signature": "public virtual int MinLevel { get; set; }",
+          "description": "Minimum player level required for a candidate. The chooser also uses higher eligible MinLevel to rank improvements over its current move."
+        },
+        {
+          "title": "IsDefault",
+          "anchor": "isdefault",
+          "line": 40,
+          "signature": "public virtual bool IsDefault { get; set; }",
+          "description": "Marks the initial and fallback move. The caller uses Single, so no default or multiple defaults causes InvalidOperationException on this combat path."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MartialArtsAttackGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines unarmed martial-arts move selection, effect binding, text, and damage dice.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class MartialArtsAttackGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#chance\">Chance</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dd\">Dd</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#desc\">Desc</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#ds\">Ds</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#martialartseffectbindingkey\">MartialArtsEffectBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#minlevel\">MinLevel</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isdefault\">IsDefault</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"chance\"} -->\n<h3 class=\"wp-block-heading\" id=\"chance\">Chance</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Chance { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Threshold for the rejection roll, not a percentage or repository weight. The caller rejects a candidate when a roll from 1 through the player’s level is below this value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dd\"} -->\n<h3 class=\"wp-block-heading\" id=\"dd\">Dd</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Dd { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Number of damage dice supplied to the bound effect. For example, the checked effect calls DiceRoll with Dd and Ds.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"desc\"} -->\n<h3 class=\"wp-block-heading\" id=\"desc\">Desc</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Desc { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Display fragment for the move. The checked formatting effect supplies the target monster name as argument 0.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ds\"} -->\n<h3 class=\"wp-block-heading\" id=\"ds\">Ds</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Ds { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Number of sides on each damage die supplied to the bound effect.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"martialartseffectbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"martialartseffectbindingkey\">MartialArtsEffectBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string MartialArtsEffectBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required registered MartialArtsEffect key. Binding calls the singleton repository’s required lookup; an unresolved key fails binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"minlevel\"} -->\n<h3 class=\"wp-block-heading\" id=\"minlevel\">MinLevel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int MinLevel { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Minimum player level required for a candidate. The chooser also uses higher eligible MinLevel to rank improvements over its current move.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isdefault\"} -->\n<h3 class=\"wp-block-heading\" id=\"isdefault\">IsDefault</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsDefault { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Marks the initial and fallback move. The caller uses Single, so no default or multiple defaults causes InvalidOperationException on this combat path.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L40\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>MartialArtsAttack copies and exports the seven public values and binds the effect key to a registered MartialArtsEffect. The engine requires exactly one IsDefault move in the repository when this combat path runs. It draws candidates, rejects them by level or Chance, and can retain the default while the player is stunned or confused. Providing at least one eligible candidate is important: the rejection loop has no attempt cap.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Game.cs#L8814-L8862\">Martial-arts selection and effect execution</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/SingletonRepository.cs#L45-L52\">Repository candidate draw construction</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/SingletonRepository.cs#L405-L412\">Configuration loading</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs#L14-L28\">Effect consumes message and dice</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Singletons/MartialArtsAttack.cs#L12-L24\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+      "id": 5882,
+      "proof": "Exact content and rendered breadcrumb, definition and declared member anchors verified."
+    },
+    {
+      "title": "RangedWeaponBonusGameConfiguration",
+      "slug": "ranged-weapon-bonus-game-configuration",
+      "decl": "public class RangedWeaponBonusGameConfiguration : CompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "6a19c5d3c00bb541854a5b7dae0f34c700871b7c",
+      "summary": "Defines a conditional addition to the missile attacks-per-round calculation.",
+      "remarks": "All matching rows accumulate for equipped ranged items in the eligible weight branch. Null conditions are wildcards; an experience level is a minimum, not an exact match. The engine adds other extra shots and floors the resulting value at one. The authoring type uses an ordered composite key, while gameplay compares stored identifiers directly; its internal Bind is empty.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L3617-L3652",
+          "Matching and summing ranged attack bonuses"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L421-L427",
+          "Configuration loading"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44",
+          "Composite key encoding"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RangedWeaponBonus.cs#L12-L24",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CompositeKeys",
+          "anchor": "compositekeys",
+          "line": 13,
+          "signature": "public sealed override string?[] CompositeKeys => new string?[] { CharacterClassBindingKey, ItemClassBindingKey, ExperienceLevel == null ? null : ExperienceLevel.Value.ToString() };",
+          "description": "Sealed override returning an array in this exact order: character-class key, item-class key, experience level converted to text when present. Null or empty entries encode as the wildcard marker in GetKey. Hyphen and tilde are reserved inside nonempty key components."
+        },
+        {
+          "title": "ItemClassBindingKey",
+          "anchor": "itemclassbindingkey",
+          "line": 18,
+          "signature": "public virtual string? ItemClassBindingKey { get; set; } = null;",
+          "description": "Optional exact match against the equipped item’s ItemClass key. Null imposes no item-class restriction."
+        },
+        {
+          "title": "CharacterClassBindingKey",
+          "anchor": "characterclassbindingkey",
+          "line": 23,
+          "signature": "public virtual string? CharacterClassBindingKey { get; set; } = null;",
+          "description": "Optional exact match against the player’s current character-class key. Null imposes no class restriction."
+        },
+        {
+          "title": "ExperienceLevel",
+          "anchor": "experiencelevel",
+          "line": 28,
+          "signature": "public virtual int? ExperienceLevel { get; set; } = null;",
+          "description": "Optional inclusive minimum player level for the row. Null imposes no level restriction."
+        },
+        {
+          "title": "BonusMissileAttacksPerRound",
+          "anchor": "bonusmissileattacksperround",
+          "line": 33,
+          "signature": "public virtual int BonusMissileAttacksPerRound { get; set; } = 0;",
+          "description": "Integer added to the current attacks-per-round total for each matching row. The engine does not pick a single most-specific row."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RangedWeaponBonusGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a conditional addition to the missile attacks-per-round calculation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RangedWeaponBonusGameConfiguration : CompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#itemclassbindingkey\">ItemClassBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassbindingkey\">CharacterClassBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#experiencelevel\">ExperienceLevel</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#bonusmissileattacksperround\">BonusMissileAttacksPerRound</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed override string?[] CompositeKeys =&gt; new string?[] { CharacterClassBindingKey, ItemClassBindingKey, ExperienceLevel == null ? null : ExperienceLevel.Value.ToString() };</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Sealed override returning an array in this exact order: character-class key, item-class key, experience level converted to text when present. Null or empty entries encode as the wildcard marker in GetKey. Hyphen and tilde are reserved inside nonempty key components.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"itemclassbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"itemclassbindingkey\">ItemClassBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? ItemClassBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional exact match against the equipped item’s ItemClass key. Null imposes no item-class restriction.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs#L18\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassbindingkey\">CharacterClassBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? CharacterClassBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional exact match against the player’s current character-class key. Null imposes no class restriction.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs#L23\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"experiencelevel\"} -->\n<h3 class=\"wp-block-heading\" id=\"experiencelevel\">ExperienceLevel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? ExperienceLevel { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional inclusive minimum player level for the row. Null imposes no level restriction.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs#L28\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"bonusmissileattacksperround\"} -->\n<h3 class=\"wp-block-heading\" id=\"bonusmissileattacksperround\">BonusMissileAttacksPerRound</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int BonusMissileAttacksPerRound { get; set; } = 0;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Integer added to the current attacks-per-round total for each matching row. The engine does not pick a single most-specific row.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs#L33\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>All matching rows accumulate for equipped ranged items in the eligible weight branch. Null conditions are wildcards; an experience level is a minimum, not an exact match. The engine adds other extra shots and floors the resulting value at one. The authoring type uses an ordered composite key, while gameplay compares stored identifiers directly; its internal Bind is empty.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Game.cs#L3617-L3652\">Matching and summing ranged attack bonuses</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/SingletonRepository.cs#L421-L427\">Configuration loading</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44\">Composite key encoding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Singletons/RangedWeaponBonus.cs#L12-L24\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/RangedWeaponBonus.cs",
+      "id": 5880,
+      "proof": "Exact content and rendered breadcrumb, definition and declared member anchors verified."
+    },
+    {
+      "title": "ItemClassGameConfiguration",
+      "slug": "item-class-game-configuration",
+      "decl": "public class ItemClassGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "9ef73137bd8d6df22943079a35b2a99cb1c92c25",
+      "summary": "Defines a shared item classification and optional sources for unidentified item flavors.",
+      "remarks": "The internal ItemClass copies and exports all four declared values. Bind resolves the optional flavor keys. New-game flavor assignment uses the bound pool and checks for a preassigned flavor first within its flavor-enabled branch. The runtime derives HasFlavor from whether the bound array is null, not from its length. An empty pool is therefore not the same as disabling flavors.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L3876-L3974",
+          "Class-based generation and assignment of new-game flavors"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L394-L401",
+          "Configuration loading"
+        ],
+        [
+          "AngbandOS.Core/Models/Item.cs#L1266-L1302",
+          "Item-specific destruction eligibility"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemClass.cs#L12-L24",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Name",
+          "anchor": "name",
+          "line": 13,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Singular, player-facing class name. It is distinct from the inherited singleton key and does not itself identify a particular item factory."
+        },
+        {
+          "title": "AllowStomp",
+          "anchor": "allowstomp",
+          "line": 18,
+          "signature": "public virtual bool AllowStomp { get; set; } = true;",
+          "description": "Class-level automatic-destruction flag, default true; the runtime stores and exports it. That alone is not an individual item’s destruction decision, which the item eligibility logic handles separately."
+        },
+        {
+          "title": "NumberOfFlavorsToGenerate",
+          "anchor": "numberofflavorstogenerate",
+          "line": 23,
+          "signature": "public virtual int NumberOfFlavorsToGenerate { get; set; } = 0;",
+          "description": "Requested number of generated flavors. Zero uses the bound entries as supplied. The generation branch needs a usable flavor template pool and a nonempty syllable source."
+        },
+        {
+          "title": "ItemFlavorBindingKeys",
+          "anchor": "itemflavorbindingkeys",
+          "line": 32,
+          "signature": "public virtual string[]? ItemFlavorBindingKeys { get; set; } = null;",
+          "description": "Optional array of keys bound to ItemFlavor objects. Null leaves the class without a bound pool. A non-null array must contain useful templates when generation or assignment needs them."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ItemClassGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a shared item classification and optional sources for unidentified item flavors.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ItemClassGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#allowstomp\">AllowStomp</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#numberofflavorstogenerate\">NumberOfFlavorsToGenerate</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#itemflavorbindingkeys\">ItemFlavorBindingKeys</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Singular, player-facing class name. It is distinct from the inherited singleton key and does not itself identify a particular item factory.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"allowstomp\"} -->\n<h3 class=\"wp-block-heading\" id=\"allowstomp\">AllowStomp</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AllowStomp { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Class-level automatic-destruction flag, default true; the runtime stores and exports it. That alone is not an individual item’s destruction decision, which the item eligibility logic handles separately.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs#L18\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"numberofflavorstogenerate\"} -->\n<h3 class=\"wp-block-heading\" id=\"numberofflavorstogenerate\">NumberOfFlavorsToGenerate</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int NumberOfFlavorsToGenerate { get; set; } = 0;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Requested number of generated flavors. Zero uses the bound entries as supplied. The generation branch needs a usable flavor template pool and a nonempty syllable source.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs#L23\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"itemflavorbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"itemflavorbindingkeys\">ItemFlavorBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ItemFlavorBindingKeys { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional array of keys bound to ItemFlavor objects. Null leaves the class without a bound pool. A non-null array must contain useful templates when generation or assignment needs them.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs#L32\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The internal ItemClass copies and exports all four declared values. Bind resolves the optional flavor keys. New-game flavor assignment uses the bound pool and checks for a preassigned flavor first within its flavor-enabled branch. The runtime derives HasFlavor from whether the bound array is null, not from its length. An empty pool is therefore not the same as disabling flavors.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Game.cs#L3876-L3974\">Class-based generation and assignment of new-game flavors</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/SingletonRepository.cs#L394-L401\">Configuration loading</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Models/Item.cs#L1266-L1302\">Item-specific destruction eligibility</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/9791bd3c65ab0bf7f6518d85d2f6e9afe5e9c073/AngbandOS.Core/Singletons/ItemClass.cs#L12-L24\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ItemClass.cs",
+      "id": 5879,
+      "proof": "Exact content and rendered breadcrumb, definition and declared member anchors verified."
+    }
+  ]
+}
