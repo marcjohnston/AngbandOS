@@ -2559,7 +2559,9 @@
       "disposition": "qa-draft-linked",
       "wp_id": 1744,
       "release_date": "2000-06-19",
-      "research_files": [],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/hengband.md"
+      ],
       "verified_scope": "first public release date; field values qualified where evidence is limited",
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1744&preview=true",
       "sources": [
@@ -2578,8 +2580,20 @@
         {
           "label": "November 2026 beta release",
           "url": "https://github.com/hengband/hengband/releases/tag/3.0.2.7-Beta"
+        },
+        {
+          "label": "Official localization credits",
+          "url": "https://hengband.github.io/jlicense.html"
+        },
+        {
+          "label": "Bakabakaband contribution back to Hengband",
+          "url": "https://github.com/hengband/hengband/pull/6078"
         }
-      ]
+      ],
+      "parent_variant": "Japanese ZAngband 2.2.8; historical Japanese Angband 2.8.3 localization also contributed",
+      "current_version": "3.0.2.7-Beta",
+      "last_maintained_date": "2026-11-06",
+      "last_checked": "2026-12-19"
     },
     {
       "name": "Ingband",
@@ -7638,6 +7652,14 @@
         {
           "label": "Pinned release source",
           "url": "https://github.com/deskull-m/bakabakaband/tree/be02c6ba47520661505d8d9ffe76b31d3f075d2f"
+        },
+        {
+          "label": "Cross-fork contribution and balance changes",
+          "url": "https://github.com/hengband/hengband/pull/6078"
+        },
+        {
+          "label": "Hengband beta release notes",
+          "url": "https://github.com/hengband/hengband/releases/tag/3.0.2.7-Beta"
         }
       ],
       "research_files": [
@@ -7746,7 +7768,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-19T18:35:44.645Z",
+  "last_qa_verification": "2026-12-19T19:05:32.889Z",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -9089,6 +9111,22 @@
     ],
     "next": [
       "Continue untouched named leads and primary long-tail roster checks; reopen holds only with stronger evidence."
+    ]
+  },
+  "batch_79": {
+    "scope": "Verified Japanese lineage of Hengband and the documented import of a Bakabakaband monster into Hengband's November 2026 beta",
+    "canonical_count": 163,
+    "page_ids": [
+      1744,
+      6707
+    ],
+    "verification": "Both existing QA drafts edited and rendered without changing their templates or navigation; primary credits, repository merge and release notes checked.",
+    "sources": [
+      "wiki/articles/angband-variants-directory/hengband.md",
+      "wiki/articles/angband-variants-directory/bakabakaband.md"
+    ],
+    "next": [
+      "Continue original release and source leads for remaining variant identities."
     ]
   }
 }

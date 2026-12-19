@@ -19,7 +19,14 @@ Sikabane Works lists March 31, 2021 as the release date. GitHub’s first packag
 - Defeat is not necessarily permanent: The author describes an optional resurrection mechanic with a progress penalty. Alpha 0.0.4.0 makes the revived character resume three days later at the starting time.
 - Playable monsters: Alpha 0.0.2.0 introduced an option to start the dungeon as a monster, separate from the usual character creation route.
 
+## Contribution Back to Hengband
+
+In November 2026, Deskull adapted Bakabakaband’s monster モッコス for Hengband rather than copying its stats unchanged. Hengband lists the import in its November 6 beta release notes.
+
 ## Sources
+
+- [Merged contribution and balance changes](https://github.com/hengband/hengband/pull/6078)
+- [Hengband beta release notes](https://github.com/hengband/hengband/releases/tag/3.0.2.7-Beta)
 
 - [Deskull’s project description, history and debut date](https://game-creators.camp/games/47568561/Bakabakaband)
 - [First packaged alpha](https://github.com/deskull-m/bakabakaband/releases/tag/0.0.0.Alpha1)
