@@ -3326,10 +3326,86 @@
         "method": "Built-in ImageGen with approved lantern style reference; lossless exact-palette export",
         "prompt": "Create one standalone transparent PNG for the Angband Catalog Set of Gauntlets ‘Paurnen’, a fictional game Artifact equipment study. A poised pair of pristine smooth medieval gauntlets with unusually unblemished, plain rounded plate contours. The facing cuff leans against the back of its mate; elegant drop-shaped decorative intaglio integrated into the cuffs, short leather lower edge, no liquid or flask. Polished character through hatch density rather than glossy rendering. The attached approved lantern is a line-work reference ONLY: no lantern. Leonardo da Vinci-style hard-pencil charcoal stroke technique, crisp engraved edges and short precise hatching, tight shadow through crosshatching. All strictly neutral warm sepia; the name has no color exception. No title, signature, borders, labels, ground shadow, parchment, paper, opaque matte, scene or extraneous marks. True exterior and negative-space transparency with clean readable silhouette. Center, leave clear margins all around, native full resolution, legible at 220px."
       }
+    },
+    {
+      "title": "Set of Leather Gloves ‘Cambeleg’",
+      "page_id": 3436,
+      "media_id": 6120,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cambeleg.png",
+      "master_commit": "687fb8975e18cf060d7f397074b4e1546fd11834",
+      "master_sha256": "33a03eef625ca7000d8691a8a59364f61d94e293e77d80e4bb38b1e2746b7748",
+      "master_blob": "ac31dc8682499edf6792170cfbcfebac4330db31",
+      "width": 1315,
+      "height": 1196,
+      "alpha": "Removed 1970 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single distinct Angband Wiki inventory/editorial spot illustration, centered with breathing room, original medieval fantasy antiquarian specimen study. Subject: Cambeleg, two sturdy old fantasy leather gloves, splayed on a diagonal in slightly different orientations, doubled raised leather bands on short squared wrists, hand-punched stitching and a small embossed oak-leaf badge. Soft leather not iron plate; do not add any props. Use the reference ONLY for short crisp Leonardo da Vinci style hard-pencil and tightly hatched charcoal lines, not color deviations or subject, shapes, or composition. Sepia monochrome only, light warm grey-brown on transparent empty surroundings, no paper, frame, labels, floor, or shadows outside subject. Clean cut-out including actual narrow gaps, no diffuse smudges or stray construction strokes. Dark contour and dense precise crosshatching balanced with pale highlights. Make the silhouette and each motif clear when printed very small against cream parchment. Native high resolution RGBA PNG."
+      }
+    },
+    {
+      "title": "Set of Gauntlets ‘Paurnimmen’",
+      "page_id": 3438,
+      "media_id": 6121,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-paurnimmen.png",
+      "master_commit": "687fb8975e18cf060d7f397074b4e1546fd11834",
+      "master_sha256": "c5ba207e68c107a3e02041f3cbf667545a9513a681bf3b472e6f66e2a80a1301",
+      "master_blob": "669c3ec85bcf18555190d8f31d056f6f8775770a",
+      "width": 1428,
+      "height": 1101,
+      "alpha": "Removed 847 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single distinct Angband Wiki inventory/editorial spot illustration, centered with breathing room, original medieval fantasy antiquarian specimen study. Subject: Paurnimmen, two empty antique fantasy steel gauntlets loosely overlapping diagonally, scalloped cuffs with fine ice-fern engravings and tiny frost-like etched ridges on the plates, restrained worn edges and articulated unadorned fingers. No real ice cloud, particles or glow. Use the reference ONLY for short crisp Leonardo da Vinci style hard-pencil and tightly hatched charcoal lines, not color deviations or subject, shapes, or composition. Sepia monochrome only, light warm grey-brown on transparent empty surroundings, no paper, frame, labels, floor, or shadows outside subject. Clean cut-out including actual narrow gaps, no diffuse smudges or stray construction strokes. Dark contour and dense precise crosshatching balanced with pale highlights. Make the silhouette and each motif clear when printed very small against cream parchment. Native high resolution RGBA PNG."
+      }
+    },
+    {
+      "title": "Set of Leather Gloves ‘Cammithrim’",
+      "page_id": 3440,
+      "media_id": 6119,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cammithrim.png",
+      "master_commit": "687fb8975e18cf060d7f397074b4e1546fd11834",
+      "master_sha256": "1f228a229bf2be527d06c5b8244f08c06c3f1b598d1092354776361c59d22b16",
+      "master_blob": "2ed2e2323c5c210904a0abf846ea700bc5491edb",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 2554 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single distinct Angband Wiki inventory/editorial spot illustration, centered with breathing room, original medieval fantasy antiquarian specimen study. Subject: Cammithrim, a pair of slim elegant medieval leather gloves laid in a graceful tapering V, fine inside seams, slender pointed cuffs, stitched small star emblem and stitched radiant lines entirely contained within a cuff, pale high points over shaded hand-tooled leather. No actual light effects or glow. Use the reference ONLY for short crisp Leonardo da Vinci style hard-pencil and tightly hatched charcoal lines, not color deviations or subject, shapes, or composition. Sepia monochrome only, light warm grey-brown on transparent empty surroundings, no paper, frame, labels, floor, or shadows outside subject. Clean cut-out including actual narrow gaps, no diffuse smudges or stray construction strokes. Dark contour and dense precise crosshatching balanced with pale highlights. Make the silhouette and each motif clear when printed very small against cream parchment. Native high resolution RGBA PNG."
+      }
+    },
+    {
+      "title": "Gods",
+      "page_id": 1747,
+      "media_id": 6125,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gods.png",
+      "master_commit": "a40842a9c77128ce386724807992395ce1f30e19",
+      "master_sha256": "8496444bf29d652ee21763952dac193b3985ea664c74821746efdcb12e5d87c6",
+      "master_blob": "7f0a4ea803c2fc50a6baadd2d6596750d972fe1c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1498 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An original pencil-and-charcoal isolated illustration of a small anonymous stone wayside shrine with a low heavy pitched slate roof, an alcove with an empty stone shelf, worn wide stone steps, an unlit plain ceramic offering bowl and a small trail of carved abstract foliage at the corners of rectangular ashlar blocks. It is built masonry, low and broad like a Romanesque arch, open to the front, absolutely no handle or loop, no metal framework, not a lantern or portable box. No life, named figures, religious symbols, text, or scenic landscape. Leonardo da Vinci inspired antiquarian object study, precisely defined contours, hard-pencil short strokes and tightly spaced fine crosshatching in dark warm sepia with a few pale highlights, no smudge or mark outside silhouette. Clear at 220 pixels on cream parchment. Actual transparent exterior including corners, no paper, no texture background, no cast shadow, native RGBA PNG."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next remaining Gloves fixed artifacts: Paurnimmen #3438, Cambeleg #3436, Cammithrim #3440 in live TOC order. Then Gods and Hafted Weapons; preserve approved art and launcher holds.",
+  "next_in_order": "Next: Hafted Weapons in live Catalog TOC order. Preserve approved art and launcher holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -3374,16 +3450,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T05:30:30.151Z",
+    "verified_at": "2026-12-19T06:00:08.063Z",
     "pages": [
-      3443,
-      3441,
-      3444,
-      3437,
-      3439,
-      3442
+      3436,
+      3438,
+      3440,
+      1747
     ],
-    "art_commit": "402cbb65b595c76c49cef02688f54701626ec1bb",
+    "art_commits": [
+      "687fb8975e18cf060d7f397074b4e1546fd11834",
+      "a40842a9c77128ce386724807992395ce1f30e19"
+    ],
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
