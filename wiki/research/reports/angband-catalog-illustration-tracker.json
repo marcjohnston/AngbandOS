@@ -2206,10 +2206,313 @@
         "method": "Built-in ImageGen with approved lantern line reference; deterministic exact-palette PNG export",
         "prompt": "A unique isolated inkless Renaissance graphite and firm charcoal object study of Shining Dragon Scale Mail, a historical fantasy torso garment of overlapping non-glowing dragon scales with no wearer: a single centered three-quarter view from collar to below waist, no mannequin or props. Shining: unusually pale polished scale faces catching clean subtle reflected light, narrow shoulder wings and alternating pear-shaped small scales; sharply rendered graphite etched spark of reflection INSIDE the metal edges, no sparkles, mark or ray outside silhouette, no color. Graphite pattern illustration, concise carefully controlled short firm pencil hatching, fine dark lines, crisp defined silhouette, clean unfussy construction, tactile detail. Match ONLY the attached lantern illustration's hard pencil linework, edge weight and limited dark sepia/graphite values. DO NOT copy the attached lantern, its background or any outside dots/fragments. Use neutral very warm charcoal/beige sepia in material except permitted named red scales only for the Red item. Truly transparent background and transparent holes, no paper, cast shadow, glow, mist, caption, symbols, separate objects, errant marks or floor. Full shape in the middle, with a margin all around it."
       }
+    },
+    {
+      "title": "White Dragon Scale Mail",
+      "page_id": 3349,
+      "media_id": 5673,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-white-dragon-scale-mail.png",
+      "master_commit": "78a2fe6378e4b5646a901fde729dd460fbfe5f8a",
+      "master_sha256": "dd43ec7629183351b80718ef8b8d91857e75dfed09f2bce96cb91bc4d6d514f1",
+      "master_blob": "8a817b61944ddd1a937d78e15ce8848cefa7d07f",
+      "width": 1080,
+      "height": 1457,
+      "alpha": "Generated exterior alpha exactly preserved; all corners transparent, one visible connected subject.",
+      "palette": "Exact approved base sepia; White exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 2875/3120 (92.1%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_proof": {
+        "named_word": "White",
+        "scale_face_polygons": "145,257 207,225 283,193 328,188 365,220 424,249 476,274 500,326 538,351 572,321 597,272 663,235 718,188 760,193 826,220 893,262 859,289 836,316 814,363 809,422 812,474 834,533 859,575 893,605 881,679 859,741 851,795 846,854 836,909 789,933 691,946 612,953 503,951 402,946 296,936 229,921 204,901 199,810 179,731 165,674 150,627 182,598 204,558 224,511 236,459 244,388 239,346 221,306 189,274|189,1015 236,1037 328,1062 426,1074 520,1087 587,1084 663,1077 765,1057 834,1037 868,1022 893,1077 901,1131 920,1190 930,1242 947,1274 898,1309 839,1329 762,1351 681,1366 612,1373 538,1408 471,1376 399,1368 313,1356 226,1338 162,1316 115,1279 125,1227 140,1173 152,1106",
+        "source_classifier": ".2126*u.r+.7152*u.g+.0722*u.b>0.29 && u.r-u.b<0.195 && .2126*u.r+.7152*u.g+.0722*u.b<0.980",
+        "exact_named_swatches": [
+          "#3C3E40",
+          "#57595A",
+          "#747575",
+          "#8F908F",
+          "#ABABA9",
+          "#C7C7C3",
+          "#E0E0D8",
+          "#F0EFE5",
+          "#FAF8EE"
+        ],
+        "representative_sample_counts": [
+          [
+            "16x15+291+254",
+            236,
+            240
+          ],
+          [
+            "16x15+355+361",
+            179,
+            240
+          ],
+          [
+            "16x15+449+499",
+            238,
+            240
+          ],
+          [
+            "16x15+580+573",
+            227,
+            240
+          ],
+          [
+            "16x15+708+491",
+            184,
+            240
+          ],
+          [
+            "16x15+219+672",
+            228,
+            240
+          ],
+          [
+            "16x15+434+724",
+            225,
+            240
+          ],
+          [
+            "16x15+350+896",
+            232,
+            240
+          ],
+          [
+            "16x15+592+847",
+            212,
+            240
+          ],
+          [
+            "16x15+258+1146",
+            235,
+            240
+          ],
+          [
+            "16x15+436+1153",
+            234,
+            240
+          ],
+          [
+            "16x15+575+1296",
+            239,
+            240
+          ],
+          [
+            "16x15+780+1210",
+            206,
+            240
+          ]
+        ],
+        "pct": "92.1",
+        "scope_check": "Zero visible exact named-color pixels outside the intersection mask. Visual check at native detail and intended size on actual parchment."
+      },
+      "wp_validation": "Media matched the archived PNG at decoded pixel level; featured ID, parent, slug, template and draft status verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; exact-palette PNG rendition",
+        "prompt": "Draw one standalone illustration specifically for White Dragon Scale Mail, a medieval high-fantasy dragon-scale torso garment studied from solid material. WHITE: calm tall plain field coat of tightly overlapping tooth-shaped dragon scales. Every individual scale face is unmistakably warm ivory-white, with dark thin graphite outlines and hatch details. Ivory-white tint over roughly 90% of the scale faces only. Collar straps arm openings buckles hem belt stitching and leather are visibly warm sepia/brown, not white or gray; clear separation between all neutral white scales and muted warm sepia trim. No lights or flourishes outside the armor. Match the provided already approved lantern illustration only for its fine, controlled, short hard-pencil and graphite hatchwork and crisp deep dark edges. Do not draw a lantern, no paper matte, stray marks, caption, shadow or figure. Show one standalone unoccupied piece of armor with nothing inside or around it, full silhouette with true exterior transparency, visible open holes, native PNG. Warm muted sepia charcoal paper-free default unless the item-specific brief above stipulates the single scoped named-color exception."
+      }
+    },
+    {
+      "title": "Balance Dragon Scale Mail ‘Mediator’",
+      "page_id": 3391,
+      "media_id": 5672,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mediator.png",
+      "master_commit": "78a2fe6378e4b5646a901fde729dd460fbfe5f8a",
+      "master_sha256": "09c7d645a9167371bd9db36390f46480c22d81428324f8beeebf90f51cdbf69a",
+      "master_blob": "4e9501e2b84cae800506c511745513fe7e5821f5",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Generated exterior alpha exactly preserved; all corners transparent, one visible connected subject.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Media matched the archived PNG at decoded pixel level; featured ID, parent, slug, template and draft status verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; exact-palette PNG rendition",
+        "prompt": "Draw one standalone illustration specifically for Balance Dragon Scale Mail ‘Mediator’, a medieval high-fantasy dragon-scale torso garment studied from solid material. MEDIATOR: austere ceremonial armor with two differently laid out panels of dragon scales that meet symmetrically at the front around a small undecorated joining clasp, no text or symbols; round collar, medium sleeves, pointed descending hem. Restrained monochrome warm sepia graphite throughout; no color exceptions. Match the provided already approved lantern illustration only for its fine, controlled, short hard-pencil and graphite hatchwork and crisp deep dark edges. Do not draw a lantern, no paper matte, stray marks, caption, shadow or figure. Show one standalone unoccupied piece of armor with nothing inside or around it, full silhouette with true exterior transparency, visible open holes, native PNG. Warm muted sepia charcoal paper-free default unless the item-specific brief above stipulates the single scoped named-color exception."
+      }
+    },
+    {
+      "title": "Multi-Hued Dragon Scale Mail ‘Razorback’",
+      "page_id": 3393,
+      "media_id": 5674,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-razorback.png",
+      "master_commit": "78a2fe6378e4b5646a901fde729dd460fbfe5f8a",
+      "master_sha256": "1cae4c8f955b13995cbe7e7971b4b2c3a47767704ed818f830552b1136779bd8",
+      "master_blob": "50fc1ea2a9dd45816aaa1d5ac43f6db61a660372",
+      "width": 1086,
+      "height": 1448,
+      "alpha": "Generated exterior alpha exactly preserved; all corners transparent, one visible connected subject.",
+      "palette": "Exact approved base sepia; Multi-Hued exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 3431/3900 (88.0%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_proof": {
+        "named_word": "Multi-Hued",
+        "scale_face_polygons": "57,420 126,378 187,356 253,385 288,425 266,461 217,447 158,420 106,427|136,329 236,280 344,236 435,231 509,211 555,209 602,241 619,304 644,349 656,395 683,454 693,520 703,574 693,623 683,680 668,734 649,783 639,825 612,861 602,913 592,965 597,1036 617,1087 543,1095 450,1092 386,1075 329,1068 268,1043 251,984 224,925 202,830 199,761 248,766 285,734 317,682 332,633 339,574 342,510 337,449 312,398 273,358 212,329|700,241 766,260 815,287 916,329 987,349 1041,339 985,402 936,481 889,604 869,685 840,744 798,810 774,852 759,908 732,957 730,1011 754,1048 700,1073 661,1087 624,1050 617,999 622,950 644,913 649,859 676,825 693,776 707,719 722,692 739,633 744,596 769,528 774,486 774,437 764,390 739,346 710,299|244,1124 290,1156 356,1178 472,1205 560,1207 653,1195 752,1171 798,1146 840,1190 862,1252 823,1269 769,1298 698,1340 639,1367 592,1401 536,1367 464,1345 401,1318 332,1288 256,1271 163,1274 177,1225 207,1171",
+        "source_classifier": ".2126*u.r+.7152*u.g+.0722*u.b>0.25 && max(u.r,max(u.g,u.b))-min(u.r,min(u.g,u.b))>0.019",
+        "exact_named_swatches": [
+          "#482A1F",
+          "#5A3C31",
+          "#6C4E43",
+          "#7E6055",
+          "#917368",
+          "#A5877C",
+          "#BA9C91",
+          "#D0B2A7",
+          "#E6C8BD",
+          "#FCDED3",
+          "#FFEFE4",
+          "#4B3717",
+          "#5D4929",
+          "#6F5B3B",
+          "#816D4D",
+          "#948060",
+          "#A89474",
+          "#BDA989",
+          "#D3BF9F",
+          "#E9D5B5",
+          "#FFEBCB",
+          "#FFFCDC",
+          "#253920",
+          "#374B32",
+          "#495D44",
+          "#5B6F56",
+          "#6E8269",
+          "#82967D",
+          "#97AB92",
+          "#ADC1A8",
+          "#C3D7BE",
+          "#D9EDD4",
+          "#EAFEE5",
+          "#203342",
+          "#324554",
+          "#445766",
+          "#566978",
+          "#697C8B",
+          "#7D909F",
+          "#92A5B4",
+          "#A8BBCA",
+          "#BED1E0",
+          "#D4E7F6",
+          "#E5F8FF",
+          "#3C2542",
+          "#4E3754",
+          "#604966",
+          "#725B78",
+          "#856E8B",
+          "#99829F",
+          "#AE97B4",
+          "#C4ADCA",
+          "#DAC3E0",
+          "#F0D9F6",
+          "#FFEAFF",
+          "#443026",
+          "#564238",
+          "#68544A",
+          "#7A665C",
+          "#8D796F",
+          "#A18D83",
+          "#B6A298",
+          "#CCB8AE",
+          "#E2CEC4",
+          "#F8E4DA",
+          "#FFF5EB"
+        ],
+        "representative_sample_counts": [
+          [
+            "20x15+241+407",
+            202,
+            300
+          ],
+          [
+            "20x15+415+339",
+            222,
+            300
+          ],
+          [
+            "20x15+523+425",
+            287,
+            300
+          ],
+          [
+            "20x15+410+591",
+            300,
+            300
+          ],
+          [
+            "20x15+516+749",
+            299,
+            300
+          ],
+          [
+            "20x15+410+896",
+            268,
+            300
+          ],
+          [
+            "20x15+469+1026",
+            272,
+            300
+          ],
+          [
+            "20x15+852+432",
+            248,
+            300
+          ],
+          [
+            "20x15+781+609",
+            253,
+            300
+          ],
+          [
+            "20x15+715+940",
+            269,
+            300
+          ],
+          [
+            "20x15+379+1225",
+            272,
+            300
+          ],
+          [
+            "20x15+558+1306",
+            300,
+            300
+          ],
+          [
+            "20x15+734+1239",
+            239,
+            300
+          ]
+        ],
+        "pct": "88.0",
+        "scope_check": "Zero visible exact named-color pixels outside the intersection mask. Visual check at native detail and intended size on actual parchment."
+      },
+      "wp_validation": "Media matched the archived PNG at decoded pixel level; featured ID, parent, slug, template and draft status verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; exact-palette PNG rendition",
+        "prompt": "Draw one standalone illustration specifically for Multi-Hued Dragon Scale Mail ‘Razorback’, a medieval high-fantasy dragon-scale torso garment studied from solid material. RAZORBACK: unique asymmetrical three-quarter back view of a tall armored jack with curved raised spiny ridge down the back, flared angular shoulders and a broad scaly back. EVERY INDIVIDUAL scale is very delicately opalescent, each scale contains patches of immediately distinguishable muted russet, old gold, leaf green, slate blue, muted violet. They flow into each other inside EVERY scale with softened edges and hard pencil hatching over the top, like nacre; never a scale of a single hue, no repeating bands, no hard stripes, no blobs. About 90% of the scales’ surface lightly tinted. Leave all neckline straps armholes stitching fasteners waist and hem finish distinctly sepia/brown and no color outside the object. The scale pigmentation echoes dragonfly or opal without shine around the object. Match the provided already approved lantern illustration only for its fine, controlled, short hard-pencil and graphite hatchwork and crisp deep dark edges. Do not draw a lantern, no paper matte, stray marks, caption, shadow or figure. Show one standalone unoccupied piece of armor with nothing inside or around it, full silhouette with true exterior transparency, visible open holes, native PNG. Warm muted sepia charcoal paper-free default unless the item-specific brief above stipulates the single scoped named-color exception."
+      }
+    },
+    {
+      "title": "Power Dragon Scale Mail ‘Bladeturner’",
+      "page_id": 3394,
+      "media_id": 5678,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bladeturner.png",
+      "master_commit": "78a2fe6378e4b5646a901fde729dd460fbfe5f8a",
+      "master_sha256": "92c3ca09122e6d0ce015aa0df2c4b7ad0a2a19f2b4875e0561a1e95d6d7c4b66",
+      "master_blob": "62315996a2a0f7a90df6d00ccf11bda1fccd64cc",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Generated exterior alpha exactly preserved; all corners transparent, one visible connected subject.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Media matched the archived PNG at decoded pixel level; featured ID, parent, slug, template and draft status verified in edit and view.",
+      "proof": "Native detail and display-size image inspected over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen with approved lantern line reference; exact-palette PNG rendition",
+        "prompt": "Draw one standalone illustration specifically for Power Dragon Scale Mail ‘Bladeturner’, a medieval high-fantasy dragon-scale torso garment studied from solid material. BLADETURNER: imposing thick scaly torso armor with deep inward overlapping tiers and outward flared shoulder armor, long high collar, prominent layered shield-shaped chest and an integrated angled rib. This is armor only, no weapons, no blade or surrounding props. A unique monochrome warm sepia and neutral graphite study throughout with no color accents. Match the provided already approved lantern illustration only for its fine, controlled, short hard-pencil and graphite hatchwork and crisp deep dark edges. Do not draw a lantern, no paper matte, stray marks, caption, shadow or figure. Show one standalone unoccupied piece of armor with nothing inside or around it, full silhouette with true exterior transparency, visible open holes, native PNG. Warm muted sepia charcoal paper-free default unless the item-specific brief above stipulates the single scoped named-color exception."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Dragon Armor underway: new Law, Power, Red, and Shining verified. Continue in TOC order from White Dragon Scale Mail; then Balance ‘Mediator’, Multi-Hued ‘Razorback’, and Power ‘Bladeturner’. Keep approved Blue/Multi-Hued and launcher holds unchanged.",
+  "next_in_order": "Dragon Armor complete. Continue from Dungeons overview #4188 and The Dungeon #4190, then Flasks and Fuel overview #1785 and Flask of Oil #2486, then Food in live TOC order. Keep launcher holds and the approved Blue/Multi-Hued pair unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -2239,5 +2542,18 @@
       "state": "Built-in image generation declined this illustration. No master or featured media assigned.",
       "next": "Do not retry via alternative generation tool. Continue independent pages."
     }
+  },
+  "dragon_armor": {
+    "status": "complete",
+    "verified_pages": 16,
+    "overview_page": 2679,
+    "ordinary_items": 12,
+    "fixed_artifacts": 3,
+    "approved_reused_pair": {
+      "3304": 3308,
+      "3305": 3309
+    },
+    "verified_at": "2026-12-19T01:59:39.734Z",
+    "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   }
 }
