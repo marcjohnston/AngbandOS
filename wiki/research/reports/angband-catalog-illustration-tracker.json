@@ -5958,10 +5958,263 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "One small baby blue fantasy dragon hatchling in a sitting pose facing slightly left, a pointed baby muzzle, plump chest and round young eyes, a small tail arc trailing right and one diminutive raised wing and the other half-open. Outer overlapping soft scale faces are a visibly restrained pale blue wash with the fine pencil hatching still clear. Neck plates, wings, claw tips and horns are warm sepia without color accents. No lightning, props, scenery or flame. Original figure, unmistakably a hatchling and not the adult design."
       }
+    },
+    {
+      "title": "baby gold dragon",
+      "page_id": 5521,
+      "media_id": 6713,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-baby-gold-dragon.png",
+      "master_commit": "44af47f53ba85d529f06485ca82b687fbb5eec20",
+      "master_sha256": "1fe26b3db199fb79dadf61862958b6e2b2eccd1fdd2c020647584a165f653d12",
+      "master_blob": "3997543b6b71e5692cffacc40ccc18a99d56403c",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 18668 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Gold exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 2155/2304 (93.5%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Gold",
+        "swatches": [
+          "#F5E8CE",
+          "#EBD0A3",
+          "#D6B078",
+          "#A9804E",
+          "#765830",
+          "#4F3B26"
+        ],
+        "mask_polygons_native": "86,303 172,135 330,79 420,90 487,221 577,277 517,540 634,465 708,180 911,49 915,127 795,225 731,375 712,573 851,611 1031,716 1128,877 1106,1027 1001,1064 870,1023 832,940 911,877 1005,937 1012,839 881,817 813,974 780,1015 656,997 615,907 604,952 551,1120 394,1128 386,993 487,787 469,663 394,551 491,378 379,397 292,333 180,371|124,727 142,644 187,596 232,611 262,663 274,734 240,776 176,791",
+        "source_classifier": "r>g&&g-b>0.085&&(g-b)>(r-g)*0.92",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 93.5,
+        "representative_samples": [
+          [
+            "24x24+374+213",
+            474,
+            576
+          ],
+          [
+            "24x24+524+674",
+            569,
+            576
+          ],
+          [
+            "24x24+756+715",
+            560,
+            576
+          ],
+          [
+            "24x24+472+1026",
+            552,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband fantasy bestiary illustration, one whole dragon hatchling only. Transparent cutout PNG, no ground, no background, no type, no border or paper; toe tips, tail, wings and horns comfortably inside canvas. Leonardo da Vinci natural history sketch in charcoal graphite and hard pencil; crisp clean outlines and closely spaced short cross-hatching, no smudges, no strokes outside the silhouette. Soft youthful scales, rounded snout, protective of its light-sensitive eyes. Tint only exposed individual scale surfaces on head, neck, limbs, shoulder, outer torso and tail, around 90% of each relevant outer scale area, covering evenly, diluted rather than saturated but visually unmistakable on sepia; wing membranes, horns, claws, eyes and segmented belly remain neutral graphite and warm sepia. Strong contrast, substantial lines readable at 220 pixels. Baby gold dragon: glint of pale antique amber-gold only on the scales. Front three-quarter view lifting one little foot as it cautiously edges into the light; one wing held halfway up, tail curled inward. Not metallic or shiny."
+      }
+    },
+    {
+      "title": "baby green dragon",
+      "page_id": 5512,
+      "media_id": 6717,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-baby-green-dragon.png",
+      "master_commit": "44af47f53ba85d529f06485ca82b687fbb5eec20",
+      "master_sha256": "4cf787ea39d67c5019611c35a8c8e7be20585b49b79e2297941d8343aa466195",
+      "master_blob": "a0862450077e42923925a4740ab77e9321613759",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1862 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Green exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 2170/2304 (94.2%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#E3E9D1",
+          "#C4CBA4",
+          "#A8AE7B",
+          "#81875B",
+          "#626747",
+          "#434831"
+        ],
+        "mask_polygons_native": "44,870 83,681 224,589 351,356 597,237 689,272 698,347 623,382 729,435 803,356 1027,360 1181,400 1382,488 1492,633 1466,826 1317,945 1031,976 663,962 421,910 202,923 88,993 57,984",
+        "source_classifier": "(r-g)<0.0354&&g-b>0.063",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 94.2,
+        "representative_samples": [
+          [
+            "24x24+365+625",
+            526,
+            576
+          ],
+          [
+            "24x24+800+467",
+            529,
+            576
+          ],
+          [
+            "24x24+1041+819",
+            568,
+            576
+          ],
+          [
+            "24x24+554+836",
+            547,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband fantasy bestiary illustration, one whole dragon hatchling only. Transparent cutout PNG, no ground, no background, no type, no border or paper; toe tips, tail, wings and horns comfortably inside canvas. Leonardo da Vinci natural history sketch in charcoal graphite and hard pencil; crisp clean outlines and closely spaced short cross-hatching, no smudges, no strokes outside the silhouette. Soft youthful scales, rounded snout, protective of its light-sensitive eyes. Tint only exposed individual scale surfaces on head, neck, limbs, shoulder, outer torso and tail, around 90% of each relevant outer scale area, covering evenly, diluted rather than saturated but visually unmistakable on sepia; wing membranes, horns, claws, eyes and segmented belly remain neutral graphite and warm sepia. Strong contrast, substantial lines readable at 220 pixels. Baby green dragon: a light muted fern-green pigment only on the overlapping scales. Low side view of a slender hatchling crouching, head peeking just above its own curled tail to shade its eyes; tightly folded wings and distinct readable outline."
+      }
+    },
+    {
+      "title": "baby red dragon",
+      "page_id": 5520,
+      "media_id": 6719,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-baby-red-dragon.png",
+      "master_commit": "44af47f53ba85d529f06485ca82b687fbb5eec20",
+      "master_sha256": "28533d9264ae0e534653b21660c51825defcf003c42b20fdc6a2041efcfc7773",
+      "master_blob": "8995c05ea21dc4c7081afb5e808a47c49873da73",
+      "width": 1402,
+      "height": 1122,
+      "alpha": "Removed 8173 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; Red exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 2078/2304 (90.2%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#F4DED5",
+          "#E7B7AA",
+          "#CC9584",
+          "#A96959",
+          "#825047",
+          "#55352E"
+        ],
+        "mask_polygons_native": "72,821 112,581 232,501 244,345 312,156 525,84 701,156 773,341 717,449 781,545 753,745 809,769 829,721 985,785 1222,829 1362,874 1390,958 1302,1094 1029,1114 889,1142 997,1054 1166,1022 1254,962 1194,926 1005,926 885,962 777,974 677,926 645,938 581,1058 453,1046 489,934 517,805 541,577 613,389 517,264 469,381 385,477 328,553 272,597 276,773 369,862 409,938 353,1030 232,1030 212,982 256,910 196,862 144,906 60,922",
+        "source_classifier": "r-g>0.160&&(r-g)>(g-b)*1.25",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 90.2,
+        "representative_samples": [
+          [
+            "24x24+409+260",
+            550,
+            576
+          ],
+          [
+            "24x24+569+653",
+            567,
+            576
+          ],
+          [
+            "24x24+1013+858",
+            569,
+            576
+          ],
+          [
+            "24x24+661+621",
+            392,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband fantasy bestiary illustration, one whole dragon hatchling only. Transparent cutout PNG, no ground, no background, no type, no border or paper; toe tips, tail, wings and horns comfortably inside canvas. Leonardo da Vinci natural history sketch in charcoal graphite and hard pencil; crisp clean outlines and closely spaced short cross-hatching, no smudges, no strokes outside the silhouette. Soft youthful scales, rounded snout, protective of its light-sensitive eyes. Tint only exposed individual scale surfaces on head, neck, limbs, shoulder, outer torso and tail, around 90% of each relevant outer scale area, covering evenly, diluted rather than saturated but visually unmistakable on sepia; wing membranes, horns, claws, eyes and segmented belly remain neutral graphite and warm sepia. Strong contrast, substantial lines readable at 220 pixels. Baby red dragon: blush of pale muted red, with rose and light brick pigment across individual scales. Back three-quarter silhouette with face turned down and to the left, both little wings parted, tail sweeping low; no flames."
+      }
+    },
+    {
+      "title": "baby white dragon",
+      "page_id": 5515,
+      "media_id": 6715,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-baby-white-dragon.png",
+      "master_commit": "44af47f53ba85d529f06485ca82b687fbb5eec20",
+      "master_sha256": "4b1f1813e245f3d967b5acb508556f3dc7d221f9d8d64bc66f569b2491cd7201",
+      "master_blob": "fb1e75a432ebd923fc65aa28c062352522fdd866",
+      "width": 1230,
+      "height": 1278,
+      "alpha": "Removed 3414 exterior alpha=1 flecks; all other alpha unchanged; transparent corners verified.",
+      "palette": "Exact approved base sepia; White exception only on the recorded intersection of the scale-face geometry and source color classifier. Tinted representative native scale-face samples: 2500/2880 (86.8%); no named-color RGBs outside mask in nonzero-alpha pixels.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#FFFCF7",
+          "#F3F0E9",
+          "#E4E0D8",
+          "#D4CFC7",
+          "#BCB7AF",
+          "#A8A39B",
+          "#8D8881"
+        ],
+        "mask_polygons_native": "420,394 361,332 409,230 431,95 511,66 573,95 631,33 693,73 745,120 777,208 843,234 814,369 734,453 752,533 836,581 854,668 909,694 949,829 912,946 850,957 799,865 803,1008 756,1070 701,1059 642,909 602,756 584,588 650,519 624,504 562,515 507,435 438,435|504,416 584,533 584,738 544,865 500,990 434,1063 387,1030 420,924 391,895 332,960 263,960 230,906 281,770 343,694 350,595 416,537|241,891 310,924 380,1004 515,1077 712,1132 818,1143 942,1095 1000,1110 934,1172 756,1216 555,1238 383,1187 277,1117 215,1015",
+        "source_classifier": "(r+g+b)/3>0.641",
+        "scope": "Representative scale-face samples. Wing membranes, claws, horns, spines and ventral plates excluded.",
+        "sample_coverage_pct": 86.8,
+        "representative_samples": [
+          [
+            "24x24+590+269",
+            575,
+            576
+          ],
+          [
+            "24x24+488+616",
+            517,
+            576
+          ],
+          [
+            "24x24+711+594",
+            486,
+            576
+          ],
+          [
+            "24x24+349+842",
+            561,
+            576
+          ],
+          [
+            "24x24+762+1131",
+            361,
+            576
+          ]
+        ],
+        "alpha_denominator": "visible pixels only"
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "One original Angband fantasy bestiary illustration, one whole dragon hatchling only. Transparent cutout PNG, no ground, no background, no type, no border or paper; toe tips, tail, wings and horns comfortably inside canvas. Leonardo da Vinci natural history sketch in charcoal graphite and hard pencil; crisp clean outlines and closely spaced short cross-hatching, no smudges, no strokes outside the silhouette. Soft youthful scales, rounded snout, protective of its light-sensitive eyes. Tint only exposed individual scale surfaces on head, neck, limbs, shoulder, outer torso and tail, around 90% of each relevant outer scale area, covering evenly, diluted rather than saturated but visually unmistakable on sepia; wing membranes, horns, claws, eyes and segmented belly remain neutral graphite and warm sepia. Strong contrast, substantial lines readable at 220 pixels. Baby white dragon: pale off-white scale faces unmistakably lighter than the wings, contrasting with dark hatching and warm neutral sepia belly. Maintain visual boundaries on pale parchment. Seated front view head lowered, with wings rounded like a cloak; no snow, ice, or bright halo."
+      }
+    },
+    {
+      "title": "balance drake",
+      "page_id": 5920,
+      "media_id": 6714,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-balance-drake.png",
+      "master_commit": "44af47f53ba85d529f06485ca82b687fbb5eec20",
+      "master_sha256": "cee56334d85cd00d264d1807b57d8135618182215cb9369a7d6173eb73dc05a0",
+      "master_blob": "7caedba7c5676e84df635639e4501c0cdec0b96c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 29368 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband fantasy bestiary side-quarter illustration of a mature balance drake, a slender four-legged winged dragon devoted to preserving cosmic equilibrium. Long graceful tail curving back beneath its feet, body athletic not bulky, raised head at rest, nearly symmetrical poised wings with organic overlap; no icons, esoteric marks, balances, props or magic effects. Leonardo da Vinci inspired natural history graphite engraver in dark tight sepia, hard pencil with crisp short strokes, legible at 220 pixels, clean contours. One unique transparent PNG cutout isolated with full silhouette, no paper, no ground, no background, no stray marks, no typography. Solely warm grayscale sepia."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: baby gold dragon #5521, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Revisit eligible proofs for baby multi-hued dragon #5553. Next: continue Monsters in live sidebar order. Baby multi-hued dragon #5553 is held until its illustration shows the approved blend within individual scales. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -6049,16 +6302,15 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T14:57:20.941Z",
+    "verified_at": "2026-12-19T18:31:59.957Z",
     "pages": [
-      6170,
-      6055,
-      6150,
-      5766,
-      5518,
-      5514
+      5521,
+      5512,
+      5520,
+      5515,
+      5920
     ],
-    "art_commit": "9608d30d9b603831da8a3cdd8a4b051afbaa9643",
+    "art_commit": "44af47f53ba85d529f06485ca82b687fbb5eec20",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
