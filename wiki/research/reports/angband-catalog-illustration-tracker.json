@@ -6591,10 +6591,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Single original fantasy Angband bestiary hard-pencil graphite and charcoal study, Da Vinci natural-history, sharp clean silhouettes, short tight dark hatch marks. Whole subject quiet distinct readable silhouette at 220 pixels, centered comfortably, straight transparent cutout PNG, no ground, no paper, no frame, no lettering or extra figures. Classic muted sepia graphite monochrome only. No drawn marks or mist outside the subject, no color. Basilisk, a low heavy-bodied reptile with an unnerving fixed stare, crown-like horned ridge, splayed claws, dark hatching on scale overlaps, curled visible tail. No magic beams, no wings; anatomically coherent in three-quarter view."
       }
+    },
+    {
+      "title": "bat of Gorgoroth",
+      "page_id": 5833,
+      "media_id": 6740,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bat-of-gorgoroth.png",
+      "master_commit": "53f00396bf266a032b43cffdded7e6992f697071",
+      "master_sha256": "be7666d38f89f9dd0b8f7c51d626d540fa6e15c59e52167ddbe69e4caa22b3cc",
+      "master_blob": "08e4e269c7f5eb67cf8f1ce1e93bb06ea435ee2f",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 3642 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An original fantasy bestiary illustration for Angband Wiki. One full subject only, framed with 4% transparent margin, nothing off-canvas. Leonardo da Vinci-inspired natural history drawing in monochrome warm graphite and charcoal, hard pencil with crisp outlines, many tiny short hatched strokes, readable at 220px. No smudges or floating strokes, no typography, no ornaments, no other subject. Fully transparent exterior and interior openings, no baked paper or matte. No chromatic hues; dark graphite where appropriate. A huge, hide-winged bat from the barren mountains of Gorgoroth, descending on near-symmetrical broad outstretched wings, head slightly angled down, unkempt chest fur and large ears, no blood, no prey or scenery."
+      }
+    },
+    {
+      "title": "battle-scarred veteran",
+      "page_id": 5201,
+      "media_id": 6744,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-battle-scarred-veteran.png",
+      "master_commit": "53f00396bf266a032b43cffdded7e6992f697071",
+      "master_sha256": "019fe56164302ce1c5f025cebab170f488b7752d1b707725ddd680276f21fb8d",
+      "master_blob": "2174c0b5b06ddb128878971c81815d0494f0d60f",
+      "width": 1223,
+      "height": 1286,
+      "alpha": "Removed 559 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An original fantasy bestiary illustration for Angband Wiki. One full subject only, framed with 4% transparent margin, nothing off-canvas. Leonardo da Vinci-inspired natural history drawing in monochrome warm graphite and charcoal, hard pencil with crisp outlines, many tiny short hatched strokes, readable at 220px. No smudges or floating strokes, no typography, no ornaments, no other subject. Fully transparent exterior and interior openings, no baked paper or matte. No chromatic hues; dark graphite where appropriate. An older battle-scarred human veteran with faint healed facial scars, short cropped hair and a tired guarded expression. Three-quarter half-body portrait, old quilted cloak over padded tunic, hands relaxed on the lapels; no weapons, no open cuts, no framing shape."
+      }
+    },
+    {
+      "title": "beholder",
+      "page_id": 6002,
+      "media_id": 6739,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-beholder.png",
+      "master_commit": "53f00396bf266a032b43cffdded7e6992f697071",
+      "master_sha256": "42e7a9f2884d0cc06fa1716728a5b943cac8d7321723c0d584d45bf99baeaff4",
+      "master_blob": "6eaa8c3c8c2c92c17a92366b63a641323c7d7669",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 8614 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An original fantasy bestiary illustration for Angband Wiki. One full subject only, framed with 4% transparent margin, nothing off-canvas. Leonardo da Vinci-inspired natural history drawing in monochrome warm graphite and charcoal, hard pencil with crisp outlines, many tiny short hatched strokes, readable at 220px. No smudges or floating strokes, no typography, no ornaments, no other subject. Fully transparent exterior and interior openings, no baked paper or matte. No chromatic hues; dark graphite where appropriate. A solitary floating many-eyed dungeon horror with one large central eye, twelve separately countable thin stalked eyes ringing an oval chitinous spherical body, sharp but dry teeth in crescent mouth. An original shell-like organic design, balanced fan-shaped arrangements distinct from existing franchise art, no gore or effects."
+      }
+    },
+    {
+      "title": "beholder hive-mother",
+      "page_id": 6202,
+      "media_id": 6745,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-beholder-hive-mother.png",
+      "master_commit": "53f00396bf266a032b43cffdded7e6992f697071",
+      "master_sha256": "621d279424ca05fdf27f66d69f236227463c7d852d6bc13d1369ea51100dc75e",
+      "master_blob": "db605c35bbe7877c98b3b1e272422bbeea9607e7",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 82238 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An original fantasy bestiary illustration for Angband Wiki. One full subject only, framed with 4% transparent margin, nothing off-canvas. Leonardo da Vinci-inspired natural history drawing in monochrome warm graphite and charcoal, hard pencil with crisp outlines, many tiny short hatched strokes, readable at 220px. No smudges or floating strokes, no typography, no ornaments, no other subject. Fully transparent exterior and interior openings, no baked paper or matte. No chromatic hues; dark graphite where appropriate. A massive older hive-mother many-eyed floating dungeon horror with a rough hexagonal shell, uniquely broad and low asymmetrical mass with layered shell flanges, central eye recessed beneath ridges, whorls of stalked eyes swept behind in a mantle outline. Single mature creature no other offspring, muted ink, no gore or effects. Distinct from a small round beholder."
+      }
+    },
+    {
+      "title": "Beorn, the Mountain Bear",
+      "page_id": 5836,
+      "media_id": 6747,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-beorn-the-mountain-bear.png",
+      "master_commit": "53f00396bf266a032b43cffdded7e6992f697071",
+      "master_sha256": "33c239384c97ae58ed685553b7e2ecf1bfec61d75b22823a1efc7df603bcf173",
+      "master_blob": "08349cb115140658fd709fb347697005449b008c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1337 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An original fantasy bestiary illustration for Angband Wiki. One full subject only, framed with 4% transparent margin, nothing off-canvas. Leonardo da Vinci-inspired natural history drawing in monochrome warm graphite and charcoal, hard pencil with crisp outlines, many tiny short hatched strokes, readable at 220px. No smudges or floating strokes, no typography, no ornaments, no other subject. Fully transparent exterior and interior openings, no baked paper or matte. No chromatic hues; dark graphite where appropriate. An enormous mountain bear with naturally very dark charcoal fur, thick neck, wide shoulders, low profile on four sturdy paws, head turned slightly toward viewer. A wild shape-shifter in animal form, not aggressive; darkest graphite in fur cross-hatching, neutral additional shading, no human or other subject, no film likeness."
+      }
+    },
+    {
+      "title": "Beorn, the Shape-Changer",
+      "page_id": 5835,
+      "media_id": 6742,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-beorn-the-shape-changer.png",
+      "master_commit": "53f00396bf266a032b43cffdded7e6992f697071",
+      "master_sha256": "24a8a896186e12a314ebf3a4dd69a7a8adf2a80e9cc17ed7489f5c3dd0aea94a",
+      "master_blob": "00c2bc6d684f7a78c744c7ebcadd6ae86689a80f",
+      "width": 1220,
+      "height": 1289,
+      "alpha": "Removed 1719 exterior alpha=1 flecks beyond the four-pixel visible mask; every other alpha unchanged. Transparent corners verified.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected the native render and parchment preview at article scale.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An original fantasy bestiary illustration for Angband Wiki. One full subject only, framed with 4% transparent margin, nothing off-canvas. Leonardo da Vinci-inspired natural history drawing in monochrome warm graphite and charcoal, hard pencil with crisp outlines, many tiny short hatched strokes, readable at 220px. No smudges or floating strokes, no typography, no ornaments, no other subject. Fully transparent exterior and interior openings, no baked paper or matte. No chromatic hues; dark graphite where appropriate. An original portrait of a reclusive broad-shouldered mountain woodsman and shape changer, wearing a rough woven homespun tunic, thick flowing beard and loosely tied hair. Seated with one open hand and the other on his knee, profile three-quarter, intense but calm. No animals, no bear pelt, no art copied from an actor or adaptation. No filled background."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: bat of Gorgoroth #5833, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
+  "next_in_order": "Next: berserker #6067, then continue Monsters in live sidebar order. Skip any verified images and retain documented holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -6682,16 +6796,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T19:01:18.503Z",
+    "verified_at": "2026-12-19T19:30:32.921Z",
     "pages": [
-      5553,
-      5774,
-      6155,
-      6148,
-      5919,
-      5829
+      5833,
+      5201,
+      6002,
+      6202,
+      5836,
+      5835
     ],
-    "art_commit": "ca6c62b9cd1706ebec61da469159c095d490cd51",
+    "art_commit": "53f00396bf266a032b43cffdded7e6992f697071",
     "standards_blobs": [
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
