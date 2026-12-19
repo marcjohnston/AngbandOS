@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T05:39:36.935Z",
+  "verified_at": "2026-12-19T06:15:27.548Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "ba5e5e9d86afa4b4a26044df344767496764d911",
+    "sidebar_hash": "9f8824b27ab7512ff88eefe476474d499aaaa91e",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "ba5e5e9d86afa4b4a26044df344767496764d911"
+    "sidebar_content_hash": "9f8824b27ab7512ff88eefe476474d499aaaa91e"
   },
   "legacy_templates": {
     "888": "article",
@@ -2797,6 +2797,158 @@
           "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
           "AngbandOS.Interface/AngbandOS.Core.Interface.csproj"
         ]
+      },
+      {
+        "title": "AttributeFilterGameConfiguration",
+        "slug": "attribute-filter-game-configuration",
+        "wp_id": 6175,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6175&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/attribute-definitions-and-filter-api.json",
+        "SourceCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "VerifiedCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Singletons/AttributeFilter.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "BitwiseOrAttributeGameConfiguration",
+        "slug": "bitwise-or-attribute-game-configuration",
+        "wp_id": 6176,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6176&preview=true",
+        "status": "draft",
+        "members": 0,
+        "source_artifact": "wiki/api-reference/attribute-definitions-and-filter-api.json",
+        "SourceCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "VerifiedCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/BitwiseOrAttributeGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Attributes/BitwiseOrAttribute.cs",
+          "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/BitwiseOrEffectiveAttributeValue.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "SummationAttributeGameConfiguration",
+        "slug": "summation-attribute-game-configuration",
+        "wp_id": 6178,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6178&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/attribute-definitions-and-filter-api.json",
+        "SourceCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "VerifiedCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/SummationAttributeGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Attributes/SummationAttribute.cs",
+          "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/SummationEffectiveAttributeValue.cs",
+          "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "ColorEnumAttributeGameConfiguration",
+        "slug": "color-enum-attribute-game-configuration",
+        "wp_id": 6180,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6180&preview=true",
+        "status": "draft",
+        "members": 0,
+        "source_artifact": "wiki/api-reference/attribute-definitions-and-filter-api.json",
+        "SourceCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "VerifiedCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ColorEnumAttributeGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "ScriptsAttributeGameConfiguration",
+        "slug": "scripts-attribute-game-configuration",
+        "wp_id": 6174,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6174&preview=true",
+        "status": "draft",
+        "members": 0,
+        "source_artifact": "wiki/api-reference/attribute-definitions-and-filter-api.json",
+        "SourceCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "VerifiedCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ScriptsAttributeGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Attributes/ScriptsAttribute.cs",
+          "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/ScriptsListEffectiveAttributeValue.cs",
+          "AngbandOS.Core/AttributeValues/ListEffectiveAttributeValue.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "ArtifactBiasNullableReferenceAttributeGameConfiguration",
+        "slug": "artifact-bias-nullable-reference-attribute-game-configuration",
+        "wp_id": 6179,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6179&preview=true",
+        "status": "draft",
+        "members": 0,
+        "source_artifact": "wiki/api-reference/attribute-definitions-and-filter-api.json",
+        "SourceCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "VerifiedCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ArtifactBiasNullableReferenceAttributeGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core/Attributes/ArtifactBiasAttribute.cs",
+          "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/ArtifactBiasEffectiveAttributeValue.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
+      },
+      {
+        "title": "StringNullableReferenceAttributeGameConfiguration",
+        "slug": "string-nullable-reference-attribute-game-configuration",
+        "wp_id": 6177,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6177&preview=true",
+        "status": "draft",
+        "members": 0,
+        "source_artifact": "wiki/api-reference/attribute-definitions-and-filter-api.json",
+        "SourceCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "VerifiedCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/StringNullableReferenceAttributeGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/SingletonRepository.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj"
+        ]
       }
     ],
     "staged_inventory": {
@@ -2805,13 +2957,17 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "AttributeFilterGameConfiguration",
-      "BitwiseOrAttributeGameConfiguration",
-      "SummationAttributeGameConfiguration",
-      "ColorEnumAttributeGameConfiguration",
-      "ScriptsAttributeGameConfiguration",
-      "ArtifactBiasNullableReferenceAttributeGameConfiguration",
-      "StringNullableReferenceAttributeGameConfiguration"
+      "AbilityScoreScriptGameConfiguration",
+      "ChestTrapGameConfiguration",
+      "ChestTrapCombinationGameConfiguration",
+      "GodGameConfiguration",
+      "PatronGameConfiguration",
+      "PluralGameConfiguration",
+      "ShopkeeperGameConfiguration",
+      "StoreFactoryGameConfiguration",
+      "SyllableSetGameConfiguration",
+      "TalentGameConfiguration",
+      "TextWidgetGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -2843,16 +2999,17 @@
       "wiki/api-reference/item-factory-configuration-api.json",
       "wiki/api-reference/item-flavor-identification-filter-enhancement-api.json",
       "wiki/api-reference/weighted-item-choices-and-mapped-enhancement-api.json",
-      "wiki/api-reference/weighted-projectile-summon-scripts-api.json"
+      "wiki/api-reference/weighted-projectile-summon-scripts-api.json",
+      "wiki/api-reference/attribute-definitions-and-filter-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/weighted-projectile-summon-scripts-api.json",
-      "verified_at": "2026-12-19T05:39:36.935Z",
-      "new_types": 3,
-      "new_members": 7,
-      "type_count": 144,
-      "member_count": 1378,
-      "scope": "Two public weighted script configuration types and the learned-details enum. Runtime dispatch and text backed by code, not build or gameplay tests."
+      "source": "wiki/api-reference/attribute-definitions-and-filter-api.json",
+      "verified_at": "2026-12-19T06:15:27.548Z",
+      "new_types": 7,
+      "new_members": 6,
+      "type_count": 151,
+      "member_count": 1384,
+      "scope": "Seven public attribute configuration types and six declared properties; source-verified runtime and configuration boundaries, no build or gameplay test."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
