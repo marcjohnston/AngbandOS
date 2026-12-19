@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-19T12:41:24.139Z",
+  "verified_at": "2026-12-19T13:13:08.358Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "38152b31fe8dd618e73c4abb01047ce9f9b107cd",
+    "sidebar_hash": "70592f170dac1ac0b70e48ac1a8f00ffa4126629",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "38152b31fe8dd618e73c4abb01047ce9f9b107cd"
+    "sidebar_content_hash": "70592f170dac1ac0b70e48ac1a8f00ffa4126629"
   },
   "legacy_templates": {
     "888": "article",
@@ -4170,9 +4170,9 @@
         "assembly": "AngbandOS.Core.Interface",
         "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=6631&preview=true",
         "status": "draft",
-        "members": 33,
+        "members": 59,
         "declared_members": 660,
-        "coverage_scope": "Reusable player-command handlers, 33 of 660 values; other entries explicitly not covered.",
+        "coverage_scope": "59 of 660 values: 33 player command handlers and 26 utility / view handlers. Other entries are explicitly not listed.",
         "source_artifact": "wiki/api-reference/system-script-player-command-keys.json",
         "SourceCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
         "VerifiedCommitSha": "b0e3861c09108441df42a3eec23e3579900249c6",
@@ -4214,7 +4214,9 @@
           "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
           "AngbandOS.Core/Singletons/GameCommand.cs",
           "AngbandOS.Interface/AngbandOS.Core.Interface.csproj"
-        ]
+        ],
+        "supplemental_source_artifact": "wiki/api-reference/system-script-utility-and-view-keys.json",
+        "supplemental_verified_commit": "8014cd3756c12b3990c0e3c13f7678e2a0eeba76"
       }
     ],
     "staged_inventory": {
@@ -4223,8 +4225,8 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Classify the remaining 627 mixed SystemScripts keys from the inventory into reusable Core mechanics, internal helpers, and named presets. Continue reusable system and script configuration surfaces rather than importing a raw roster.",
-      "Reconcile remaining public declarations in Core, Interface, Configuration, Annotations, Metadata and Expressions."
+      "Classify remaining 601 SystemScriptsEnum entries from the initial inventory against both completed subsets. Named presets and internal-only helpers are not reader-facing framework reference.",
+      "Reconcile remaining public Core, Interface, Configuration, Annotations, Metadata and Expressions declarations. Prefer genuine types and configuration contracts over content rosters."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4267,16 +4269,17 @@
       "wiki/api-reference/monster-race-filter-and-player-effect-enums.json",
       "wiki/api-reference/monster-effect-scripts-enum.json",
       "wiki/api-reference/rewards-enum-and-content-roster-scope.json",
-      "wiki/api-reference/system-script-player-command-keys.json"
+      "wiki/api-reference/system-script-player-command-keys.json",
+      "wiki/api-reference/system-script-utility-and-view-keys.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/system-script-player-command-keys.json",
-      "verified_at": "2026-12-19T12:41:24.139Z",
-      "new_types": 1,
-      "new_members": 33,
+      "source": "wiki/api-reference/system-script-utility-and-view-keys.json",
+      "verified_at": "2026-12-19T13:13:08.358Z",
+      "new_types": 0,
+      "new_members": 26,
       "type_count": 192,
-      "member_count": 1917,
-      "scope": "33 reusable SystemScripts player command keys with runtime binding and original ordinals; RacePower type remarks updated with class-first and race-only dispatch."
+      "member_count": 1943,
+      "scope": "26 reusable utility, view, detection and identification script keys added to existing SystemScriptsEnum reference."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
