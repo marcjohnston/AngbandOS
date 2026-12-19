@@ -2,7 +2,7 @@
   "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
   "declared": 660,
-  "already_documented": 112,
+  "already_documented": 126,
   "excluded_this_batch": [
     {
       "name": "AmmoOfBackbitingEnchantmentScript",
@@ -1669,13 +1669,6 @@
       ]
     },
     {
-      "name": "ConstitutionDartScript",
-      "line": 111,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ConstitutionDartScript.cs"
-      ]
-    },
-    {
       "name": "CreateDimensionDoorScript",
       "line": 112,
       "core_paths": [
@@ -1715,69 +1708,6 @@
       "line": 119,
       "core_paths": [
         "AngbandOS.Core/Scripts/CreateVeryGoodObjectScript.cs"
-      ]
-    },
-    {
-      "name": "CureAllScript",
-      "line": 120,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureAllScript.cs"
-      ]
-    },
-    {
-      "name": "CureCriticalWounds6d8Script",
-      "line": 121,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureCriticalWounds6d8Script.cs"
-      ]
-    },
-    {
-      "name": "CureCriticalWounds8d10Script",
-      "line": 122,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureCriticalWounds8d10Script.cs"
-      ]
-    },
-    {
-      "name": "CureLightWounds2d10Script",
-      "line": 123,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureLightWounds2d10Script.cs"
-      ]
-    },
-    {
-      "name": "CureLightWounds2d8Script",
-      "line": 124,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureLightWounds2d8Script.cs"
-      ]
-    },
-    {
-      "name": "CureMediumWounds4d10Script",
-      "line": 125,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureMediumWounds4d10Script.cs"
-      ]
-    },
-    {
-      "name": "CureMediumWounds4d8Script",
-      "line": 126,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureMediumWounds4d8Script.cs"
-      ]
-    },
-    {
-      "name": "CureSeriousWounds4d8Script",
-      "line": 127,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureSeriousWounds4d8Script.cs"
-      ]
-    },
-    {
-      "name": "CureWoundsAndPoisonScript",
-      "line": 128,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/CureWoundsAndPoisonScript.cs"
       ]
     },
     {
@@ -1921,13 +1851,6 @@
       ]
     },
     {
-      "name": "DexterityDartScript",
-      "line": 161,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/DexterityDartScript.cs"
-      ]
-    },
-    {
       "name": "DimensionalGateScript",
       "line": 162,
       "core_paths": [
@@ -1967,181 +1890,6 @@
       "line": 172,
       "core_paths": [
         "AngbandOS.Core/Scripts/EarthquakeR10Script.cs"
-      ]
-    },
-    {
-      "name": "EatBlindnessScript",
-      "line": 174,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatBlindnessScript.cs"
-      ]
-    },
-    {
-      "name": "EatConfusionScript",
-      "line": 175,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatConfusionScript.cs"
-      ]
-    },
-    {
-      "name": "EatCureBlindnessScript",
-      "line": 176,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatCureBlindnessScript.cs"
-      ]
-    },
-    {
-      "name": "EatCureConfusionScript",
-      "line": 177,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatCureConfusionScript.cs"
-      ]
-    },
-    {
-      "name": "EatCureParanoiaScript",
-      "line": 178,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatCureParanoiaScript.cs"
-      ]
-    },
-    {
-      "name": "EatCurePoisonScript",
-      "line": 179,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatCurePoisonScript.cs"
-      ]
-    },
-    {
-      "name": "EatCureSeriousWoundsScript",
-      "line": 180,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatCureSeriousWoundsScript.cs"
-      ]
-    },
-    {
-      "name": "EatDiseaseScript",
-      "line": 181,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatDiseaseScript.cs"
-      ]
-    },
-    {
-      "name": "EatDwarfBreadScript",
-      "line": 182,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatDwarfBreadScript.cs"
-      ]
-    },
-    {
-      "name": "EatElvenBreadScript",
-      "line": 183,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatElvenBreadScript.cs"
-      ]
-    },
-    {
-      "name": "EatGoodFoodScript",
-      "line": 184,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatGoodFoodScript.cs"
-      ]
-    },
-    {
-      "name": "EatHallucinationsScript",
-      "line": 185,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatHallucinationsScript.cs"
-      ]
-    },
-    {
-      "name": "EatNaivetyScript",
-      "line": 187,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatNaivetyScript.cs"
-      ]
-    },
-    {
-      "name": "EatParalysisScript",
-      "line": 188,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatParalysisScript.cs"
-      ]
-    },
-    {
-      "name": "EatParanoiaScript",
-      "line": 189,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatParanoiaScript.cs"
-      ]
-    },
-    {
-      "name": "EatPoisonScript",
-      "line": 190,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatPoisonScript.cs"
-      ]
-    },
-    {
-      "name": "EatRestoreConstitutionScript",
-      "line": 191,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatRestoreConstitutionScript.cs"
-      ]
-    },
-    {
-      "name": "EatRestoreStrengthScript",
-      "line": 192,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatRestoreStrengthScript.cs"
-      ]
-    },
-    {
-      "name": "EatRestoringScript",
-      "line": 193,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatRestoringScript.cs"
-      ]
-    },
-    {
-      "name": "EatSicknessScript",
-      "line": 196,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatSicknessScript.cs"
-      ]
-    },
-    {
-      "name": "EatSlimeMoldScript",
-      "line": 197,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatSlimeMoldScript.cs"
-      ]
-    },
-    {
-      "name": "EatStupidityScript",
-      "line": 198,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatStupidityScript.cs"
-      ]
-    },
-    {
-      "name": "EatUnhealthScript",
-      "line": 199,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatUnhealthScript.cs"
-      ]
-    },
-    {
-      "name": "EatWarpstoneScript",
-      "line": 200,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatWarpstoneScript.cs"
-      ]
-    },
-    {
-      "name": "EatWeaknessScript",
-      "line": 201,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/EatWeaknessScript.cs"
       ]
     },
     {
@@ -2362,62 +2110,6 @@
       ]
     },
     {
-      "name": "Heal1000Script",
-      "line": 286,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Heal1000Script.cs"
-      ]
-    },
-    {
-      "name": "Heal4d8AndWoundsScript",
-      "line": 287,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Heal4d8AndWoundsScript.cs"
-      ]
-    },
-    {
-      "name": "Heal700Script",
-      "line": 288,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Heal700Script.cs"
-      ]
-    },
-    {
-      "name": "Heal777CuringAndHeroism25pd25Script",
-      "line": 289,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Heal777CuringAndHeroism25pd25Script.cs"
-      ]
-    },
-    {
-      "name": "Healing300ResetBlindnessConfusionPoisonStunAndBleedingScript",
-      "line": 290,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Healing300ResetBlindnessConfusionPoisonStunAndBleedingScript.cs"
-      ]
-    },
-    {
-      "name": "Healing300ResetStunAndBleedingScript",
-      "line": 291,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Healing300ResetStunAndBleedingScript.cs"
-      ]
-    },
-    {
-      "name": "HealingIdentifiedAndUsedScriptItemAndDirection",
-      "line": 292,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HealingIdentifiedAndUsedScriptItemAndDirection.cs"
-      ]
-    },
-    {
-      "name": "HealingTrueScript",
-      "line": 293,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/HealingTrueScript.cs"
-      ]
-    },
-    {
       "name": "HellfireScript",
       "line": 294,
       "core_paths": [
@@ -2548,20 +2240,6 @@
       "line": 324,
       "core_paths": [
         "AngbandOS.Core/Scripts/TeleportToDepthScript.cs"
-      ]
-    },
-    {
-      "name": "LearnScript",
-      "line": 327,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LearnScript.cs"
-      ]
-    },
-    {
-      "name": "LeaveStoreScript",
-      "line": 328,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/LeaveStoreScript.cs"
       ]
     },
     {
@@ -2754,27 +2432,6 @@
       ]
     },
     {
-      "name": "Poison1d5p10Script",
-      "line": 385,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Poison1d5p10Script.cs"
-      ]
-    },
-    {
-      "name": "PoisonGasScript",
-      "line": 386,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PoisonGasScript.cs"
-      ]
-    },
-    {
-      "name": "PoisonPitScript",
-      "line": 387,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PoisonPitScript.cs"
-      ]
-    },
-    {
       "name": "PolymorphSelfScript",
       "line": 388,
       "core_paths": [
@@ -2807,13 +2464,6 @@
       "line": 425,
       "core_paths": [
         "AngbandOS.Core/Scripts/ProbingScript.cs"
-      ]
-    },
-    {
-      "name": "PurchaseStoreItemScript",
-      "line": 429,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs"
       ]
     },
     {
@@ -2880,27 +2530,6 @@
       ]
     },
     {
-      "name": "RedrawScript",
-      "line": 443,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RedrawScript.cs"
-      ]
-    },
-    {
-      "name": "RefillLightSourceFromFlaskScript",
-      "line": 444,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RefillLightSourceFromFlaskScript.cs"
-      ]
-    },
-    {
-      "name": "RefillLightSourceFromTorchScript",
-      "line": 445,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RefillLightSourceFromTorchScript.cs"
-      ]
-    },
-    {
       "name": "RemoveAllCurseScript",
       "line": 447,
       "core_paths": [
@@ -2929,31 +2558,10 @@
       ]
     },
     {
-      "name": "ReportMagicsScript",
-      "line": 453,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ReportMagicsScript.cs"
-      ]
-    },
-    {
       "name": "RerollHitPointsScript",
       "line": 454,
       "core_paths": [
         "AngbandOS.Core/Scripts/RerollHitPointsScript.cs"
-      ]
-    },
-    {
-      "name": "ResearchItemScript",
-      "line": 455,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResearchItemScript.cs"
-      ]
-    },
-    {
-      "name": "ResearchSpellScript",
-      "line": 456,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ResearchSpellScript.cs"
       ]
     },
     {
@@ -3055,62 +2663,6 @@
       ]
     },
     {
-      "name": "RestoreCharismaScript",
-      "line": 476,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestoreCharismaScript.cs"
-      ]
-    },
-    {
-      "name": "RestoreConstitutionScript",
-      "line": 477,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestoreConstitutionScript.cs"
-      ]
-    },
-    {
-      "name": "RestoreDexterityScript",
-      "line": 478,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestoreDexterityScript.cs"
-      ]
-    },
-    {
-      "name": "RestoreHealth1d8Script",
-      "line": 479,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestoreHealth1d8Script.cs"
-      ]
-    },
-    {
-      "name": "RestoreIntelligenceScript",
-      "line": 480,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestoreIntelligenceScript.cs"
-      ]
-    },
-    {
-      "name": "RestoreLifeLevelsScript",
-      "line": 482,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestoreLifeLevelsScript.cs"
-      ]
-    },
-    {
-      "name": "RestoreStrengthScript",
-      "line": 484,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestoreStrengthScript.cs"
-      ]
-    },
-    {
-      "name": "RestoreWisdomScript",
-      "line": 485,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/RestoreWisdomScript.cs"
-      ]
-    },
-    {
       "name": "RodEatMagicScript",
       "line": 487,
       "core_paths": [
@@ -3167,13 +2719,6 @@
       ]
     },
     {
-      "name": "SatiateScript",
-      "line": 496,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SatiateScript.cs"
-      ]
-    },
-    {
       "name": "SatisfyHungerIdentifableAndUsedScript",
       "line": 497,
       "core_paths": [
@@ -3188,13 +2733,6 @@
       ]
     },
     {
-      "name": "ScrollStoreInventoryScript",
-      "line": 501,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ScrollStoreInventoryScript.cs"
-      ]
-    },
-    {
       "name": "SelfKnowledgeScript",
       "line": 503,
       "core_paths": [
@@ -3202,31 +2740,10 @@
       ]
     },
     {
-      "name": "SellScript",
-      "line": 504,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SellScript.cs"
-      ]
-    },
-    {
-      "name": "SenseInventoryScript",
-      "line": 505,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SenseInventoryScript.cs"
-      ]
-    },
-    {
       "name": "SlimeMoldScript",
       "line": 509,
       "core_paths": [
         "AngbandOS.Core/Scripts/SlimeMoldScript.cs"
-      ]
-    },
-    {
-      "name": "SlowDartScript",
-      "line": 510,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SlowDartScript.cs"
       ]
     },
     {
@@ -3269,41 +2786,6 @@
       "line": 516,
       "core_paths": [
         "AngbandOS.Core/Scripts/SpecialRemoveAllCurseIdentifableAndUsedScript.cs"
-      ]
-    },
-    {
-      "name": "Speed1D25P15Or5Script",
-      "line": 518,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Speed1D25P15Or5Script.cs"
-      ]
-    },
-    {
-      "name": "Speed1D30P15Or5Script",
-      "line": 519,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Speed1D30P15Or5Script.cs"
-      ]
-    },
-    {
-      "name": "Speed20p1d20Script",
-      "line": 520,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Speed20p1d20Script.cs"
-      ]
-    },
-    {
-      "name": "Speed75p1d75Script",
-      "line": 521,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/Speed75p1d75Script.cs"
-      ]
-    },
-    {
-      "name": "SpeedIdentifiedAndUsedScriptItemAndDirection",
-      "line": 522,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/SpeedIdentifiedAndUsedScriptItemAndDirection.cs"
       ]
     },
     {
@@ -3353,13 +2835,6 @@
       "line": 533,
       "core_paths": [
         "AngbandOS.Core/Scripts/StoneToMudScript.cs"
-      ]
-    },
-    {
-      "name": "StrengthDartScript",
-      "line": 534,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/StrengthDartScript.cs"
       ]
     },
     {
@@ -3601,13 +3076,6 @@
       ]
     },
     {
-      "name": "WalkWithoutPickupScript",
-      "line": 604,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WalkWithoutPickupScript.cs"
-      ]
-    },
-    {
       "name": "WallOfStoneScript",
       "line": 605,
       "core_paths": [
@@ -3640,13 +3108,6 @@
       "line": 609,
       "core_paths": [
         "AngbandOS.Core/Scripts/WhirlwindScript.cs"
-      ]
-    },
-    {
-      "name": "WieldScript",
-      "line": 610,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/WieldScript.cs"
       ]
     },
     {
@@ -3738,13 +3199,6 @@
       "line": 624,
       "core_paths": [
         "AngbandOS.Core/Scripts/YellowSignScript.cs"
-      ]
-    },
-    {
-      "name": "ZapRodScript",
-      "line": 625,
-      "core_paths": [
-        "AngbandOS.Core/Scripts/ZapRodScript.cs"
       ]
     }
   ],
@@ -4523,5 +3977,347 @@
       }
     ],
     "evidence": "wiki/api-reference/system-script-monster-spell-followups.json"
+  },
+  "store_equipment_display_batch": {
+    "source": "wiki/api-reference/system-script-store-equipment-and-display-keys.json",
+    "verified_commit": "a2fa63f4ea4301d861641704dac944335be73cae",
+    "documented": [
+      "LeaveStoreScript",
+      "PurchaseStoreItemScript",
+      "RedrawScript",
+      "RefillLightSourceFromFlaskScript",
+      "RefillLightSourceFromTorchScript",
+      "ReportMagicsScript",
+      "ResearchItemScript",
+      "ResearchSpellScript",
+      "ScrollStoreInventoryScript",
+      "SellScript",
+      "SenseInventoryScript",
+      "WalkWithoutPickupScript",
+      "WieldScript",
+      "ZapRodScript"
+    ],
+    "excluded": [
+      {
+        "name": "ConstitutionDartScript",
+        "handler_blob": "fa98907ed83d8661c3322fb78a07bc0b44f4eed5",
+        "reason": "fixed trap or poison-effect preset; not a reusable operation outside its configured effect"
+      },
+      {
+        "name": "CureAllScript",
+        "handler_blob": "db703ef5e93b0d3d48574651b2352e1160204505",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "CureCriticalWounds6d8Script",
+        "handler_blob": "26aff5fa987a8bdd79ce5a694dd00710d7c9febe",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "CureCriticalWounds8d10Script",
+        "handler_blob": "974a931c61356be77ee3bb5d5cbc428931e986f3",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "CureLightWounds2d10Script",
+        "handler_blob": "69f9734b97ef1652b1b6a4fd0968cd90eb46a5cf",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "CureLightWounds2d8Script",
+        "handler_blob": "19f3cf28d2894811c9b57517610449a71a629f8e",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "CureMediumWounds4d10Script",
+        "handler_blob": "2ff8fbf61837a757f064add13fd64159077ae3ef",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "CureMediumWounds4d8Script",
+        "handler_blob": "e2816dfc48417ce5c84e7ce0afbbe20fdd104526",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "CureSeriousWounds4d8Script",
+        "handler_blob": "21b17880410d46cce35d5d3797bf2a5ca26c0cf0",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "CureWoundsAndPoisonScript",
+        "handler_blob": "cfba582158aeb883f9ad84aa6b838434d71c2e2f",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "DexterityDartScript",
+        "handler_blob": "80f722ca5b8291d931c06094ef92182bd54006bc",
+        "reason": "fixed trap or poison-effect preset; not a reusable operation outside its configured effect"
+      },
+      {
+        "name": "EatBlindnessScript",
+        "handler_blob": "9ef6931e38fd0bb969e4a5296ed5958234711d1f",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatConfusionScript",
+        "handler_blob": "22dc11ea1eed8df3877b1532b141757dcc6ad0f8",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatCureBlindnessScript",
+        "handler_blob": "b358f05a0d455c13faa62434dd2350c3071cf25e",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatCureConfusionScript",
+        "handler_blob": "178d67b9da4312dedb35c272c944048c8bafef84",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatCureParanoiaScript",
+        "handler_blob": "ffd5c694eb2fcb25d9ca6fc7ef7de9e0eda48a7d",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatCurePoisonScript",
+        "handler_blob": "b820c8b2c51c4886d9c6fbadf0997734fe3a6963",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatCureSeriousWoundsScript",
+        "handler_blob": "f3cd8d6b7771ff2f8955742d180110e0b1bd5fb5",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatDiseaseScript",
+        "handler_blob": "fea4245bfda5a77d37c26fc39f91227450d7779b",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatDwarfBreadScript",
+        "handler_blob": "b52a248481ac9010bc7f41c16b50feb6186015d3",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatElvenBreadScript",
+        "handler_blob": "49668b2f404ae32fa03c48f737fe15d29cd8be6e",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatGoodFoodScript",
+        "handler_blob": "a96815b9d24a7cf578fe63ab2da77dddeb46c1aa",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatHallucinationsScript",
+        "handler_blob": "fdaf1d009cf8b331e61124ee00bec65846dc4f4e",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatNaivetyScript",
+        "handler_blob": "d553f19a2af0170ebcd8b7e9fcdbcb9b6aa7b47f",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatParalysisScript",
+        "handler_blob": "5fffad489807020aae4a61f580a73f7cc4b5e865",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatParanoiaScript",
+        "handler_blob": "2fa29037741755b39fdc6aac15048cd155cc0ae8",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatPoisonScript",
+        "handler_blob": "03f6dc17ec6132ddd05270200ba60568b3b3d3bd",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatRestoreConstitutionScript",
+        "handler_blob": "4e64b545810ce934a3a826bb25cece5bca9f2505",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatRestoreStrengthScript",
+        "handler_blob": "86458ca689b49356eec24e94b57bbab898b1b59d",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatRestoringScript",
+        "handler_blob": "3b5ca7f33cafb23d15562e226fed9c2bc9885f39",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatSicknessScript",
+        "handler_blob": "f3f0d561e9bca35c0678c814688b3bcd9c4fe23e",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatSlimeMoldScript",
+        "handler_blob": "afaa61d02c2b7f9fedc17f7b5fc6e76fb34233ab",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatStupidityScript",
+        "handler_blob": "d73edc5fac48f96b341d13c547e1cf4b2e34b66b",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatUnhealthScript",
+        "handler_blob": "9abcda0055a06e39848285f0f37b52f99a69dbe8",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatWarpstoneScript",
+        "handler_blob": "1fba84a7c3eca7349a479b6ffe0d3d2f20626dd2",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "EatWeaknessScript",
+        "handler_blob": "7ff24d1dc637c9b681026ccfc84b8c7596d6316c",
+        "reason": "prewritten consumption effect with food-specific side effects, not an independently exposed operation"
+      },
+      {
+        "name": "Heal1000Script",
+        "handler_blob": "bc7cbc89eb8d3e250edcbad61b761e9258534049",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "Heal4d8AndWoundsScript",
+        "handler_blob": "f1e157cb16be156d47e0ab10e4e2e1d1b6cf77af",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "Heal700Script",
+        "handler_blob": "f6238b0f7fef8183819d8771983f750cf6beacd2",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "Heal777CuringAndHeroism25pd25Script",
+        "handler_blob": "2791d7c47d2b054252f64b8c6bbc9586df888a14",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "Healing300ResetBlindnessConfusionPoisonStunAndBleedingScript",
+        "handler_blob": "2facfcb96ff92ea63d6dcef1e4a892296f3c2e62",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "Healing300ResetStunAndBleedingScript",
+        "handler_blob": "da9e41bf8059c6598e0c884da99a4dd438916b2f",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "HealingIdentifiedAndUsedScriptItemAndDirection",
+        "handler_blob": "ca51d2c6b48a74f7d2926a14cefd6ebcd4b2e975",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "HealingTrueScript",
+        "handler_blob": "c4f5ea4aa7f12d558b3dcdf25466227f6fcef948",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "LearnScript",
+        "handler_blob": "2add074f1f138fc896f91b2780c1b999649b8adc",
+        "reason": "command-argument driven batch awareness helper; not the normal spell-study command"
+      },
+      {
+        "name": "Poison1d5p10Script",
+        "handler_blob": "c16fd11a6a2cc85172487c8e17df2c44d95880a0",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "PoisonGasScript",
+        "handler_blob": "3a46854ca26329ea209c5343ec71f2c53c64faf0",
+        "reason": "fixed trap or poison-effect preset; not a reusable operation outside its configured effect"
+      },
+      {
+        "name": "PoisonPitScript",
+        "handler_blob": "ef7651923fa0165f1b5b265d7ec989ec7a9af652",
+        "reason": "fixed trap or poison-effect preset; not a reusable operation outside its configured effect"
+      },
+      {
+        "name": "RestoreCharismaScript",
+        "handler_blob": "39c3c6fd98c3641e2a922dd1bd402512039f7d1e",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "RestoreConstitutionScript",
+        "handler_blob": "007a18571f42dfd5335f0768e41f932762097db4",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "RestoreDexterityScript",
+        "handler_blob": "50f89e37986838ee90a34fef109296fdfe291300",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "RestoreHealth1d8Script",
+        "handler_blob": "fb05006feca944990f4bdafc287029f9c46a9870",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "RestoreIntelligenceScript",
+        "handler_blob": "352c67b6b7c0a75584faec6bb9e6675b4df5baef",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "RestoreLifeLevelsScript",
+        "handler_blob": "dc28b0f69b92eaa9826000a2d58589eb69337e20",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "RestoreStrengthScript",
+        "handler_blob": "b07d497d59ee3d98d75314e21e09e76586562863",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "RestoreWisdomScript",
+        "handler_blob": "36ec31b6abec03e75000c1b6c41332ace8c7a280",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "SatiateScript",
+        "handler_blob": "b12a625797bcb0ae24fd5b276641ce0fb8442a77",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "SlowDartScript",
+        "handler_blob": "b05cde68cd745b9e55bb8779e184b8b4ee3db22d",
+        "reason": "fixed trap or poison-effect preset; not a reusable operation outside its configured effect"
+      },
+      {
+        "name": "Speed1D25P15Or5Script",
+        "handler_blob": "94631653bf15e21453573ee5b654db24dee46aa4",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "Speed1D30P15Or5Script",
+        "handler_blob": "fea0e4f44ea33db440faa2318232fa9d2bf28734",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "Speed20p1d20Script",
+        "handler_blob": "ed64bbe49bdfd9713d9d6626f8417f0c3819d961",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "Speed75p1d75Script",
+        "handler_blob": "2e611ee83ec3017923383b739ed47e54f181126c",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "SpeedIdentifiedAndUsedScriptItemAndDirection",
+        "handler_blob": "33ed4430cab34778ecaf2acb10aedb36cc8c6d29",
+        "reason": "prewritten restorative or haste effect tied to fixed amounts, timers, named stat, or supported item-use result; not a separate reusable contract"
+      },
+      {
+        "name": "StrengthDartScript",
+        "handler_blob": "bf7f2fddb6984c4c33aa464a36bee4c6cf796bc9",
+        "reason": "fixed trap or poison-effect preset; not a reusable operation outside its configured effect"
+      }
+    ]
   }
 }

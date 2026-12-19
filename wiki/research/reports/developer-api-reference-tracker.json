@@ -4320,7 +4320,7 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "Review the remaining 327 non-monster-spell mixed keys. Reconcile final QA draft/index/sidebar links, manifests and exclusions before stopping."
+      "Review the remaining 249 mixed keys, then verify the Framework API Reference index/sidebar and reconcile scoped counts before stopping."
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -4370,16 +4370,17 @@
       "wiki/api-reference/gameplay-random-generator-types.json",
       "wiki/api-reference/system-script-preset-scope-review.json",
       "wiki/api-reference/system-script-monster-spell-keys.json",
-      "wiki/api-reference/system-script-monster-spell-followups.json"
+      "wiki/api-reference/system-script-monster-spell-followups.json",
+      "wiki/api-reference/system-script-store-equipment-and-display-keys.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/system-script-monster-spell-followups.json",
-      "verified_at": "2026-12-19T19:15:21.702Z",
+      "source": "wiki/api-reference/system-script-store-equipment-and-display-keys.json",
+      "verified_at": "2026-12-19T19:46:45.348Z",
       "new_types": 0,
-      "new_members": 20,
+      "new_members": 14,
       "type_count": 197,
-      "member_count": 2016,
-      "scope": "Completed the typed monster spell-name review; documented 20 binding keys and classified three content-dependent handlers. Found an assignment-order mismatch in the player projectile post-hook. 327 mixed keys remain."
+      "member_count": 2030,
+      "scope": "Verified 14 reusable store, equipment, display, and movement bindings. Recorded 64 fixed or internal effect keys outside the reusable scope; 249 mixed keys remain."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
