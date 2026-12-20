@@ -10177,10 +10177,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Energy hound: full-body lean canine with prickled raised fur, standing at rest, a few tightly contained little electrical zigzags trace its outer ruff and back, finely drawn and monochromatic sepia. No collar, no background and no attack pose. One original centered full-subject Angband bestiary illustration, roughly square, three-quarter composition, generous clear margins. Leonardo da Vinci hard-pencil and charcoal study for a medieval fantasy codex: short clean strokes, compact dark tight hatching, crisp clear silhouette, no smudges, no stray construction marks; handsome midtone range, fine graphite texture. Muted warm graphite sepia only, no hue accents. No paper, no ground, no lettering, no frame, strict transparent exterior and negative space, full-resolution PNG. Unarmed and peaceful; no violence."
       }
+    },
+    {
+      "title": "energy vortex",
+      "page_id": 5844,
+      "media_id": 7018,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-energy-vortex.png",
+      "master_commit": "37c158eb48b6a6f4b9b866754241f37f378b4d01",
+      "master_sha256": "82c636fa9ab2ccfa4a647d048d3a81c0898595abfb6c9e5e527d3a30d38374ed",
+      "master_blob": "74625742edd574fbd1585091f88dc7fc1730b232",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2223 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A low broad hollow ring vortex of air, edged with fine rippling pencil currents and two or three sharp sparks hugging the spiral rim, open center, full form in oblique projection. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "Eog golem",
+      "page_id": 5933,
+      "media_id": 7017,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-eog-golem.png",
+      "master_commit": "37c158eb48b6a6f4b9b866754241f37f378b4d01",
+      "master_sha256": "b3079717fe9e64aee59c20103886df19e5310b81b8131fe151468ba96622f510",
+      "master_blob": "a2afe6300e43363224696c88c1afd9ff47706ac4",
+      "width": 1172,
+      "height": 1421,
+      "alpha": "Removed 359 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Massive solid golem like a rough-carved mineral statue, huge blocky shoulders and broad feet, dark warm sepia shading, chipped geometric joints, standing quietly in three-quarter view with arms at sides. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "Eöl, the Dark Elf",
+      "page_id": 6079,
+      "media_id": 7013,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-eol-the-dark-elf.png",
+      "master_commit": "37c158eb48b6a6f4b9b866754241f37f378b4d01",
+      "master_sha256": "90de39f78c3bda8524d5d00fa841afa93d93e4339bc77afd76332d469d78d1dd",
+      "master_blob": "eb041d169cb44db3a95349dd5be1c677fbf17d9c",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 265 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Eöl the Dark Elf as an original solemn lean elven smith in a plain leather work apron before a strictly isolated small smithy anvil with a rough unsmelted meteorite sitting on it. Hands idle and empty; unarmed. No blades, hammers or other tools. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "ethereal dragon",
+      "page_id": 6085,
+      "media_id": 7015,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ethereal-dragon.png",
+      "master_commit": "37c158eb48b6a6f4b9b866754241f37f378b4d01",
+      "master_sha256": "242097404a799bb31ff659d5237f4e72274a8dacf90fb4b058764c067897b402",
+      "master_blob": "ef75e4e0b60accddb20b63c774814434c5a15d10",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2357 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Fine-scaled ethereal dragon resting curled around itself, long narrow head and large membranous wings arching over the back, partially transparent crosshatched wing membranes, fine scales mingle with intentionally clean open negative space to suggest it can cloak itself. Entire dragon, do not fade silhouette. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "ethereal drake",
+      "page_id": 5917,
+      "media_id": 7014,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ethereal-drake.png",
+      "master_commit": "37c158eb48b6a6f4b9b866754241f37f378b4d01",
+      "master_sha256": "fe02a0ae61c118da3cf3029e914bfd5551745f14eee8c6dcf0451af4c3627460",
+      "master_blob": "dc66822f673f4761bd2d3d6323f6383ca7a3cb70",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 582 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Ethereal drake with distinctive pale pupil-less eyes set in a compact upright reptilian head and paired back-swept horns, heavy squat four-footed body, short wings folded neatly, tail curving forward, calm resting full-body posture. White effect from nearby warm graphite contrast only, no colored tint. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "etten",
+      "page_id": 5996,
+      "media_id": 7020,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-etten.png",
+      "master_commit": "37c158eb48b6a6f4b9b866754241f37f378b4d01",
+      "master_sha256": "e7002c119764fe7f0f544aa141b21afb2881c37695df159302f6deb950c37b77",
+      "master_blob": "4d4ae16bc4c3e28196b0542474afd4de29b81d97",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 174 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Etten: a huge two-headed troll sitting quietly on its haunches, two clearly separate heads share one blocky torso, one head yawning gently and the other looking off to the side. Hands empty, no accessories or weapons. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: energy vortex #5844, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: evil eye #5704, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -10268,16 +10382,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T05:00:30.014Z",
+    "verified_at": "2026-12-20T05:29:56.607Z",
     "pages": [
-      5761,
-      5495,
-      6156,
-      5987,
-      6006,
-      5702
+      5844,
+      5933,
+      6079,
+      6085,
+      5917,
+      5996
     ],
-    "art_commit": "1f7d6a46b1b7bc70ee28dcfdd52ddf75d0cbdbf9",
+    "art_commit": "37c158eb48b6a6f4b9b866754241f37f378b4d01",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
