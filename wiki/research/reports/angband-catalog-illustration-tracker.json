@@ -9379,10 +9379,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband Catalog bestiary subject as a Renaissance hard graphite sketch, crisp outlines and closely spaced short pencil crosshatching, strictly neutral sepia graphite, no saturated hues. Alpha transparent exterior, no paper, scene, base, ground shadow, border, labels, or stray marks. Centered complete subject, no recognizable film designs, violence, weapons or gore. A scruffy crow in a quiet full-bodied three-quarter pose with head slightly lowered and one wing held outward gently. Uneven ragged tail feathers and ragged layered flight feather tips, dark warm graphite hatching, faint glimpse of the neck under the separated feathers. Strong distinct silhouette, no injury, threat pose or props."
       }
+    },
+    {
+      "title": "crystal drake",
+      "page_id": 5921,
+      "media_id": 6934,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-crystal-drake.png",
+      "master_commit": "a9527dc0fea26f623e05b86cf47f146c2b6e6a1d",
+      "master_sha256": "26608f6f822f11de7a2496770833e761233d0743e9673d714ffcf5b484f9d573",
+      "master_blob": "5230cfbb2174e23c300002844a4599103e02d127",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 13003 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance artist's graphite sketchbook, hard pencil, warm sepia monochrome, short dense crosshatching, clear contours and transparent empty surroundings. No parchment baked in, no cast shadows, lettering, stray marks, fighting, gore, weapons or likeness to a known film design. Full subject centered with visible margins. A stationary crystal-bodied drake with quadruped pose, asymmetric jagged mineral facets along the neck, glowing-looking high values represented with pale graphite and unshaded facets, broad folded crystalline wings and a curving tail. Show the subtle light-splitting geometry without using any color."
+      }
+    },
+    {
+      "title": "cutpurse",
+      "page_id": 3019,
+      "media_id": 6929,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cutpurse.png",
+      "master_commit": "a9527dc0fea26f623e05b86cf47f146c2b6e6a1d",
+      "master_sha256": "7b63d079a29a2b723f05e768a8eca533759103dfcbc90c373ba47ff40301e417",
+      "master_blob": "2c8d8c58c6cc91c1bbc84e775702774e041d17f7",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2576 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance artist's graphite sketchbook, hard pencil, warm sepia monochrome, short dense crosshatching, clear contours and transparent empty surroundings. No parchment baked in, no cast shadows, lettering, stray marks, fighting, gore, weapons or likeness to a known film design. Full subject centered with visible margins. A slight medieval townsfolk character in a patched cap and long plain vest, a watchful sideward glance, hands openly visible at coat level holding nothing, a simple soft pouch worn at the waist, scuffed boots. Pose quietly like a street figure study, no depiction of theft."
+      }
+    },
+    {
+      "title": "cyclops",
+      "page_id": 6068,
+      "media_id": 6933,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cyclops.png",
+      "master_commit": "a9527dc0fea26f623e05b86cf47f146c2b6e6a1d",
+      "master_sha256": "e01b226a138aa3143e49a3c8e592c312049340552dbe30a1da9de44616968e22",
+      "master_blob": "2b9fd6d00edca59f0294e09ce8946bbe01c6f610",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 12079 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance artist's graphite sketchbook, hard pencil, warm sepia monochrome, short dense crosshatching, clear contours and transparent empty surroundings. No parchment baked in, no cast shadows, lettering, stray marks, fighting, gore, weapons or likeness to a known film design. Full subject centered with visible margins. A heavily built fantasy giant with exactly one large central eye below a thick brow, ears visible, thick pebbled skin and simple draped linen wrapping the lower body. Arms loose, palms relaxed, no gear, full standing figure, face and anatomy distinct from a cave ogre."
+      }
+    },
+    {
+      "title": "dark dwarven lord",
+      "page_id": 5744,
+      "media_id": 6931,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dark-dwarven-lord.png",
+      "master_commit": "a9527dc0fea26f623e05b86cf47f146c2b6e6a1d",
+      "master_sha256": "2c2f03f7c10d128450cd2ae52ff40768d114ca43f0b843e0e0e13df15cce847d",
+      "master_blob": "53cccf04cdba6a9bab2da454fc1410de279f8fae",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 2537 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance artist's graphite sketchbook, hard pencil, warm sepia monochrome, short dense crosshatching, clear contours and transparent empty surroundings. No parchment baked in, no cast shadows, lettering, stray marks, fighting, gore, weapons or likeness to a known film design. Full subject centered with visible margins. A short, stocky, long-bearded fantasy dwarven chieftain, full-length portrait in ornate medieval fantasy ceremonial armor of dark graphite with pale glints along edges. Complex decorative joints, unarmed hands at ease, high collar, ridge-cut pauldrons, no tools or insignia."
+      }
+    },
+    {
+      "title": "dark hound",
+      "page_id": 5625,
+      "media_id": 6930,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dark-hound.png",
+      "master_commit": "a9527dc0fea26f623e05b86cf47f146c2b6e6a1d",
+      "master_sha256": "20cdc227815ae6195912671fc194778f01a3c4a669c3624053aa9347c45c861c",
+      "master_blob": "3bf07fa685756a884eb987c71c673dfcd31d3a83",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 12759 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance artist's graphite sketchbook, hard pencil, warm sepia monochrome, short dense crosshatching, clear contours and transparent empty surroundings. No parchment baked in, no cast shadows, lettering, stray marks, fighting, gore, weapons or likeness to a known film design. Full subject centered with visible margins. A hound silhouette shaped as a magical absence of light. Strong dark graphite hatching in the interior rather than flat black fill, little reflected detail to mark eyes and legs, faint layered short strokes following the closed contours. Long muzzle, crouching at rest with a curving tail, clear exterior and no stray shadow."
+      }
+    },
+    {
+      "title": "death drake",
+      "page_id": 6083,
+      "media_id": 6932,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-death-drake.png",
+      "master_commit": "a9527dc0fea26f623e05b86cf47f146c2b6e6a1d",
+      "master_sha256": "314696b505eafc70d77679951419e4c89353de5f3040360b84082c67638977e4",
+      "master_blob": "02059ce764ba99dff8ba7fb8229dc643dcdafe00",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 39967 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject study in a Renaissance artist's graphite sketchbook, hard pencil, warm sepia monochrome, short dense crosshatching, clear contours and transparent empty surroundings. No parchment baked in, no cast shadows, lettering, stray marks, fighting, gore, weapons or likeness to a known film design. Full subject centered with visible margins. An ethereal dragon-like drake in neutral side view, dense dark graphite hatching where charcoal gathers inside the broad wing and across the body, softened partially disappearing inner contour around the curved tail but crisp silhouette and no background haze. Head down with no eye glow, four relaxed limbs, no gore or skeletal injuries."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: crystal drake #5921, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: death knight #5991, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -9470,16 +9584,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T01:29:43.352Z",
+    "verified_at": "2026-12-20T02:00:57.517Z",
     "pages": [
-      5402,
-      5548,
-      5608,
-      5424,
-      5349,
-      3018
+      5921,
+      3019,
+      6068,
+      5744,
+      5625,
+      6083
     ],
-    "art_commit": "c24aad84bd12c41cc38cff92664a307d24323c70",
+    "art_commit": "a9527dc0fea26f623e05b86cf47f146c2b6e6a1d",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
