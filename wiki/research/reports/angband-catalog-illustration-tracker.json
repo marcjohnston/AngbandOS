@@ -9493,10 +9493,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary subject study in a Renaissance artist's graphite sketchbook, hard pencil, warm sepia monochrome, short dense crosshatching, clear contours and transparent empty surroundings. No parchment baked in, no cast shadows, lettering, stray marks, fighting, gore, weapons or likeness to a known film design. Full subject centered with visible margins. An ethereal dragon-like drake in neutral side view, dense dark graphite hatching where charcoal gathers inside the broad wing and across the body, softened partially disappearing inner contour around the curved tail but crisp silhouette and no background haze. Head down with no eye glow, four relaxed limbs, no gore or skeletal injuries."
       }
+    },
+    {
+      "title": "death knight",
+      "page_id": 5991,
+      "media_id": 6943,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-death-knight.png",
+      "master_commit": "f69296e5df3bfa4f1752401e66e4dce80c075574",
+      "master_sha256": "c0a42074dc7ca57bd8dff9e13ac3aa52ba334a59edb37ae90d94aa74d6cb9d31",
+      "master_blob": "99ce941bf765e5fe99474ed29b6bfb4d75518044",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2196 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil engraving, Leonardo-inspired hard graphite, short precise sepia hatching, clean crisp outlines. True transparent background and open spaces with margin, no page, labels, ambient haze, smudges or stray construction lines. Calm specimen pose, no violence, gore, weapons, injuries or franchise likeness. A silent supernatural knight as a disused suit of standing antique fantasy plate armor, with deep empty visor slits, layered patinated steel plates, worn cloak tucked behind, empty relaxed gauntlets down beside the legs. Show boots and entire armor, centered, no shield, sword, weapon or battle gear besides the garment."
+      }
+    },
+    {
+      "title": "death mold",
+      "page_id": 6073,
+      "media_id": 6941,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-death-mold.png",
+      "master_commit": "f69296e5df3bfa4f1752401e66e4dce80c075574",
+      "master_sha256": "56802fe7855766ecd3b92973f450291f3761f4e5a6d15172bd41f26731552635",
+      "master_blob": "c8453c20b5d52ca0aad581efcb6af278087af498",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1589 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil engraving, Leonardo-inspired hard graphite, short precise sepia hatching, clean crisp outlines. True transparent background and open spaces with margin, no page, labels, ambient haze, smudges or stray construction lines. Calm specimen pose, no violence, gore, weapons, injuries or franchise likeness. A compact ominous irregular mold colony, cauliflower-like branching fungal folds and minute capped nodules packed together over a torn-edged fungal mat. Make it recognizably a growth rather than an animal, no mouth, face, luminous color or spreading haze; show in shallow oblique natural-history close-up."
+      }
+    },
+    {
+      "title": "death quasit",
+      "page_id": 6012,
+      "media_id": 6946,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-death-quasit.png",
+      "master_commit": "f69296e5df3bfa4f1752401e66e4dce80c075574",
+      "master_sha256": "110e408dbc79fa17d2a695b901aa33f380655f961730c102f6b53f8492146ac5",
+      "master_blob": "66b97463504c676fbbfd28ef2e205f1869dcd4d2",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 5095 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil engraving, Leonardo-inspired hard graphite, short precise sepia hatching, clean crisp outlines. True transparent background and open spaces with margin, no page, labels, ambient haze, smudges or stray construction lines. Calm specimen pose, no violence, gore, weapons, injuries or franchise likeness. A tiny squat armored fantasy imp as a harmless bestiary specimen, standing on two bent feet, scallop-like natural shell plates at shoulder and chest, two little horns, a short expressive tail, open empty hands. Lively crouch but unarmed and not attacking. Softer face and silhouette distinct from larger monsters."
+      }
+    },
+    {
+      "title": "death watch beetle",
+      "page_id": 5897,
+      "media_id": 6945,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-death-watch-beetle.png",
+      "master_commit": "f69296e5df3bfa4f1752401e66e4dce80c075574",
+      "master_sha256": "6d948795f34a83d68e5539200f729fc8021218a73e4e5abe86708786a3b138c1",
+      "master_blob": "a823335eb317f74a3d956986ae607c65ab233f9d",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 10601 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil engraving, Leonardo-inspired hard graphite, short precise sepia hatching, clean crisp outlines. True transparent background and open spaces with margin, no page, labels, ambient haze, smudges or stray construction lines. Calm specimen pose, no violence, gore, weapons, injuries or franchise likeness. A giant deathwatch beetle based on the squat shape of real Xestobium, depicted as an enlarged single six-legged specimen, broad oval hard wing cases with subtle fine dotted hatching, hoodlike pronotum partly concealing its small tucked head, antennae visible, three-quarter view without wood or ground."
+      }
+    },
+    {
+      "title": "demilich",
+      "page_id": 6143,
+      "media_id": 6942,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-demilich.png",
+      "master_commit": "f69296e5df3bfa4f1752401e66e4dce80c075574",
+      "master_sha256": "69c302c46c80031d19678e5c13b1989ea53d3e507cb22fdba309bf0d78c054bf",
+      "master_blob": "3f9483b6e99d797966c92b75af78439d5bc638ff",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 59429 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil engraving, Leonardo-inspired hard graphite, short precise sepia hatching, clean crisp outlines. True transparent background and open spaces with margin, no page, labels, ambient haze, smudges or stray construction lines. Calm specimen pose, no violence, gore, weapons, injuries or franchise likeness. A suspended, fully dry ancient skull of a magical lich as an archaeological graphite study. Slight off-center turn, closed jaw and empty sockets with dark hatching, a weathered tiny diadem fitting against the bone, floating as a single crisp silhouette without haze. No flesh, blood or violence."
+      }
+    },
+    {
+      "title": "demonic quylthulg",
+      "page_id": 6063,
+      "media_id": 6944,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-demonic-quylthulg.png",
+      "master_commit": "f69296e5df3bfa4f1752401e66e4dce80c075574",
+      "master_sha256": "78dde6d5ae00520b6516bfb7202ec4f4d2c90cd564d9230c0df1dcae0d413870",
+      "master_blob": "bc6fa1f2f01ca3d852738c7fd833adb499a14960",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2171 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil engraving, Leonardo-inspired hard graphite, short precise sepia hatching, clean crisp outlines. True transparent background and open spaces with margin, no page, labels, ambient haze, smudges or stray construction lines. Calm specimen pose, no violence, gore, weapons, injuries or franchise likeness. An invented unmoving demon-summoning fantasy creature, compact asymmetrical mound of tightly packed scalloped lobes and ram-horn-like curled ridges growing as parts of its surface; full subject from three-quarter view, an organic mineral silhouette rather than skull or face, no trails, fog or scattered objects. Sepia only."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: death knight #5991, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: demonologist #5976, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -9584,16 +9698,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T02:00:57.517Z",
+    "verified_at": "2026-12-20T02:29:15.567Z",
     "pages": [
-      5921,
-      3019,
-      6068,
-      5744,
-      5625,
-      6083
+      5991,
+      6073,
+      6012,
+      5897,
+      6143,
+      6063
     ],
-    "art_commit": "a9527dc0fea26f623e05b86cf47f146c2b6e6a1d",
+    "art_commit": "f69296e5df3bfa4f1752401e66e4dce80c075574",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
