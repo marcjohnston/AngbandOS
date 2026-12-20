@@ -9607,10 +9607,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary pencil engraving, Leonardo-inspired hard graphite, short precise sepia hatching, clean crisp outlines. True transparent background and open spaces with margin, no page, labels, ambient haze, smudges or stray construction lines. Calm specimen pose, no violence, gore, weapons, injuries or franchise likeness. An invented unmoving demon-summoning fantasy creature, compact asymmetrical mound of tightly packed scalloped lobes and ram-horn-like curled ridges growing as parts of its surface; full subject from three-quarter view, an organic mineral silhouette rather than skull or face, no trails, fog or scattered objects. Sepia only."
       }
+    },
+    {
+      "title": "demonologist",
+      "page_id": 5976,
+      "media_id": 6955,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-demonologist.png",
+      "master_commit": "5268c0a632618435a75c9a53d919d19dd47550e1",
+      "master_sha256": "f3c19f001cedbb85c20ed3171d1d4e93d15acf5bff03fd3cc29b21ec5226fe16",
+      "master_blob": "e7a96a1811a93f227819d142ccfadf6267539d8b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1102 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary study in Renaissance hard graphite and warm sepia monochrome. Tight short hatching, clear contours, transparent empty surroundings, complete silhouette, generous margins. No baked parchment, frame, lettering, charcoal smudges, digital effects, weapons, gore, aggression or known film designs. A grave medieval fantasy scholar in a long hooded academic robe, heavy folds, dark shaded velvet rendered entirely with graphite, blank unclasped hands folded in front, sparse edging with an old geometric embroidery motif, shadowed neutral face, full standing figure. No color, as the article title does not specify one."
+      }
+    },
+    {
+      "title": "disenchanter bat",
+      "page_id": 5809,
+      "media_id": 6954,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-disenchanter-bat.png",
+      "master_commit": "5268c0a632618435a75c9a53d919d19dd47550e1",
+      "master_sha256": "9f237b16e49c5e6d6743b79fab7d781659d0dfbb6f94777307d2c5371c7fc0ac",
+      "master_blob": "93fa9eace596a6fb43453f819d24c1885273af34",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 1539 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary study in Renaissance hard graphite and warm sepia monochrome. Tight short hatching, clear contours, transparent empty surroundings, complete silhouette, generous margins. No baked parchment, frame, lettering, charcoal smudges, digital effects, weapons, gore, aggression or known film designs. An oversized cave bat in full outstretched gliding pose in three-quarter view, elongated ears, detailed wing ribs and semi-clear membrane highlighted with hard pencil; subtly angular folds surround the natural body without leaving the silhouette. No effects or scenery."
+      }
+    },
+    {
+      "title": "disenchanter eye",
+      "page_id": 5416,
+      "media_id": 6956,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-disenchanter-eye.png",
+      "master_commit": "5268c0a632618435a75c9a53d919d19dd47550e1",
+      "master_sha256": "c28daeca6aef7dae2697812d02837bfaf261187bf55f27774bc8aa998154f6a7",
+      "master_blob": "532474f08421602742d73baae9f632aad42ead7c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 974 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary study in Renaissance hard graphite and warm sepia monochrome. Tight short hatching, clear contours, transparent empty surroundings, complete silhouette, generous margins. No baked parchment, frame, lettering, charcoal smudges, digital effects, weapons, gore, aggression or known film designs. An original single magical floating eye: one clear circular pupil and finely ringed iris, enclosed in a carved-looking organic oval shell edged with short branching cracks like an etched thunderstone. Keep all branching lines within the shape, no separate reflections in space or anatomical gore."
+      }
+    },
+    {
+      "title": "disenchanter mold",
+      "page_id": 5546,
+      "media_id": 6953,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-disenchanter-mold.png",
+      "master_commit": "5268c0a632618435a75c9a53d919d19dd47550e1",
+      "master_sha256": "54402def707bbce14424b07b03754f5994976a5f46445a6d0a30cffdb203e151",
+      "master_blob": "10d34950feb8af2696a278c6b3b4998d6da81c6f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 17451 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary study in Renaissance hard graphite and warm sepia monochrome. Tight short hatching, clear contours, transparent empty surroundings, complete silhouette, generous margins. No baked parchment, frame, lettering, charcoal smudges, digital effects, weapons, gore, aggression or known film designs. A low clustered fantasy mold growth with thin upright stalks tipped with finely stippled pale spore globes, a tightly interwoven mat underneath and delicate curling fronds. Suggest luminosity with sparse hard-pencil highlights inside spore globes, no fog, glow effects or free-floating grain."
+      }
+    },
+    {
+      "title": "disenchanter worm mass",
+      "page_id": 6003,
+      "media_id": 6958,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-disenchanter-worm-mass.png",
+      "master_commit": "5268c0a632618435a75c9a53d919d19dd47550e1",
+      "master_sha256": "fcd7ecec8a3aed3159ed63c270d2db470a2b95424d7a78b96ffd8e1c8a72ffb2",
+      "master_blob": "77efc74e8762d95687aa9522e0aef48323ce4141",
+      "width": 1250,
+      "height": 1331,
+      "alpha": "Removed 2126 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary study in Renaissance hard graphite and warm sepia monochrome. Tight short hatching, clear contours, transparent empty surroundings, complete silhouette, generous margins. No baked parchment, frame, lettering, charcoal smudges, digital effects, weapons, gore, aggression or known film designs. A knotted colony of several segmented worms, sharply ridged bodies twisting upward into an asymmetric whirl, interlocked with precise vein-like lightning markings engraved into a couple of worm ridges. No separate sparks or surrounding objects; individual bent worm ends should be visible."
+      }
+    },
+    {
+      "title": "displacer beast",
+      "page_id": 5806,
+      "media_id": 6957,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-displacer-beast.png",
+      "master_commit": "5268c0a632618435a75c9a53d919d19dd47550e1",
+      "master_sha256": "f77123cdc1217b018056c6db63560baccbd98fcbc5b333190ca57d41ed4d993d",
+      "master_blob": "9c7a8c49dde515acbbe87acb9324fcea630da1fc",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 8990 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary study in Renaissance hard graphite and warm sepia monochrome. Tight short hatching, clear contours, transparent empty surroundings, complete silhouette, generous margins. No baked parchment, frame, lettering, charcoal smudges, digital effects, weapons, gore, aggression or known film designs. An original bestiary rendition of a big dusk-dark panther-like fantasy cat, in a relaxed walk with full tail and paws, and two soft organic club-ended tendrils curling up from the shoulders. Describe all ends as natural pad-like appendages, no tools or spikes. Use graphite hatching to model dark fur and separate the three curving forms."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: demonologist #5976, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: doombat #5910, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -9698,16 +9812,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T02:29:15.567Z",
+    "verified_at": "2026-12-20T02:58:53.359Z",
     "pages": [
-      5991,
-      6073,
-      6012,
-      5897,
-      6143,
-      6063
+      5976,
+      5809,
+      5416,
+      5546,
+      6003,
+      5806
     ],
-    "art_commit": "f69296e5df3bfa4f1752401e66e4dce80c075574",
+    "art_commit": "5268c0a632618435a75c9a53d919d19dd47550e1",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
