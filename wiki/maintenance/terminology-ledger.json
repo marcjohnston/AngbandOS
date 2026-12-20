@@ -1,0 +1,7225 @@
+{
+  "schema": 1,
+  "site": "259721002",
+  "environment": "wiki-qa",
+  "query": "vanilla",
+  "baseline_reported": 1572,
+  "inventory_total": 1557,
+  "inventory_pages": 16,
+  "captured_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "inventory_complete": false,
+  "prior_attempts": "Unverified; do not infer completion from search absence.",
+  "batch_size": 10,
+  "qa_hold": true,
+  "entries": [
+    {
+      "id": 1564,
+      "title": "Survival and Strategy",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1565,
+      "title": "Preparing for Your Adventure",
+      "publication_status": "publish",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1593,
+      "title": "Reading the Angband Screen",
+      "publication_status": "publish",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1645,
+      "title": "The Vision for AngbandOS",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1648,
+      "title": "AngbandOS Chronology",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1649,
+      "title": "The Angband Community",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1677,
+      "title": "Angband Variant Directory",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1678,
+      "title": "Game Reference",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1679,
+      "title": "Angband Catalog",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1707,
+      "title": "AngbandOS",
+      "publication_status": "publish",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1744,
+      "title": "Hengband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1747,
+      "title": "Gods",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1749,
+      "title": "Sil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1750,
+      "title": "Amulets",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1772,
+      "title": "Quests",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1773,
+      "title": "Light Sources",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1774,
+      "title": "Character Classes",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1780,
+      "title": "Bows and Launchers",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1783,
+      "title": "Ammunition",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1785,
+      "title": "Flasks and Fuel",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1786,
+      "title": "MAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1787,
+      "title": "Sil-Q",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1788,
+      "title": "Chests",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1789,
+      "title": "Steamband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1790,
+      "title": "FrogComposband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1801,
+      "title": "Abilities",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1802,
+      "title": "Books",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1803,
+      "title": "Gems and Metals",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1804,
+      "title": "Stores",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1805,
+      "title": "Races",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1806,
+      "title": "Digging Tools",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1860,
+      "title": "Wands",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1861,
+      "title": "Potions",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1862,
+      "title": "Food",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1863,
+      "title": "Staffs",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1864,
+      "title": "Rods",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1865,
+      "title": "Scrolls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1869,
+      "title": "OAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1875,
+      "title": "Rings",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1876,
+      "title": "Armor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1877,
+      "title": "Items",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1878,
+      "title": "Miscellaneous Objects",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1879,
+      "title": "Weapons",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1882,
+      "title": "NPPAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1888,
+      "title": "Fixed Artifacts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1889,
+      "title": "Ego Items",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1890,
+      "title": "Monsters",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1891,
+      "title": "Spells",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1909,
+      "title": "Ability Scores",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1930,
+      "title": "PWMAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1946,
+      "title": "Quickband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1955,
+      "title": "Entroband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 1979,
+      "title": "Inscriptions",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2000,
+      "title": "sCthangband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2058,
+      "title": "Gods",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2069,
+      "title": "Gumband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2072,
+      "title": "KAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2074,
+      "title": "Neoband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2075,
+      "title": "XAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2078,
+      "title": "Neo Angband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2080,
+      "title": "Zceband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2081,
+      "title": "Zaiband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2084,
+      "title": "AlexAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2086,
+      "title": "Multiband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2091,
+      "title": "Langband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2092,
+      "title": "PosBand",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2093,
+      "title": "PsiAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2094,
+      "title": "PziAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2097,
+      "title": "GWAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2103,
+      "title": "Adornment",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2104,
+      "title": "Devotion",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2105,
+      "title": "ESP",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2106,
+      "title": "Inertia",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2107,
+      "title": "Infravision",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2108,
+      "title": "Regeneration",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2109,
+      "title": "Resist Acid",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2110,
+      "title": "Resist Lightning",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2111,
+      "title": "Resistance",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2112,
+      "title": "Searching",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2113,
+      "title": "Slow Digestion",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2114,
+      "title": "Sustenance",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2115,
+      "title": "Teleportation",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2116,
+      "title": "The Magi",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2117,
+      "title": "Trickery",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2118,
+      "title": "Weaponmastery",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2119,
+      "title": "Wisdom",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2120,
+      "title": "Amulet of Carlammas",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2121,
+      "title": "Pendant of Ingwë",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2122,
+      "title": "Necklace of the Dwarves",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2123,
+      "title": "Elfstone ‘Elessar’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2124,
+      "title": "Jewel ‘Evenstar’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2127,
+      "title": "GSNband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2138,
+      "title": "V4",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2141,
+      "title": "Conglomoband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2158,
+      "title": "copper",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2429,
+      "title": "Fixed Artifacts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2430,
+      "title": "Random Artifacts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2431,
+      "title": "Ego Items",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2447,
+      "title": "Easyband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2450,
+      "title": "EricAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2463,
+      "title": "silver",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2464,
+      "title": "garnets",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2466,
+      "title": "sapphires",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2467,
+      "title": "opals",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2468,
+      "title": "gold",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2469,
+      "title": "emeralds",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2470,
+      "title": "rubies",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2471,
+      "title": "diamonds",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2472,
+      "title": "adamantite",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2473,
+      "title": "mithril",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2480,
+      "title": "Small Wooden Chest",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2481,
+      "title": "Large Wooden Chest",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2482,
+      "title": "Small Iron Chest",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2483,
+      "title": "Large Iron Chest",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2484,
+      "title": "Small Steel Chest",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2485,
+      "title": "Large Steel Chest",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2486,
+      "title": "Flask of Oil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2551,
+      "title": "D11Angband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2648,
+      "title": "Rounded Pebble",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2649,
+      "title": "Mithril Shot",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2650,
+      "title": "Iron Shot",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2651,
+      "title": "Arrow",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2652,
+      "title": "Mithril Arrow",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2653,
+      "title": "Seeker Arrow",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2654,
+      "title": "Seeker Bolt",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2655,
+      "title": "Bolt",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2656,
+      "title": "Mithril Bolt",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2662,
+      "title": "Polearms",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2663,
+      "title": "Swords",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2665,
+      "title": "Hafted Weapons",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2671,
+      "title": "Boots",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2672,
+      "title": "Shields",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2673,
+      "title": "Crowns",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2674,
+      "title": "Helms",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2675,
+      "title": "Gloves",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2676,
+      "title": "Cloaks",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2677,
+      "title": "Hard Armor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2678,
+      "title": "Arcane Books",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2679,
+      "title": "Dragon Armor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2680,
+      "title": "Soft Armor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2681,
+      "title": "Shadow Books",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2682,
+      "title": "Divine Books",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2683,
+      "title": "Nature Books",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2689,
+      "title": "Mushrooms",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2700,
+      "title": "GilAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2708,
+      "title": "FAQ",
+      "publication_status": "publish",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2727,
+      "title": "Sling",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2731,
+      "title": "Short Bow",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2732,
+      "title": "Long Bow",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2733,
+      "title": "Light Crossbow",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2734,
+      "title": "Heavy Crossbow",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2735,
+      "title": "Short Bow of Amrod",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2736,
+      "title": "Short Bow of Amras",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2737,
+      "title": "Long Bow ‘Belthronding’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2738,
+      "title": "Long Bow of Bard",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2739,
+      "title": "Light Crossbow ‘Cubragol’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2740,
+      "title": "Heavy Crossbow of Umbar",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2791,
+      "title": "Shovel",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2792,
+      "title": "Pick",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2793,
+      "title": "Mattock",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2794,
+      "title": "Pick of Erebor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2795,
+      "title": "Mattock of Náin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2827,
+      "title": "Wooden Torch",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2828,
+      "title": "Lantern",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2829,
+      "title": "Phial of Galadriel",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2830,
+      "title": "Star of Elendil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2831,
+      "title": "Arkenstone of Thráin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2890,
+      "title": "Chocolate Angband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2893,
+      "title": "Ring of Searching",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2894,
+      "title": "Ring of Intelligence",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2895,
+      "title": "Ring of Strength",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2896,
+      "title": "Ring of Dexterity",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2897,
+      "title": "Ring of Constitution",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2898,
+      "title": "Ring of Speed",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2899,
+      "title": "Ring of Flames",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2900,
+      "title": "Ring of Bodykeeping",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2901,
+      "title": "Ring of Resist Poison",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2902,
+      "title": "Ring of Resist Fire and Cold",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2903,
+      "title": "Ring of Light",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2904,
+      "title": "Ring of Soulkeeping",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2905,
+      "title": "Ring of Ice",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2906,
+      "title": "Ring of Slaying",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2907,
+      "title": "Ring of Lightning",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2908,
+      "title": "Ring of Damage",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2909,
+      "title": "Ring of Accuracy",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2910,
+      "title": "Ring of Acid",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2911,
+      "title": "Ring of Protection",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2912,
+      "title": "Ring of Reckless Attacks",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2913,
+      "title": "Ring of Open Wounds",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2914,
+      "title": "Ring of Teleportation",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2915,
+      "title": "Ring of Escaping",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2916,
+      "title": "Ring of the Mouse",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2917,
+      "title": "Ring of the Dog",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2918,
+      "title": "Ring of Digging",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2919,
+      "title": "Ring of Slow Digestion",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2920,
+      "title": "Ring of See Invisible",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2921,
+      "title": "Ring of Free Action",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2922,
+      "title": "Ring of Feather Falling",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2923,
+      "title": "Ring of Barahir",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2924,
+      "title": "Ring of Firmament ‘Vilya’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2925,
+      "title": "Ring of Fire ‘Narya’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2926,
+      "title": "Ring of Power ‘The One Ring’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2927,
+      "title": "Band of Tulkas",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2928,
+      "title": "Ring of Adamant ‘Nenya’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2942,
+      "title": "Iron Crown",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2943,
+      "title": "Massive Iron Crown of Morgoth",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2944,
+      "title": "Iron Crown of Berúthiel",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2945,
+      "title": "Golden Crown of Gondor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2947,
+      "title": "Golden Crown",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2949,
+      "title": "Jewel Encrusted Crown",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2950,
+      "title": "Jewel Encrusted Crown of Númenor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2969,
+      "title": "Dagger",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2970,
+      "title": "Main Gauche",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2971,
+      "title": "Cutlass",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2972,
+      "title": "Scimitar",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2973,
+      "title": "Short Sword",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2974,
+      "title": "Rapier",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2975,
+      "title": "Tulwar",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2976,
+      "title": "Broad Sword",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2977,
+      "title": "Long Sword",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2978,
+      "title": "Katana",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2979,
+      "title": "Zweihander",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2980,
+      "title": "Blade of Chaos",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2981,
+      "title": "Executioner&#8217;s Sword",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2982,
+      "title": "Bastard Sword",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2983,
+      "title": "GSN2band",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 2984,
+      "title": "Jackalband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3017,
+      "title": "red mold",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3018,
+      "title": "crow of Durthang",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3019,
+      "title": "cutpurse",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3020,
+      "title": "Wolf-Sauron",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3021,
+      "title": "potion mimic",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3022,
+      "title": "great crystal drake",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3052,
+      "title": "Pair of Leather Sandals",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3053,
+      "title": "Pair of Steel Shod Boots",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3054,
+      "title": "Pair of Leather Boots",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3055,
+      "title": "Pair of Iron Shod Boots",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3056,
+      "title": "Pair of Mithril Shod Boots",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3057,
+      "title": "Pair of Ethereal Slippers",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3058,
+      "title": "Pair of Leather Boots ‘Dal-i-thalion’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3059,
+      "title": "Pair of Leather Boots of Fëanor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3060,
+      "title": "Pair of Mithril Shod Boots ‘Stormwalker’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3061,
+      "title": "Pair of Steel Shod Boots of Thrór",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3062,
+      "title": "Pair of Leather Boots of Radagast",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3063,
+      "title": "Pair of Leather Boots of Wormtongue",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3162,
+      "title": "Elven Cloak",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3163,
+      "title": "Ethereal Cloak",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3164,
+      "title": "Cloak",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3165,
+      "title": "Fur Cloak",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3188,
+      "title": "Cloak of Thorongil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3189,
+      "title": "Cloak ‘Colluin’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3190,
+      "title": "Cloak ‘Holcolleth’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3191,
+      "title": "Cloak of Thingol",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3192,
+      "title": "Cloak ‘Colannon’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3193,
+      "title": "Elven Cloak of Lúthien",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3194,
+      "title": "Ethereal Cloak of Tuor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3195,
+      "title": "Eband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3229,
+      "title": "Cryptband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3264,
+      "title": "Robe",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3265,
+      "title": "Soft Leather Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3266,
+      "title": "Studded Leather Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3267,
+      "title": "Hard Leather Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3268,
+      "title": "Leather Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3269,
+      "title": "Soft Leather Armour ‘Hithlomir’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3270,
+      "title": "Hard Leather Armour of Himring",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3271,
+      "title": "Leather Scale Mail ‘Thalkettoth’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3304,
+      "title": "Blue Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3305,
+      "title": "Multi-Hued Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3333,
+      "title": "Iso-PernAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3348,
+      "title": "Red Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3349,
+      "title": "White Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3350,
+      "title": "Green Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3351,
+      "title": "Black Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3352,
+      "title": "Gold Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3387,
+      "title": "Power Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3388,
+      "title": "Law Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3389,
+      "title": "Chaos Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3390,
+      "title": "Shining Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3391,
+      "title": "Balance Dragon Scale Mail ‘Mediator’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3392,
+      "title": "Balance Dragon Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3393,
+      "title": "Multi-Hued Dragon Scale Mail ‘Razorback’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3394,
+      "title": "Power Dragon Scale Mail ‘Bladeturner’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3411,
+      "title": "SillyBand",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3431,
+      "title": "Set of Alchemist&#8217;s Gloves",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3432,
+      "title": "Set of Mithril Gauntlets",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3433,
+      "title": "Set of Gauntlets",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3434,
+      "title": "Set of Caestus",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3435,
+      "title": "Set of Leather Gloves",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3436,
+      "title": "Set of Leather Gloves ‘Cambeleg’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3437,
+      "title": "Set of Gauntlets ‘Pauraegen’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3438,
+      "title": "Set of Gauntlets ‘Paurnimmen’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3439,
+      "title": "Set of Gauntlets ‘Paurhach’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3440,
+      "title": "Set of Leather Gloves ‘Cammithrim’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3441,
+      "title": "Set of Gauntlets ‘Camlost’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3442,
+      "title": "Set of Gauntlets ‘Paurnen’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3443,
+      "title": "Set of Caestus of Fingolfin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3444,
+      "title": "Set of Gauntlets of Eöl",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3495,
+      "title": "Hard Leather Cap",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3496,
+      "title": "Hard Leather Cap of Thranduil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3497,
+      "title": "Metal Cap",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3498,
+      "title": "Iron Helm",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3499,
+      "title": "Steel Helm",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3500,
+      "title": "Metal Cap of Thengel",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3501,
+      "title": "Iron Helm of Dor-Lómin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3502,
+      "title": "Metal Cap of Celebrimbor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3503,
+      "title": "Iron Helm of Gorlim",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3504,
+      "title": "Iron Helm ‘Holhenneth’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3505,
+      "title": "Steel Helm of Hammerhand",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3541,
+      "title": "NuAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3580,
+      "title": "Small Metal Shield",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3581,
+      "title": "Wicker Shield",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3582,
+      "title": "Wicker Shield of Elros",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3583,
+      "title": "Knight&#8217;s Shield",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3584,
+      "title": "Leather Shield",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3585,
+      "title": "Mithril Shield",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3586,
+      "title": "Large Metal Shield",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3587,
+      "title": "Small Metal Shield of Thorin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3588,
+      "title": "Leather Shield of Celegorm",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3589,
+      "title": "Large Metal Shield of Anárion",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3590,
+      "title": "Knight&#8217;s Shield of Eärendil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3591,
+      "title": "Mithril Shield of Gil-galad",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3592,
+      "title": "Leather Shield of the Haradrim",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3628,
+      "title": "Prfnoff’s Angband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3669,
+      "title": "Chain Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3670,
+      "title": "Metal Scale Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3671,
+      "title": "Augmented Chain Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3672,
+      "title": "Metal Brigandine Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3673,
+      "title": "Bar Chain Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3674,
+      "title": "Metal Lamellar Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3675,
+      "title": "Partial Plate Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3676,
+      "title": "Full Plate Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3677,
+      "title": "Mithril Plate Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3678,
+      "title": "Augmented Chain Mail of Caspanion",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3679,
+      "title": "Adamantite Plate Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3680,
+      "title": "Chain Mail of Arvedui",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3681,
+      "title": "Mithril Chain Mail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3682,
+      "title": "Ribbed Plate Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3683,
+      "title": "Full Plate Armour of Isildur",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3684,
+      "title": "Metal Brigandine Armour of the Rohirrim",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3685,
+      "title": "Adamantite Plate Mail ‘Soulkeeper’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3686,
+      "title": "Mithril Chain Mail ‘Belegennon’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3687,
+      "title": "Mithril Plate Mail of Celeborn",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3755,
+      "title": "Hard Biscuit",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3756,
+      "title": "Slime Mold",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3757,
+      "title": "Handful of Dried Fruits",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3758,
+      "title": "Apple",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3759,
+      "title": "Honey-cake",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3760,
+      "title": "Ration of Food",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3761,
+      "title": "Scrap of Flesh",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3762,
+      "title": "Slice of Meat",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3763,
+      "title": "Pint of Fine Wine",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3764,
+      "title": "Flask of Whisky",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3765,
+      "title": "Mushroom of Second Sight",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3766,
+      "title": "Sip of Miruvor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3767,
+      "title": "Draught of the Ents",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3768,
+      "title": "Piece of Elvish Waybread",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3769,
+      "title": "Mushroom of Fast Recovery",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3770,
+      "title": "Swig of Orcish Liquor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3771,
+      "title": "Mushroom of Clear Mind",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3772,
+      "title": "Mushroom of Vigor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3773,
+      "title": "Mushroom of Emergency",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3774,
+      "title": "Mushroom of Terror",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3775,
+      "title": "Mushroom of Sprinting",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3776,
+      "title": "Mushroom of Stoneskin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3778,
+      "title": "Mushroom of Debility",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3779,
+      "title": "Mushroom of Purging",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3780,
+      "title": "Mushroom of Shadows",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3876,
+      "title": "Strength",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3877,
+      "title": "Wisdom",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3878,
+      "title": "Dexterity",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3879,
+      "title": "Intelligence",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3880,
+      "title": "Constitution",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3929,
+      "title": "Nangband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3980,
+      "title": "Attacks and Knowledge",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3981,
+      "title": "Wizard&#8217;s Tome of Power",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3982,
+      "title": "First Spells",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3983,
+      "title": "Arcane Control",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3984,
+      "title": "Magical Defences",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3985,
+      "title": "Lesser Charms",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3986,
+      "title": "Nature Craft",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3987,
+      "title": "Creature Dominion",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3988,
+      "title": "Gifts of Nature",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3989,
+      "title": "Wild Forces",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3990,
+      "title": "Novice&#8217;s Handbook",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3991,
+      "title": "Healing and Sanctuary",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3992,
+      "title": "Cleansing Power",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3993,
+      "title": "Battle Blessings",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3994,
+      "title": "Wrath of the Valar",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3995,
+      "title": "Into the Shadows",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3996,
+      "title": "Corruption of Spirit",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3997,
+      "title": "Dark Rituals",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3998,
+      "title": "Deadly Powers",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 3999,
+      "title": "Fear and Torment",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4061,
+      "title": "Charisma",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4062,
+      "title": "Haggling",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4188,
+      "title": "Dungeons",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4189,
+      "title": "Towns",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4190,
+      "title": "The Dungeon",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4191,
+      "title": "Vaults",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4193,
+      "title": "Town",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4215,
+      "title": "CyAngband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4343,
+      "title": "Potion of Intelligence",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4344,
+      "title": "Potion of Strength",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4345,
+      "title": "Potion of Constitution",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4346,
+      "title": "Potion of Augmentation",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4347,
+      "title": "Potion of Wisdom",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4348,
+      "title": "Potion of Dexterity",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4349,
+      "title": "Potion of Experience",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4350,
+      "title": "Potion of *Healing*",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4351,
+      "title": "Potion of Cure Serious Wounds",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4352,
+      "title": "Potion of Cure Light Wounds",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4353,
+      "title": "Potion of Healing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4354,
+      "title": "Potion of Cure Critical Wounds",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4355,
+      "title": "Potion of Intellect",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4356,
+      "title": "Potion of Restore Life Levels",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4357,
+      "title": "Potion of Life",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4358,
+      "title": "Potion of Brawn",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4359,
+      "title": "Potion of Neutralize Poison",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4360,
+      "title": "Potion of Restore Mana",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4361,
+      "title": "Potion of Contemplation",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4362,
+      "title": "Potion of Toughness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4363,
+      "title": "Potion of Nimbleness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4364,
+      "title": "Potion of Enlightenment",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4365,
+      "title": "Potion of Speed",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4366,
+      "title": "Potion of *Enlightenment*",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4367,
+      "title": "Potion of Heroism",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4368,
+      "title": "Potion of Berserk Strength",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4369,
+      "title": "Potion of Resist Heat",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4370,
+      "title": "Potion of Resist Poison",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4371,
+      "title": "Potion of Boldness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4372,
+      "title": "Potion of Resist Cold",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4373,
+      "title": "Potion of True Seeing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4374,
+      "title": "Potion of Confusion",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4375,
+      "title": "Potion of Slime Mold Juice",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4376,
+      "title": "Potion of Infravision",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4377,
+      "title": "Potion of Sleep",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4378,
+      "title": "Potion of Blindness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4379,
+      "title": "Potion of Slowness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4380,
+      "title": "Potion of Poison",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4381,
+      "title": "Potion of Salt Water",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4440,
+      "title": "Scroll of Phase Door",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4441,
+      "title": "Scroll of Teleportation",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4442,
+      "title": "Scroll of Teleport Level",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4443,
+      "title": "Scroll of Enchant Weapon To-Hit",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4444,
+      "title": "Scroll of Magic Mapping",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4445,
+      "title": "Scroll of Identify Rune",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4446,
+      "title": "Scroll of Treasure Detection",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4447,
+      "title": "Scroll of Detect Invisible",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4448,
+      "title": "Scroll of Enchant Weapon To-Dam",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4449,
+      "title": "Scroll of *Enchant Weapon*",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4450,
+      "title": "Scroll of Summon Undead",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4451,
+      "title": "Scroll of Enchant Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4452,
+      "title": "Scroll of *Enchant Armour*",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4453,
+      "title": "Scroll of *Remove Curse*",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4454,
+      "title": "Scroll of Summon Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4455,
+      "title": "Scroll of Remove Curse",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4456,
+      "title": "Scroll of Acquirement",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4457,
+      "title": "Scroll of *Acquirement*",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4458,
+      "title": "Scroll of Dispel Undead",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4459,
+      "title": "Scroll of Banishment",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4460,
+      "title": "Scroll of Remove Hunger",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4461,
+      "title": "Scroll of Mass Banishment",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4462,
+      "title": "Scroll of Word of Recall",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4463,
+      "title": "Scroll of Light",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4464,
+      "title": "Scroll of Recharging",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4465,
+      "title": "Scroll of Blessing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4466,
+      "title": "Scroll of Door Destruction",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4467,
+      "title": "Scroll of Deep Descent",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4468,
+      "title": "Scroll of Holy Chant",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4469,
+      "title": "Scroll of Holy Prayer",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4470,
+      "title": "Scroll of Protection from Evil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4471,
+      "title": "Scroll of Monster Confusion",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4472,
+      "title": "Scroll of Rune of Protection",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4473,
+      "title": "Scroll of *Destruction*",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4474,
+      "title": "Scroll of Trap Creation",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4475,
+      "title": "Scroll of Aggravate Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4476,
+      "title": "Scroll of Darkness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4477,
+      "title": "Scroll of Curse Armour",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4478,
+      "title": "Scroll of Curse Weapon",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4576,
+      "title": "Wand of Lightning Bolts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4577,
+      "title": "Wand of Magic Missile",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4578,
+      "title": "Wand of Frost Bolts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4579,
+      "title": "Wand of Lightning Balls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4580,
+      "title": "Wand of Cold Balls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4581,
+      "title": "Wand of Acid Bolts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4582,
+      "title": "Wand of Stinking Cloud",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4583,
+      "title": "Wand of Fire Bolts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4584,
+      "title": "Wand of Fire Balls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4585,
+      "title": "Wand of Slow Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4586,
+      "title": "Wand of Acid Balls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4587,
+      "title": "Wand of Hold Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4588,
+      "title": "Wand of Light",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4589,
+      "title": "Wand of Confuse Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4590,
+      "title": "Wand of Stun Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4591,
+      "title": "Wand of Scare Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4592,
+      "title": "Wand of Stone to Mud",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4593,
+      "title": "Wand of Darkness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4594,
+      "title": "Wand of Teleport Other",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4595,
+      "title": "Wand of Disable Traps",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4596,
+      "title": "Wand of Polymorph",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4597,
+      "title": "Wand of Dragon&#8217;s Flame",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4598,
+      "title": "Wand of Clone Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4599,
+      "title": "Wand of Wonder",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4600,
+      "title": "Wand of Dragon&#8217;s Frost",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4601,
+      "title": "Wand of Dragon&#8217;s Breath",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4602,
+      "title": "Wand of Drain Life",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4603,
+      "title": "Wand of Heal Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4604,
+      "title": "Wand of Haste Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4605,
+      "title": "Wand of Annihilation",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4679,
+      "title": "Touhou Angband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4760,
+      "title": "Rod of Treasure Location",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4761,
+      "title": "Rod of Detection",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4762,
+      "title": "Rod of Fire Bolts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4763,
+      "title": "Rod of Probing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4764,
+      "title": "Rod of Magic Mapping",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4765,
+      "title": "Rod of Frost Bolts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4766,
+      "title": "Rod of Acid Bolts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4767,
+      "title": "Rod of Cold Balls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4768,
+      "title": "Rod of Fire Balls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4769,
+      "title": "Rod of Lightning Bolts",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4770,
+      "title": "Rod of Lightning Balls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4771,
+      "title": "Rod of Acid Balls",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4772,
+      "title": "Rod of Curing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4773,
+      "title": "Rod of Slow Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4774,
+      "title": "Rod of Hold Monster",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4775,
+      "title": "Rod of Healing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4777,
+      "title": "Rod of Polymorph",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4778,
+      "title": "Rod of Restoration",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4779,
+      "title": "Rod of Teleport Other",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4780,
+      "title": "Rod of Drain Life",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4781,
+      "title": "Rod of Disable Traps",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4782,
+      "title": "Rod of Speed",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4783,
+      "title": "Rod of Recall",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4784,
+      "title": "Rod of Light",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4785,
+      "title": "Rod of Illumination",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4797,
+      "title": "Staff of Summoning",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4798,
+      "title": "Staff of Darkness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4799,
+      "title": "Staff of Haste Monsters",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4800,
+      "title": "Staff of Sleep Monsters",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4801,
+      "title": "Staff of Earthquakes",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4802,
+      "title": "Staff of Slow Monsters",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4803,
+      "title": "Staff of *Destruction*",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4804,
+      "title": "Staff of Confuse Monsters",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4805,
+      "title": "Staff of Detect Evil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4806,
+      "title": "Staff of Curing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4807,
+      "title": "Staff of Healing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4808,
+      "title": "Staff of Detect Invisible",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4809,
+      "title": "Staff of Cure Light Wounds",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4810,
+      "title": "Staff of Banishment",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4811,
+      "title": "Staff of Dispel Evil",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4812,
+      "title": "Staff of Mapping",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4813,
+      "title": "Staff of Power",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4814,
+      "title": "Staff of Holiness",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4815,
+      "title": "Staff of Light",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4816,
+      "title": "Staff of Teleportation",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4817,
+      "title": "Staff of the Magi",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4818,
+      "title": "Staff of Remove Curse",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4819,
+      "title": "Staff of Speed",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4820,
+      "title": "Staff of Starlight",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4832,
+      "title": "Dagger ‘Angrist’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4833,
+      "title": "Dagger ‘Narthanc’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4834,
+      "title": "Dagger of Rilia",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4835,
+      "title": "Dagger ‘Dethanc’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4836,
+      "title": "Dagger ‘Nimthanc’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4837,
+      "title": "Dagger ‘Belangil’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4838,
+      "title": "Rapier ‘Careth Asdriag’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4839,
+      "title": "Main Gauche of Azaghâl",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4840,
+      "title": "Rapier ‘Forasgil’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4841,
+      "title": "Main Gauche of Maedhros",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4842,
+      "title": "Short Sword ‘Sting’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4843,
+      "title": "Long Sword ‘Ringil’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4844,
+      "title": "Scimitar ‘Haradekket’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4845,
+      "title": "Short Sword ‘Dagmor’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4846,
+      "title": "Cutlass ‘Gondricam’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4847,
+      "title": "Long Sword ‘Anguirel’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4848,
+      "title": "Long Sword ‘Andúril’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4849,
+      "title": "Broad Sword ‘Glamdring’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4850,
+      "title": "Broad Sword ‘Aranrúth’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4851,
+      "title": "Long Sword ‘Elvagil’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4852,
+      "title": "Broad Sword ‘Aeglin’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4853,
+      "title": "Bastard Sword ‘Calris’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4854,
+      "title": "Broad Sword ‘Orcrist’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4855,
+      "title": "Katana ‘Aglarang’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4856,
+      "title": "Bastard Sword of Éowyn",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4857,
+      "title": "Zweihander ‘Gurthang’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4858,
+      "title": "Blade of Chaos ‘Doomcaller’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4859,
+      "title": "Zweihander ‘Zarcuthra’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4860,
+      "title": "Executioner&#8217;s Sword ‘Crisdurian’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4861,
+      "title": "Zweihander ‘Mormegil’",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4873,
+      "title": "Ball-and-Chain",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4874,
+      "title": "Whip",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4875,
+      "title": "Mace",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4876,
+      "title": "Two-Handed Great Flail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4877,
+      "title": "Flail",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4878,
+      "title": "Throwing Hammer",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4879,
+      "title": "Quarterstaff",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4880,
+      "title": "Morning Star",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4881,
+      "title": "Lead-Filled Mace",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4882,
+      "title": "War Hammer",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4883,
+      "title": "Whip of Gothmog",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4884,
+      "title": "Maul",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4885,
+      "title": "Great Hammer",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4886,
+      "title": "Mace of Disruption",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4887,
+      "title": "Ball-and-Chain of Fundin Bluecloak",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4888,
+      "title": "Flail &#8216;Totila&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4889,
+      "title": "Morning Star &#8216;Bloodspike&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4890,
+      "title": "Morning Star &#8216;Firestar&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4891,
+      "title": "Two-Handed Great Flail &#8216;Thunderfist&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4892,
+      "title": "Mace &#8216;Taratol&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4893,
+      "title": "Quarterstaff &#8216;Eriril&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4894,
+      "title": "Quarterstaff &#8216;Nar-i-vagil&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4895,
+      "title": "Great Hammer of Aulë",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4896,
+      "title": "Mighty Hammer &#8216;Grond&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4897,
+      "title": "Quarterstaff of Olórin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4898,
+      "title": "Lead-Filled Mace &#8216;Turmil&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4899,
+      "title": "Mace of Disruption &#8216;Deathwreaker&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4924,
+      "title": "Awl-Pike",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4925,
+      "title": "Spear",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4926,
+      "title": "Trident",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4927,
+      "title": "Beaked Axe",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4928,
+      "title": "Halberd",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4929,
+      "title": "Battle Axe",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4930,
+      "title": "Broad Axe",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4931,
+      "title": "Throwing Axe",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4932,
+      "title": "Pike",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4933,
+      "title": "Lochaber Axe",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4934,
+      "title": "Spear of Oromë",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4935,
+      "title": "Lance",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4936,
+      "title": "Scythe",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4937,
+      "title": "Glaive",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4938,
+      "title": "Great Axe",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4939,
+      "title": "Spear &#8216;Aiglos&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4940,
+      "title": "Scythe of Slicing",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4941,
+      "title": "Lucerne Hammer",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4942,
+      "title": "Trident of Wrath",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4943,
+      "title": "Spear of Melkor",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4944,
+      "title": "Spear &#8216;Nimloth&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4945,
+      "title": "Beaked Axe of Théoden",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4946,
+      "title": "Halberd &#8216;Osondir&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4947,
+      "title": "Trident of Ulmo",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4948,
+      "title": "Pike &#8216;Til-i-arc&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4949,
+      "title": "Broad Axe &#8216;Barukkheled&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4950,
+      "title": "Beaked Axe of Húrin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4951,
+      "title": "Battle Axe of Balli Stonehand",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4952,
+      "title": "Lochaber Axe &#8216;Mundwine&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4953,
+      "title": "Great Axe of Durin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4954,
+      "title": "Battle Axe &#8216;Lotharang&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4955,
+      "title": "Great Axe of Eönwë",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4956,
+      "title": "Scythe &#8216;Avavir&#8217;",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4957,
+      "title": "Glaive of Pain",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4958,
+      "title": "Lance of the Eorlingas",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4974,
+      "title": "Tactical Angband",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 4999,
+      "title": "Magic Missile (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5000,
+      "title": "Light Room (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5001,
+      "title": "Find Traps, Doors &#038; Stairs (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5002,
+      "title": "Phase Door (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5003,
+      "title": "Detect Monsters (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5004,
+      "title": "Recharging (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5005,
+      "title": "Electric Arc (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5006,
+      "title": "Fire Ball (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5007,
+      "title": "Treasure Detection (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5008,
+      "title": "Identify Rune (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5009,
+      "title": "Acid Spray (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5010,
+      "title": "Frost Bolt (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5011,
+      "title": "Reveal Monsters (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5012,
+      "title": "Teleport Self (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5013,
+      "title": "Disable Traps, Destroy Doors (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5014,
+      "title": "Teleport Other (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5015,
+      "title": "Fox Form (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5016,
+      "title": "Remove Hunger (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5017,
+      "title": "Detect Life (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5018,
+      "title": "Slow Monster (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5019,
+      "title": "Stinking Cloud (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5020,
+      "title": "Confuse Monster (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5021,
+      "title": "Turn Stone to Mud (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5022,
+      "title": "Cure Poison (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5023,
+      "title": "Earth Rising (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5024,
+      "title": "Resist Poison (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5025,
+      "title": "Sense Surroundings (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5026,
+      "title": "Lightning Strike (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5027,
+      "title": "Trance (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5028,
+      "title": "Mass Sleep (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5029,
+      "title": "Tremor (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5030,
+      "title": "Bear Form (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5031,
+      "title": "Eagle&#8217;s Flight (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5032,
+      "title": "Become Pukel-man (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5033,
+      "title": "Haste Self (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5034,
+      "title": "Rift (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5035,
+      "title": "Revitalize (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5036,
+      "title": "Rapid Regeneration (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5037,
+      "title": "Meteor Swarm (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5038,
+      "title": "Herbal Curing (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5039,
+      "title": "River of Lightning (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5040,
+      "title": "Ice Storm (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5041,
+      "title": "Volcanic Eruption (Druid)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5046,
+      "title": "Tap Magical Energy (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5047,
+      "title": "Resistance (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5048,
+      "title": "Mana Channel (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5049,
+      "title": "Dimension Door (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5050,
+      "title": "Teleport Level (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5051,
+      "title": "Mana Bolt (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5052,
+      "title": "Door Creation (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5053,
+      "title": "Detection (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5065,
+      "title": "Thrust Away (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5066,
+      "title": "Mana Storm (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5067,
+      "title": "Mass Banishment (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5068,
+      "title": "Explosion (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5069,
+      "title": "Banishment (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5070,
+      "title": "Shock Wave (Mage)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5081,
+      "title": "Nether Bolt (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5082,
+      "title": "Sense Invisible (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5083,
+      "title": "Create Darkness (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5084,
+      "title": "Read Minds (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5085,
+      "title": "Tap Unlife (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5086,
+      "title": "Bat Form (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5087,
+      "title": "Shadow Shift (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5088,
+      "title": "Crush (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5089,
+      "title": "Sleep Evil (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5090,
+      "title": "Vampire Strike (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5091,
+      "title": "Disenchant (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5092,
+      "title": "Frighten (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5093,
+      "title": "Warg Form (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5094,
+      "title": "Dispel Life (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5095,
+      "title": "Dark Spear (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5096,
+      "title": "Annihilate (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5097,
+      "title": "Grond&#8217;s Blow (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5098,
+      "title": "Banish Spirits (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5099,
+      "title": "Unleash Chaos (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5100,
+      "title": "Fume of Mordor (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5101,
+      "title": "Vampire Form (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5102,
+      "title": "Storm of Darkness (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5103,
+      "title": "Zone of Unmagic (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5104,
+      "title": "Power Sacrifice (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5105,
+      "title": "Command (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5106,
+      "title": "Curse (Necromancer)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5119,
+      "title": "Call Light (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5120,
+      "title": "Detect Evil (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5121,
+      "title": "Orb of Draining (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5122,
+      "title": "Bless (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5123,
+      "title": "Minor Healing (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5124,
+      "title": "Heroism (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5125,
+      "title": "Sense Invisible (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5126,
+      "title": "Dispel Undead (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5127,
+      "title": "Spear of Light (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5128,
+      "title": "Dispel Evil (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5129,
+      "title": "Remembrance (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5130,
+      "title": "Portal (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5133,
+      "title": "Protection from Evil (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5134,
+      "title": "Remove Curse (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5135,
+      "title": "Word of Recall (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5136,
+      "title": "Healing (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5137,
+      "title": "Clairvoyance (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5138,
+      "title": "Restoration (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5139,
+      "title": "Smite Evil (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5140,
+      "title": "Enchant Armour (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5141,
+      "title": "Enchant Weapon (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5142,
+      "title": "Demon Bane (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5143,
+      "title": "Glyph of Warding (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5144,
+      "title": "Light of Manwë (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5145,
+      "title": "Banish Evil (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5146,
+      "title": "Holy Word (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5147,
+      "title": "Spear of Oromë (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5148,
+      "title": "Word of Destruction (Priest)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5163,
+      "title": "Detect Monsters (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5164,
+      "title": "Detect Stairs (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5165,
+      "title": "Recharging (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5166,
+      "title": "Phase Door (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5167,
+      "title": "Object Detection (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5168,
+      "title": "Reveal Monsters (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5169,
+      "title": "Teleport Level (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5170,
+      "title": "Teleport Other (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5171,
+      "title": "Teleport Self (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5172,
+      "title": "Hit and Run (Rogue)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5187,
+      "title": "filthy street urchin",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5188,
+      "title": "Farmer Maggot",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5189,
+      "title": "scrawny cat",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5190,
+      "title": "scruffy little dog",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5191,
+      "title": "pitiful-looking beggar",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5192,
+      "title": "blubbering idiot",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5193,
+      "title": "boil-covered wretch",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5194,
+      "title": "village idiot",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5195,
+      "title": "mangy-looking leper",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5196,
+      "title": "squint-eyed rogue",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5197,
+      "title": "aimless-looking merchant",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5198,
+      "title": "singing, happy drunk",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5199,
+      "title": "Father Christmas",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5200,
+      "title": "mean-looking mercenary",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5201,
+      "title": "battle-scarred veteran",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5202,
+      "title": "red-hatted elf",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5205,
+      "title": "Bless (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5206,
+      "title": "Detect Evil (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5207,
+      "title": "Minor Healing (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5208,
+      "title": "Remove Curse (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5209,
+      "title": "Heroism (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5210,
+      "title": "Call Light (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5211,
+      "title": "Protection from Evil (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5212,
+      "title": "Sense Invisible (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5213,
+      "title": "Word of Recall (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5214,
+      "title": "Healing (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    },
+    {
+      "id": 5215,
+      "title": "Clairvoyance (Paladin)",
+      "publication_status": "draft",
+      "state": "pending",
+      "original_hash": null,
+      "corrected_hash": null,
+      "verified_at": null
+    }
+  ]
+}
