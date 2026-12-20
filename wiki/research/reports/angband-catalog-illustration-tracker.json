@@ -9265,10 +9265,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary figure study in Leonardo-inspired hard graphite and sepia, tight short crosshatching, dark clear outlines, pale restrained highlights and true transparent exterior. Include whole figure and clear margins. No parchment, stray marks, labels, digital glow, combat, gore or weapons. A small irregular heap of somewhat precious old faceted fantasy coins, ridged edges and simple blank medallion faces, walking on a set of tiny beetle-like legs peeking out underneath. Draw three-quarter view, all coins graphite and sepia only. No letters, numbers, colored gleam, floor, container, or background."
       }
+    },
+    {
+      "title": "creeping copper coins",
+      "page_id": 5402,
+      "media_id": 6919,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-creeping-copper-coins.png",
+      "master_commit": "c24aad84bd12c41cc38cff92664a307d24323c70",
+      "master_sha256": "8fbf75bf96b710367f717099aeada0be97032ddd38f9eb4970c86fe907b6108a",
+      "master_blob": "80585ecb44d594491642a9ecb3d4d99846c871ae",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 1277 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband Catalog bestiary subject as a Renaissance hard graphite sketch, crisp outlines and closely spaced short pencil crosshatching, strictly neutral sepia graphite, no saturated hues. Alpha transparent exterior, no paper, scene, base, ground shadow, border, labels, or stray marks. Centered complete subject, no recognizable film designs, violence, weapons or gore. An apparent pile of old copper coins, small flat thin disks with uneven hammered edges and a modest punched-ring decoration, with partly hidden little insect feet underneath. Shallow mound of many flat coins in three-quarter view; visually matte, graphite only, names denote material, not color."
+      }
+    },
+    {
+      "title": "creeping gold coins",
+      "page_id": 5548,
+      "media_id": 6921,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-creeping-gold-coins.png",
+      "master_commit": "c24aad84bd12c41cc38cff92664a307d24323c70",
+      "master_sha256": "e3212ef7014225e3a95c1db42ae62525bf2629d98189371f10165d6af94bff6f",
+      "master_blob": "18d862588d7ec52727444d3589ce93b1ce28a5b3",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4325 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband Catalog bestiary subject as a Renaissance hard graphite sketch, crisp outlines and closely spaced short pencil crosshatching, strictly neutral sepia graphite, no saturated hues. Alpha transparent exterior, no paper, scene, base, ground shadow, border, labels, or stray marks. Centered complete subject, no recognizable film designs, violence, weapons or gore. A taller asymmetrical pile of heavily worn thick gold coins, round with simple sunburst reliefs and blunt rims, the front of the mound raised on four tiny bent insect-like legs. Distinguish with heavier coins, embossed faces, and concentrated dark hatch shadows; no colored gold."
+      }
+    },
+    {
+      "title": "creeping mithril coins",
+      "page_id": 5608,
+      "media_id": 6922,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-creeping-mithril-coins.png",
+      "master_commit": "c24aad84bd12c41cc38cff92664a307d24323c70",
+      "master_sha256": "4a9a76cc2afa85346d6b6b25c81c3e8f0799f982d74038d85832a1acdde74f6d",
+      "master_blob": "a21b4fe1dfb0471f51f523d3089a9327bab7322d",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1802 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband Catalog bestiary subject as a Renaissance hard graphite sketch, crisp outlines and closely spaced short pencil crosshatching, strictly neutral sepia graphite, no saturated hues. Alpha transparent exterior, no paper, scene, base, ground shadow, border, labels, or stray marks. Centered complete subject, no recognizable film designs, violence, weapons or gore. An eerie, tidy heap of thin mithril coins: softly scalloped and delicately scored rims, small star-shaped gaps or faint star indentations on some of the coins, several little folded feet almost completely hidden beneath, clean graphite shadows giving an impression of very light metal. No luminosity or coloring."
+      }
+    },
+    {
+      "title": "creeping silver coins",
+      "page_id": 5424,
+      "media_id": 6920,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-creeping-silver-coins.png",
+      "master_commit": "c24aad84bd12c41cc38cff92664a307d24323c70",
+      "master_sha256": "4d8f3a3ff24db0eddbea565c588501172a867bf2c0f80c37baae88cf2a5f7ff4",
+      "master_blob": "8d2a1e97b2dfade62cb00c148978f8bef89196ae",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 1894 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband Catalog bestiary subject as a Renaissance hard graphite sketch, crisp outlines and closely spaced short pencil crosshatching, strictly neutral sepia graphite, no saturated hues. Alpha transparent exterior, no paper, scene, base, ground shadow, border, labels, or stray marks. Centered complete subject, no recognizable film designs, violence, weapons or gore. Pale silver coins lying in a low spreading fan that is just beginning to move; milled little smooth circular faces with worn concentric circles, broad pale graphite highlights, several short beetle-foot silhouettes under the edge. No coloring or silver-blue."
+      }
+    },
+    {
+      "title": "crow",
+      "page_id": 5349,
+      "media_id": 6918,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-crow.png",
+      "master_commit": "c24aad84bd12c41cc38cff92664a307d24323c70",
+      "master_sha256": "7bcbc9b425b32e460e756c7ef47081167b769ced7eca0b960c4b533680874cef",
+      "master_blob": "1c8340d3a39a2ce305b6ceb255aed4509aaa138a",
+      "width": 1230,
+      "height": 1278,
+      "alpha": "Removed 2196 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband Catalog bestiary subject as a Renaissance hard graphite sketch, crisp outlines and closely spaced short pencil crosshatching, strictly neutral sepia graphite, no saturated hues. Alpha transparent exterior, no paper, scene, base, ground shadow, border, labels, or stray marks. Centered complete subject, no recognizable film designs, violence, weapons or gore. A naturalistic hooded crow of the Corvus cornix type. Head, beak, wings and tail dark densely hatched; torso underneath the folded wing significantly paler in warm graphite, visible bib transition. Three-quarter view with head turned toward the viewer, both feet visible, no perch."
+      }
+    },
+    {
+      "title": "crow of Durthang",
+      "page_id": 3018,
+      "media_id": 6917,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-crow-of-durthang.png",
+      "master_commit": "c24aad84bd12c41cc38cff92664a307d24323c70",
+      "master_sha256": "3fe7cfb344221389253b55d269cb1fd5e3450fbc2c5b270b5d86708bbcb09310",
+      "master_blob": "e36ca478897eb8fc6ee40d61a52299a07bf98ce2",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 4362 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband Catalog bestiary subject as a Renaissance hard graphite sketch, crisp outlines and closely spaced short pencil crosshatching, strictly neutral sepia graphite, no saturated hues. Alpha transparent exterior, no paper, scene, base, ground shadow, border, labels, or stray marks. Centered complete subject, no recognizable film designs, violence, weapons or gore. A scruffy crow in a quiet full-bodied three-quarter pose with head slightly lowered and one wing held outward gently. Uneven ragged tail feathers and ragged layered flight feather tips, dark warm graphite hatching, faint glimpse of the neck under the separated feathers. Strong distinct silhouette, no injury, threat pose or props."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: creeping copper coins #5402, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: crystal drake #5921, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -9356,16 +9470,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T00:58:33.689Z",
+    "verified_at": "2026-12-20T01:29:43.352Z",
     "pages": [
-      5700,
-      5750,
-      5972,
-      5417,
-      5686,
-      5816
+      5402,
+      5548,
+      5608,
+      5424,
+      5349,
+      3018
     ],
-    "art_commit": "2c937dc3f56a33e324d6aa7682513ea92a09d794",
+    "art_commit": "c24aad84bd12c41cc38cff92664a307d24323c70",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
