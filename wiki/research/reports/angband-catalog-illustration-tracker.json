@@ -11964,10 +11964,1142 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Giant gold dragon fly. Straight vertically aligned body axis with head at top, viewed from above; four long fine-veined wings angle diagonally backward in a shallow V, a more compact abdomen than a damselfly. Pale restrained antique honey-gold pencil wash on cuticle of central body only, wing membranes pale neutral sepia. Natural history, delicately rendered pencil, not a metal object. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
       }
+    },
+    {
+      "title": "giant green dragon fly",
+      "page_id": 5421,
+      "media_id": 7109,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-green-dragon-fly.png",
+      "master_commit": "75159e6937d2e6dc7980db0aee754e167652b9d1",
+      "master_sha256": "77024e9926ba140eca6091348ee9aae7e662ba28f2174ec940a5c6a2755a252c",
+      "master_blob": "388d0472209fc6abb040ce7f17c2f684c942df10",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3408 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Central dragonfly cuticle only, excluding wings and accessory legs.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              744,
+              84
+            ],
+            [
+              795,
+              87
+            ],
+            [
+              828,
+              102
+            ],
+            [
+              837,
+              136
+            ],
+            [
+              822,
+              163
+            ],
+            [
+              795,
+              175
+            ],
+            [
+              813,
+              196
+            ],
+            [
+              828,
+              244
+            ],
+            [
+              819,
+              271
+            ],
+            [
+              807,
+              298
+            ],
+            [
+              816,
+              337
+            ],
+            [
+              801,
+              370
+            ],
+            [
+              792,
+              401
+            ],
+            [
+              795,
+              446
+            ],
+            [
+              792,
+              518
+            ],
+            [
+              792,
+              599
+            ],
+            [
+              789,
+              684
+            ],
+            [
+              789,
+              774
+            ],
+            [
+              789,
+              864
+            ],
+            [
+              786,
+              937
+            ],
+            [
+              777,
+              1000
+            ],
+            [
+              759,
+              1006
+            ],
+            [
+              750,
+              955
+            ],
+            [
+              744,
+              879
+            ],
+            [
+              747,
+              816
+            ],
+            [
+              744,
+              726
+            ],
+            [
+              744,
+              638
+            ],
+            [
+              741,
+              554
+            ],
+            [
+              744,
+              470
+            ],
+            [
+              738,
+              413
+            ],
+            [
+              729,
+              367
+            ],
+            [
+              723,
+              322
+            ],
+            [
+              726,
+              283
+            ],
+            [
+              714,
+              247
+            ],
+            [
+              723,
+              205
+            ],
+            [
+              741,
+              172
+            ],
+            [
+              708,
+              160
+            ],
+            [
+              699,
+              130
+            ],
+            [
+              708,
+              105
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 64.3996–193.8133 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 51260,
+        "visible_region_pixels": 56954,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A giant green dragonfly viewed from above, body axis straight and vertical centered with head at top. Four long transparent pale sepia wings spread in a forward-swept X, distinctly longer upper pair. The narrow central head, thorax and abdominal cuticle alone carries a faint muted leafy olive wash. No tint on the wing membranes. Original natural history bestiary study, full subject centered with clear margins, true transparent PNG without paper, matte, ground or frame. Renaissance hard-pencil charcoal, crisp outlines, close short hatching, no loose marks or smudges. No lettering, no gore or action. "
+      }
+    },
+    {
+      "title": "giant green frog",
+      "page_id": 5339,
+      "media_id": 7114,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-green-frog.png",
+      "master_commit": "75159e6937d2e6dc7980db0aee754e167652b9d1",
+      "master_sha256": "f3fc58fce0cbcc3a64b812156b60c6549d318e08f70eab044863624d4d8a01ec",
+      "master_blob": "b108dcb9af5437f063a50d86d704849785639c56",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 289 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Exposed upper and lateral skin, leaving pale throat and eye interiors neutral.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              96,
+              455
+            ],
+            [
+              108,
+              389
+            ],
+            [
+              169,
+              364
+            ],
+            [
+              250,
+              379
+            ],
+            [
+              373,
+              277
+            ],
+            [
+              542,
+              202
+            ],
+            [
+              696,
+              160
+            ],
+            [
+              792,
+              175
+            ],
+            [
+              904,
+              145
+            ],
+            [
+              982,
+              84
+            ],
+            [
+              1021,
+              60
+            ],
+            [
+              1030,
+              108
+            ],
+            [
+              1021,
+              166
+            ],
+            [
+              1051,
+              223
+            ],
+            [
+              1129,
+              223
+            ],
+            [
+              1175,
+              193
+            ],
+            [
+              1175,
+              123
+            ],
+            [
+              1160,
+              75
+            ],
+            [
+              1235,
+              42
+            ],
+            [
+              1310,
+              30
+            ],
+            [
+              1358,
+              78
+            ],
+            [
+              1370,
+              136
+            ],
+            [
+              1428,
+              181
+            ],
+            [
+              1455,
+              232
+            ],
+            [
+              1413,
+              268
+            ],
+            [
+              1283,
+              301
+            ],
+            [
+              1120,
+              331
+            ],
+            [
+              964,
+              349
+            ],
+            [
+              913,
+              434
+            ],
+            [
+              798,
+              461
+            ],
+            [
+              699,
+              515
+            ],
+            [
+              608,
+              584
+            ],
+            [
+              527,
+              642
+            ],
+            [
+              548,
+              744
+            ],
+            [
+              515,
+              825
+            ],
+            [
+              578,
+              867
+            ],
+            [
+              651,
+              898
+            ],
+            [
+              614,
+              925
+            ],
+            [
+              566,
+              910
+            ],
+            [
+              509,
+              879
+            ],
+            [
+              545,
+              937
+            ],
+            [
+              608,
+              982
+            ],
+            [
+              581,
+              1003
+            ],
+            [
+              509,
+              958
+            ],
+            [
+              334,
+              949
+            ],
+            [
+              289,
+              976
+            ],
+            [
+              265,
+              937
+            ],
+            [
+              220,
+              870
+            ],
+            [
+              120,
+              840
+            ],
+            [
+              45,
+              729
+            ],
+            [
+              9,
+              626
+            ],
+            [
+              6,
+              539
+            ],
+            [
+              30,
+              488
+            ]
+          ],
+          [
+            [
+              629,
+              563
+            ],
+            [
+              666,
+              533
+            ],
+            [
+              735,
+              527
+            ],
+            [
+              774,
+              587
+            ],
+            [
+              822,
+              687
+            ],
+            [
+              891,
+              765
+            ],
+            [
+              961,
+              819
+            ],
+            [
+              1021,
+              792
+            ],
+            [
+              1045,
+              810
+            ],
+            [
+              1009,
+              837
+            ],
+            [
+              1123,
+              858
+            ],
+            [
+              1160,
+              879
+            ],
+            [
+              1141,
+              904
+            ],
+            [
+              1042,
+              879
+            ],
+            [
+              1090,
+              931
+            ],
+            [
+              1084,
+              967
+            ],
+            [
+              1045,
+              964
+            ],
+            [
+              979,
+              901
+            ],
+            [
+              982,
+              979
+            ],
+            [
+              949,
+              997
+            ],
+            [
+              922,
+              964
+            ],
+            [
+              916,
+              919
+            ],
+            [
+              810,
+              891
+            ],
+            [
+              741,
+              858
+            ],
+            [
+              693,
+              777
+            ],
+            [
+              654,
+              690
+            ]
+          ],
+          [
+            [
+              1169,
+              500
+            ],
+            [
+              1250,
+              503
+            ],
+            [
+              1304,
+              560
+            ],
+            [
+              1355,
+              690
+            ],
+            [
+              1394,
+              738
+            ],
+            [
+              1485,
+              750
+            ],
+            [
+              1518,
+              771
+            ],
+            [
+              1506,
+              795
+            ],
+            [
+              1437,
+              780
+            ],
+            [
+              1509,
+              822
+            ],
+            [
+              1503,
+              846
+            ],
+            [
+              1455,
+              825
+            ],
+            [
+              1385,
+              792
+            ],
+            [
+              1419,
+              849
+            ],
+            [
+              1400,
+              885
+            ],
+            [
+              1367,
+              876
+            ],
+            [
+              1340,
+              834
+            ],
+            [
+              1316,
+              801
+            ],
+            [
+              1226,
+              837
+            ],
+            [
+              1208,
+              816
+            ],
+            [
+              1253,
+              768
+            ],
+            [
+              1126,
+              777
+            ],
+            [
+              1093,
+              765
+            ],
+            [
+              1111,
+              741
+            ],
+            [
+              1217,
+              711
+            ],
+            [
+              1190,
+              632
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 94.3996–206.6764 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 595123,
+        "visible_region_pixels": 661238,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A giant green frog rendered naturalistically, low relaxed frog squat seen from three quarter, smooth mottled olive upper skin, long folded hind legs and webbed toes. Only skin has a light olive-green wash; eyes and reflected pencil details remain warm charcoal. No background props. Original natural history bestiary study, full subject centered with clear margins, true transparent PNG without paper, matte, ground or frame. Renaissance hard-pencil charcoal, crisp outlines, close short hatching, no loose marks or smudges. No lettering, no gore or action. "
+      }
+    },
+    {
+      "title": "giant grey ant",
+      "page_id": 5804,
+      "media_id": 7111,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-grey-ant.png",
+      "master_commit": "75159e6937d2e6dc7980db0aee754e167652b9d1",
+      "master_sha256": "e4ba55366bc41b1d7c20de359959e2f9e5bfbc5652666642edd135e9fbcb26f9",
+      "master_blob": "9212473489692cf5d95989e15c2a47dc4c4e62a3",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 682 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches outside scoped Grey tint.",
+      "color_exception": {
+        "word": "Grey",
+        "swatches": [
+          "#DFDFDF",
+          "#C9C9C9",
+          "#B1B1B1",
+          "#9A9A9A",
+          "#838383",
+          "#6C6C6C",
+          "#575757",
+          "#444444",
+          "#363636"
+        ],
+        "scope": "All visible ant cuticle; neutral pencil shadows remain.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 63.9960–194.2808 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 581960,
+        "visible_region_pixels": 646592,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant grey ant, side-profile facing right with a low broad sturdy body, matte slate-gray cuticle and antennae, six visibly articulated legs, fine granulated plates and a dull chalky luster distinct from black ant. Soft grey tint only on cuticle with strong pencil definition, no props. Original natural history bestiary study, full subject centered with clear margins, true transparent PNG without paper, matte, ground or frame. Renaissance hard-pencil charcoal, crisp outlines, close short hatching, no loose marks or smudges. No lettering, no gore or action. "
+      }
+    },
+    {
+      "title": "giant grey rat",
+      "page_id": 5510,
+      "media_id": 7110,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-grey-rat.png",
+      "master_commit": "75159e6937d2e6dc7980db0aee754e167652b9d1",
+      "master_sha256": "f2dc80aa6b048e0f667eb6249b0c0ccefd787147c6bcf79b275750ff8142cdac",
+      "master_blob": "60df63c26228b3b082350310901deb7104427f39",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 795 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Grey tint.",
+      "color_exception": {
+        "word": "Grey",
+        "swatches": [
+          "#DFDFDF",
+          "#C9C9C9",
+          "#B1B1B1",
+          "#9A9A9A",
+          "#838383",
+          "#6C6C6C",
+          "#575757",
+          "#444444",
+          "#363636"
+        ],
+        "scope": "Visible fur of head, torso and haunches. Ear interiors, eyes, naked paws and tail excluded.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              142,
+              470
+            ],
+            [
+              184,
+              389
+            ],
+            [
+              193,
+              328
+            ],
+            [
+              232,
+              328
+            ],
+            [
+              301,
+              253
+            ],
+            [
+              419,
+              223
+            ],
+            [
+              443,
+              262
+            ],
+            [
+              431,
+              334
+            ],
+            [
+              467,
+              389
+            ],
+            [
+              533,
+              373
+            ],
+            [
+              578,
+              304
+            ],
+            [
+              569,
+              226
+            ],
+            [
+              635,
+              166
+            ],
+            [
+              726,
+              96
+            ],
+            [
+              831,
+              63
+            ],
+            [
+              910,
+              63
+            ],
+            [
+              982,
+              87
+            ],
+            [
+              1075,
+              151
+            ],
+            [
+              1141,
+              208
+            ],
+            [
+              1199,
+              286
+            ],
+            [
+              1238,
+              386
+            ],
+            [
+              1265,
+              491
+            ],
+            [
+              1256,
+              566
+            ],
+            [
+              1253,
+              614
+            ],
+            [
+              1184,
+              657
+            ],
+            [
+              1105,
+              699
+            ],
+            [
+              1045,
+              696
+            ],
+            [
+              1051,
+              657
+            ],
+            [
+              997,
+              648
+            ],
+            [
+              925,
+              675
+            ],
+            [
+              882,
+              705
+            ],
+            [
+              711,
+              714
+            ],
+            [
+              632,
+              714
+            ],
+            [
+              596,
+              744
+            ],
+            [
+              539,
+              750
+            ],
+            [
+              536,
+              690
+            ],
+            [
+              476,
+              657
+            ],
+            [
+              428,
+              648
+            ],
+            [
+              379,
+              681
+            ],
+            [
+              319,
+              723
+            ],
+            [
+              271,
+              711
+            ],
+            [
+              274,
+              623
+            ],
+            [
+              262,
+              584
+            ],
+            [
+              205,
+              569
+            ],
+            [
+              157,
+              536
+            ],
+            [
+              136,
+              506
+            ],
+            [
+              181,
+              491
+            ],
+            [
+              205,
+              527
+            ],
+            [
+              238,
+              506
+            ],
+            [
+              208,
+              458
+            ],
+            [
+              247,
+              422
+            ],
+            [
+              304,
+              425
+            ],
+            [
+              361,
+              431
+            ],
+            [
+              392,
+              395
+            ],
+            [
+              367,
+              340
+            ],
+            [
+              328,
+              331
+            ],
+            [
+              295,
+              361
+            ],
+            [
+              268,
+              428
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 78.9896–194.3490 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 452799,
+        "visible_region_pixels": 503102,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A giant grey rat seen in a low alert three-quarter profile, ears round, sleek grey fur with clearly etched strands, whiskers and long pink-free sepia scaly tail curling right. Only coat fur has cool grey tones; paws, ears, tail, eyes and whiskers stay sepia. Original natural history bestiary study, full subject centered with clear margins, true transparent PNG without paper, matte, ground or frame. Renaissance hard-pencil charcoal, crisp outlines, close short hatching, no loose marks or smudges. No lettering, no gore or action. "
+      }
+    },
+    {
+      "title": "giant red ant",
+      "page_id": 5516,
+      "media_id": 7113,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-red-ant.png",
+      "master_commit": "75159e6937d2e6dc7980db0aee754e167652b9d1",
+      "master_sha256": "e7899895dc345d3875799748c14a57789ba8aaf84ebe56e7252c38a8f75ba776",
+      "master_blob": "e118c3ee5c4b902a9c8c8434cfb8bb9ee678eec0",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3320 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "All visible red-ant cuticle; preserve graphite shadows.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 60.2440–193.7433 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 526673,
+        "visible_region_pixels": 585183,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An oversized red ant viewed from low three-quarter, large oval abdomen and peculiarly long bent antennae. Six legs, resting posture with jaws closed. Light warm rust-red chalk wash on cuticle only, preserve graphite hatch marks and neutral shadows, no scenery or venom. Original natural history bestiary study, full subject centered with clear margins, true transparent PNG without paper, matte, ground or frame. Renaissance hard-pencil charcoal, crisp outlines, close short hatching, no loose marks or smudges. No lettering, no gore or action. "
+      }
+    },
+    {
+      "title": "giant red frog",
+      "page_id": 5491,
+      "media_id": 7112,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-red-frog.png",
+      "master_commit": "75159e6937d2e6dc7980db0aee754e167652b9d1",
+      "master_sha256": "029aefbf89ef4a0dab02d39f93301bc8f991b21aadd24615cdda2970da1602f8",
+      "master_blob": "c3b659d7f9ac1246b8937bcf600a422bb3a8ab73",
+      "width": 1267,
+      "height": 1313,
+      "alpha": "Removed 138 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Visible skin excluding central eyes (interior eye surfaces preserved in neutral graphite).",
+        "excluded_polygons_native": [
+          [
+            [
+              299,
+              51
+            ],
+            [
+              340,
+              34
+            ],
+            [
+              364,
+              56
+            ],
+            [
+              372,
+              101
+            ],
+            [
+              348,
+              130
+            ],
+            [
+              311,
+              123
+            ],
+            [
+              294,
+              89
+            ]
+          ],
+          [
+            [
+              640,
+              75
+            ],
+            [
+              671,
+              41
+            ],
+            [
+              707,
+              48
+            ],
+            [
+              729,
+              77
+            ],
+            [
+              724,
+              116
+            ],
+            [
+              695,
+              133
+            ],
+            [
+              657,
+              121
+            ],
+            [
+              640,
+              99
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 85.0364–212.4222 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 906681,
+        "visible_region_pixels": 1007412,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A giant red frog in near upright resting posture with front feet spread and one hind thigh visible, broad spotted skin and blunt face, a light brick-red chalk wash on skin only, neutral shadow details and eyes, no scenery. Clearly different composition from a low squatting frog. Original natural history bestiary study, full subject centered with clear margins, true transparent PNG without paper, matte, ground or frame. Renaissance hard-pencil charcoal, crisp outlines, close short hatching, no loose marks or smudges. No lettering, no gore or action. "
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: giant green dragon fly #5421, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: giant red scorpion #5691, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -12055,16 +13187,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T08:59:21.793Z",
+    "verified_at": "2026-12-20T09:32:27.077Z",
     "pages": [
-      5944,
-      5807,
-      5802,
-      5613,
-      5552,
-      5429
+      5421,
+      5339,
+      5804,
+      5510,
+      5516,
+      5491
     ],
-    "art_commit": "1962be5d8a7c775600b09d9bd2aeb37bc63e324e",
+    "art_commit": "75159e6937d2e6dc7980db0aee754e167652b9d1",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
