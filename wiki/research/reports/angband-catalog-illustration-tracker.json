@@ -10063,10 +10063,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary pencil study, Renaissance sepia graphite only, short crisp crosshatching, clear edges, entire silhouette with margin. True transparent exterior, no attached ground, border, paper, captions, or debris. Neutral relaxed pose, no violent activity, weapons, gore, or film likenesses. A revolving non-humanoid creature made from irregular curved wedges of living stone, all nested into a compact spiral that floats off the ground without signs of footing. Hollow openings run between the rough-hewn segments. Mineral texture contrasts with sweeping geometry; no ground, levitating loose stones or figures."
       }
+    },
+    {
+      "title": "Easterling champion",
+      "page_id": 5761,
+      "media_id": 7005,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-easterling-champion.png",
+      "master_commit": "1f7d6a46b1b7bc70ee28dcfdd52ddf75d0cbdbf9",
+      "master_sha256": "5a9b0f3f51f4233b532d1ca090018300518bfa6d71390e970511d92850c000ec",
+      "master_blob": "de15da45279259e0d033d855cc2c0e5fc27e59f2",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Removed 1232 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Scarred adult fantasy Easterling champion resting on a small rough stone, unarmed with both hands relaxed and visible, simple layered cloth and armor, travel boots, stoic posture. No weapons anywhere. One original centered full-subject Angband bestiary illustration, roughly square, three-quarter composition, generous clear margins. Leonardo da Vinci hard-pencil and charcoal study for a medieval fantasy codex: short clean strokes, compact dark tight hatching, crisp clear silhouette, no smudges, no stray construction marks; handsome midtone range, fine graphite texture. Muted warm graphite sepia only, no hue accents. No paper, no ground, no lettering, no frame, strict transparent exterior and negative space, full-resolution PNG. Unarmed and peaceful; no violence."
+      }
+    },
+    {
+      "title": "eastern dwarf",
+      "page_id": 5495,
+      "media_id": 7001,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-eastern-dwarf.png",
+      "master_commit": "1f7d6a46b1b7bc70ee28dcfdd52ddf75d0cbdbf9",
+      "master_sha256": "6cbaac4bfccffab12c501ddb5ce0e9fdc6334ab7fe421ea53b3195487f133d2d",
+      "master_blob": "8a6604c44446e87e0dd2524ef962edbb4e912cf5",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 2697 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Eastern dwarf, broad stout traveler with angular braids, fur trimmed short coat, heavy leather boots and a buckled travel satchel. Standing three-quarter view, arms folded, unarmed. One original centered full-subject Angband bestiary illustration, roughly square, three-quarter composition, generous clear margins. Leonardo da Vinci hard-pencil and charcoal study for a medieval fantasy codex: short clean strokes, compact dark tight hatching, crisp clear silhouette, no smudges, no stray construction marks; handsome midtone range, fine graphite texture. Muted warm graphite sepia only, no hue accents. No paper, no ground, no lettering, no frame, strict transparent exterior and negative space, full-resolution PNG. Unarmed and peaceful; no violence."
+      }
+    },
+    {
+      "title": "elder vampire",
+      "page_id": 6156,
+      "media_id": 7003,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-elder-vampire.png",
+      "master_commit": "1f7d6a46b1b7bc70ee28dcfdd52ddf75d0cbdbf9",
+      "master_sha256": "489b328ad41d461217450ff9d7e0e1797f5a638caf539d13bed06d5c33f9fe77",
+      "master_blob": "3866751ce8e3e3a15d55183f596ecdebabff25ab",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 1699 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Elder vampire as an ageless lean aristocratic figure in a worn ample robe, calm hands visible resting on each other, pointed ears and pale face, one folded-down hood, full figure in three-quarter profile, no blood or weapons. One original centered full-subject Angband bestiary illustration, roughly square, three-quarter composition, generous clear margins. Leonardo da Vinci hard-pencil and charcoal study for a medieval fantasy codex: short clean strokes, compact dark tight hatching, crisp clear silhouette, no smudges, no stray construction marks; handsome midtone range, fine graphite texture. Muted warm graphite sepia only, no hue accents. No paper, no ground, no lettering, no frame, strict transparent exterior and negative space, full-resolution PNG. Unarmed and peaceful; no violence."
+      }
+    },
+    {
+      "title": "emperor wight",
+      "page_id": 5987,
+      "media_id": 7002,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-emperor-wight.png",
+      "master_commit": "1f7d6a46b1b7bc70ee28dcfdd52ddf75d0cbdbf9",
+      "master_sha256": "23a775b598644e229c0973e236399fc42e51d249805b8c2fdd792b829095e1c2",
+      "master_blob": "44f2202bb0409f119bb727fee8bd6012a8c52ed2",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 7386 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Emperor wight: a levitating regal apparition in tattered coronation robes, tall weathered crown, dark empty hood with two small etched eyes, hands held still at waist, ragged cloth shapes floating with crisp edges. No weapon or gore. One original centered full-subject Angband bestiary illustration, roughly square, three-quarter composition, generous clear margins. Leonardo da Vinci hard-pencil and charcoal study for a medieval fantasy codex: short clean strokes, compact dark tight hatching, crisp clear silhouette, no smudges, no stray construction marks; handsome midtone range, fine graphite texture. Muted warm graphite sepia only, no hue accents. No paper, no ground, no lettering, no frame, strict transparent exterior and negative space, full-resolution PNG. Unarmed and peaceful; no violence."
+      }
+    },
+    {
+      "title": "enchantress",
+      "page_id": 6006,
+      "media_id": 7006,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-enchantress.png",
+      "master_commit": "1f7d6a46b1b7bc70ee28dcfdd52ddf75d0cbdbf9",
+      "master_sha256": "221a243074fc58c6c14ff1a114f7942eefec3ace33b571c76e1706dbeacf98b0",
+      "master_blob": "ae1f638ee77a86b62d3293227c07b3c3c1287ef1",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 1250 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original fantasy enchantress as a serene older adult spellcaster in richly embroidered travel robes. A miniature sleeping dragon curls across her shoulder like a familiar, head and tail distinct. Clasped hands, unarmed, no magic effects. One original centered full-subject Angband bestiary illustration, roughly square, three-quarter composition, generous clear margins. Leonardo da Vinci hard-pencil and charcoal study for a medieval fantasy codex: short clean strokes, compact dark tight hatching, crisp clear silhouette, no smudges, no stray construction marks; handsome midtone range, fine graphite texture. Muted warm graphite sepia only, no hue accents. No paper, no ground, no lettering, no frame, strict transparent exterior and negative space, full-resolution PNG. Unarmed and peaceful; no violence."
+      }
+    },
+    {
+      "title": "energy hound",
+      "page_id": 5702,
+      "media_id": 7004,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-energy-hound.png",
+      "master_commit": "1f7d6a46b1b7bc70ee28dcfdd52ddf75d0cbdbf9",
+      "master_sha256": "bb1e80a1a1e7331aa49a6ebd4c3d107486c4212672e836d5b8ce264c29fdd789",
+      "master_blob": "9a1121a5b41c8531108f82dfad1dd85e262a833c",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Removed 16375 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Energy hound: full-body lean canine with prickled raised fur, standing at rest, a few tightly contained little electrical zigzags trace its outer ruff and back, finely drawn and monochromatic sepia. No collar, no background and no attack pose. One original centered full-subject Angband bestiary illustration, roughly square, three-quarter composition, generous clear margins. Leonardo da Vinci hard-pencil and charcoal study for a medieval fantasy codex: short clean strokes, compact dark tight hatching, crisp clear silhouette, no smudges, no stray construction marks; handsome midtone range, fine graphite texture. Muted warm graphite sepia only, no hue accents. No paper, no ground, no lettering, no frame, strict transparent exterior and negative space, full-resolution PNG. Unarmed and peaceful; no violence."
+      }
     }
   ],
-  "updated": "2026-12-19",
-  "next_in_order": "Next: Easterling champion #5761 (unarmed depiction), then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "updated": "2026-12-20",
+  "next_in_order": "Next: energy vortex #5844, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -10154,16 +10268,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T04:30:45.400Z",
+    "verified_at": "2026-12-20T05:00:30.014Z",
     "pages": [
-      5612,
-      5973,
-      6269,
-      5930,
-      5734,
-      5694
+      5761,
+      5495,
+      6156,
+      5987,
+      6006,
+      5702
     ],
-    "art_commit": "df9e09d5911e92eac9d2d6d5e48490be3c1b27c2",
+    "art_commit": "1f7d6a46b1b7bc70ee28dcfdd52ddf75d0cbdbf9",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
