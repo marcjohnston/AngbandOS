@@ -14045,10 +14045,462 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A big white mouse in a compact side-on posture with round ears, fine luminous white fur and small dark eyes, long thin bare tail curling into a soft S. Only fur is white; paws, inner ears, tail and whiskers remain neutral sepia. No props. Original full-subject Angband bestiary illustration, Renaissance sepia pencil and hard-charcoal study with short dark tight cross-hatching, crisp readable outline and fine texture, transparent native PNG with clear margins, no baked parchment, ground or labeling. Peaceful posture; no violence or prey. "
       }
+    },
+    {
+      "title": "giant white rat",
+      "page_id": 5404,
+      "media_id": 7146,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-white-rat.png",
+      "master_commit": "1d08450fc416057f15b3af0f817555dd3d7416dd",
+      "master_sha256": "edb18da47a405acec64b6c3b13d6360575e51fbff35b9bfa01dd0f093cf41a6c",
+      "master_blob": "5e39d4760f95ff6059fa96f02b9fc8dbc27fcb09",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1453 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors plus scoped named-color swatches recorded below.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Rat fur only; bare tail, ears, visible bare feet, eye and snout excluded (representative geometric mask).",
+        "excluded_polygons_native": [
+          [
+            [
+              873,
+              85
+            ],
+            [
+              919,
+              34
+            ],
+            [
+              990,
+              48
+            ],
+            [
+              1038,
+              108
+            ],
+            [
+              1033,
+              199
+            ],
+            [
+              1010,
+              225
+            ],
+            [
+              942,
+              216
+            ],
+            [
+              887,
+              182
+            ]
+          ],
+          [
+            [
+              1081,
+              108
+            ],
+            [
+              1098,
+              54
+            ],
+            [
+              1143,
+              40
+            ],
+            [
+              1178,
+              65
+            ],
+            [
+              1186,
+              128
+            ],
+            [
+              1152,
+              131
+            ]
+          ],
+          [
+            [
+              1132,
+              148
+            ],
+            [
+              1158,
+              137
+            ],
+            [
+              1189,
+              151
+            ],
+            [
+              1195,
+              176
+            ],
+            [
+              1163,
+              188
+            ],
+            [
+              1132,
+              176
+            ]
+          ],
+          [
+            [
+              1297,
+              188
+            ],
+            [
+              1340,
+              185
+            ],
+            [
+              1345,
+              233
+            ],
+            [
+              1314,
+              245
+            ],
+            [
+              1297,
+              228
+            ]
+          ]
+        ],
+        "mask_polygons_native": [
+          [
+            [
+              228,
+              731
+            ],
+            [
+              276,
+              668
+            ],
+            [
+              282,
+              509
+            ],
+            [
+              364,
+              378
+            ],
+            [
+              478,
+              279
+            ],
+            [
+              583,
+              225
+            ],
+            [
+              686,
+              193
+            ],
+            [
+              822,
+              228
+            ],
+            [
+              896,
+              213
+            ],
+            [
+              1021,
+              216
+            ],
+            [
+              1027,
+              134
+            ],
+            [
+              1112,
+              119
+            ],
+            [
+              1195,
+              131
+            ],
+            [
+              1277,
+              151
+            ],
+            [
+              1306,
+              193
+            ],
+            [
+              1317,
+              256
+            ],
+            [
+              1234,
+              316
+            ],
+            [
+              1132,
+              344
+            ],
+            [
+              1118,
+              466
+            ],
+            [
+              1072,
+              580
+            ],
+            [
+              1001,
+              640
+            ],
+            [
+              984,
+              722
+            ],
+            [
+              942,
+              728
+            ],
+            [
+              910,
+              654
+            ],
+            [
+              873,
+              671
+            ],
+            [
+              885,
+              748
+            ],
+            [
+              845,
+              765
+            ],
+            [
+              765,
+              725
+            ],
+            [
+              714,
+              742
+            ],
+            [
+              637,
+              779
+            ],
+            [
+              484,
+              777
+            ],
+            [
+              415,
+              799
+            ],
+            [
+              265,
+              785
+            ],
+            [
+              228,
+              782
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 130.3869–243.3330 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 394894,
+        "visible_region_pixels": 438772,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "Create one original Angband bestiary illustration, full subject isolated on true transparent background, no matte, ground, text, borders, scenery or outside marks. Classical Renaissance hard pencil and dark charcoal study with crisp short strokes and tightly spaced hatching, dark values from crosshatching, clear silhouette and fine monochrome details, understated aged sepia (production tint later), no glossy digital fills or diffuse smudging. Generous clear margins within the canvas, readable at 220 px, natural idle pose and nonviolent. Subject: giant white rat. Art direction: true rat anatomy: long gently curving ringed hairless tail, large rounded ears, alert seated side profile, dense pale fur with clear hair marks and distinct neutral bare feet, ears and nose."
+      }
+    },
+    {
+      "title": "giant white tick",
+      "page_id": 5543,
+      "media_id": 7147,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-white-tick.png",
+      "master_commit": "1d08450fc416057f15b3af0f817555dd3d7416dd",
+      "master_sha256": "35c0ba1632411b5da6be94f90fbafff8b058e6595bbc117552022e8a24bcff34",
+      "master_blob": "deb27f582542f5ee0b5b78f9599041a2941e5e59",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 224 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors plus scoped named-color swatches recorded below.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Isolated tick cuticle including the segmented legs.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 98.3868–243.1232 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 630818,
+        "visible_region_pixels": 700906,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "Create one original Angband bestiary illustration, full subject isolated on true transparent background, no matte, ground, text, borders, scenery or outside marks. Classical Renaissance hard pencil and dark charcoal study with crisp short strokes and tightly spaced hatching, dark values from crosshatching, clear silhouette and fine monochrome details, understated aged sepia (production tint later), no glossy digital fills or diffuse smudging. Generous clear margins within the canvas, readable at 220 px, natural idle pose and nonviolent. Subject: giant white tick. Art direction: anatomically readable tick facing down-left, exactly eight short jointed legs attached to the front portion, broad low white oval cuticle and a small forward mouthpart, no antennae, dorsal three-quarter view."
+      }
+    },
+    {
+      "title": "giant yellow centipede",
+      "page_id": 5289,
+      "media_id": 7152,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-yellow-centipede.png",
+      "master_commit": "1d08450fc416057f15b3af0f817555dd3d7416dd",
+      "master_sha256": "46324c4e2e8e254c48400dcc7a8f1d094f33a8bf4ff94aec7ba9a245f4e42383",
+      "master_blob": "25ac465ba5cf034c09fa3cf80910a8597b23b0b0",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 477 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors plus scoped named-color swatches recorded below.",
+      "color_exception": {
+        "word": "Yellow",
+        "swatches": [
+          "#F7EFCE",
+          "#EFE2AC",
+          "#E5D38A",
+          "#D8C364",
+          "#C6AB4C",
+          "#A88D3C",
+          "#8A7134",
+          "#6E592B",
+          "#514126"
+        ],
+        "scope": "Isolated centipede cuticle including body, legs and antennae.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 81.3788–220.8092 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 398371,
+        "visible_region_pixels": 442579,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "Create one original Angband bestiary illustration, full subject isolated on true transparent background, no matte, ground, text, borders, scenery or outside marks. Classical Renaissance hard pencil and dark charcoal study with crisp short strokes and tightly spaced hatching, dark values from crosshatching, clear silhouette and fine monochrome details, understated aged sepia (production tint later), no glossy digital fills or diffuse smudging. Generous clear margins within the canvas, readable at 220 px, natural idle pose and nonviolent. Subject: giant yellow centipede. Art direction: elongated many-segmented centipede, one leg pair per segment, two thin antennae, in an open gracefully curved S shape, show entire body and delicate legs distinctly."
+      }
+    },
+    {
+      "title": "giant yellow scorpion",
+      "page_id": 5758,
+      "media_id": 7148,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-yellow-scorpion.png",
+      "master_commit": "1d08450fc416057f15b3af0f817555dd3d7416dd",
+      "master_sha256": "efa848efe214389122ef222c6757fee4a873b433de3f7372b112379ce9704b03",
+      "master_blob": "7f6c9ab6c4fe09a2205fe37d2f15d0db5bf3f08c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 276 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors plus scoped named-color swatches recorded below.",
+      "color_exception": {
+        "word": "Yellow",
+        "swatches": [
+          "#F7EFCE",
+          "#EFE2AC",
+          "#E5D38A",
+          "#D8C364",
+          "#C6AB4C",
+          "#A88D3C",
+          "#8A7134",
+          "#6E592B",
+          "#514126"
+        ],
+        "scope": "Isolated scorpion cuticle including body, legs, pincers and tail.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 80.0074–224.1502 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 449643,
+        "visible_region_pixels": 499586,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "Create one original Angband bestiary illustration, full subject isolated on true transparent background, no matte, ground, text, borders, scenery or outside marks. Classical Renaissance hard pencil and dark charcoal study with crisp short strokes and tightly spaced hatching, dark values from crosshatching, clear silhouette and fine monochrome details, understated aged sepia (production tint later), no glossy digital fills or diffuse smudging. Generous clear margins within the canvas, readable at 220 px, natural idle pose and nonviolent. Subject: giant yellow scorpion. Art direction: dorsal three-quarter view of resting scorpion, paired open pincers held low, eight walking legs, curved segmented tail with stinger shown in profile, complete silhouette, asymmetrical stance."
+      }
+    },
+    {
+      "title": "Gilim, the Giant of Eruman",
+      "page_id": 6160,
+      "media_id": 7149,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gilim-the-giant-of-eruman.png",
+      "master_commit": "1d08450fc416057f15b3af0f817555dd3d7416dd",
+      "master_sha256": "700ee9b45a7a5cd52e0d23626fb7a38f3b27b297ab87d28f0cc7427beafc5e65",
+      "master_blob": "abad94aae828cc27e888bb18d03c90c68a5cfd1b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 562 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "Create one original Angband bestiary illustration, full subject isolated on true transparent background, no matte, ground, text, borders, scenery or outside marks. Classical Renaissance hard pencil and dark charcoal study with crisp short strokes and tightly spaced hatching, dark values from crosshatching, clear silhouette and fine monochrome details, understated aged sepia (production tint later), no glossy digital fills or diffuse smudging. Generous clear margins within the canvas, readable at 220 px, natural idle pose and nonviolent. Subject: Gilim, the Giant of Eruman. Art direction: an original hulking old hill giant in a broad worn woven tunic and weathered boots, full figure three-quarter from slightly below; open empty hands visible at sides, craggy lined face, long wind-tossed beard, no weapons, no conflict."
+      }
+    },
+    {
+      "title": "glabrezu",
+      "page_id": 6052,
+      "media_id": 7145,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-glabrezu.png",
+      "master_commit": "1d08450fc416057f15b3af0f817555dd3d7416dd",
+      "master_sha256": "828ce2788dfebea82d7da7c5768069fd18e073a0583cbfbd105d8d74b6534d43",
+      "master_blob": "84e21998ded3fc6f567006de73aeea5f38049833",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1606 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "Create one original Angband bestiary illustration, full subject isolated on true transparent background, no matte, ground, text, borders, scenery or outside marks. Classical Renaissance hard pencil and dark charcoal study with crisp short strokes and tightly spaced hatching, dark values from crosshatching, clear silhouette and fine monochrome details, understated aged sepia (production tint later), no glossy digital fills or diffuse smudging. Generous clear margins within the canvas, readable at 220 px, natural idle pose and nonviolent. Subject: glabrezu. Art direction: original fictional underworld beast, four arms total: a pair of smaller ordinary hands held peacefully near its chest and separate larger outer arms ending in massive crablike claws, neutral standing anatomy study, angular lupine muzzle and small horns, no wings, no weapon, no gore, no fire."
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: giant white rat #5404, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Glaurung, Father of the Dragons #6230, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -14136,16 +14588,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T10:31:13.111Z",
+    "verified_at": "2026-12-20T11:01:26.193Z",
     "pages": [
-      5627,
-      5373,
-      5288,
-      5418,
-      5367,
-      5294
+      5404,
+      5543,
+      5289,
+      5758,
+      6160,
+      6052
     ],
-    "art_commit": "cc45a427afb823c384ff66a9edb8d4fc3096ed59",
+    "art_commit": "1d08450fc416057f15b3af0f817555dd3d7416dd",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
