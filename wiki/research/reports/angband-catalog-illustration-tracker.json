@@ -10291,10 +10291,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Etten: a huge two-headed troll sitting quietly on its haunches, two clearly separate heads share one blocky torso, one head yawning gently and the other looking off to the side. Hands empty, no accessories or weapons. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
       }
+    },
+    {
+      "title": "evil eye",
+      "page_id": 5704,
+      "media_id": 7028,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-evil-eye.png",
+      "master_commit": "e5cac85309b2ece8fe2214fecdb0a1de448eecfb",
+      "master_sha256": "6c5493cd1f8b1cd4182b42f39ec34d24d29877ea858ca89868c7e18759319157",
+      "master_blob": "eace03aee49638313a7b29a383728f799a7cb3a3",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 137 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single vast floating sinister eye, flattened almond silhouette with a strongly hooded upper eyelid shaped into deep concentric folds; a striking dark iris and small reflective highlight look straight forward. Whole creature suspended, no face, no surrounding body, no liquid or tissue strands. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "eye druj",
+      "page_id": 6193,
+      "media_id": 7026,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-eye-druj.png",
+      "master_commit": "e5cac85309b2ece8fe2214fecdb0a1de448eecfb",
+      "master_sha256": "698a02b0e7322ef6fbaf6e49d2d2c2d77d8c2f826cfa8888f65834c075ffb2b9",
+      "master_blob": "8e3589b5fc76a1fed94d1590f7a5ea7a0beaa85c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 195 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An undead eye druj as a single compact floating round eye set into three concentric nested shell-like eyelid rings. Three-quarter view tilted slightly up, delicate etched radial iris sharply contrasted against a pale round shell, isolated with no facial anatomy. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "Fang, Farmer Maggot’s Dog",
+      "page_id": 5347,
+      "media_id": 7025,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fang-farmer-maggots-dog.png",
+      "master_commit": "e5cac85309b2ece8fe2214fecdb0a1de448eecfb",
+      "master_sha256": "9a0eb0dc8bb413ceafb3b14401cdf5ce316b7ed20a13975b76c98254841b5bfc",
+      "master_blob": "5fc562d948cc2f92e2c5eacea096f3622dfc9660",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 443 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Fang, an alert farm dog, full body in three-quarter view, sturdy medium build and coarse short fur, houndlike ears pricked at the base, standing still with muzzle closed and head angled sideways. Worn leather collar with a simple buckle. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "Farmer Maggot",
+      "page_id": 5188,
+      "media_id": 7027,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-farmer-maggot.png",
+      "master_commit": "e5cac85309b2ece8fe2214fecdb0a1de448eecfb",
+      "master_sha256": "dd313a4d957ebccac656cbe64c5c9edb1bfa4eb46d808ed5e2ef4a9aef2c6fb8",
+      "master_blob": "9d6d7a0c51af9432b4ab19c736362c41769e8f09",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 256 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Farmer Maggot, a stout adult hobbit farmer in a plain waistcoat over a rolled-sleeve shirt, looking ruefully into an empty mushroom basket held in both hands. Bare broad hairy feet, full figure, no companion animal or other objects. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "Father Christmas",
+      "page_id": 5199,
+      "media_id": 7029,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-father-christmas.png",
+      "master_commit": "e5cac85309b2ece8fe2214fecdb0a1de448eecfb",
+      "master_sha256": "1476b97222d7ffc9c426bcea718c0712d57a502e2d445dbcf4b1e5d56c5374e1",
+      "master_blob": "98f7e616626d842af1fe9e8c670acf7833de56b2",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 123 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Father Christmas as a kindly broad older man with a long white beard rendered through sepia paper-tone contrast, medieval fur-edged hood and long winter cloak, holding one little hand-tied gift, canvas sack at his feet. Warm expression and full figure. Strictly sepia, not red. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "Feagwath, the Undead Sorcerer",
+      "page_id": 6233,
+      "media_id": 7030,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-feagwath-the-undead-sorcerer.png",
+      "master_commit": "e5cac85309b2ece8fe2214fecdb0a1de448eecfb",
+      "master_sha256": "1c9435cf094e1f5ab8e82a933343a130ef1d86758bc6ac985be57fc6a4b64be1",
+      "master_blob": "6c16d0fb63e2a9bac4e1d0dc801eac3f7bad8fda",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 352 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Feagwath as a tall undead sorcerer in ceremonial layered robes, a gaunt stylized skeletal face partly in shade, reading an ancient open book he holds in his hands, unarmed at rest. No floating loose debris; crisp fabric contours, nothing gruesome. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: evil eye #5704, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: Fëanorian raider #6194 (unarmed depiction), then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -10382,16 +10496,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T05:29:56.607Z",
+    "verified_at": "2026-12-20T05:59:14.986Z",
     "pages": [
-      5844,
-      5933,
-      6079,
-      6085,
-      5917,
-      5996
+      5704,
+      6193,
+      5347,
+      5188,
+      5199,
+      6233
     ],
-    "art_commit": "37c158eb48b6a6f4b9b866754241f37f378b4d01",
+    "art_commit": "e5cac85309b2ece8fe2214fecdb0a1de448eecfb",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
