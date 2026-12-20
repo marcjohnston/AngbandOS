@@ -11133,10 +11133,495 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "An oversized black ant in clean side-on three-quarter profile with smooth rounded head, thorax, narrow waist and shiny rounded oval abdomen, six watchable jointed legs and two antennae, closed mandibles, at rest. Named black expressed with soft neutral charcoal gray wash on the cuticle, hatching and light edge highlights; no pure black, no props. Original subject centered with clear margins, true transparent PNG with no matte, ground, scene, text, or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no weapons or gore. "
       }
+    },
+    {
+      "title": "giant black dragon fly",
+      "page_id": 5428,
+      "media_id": 7087,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-black-dragon-fly.png",
+      "master_commit": "5213d468a643bf011af66d07cf4d2d13c64f966c",
+      "master_sha256": "46999f5b4aac20b613058205f3fbf177ddec58e10666936b33854a42e93ec63d",
+      "master_blob": "5b384395e46036b89168a3d3f5155e4c73ec0eab",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 587 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Black tint.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "scope": "Head, thorax and abdomen only; excluded wings and accessory legs.",
+        "mask_polygons_native": [
+          [
+            [
+              735,
+              36
+            ],
+            [
+              795,
+              39
+            ],
+            [
+              837,
+              60
+            ],
+            [
+              846,
+              93
+            ],
+            [
+              831,
+              120
+            ],
+            [
+              804,
+              139
+            ],
+            [
+              801,
+              181
+            ],
+            [
+              813,
+              208
+            ],
+            [
+              807,
+              241
+            ],
+            [
+              816,
+              268
+            ],
+            [
+              807,
+              313
+            ],
+            [
+              798,
+              361
+            ],
+            [
+              789,
+              422
+            ],
+            [
+              786,
+              497
+            ],
+            [
+              783,
+              581
+            ],
+            [
+              783,
+              678
+            ],
+            [
+              783,
+              783
+            ],
+            [
+              783,
+              873
+            ],
+            [
+              786,
+              964
+            ],
+            [
+              774,
+              1012
+            ],
+            [
+              762,
+              1012
+            ],
+            [
+              753,
+              976
+            ],
+            [
+              750,
+              891
+            ],
+            [
+              747,
+              783
+            ],
+            [
+              750,
+              681
+            ],
+            [
+              747,
+              581
+            ],
+            [
+              747,
+              491
+            ],
+            [
+              744,
+              413
+            ],
+            [
+              738,
+              352
+            ],
+            [
+              738,
+              313
+            ],
+            [
+              726,
+              289
+            ],
+            [
+              720,
+              250
+            ],
+            [
+              723,
+              214
+            ],
+            [
+              726,
+              163
+            ],
+            [
+              738,
+              133
+            ],
+            [
+              699,
+              123
+            ],
+            [
+              687,
+              99
+            ],
+            [
+              687,
+              72
+            ],
+            [
+              705,
+              48
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude brightest ~10% by source luminance; interval 23.5616–121.4132 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 49232,
+        "visible_region_pixels": 54698,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A giant black dragonfly seen from above in dorsal view, body axis perfectly vertical in the picture with head at top, four horizontally outstretched fine transparent wings. Very narrow graphite-dark charcoal body and large dark eyes with fine highlights. Wings remain pale neutral sepia and beautifully delicate. No acid or drops. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant black louse",
+      "page_id": 5507,
+      "media_id": 7086,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-black-louse.png",
+      "master_commit": "5213d468a643bf011af66d07cf4d2d13c64f966c",
+      "master_sha256": "702440ff09084ab51776d6227df4b8b025c3d56ceefbc4b09cc5b5c2d0703001",
+      "master_blob": "b760e2266ac6e815fe341a6ffb427e475a58798e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 859 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Black tint.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "scope": "Entire visible cuticle of isolated louse; neutral highlights remain.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude brightest ~10% by source luminance; interval 34.7822–141.3490 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 525603,
+        "visible_region_pixels": 583984,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An oversized black louse shown in clear dorsal three-quarter natural-history view, flat rounded ridged abdomen, six short jointed legs, small antennae, isolated. Named black illustrated with restrained neutral graphite gray on hard cuticle and fine bright hatching, nothing colored outside. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant black scorpion",
+      "page_id": 5837,
+      "media_id": 7089,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-black-scorpion.png",
+      "master_commit": "5213d468a643bf011af66d07cf4d2d13c64f966c",
+      "master_sha256": "cf68ad1c5ed1d0ef6e3e4ae93f50b01f287c60c31ff7039600be1a0456212a52",
+      "master_blob": "b01f21e0d31e29410d627099ba65a5ce6ea2e6ea",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 443 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Black tint.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "scope": "Entire visible cuticle of isolated scorpion; neutral highlights remain.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude brightest ~10% by source luminance; interval 26.5696–117.4882 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 621171,
+        "visible_region_pixels": 690187,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A giant black scorpion shown at rest from elevated three-quarter angle, broad charcoal plates, two low relaxed closed pincers and a curved tail arcing behind. Named black in muted graphite-gray cuticle preserving pale edge highlights and pencil texture. No attack or ground. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant blue ant",
+      "page_id": 5848,
+      "media_id": 7088,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-blue-ant.png",
+      "master_commit": "5213d468a643bf011af66d07cf4d2d13c64f966c",
+      "master_sha256": "ade7fd1a366c6c98b3669949614dfc4ff1e5ecad40fca01501a9550f9159c4b4",
+      "master_blob": "18986849e330a82e132b6ec335128046941e2542",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1303 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Blue tint.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "scope": "Entire visible cuticle of the isolated ant; graphite shadows remain.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 76.3754–211.8808 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 453815,
+        "visible_region_pixels": 504225,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant blue ant in three-quarter side view, giant rounded abdomen raised slightly, six long legs grounded in neutral pose, delicate paired antennae raised. Only the ant's cuticle gets a restrained light slate-blue wash, preserve pencil shading and highlights, no effects, no nearby sparks, no background. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant brown bat",
+      "page_id": 5426,
+      "media_id": 7085,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-brown-bat.png",
+      "master_commit": "5213d468a643bf011af66d07cf4d2d13c64f966c",
+      "master_sha256": "86b3e2115e4cbc5c6df065c516a9a1a9fecd1d82588a35038c06e38c5a9c71ca",
+      "master_blob": "645698b84f8a7ea9d6c7b18b475f5014610829dc",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 118 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Brown tint.",
+      "color_exception": {
+        "word": "Brown",
+        "swatches": [
+          "#F1E5D9",
+          "#E5D3C1",
+          "#D7BDA4",
+          "#C0A289",
+          "#A68870",
+          "#917159",
+          "#7A5A44",
+          "#654532",
+          "#503726"
+        ],
+        "scope": "Furred head, ears and torso only; wing membranes remain sepia.",
+        "mask_polygons_native": [
+          [
+            [
+              737,
+              376
+            ],
+            [
+              797,
+              376
+            ],
+            [
+              877,
+              372
+            ],
+            [
+              887,
+              344
+            ],
+            [
+              890,
+              323
+            ],
+            [
+              911,
+              317
+            ],
+            [
+              936,
+              341
+            ],
+            [
+              981,
+              400
+            ],
+            [
+              1023,
+              390
+            ],
+            [
+              1064,
+              348
+            ],
+            [
+              1085,
+              327
+            ],
+            [
+              1082,
+              365
+            ],
+            [
+              1068,
+              414
+            ],
+            [
+              1044,
+              449
+            ],
+            [
+              1061,
+              470
+            ],
+            [
+              1082,
+              490
+            ],
+            [
+              1068,
+              518
+            ],
+            [
+              1033,
+              536
+            ],
+            [
+              974,
+              546
+            ],
+            [
+              929,
+              564
+            ],
+            [
+              870,
+              588
+            ],
+            [
+              797,
+              609
+            ],
+            [
+              730,
+              605
+            ],
+            [
+              685,
+              595
+            ],
+            [
+              650,
+              577
+            ],
+            [
+              664,
+              536
+            ],
+            [
+              675,
+              497
+            ],
+            [
+              689,
+              466
+            ],
+            [
+              696,
+              424
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 62.2962–166.3975 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 72114,
+        "visible_region_pixels": 80125,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant brown bat with long angular wings spread in tranquil glide viewed from three-quarter above, show whole outline; chest has densely etched fur catching a light warm brown tint, wing membranes neutral sepia. Central brown-furred body with very clearly distinct contours against thin pale flexible wings, fine veins. Mouth closed. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant clear centipede",
+      "page_id": 5629,
+      "media_id": 7090,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-clear-centipede.png",
+      "master_commit": "5213d468a643bf011af66d07cf4d2d13c64f966c",
+      "master_sha256": "3d827c0c5661f30f577f23cc1b5c7f95dc6e1564fcefdda8877ce204d6670433",
+      "master_blob": "572018ef23085425f423b134520e2e65d1a7dc6b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 5715 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; Clear expressed through alpha and linework, not hue.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A giant nearly transparent centipede, long body curling in an open S, accurate array of fine articulated legs, each segment has pale translucent plate tops over faint internal bands, hard crisp linework. The named appearance Clear means translucent, not a hue. Use only pale and dark neutral sepias with actual transparency. No prey. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: giant black dragon fly #5428, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: giant fire ant #5944, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -11224,16 +11709,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T07:59:43.358Z",
+    "verified_at": "2026-12-20T08:30:29.220Z",
     "pages": [
-      6208,
-      5854,
-      5900,
-      5811,
-      5850,
-      5340
+      5428,
+      5507,
+      5837,
+      5848,
+      5426,
+      5629
     ],
-    "art_commit": "cc420ec22a8cddedfc6979a06228ad335552e684",
+    "art_commit": "5213d468a643bf011af66d07cf4d2d13c64f966c",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
