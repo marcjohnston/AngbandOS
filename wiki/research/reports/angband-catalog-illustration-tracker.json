@@ -9949,10 +9949,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary hand-drawn in Renaissance hard graphite and sepia only, tight short hatching, crisp clean silhouette, fine surface texture, entire subject with margins. True alpha transparent background and open spaces, no paper, border, text, ground, dust or detached effects. No combat, weapons, injury, gore or film likenesses. A short, older human scholar with a light wispy beard, knee-length coat of finely woven cloth, a rough little slouch cap and lined gentle face, standing sideways with a plain closed book lightly tucked into the elbow, fingers of free hand relaxed. Clearly distinct from the nature priest; no staff or weapons."
       }
+    },
+    {
+      "title": "druid",
+      "page_id": 5612,
+      "media_id": 6992,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-druid.png",
+      "master_commit": "df9e09d5911e92eac9d2d6d5e48490be3c1b27c2",
+      "master_sha256": "54b95d34bf36c9ad1570b7b48cac71d9aa866aed84ac1c029f9a9db5abe25a90",
+      "master_blob": "722e7d2c98629edd37e5374b3269f383b830caed",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2455 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil study, Renaissance sepia graphite only, short crisp crosshatching, clear edges, entire silhouette with margin. True transparent exterior, no attached ground, border, paper, captions, or debris. Neutral relaxed pose, no violent activity, weapons, gore, or film likenesses. A lean mature woodland priest in long belted linen and a leaf-patterned shoulder drape, hair tied back, expressing kinship with the wild through a small calm owl perched on a raised empty forearm. No cape hood, natural relaxed posture with the entire person and owl visible, no scenery."
+      }
+    },
+    {
+      "title": "dúnadan of Angmar",
+      "page_id": 5973,
+      "media_id": 6989,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dunadan-of-angmar.png",
+      "master_commit": "df9e09d5911e92eac9d2d6d5e48490be3c1b27c2",
+      "master_sha256": "2f6ac0a297d58c09be928862eff36b6f21291882516a78d3415c7261976084df",
+      "master_blob": "1dde12be113923cc0deb852b94f5b1e92556e380",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1408 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil study, Renaissance sepia graphite only, short crisp crosshatching, clear edges, entire silhouette with margin. True transparent exterior, no attached ground, border, paper, captions, or debris. Neutral relaxed pose, no violent activity, weapons, gore, or film likenesses. An austere tall human necromancer figure of an old northern court, long quilted coat beneath a narrow plain mantle, angular grave face and worn metal cloak clasp without insignia. Standing with arms loosely folded; distinctive slim outline and ornate but mended clothing, no magical effect."
+      }
+    },
+    {
+      "title": "Dwar, Dog Lord of Waw",
+      "page_id": 6269,
+      "media_id": 6990,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dwar-dog-lord-of-waw.png",
+      "master_commit": "df9e09d5911e92eac9d2d6d5e48490be3c1b27c2",
+      "master_sha256": "2d0efff934d32d42e82a55e27a64b9cf99f0c39eb6ab23ac2e01222ead88204d",
+      "master_blob": "682deac38915ccc3331ac145ebfe555f412cc63a",
+      "width": 1145,
+      "height": 1374,
+      "alpha": "Removed 13903 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil study, Renaissance sepia graphite only, short crisp crosshatching, clear edges, entire silhouette with margin. True transparent exterior, no attached ground, border, paper, captions, or debris. Neutral relaxed pose, no violent activity, weapons, gore, or film likenesses. An original standing spectral lord in a long divided cloak and close soft hood, with the space under the hood empty and dark. One sturdy, alert hunting hound stands peacefully alongside the robe at his ankle, head in profile, both uncluttered full silhouettes and no chains or leashes. Quiet and distinct from a crowned ghost."
+      }
+    },
+    {
+      "title": "earth elemental",
+      "page_id": 5930,
+      "media_id": 6991,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-earth-elemental.png",
+      "master_commit": "df9e09d5911e92eac9d2d6d5e48490be3c1b27c2",
+      "master_sha256": "b3bd6644ce799ccf6a1654933389bceaa1390d4cc7fec2e0f4b5ca4b823844b5",
+      "master_blob": "63ba10bb195fe2c51a95c2b0d57e15b2fbe9b95c",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 2497 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil study, Renaissance sepia graphite only, short crisp crosshatching, clear edges, entire silhouette with margin. True transparent exterior, no attached ground, border, paper, captions, or debris. Neutral relaxed pose, no violent activity, weapons, gore, or film likenesses. A heavy elemental formed of layered rough boulders, towering humanoid proportions. One massive rounded fist is held low in a neutral resting position and the opposite stone hand is relaxed. Stacked uneven geological layers, natural chipped edges with no carved symmetry, feet and all edges visible. Unlike a formal carved colossus."
+      }
+    },
+    {
+      "title": "earth hound",
+      "page_id": 5734,
+      "media_id": 6994,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-earth-hound.png",
+      "master_commit": "df9e09d5911e92eac9d2d6d5e48490be3c1b27c2",
+      "master_sha256": "8d583b2021d39940c1ff394c6a57aa6fa04dd0bde308d1cfbf9e199dff8dc5d5",
+      "master_blob": "5dd67935f2cf5f540508f7dcff03756f2ec69d72",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2573 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil study, Renaissance sepia graphite only, short crisp crosshatching, clear edges, entire silhouette with margin. True transparent exterior, no attached ground, border, paper, captions, or debris. Neutral relaxed pose, no violent activity, weapons, gore, or film likenesses. A crystalline fantasy hound in a pensive low walking pose, dense heavy mineral chunks across shoulders and hips, light mica-like exposed facets on longer paws, clearly separate legs and high curled tail. Earthy charcoal values rather than ice-white; natural sepia only, no separated rocks."
+      }
+    },
+    {
+      "title": "earth spirit",
+      "page_id": 5694,
+      "media_id": 6993,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-earth-spirit.png",
+      "master_commit": "df9e09d5911e92eac9d2d6d5e48490be3c1b27c2",
+      "master_sha256": "2f6cf07c8345dbfd704a3905281b405035a709352200c9d55b3041b4eb734aba",
+      "master_blob": "8fe4d81a6d477f3776a5e1b267ec6ad77027994e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 44809 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary pencil study, Renaissance sepia graphite only, short crisp crosshatching, clear edges, entire silhouette with margin. True transparent exterior, no attached ground, border, paper, captions, or debris. Neutral relaxed pose, no violent activity, weapons, gore, or film likenesses. A revolving non-humanoid creature made from irregular curved wedges of living stone, all nested into a compact spiral that floats off the ground without signs of footing. Hollow openings run between the rough-hewn segments. Mineral texture contrasts with sweeping geometry; no ground, levitating loose stones or figures."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: druid #5612, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: Easterling champion #5761 (unarmed depiction), then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -10040,16 +10154,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T03:59:33.373Z",
+    "verified_at": "2026-12-20T04:30:45.400Z",
     "pages": [
-      6060,
-      6166,
-      6144,
-      6142,
-      5909,
-      5557
+      5612,
+      5973,
+      6269,
+      5930,
+      5734,
+      5694
     ],
-    "art_commit": "f3ef44fd6fc66a89377e0248c8f11077aa46a583",
+    "art_commit": "df9e09d5911e92eac9d2d6d5e48490be3c1b27c2",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
