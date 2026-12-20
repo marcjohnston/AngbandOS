@@ -13407,10 +13407,648 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A giant tan bat full silhouette in an asymmetric banking flight pose with nose pointing diagonally down-right and left wing lifted while right wing dips. Narrow visible fur patch on head, chest and back with a restrained light tan chalk wash. Thin long-jointed membrane wings, legs, claws and eyes remain neutral sepia. Mouth closed. Original Angband bestiary, full subject with clear margins, true transparent PNG without matte, paper, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tight short cross-hatching, no loose marks or smudges. No gear, gore or attack. "
       }
+    },
+    {
+      "title": "giant tarantula",
+      "page_id": 5627,
+      "media_id": 7137,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-tarantula.png",
+      "master_commit": "cc45a427afb823c384ff66a9edb8d4fc3096ed59",
+      "master_sha256": "8130fc377cb5dae9d1da3151db14d157b186e2e3e3fae76b9615c65ac5d222e0",
+      "master_blob": "a9608d0bca2ff44a0407467df0c42d78d8b68222",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1933 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant tarantula, thick plush hairs and chunky eight legs, low broad resting posture angled diagonally, two distinct body sections, only neutral sepia with darker tonal accents at knee rings, no hues. Original full-subject Angband bestiary illustration, Renaissance sepia pencil and hard-charcoal study with short dark tight cross-hatching, crisp readable outline and fine texture, transparent native PNG with clear margins, no baked parchment, ground or labeling. Peaceful posture; no violence or prey. "
+      }
+    },
+    {
+      "title": "giant white ant",
+      "page_id": 5373,
+      "media_id": 7134,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-white-ant.png",
+      "master_commit": "cc45a427afb823c384ff66a9edb8d4fc3096ed59",
+      "master_sha256": "421df041b513e8602f83025c9e2798db5f9d456e4fcd226d8bd8c83286036b43",
+      "master_blob": "0322aeed5d93596ffbeb5551598ccfb3e5b83910",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 5591 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "White cuticle of isolated ant; darker graphite details preserved.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 97.3146–246.2808 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 582237,
+        "visible_region_pixels": 646923,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant white ant, pearly white cuticle on smooth broad plates, six correctly jointed legs, two gently bent antennae, pale natural-history study with graphite edges. Facing left and abdomen raised. No hue but white and cool graphite on cuticle, sepia elsewhere. Original full-subject Angband bestiary illustration, Renaissance sepia pencil and hard-charcoal study with short dark tight cross-hatching, crisp readable outline and fine texture, transparent native PNG with clear margins, no baked parchment, ground or labeling. Peaceful posture; no violence or prey. "
+      }
+    },
+    {
+      "title": "giant white centipede",
+      "page_id": 5288,
+      "media_id": 7133,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-white-centipede.png",
+      "master_commit": "cc45a427afb823c384ff66a9edb8d4fc3096ed59",
+      "master_sha256": "a966287cba6afd353932fc7cc46b64e849954cab4595a1e94c3322f504828d03",
+      "master_blob": "e83f5f33710a6d05f265bb44ea3f6cd4640e94d6",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 1599 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "White cuticle of isolated centipede; darker graphite details preserved.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 87.8132–236.5890 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 452269,
+        "visible_region_pixels": 502521,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant white centipede in a long loose arc seen slightly from above, pearly white segmented cuticle with defined overlaps dark graphite at creases, long but plausibly arranged thin legs, no props. Original full-subject Angband bestiary illustration, Renaissance sepia pencil and hard-charcoal study with short dark tight cross-hatching, crisp readable outline and fine texture, transparent native PNG with clear margins, no baked parchment, ground or labeling. Peaceful posture; no violence or prey. "
+      }
+    },
+    {
+      "title": "giant white dragon fly",
+      "page_id": 5418,
+      "media_id": 7138,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-white-dragon-fly.png",
+      "master_commit": "cc45a427afb823c384ff66a9edb8d4fc3096ed59",
+      "master_sha256": "80fe60a56d4fff0277746a787013f0435ca152e712f6e6cdf956bc737189019a",
+      "master_blob": "a1457faaf9aab3aaccbcf998161c215a339be8d5",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 5835 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Porcelain white central cuticle, head through abdomen. Wings, legs, and antennae excluded.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              726,
+              90
+            ],
+            [
+              777,
+              84
+            ],
+            [
+              822,
+              96
+            ],
+            [
+              846,
+              114
+            ],
+            [
+              849,
+              139
+            ],
+            [
+              825,
+              169
+            ],
+            [
+              807,
+              178
+            ],
+            [
+              822,
+              196
+            ],
+            [
+              828,
+              232
+            ],
+            [
+              810,
+              259
+            ],
+            [
+              804,
+              301
+            ],
+            [
+              804,
+              343
+            ],
+            [
+              792,
+              373
+            ],
+            [
+              798,
+              410
+            ],
+            [
+              789,
+              452
+            ],
+            [
+              789,
+              509
+            ],
+            [
+              786,
+              578
+            ],
+            [
+              786,
+              648
+            ],
+            [
+              786,
+              708
+            ],
+            [
+              786,
+              768
+            ],
+            [
+              786,
+              837
+            ],
+            [
+              783,
+              898
+            ],
+            [
+              780,
+              943
+            ],
+            [
+              771,
+              991
+            ],
+            [
+              756,
+              1003
+            ],
+            [
+              747,
+              970
+            ],
+            [
+              744,
+              922
+            ],
+            [
+              738,
+              858
+            ],
+            [
+              741,
+              795
+            ],
+            [
+              738,
+              729
+            ],
+            [
+              738,
+              669
+            ],
+            [
+              738,
+              608
+            ],
+            [
+              738,
+              548
+            ],
+            [
+              738,
+              482
+            ],
+            [
+              741,
+              425
+            ],
+            [
+              732,
+              386
+            ],
+            [
+              726,
+              349
+            ],
+            [
+              732,
+              304
+            ],
+            [
+              723,
+              259
+            ],
+            [
+              705,
+              238
+            ],
+            [
+              705,
+              199
+            ],
+            [
+              726,
+              175
+            ],
+            [
+              693,
+              169
+            ],
+            [
+              681,
+              142
+            ],
+            [
+              684,
+              117
+            ],
+            [
+              699,
+              96
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 96.4710–242.3530 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 54311,
+        "visible_region_pixels": 60343,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "White dragonfly, hovering with long narrow body oriented vertically head above tail, four lateral veined translucent sepia wings swept slightly behind. Central body alone is cold porcelain white with graphite seam details, no actual droplets or other accents. Keep fine wings sepia. Original full-subject Angband bestiary illustration, Renaissance sepia pencil and hard-charcoal study with short dark tight cross-hatching, crisp readable outline and fine texture, transparent native PNG with clear margins, no baked parchment, ground or labeling. Peaceful posture; no violence or prey. "
+      }
+    },
+    {
+      "title": "giant white louse",
+      "page_id": 5367,
+      "media_id": 7135,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-white-louse.png",
+      "master_commit": "cc45a427afb823c384ff66a9edb8d4fc3096ed59",
+      "master_sha256": "0b8122e5784a9b1af77414d381dc1c98b5e2283c87c08681e16c64044ee82932",
+      "master_blob": "7917aecda8bca6f3961d68d216d9afeb0bfd7e36",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1052 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "White exposed cuticle of the isolated louse; darker graphite details preserved.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 94.1438–239.9760 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 563485,
+        "visible_region_pixels": 626092,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant white louse as a pale ivory-white flat arthropod with segmented oval abdomen and six stout hooked legs, dorsal three-quarter view diagonally from elevated right. Strong crisp darker sepia line at silhouette and creases, delicate white painted cuticle. No background. Original full-subject Angband bestiary illustration, Renaissance sepia pencil and hard-charcoal study with short dark tight cross-hatching, crisp readable outline and fine texture, transparent native PNG with clear margins, no baked parchment, ground or labeling. Peaceful posture; no violence or prey. "
+      }
+    },
+    {
+      "title": "giant white mouse",
+      "page_id": 5294,
+      "media_id": 7136,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-white-mouse.png",
+      "master_commit": "cc45a427afb823c384ff66a9edb8d4fc3096ed59",
+      "master_sha256": "11e94d889b4d714b853515fd01ff4333c3e352df98a305913d890614703f3b3f",
+      "master_blob": "0d7cddae954d7791103133d6d3bcc7d130a7ebf1",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2998 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Visible white fur on body and head; bare tail, paws, ears, eyes, nose and whiskers excluded.",
+        "excluded_polygons_native": [
+          [
+            [
+              1144,
+              382
+            ],
+            [
+              1160,
+              361
+            ],
+            [
+              1196,
+              364
+            ],
+            [
+              1217,
+              382
+            ],
+            [
+              1217,
+              407
+            ],
+            [
+              1199,
+              422
+            ],
+            [
+              1166,
+              422
+            ],
+            [
+              1150,
+              410
+            ]
+          ]
+        ],
+        "mask_polygons_native": [
+          [
+            [
+              184,
+              455
+            ],
+            [
+              214,
+              392
+            ],
+            [
+              256,
+              301
+            ],
+            [
+              304,
+              235
+            ],
+            [
+              364,
+              163
+            ],
+            [
+              470,
+              111
+            ],
+            [
+              569,
+              78
+            ],
+            [
+              678,
+              81
+            ],
+            [
+              780,
+              114
+            ],
+            [
+              858,
+              160
+            ],
+            [
+              858,
+              223
+            ],
+            [
+              870,
+              274
+            ],
+            [
+              885,
+              331
+            ],
+            [
+              931,
+              346
+            ],
+            [
+              991,
+              376
+            ],
+            [
+              1033,
+              364
+            ],
+            [
+              1060,
+              340
+            ],
+            [
+              1066,
+              289
+            ],
+            [
+              1069,
+              226
+            ],
+            [
+              1117,
+              232
+            ],
+            [
+              1181,
+              265
+            ],
+            [
+              1244,
+              295
+            ],
+            [
+              1280,
+              337
+            ],
+            [
+              1298,
+              376
+            ],
+            [
+              1322,
+              428
+            ],
+            [
+              1340,
+              464
+            ],
+            [
+              1334,
+              503
+            ],
+            [
+              1298,
+              536
+            ],
+            [
+              1229,
+              545
+            ],
+            [
+              1129,
+              539
+            ],
+            [
+              1069,
+              569
+            ],
+            [
+              1024,
+              608
+            ],
+            [
+              949,
+              638
+            ],
+            [
+              888,
+              642
+            ],
+            [
+              825,
+              629
+            ],
+            [
+              741,
+              638
+            ],
+            [
+              684,
+              648
+            ],
+            [
+              626,
+              645
+            ],
+            [
+              563,
+              642
+            ],
+            [
+              491,
+              681
+            ],
+            [
+              419,
+              681
+            ],
+            [
+              334,
+              672
+            ],
+            [
+              256,
+              657
+            ],
+            [
+              223,
+              635
+            ],
+            [
+              199,
+              584
+            ],
+            [
+              190,
+              530
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 167.7365–251.0000 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 410253,
+        "visible_region_pixels": 455837,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A big white mouse in a compact side-on posture with round ears, fine luminous white fur and small dark eyes, long thin bare tail curling into a soft S. Only fur is white; paws, inner ears, tail and whiskers remain neutral sepia. No props. Original full-subject Angband bestiary illustration, Renaissance sepia pencil and hard-charcoal study with short dark tight cross-hatching, crisp readable outline and fine texture, transparent native PNG with clear margins, no baked parchment, ground or labeling. Peaceful posture; no violence or prey. "
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: giant tarantula #5627, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: giant white rat #5404, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -13498,16 +14136,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T10:04:10.273Z",
+    "verified_at": "2026-12-20T10:31:13.111Z",
     "pages": [
-      5691,
-      6010,
-      5503,
-      5764,
-      5537,
-      5632
+      5627,
+      5373,
+      5288,
+      5418,
+      5367,
+      5294
     ],
-    "art_commit": "72399d93f2dfaf30dc841b73e48b78e2fa5e4afb",
+    "art_commit": "cc45a427afb823c384ff66a9edb8d4fc3096ed59",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
