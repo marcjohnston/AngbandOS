@@ -8945,10 +8945,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary subject study in a Renaissance hard graphite sketchbook, Leonardo-style tight short crosshatching, warm graphite and sepia only with crisp outlines and pale restrained highlights; absolute transparent exterior, no paper, matte, cast shadow, labels, or stray lines. No weapons, violence, gore, or recognizable franchise designs. Entire silhouette with space on all sides. A massive statue of hardened clay brought to life, blocky carved brow, hand-modeled knuckles, broad flat feet, dry fine surface cracks, clear silhouette. Upright relaxed full-length pose with weight on one leg, no pedestal, no exposed human skin, natural sepia graphite linework."
       }
+    },
+    {
+      "title": "clear hound",
+      "page_id": 5633,
+      "media_id": 6893,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-clear-hound.png",
+      "master_commit": "9b61ba77becabd1f973e7f808195fce8e1857557",
+      "master_sha256": "39f97c36f8e3cb07d138d223f671e98d6e51037acca4263431597fcfc319b6fc",
+      "master_blob": "52103d1245a2382e0f54ec3d3ab5d5caec897b1d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 25027 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary illustration: confident Leonardo-inspired hard pencil contours and short tight graphite crosshatching, warm sepia and graphite tones only, clean silhouette, no construction strokes or smudging. Transparent background and open holes, no baked paper, border, lettering, props, weapon, gore or recognizable film design. Complete centered silhouette with generous clear margin on each side. A lean, spectral translucent hound, neutral standing pose, alert ears and elegant long snout. Suggest translucency by faintly carrying a little contour from the far legs through the pale underside; crisp edge hatching and clear pale center, no fog trails, no colored tint."
+      }
+    },
+    {
+      "title": "clear icky thing",
+      "page_id": 5292,
+      "media_id": 6895,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-clear-icky-thing.png",
+      "master_commit": "9b61ba77becabd1f973e7f808195fce8e1857557",
+      "master_sha256": "e890b98c1baccc41ef26576eb6d913050b1fc529788d3b5c19aa9a261e1374b1",
+      "master_blob": "69d70eee71a9bc2bcd10941d8619f5e2a0e3445f",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 7882 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary illustration: confident Leonardo-inspired hard pencil contours and short tight graphite crosshatching, warm sepia and graphite tones only, clean silhouette, no construction strokes or smudging. Transparent background and open holes, no baked paper, border, lettering, props, weapon, gore or recognizable film design. Complete centered silhouette with generous clear margin on each side. A low, irregular bulge of clear slime with gently scalloped footprint, a short crest to one side, a few suspended round air bubbles, and optical contour lines like a fluid specimen. No eyes, slime trails, vessel, ground or uncontrolled washes; silhouette remains clean at thumbnail size."
+      }
+    },
+    {
+      "title": "clear mushroom patch",
+      "page_id": 5542,
+      "media_id": 6897,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-clear-mushroom-patch.png",
+      "master_commit": "9b61ba77becabd1f973e7f808195fce8e1857557",
+      "master_sha256": "ab639236402b5cd05cda1d0f656e89e81988764cf08fda96f7652853a01e55cb",
+      "master_blob": "4297dd269896ab73c0dce30fe987e24c29ad659f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1167 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary illustration: confident Leonardo-inspired hard pencil contours and short tight graphite crosshatching, warm sepia and graphite tones only, clean silhouette, no construction strokes or smudging. Transparent background and open holes, no baked paper, border, lettering, props, weapon, gore or recognizable film design. Complete centered silhouette with generous clear margin on each side. A snug, low group of five semi-translucent mushrooms with fleshy round caps, stems, and crisp gills visible through the pale ink-free material. Overlapping caps vary in size. No soil, trees, moss platform, lettering or color."
+      }
+    },
+    {
+      "title": "clear worm mass",
+      "page_id": 5377,
+      "media_id": 6898,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-clear-worm-mass.png",
+      "master_commit": "9b61ba77becabd1f973e7f808195fce8e1857557",
+      "master_sha256": "ded39828f7c5726240aa71a836bf04636a68f198c433ee847c42e7933264e2ad",
+      "master_blob": "9e672f60ce10f3aaefbd3cfe0b60d6da1c6b3ad3",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2781 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary illustration: confident Leonardo-inspired hard pencil contours and short tight graphite crosshatching, warm sepia and graphite tones only, clean silhouette, no construction strokes or smudging. Transparent background and open holes, no baked paper, border, lettering, props, weapon, gore or recognizable film design. Complete centered silhouette with generous clear margin on each side. A small tightly intertwined mound of earthworm-shaped fantasy creatures, thin ringed segments with luminous pale bodies, overlapping lightly but preserving simple readable contour. At rest. No dirt, fluid or gore. Clean transparent spaces between the individually visible bodies."
+      }
+    },
+    {
+      "title": "cloud giant",
+      "page_id": 5968,
+      "media_id": 6896,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cloud-giant.png",
+      "master_commit": "9b61ba77becabd1f973e7f808195fce8e1857557",
+      "master_sha256": "d642d198437193f18acaaf468b1eb0835c7ce89a735cc5b45bb7f7c40679b7b9",
+      "master_blob": "1022b3f760cba76dc5f047b859b640ebb5468acf",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 2690 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary illustration: confident Leonardo-inspired hard pencil contours and short tight graphite crosshatching, warm sepia and graphite tones only, clean silhouette, no construction strokes or smudging. Transparent background and open holes, no baked paper, border, lettering, props, weapon, gore or recognizable film design. Complete centered silhouette with generous clear margin on each side. An immense calm fantasy giant, visually tall proportions, wrapped at shoulder and waist by a few crisp cloud curls hugging the silhouette closely. Dignified relaxed upright pose, stylized long cloak, visible full figure, round clouds delineated in hard pencil, not smoke or an atmospheric background."
+      }
+    },
+    {
+      "title": "colbran",
+      "page_id": 5966,
+      "media_id": 6894,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-colbran.png",
+      "master_commit": "9b61ba77becabd1f973e7f808195fce8e1857557",
+      "master_sha256": "a9522d39f2b1a9fa9192ca345c2c7c178e59dcb39b7ec5b72ebfe79807c0091c",
+      "master_blob": "06ad99eccd6c591e62a9983cb9a691441d5ecd6b",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 2527 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary illustration: confident Leonardo-inspired hard pencil contours and short tight graphite crosshatching, warm sepia and graphite tones only, clean silhouette, no construction strokes or smudging. Transparent background and open holes, no baked paper, border, lettering, props, weapon, gore or recognizable film design. Complete centered silhouette with generous clear margin on each side. A gender-neutral human-shaped elemental formed entirely from closely interwoven engraver-style forks of living lightning. A near featureless face, toes barely touching, quiet restrained stance, angled etched branches inside a crisp silhouette; do not add separate sparks outside the silhouette, glare or digital effects."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: clear hound #5633, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: cold hound #5700, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -9036,16 +9150,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-19T23:59:52.835Z",
+    "verified_at": "2026-12-20T00:28:50.122Z",
     "pages": [
-      5916,
-      6171,
-      6139,
-      5943,
-      5741,
-      5631
+      5633,
+      5292,
+      5542,
+      5377,
+      5968,
+      5966
     ],
-    "art_commit": "f436fe30e8995143005d641b7aba83f7237f4cc1",
+    "art_commit": "9b61ba77becabd1f973e7f808195fce8e1857557",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
