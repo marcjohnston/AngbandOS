@@ -11003,10 +11003,140 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Gelatinous cube in isometric view, transparent cube with soft rounded edges, faint neatly hatched outlines, clear center showing only swallowed coins and a tiny ring, no bones, bodies or faces. Entire silhouette. Monochrome sepia only. Original Angband bestiary full subject centered with clear margin, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and fine graphite texture. No weapons, violence or gore. "
       }
+    },
+    {
+      "title": "gelugon",
+      "page_id": 6208,
+      "media_id": 7073,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gelugon.png",
+      "master_commit": "cc420ec22a8cddedfc6979a06228ad335552e684",
+      "master_sha256": "4582817821ba58cd5c89720cbea896250f226f47cf29e264c79b3b6d18f386b0",
+      "master_blob": "09ca6b1faf06f789ba3bf2d09dce665ef8cd4dfa",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2506 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Gelugon, tall insectlike ice demon at rest, mantis head with calm faceted eyes, slender layered thorax, upright insect legs, folded chitin limbs and a rime-edged ridged back. No weapon, no action. Fully neutral sepia. Original subject centered with clear margins, true transparent PNG with no matte, ground, scene, text, or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no weapons or gore. "
+      }
+    },
+    {
+      "title": "ghast",
+      "page_id": 5854,
+      "media_id": 7076,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ghast.png",
+      "master_commit": "cc420ec22a8cddedfc6979a06228ad335552e684",
+      "master_sha256": "cf8f7f79d3329014494d0ad385c2a3f4713331aa4ac5845537a6cb2b071840e4",
+      "master_blob": "27dff9aabcfd0c02bfa404ff1ad716964efba1ff",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 141 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A thin ghast with a drawn masklike face beneath wispy hair and a stooped posture, wrapped head-to-toe in a frayed burial cloak, holding the cloak around its shoulders. Hands at rest, no wound, no attack. Neutral sepia. Original subject centered with clear margins, true transparent PNG with no matte, ground, scene, text, or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no weapons or gore. "
+      }
+    },
+    {
+      "title": "ghost",
+      "page_id": 5900,
+      "media_id": 7074,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ghost.png",
+      "master_commit": "cc420ec22a8cddedfc6979a06228ad335552e684",
+      "master_sha256": "84c46c07be13a3abcfc3e98dcc05f1a3195c8b6120dfdf13f3149fdf76c090f5",
+      "master_blob": "4f5fa126ef1a2abcca071c896724e35901e415e0",
+      "width": 1139,
+      "height": 1462,
+      "alpha": "Removed 148 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A gentle hovering human ghost wearing a simple old-fashioned buttoned coat, feet taper into pale lightly hatched cloth, curious brow, one palm turned upward as if asking a question. Crisp contours, not a gradient. Neutral sepia. Original subject centered with clear margins, true transparent PNG with no matte, ground, scene, text, or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no weapons or gore. "
+      }
+    },
+    {
+      "title": "ghoul",
+      "page_id": 5811,
+      "media_id": 7075,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ghoul.png",
+      "master_commit": "cc420ec22a8cddedfc6979a06228ad335552e684",
+      "master_sha256": "b7839755ac6fd6af7bf4210eb9b2ed1422cd9451ce835e239710a99c59f3dffb",
+      "master_blob": "5519f7a7f8b1675c409712106583774bea740b7e",
+      "width": 1261,
+      "height": 1320,
+      "alpha": "Removed 519 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A crouched ghoul with an angular drawn face, untidy short hair and long fingers resting lightly on its knees. Tattered long-sleeved clothing, hollow eyes, thin hollow cheeks. No exposed wounds or body damage. Neutral sepia. Original subject centered with clear margins, true transparent PNG with no matte, ground, scene, text, or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no weapons or gore. "
+      }
+    },
+    {
+      "title": "giant army ant",
+      "page_id": 5850,
+      "media_id": 7078,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-army-ant.png",
+      "master_commit": "cc420ec22a8cddedfc6979a06228ad335552e684",
+      "master_sha256": "830150e5853602bca5d491f8974df1eb568b36bdd2c0dc0d128e954f14f280a5",
+      "master_blob": "4c76f236f813973a1346d8de55679f634f36b4bf",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 6132 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An oversized armored army ant seen from front three-quarter, enlarged soldier head with closed mandibles, clearly six legs, paired bent antennae, compact ridged thorax and rounded abdomen. Single specimen, no prey. Neutral sepia. Original subject centered with clear margins, true transparent PNG with no matte, ground, scene, text, or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no weapons or gore. "
+      }
+    },
+    {
+      "title": "giant black ant",
+      "page_id": 5340,
+      "media_id": 7077,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-black-ant.png",
+      "master_commit": "cc420ec22a8cddedfc6979a06228ad335552e684",
+      "master_sha256": "038fc6cd313be5cf0c18c9c8e774d78c23521d872b7d23718abe70be445d06f9",
+      "master_blob": "bf96b5b3f35b8ee7d88335a05beae44ef9ce8982",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 432 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Black cuticle tint; no pure black.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "scope": "Entire visible cuticle of the isolated ant, including leg cuticle and antennae; transparent area excluded. Neutral highlights remain.",
+        "source_classifier": "Nonzero source alpha; luminance <= 150.5604; linear rescale starting at 0.0000, then nearest graphite-gray RGB swatch.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 459731,
+        "visible_region_pixels": 510808,
+        "alpha_denominator": "All nonzero source alpha after isolated-fleck removal; source depicts only the ant."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An oversized black ant in clean side-on three-quarter profile with smooth rounded head, thorax, narrow waist and shiny rounded oval abdomen, six watchable jointed legs and two antennae, closed mandibles, at rest. Named black expressed with soft neutral charcoal gray wash on the cuticle, hatching and light edge highlights; no pure black, no props. Original subject centered with clear margins, true transparent PNG with no matte, ground, scene, text, or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no weapons or gore. "
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: gelugon #6208, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: giant black dragon fly #5428, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -11094,16 +11224,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T07:30:54.107Z",
+    "verified_at": "2026-12-20T07:59:43.358Z",
     "pages": [
-      5301,
-      6157,
-      6240,
-      5399,
-      5978,
-      5680
+      6208,
+      5854,
+      5900,
+      5811,
+      5850,
+      5340
     ],
-    "art_commit": "9dff0a4bea8ccd747566251a9bf8de29fb55db6f",
+    "art_commit": "cc420ec22a8cddedfc6979a06228ad335552e684",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
