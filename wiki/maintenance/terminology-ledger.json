@@ -26,7 +26,7 @@
   ],
   "inventory_complete": true,
   "prior_attempts": "Unverified; do not infer completion from search absence.",
-  "batch_size": 25,
+  "batch_size": 50,
   "qa_hold": true,
   "entries": [
     {
@@ -13281,451 +13281,501 @@
       "id": 6389,
       "title": "Turnabout",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6390,
       "title": "Planet X",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6391,
       "title": "Square2",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6392,
       "title": "Cross",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6393,
       "title": "X^2",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6394,
       "title": "Camouflaged",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6395,
       "title": "Central",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6396,
       "title": "Miniature Cell",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6397,
       "title": "Rock-Hard",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6398,
       "title": "Interlock",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6399,
       "title": "Rooms",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6400,
       "title": "DiagonalLeft",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6401,
       "title": "Crown",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6402,
       "title": "Snake Maze",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6403,
       "title": "Funnel",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6404,
       "title": "Workaround",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6405,
       "title": "DiagonalRight",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6406,
       "title": "Pigeonholed",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6407,
       "title": "Skull",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6408,
       "title": "Lair",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6409,
       "title": "Infinity",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6410,
       "title": "Hallway",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6411,
       "title": "Disguised Checkerboard",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6412,
       "title": "Disguised 2&#215;2",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6413,
       "title": "Chambers",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6414,
       "title": "Pac-Man",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6415,
       "title": "Huge",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6416,
       "title": "Large",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6417,
       "title": "The Bank From Hell",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6418,
       "title": "Butterfly",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6419,
       "title": "The I in the Storm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6420,
       "title": "Divisi",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6421,
       "title": "Roundabouts One",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6422,
       "title": "False Wall",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6423,
       "title": "Curlicues One",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6424,
       "title": "Mirrored Quartet",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6425,
       "title": "Roundabout Two",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6426,
       "title": "Huge &#8211; Modified",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6427,
       "title": "Bubbles",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6428,
       "title": "Hourglass",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6429,
       "title": "Symmet",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6430,
       "title": "V-vault",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6431,
       "title": "Mazer",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6432,
       "title": "Jigsaw",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6433,
       "title": "Twisted Cube",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6434,
       "title": "Orb",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6435,
       "title": "Sphere",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6436,
       "title": "Interstices",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6437,
       "title": "Hellpit",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6438,
       "title": "Castle Death",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6439,
