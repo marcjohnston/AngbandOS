@@ -10405,10 +10405,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Feagwath as a tall undead sorcerer in ceremonial layered robes, a gaunt stylized skeletal face partly in shade, reading an ancient open book he holds in his hands, unarmed at rest. No floating loose debris; crisp fabric contours, nothing gruesome. Original full subject centered with generous margins, transparent native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal bestiary study, crisp concise hatching and contours, no smudges or stray marks, dark dense cross-hatching and subtle fine graphite texture. Monochrome warm graphite, no color accents. No weapons, violence or gore."
       }
+    },
+    {
+      "title": "Fëanorian raider",
+      "page_id": 6194,
+      "media_id": 7039,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-feanorian-raider.png",
+      "master_commit": "1e0723f8e034e9fe2e1935e06903d3b1f4744b2b",
+      "master_sha256": "869cd35d370474607912882e68fc01b9fe260821c7de221b47db31a741ec3a85",
+      "master_blob": "e015235a4c7c6300a0b1d2057186e7f96a722b41",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1387 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An agile adult Fëanorian elf veteran shown calmly tightening a worn leather bracer, sleeves and cloak rendered with fine embroidery, both empty hands visible, full standing pose in three-quarter view. Unarmed. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents, flames rendered in graphite. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "filthy street urchin",
+      "page_id": 5187,
+      "media_id": 7040,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-filthy-street-urchin.png",
+      "master_commit": "1e0723f8e034e9fe2e1935e06903d3b1f4744b2b",
+      "master_sha256": "6fff5e9aa90ee40bacc9b60f6b4e344c9f8ba130b6c2b7cd9c1b2deaf06125df",
+      "master_blob": "ec6b14108f74068ba96252fc96421fd2e29cd1d3",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 97 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A street child in patched, slightly oversized medieval clothing, sitting on a small step, scuffed boots and tousled hair, expression alert and curious, hands resting on knees. Fully clothed, respectful portrait without caricature. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents, flames rendered in graphite. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "fire elemental",
+      "page_id": 5924,
+      "media_id": 7043,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fire-elemental.png",
+      "master_commit": "1e0723f8e034e9fe2e1935e06903d3b1f4744b2b",
+      "master_sha256": "d91725ea5c56d16c626f3b426a0097efc6c5d6fc779b9d36e421eb314e38d8ce",
+      "master_blob": "e997db5d10ec5a17a7d338afa811947c459fafbe",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 384 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An elemental with no anatomy, a tall asymmetrical pillar of interlaced living flame, tapering into three sharp flame peaks with sinuous layered folds, cutouts where the flame tongues curl away. No face or arms. Contained silhouette and no loose debris. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents, flames rendered in graphite. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "fire giant",
+      "page_id": 5845,
+      "media_id": 7041,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fire-giant.png",
+      "master_commit": "1e0723f8e034e9fe2e1935e06903d3b1f4744b2b",
+      "master_sha256": "0b3e7c5cda6dab77ff854fa46b809f7a10f0311ce35abc06aeaf93301a07d80f",
+      "master_blob": "bfba64b68fa380e0fc05aabef356027a40a87116",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 804 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A great broad humanoid fire giant with a stern expression, standing unarmed in a heavy woven kilt and battered leather sandals. Neatly edged little sepia flames cling to the outer forearms and rise from the shoulders. Hands relaxed. Read as solid skin beneath the wisps. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents, flames rendered in graphite. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "fire hound",
+      "page_id": 5699,
+      "media_id": 7038,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fire-hound.png",
+      "master_commit": "1e0723f8e034e9fe2e1935e06903d3b1f4744b2b",
+      "master_sha256": "79f0cf32e551f4e3a5786ac246bce9d55bb6b899ed59a0946bfa87454eb0b692",
+      "master_blob": "6d852b5329a5e10c044228e1ca75a1b96bb5f9eb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 448 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A lean mastiff-like fire hound standing calmly with its closed muzzle lifted, tiny sepia flame tongues rise just around the muzzle and the four paw outlines, charcoal-dark short coat, no distant sparks. Full body. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents, flames rendered in graphite. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "fire spirit",
+      "page_id": 5696,
+      "media_id": 7037,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fire-spirit.png",
+      "master_commit": "1e0723f8e034e9fe2e1935e06903d3b1f4744b2b",
+      "master_sha256": "2b5eb5c87d7bcb527cb5db8b39849c6aea2e475d5632edbf6bcb3fbd9b62d2b8",
+      "master_blob": "46c3865523db1f50876d02d96692fefa9369115d",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 1029 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A compact spinning fire spirit, non-humanoid, a sphere of short swept flame ribbons around a hollow eye of calm air, each ribbon curved in a different plane, full silhouette. Clearly wider than tall, small and nimble, no face. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents, flames rendered in graphite. No weapons, violence or gore."
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: Fëanorian raider #6194 (unarmed depiction), then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: fire vortex #5751, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -10496,16 +10610,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T05:59:14.986Z",
+    "verified_at": "2026-12-20T06:29:17.630Z",
     "pages": [
-      5704,
-      6193,
-      5347,
-      5188,
-      5199,
-      6233
+      6194,
+      5187,
+      5924,
+      5845,
+      5699,
+      5696
     ],
-    "art_commit": "e5cac85309b2ece8fe2214fecdb0a1de448eecfb",
+    "art_commit": "1e0723f8e034e9fe2e1935e06903d3b1f4744b2b",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
