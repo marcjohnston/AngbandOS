@@ -26,7 +26,7 @@
   ],
   "inventory_complete": true,
   "prior_attempts": "Unverified; do not infer completion from search absence.",
-  "batch_size": 50,
+  "batch_size": 100,
   "qa_hold": true,
   "entries": [
     {
@@ -12381,901 +12381,1001 @@
       "id": 6206,
       "title": "nightcrawler",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6207,
       "title": "great storm wyrm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6208,
       "title": "gelugon",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6209,
       "title": "great swamp wyrm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6210,
       "title": "great ice wyrm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6211,
       "title": "Maia of Manwë",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6212,
       "title": "greater draconic quylthulg",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6213,
       "title": "Maia of Varda",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6214,
       "title": "greater demonic quylthulg",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6215,
       "title": "horned reaper",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6216,
       "title": "great hell wyrm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6217,
       "title": "greater rotting quylthulg",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6218,
       "title": "great wyrm of thunder",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6219,
       "title": "Ossë, Herald of Ulmo",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6220,
       "title": "great bile wyrm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6221,
       "title": "nightwalker",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6222,
       "title": "Omarax, the Eye Tyrant",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6223,
       "title": "great wyrm of chaos",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6224,
       "title": "skull druj",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6225,
       "title": "aether hound",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6226,
       "title": "black reaver",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6227,
       "title": "great wyrm of law",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6228,
       "title": "Ungoliant, the Unlight",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6229,
       "title": "Makar, the Warrior",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6230,
       "title": "Glaurung, Father of the Dragons",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6231,
       "title": "master quylthulg",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6232,
       "title": "bronze golem",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6233,
       "title": "Feagwath, the Undead Sorcerer",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6234,
       "title": "pit fiend",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6235,
       "title": "serpent of chaos",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6236,
       "title": "Qlzqqlzuup, the Emperor Quylthulg",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6237,
       "title": "Uvatha the Horseman",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6238,
       "title": "Adunaphel the Quiet",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6239,
       "title": "Akhorahil the Blind",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6240,
       "title": "fury",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6262,
       "title": "great wyrm of annihilation",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6263,
       "title": "sky dragon",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6264,
       "title": "Wiruin, the Maelstrom",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6265,
       "title": "Ji Indur Dawndeath",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6266,
       "title": "Ren the Unclean",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6267,
       "title": "Maeglin, the Traitor of Gondolin",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6268,
       "title": "great wyrm of balance",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6269,
       "title": "Dwar, Dog Lord of Waw",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6270,
       "title": "Hoarmurath of Dir",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6271,
       "title": "Pazuzu, Lord of Air",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6272,
       "title": "great wyrm of many colours",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6273,
       "title": "Draugluin, Sire of All Werewolves",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6274,
       "title": "Khamûl, the Black Easterling",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6275,
       "title": "Cantoras, the Skeletal Lord",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6276,
       "title": "The Tarrasque",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6277,
       "title": "The Witch-King of Angmar",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6278,
       "title": "Ancalagon the Black",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6279,
       "title": "greater Balrog",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6280,
       "title": "Meássë, the Bloody",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6281,
       "title": "Lungorthin, the Balrog of White Fire",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6282,
       "title": "storm of Unmagic",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6283,
       "title": "Carcharoth, the Jaws of Thirst",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6284,
       "title": "Huan, Wolfhound of the Valar",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6285,
       "title": "Vecna, the Emperor Lich",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6286,
       "title": "Gothmog, the High Captain of Balrogs",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6287,
       "title": "Sauron, the Sorcerer",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6288,
       "title": "Morgoth, Lord of Darkness",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6289,
       "title": "Vampire-Sauron",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6290,
       "title": "Serpent-Sauron",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6295,
       "title": "AbilitiesEnum",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6316,
       "title": "Ammerow: Lands Beyond",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6329,
       "title": "Mage",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6330,
       "title": "Warrior",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6331,
       "title": "Priest",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6332,
       "title": "Paladin",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6333,
       "title": "Druid",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6334,
       "title": "Necromancer",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6335,
       "title": "Rogue",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6336,
       "title": "Elf",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6337,
       "title": "Blackguard",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6338,
       "title": "Half-Elf",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6339,
       "title": "Human",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6340,
       "title": "Ranger",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6341,
       "title": "Hobbit",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6342,
       "title": "Gnome",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6343,
       "title": "Dwarf",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6344,
       "title": "Dunadan",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6345,
       "title": "Half-Troll",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6346,
       "title": "Half-Orc",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6347,
       "title": "High-Elf",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6348,
       "title": "Armoury",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6349,
       "title": "General Store",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6350,
       "title": "Bookseller",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6351,
       "title": "Kobold",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6352,
       "title": "Weapon Smiths",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6353,
       "title": "Alchemy Shop",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; draft status preserved; exact original comparison unavailable"
     },
     {
       "id": 6354,
       "title": "Morgoth",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; draft status preserved; exact original comparison unavailable"
     },
     {
       "id": 6355,
       "title": "Black Market",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; draft status preserved; exact original comparison unavailable"
     },
     {
       "id": 6356,
       "title": "Magic Shop",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; draft status preserved; exact original comparison unavailable"
     },
     {
       "id": 6357,
       "title": "Sauron",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; draft status preserved; exact original comparison unavailable"
     },
     {
       "id": 6358,
       "title": "Home",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; draft status preserved; exact original comparison unavailable"
     },
     {
       "id": 6385,
       "title": "Round",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; draft status preserved; exact original comparison unavailable"
     },
     {
       "id": 6386,
       "title": "Octagon1",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; draft status preserved; exact original comparison unavailable"
     },
     {
       "id": 6387,
       "title": "Octagon2",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6388,
       "title": "Square1",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 6389,
