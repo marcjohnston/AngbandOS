@@ -9721,10 +9721,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary study in Renaissance hard graphite and warm sepia monochrome. Tight short hatching, clear contours, transparent empty surroundings, complete silhouette, generous margins. No baked parchment, frame, lettering, charcoal smudges, digital effects, weapons, gore, aggression or known film designs. An original bestiary rendition of a big dusk-dark panther-like fantasy cat, in a relaxed walk with full tail and paws, and two soft organic club-ended tendrils curling up from the shoulders. Describe all ends as natural pad-like appendages, no tools or spikes. Use graphite hatching to model dark fur and separate the three curving forms."
       }
+    },
+    {
+      "title": "doombat",
+      "page_id": 5910,
+      "media_id": 6966,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-doombat.png",
+      "master_commit": "91176eac705861e1bc15976579b9dfbb89b0ef51",
+      "master_sha256": "20dac4c5c9a60150e11e9642678a26298a59ac45666569aaa572031a513504f0",
+      "master_blob": "d49e7a71fe2ba1fc2ba9ac5b635a84ad8b3588a6",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 6279 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject in Renaissance hard graphite and warm sepia monochrome. Closely spaced short crosshatching, crisp outlines, open transparent space with no baked ground, paper, lettering, borders, or stray marks. Entire silhouette with margins. No recognizable franchise designs, active violence, injury, weapons, blood or gore. A dark wide-winged giant bat gliding forward and banking, short ears and broad heavy wings. Stylized attached flame tongues lick outward from its wing edges, integrated into the silhouette, drawn as sharp engraved curves of sepia only rather than colored light. No separate sparks or smoke."
+      }
+    },
+    {
+      "title": "dracolich",
+      "page_id": 6146,
+      "media_id": 6968,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dracolich.png",
+      "master_commit": "91176eac705861e1bc15976579b9dfbb89b0ef51",
+      "master_sha256": "4410b6c894d197234343ffda371e9f2ee550fc467acbae13cea3ae6e1279be56",
+      "master_blob": "674066cf55290855a91b65037cbea0d1464f2c2b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 97520 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject in Renaissance hard graphite and warm sepia monochrome. Closely spaced short crosshatching, crisp outlines, open transparent space with no baked ground, paper, lettering, borders, or stray marks. Entire silhouette with margins. No recognizable franchise designs, active violence, injury, weapons, blood or gore. A motionless fantasy undead dragon skeleton, dry articulated archaeological bones, high angled collar of horn, long curved tail vertebrae, clean open rib spaces and sharply articulated wing bones, a little age-brittle membrane. Fully non-graphic, no injury, flesh, scattered debris, or effects."
+      }
+    },
+    {
+      "title": "dracolisk",
+      "page_id": 6149,
+      "media_id": 6969,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dracolisk.png",
+      "master_commit": "91176eac705861e1bc15976579b9dfbb89b0ef51",
+      "master_sha256": "0679ebf7779b0dd13f3fa5389ed723544bb90ea752b29600cb20d50f85a591a9",
+      "master_blob": "4573cbb14c9663b09bfae4ffe1cff2447762ecd2",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 10683 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject in Renaissance hard graphite and warm sepia monochrome. Closely spaced short crosshatching, crisp outlines, open transparent space with no baked ground, paper, lettering, borders, or stray marks. Entire silhouette with margins. No recognizable franchise designs, active violence, injury, weapons, blood or gore. An original heavyset dragon-lizard, four low strong legs, broad nose and closed mouth, basilisk-like fan of sharp natural scales on neck, compact winglets drawn folded against the shoulders, weight pushing into forefeet. Tail rises in an S bend naturally. No breath effect or coloring."
+      }
+    },
+    {
+      "title": "draconic quylthulg",
+      "page_id": 6066,
+      "media_id": 6970,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-draconic-quylthulg.png",
+      "master_commit": "91176eac705861e1bc15976579b9dfbb89b0ef51",
+      "master_sha256": "5a7307311fb9711d9fcec7cdcc5c53bbc0c3df1c62fe6196591f25243350bbdd",
+      "master_blob": "503a5811ad143b03846a17cee5e452343f9ca9fb",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 23975 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject in Renaissance hard graphite and warm sepia monochrome. Closely spaced short crosshatching, crisp outlines, open transparent space with no baked ground, paper, lettering, borders, or stray marks. Entire silhouette with margins. No recognizable franchise designs, active violence, injury, weapons, blood or gore. A strange compact living pile in the vague shape of a curled dragon, composed of overlapping fanlike fossil scales with one empty shell-like curved horn as part of the body. An abstract petrified dragon-shaped organism without a face, legs, flesh or injury. Broad compact silhouette and true open spaces between ridges."
+      }
+    },
+    {
+      "title": "Draebor, the Imp",
+      "page_id": 5831,
+      "media_id": 6967,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-draebor-the-imp.png",
+      "master_commit": "91176eac705861e1bc15976579b9dfbb89b0ef51",
+      "master_sha256": "2e924ca8f679037a3ea64705deb4c79ae9de675ff61b9c4f517ebd4aafb6247b",
+      "master_blob": "ece1033326c473620574369301cc98df1dfff65f",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 6728 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject in Renaissance hard graphite and warm sepia monochrome. Closely spaced short crosshatching, crisp outlines, open transparent space with no baked ground, paper, lettering, borders, or stray marks. Entire silhouette with margins. No recognizable franchise designs, active violence, injury, weapons, blood or gore. A wiry angular fantasy imp, long narrow pointed ears, small swept horns, a narrow curved pointed tail and a wry expression, quietly sitting cross-legged with long empty casually open hands. Lean design, very different from a small rounded shell-armored imp, simple wrinkled woven waistcoat."
+      }
+    },
+    {
+      "title": "Draugluin, Sire of All Werewolves",
+      "page_id": 6273,
+      "media_id": 6965,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-draugluin-sire-of-all-werewolves.png",
+      "master_commit": "91176eac705861e1bc15976579b9dfbb89b0ef51",
+      "master_sha256": "55940489f0f6885d5912334584ffec6778004188e1d5de316d8dd22a95dfada1",
+      "master_blob": "b59a34bc44846af0e764e6dd4554543412071f3c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 17010 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary subject in Renaissance hard graphite and warm sepia monochrome. Closely spaced short crosshatching, crisp outlines, open transparent space with no baked ground, paper, lettering, borders, or stray marks. Entire silhouette with margins. No recognizable franchise designs, active violence, injury, weapons, blood or gore. Very large ancient wolf spirit in a calm alert standing profile, thick ruff, broad long muzzle, thick neck, sweeping slightly ragged fur at the shoulders; leave pale stylized highlights and partly fading coat texture within crisp boundaries. Four grounded paws, quiet head held high, no magic effects or references to film designs."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: doombat #5910, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: dread #6060, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -9812,16 +9926,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T02:58:53.359Z",
+    "verified_at": "2026-12-20T03:29:15.403Z",
     "pages": [
-      5976,
-      5809,
-      5416,
-      5546,
-      6003,
-      5806
+      5910,
+      6146,
+      6149,
+      6066,
+      5831,
+      6273
     ],
-    "art_commit": "5268c0a632618435a75c9a53d919d19dd47550e1",
+    "art_commit": "91176eac705861e1bc15976579b9dfbb89b0ef51",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
