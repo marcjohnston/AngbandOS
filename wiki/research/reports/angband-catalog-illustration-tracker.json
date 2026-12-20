@@ -11618,10 +11618,356 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A giant nearly transparent centipede, long body curling in an open S, accurate array of fine articulated legs, each segment has pale translucent plate tops over faint internal bands, hard crisp linework. The named appearance Clear means translucent, not a hue. Use only pale and dark neutral sepias with actual transparency. No prey. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
       }
+    },
+    {
+      "title": "giant fire ant",
+      "page_id": 5944,
+      "media_id": 7099,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-fire-ant.png",
+      "master_commit": "1962be5d8a7c775600b09d9bd2aeb37bc63e324e",
+      "master_sha256": "ed4ee4879e942eaa6f6621c80963cf3e3e582e2b71e5350edaed8d7feac62495",
+      "master_blob": "6f8a220d1d88d94f359b3ccceaea564282cc8d84",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 1685 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant fire ant drawn at rest, shaggy bristled cuticle and three distinct body segments, ant anatomy with six legs and two antennae. A tiny pale edge highlight nested at the closed mandibles suggests heat. No spray or action. Strict sepia only, no color accents. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant fire tick",
+      "page_id": 5807,
+      "media_id": 7098,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-fire-tick.png",
+      "master_commit": "1962be5d8a7c775600b09d9bd2aeb37bc63e324e",
+      "master_sha256": "48e26150e4f42f436e280addc7e021ff7a07012101f2087544614fa50b39ec80",
+      "master_blob": "77498b8ef0d0592a2e3f67d44cfe81507d26fa51",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3159 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant fire tick as a plump oval eight-legged tick, no wings and no antennae, resting in three-quarter view, etched rugged cuticle with one very small tightly confined curl of heat above the body. Septia charcoal only, no red or colored glow. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant firefly",
+      "page_id": 5802,
+      "media_id": 7101,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-firefly.png",
+      "master_commit": "1962be5d8a7c775600b09d9bd2aeb37bc63e324e",
+      "master_sha256": "533443b26a942bee06cdff403dd110f319fe51735218879673bae4a29dedfa0c",
+      "master_blob": "a2a4a10bde64583eab5bcb972e6b7d860db80d60",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2030 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single oversized firefly hovering, open little wing covers over two delicately drawn translucent wings, luminous rounded underside of the abdomen drawn using pale sepia negative space and crisp dark surrounding hatches, no halo beyond silhouette. Neutral sepia only. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant flea",
+      "page_id": 5613,
+      "media_id": 7100,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-flea.png",
+      "master_commit": "1962be5d8a7c775600b09d9bd2aeb37bc63e324e",
+      "master_sha256": "cb44393ffee3e88b58a3e42a331e827e5950a8070cee2746885c98a031422c9c",
+      "master_blob": "63e599201a1e341cc1e2419cadac726a0be08c2f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1379 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Oversized flea in true side profile, distinct vertically flattened oval body with comb spines and enlarged bent rear jumping legs held in a resting position. Fine dark contour etching and pale highlights. Sepia only. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant fruit fly",
+      "page_id": 5552,
+      "media_id": 7097,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-fruit-fly.png",
+      "master_commit": "1962be5d8a7c775600b09d9bd2aeb37bc63e324e",
+      "master_sha256": "f51c346783c42d0e4437c3f47693def4885e2a7860a6c14167f430db8a89e251",
+      "master_blob": "30c4933e5a738d6438b362c1e410101cd68a44cd",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2840 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant fruit fly as a single stocky fly in a three-quarter dorsal view, one pair of clear fine-veined wings, bulbous compound eyes and short antennae, rounded tapering striped abdomen, six legs at rest. No food or other insects. Sepia only, eyes not red. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
+    },
+    {
+      "title": "giant gold dragon fly",
+      "page_id": 5429,
+      "media_id": 7102,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-gold-dragon-fly.png",
+      "master_commit": "1962be5d8a7c775600b09d9bd2aeb37bc63e324e",
+      "master_sha256": "2f2a8aa24c27b918a35e003327a869919e4debfbe2c5fa6c6bc60d2eca18e58a",
+      "master_blob": "c011d3452502d36ce2395843e7ba5002e66d6c1e",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 1942 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Gold tint.",
+      "color_exception": {
+        "word": "Gold",
+        "swatches": [
+          "#F5E9C9",
+          "#E9D7AD",
+          "#DBC18A",
+          "#C7AA70",
+          "#B1935C",
+          "#987947",
+          "#80643C",
+          "#695035",
+          "#503E2C"
+        ],
+        "scope": "Central dragonfly cuticle: head, thorax and abdomen. Wings and accessory legs remain neutral sepia.",
+        "mask_polygons_native": [
+          [
+            [
+              615,
+              95
+            ],
+            [
+              666,
+              87
+            ],
+            [
+              710,
+              100
+            ],
+            [
+              743,
+              126
+            ],
+            [
+              764,
+              152
+            ],
+            [
+              764,
+              183
+            ],
+            [
+              746,
+              208
+            ],
+            [
+              707,
+              214
+            ],
+            [
+              725,
+              247
+            ],
+            [
+              728,
+              286
+            ],
+            [
+              715,
+              314
+            ],
+            [
+              723,
+              350
+            ],
+            [
+              715,
+              376
+            ],
+            [
+              710,
+              407
+            ],
+            [
+              713,
+              458
+            ],
+            [
+              707,
+              489
+            ],
+            [
+              720,
+              540
+            ],
+            [
+              728,
+              610
+            ],
+            [
+              731,
+              679
+            ],
+            [
+              725,
+              744
+            ],
+            [
+              723,
+              800
+            ],
+            [
+              718,
+              867
+            ],
+            [
+              710,
+              931
+            ],
+            [
+              702,
+              983
+            ],
+            [
+              687,
+              1029
+            ],
+            [
+              671,
+              1065
+            ],
+            [
+              674,
+              1104
+            ],
+            [
+              656,
+              1127
+            ],
+            [
+              638,
+              1119
+            ],
+            [
+              630,
+              1088
+            ],
+            [
+              633,
+              1063
+            ],
+            [
+              617,
+              1027
+            ],
+            [
+              607,
+              975
+            ],
+            [
+              597,
+              908
+            ],
+            [
+              592,
+              844
+            ],
+            [
+              587,
+              772
+            ],
+            [
+              581,
+              702
+            ],
+            [
+              579,
+              625
+            ],
+            [
+              587,
+              561
+            ],
+            [
+              597,
+              491
+            ],
+            [
+              594,
+              443
+            ],
+            [
+              594,
+              401
+            ],
+            [
+              587,
+              365
+            ],
+            [
+              589,
+              332
+            ],
+            [
+              579,
+              291
+            ],
+            [
+              584,
+              250
+            ],
+            [
+              597,
+              219
+            ],
+            [
+              561,
+              208
+            ],
+            [
+              548,
+              185
+            ],
+            [
+              545,
+              154
+            ],
+            [
+              561,
+              124
+            ],
+            [
+              589,
+              105
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 85.0000–219.1996 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 118028,
+        "visible_region_pixels": 131131,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant gold dragon fly. Straight vertically aligned body axis with head at top, viewed from above; four long fine-veined wings angle diagonally backward in a shallow V, a more compact abdomen than a damselfly. Pale restrained antique honey-gold pencil wash on cuticle of central body only, wing membranes pale neutral sepia. Natural history, delicately rendered pencil, not a metal object. Original Angband bestiary full subject centered with clear margins, true transparent PNG without paper, matte, ground, scene, text or frame. Renaissance hard-pencil study with crisp outlines, tiny dense cross-hatching, no loose marks or smudges. Nonviolent pose, no gear or gore. "
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: giant fire ant #5944, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: giant green dragon fly #5421, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -11709,16 +12055,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T08:30:29.220Z",
+    "verified_at": "2026-12-20T08:59:21.793Z",
     "pages": [
-      5428,
-      5507,
-      5837,
-      5848,
-      5426,
-      5629
+      5944,
+      5807,
+      5802,
+      5613,
+      5552,
+      5429
     ],
-    "art_commit": "5213d468a643bf011af66d07cf4d2d13c64f966c",
+    "art_commit": "1962be5d8a7c775600b09d9bd2aeb37bc63e324e",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
