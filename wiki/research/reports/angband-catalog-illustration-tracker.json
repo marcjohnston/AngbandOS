@@ -10519,10 +10519,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A compact spinning fire spirit, non-humanoid, a sphere of short swept flame ribbons around a hollow eye of calm air, each ribbon curved in a different plane, full silhouette. Clearly wider than tall, small and nimble, no face. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents, flames rendered in graphite. No weapons, violence or gore."
       }
+    },
+    {
+      "title": "fire vortex",
+      "page_id": 5751,
+      "media_id": 7049,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fire-vortex.png",
+      "master_commit": "23db585f1f6cc8c4c223174ea733f3d561a202cc",
+      "master_sha256": "39bb2e5e5ecf92f5a1934fdec4b6b9e8f171dad26ecc6ffd1a43f14a9947e024",
+      "master_blob": "7faa529ae5cee20b1a0b1f7b186d1baa19c66ae2",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 424 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A single sharply defined tapered tornado of fire flaring out at the top like a funnel, tilting slightly; clean spiraling charcoal flame bands interleaved with narrow transparent gaps. Different from a pillar of upright fire and from a horizontal fire ring. No face or separate debris. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "flesh golem",
+      "page_id": 5619,
+      "media_id": 7052,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-flesh-golem.png",
+      "master_commit": "23db585f1f6cc8c4c223174ea733f3d561a202cc",
+      "master_sha256": "55b27ceb2602cb6f7d4a849078c83228ee26355eae00308b834a74534b2207bd",
+      "master_blob": "5e65e1ede9bca0ed20ac8a5013c63ee1a2ae5256",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 171 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A solemn broad-shouldered humanoid construct in a ragged sleeveless canvas tunic and work trousers, standing with a slightly tilted posture, overlarge hands, a few long entirely healed scars along forearms and cheek rendered as subtle etched lines; no fresh wounds or exposed tissue. Empty hands. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "floating eye",
+      "page_id": 5297,
+      "media_id": 7054,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-floating-eye.png",
+      "master_commit": "23db585f1f6cc8c4c223174ea733f3d561a202cc",
+      "master_sha256": "8fc66458ea2438f6b33a593237dfa6ac56900f0bb2df1ec587a122667497fd1d",
+      "master_blob": "35b89316eee86cc5dd3fb76bf27b8ffa828a66ba",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 234 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A plain smooth oval floating eyeball with an iris looking slightly toward the viewer, early natural-history pencil diagram without any text, pupil round, rounded sclera with just a few closely hatched shadows under the edge. No shell, folds, stalk, blood, or face. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "forest troll",
+      "page_id": 5688,
+      "media_id": 7053,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-forest-troll.png",
+      "master_commit": "23db585f1f6cc8c4c223174ea733f3d561a202cc",
+      "master_sha256": "883f5b72155bc9ebb0ee47cf5df203b128a405d150625ea8bee42dbe292aee09",
+      "master_blob": "bb4edee1ac5051eb10255246650c0e424b22507f",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 562 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A stocky forest troll resting in a deep crouch, broad nose, blunt tusks, heavy arms and characteristic knobbly bark-like skin, simple wrapped reed garment, a little moss caught in the wiry hair. Hands empty. Entire creature, no outside foliage or contact shadow. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "forest wight",
+      "page_id": 5763,
+      "media_id": 7050,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-forest-wight.png",
+      "master_commit": "23db585f1f6cc8c4c223174ea733f3d561a202cc",
+      "master_sha256": "b09c36ba11878245dca7cd25f19ae861f735a42bac8cd6fa1ea48c2573197517",
+      "master_blob": "cbbfe68fe659d417a6386977f088c6735d8a8dd7",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 168 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A slender hovering forest wight with wood-grain folds in its flowing shroud and a narrow pale face, sleeves dissolve into a few stylized leaf-shaped fabric points, art retains crisp defined edges. Arms loosely crossed, no crown or weapon. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents. No weapons, violence or gore."
+      }
+    },
+    {
+      "title": "frost giant",
+      "page_id": 5820,
+      "media_id": 7051,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-frost-giant.png",
+      "master_commit": "23db585f1f6cc8c4c223174ea733f3d561a202cc",
+      "master_sha256": "348ee87caf93a72ffdad6fa90e6d3866e592c5b5b1ce23d4c331489ec27e5301",
+      "master_blob": "dd6af3c0f07efbbd5f21dace4a4806651af3ba4e",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 194 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A hulking frost giant in thick overlapping fur garments tied with braided cords; tall with wind-braided beard, long unwieldy fur cloak, unarmed and relaxed in three-quarter view. A few sharply etched frost crystals cling to the coat fringe, all rendered in sepia. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents. No weapons, violence or gore."
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: fire vortex #5751, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: fruit bat #5301, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -10610,16 +10724,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T06:29:17.630Z",
+    "verified_at": "2026-12-20T06:59:29.451Z",
     "pages": [
-      6194,
-      5187,
-      5924,
-      5845,
-      5699,
-      5696
+      5751,
+      5619,
+      5297,
+      5688,
+      5763,
+      5820
     ],
-    "art_commit": "1e0723f8e034e9fe2e1935e06903d3b1f4744b2b",
+    "art_commit": "23db585f1f6cc8c4c223174ea733f3d561a202cc",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
