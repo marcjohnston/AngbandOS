@@ -9835,10 +9835,124 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary subject in Renaissance hard graphite and warm sepia monochrome. Closely spaced short crosshatching, crisp outlines, open transparent space with no baked ground, paper, lettering, borders, or stray marks. Entire silhouette with margins. No recognizable franchise designs, active violence, injury, weapons, blood or gore. Very large ancient wolf spirit in a calm alert standing profile, thick ruff, broad long muzzle, thick neck, sweeping slightly ragged fur at the shoulders; leave pale stylized highlights and partly fading coat texture within crisp boundaries. Four grounded paws, quiet head held high, no magic effects or references to film designs."
       }
+    },
+    {
+      "title": "dread",
+      "page_id": 6060,
+      "media_id": 6978,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dread.png",
+      "master_commit": "f3ef44fd6fc66a89377e0248c8f11077aa46a583",
+      "master_sha256": "22fb2e0b8728ff93fb148d96ac8fa68d32e6f40f4c1813a939fccab8885a9c29",
+      "master_blob": "75c53f100f92a544c1722673249c1530896855cf",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 2457 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary hand-drawn in Renaissance hard graphite and sepia only, tight short hatching, crisp clean silhouette, fine surface texture, entire subject with margins. True alpha transparent background and open spaces, no paper, border, text, ground, dust or detached effects. No combat, weapons, injury, gore or film likenesses. An airy narrow ghost barely resembling a person, with a low dark oval hollow where the face would be, slightly slouched shoulders and a taper below the knees. Uneven fabric-like wisps join the main shape, not trailing loose streaks; plain, relatively small silent presence. Pale inside and graphite along the folds, no props."
+      }
+    },
+    {
+      "title": "dreadlord",
+      "page_id": 6166,
+      "media_id": 6982,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dreadlord.png",
+      "master_commit": "f3ef44fd6fc66a89377e0248c8f11077aa46a583",
+      "master_sha256": "c3fcb77295731395f5c4f8f9c0a421b947412d927279c7a7ee853c2b1ac9bd42",
+      "master_blob": "8f54706b00ade7e77d1236b56a581e0a3507527e",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1983 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary hand-drawn in Renaissance hard graphite and sepia only, tight short hatching, crisp clean silhouette, fine surface texture, entire subject with margins. True alpha transparent background and open spaces, no paper, border, text, ground, dust or detached effects. No combat, weapons, injury, gore or film likenesses. A broad upright spectral lord, a tall regal cowl with a restrained narrow circlet, several layers of heavy voluminous robes, palms low and open, hollow rather than glowing face. Crest and broad shoulders distinguish from a plain ghost; keep edges clear even where a few attached folds trail into open space."
+      }
+    },
+    {
+      "title": "dreadmaster",
+      "page_id": 6144,
+      "media_id": 6977,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dreadmaster.png",
+      "master_commit": "f3ef44fd6fc66a89377e0248c8f11077aa46a583",
+      "master_sha256": "ca598b3f85f5aee49bb071ecc9ab55bbb5eb88ce23263d5587d2b422d335fa36",
+      "master_blob": "cc35262229c04c1dfb6717a690d3335c94f2bb8e",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 7613 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary hand-drawn in Renaissance hard graphite and sepia only, tight short hatching, crisp clean silhouette, fine surface texture, entire subject with margins. True alpha transparent background and open spaces, no paper, border, text, ground, dust or detached effects. No combat, weapons, injury, gore or film likenesses. A tall narrow senior specter in angular folded mantles and intricately pleated sleeves, no crown; close hood with an empty face, one hand emerges out of a sleeve held loosely over the chest, the other down. Folds taper in long sharp strips. Calm neutral three-quarter anatomy and ritual posture, no pictured spell effects."
+      }
+    },
+    {
+      "title": "drolem",
+      "page_id": 6142,
+      "media_id": 6981,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-drolem.png",
+      "master_commit": "f3ef44fd6fc66a89377e0248c8f11077aa46a583",
+      "master_sha256": "49b8f89d042f502d7a1fbba1853227c32d954447fb3bba2756e8a4327b44ef08",
+      "master_blob": "91d0f4b67ee19cf1bded28fd323cb3e429c6a999",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 6545 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary hand-drawn in Renaissance hard graphite and sepia only, tight short hatching, crisp clean silhouette, fine surface texture, entire subject with margins. True alpha transparent background and open spaces, no paper, border, text, ground, dust or detached effects. No combat, weapons, injury, gore or film likenesses. A dragon automaton constructed from stone plates and engraved bands, with visibly articulated segmented neck, large rounded rib plates and a broad folding wing tiled in small slabs; crouch at rest, mouth shut, curling segmented tail, four deliberate stone paws. Non-functional fantasy sculpture design, no firing effect or smoke."
+      }
+    },
+    {
+      "title": "drúadan druid",
+      "page_id": 5909,
+      "media_id": 6979,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-druadan-druid.png",
+      "master_commit": "f3ef44fd6fc66a89377e0248c8f11077aa46a583",
+      "master_sha256": "82ed24f87e776902bdae451c7c8862c9984cc260645aca0c007bc7e311df148f",
+      "master_blob": "26dc71919bd7f06c7b14081eb448425f9cfd3a3d",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 3141 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary hand-drawn in Renaissance hard graphite and sepia only, tight short hatching, crisp clean silhouette, fine surface texture, entire subject with margins. True alpha transparent background and open spaces, no paper, border, text, ground, dust or detached effects. No combat, weapons, injury, gore or film likenesses. A stocky human nature priest in coarse plain layered woven clothing and a roomy hood resting on his shoulders, with sprigs of native leaves tucked under a wooden belt toggle, a small clay bead necklace, rounded unassuming face, full standing figure, holding nothing. Give the distinctive stature through proportions rather than caricature."
+      }
+    },
+    {
+      "title": "drúadan mage",
+      "page_id": 5557,
+      "media_id": 6980,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-druadan-mage.png",
+      "master_commit": "f3ef44fd6fc66a89377e0248c8f11077aa46a583",
+      "master_sha256": "45afba1d7480bfaaef38ac24415434187655dda394fda15cf745546e64e37ae4",
+      "master_blob": "96e66732d51cb8c631a99bf531ff271c5888e801",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1466 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary hand-drawn in Renaissance hard graphite and sepia only, tight short hatching, crisp clean silhouette, fine surface texture, entire subject with margins. True alpha transparent background and open spaces, no paper, border, text, ground, dust or detached effects. No combat, weapons, injury, gore or film likenesses. A short, older human scholar with a light wispy beard, knee-length coat of finely woven cloth, a rough little slouch cap and lined gentle face, standing sideways with a plain closed book lightly tucked into the elbow, fingers of free hand relaxed. Clearly distinct from the nature priest; no staff or weapons."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: dread #6060, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: druid #5612, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -9926,16 +10040,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T03:29:15.403Z",
+    "verified_at": "2026-12-20T03:59:33.373Z",
     "pages": [
-      5910,
-      6146,
-      6149,
-      6066,
-      5831,
-      6273
+      6060,
+      6166,
+      6144,
+      6142,
+      5909,
+      5557
     ],
-    "art_commit": "91176eac705861e1bc15976579b9dfbb89b0ef51",
+    "art_commit": "f3ef44fd6fc66a89377e0248c8f11077aa46a583",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
