@@ -9059,10 +9059,216 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "Original Angband bestiary illustration: confident Leonardo-inspired hard pencil contours and short tight graphite crosshatching, warm sepia and graphite tones only, clean silhouette, no construction strokes or smudging. Transparent background and open holes, no baked paper, border, lettering, props, weapon, gore or recognizable film design. Complete centered silhouette with generous clear margin on each side. A gender-neutral human-shaped elemental formed entirely from closely interwoven engraver-style forks of living lightning. A near featureless face, toes barely touching, quiet restrained stance, angled etched branches inside a crisp silhouette; do not add separate sparks outside the silhouette, glare or digital effects."
       }
+    },
+    {
+      "title": "cold hound",
+      "page_id": 5700,
+      "media_id": 6905,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cold-hound.png",
+      "master_commit": "2c937dc3f56a33e324d6aa7682513ea92a09d794",
+      "master_sha256": "3bfed8f5dc93788480407b59a147748a01cbb3f1b2362cdb94802492a6610494",
+      "master_blob": "464e7e732a2d499b5af3b8a36920dc5d0b232b8c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 24574 isolated exterior alpha=1 flecks; otherwise preserved generated alpha; added 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary figure study in Leonardo-inspired hard graphite and sepia, tight short crosshatching, dark clear outlines, pale restrained highlights and true transparent exterior. Include whole figure and clear margins. No parchment, stray marks, labels, digital glow, combat, gore or weapons. A tall four-legged hound carved of angular ice: visible interlocking frost facets, long legs and high shoulders, standing alert but calm, all paws distinct, precise fluid anatomy beneath the angular facets. Use sepia alone; lighten the interior surfaces like clear ice, no blue."
+      }
+    },
+    {
+      "title": "cold vortex",
+      "page_id": 5750,
+      "media_id": 6906,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cold-vortex.png",
+      "master_commit": "2c937dc3f56a33e324d6aa7682513ea92a09d794",
+      "master_sha256": "62d377d0853ec3338da88ea94f1dc567940c5f10ba9b6e52aa77ad8b943e1cd2",
+      "master_blob": "c6edcd2fea15a4cc8233e06c29ef53024c9540ee",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 22833 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary figure study in Leonardo-inspired hard graphite and sepia, tight short crosshatching, dark clear outlines, pale restrained highlights and true transparent exterior. Include whole figure and clear margins. No parchment, stray marks, labels, digital glow, combat, gore or weapons. A very small tame swirling mass of frost resembling an engraved frost spiral built of sharp six-point crystallites connected by etched ribbon curls. Side-on three-dimensional pinwheel, taper at the bottom, intentional transparent pockets between ribbons, crisp natural edges, warm monochrome only."
+      }
+    },
+    {
+      "title": "colossus",
+      "page_id": 5972,
+      "media_id": 6910,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-colossus.png",
+      "master_commit": "2c937dc3f56a33e324d6aa7682513ea92a09d794",
+      "master_sha256": "4b47142b89debee2cc087bb0fb1942e8f6fabf49d02a4b3c3c0ef72cf8a76a59",
+      "master_blob": "579b02fbd37d6477d770eb886eda316babc07ed4",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 2813 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary figure study in Leonardo-inspired hard graphite and sepia, tight short crosshatching, dark clear outlines, pale restrained highlights and true transparent exterior. Include whole figure and clear margins. No parchment, stray marks, labels, digital glow, combat, gore or weapons. Gigantic ancient stone titan construct, a sharply hewn ancient carved helmet-like head and huge relaxed blocky knuckles; stoic neutral full-length stance. Big squared chisel faces with small rough chips and vertical masonry cracks, a simple carved stone belt and kilt. Distinguish its architectural slabs and carved proportions from an earthen humanoid."
+      }
+    },
+    {
+      "title": "copperhead snake",
+      "page_id": 5417,
+      "media_id": 6909,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-copperhead-snake.png",
+      "master_commit": "2c937dc3f56a33e324d6aa7682513ea92a09d794",
+      "master_sha256": "51de79ef05a1edcaa4092ee17034fdaef03cb297f72e66ae51d6b341b299648f",
+      "master_blob": "1ab99a1d44705bb5bc86e61fe60ddb0f9b0bfced",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 7428 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches outside head, scoped copper tint on head only.",
+      "color_exception": {
+        "word": "Copper (in Copperhead)",
+        "swatches": [
+          "#F8E9E2",
+          "#F1DAD0",
+          "#E8C8B8",
+          "#D8AB97",
+          "#BF8A78",
+          "#A27060",
+          "#855B4E",
+          "#6D4B40",
+          "#52382F"
+        ],
+        "mask_polygons_native": [
+          [
+            [
+              895,
+              535
+            ],
+            [
+              938,
+              520
+            ],
+            [
+              1020,
+              525
+            ],
+            [
+              1073,
+              540
+            ],
+            [
+              1118,
+              568
+            ],
+            [
+              1164,
+              607
+            ],
+            [
+              1181,
+              645
+            ],
+            [
+              1171,
+              676
+            ],
+            [
+              1138,
+              693
+            ],
+            [
+              1087,
+              698
+            ],
+            [
+              1022,
+              695
+            ],
+            [
+              970,
+              691
+            ],
+            [
+              922,
+              679
+            ],
+            [
+              888,
+              659
+            ],
+            [
+              866,
+              638
+            ],
+            [
+              857,
+              609
+            ],
+            [
+              859,
+              578
+            ]
+          ]
+        ],
+        "scope": "Head only, from the tip of the snout to the narrowing at the base of the jaw. Body and neck remain sepia.",
+        "source_classifier": "Polygon and nonzero alpha, reserve darkest grayscale details; selected luminance >= 113.1192; measured from exact approved tint RGBs.",
+        "sample_coverage_pct": 89.23,
+        "tint_pixels": 39319,
+        "visible_region_pixels": 44063,
+        "alpha_denominator": "Nonzero alpha inside the recorded head-only polygon."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary figure study in Leonardo-inspired hard graphite and sepia, tight short crosshatching, dark clear outlines, pale restrained highlights and true transparent exterior. Include whole figure and clear margins. No parchment, stray marks, labels, digital glow, combat, gore or weapons. A naturalistic stout copperhead snake in a loose open coil, triangular head held low, mouth closed, eyes half alert. Distinct saddle scale patches, not a threat pose. Render the entire body sepia; only the head above the line where it narrows into the neck has a light muted rose-copper pastel wash, no color on neck/body or background. Draw distinct fine hard graphite scale lines on the head."
+      }
+    },
+    {
+      "title": "craban",
+      "page_id": 5686,
+      "media_id": 6907,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-craban.png",
+      "master_commit": "2c937dc3f56a33e324d6aa7682513ea92a09d794",
+      "master_sha256": "074b605169d299857f173cca5252907f978fb3d7d656017a8dd408156aa8a027",
+      "master_blob": "54af34d21669ec375ccba620aa8bce120ecc694a",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 5642 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary figure study in Leonardo-inspired hard graphite and sepia, tight short crosshatching, dark clear outlines, pale restrained highlights and true transparent exterior. Include whole figure and clear margins. No parchment, stray marks, labels, digital glow, combat, gore or weapons. A single watchful crow with a wedge-shaped folded tail, compact body, stout black-looking graphite beak, slightly ruffled whole folded wing, bright sharply drawn eye. Upright posed on its own feet with no visible perch, quiet naturalist illustration."
+      }
+    },
+    {
+      "title": "creeping adamantite coins",
+      "page_id": 5816,
+      "media_id": 6908,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-creeping-adamantite-coins.png",
+      "master_commit": "2c937dc3f56a33e324d6aa7682513ea92a09d794",
+      "master_sha256": "714e2303b17869276a0050e64f31b08b050b4d6b53b2deda594c5aa6989ca02c",
+      "master_blob": "1846392b3d61a427554959c09bbe3309d27c85c0",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2511 isolated exterior alpha=1 flecks; otherwise preserved generated alpha.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Original Angband bestiary figure study in Leonardo-inspired hard graphite and sepia, tight short crosshatching, dark clear outlines, pale restrained highlights and true transparent exterior. Include whole figure and clear margins. No parchment, stray marks, labels, digital glow, combat, gore or weapons. A small irregular heap of somewhat precious old faceted fantasy coins, ridged edges and simple blank medallion faces, walking on a set of tiny beetle-like legs peeking out underneath. Draw three-quarter view, all coins graphite and sepia only. No letters, numbers, colored gleam, floor, container, or background."
+      }
     }
   ],
   "updated": "2026-12-19",
-  "next_in_order": "Next: cold hound #5700, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: creeping copper coins #5402, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -9150,16 +9356,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T00:28:50.122Z",
+    "verified_at": "2026-12-20T00:58:33.689Z",
     "pages": [
-      5633,
-      5292,
-      5542,
-      5377,
-      5968,
-      5966
+      5700,
+      5750,
+      5972,
+      5417,
+      5686,
+      5816
     ],
-    "art_commit": "9b61ba77becabd1f973e7f808195fce8e1857557",
+    "art_commit": "2c937dc3f56a33e324d6aa7682513ea92a09d794",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
