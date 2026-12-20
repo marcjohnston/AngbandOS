@@ -14497,10 +14497,124 @@
         "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
         "prompt": "Create one original Angband bestiary illustration, full subject isolated on true transparent background, no matte, ground, text, borders, scenery or outside marks. Classical Renaissance hard pencil and dark charcoal study with crisp short strokes and tightly spaced hatching, dark values from crosshatching, clear silhouette and fine monochrome details, understated aged sepia (production tint later), no glossy digital fills or diffuse smudging. Generous clear margins within the canvas, readable at 220 px, natural idle pose and nonviolent. Subject: glabrezu. Art direction: original fictional underworld beast, four arms total: a pair of smaller ordinary hands held peacefully near its chest and separate larger outer arms ending in massive crablike claws, neutral standing anatomy study, angular lupine muzzle and small horns, no wings, no weapon, no gore, no fire."
       }
+    },
+    {
+      "title": "Glaurung, Father of the Dragons",
+      "page_id": 6230,
+      "media_id": 7162,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-glaurung-father-of-the-dragons.png",
+      "master_commit": "0bec79f742f0bb08f094b9b71c084c5168331469",
+      "master_sha256": "1a1877ca7048fe5c9f70087b454a01cb41e2a34b13e5fb24cd000eb05049d2c3",
+      "master_blob": "50c08deec7aee0e9fec6ac01a63e27e2c6259514",
+      "width": 1898,
+      "height": 881,
+      "alpha": "Removed 119 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "One original Angband bestiary illustration, nonviolent and completely unarmed, no conflict, full subject cleanly isolated on genuine transparent background. Hard pencil and dark charcoal Renaissance study with crisp short strokes, tight hatching, clear silhouette and fine monochrome detail in understated sepia. No floor, matte, background, text, borders, stray marks, digital fills or diffuse smudges. Clear margins, readable at 220 pixels. Subject: Glaurung, Father of the Dragons. Design: enormous ancient wingless quadruped dragon from Angband, thick plated scales, broad low serpentine neck, four visible sturdy bent legs, heavy curved tail, settled profile at rest with a watchful eye."
+      }
+    },
+    {
+      "title": "Golfimbul, the Hill Orc Chief",
+      "page_id": 5562,
+      "media_id": 7159,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-golfimbul-the-hill-orc-chief.png",
+      "master_commit": "0bec79f742f0bb08f094b9b71c084c5168331469",
+      "master_sha256": "34d9e7c35dc74860eb8a26a0807664477ffb124e03e4b0479037676eb1c9d803",
+      "master_blob": "549aff70926b441fb34bdf2ff01f9658b8308820",
+      "width": 1181,
+      "height": 1410,
+      "alpha": "Removed 81 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "One original Angband bestiary illustration, nonviolent and completely unarmed, no conflict, full subject cleanly isolated on genuine transparent background. Hard pencil and dark charcoal Renaissance study with crisp short strokes, tight hatching, clear silhouette and fine monochrome detail in understated sepia. No floor, matte, background, text, borders, stray marks, digital fills or diffuse smudges. Clear margins, readable at 220 pixels. Subject: Golfimbul, the Hill Orc Chief. Design: stocky hill orc with a weathered round face, bottom tusks, fur-trimmed travel mantle and rough homespun clothing, relaxed full standing three-quarter pose with visible empty hands."
+      }
+    },
+    {
+      "title": "Gorbag, the Orc Captain",
+      "page_id": 5708,
+      "media_id": 7161,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gorbag-the-orc-captain.png",
+      "master_commit": "0bec79f742f0bb08f094b9b71c084c5168331469",
+      "master_sha256": "c254c4b16cc286a237f6b3c72a904951e87b7a7cfa64362ad9b5216382cf97a3",
+      "master_blob": "28385a8792c84d5d250d028988cc5ed86eeb06e1",
+      "width": 1183,
+      "height": 1407,
+      "alpha": "Removed 156 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "One original Angband bestiary illustration, nonviolent and completely unarmed, no conflict, full subject cleanly isolated on genuine transparent background. Hard pencil and dark charcoal Renaissance study with crisp short strokes, tight hatching, clear silhouette and fine monochrome detail in understated sepia. No floor, matte, background, text, borders, stray marks, digital fills or diffuse smudges. Clear margins, readable at 220 pixels. Subject: Gorbag, the Orc Captain. Design: spare long-faced orc with a lean angular silhouette, layered weathered coat with small shoulder plates, standing watchfully in repose at a three-quarter angle with arms loosely folded, no accessories."
+      }
+    },
+    {
+      "title": "gorgimaera",
+      "page_id": 5815,
+      "media_id": 7160,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gorgimaera.png",
+      "master_commit": "0bec79f742f0bb08f094b9b71c084c5168331469",
+      "master_sha256": "daa7926ed54fd5cc7eb78ce6a0c8dff0bd2665daac6c43d433cd6934fc4e3325",
+      "master_blob": "51de228ef7c78809a2b9edd21432dac14c09ce4b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1429 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "One original Angband bestiary illustration, nonviolent and completely unarmed, no conflict, full subject cleanly isolated on genuine transparent background. Hard pencil and dark charcoal Renaissance study with crisp short strokes, tight hatching, clear silhouette and fine monochrome detail in understated sepia. No floor, matte, background, text, borders, stray marks, digital fills or diffuse smudges. Clear margins, readable at 220 pixels. Subject: gorgimaera. Design: original three-headed fantasy quadruped; the three clearly separate necks arise together from one lion body and end in distinct goat, dragon, and snake-haired gorgon heads, lion paws and tail, balanced calm profile at rest."
+      }
+    },
+    {
+      "title": "gorgon",
+      "page_id": 6076,
+      "media_id": 7158,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gorgon.png",
+      "master_commit": "0bec79f742f0bb08f094b9b71c084c5168331469",
+      "master_sha256": "981d5f57093203e57711c778a3a7d21fc4796c96378e591a6ba5c1857efe1107",
+      "master_blob": "93e8ffddf8caac6121af912d937e257b679c5cf1",
+      "width": 1283,
+      "height": 1297,
+      "alpha": "Removed 345 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "One original Angband bestiary illustration, nonviolent and completely unarmed, no conflict, full subject cleanly isolated on genuine transparent background. Hard pencil and dark charcoal Renaissance study with crisp short strokes, tight hatching, clear silhouette and fine monochrome detail in understated sepia. No floor, matte, background, text, borders, stray marks, digital fills or diffuse smudges. Clear margins, readable at 220 pixels. Subject: gorgon. Design: original fantasy gorgon with an adult human upper figure clearly covered by a high-necked overlapping fabric vest, long coiled snake body in place of legs and a crown of small live snakes instead of hair; calm expression, hands open, whole coil visible."
+      }
+    },
+    {
+      "title": "Gorlim, Betrayer of Barahir",
+      "page_id": 6041,
+      "media_id": 7157,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gorlim-betrayer-of-barahir.png",
+      "master_commit": "0bec79f742f0bb08f094b9b71c084c5168331469",
+      "master_sha256": "93b9c37b80abc9db1b552824793c2650dab496a700d41e38d85394fd0eae4d28",
+      "master_blob": "0031c80050369e114107f31c32adc1ab4cb0c647",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 106 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs read back, page identity and draft status unchanged.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
+        "prompt": "One original Angband bestiary illustration, nonviolent and completely unarmed, no conflict, full subject cleanly isolated on genuine transparent background. Hard pencil and dark charcoal Renaissance study with crisp short strokes, tight hatching, clear silhouette and fine monochrome detail in understated sepia. No floor, matte, background, text, borders, stray marks, digital fills or diffuse smudges. Clear margins, readable at 220 pixels. Subject: Gorlim, Betrayer of Barahir. Design: a wary, solemn adult traveler in plain worn layered clothes and a hooded cloak, full figure, clean-shaven lined face partly visible, both empty hands gathering cloak folds near chest in subdued pose."
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: Glaurung, Father of the Dragons #6230, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Gothmog, the High Captain of Balrogs #6286, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -14588,16 +14702,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T11:01:26.193Z",
+    "verified_at": "2026-12-20T11:32:05.652Z",
     "pages": [
-      5404,
-      5543,
-      5289,
-      5758,
-      6160,
-      6052
+      6230,
+      5562,
+      5708,
+      5815,
+      6076,
+      6041
     ],
-    "art_commit": "1d08450fc416057f15b3af0f817555dd3d7416dd",
+    "art_commit": "0bec79f742f0bb08f094b9b71c084c5168331469",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
