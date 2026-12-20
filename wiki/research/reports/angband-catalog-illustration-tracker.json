@@ -13096,10 +13096,321 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A giant red frog in near upright resting posture with front feet spread and one hind thigh visible, broad spotted skin and blunt face, a light brick-red chalk wash on skin only, neutral shadow details and eyes, no scenery. Clearly different composition from a low squatting frog. Original natural history bestiary study, full subject centered with clear margins, true transparent PNG without paper, matte, ground or frame. Renaissance hard-pencil charcoal, crisp outlines, close short hatching, no loose marks or smudges. No lettering, no gore or action. "
       }
+    },
+    {
+      "title": "giant red scorpion",
+      "page_id": 5691,
+      "media_id": 7126,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-red-scorpion.png",
+      "master_commit": "72399d93f2dfaf30dc841b73e48b78e2fa5e4afb",
+      "master_sha256": "ffe51eedf4d9586bd9520502aeac210288b6aea220c26ae35b1e8df4f2236ae9",
+      "master_blob": "8fc8f4a1f9c0cd9896fd7378ed1ebf938d9ee137",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 1982 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Visible scorpion cuticle, with dark graphite detail preserved.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 41.5340–198.4354 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 623348,
+        "visible_region_pixels": 692606,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A massive red scorpion in a low side three-quarter view, relaxed pincer claws forward and low tail curling back toward the body, four pairs of jointed legs. Restrained russet-red chalk wash on cuticle only, retain charcoal marks and pale highlights. No dripping venom. Original Angband bestiary, full subject with clear margins, true transparent PNG without matte, paper, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tight short cross-hatching, no loose marks or smudges. No gear, gore or attack. "
+      }
+    },
+    {
+      "title": "giant roc",
+      "page_id": 6010,
+      "media_id": 7125,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-roc.png",
+      "master_commit": "72399d93f2dfaf30dc841b73e48b78e2fa5e4afb",
+      "master_sha256": "fff3f64780d7533d26d0c296a73e044f86a27b86921c5d5b56dfc69e74601057",
+      "master_blob": "6680977ccf23b6a9351e6889c0c4b24ffd339af7",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 209 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "The gigantic roc as a legendary eagle-like bird, near-front three-quarter perspective with both immense wings in a broad gentle banking glide, thick talons tucked safely beneath. Full feathers individually hatched, robust profile and small crest. Neutral sepia only. Original Angband bestiary, full subject with clear margins, true transparent PNG without matte, paper, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tight short cross-hatching, no loose marks or smudges. No gear, gore or attack. "
+      }
+    },
+    {
+      "title": "giant salamander",
+      "page_id": 5503,
+      "media_id": 7123,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-salamander.png",
+      "master_commit": "72399d93f2dfaf30dc841b73e48b78e2fa5e4afb",
+      "master_sha256": "424869d5df752917d0830176706bdaff50378dc8f46eed6ceabfe932705e7d92",
+      "master_blob": "1a06547824cc694c6c6cb9f296b41a64aa840ac5",
+      "width": 1237,
+      "height": 1345,
+      "alpha": "Removed 295 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "An oversized fire salamander curled gently into a flattened question mark, warty textured skin with mottled patterned marks expressed in pure sepia tonality, four visible feet, round amphibian eyes. No hues, only tonal patterning. Original Angband bestiary, full subject with clear margins, true transparent PNG without matte, paper, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tight short cross-hatching, no loose marks or smudges. No gear, gore or attack. "
+      }
+    },
+    {
+      "title": "giant silver ant",
+      "page_id": 5764,
+      "media_id": 7121,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-silver-ant.png",
+      "master_commit": "72399d93f2dfaf30dc841b73e48b78e2fa5e4afb",
+      "master_sha256": "29bf592c3203a84cb6a20273f3db3d978eb868e311856b2ca6d6761a54263ad9",
+      "master_blob": "482d49d8d752ff248497b854d3e68f9a9ad67dce",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 405 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Silver tint.",
+      "color_exception": {
+        "word": "Silver",
+        "swatches": [
+          "#EEF0F1",
+          "#DBDFE1",
+          "#C4CACC",
+          "#AFB6BA",
+          "#969FA4",
+          "#80898E",
+          "#687378",
+          "#535D63",
+          "#414B50"
+        ],
+        "scope": "Visible ant cuticle, with dark graphite detail preserved; color adjective, not a material.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 79.2126–238.4252 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 534203,
+        "visible_region_pixels": 593493,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Giant armored silver ant in a three-quarter overhead view, head at lower right and abdomen at upper left, distinctly broad armor plates and six articulated legs. Very light silvery gray pencil swatches for the cuticle only, with clear engraving texture and charcoal shadows, no mirror glare or metal object. Original Angband bestiary, full subject with clear margins, true transparent PNG without matte, paper, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tight short cross-hatching, no loose marks or smudges. No gear, gore or attack. "
+      }
+    },
+    {
+      "title": "giant spider",
+      "page_id": 5537,
+      "media_id": 7124,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-spider.png",
+      "master_commit": "72399d93f2dfaf30dc841b73e48b78e2fa5e4afb",
+      "master_sha256": "e827adf7579e5e36a9e413379929105f6d8846b049ab1d8de4fcdee16113e59e",
+      "master_blob": "2f25d7bf5cdca3974f704769a1322e5519e52bbd",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1339 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A huge spider in neutral dorsal three-quarter view, eight visibly articulated long legs and a swollen round abdomen with short bristling hair, in a still relaxed stance, no web or prey. Strictly sepia charcoal only. Original Angband bestiary, full subject with clear margins, true transparent PNG without matte, paper, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tight short cross-hatching, no loose marks or smudges. No gear, gore or attack. "
+      }
+    },
+    {
+      "title": "giant tan bat",
+      "page_id": 5632,
+      "media_id": 7122,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-giant-tan-bat.png",
+      "master_commit": "72399d93f2dfaf30dc841b73e48b78e2fa5e4afb",
+      "master_sha256": "261a7475d1ded58a73db601bd56988ebd1e02ae44f254ce2f1593d5b6fadf6fb",
+      "master_blob": "5408affb5ff1e020b1a608beddc7f0f93f5d3197",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 97 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Tan tint.",
+      "color_exception": {
+        "word": "Tan",
+        "swatches": [
+          "#F4E9D9",
+          "#EBDCC5",
+          "#DDC6A8",
+          "#CFB28F",
+          "#BE9F7D",
+          "#AB8B69",
+          "#96785B",
+          "#7F654F",
+          "#65513E"
+        ],
+        "scope": "Furred head, ears and body. Wing membranes, feet and surroundings remain sepia.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              515,
+              687
+            ],
+            [
+              524,
+              651
+            ],
+            [
+              518,
+              611
+            ],
+            [
+              521,
+              569
+            ],
+            [
+              533,
+              527
+            ],
+            [
+              566,
+              512
+            ],
+            [
+              611,
+              512
+            ],
+            [
+              642,
+              497
+            ],
+            [
+              678,
+              476
+            ],
+            [
+              726,
+              476
+            ],
+            [
+              780,
+              500
+            ],
+            [
+              804,
+              470
+            ],
+            [
+              834,
+              458
+            ],
+            [
+              852,
+              500
+            ],
+            [
+              861,
+              545
+            ],
+            [
+              882,
+              539
+            ],
+            [
+              916,
+              503
+            ],
+            [
+              946,
+              488
+            ],
+            [
+              931,
+              539
+            ],
+            [
+              916,
+              590
+            ],
+            [
+              894,
+              617
+            ],
+            [
+              904,
+              645
+            ],
+            [
+              904,
+              684
+            ],
+            [
+              885,
+              711
+            ],
+            [
+              837,
+              717
+            ],
+            [
+              783,
+              714
+            ],
+            [
+              738,
+              693
+            ],
+            [
+              675,
+              699
+            ],
+            [
+              611,
+              723
+            ],
+            [
+              575,
+              750
+            ],
+            [
+              551,
+              744
+            ],
+            [
+              539,
+              714
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 81.0194–209.9156 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 75679,
+        "visible_region_pixels": 84083,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A giant tan bat full silhouette in an asymmetric banking flight pose with nose pointing diagonally down-right and left wing lifted while right wing dips. Narrow visible fur patch on head, chest and back with a restrained light tan chalk wash. Thin long-jointed membrane wings, legs, claws and eyes remain neutral sepia. Mouth closed. Original Angband bestiary, full subject with clear margins, true transparent PNG without matte, paper, ground, scene, text or frame. Renaissance hard-pencil charcoal study with crisp outlines, tight short cross-hatching, no loose marks or smudges. No gear, gore or attack. "
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: giant red scorpion #5691, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: giant tarantula #5627, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -13187,16 +13498,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T09:32:27.077Z",
+    "verified_at": "2026-12-20T10:04:10.273Z",
     "pages": [
-      5421,
-      5339,
-      5804,
-      5510,
-      5516,
-      5491
+      5691,
+      6010,
+      5503,
+      5764,
+      5537,
+      5632
     ],
-    "art_commit": "75159e6937d2e6dc7980db0aee754e167652b9d1",
+    "art_commit": "72399d93f2dfaf30dc841b73e48b78e2fa5e4afb",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
