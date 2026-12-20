@@ -10633,10 +10633,380 @@
         "method": "Built-in ImageGen; lossless exact-palette export",
         "prompt": "A hulking frost giant in thick overlapping fur garments tied with braided cords; tall with wind-braided beard, long unwieldy fur cloak, unarmed and relaxed in three-quarter view. A few sharply etched frost crystals cling to the coat fringe, all rendered in sepia. Original Angband bestiary full subject centered with generous margins, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and subtle graphite texture. Monochrome warm sepia only, no color accents. No weapons, violence or gore."
       }
+    },
+    {
+      "title": "fruit bat",
+      "page_id": 5301,
+      "media_id": 7062,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fruit-bat.png",
+      "master_commit": "9dff0a4bea8ccd747566251a9bf8de29fb55db6f",
+      "master_sha256": "8e812045b304bdaf2bb90f9fb05d7fcbc6e99734683c34385b53dc077f4d7644",
+      "master_blob": "82ecda41d19dc767dcca93fd496797fab2f86692",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 223 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A small actual fruit bat with foxlike face and large dark eyes, upside-down hanging posture with clawed toes meeting at the top, wings loosely wrapped, all of the silhouette visible. No branch. Monochrome sepia only. Original Angband bestiary full subject centered with clear margin, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and fine graphite texture. No weapons, violence or gore. "
+      }
+    },
+    {
+      "title": "Fundin Bluecloak",
+      "page_id": 6157,
+      "media_id": 7064,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fundin-bluecloak.png",
+      "master_commit": "9dff0a4bea8ccd747566251a9bf8de29fb55db6f",
+      "master_sha256": "31c904a1392bc11bd7ffa228f8cf30b9118ee6d3ed4e9fdcfb9d56cdbc8573b6",
+      "master_blob": "114e704e0f272957cd1f9b6acbc5d7177435aa8a",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 687 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Blue cloak tint.",
+      "color_exception": {
+        "word": "Blue (in Bluecloak)",
+        "swatches": [
+          "#E7EDF0",
+          "#D5E1E8",
+          "#C3D3E1",
+          "#B0C3D5",
+          "#9AAFC6",
+          "#829BB5",
+          "#6C849F",
+          "#586D87",
+          "#46586F"
+        ],
+        "mask_polygons_native": [
+          [
+            [
+              484,
+              205
+            ],
+            [
+              529,
+              190
+            ],
+            [
+              581,
+              181
+            ],
+            [
+              649,
+              188
+            ],
+            [
+              703,
+              212
+            ],
+            [
+              748,
+              237
+            ],
+            [
+              766,
+              273
+            ],
+            [
+              804,
+              332
+            ],
+            [
+              823,
+              397
+            ],
+            [
+              797,
+              423
+            ],
+            [
+              771,
+              454
+            ],
+            [
+              741,
+              468
+            ],
+            [
+              712,
+              491
+            ],
+            [
+              694,
+              510
+            ],
+            [
+              694,
+              585
+            ],
+            [
+              705,
+              656
+            ],
+            [
+              717,
+              755
+            ],
+            [
+              729,
+              832
+            ],
+            [
+              745,
+              915
+            ],
+            [
+              769,
+              1002
+            ],
+            [
+              776,
+              1039
+            ],
+            [
+              715,
+              1058
+            ],
+            [
+              658,
+              1086
+            ],
+            [
+              665,
+              1133
+            ],
+            [
+              607,
+              1152
+            ],
+            [
+              555,
+              1162
+            ],
+            [
+              480,
+              1157
+            ],
+            [
+              404,
+              1157
+            ],
+            [
+              324,
+              1154
+            ],
+            [
+              282,
+              1166
+            ],
+            [
+              249,
+              1157
+            ],
+            [
+              233,
+              1133
+            ],
+            [
+              183,
+              1122
+            ],
+            [
+              153,
+              1103
+            ],
+            [
+              150,
+              1079
+            ],
+            [
+              162,
+              1065
+            ],
+            [
+              110,
+              1039
+            ],
+            [
+              106,
+              1018
+            ],
+            [
+              132,
+              936
+            ],
+            [
+              172,
+              823
+            ],
+            [
+              226,
+              705
+            ],
+            [
+              270,
+              597
+            ],
+            [
+              327,
+              501
+            ],
+            [
+              355,
+              437
+            ],
+            [
+              383,
+              353
+            ],
+            [
+              409,
+              282
+            ],
+            [
+              447,
+              237
+            ]
+          ]
+        ],
+        "excluded_clasp_polygons_native": [
+          [
+            [
+              686,
+              252
+            ],
+            [
+              698,
+              242
+            ],
+            [
+              729,
+              245
+            ],
+            [
+              750,
+              259
+            ],
+            [
+              752,
+              280
+            ],
+            [
+              743,
+              299
+            ],
+            [
+              722,
+              306
+            ],
+            [
+              705,
+              301
+            ],
+            [
+              694,
+              289
+            ],
+            [
+              686,
+              273
+            ]
+          ]
+        ],
+        "scope": "Visible cloak cloth only; excludes face, clasp, beard, other garments and background.",
+        "source_classifier": "Polygon and nonzero source alpha; luminance >= 78.2286; nearest blue swatch by luminance, with dark neutral details preserved.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 409996,
+        "visible_region_pixels": 455539,
+        "alpha_denominator": "Nonzero source alpha in recorded approximate cloak-only polygons; polygons precede optional 18px padding."
+      },
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Fundin Bluecloak, an older stocky dwarf with a forked beard in a calm stance, empty hands, turned three-quarter back to display the broad cloak as its own readable shape. The cloak is the only object receiving a restrained light slate blue wash; near 90 percent of visible cloth blue with graphite shadows, metal clasp, other clothing, beard, skin and boots sepia. No accessories beyond modest leather belt. Unarmed. Original Angband bestiary full subject centered with clear margin, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and fine graphite texture. No weapons, violence or gore. "
+      }
+    },
+    {
+      "title": "fury",
+      "page_id": 6240,
+      "media_id": 7061,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fury.png",
+      "master_commit": "9dff0a4bea8ccd747566251a9bf8de29fb55db6f",
+      "master_sha256": "9328b64a7622b20c47a59d6cadae3122393592d2499840641c9f73e7d4fee693",
+      "master_blob": "488bba268551c684c234a9abcdda0d994ae1edeb",
+      "width": 1180,
+      "height": 1411,
+      "alpha": "Removed 573 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "A Fury ghostly fantasy woman, shoulders high and tense, brow furrowed but no attack pose, three-quarter view on delicate folded bird wings; a wild abbreviated train of fabric flows in one direction leaving clear openings. Arms crossed, unarmed. Monochrome sepia only. Original Angband bestiary full subject centered with clear margin, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and fine graphite texture. No weapons, violence or gore. "
+      }
+    },
+    {
+      "title": "gallant",
+      "page_id": 5399,
+      "media_id": 7063,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gallant.png",
+      "master_commit": "9dff0a4bea8ccd747566251a9bf8de29fb55db6f",
+      "master_sha256": "2d16002bb7c2baeb2b0da4c142606a99c6907ebcc6a0142b1dc9e8eab122ff69",
+      "master_blob": "6c87f8ab755ad4b1a5feb588eba47c7758ee525e",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 160 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Gallant, a devout adult medieval adventurer in a plain traveling mantle over modest mail, standing serenely with hands pressed lightly together and head bowed. Open collar, ankle boots, no armor on hands, and no weapons. Monochrome sepia only. Original Angband bestiary full subject centered with clear margin, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and fine graphite texture. No weapons, violence or gore. "
+      }
+    },
+    {
+      "title": "gauth",
+      "page_id": 5978,
+      "media_id": 7065,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gauth.png",
+      "master_commit": "9dff0a4bea8ccd747566251a9bf8de29fb55db6f",
+      "master_sha256": "65654021996bea20814bd5a772add4d021de1fc5226d030d1bcde4f8205a435d",
+      "master_blob": "a2ad40f2335e963e894c5af6b1f7e55c780fe5a9",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 928 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Gauth: spherical floating creature with exactly six eyes total: one dominant central eye with a soft iris and five clearly counted small eyes on distinct short stalks arranged in a fan above it. Some wrinkled skin and obscure mouth closed beneath, relaxed. Monochrome sepia only. Original Angband bestiary full subject centered with clear margin, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and fine graphite texture. No weapons, violence or gore. "
+      }
+    },
+    {
+      "title": "gelatinous cube",
+      "page_id": 5680,
+      "media_id": 7066,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gelatinous-cube.png",
+      "master_commit": "9dff0a4bea8ccd747566251a9bf8de29fb55db6f",
+      "master_sha256": "bf69c4b10202772a486d3b4bb4521ba50e9df8b20561cfa5fd715d0fa3803c4d",
+      "master_blob": "b4f5aa68699a8c7d9c3bac1a3625bcdac1a4f392",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 311 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches; no named-color exception.",
+      "wp_validation": "Decoded RGBA matched QA upload; featured ID and unchanged draft, parent, slug, template verified in edit and view.",
+      "proof": "Inspected large and intended article-size render over Wiki parchment.",
+      "generation": {
+        "method": "Built-in ImageGen; lossless exact-palette export",
+        "prompt": "Gelatinous cube in isometric view, transparent cube with soft rounded edges, faint neatly hatched outlines, clear center showing only swallowed coins and a tiny ring, no bones, bodies or faces. Entire silhouette. Monochrome sepia only. Original Angband bestiary full subject centered with clear margin, true transparency, native PNG, no matte, scene, text, ground, or frame. Renaissance hard-pencil sepia charcoal study, crisp concise contours, no smudges or stray marks, dark dense cross-hatching and fine graphite texture. No weapons, violence or gore. "
+      }
     }
   ],
   "updated": "2026-12-20",
-  "next_in_order": "Next: fruit bat #5301, then continue Monsters in live sidebar order. Preserve earlier holds.",
+  "next_in_order": "Next: gelugon #6208, then continue Monsters in live sidebar order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -10724,16 +11094,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T06:59:29.451Z",
+    "verified_at": "2026-12-20T07:30:54.107Z",
     "pages": [
-      5751,
-      5619,
-      5297,
-      5688,
-      5763,
-      5820
+      5301,
+      6157,
+      6240,
+      5399,
+      5978,
+      5680
     ],
-    "art_commit": "23db585f1f6cc8c4c223174ea733f3d561a202cc",
+    "art_commit": "9dff0a4bea8ccd747566251a9bf8de29fb55db6f",
     "standards_blobs": [
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "0b7c7eee215ebd1a852ee739036fae8407f16c65",
