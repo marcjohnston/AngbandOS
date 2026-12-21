@@ -1,0 +1,556 @@
+{
+  "source_commit": "d77156e18607ebb10b971335458721fda48179eb",
+  "verified_commit": "d77156e18607ebb10b971335458721fda48179eb",
+  "scope": "Public expression nodes and configuration attributes. Two protected operand fields are included for subclasses. Inherited/implicit declarations are not counted.",
+  "wordpress_parent": 4613,
+  "types": [
+    {
+      "title": "Expression",
+      "slug": "expression",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Expressions/Expression.cs",
+      "source_blob": "bc8b02105d1b38d11cd080826fa8c755b84f246f",
+      "decl": "public abstract class Expression",
+      "at": "AngbandOS.Core.Expressions/Expression.cs#L3",
+      "summary": "Base class for an evaluable expression node.",
+      "remarks": "ResultTypes describes the node’s possible result types. Compute and Minimize may be overridden independently. Text and ToString provide a representation for diagnostics, not a guaranteed round-trip serialization format.",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/ExpressionTypeConverter.cs#L3-L8",
+          "Conversion contract"
+        ]
+      ],
+      "see": [
+        [
+          4631,
+          "ExpressionParser"
+        ],
+        [
+          4864,
+          "ParseLanguage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Compute",
+          "description": "Evaluates the node with the caller’s dependency dictionary. The derived implementation decides which keys and values it requires.",
+          "signature": "public abstract Expression Compute(Dictionary<string, object> dependencies);",
+          "source": "AngbandOS.Core.Expressions/Expression.cs#L9",
+          "anchor": "compute",
+          "sections": [
+            [
+              "Parameters",
+              "dependencies: values and services used by the expression."
+            ],
+            [
+              "Returns",
+              "An expression node representing the evaluated result."
+            ]
+          ]
+        },
+        {
+          "title": "ResultTypes",
+          "description": "Reports expression-node result types advertised by the implementation.",
+          "signature": "public abstract Type[] ResultTypes { get; }",
+          "source": "AngbandOS.Core.Expressions/Expression.cs#L14",
+          "anchor": "resulttypes"
+        },
+        {
+          "title": "Compute<TExpression>",
+          "description": "Evaluates once. Returns a result assignable to TExpression directly; otherwise it selects the first converter whose ToExpressionType exactly matches TExpression. This overload does not prefilter by FromExpressionType or try additional converters after calling the selected one.",
+          "signature": "public TExpression Compute<TExpression>(ExpressionTypeConverter[]? typeConverters, Dictionary<string, object> providers) where TExpression : Expression",
+          "source": "AngbandOS.Core.Expressions/Expression.cs#L22",
+          "anchor": "compute-texpression",
+          "sections": [
+            [
+              "Parameters",
+              "typeConverters: optional, ordered conversion array. providers: dependency dictionary passed to Compute."
+            ],
+            [
+              "Returns",
+              "The computed or converted TExpression."
+            ],
+            [
+              "Exceptions",
+              "Throws System.Exception when there is no matching result or converter. Exceptions from evaluation, conversion, or casting propagate."
+            ]
+          ]
+        },
+        {
+          "title": "Text",
+          "description": "Text supplied by the concrete node.",
+          "signature": "public abstract string Text { get; }",
+          "source": "AngbandOS.Core.Expressions/Expression.cs#L45",
+          "anchor": "text"
+        },
+        {
+          "title": "ToString",
+          "description": "Returns Text.",
+          "signature": "public override string ToString() => Text;",
+          "source": "AngbandOS.Core.Expressions/Expression.cs#L51",
+          "anchor": "tostring"
+        },
+        {
+          "title": "Minimize",
+          "description": "The default implementation evaluates using providers and ignores options. A derived node may use options or produce a different reduced form.",
+          "signature": "public virtual Expression Minimize(Dictionary<string, object> providers, MinimizeOptions? options = null) => Compute(providers); // TODO: Would like the options to not be required to be sent.",
+          "source": "AngbandOS.Core.Expressions/Expression.cs#L58",
+          "anchor": "minimize",
+          "sections": [
+            [
+              "Parameters",
+              "providers: dependency dictionary. options: optional controls for overrides."
+            ],
+            [
+              "Returns",
+              "A computed expression in the base implementation."
+            ]
+          ]
+        }
+      ],
+      "id": 4917
+    },
+    {
+      "title": "InfixExpression",
+      "slug": "infix-expression",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Expressions/InfixExpression.cs",
+      "source_blob": "e5b8a7b2e6239b232fa79c851904cb64402cab36",
+      "decl": "public abstract class InfixExpression : Expression",
+      "at": "AngbandOS.Core.Expressions/InfixExpression.cs#L3",
+      "summary": "Base class for nodes with two ordered operands.",
+      "remarks": "A subclass defines how to evaluate or render an operator. InfixExpression itself stores the operands and does not implement evaluation, precedence, or formatting.",
+      "refs": [],
+      "see": [
+        [
+          4867,
+          "InfixOperator"
+        ]
+      ],
+      "members": [
+        {
+          "title": "InfixExpression",
+          "description": "Stores operand1 as the left expression and operand2 as the right expression, without copying or validating either reference.",
+          "signature": "public InfixExpression(Expression operand1, Expression operand2)",
+          "source": "AngbandOS.Core.Expressions/InfixExpression.cs#L7",
+          "anchor": "infixexpression",
+          "sections": [
+            [
+              "Parameters",
+              "operand1: left expression node. operand2: right expression node."
+            ]
+          ]
+        },
+        {
+          "title": "Operand1",
+          "description": "Left expression, accessible to derived nodes.",
+          "signature": "protected readonly Expression Operand1;",
+          "source": "AngbandOS.Core.Expressions/InfixExpression.cs#L5",
+          "anchor": "operand1"
+        },
+        {
+          "title": "Operand2",
+          "description": "Right expression, accessible to derived nodes.",
+          "signature": "protected readonly Expression Operand2;",
+          "source": "AngbandOS.Core.Expressions/InfixExpression.cs#L6",
+          "anchor": "operand2"
+        }
+      ],
+      "id": 4915
+    },
+    {
+      "title": "IntegerExpression",
+      "slug": "integer-expression",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Expressions/IntegerExpression.cs",
+      "source_blob": "d616518c4b5799c445d8e7100f69d53faddfd1c1",
+      "decl": "public class IntegerExpression : Expression",
+      "at": "AngbandOS.Core.Expressions/IntegerExpression.cs#L3",
+      "summary": "An expression node that holds a signed 32-bit integer.",
+      "remarks": "The literal 7 can be represented as new IntegerExpression(7).",
+      "refs": [],
+      "see": [],
+      "members": [
+        {
+          "title": "Value",
+          "description": "The value passed to the constructor.",
+          "signature": "public readonly int Value;",
+          "source": "AngbandOS.Core.Expressions/IntegerExpression.cs#L5",
+          "anchor": "value"
+        },
+        {
+          "title": "IntegerExpression",
+          "description": "Creates a constant node.",
+          "signature": "public IntegerExpression(int value)",
+          "source": "AngbandOS.Core.Expressions/IntegerExpression.cs#L6",
+          "anchor": "integerexpression",
+          "sections": [
+            [
+              "Parameters",
+              "value: a signed 32-bit integer to store."
+            ]
+          ]
+        },
+        {
+          "title": "ResultTypes",
+          "description": "Returns a new single-element array containing typeof(IntegerExpression).",
+          "signature": "public override Type[] ResultTypes => new Type[] { typeof(IntegerExpression) };",
+          "source": "AngbandOS.Core.Expressions/IntegerExpression.cs#L11",
+          "anchor": "resulttypes"
+        },
+        {
+          "title": "Compute",
+          "description": "Returns this instance unchanged. It does not read providers.",
+          "signature": "public override Expression Compute(Dictionary<string, object> providers) => this;",
+          "source": "AngbandOS.Core.Expressions/IntegerExpression.cs#L12",
+          "anchor": "compute",
+          "sections": [
+            [
+              "Parameters",
+              "providers: ignored by this constant node."
+            ],
+            [
+              "Returns",
+              "The same expression instance."
+            ]
+          ]
+        },
+        {
+          "title": "Text",
+          "description": "Returns the value’s interpolated string without an explicit format provider.",
+          "signature": "public override string Text => $\"{Value}\";",
+          "source": "AngbandOS.Core.Expressions/IntegerExpression.cs#L13",
+          "anchor": "text"
+        }
+      ],
+      "id": 4918
+    },
+    {
+      "title": "BooleanExpression",
+      "slug": "boolean-expression",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Expressions/BooleanExpression.cs",
+      "source_blob": "dfc156f260bccaf944fd3cd5226961cbf66f1029",
+      "decl": "public class BooleanExpression : Expression",
+      "at": "AngbandOS.Core.Expressions/BooleanExpression.cs#L3",
+      "summary": "An expression node that holds a Boolean value.",
+      "remarks": "A constant true can be represented as new BooleanExpression(true).",
+      "refs": [],
+      "see": [],
+      "members": [
+        {
+          "title": "Value",
+          "description": "The value passed to the constructor.",
+          "signature": "public readonly bool Value;",
+          "source": "AngbandOS.Core.Expressions/BooleanExpression.cs#L5",
+          "anchor": "value"
+        },
+        {
+          "title": "BooleanExpression",
+          "description": "Creates a constant node.",
+          "signature": "public BooleanExpression(bool value)",
+          "source": "AngbandOS.Core.Expressions/BooleanExpression.cs#L6",
+          "anchor": "booleanexpression",
+          "sections": [
+            [
+              "Parameters",
+              "value: a Boolean value to store."
+            ]
+          ]
+        },
+        {
+          "title": "ResultTypes",
+          "description": "Returns a new single-element array containing typeof(BooleanExpression).",
+          "signature": "public override Type[] ResultTypes => new Type[] { typeof(BooleanExpression) };",
+          "source": "AngbandOS.Core.Expressions/BooleanExpression.cs#L11",
+          "anchor": "resulttypes"
+        },
+        {
+          "title": "Compute",
+          "description": "Returns this instance unchanged. It does not read providers.",
+          "signature": "public override Expression Compute(Dictionary<string, object> providers) => this;",
+          "source": "AngbandOS.Core.Expressions/BooleanExpression.cs#L12",
+          "anchor": "compute",
+          "sections": [
+            [
+              "Parameters",
+              "providers: ignored by this constant node."
+            ],
+            [
+              "Returns",
+              "The same expression instance."
+            ]
+          ]
+        },
+        {
+          "title": "Text",
+          "description": "Returns the value’s interpolated string without an explicit format provider.",
+          "signature": "public override string Text => $\"{Value}\";",
+          "source": "AngbandOS.Core.Expressions/BooleanExpression.cs#L13",
+          "anchor": "text"
+        }
+      ],
+      "id": 4916
+    },
+    {
+      "title": "DecimalExpression",
+      "slug": "decimal-expression",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Expressions/DecimalExpression.cs",
+      "source_blob": "9fd90d044199c140a68835de5de8e42764aa72be",
+      "decl": "public class DecimalExpression : Expression",
+      "at": "AngbandOS.Core.Expressions/DecimalExpression.cs#L3",
+      "summary": "An expression node that holds a double-precision floating-point value.",
+      "remarks": "Despite its name, this node stores System.Double, not System.Decimal. Its display text uses ordinary value interpolation without an invariant format.",
+      "refs": [],
+      "see": [],
+      "members": [
+        {
+          "title": "Value",
+          "description": "The value passed to the constructor.",
+          "signature": "public readonly double Value;",
+          "source": "AngbandOS.Core.Expressions/DecimalExpression.cs#L5",
+          "anchor": "value"
+        },
+        {
+          "title": "DecimalExpression",
+          "description": "Creates a constant node.",
+          "signature": "public DecimalExpression(double value)",
+          "source": "AngbandOS.Core.Expressions/DecimalExpression.cs#L6",
+          "anchor": "decimalexpression",
+          "sections": [
+            [
+              "Parameters",
+              "value: a double-precision floating-point value to store."
+            ]
+          ]
+        },
+        {
+          "title": "ResultTypes",
+          "description": "Returns a new single-element array containing typeof(DecimalExpression).",
+          "signature": "public override Type[] ResultTypes => new Type[] { typeof(DecimalExpression) };",
+          "source": "AngbandOS.Core.Expressions/DecimalExpression.cs#L11",
+          "anchor": "resulttypes"
+        },
+        {
+          "title": "Compute",
+          "description": "Returns this instance unchanged. It does not read providers.",
+          "signature": "public override Expression Compute(Dictionary<string, object> providers) => this;",
+          "source": "AngbandOS.Core.Expressions/DecimalExpression.cs#L12",
+          "anchor": "compute",
+          "sections": [
+            [
+              "Parameters",
+              "providers: ignored by this constant node."
+            ],
+            [
+              "Returns",
+              "The same expression instance."
+            ]
+          ]
+        },
+        {
+          "title": "Text",
+          "description": "Returns the value’s interpolated string without an explicit format provider.",
+          "signature": "public override string Text => $\"{Value}\";",
+          "source": "AngbandOS.Core.Expressions/DecimalExpression.cs#L13",
+          "anchor": "text"
+        }
+      ],
+      "id": 4921
+    },
+    {
+      "title": "ConfigurationCollectionAttribute",
+      "slug": "configuration-collection-attribute",
+      "namespace": "AngbandOS.Core.Interface.Configuration.Annotations",
+      "assembly": "AngbandOS.Core.Interface.Configuration.Annotations",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs",
+      "source_blob": "cd3d29d235ad68c70d2da086da1da2d029602027",
+      "decl": "public sealed class ConfigurationCollectionAttribute : Attribute",
+      "at": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs#L8",
+      "summary": "Names an array property on the root configuration as a collection that other fields can reference.",
+      "remarks": "The metadata scaffolder requires a readable, writable array on GameConfiguration. It rejects combining this annotation with foreign-key or tuple-item annotations. Properties with different CLR names can share the same collection name in metadata.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs#L327-L407",
+          "Collection metadata behavior"
+        ]
+      ],
+      "see": [
+        [
+          4632,
+          "ConfigurationPropertyAttribute"
+        ],
+        [
+          4866,
+          "PropertyMetadata"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ConfigurationCollectionAttribute",
+          "description": "Creates the annotation for a named collection.",
+          "signature": "public ConfigurationCollectionAttribute(string collectionName)",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs#L10",
+          "anchor": "configurationcollectionattribute",
+          "sections": [
+            [
+              "Parameters",
+              "collectionName: the collection identifier."
+            ],
+            [
+              "Exceptions",
+              "ArgumentException if collectionName is null, empty, or all whitespace."
+            ]
+          ]
+        },
+        {
+          "title": "Title",
+          "description": "Optional heading passed to the generated collection metadata.",
+          "signature": "public string? Title { get; set; }",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs#L25",
+          "anchor": "title"
+        },
+        {
+          "title": "Summary",
+          "description": "Description for the collection metadata; the scaffolder substitutes an empty string for null.",
+          "signature": "public string? Summary { get; set; }",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs#L30",
+          "anchor": "summary"
+        },
+        {
+          "title": "LabelIfNullable",
+          "description": "Optional label copied into the parent property metadata, default null.",
+          "signature": "public string? LabelIfNullable { get; set; } = null;",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs#L36",
+          "anchor": "labelifnullable"
+        },
+        {
+          "title": "EntityNounTitle",
+          "description": "Optional singular noun for the entity, default null.",
+          "signature": "public string? EntityNounTitle { get; set; } = null;",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs#L42",
+          "anchor": "entitynountitle"
+        },
+        {
+          "title": "CollectionName",
+          "description": "Read-only collection name supplied to the constructor.",
+          "signature": "public string CollectionName { get; }",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs#L48",
+          "anchor": "collectionname"
+        },
+        {
+          "title": "EntityNamePropertyName",
+          "description": "Optional member name for the display label. The scaffolder emits GetKey when null.",
+          "signature": "public string? EntityNamePropertyName { get; set; } = null;",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs#L53",
+          "anchor": "entitynamepropertyname"
+        }
+      ],
+      "id": 4920
+    },
+    {
+      "title": "ConfigurationTupleItemAttribute",
+      "slug": "configuration-tuple-item-attribute",
+      "namespace": "AngbandOS.Core.Interface.Configuration.Annotations",
+      "assembly": "AngbandOS.Core.Interface.Configuration.Annotations",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs",
+      "source_blob": "210f8d0b731b245d1d1bebd1aea11716b666ab03",
+      "decl": "public sealed class ConfigurationTupleItemAttribute : Attribute",
+      "at": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs#L8",
+      "summary": "Adds metadata to one item of a tuple-valued configuration property.",
+      "remarks": "Attach it to a property. The scaffolder matches the exact tuple-declaration member name, including a dotted path for nested tuples, before rewriting metadata to Item1, Item2, and so on. Duplicate or unmatched annotation names are rejected during scaffolding.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs#L542-L630",
+          "Tuple processing and validation"
+        ]
+      ],
+      "see": [
+        [
+          4632,
+          "ConfigurationPropertyAttribute"
+        ],
+        [
+          4866,
+          "PropertyMetadata"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ConfigurationTupleItemAttribute",
+          "description": "Stores the tuple member identifier for metadata matching.",
+          "signature": "public ConfigurationTupleItemAttribute(string name)",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs#L10",
+          "anchor": "configurationtupleitemattribute",
+          "sections": [
+            [
+              "Parameters",
+              "name: literal tuple member name or nested member path."
+            ],
+            [
+              "Exceptions",
+              "ArgumentException if name is null, empty, or all whitespace."
+            ]
+          ]
+        },
+        {
+          "title": "Name",
+          "description": "The identifier passed to the constructor.",
+          "signature": "public string Name { get; }",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs#L23",
+          "anchor": "name"
+        },
+        {
+          "title": "Title",
+          "description": "Optional title copied onto that member’s generated metadata.",
+          "signature": "public string? Title { get; set; } = null;",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs#L28",
+          "anchor": "title"
+        },
+        {
+          "title": "Description",
+          "description": "Optional description. The scaffolder emits an empty string when it is absent.",
+          "signature": "public string? Description { get; set; } = null;",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs#L33",
+          "anchor": "description"
+        },
+        {
+          "title": "ForeignCollectionName",
+          "description": "Optional foreign collection name; when null, the scaffolder preserves any existing metadata value.",
+          "signature": "public string? ForeignCollectionName { get; set; } = null;",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs#L38",
+          "anchor": "foreigncollectionname"
+        },
+        {
+          "title": "Inline",
+          "description": "Defaults to true. Passed through to the member metadata to select inline treatment rather than a link when supported.",
+          "signature": "public bool Inline { get; set; } = true;",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs#L44",
+          "anchor": "inline"
+        },
+        {
+          "title": "LabelIfNullable",
+          "description": "Optional null label passed to member metadata; defaults to null.",
+          "signature": "public string? LabelIfNullable { get; set; } = null;",
+          "source": "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs#L50",
+          "anchor": "labelifnullable"
+        }
+      ],
+      "id": 4919
+    }
+  ],
+  "verified": "Exact editable content and rendered member anchors in Wiki QA; section index and shared sidebar verified."
+}

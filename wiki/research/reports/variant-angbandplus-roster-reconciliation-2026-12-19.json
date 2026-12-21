@@ -1,0 +1,777 @@
+{
+  "source": "https://nickmcconnell.github.io/AngbandPlus/",
+  "verified_at": "2026-12-19",
+  "scope": "Every displayed label in the archive’s Download Most Recent Source list; not a claim about the whole Angband ecosystem.",
+  "total_labels": 127,
+  "matched_to_page_labels": 123,
+  "unresolved_labels": [
+    "Flavorband"
+  ],
+  "rows": [
+    {
+      "label": "AlexAngband",
+      "canonical": "AlexAngband",
+      "wp_id": 2084,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Angband",
+      "canonical": "Vanilla Angband",
+      "wp_id": null,
+      "disposition": "comparison baseline, not a fork"
+    },
+    {
+      "label": "Angband64",
+      "canonical": "Angband/64",
+      "wp_id": 2137,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Angband65",
+      "canonical": "Angband/65",
+      "wp_id": 3158,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Angband-tr",
+      "canonical": "Angband-tr",
+      "wp_id": 2151,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Animeband",
+      "canonical": "Animeband",
+      "wp_id": 2073,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Anquestria",
+      "canonical": "Anquestria",
+      "wp_id": 2833,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "BAngband",
+      "canonical": "BAngband",
+      "wp_id": 2799,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "BEAngband",
+      "canonical": "BEAngband",
+      "wp_id": 3627,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Borgband",
+      "canonical": "Borgband",
+      "wp_id": 3727,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "CatHAngband",
+      "canonical": "CatHAngband",
+      "wp_id": 1984,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Chengband",
+      "canonical": "Chengband",
+      "wp_id": 1999,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Chocolate Angband",
+      "canonical": "Chocolate Angband",
+      "wp_id": 2890,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "ComPosband",
+      "canonical": "ComPosband",
+      "wp_id": 1913,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Conglomoband",
+      "canonical": "Conglomoband",
+      "wp_id": 2141,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Craftband",
+      "canonical": "Craftband",
+      "wp_id": 2150,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Cryptband",
+      "canonical": "Cryptband",
+      "wp_id": 3229,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "CthAngband",
+      "canonical": "CthAngband",
+      "wp_id": 1985,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "CyAngband",
+      "canonical": "CyAngband",
+      "wp_id": 4215,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "D11Angband",
+      "canonical": "D11Angband",
+      "wp_id": 2551,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "DaJAngband",
+      "canonical": "DaJAngband",
+      "wp_id": 2015,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Diabloband",
+      "canonical": "Diabloband",
+      "wp_id": 2441,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Discband",
+      "canonical": "Discband",
+      "wp_id": 2154,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "DrAngband",
+      "canonical": "DrAngband",
+      "wp_id": 2046,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Dungeon City",
+      "canonical": "Dungeon City",
+      "wp_id": 3025,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "DvEband",
+      "canonical": "DvEband",
+      "wp_id": 2701,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Easyband",
+      "canonical": "Easyband",
+      "wp_id": 2447,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "eband",
+      "canonical": "Eband",
+      "wp_id": 3195,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Entroband",
+      "canonical": "Entroband",
+      "wp_id": 1955,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "EricAngband",
+      "canonical": "EricAngband",
+      "wp_id": 2450,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "EyAngband",
+      "canonical": "EyAngband",
+      "wp_id": 2029,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "FAangband",
+      "canonical": "FAangband",
+      "wp_id": 1814,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "FAangbandCE",
+      "canonical": "FAangbandCE",
+      "wp_id": 1814,
+      "disposition": "verified-port-linked-to-parent"
+    },
+    {
+      "label": "FAngband",
+      "canonical": "FAngband",
+      "wp_id": 2946,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "FayAngband",
+      "canonical": "FayAngband",
+      "wp_id": 2044,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "FFVIIband",
+      "canonical": "FFVIIband",
+      "wp_id": 6833,
+      "disposition": "qa-draft-linked",
+      "primary_source": "https://web.archive.org/web/20260628002837id_/http://www.ff7citadel.com/downloads/games.shtml#angband"
+    },
+    {
+      "label": "Flavorband",
+      "canonical": "Flavorband",
+      "wp_id": null,
+      "disposition": "hold-primary-evidence",
+      "evidence_gap": "Archived Blueyonder reference describes R2 and links original Windows ZIP; original ZIP, author page and attributable announcement not verified."
+    },
+    {
+      "label": "Frazband",
+      "canonical": "Frazband",
+      "wp_id": 2147,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Friendband",
+      "canonical": "Friendband",
+      "wp_id": 2143,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "FrogComposband",
+      "canonical": "FrogComposband",
+      "wp_id": 1790,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "FuryBand",
+      "canonical": "FuryBand",
+      "wp_id": 2085,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Gerband",
+      "canonical": "Gerband",
+      "wp_id": 4073,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "GilAngband",
+      "canonical": "GilAngband",
+      "wp_id": 2700,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Goingband",
+      "canonical": "Goingband",
+      "wp_id": 2146,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "GSNband",
+      "canonical": "GSNband",
+      "wp_id": 2127,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "GSN2band",
+      "canonical": "GSN2band",
+      "wp_id": 2983,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Gumband",
+      "canonical": "Gumband",
+      "wp_id": 2069,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "GWAngband",
+      "canonical": "GWAngband",
+      "wp_id": 2097,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Halls of Mist",
+      "canonical": "Halls of Mist",
+      "wp_id": 2027,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Hellband",
+      "canonical": "Hellband",
+      "wp_id": 2028,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Hengband",
+      "canonical": "Hengband",
+      "wp_id": 1744,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Ingband",
+      "canonical": "Ingband",
+      "wp_id": 2090,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Ironband",
+      "canonical": "Ironband",
+      "wp_id": 2045,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "IsoAngband",
+      "canonical": "Iso-Angband",
+      "wp_id": 3284,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "IsoFunband",
+      "canonical": "Iso-Funband",
+      "wp_id": 3630,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Iso-PernAngband",
+      "canonical": "Iso-PernAngband",
+      "wp_id": 3333,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "IsoUnangband",
+      "canonical": "Iso-Unangband",
+      "wp_id": 3285,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Jackband",
+      "canonical": "Jackband",
+      "wp_id": 3230,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Jackalband",
+      "canonical": "Jackalband",
+      "wp_id": 2984,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "JLE patched Angband",
+      "canonical": "JLE Patched Angband",
+      "wp_id": 5266,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Kamband",
+      "canonical": "Kamband",
+      "wp_id": 2067,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "KAngband",
+      "canonical": "KAngband",
+      "wp_id": 2072,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Langband",
+      "canonical": "Langband",
+      "wp_id": 2091,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "MAngband",
+      "canonical": "MAngband",
+      "wp_id": 1786,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Minimal",
+      "canonical": "Minimal",
+      "wp_id": 2948,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "MJBand",
+      "canonical": "MJBand",
+      "wp_id": 3159,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Multiband",
+      "canonical": "Multiband",
+      "wp_id": 2086,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Neoband",
+      "canonical": "Neoband",
+      "wp_id": 2074,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "NewAngband",
+      "canonical": "Portralis",
+      "wp_id": 2128,
+      "disposition": "alias, existing canonical page"
+    },
+    {
+      "label": "NewArtAngband",
+      "canonical": "New Artifacts Patch",
+      "wp_id": 3468,
+      "disposition": "alias, existing canonical page"
+    },
+    {
+      "label": "NPPAngband",
+      "canonical": "NPPAngband",
+      "wp_id": 1882,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "NTAngband",
+      "canonical": "NTAngband",
+      "wp_id": 2166,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "NuAngband",
+      "canonical": "NuAngband",
+      "wp_id": 3541,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Oangband",
+      "canonical": "OAngband",
+      "wp_id": 1869,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "OmnibandTk",
+      "canonical": "OmnibandTk",
+      "wp_id": null,
+      "disposition": "context exclusion"
+    },
+    {
+      "label": "Oposband",
+      "canonical": "Oposband",
+      "wp_id": 1945,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "PAngband",
+      "canonical": "PAngband",
+      "wp_id": 2444,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "PCAngband",
+      "canonical": "PC Angband",
+      "wp_id": 2013,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "PernAngband",
+      "canonical": "ToME",
+      "wp_id": 1896,
+      "disposition": "alias, existing canonical page"
+    },
+    {
+      "label": "PernMangband",
+      "canonical": "TomeNET",
+      "wp_id": 1815,
+      "disposition": "alias, existing canonical page"
+    },
+    {
+      "label": "Ponyband",
+      "canonical": "Ponyband",
+      "wp_id": 2142,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Portralis",
+      "canonical": "Portralis",
+      "wp_id": 2128,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Posband",
+      "canonical": "PosBand",
+      "wp_id": 2092,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "PosChengband",
+      "canonical": "PosChengband",
+      "wp_id": 1958,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "PrfnoffAngband",
+      "canonical": "Prfnoff’s Angband",
+      "wp_id": 3628,
+      "disposition": "alias, existing canonical page"
+    },
+    {
+      "label": "PrfnoffZangband",
+      "canonical": "ZAngbaA",
+      "wp_id": 3629,
+      "disposition": "alias, existing canonical page"
+    },
+    {
+      "label": "PsiAngband",
+      "canonical": "PsiAngband",
+      "wp_id": 2093,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "PWMAngband",
+      "canonical": "PWMAngband",
+      "wp_id": 1930,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "PziAngband",
+      "canonical": "PziAngband",
+      "wp_id": 2094,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "QAngband",
+      "canonical": "QAngband",
+      "wp_id": 3410,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "QuAngband",
+      "canonical": "Quest Angband",
+      "wp_id": 2098,
+      "disposition": "alias, existing canonical page"
+    },
+    {
+      "label": "Questband",
+      "canonical": "Questband",
+      "wp_id": 6628,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Quickband",
+      "canonical": "Quickband",
+      "wp_id": 1946,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "RandomBand",
+      "canonical": "Randomband",
+      "wp_id": 2797,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Rangband",
+      "canonical": "RAngband",
+      "wp_id": 2889,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "RePosband",
+      "canonical": "RePosBand",
+      "wp_id": 2099,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "RobertAngband",
+      "canonical": "RobertAngband",
+      "wp_id": 5265,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Sangband",
+      "canonical": "SAngband",
+      "wp_id": 1959,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "SBFband",
+      "canonical": "SBFband",
+      "wp_id": 2100,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "sCthangband",
+      "canonical": "sCthAngband",
+      "wp_id": 2000,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Sil",
+      "canonical": "Sil",
+      "wp_id": 1749,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Sil-Q",
+      "canonical": "Sil-Q",
+      "wp_id": 1787,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "SillyBand",
+      "canonical": "SillyBand",
+      "wp_id": 3411,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Smutiband",
+      "canonical": "Smutiband",
+      "wp_id": 6846,
+      "disposition": "qa-draft-linked",
+      "primary_source": "https://groups.google.com/g/rec.games.roguelike.angband/c/hQQmSAz1tok"
+    },
+    {
+      "label": "STAngband",
+      "canonical": "STAngband",
+      "wp_id": 3469,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Steamband",
+      "canonical": "Steamband",
+      "wp_id": 1789,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Tangaria",
+      "canonical": "Tangaria",
+      "wp_id": 1929,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "TeamAngband",
+      "canonical": "Team Angband",
+      "wp_id": 3471,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "TFork",
+      "canonical": "TFork",
+      "wp_id": 3470,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "The Iron Hells",
+      "canonical": "The Iron Hells",
+      "wp_id": 3196,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "TinyAngband",
+      "canonical": "TinyAngband",
+      "wp_id": 2068,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "TOband",
+      "canonical": "TOband",
+      "wp_id": 3542,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "ToME",
+      "canonical": "ToME",
+      "wp_id": 1896,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "ToME-ah",
+      "canonical": "ToME-ah",
+      "wp_id": 2136,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "ToME-SX",
+      "canonical": "ToME-SX",
+      "wp_id": 2129,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Touhou Angband",
+      "canonical": "Touhou Angband",
+      "wp_id": 4679,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Unangband",
+      "canonical": "UnAngband",
+      "wp_id": 1870,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Utumno",
+      "canonical": "Utumno",
+      "wp_id": 6560,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Weird",
+      "canonical": "Weird",
+      "wp_id": null,
+      "disposition": "compared-archive-no-distinct-gameplay"
+    },
+    {
+      "label": "XAngband",
+      "canonical": "XAngband",
+      "wp_id": 2075,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "XBand",
+      "canonical": "XBand",
+      "wp_id": 3467,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Xygos",
+      "canonical": "Xygos",
+      "wp_id": 3540,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Yin-YAngband",
+      "canonical": "Yin-YAngband",
+      "wp_id": 3409,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Zaiband",
+      "canonical": "Zaiband",
+      "wp_id": 2081,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Zangband",
+      "canonical": "Z+Angband",
+      "wp_id": 1975,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Zceband",
+      "canonical": "Zceband",
+      "wp_id": 2080,
+      "disposition": "qa-draft-linked"
+    },
+    {
+      "label": "Z+Angband",
+      "canonical": "Z+Angband",
+      "wp_id": 1975,
+      "disposition": "qa-draft-linked"
+    }
+  ]
+}

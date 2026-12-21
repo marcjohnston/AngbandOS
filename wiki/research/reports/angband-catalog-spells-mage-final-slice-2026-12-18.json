@@ -1,0 +1,512 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Mage": 6
+  },
+  "sidebar_content_hash_at_write": "f0fb8bbc7fb6d329f85f5c096fc60d373b4be6c9",
+  "records": [
+    {
+      "identity": "Mage:Arcane Control:Thrust Away",
+      "class": "Mage",
+      "book": "Arcane Control",
+      "book_header_line": 352,
+      "realm": "arcane",
+      "native_display_name": "Thrust Away",
+      "title": "Thrust Away (Mage)",
+      "wp_id": 5065,
+      "slug": "mage-arcane-control-thrust-away",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        400,
+        404
+      ],
+      "level": 40,
+      "mana": 12,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 40,
+      "directives": [
+        {
+          "line": 400,
+          "value": "spell:Thrust Away:40:12:90:40"
+        },
+        {
+          "line": 401,
+          "value": "effect:SHORT_BEAM:FORCE:1:10"
+        },
+        {
+          "line": 402,
+          "value": "dice:$Dd8"
+        },
+        {
+          "line": 403,
+          "value": "expr:D:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 404,
+          "value": "desc:Fires a short range beam of force."
+        }
+      ],
+      "effects": [
+        {
+          "at": 401,
+          "raw": [
+            "effect:SHORT_BEAM:FORCE:1:10",
+            "dice:$Dd8",
+            "expr:D:PLAYER_LEVEL:+ 0"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L400-L404",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L352-L354",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L852-L889",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Wizard's Tome of Power:Shock Wave",
+      "class": "Mage",
+      "book": "Wizard's Tome of Power",
+      "book_header_line": 406,
+      "realm": "arcane",
+      "native_display_name": "Shock Wave",
+      "title": "Shock Wave (Mage)",
+      "wp_id": 5070,
+      "slug": "mage-wizards-tome-of-power-shock-wave",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        410,
+        416
+      ],
+      "level": 20,
+      "mana": 5,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 16,
+      "directives": [
+        {
+          "line": 410,
+          "value": "spell:Shock Wave:20:5:40:16"
+        },
+        {
+          "line": 411,
+          "value": "effect:BALL:SOUND:2"
+        },
+        {
+          "line": 412,
+          "value": "dice:$B"
+        },
+        {
+          "line": 413,
+          "value": "expr:B:PLAYER_LEVEL:* 2"
+        },
+        {
+          "line": 414,
+          "value": "desc:Shoots a radius-2 sound ball."
+        },
+        {
+          "line": 415,
+          "value": "desc:  Apart from doing sound damage, this also has a chance to stun"
+        },
+        {
+          "line": 416,
+          "value": "desc: each monster in the area of effect."
+        }
+      ],
+      "effects": [
+        {
+          "at": 411,
+          "raw": [
+            "effect:BALL:SOUND:2",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 2"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L410-L416",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L406-L408",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Wizard's Tome of Power:Explosion",
+      "class": "Mage",
+      "book": "Wizard's Tome of Power",
+      "book_header_line": 406,
+      "realm": "arcane",
+      "native_display_name": "Explosion",
+      "title": "Explosion (Mage)",
+      "wp_id": 5068,
+      "slug": "mage-wizards-tome-of-power-explosion",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        418,
+        426
+      ],
+      "level": 30,
+      "mana": 10,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 418,
+          "value": "spell:Explosion:30:10:50:20"
+        },
+        {
+          "line": 419,
+          "value": "effect:BALL:SHARD:2"
+        },
+        {
+          "line": 420,
+          "value": "dice:$B"
+        },
+        {
+          "line": 421,
+          "value": "expr:B:PLAYER_LEVEL:* 2"
+        },
+        {
+          "line": 422,
+          "value": "effect:BALL:FORCE:2"
+        },
+        {
+          "line": 423,
+          "value": "dice:$B"
+        },
+        {
+          "line": 424,
+          "value": "expr:B:PLAYER_LEVEL:/ 5"
+        },
+        {
+          "line": 425,
+          "value": "desc:Shoots a radius-2 shards ball and throws around anything in the area of"
+        },
+        {
+          "line": 426,
+          "value": "desc: effect."
+        }
+      ],
+      "effects": [
+        {
+          "at": 419,
+          "raw": [
+            "effect:BALL:SHARD:2",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 2"
+          ]
+        },
+        {
+          "at": 422,
+          "raw": [
+            "effect:BALL:FORCE:2",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:/ 5"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L418-L426",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L406-L408",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Wizard's Tome of Power:Banishment",
+      "class": "Mage",
+      "book": "Wizard's Tome of Power",
+      "book_header_line": 406,
+      "realm": "arcane",
+      "native_display_name": "Banishment",
+      "title": "Banishment (Mage)",
+      "wp_id": 5069,
+      "slug": "mage-wizards-tome-of-power-banishment",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        428,
+        432
+      ],
+      "level": 35,
+      "mana": 45,
+      "base_failure": 95,
+      "first_success_experience_coefficient": 25,
+      "directives": [
+        {
+          "line": 428,
+          "value": "spell:Banishment:35:45:95:25"
+        },
+        {
+          "line": 429,
+          "value": "effect:BANISH"
+        },
+        {
+          "line": 430,
+          "value": "desc:Removes all monsters represented by a chosen symbol from the level."
+        },
+        {
+          "line": 431,
+          "value": "desc:  Uniques are not affected."
+        },
+        {
+          "line": 432,
+          "value": "desc:  You take 1d4 points of damage for every monster removed."
+        }
+      ],
+      "effects": [
+        {
+          "at": 429,
+          "raw": [
+            "effect:BANISH"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L428-L432",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L406-L408",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2336-L2394",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Wizard's Tome of Power:Mass Banishment",
+      "class": "Mage",
+      "book": "Wizard's Tome of Power",
+      "book_header_line": 406,
+      "realm": "arcane",
+      "native_display_name": "Mass Banishment",
+      "title": "Mass Banishment (Mage)",
+      "wp_id": 5067,
+      "slug": "mage-wizards-tome-of-power-mass-banishment",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        434,
+        438
+      ],
+      "level": 40,
+      "mana": 75,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 434,
+          "value": "spell:Mass Banishment:40:75:90:100"
+        },
+        {
+          "line": 435,
+          "value": "effect:MASS_BANISH"
+        },
+        {
+          "line": 436,
+          "value": "desc:Removes all monsters within 20 squares of you."
+        },
+        {
+          "line": 437,
+          "value": "desc:  Uniques are not affected."
+        },
+        {
+          "line": 438,
+          "value": "desc:  You take 1d3 points of damage for every monster removed."
+        }
+      ],
+      "effects": [
+        {
+          "at": 435,
+          "raw": [
+            "effect:MASS_BANISH"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L434-L438",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L406-L408",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2400-L2445",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Wizard's Tome of Power:Mana Storm",
+      "class": "Mage",
+      "book": "Wizard's Tome of Power",
+      "book_header_line": 406,
+      "realm": "arcane",
+      "native_display_name": "Mana Storm",
+      "title": "Mana Storm (Mage)",
+      "wp_id": 5066,
+      "slug": "mage-wizards-tome-of-power-mana-storm",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        440,
+        445
+      ],
+      "level": 45,
+      "mana": 16,
+      "base_failure": 85,
+      "first_success_experience_coefficient": 200,
+      "directives": [
+        {
+          "line": 440,
+          "value": "spell:Mana Storm:45:16:85:200"
+        },
+        {
+          "line": 441,
+          "value": "effect:BALL:MANA:3"
+        },
+        {
+          "line": 442,
+          "value": "dice:$B"
+        },
+        {
+          "line": 443,
+          "value": "expr:B:PLAYER_LEVEL:* 2 + 300"
+        },
+        {
+          "line": 444,
+          "value": "desc:Shoots a radius-3 mana ball that does unresistable"
+        },
+        {
+          "line": 445,
+          "value": "desc: damage to each monster in its area of effect."
+        }
+      ],
+      "effects": [
+        {
+          "at": 441,
+          "raw": [
+            "effect:BALL:MANA:3",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 2 + 300"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L440-L445",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L406-L408",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}

@@ -1,0 +1,1147 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-18",
+  "parent_page": 1679,
+  "queue_state": "ready-for-editorial-review",
+  "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
+  "scope": "vanilla Angband official documentation and native Angband 4.2.6 code/data only; AngbandOS’s Cthangband data is excluded. Gods remains a historical-lore/no-selectable-roster editorial decision; a fact-only draft may state the verified boundary, explicitly flagged for review.",
+  "entries": [
+    {
+      "title": "Abilities",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/ability-scores",
+      "page_id": 1801,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1801&preview=true",
+      "sources": [
+        {
+          "label": "Official character creation and stat guide",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst"
+        },
+        {
+          "label": "Native stat enumeration",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-stats.h"
+        },
+        {
+          "label": "Native magic realms",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt"
+        },
+        {
+          "label": "Birth and ability adjustments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-birth.c"
+        }
+      ]
+    },
+    {
+      "title": "Ammunition",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/ammunition",
+      "page_id": 1783,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1783&preview=true",
+      "sources": [
+        {
+          "label": "The nine native ammunition kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1249-L1360"
+        },
+        {
+          "label": "Base ammo breakage settings",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt#L24-L41"
+        },
+        {
+          "label": "Native ammunition ego rules",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt#L565-L685"
+        },
+        {
+          "label": "Native breakage logic",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-attack.c#L55-L77"
+        }
+      ]
+    },
+    {
+      "title": "Amulets",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/amulets",
+      "page_id": 1750,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1750&preview=true",
+      "sources": [
+        {
+          "label": "Native ordinary amulet definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L2344-L2526"
+        },
+        {
+          "label": "Native fixed artifact amulets",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt#L2267-L2337"
+        }
+      ]
+    },
+    {
+      "page_id": 2678,
+      "title": "Arcane Books",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2678&preview=true",
+      "sources": [
+        {
+          "label": "Native realm definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L10-L14"
+        },
+        {
+          "label": "Class book assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        }
+      ]
+    },
+    {
+      "page_id": 2671,
+      "title": "Boots",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2671&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1412"
+        }
+      ]
+    },
+    {
+      "title": "Bows and Launchers",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/bows-and-launchers",
+      "page_id": 1780,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1780&preview=true",
+      "sources": [
+        {
+          "label": "Native launcher definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1187-L1242"
+        },
+        {
+          "label": "Fixed launcher artifacts",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt#L1280-L1362"
+        },
+        {
+          "label": "How launcher type is computed",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c#L2254-L2275"
+        },
+        {
+          "label": "Store stock definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ],
+      "individual_articles": {
+        "state": "qa-drafts-and-links-verified",
+        "count": 11,
+        "ordinary": 5,
+        "fixed_artifacts": 6,
+        "ids": [
+          2727,
+          2731,
+          2732,
+          2733,
+          2734,
+          2735,
+          2736,
+          2737,
+          2738,
+          2739,
+          2740
+        ],
+        "tracker_path": "wiki/research/reports/angband-catalog-item-detail-tracker.json"
+      }
+    },
+    {
+      "title": "Character Classes",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/character-classes/",
+      "ledger_id": "cat/character-classes",
+      "page_id": 1774,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1774&preview=true",
+      "sources": [
+        {
+          "label": "Official class guide",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst#L268-L385"
+        },
+        {
+          "label": "Native class definitions and starting equipment directives",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        },
+        {
+          "label": "Native character creation",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-birth.c"
+        }
+      ]
+    },
+    {
+      "title": "Chests",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/chests",
+      "page_id": 1788,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1788&preview=true",
+      "sources": [
+        {
+          "label": "Native chest names",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L4910-L4968"
+        },
+        {
+          "label": "Native trap records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/chest_trap.txt#L30-L79"
+        },
+        {
+          "label": "Chest contents, traps, and opening",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-chest.c#L381-L411"
+        },
+        {
+          "label": "Chest opening and disarming",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-chest.c#L498-L730"
+        }
+      ]
+    },
+    {
+      "page_id": 2676,
+      "title": "Cloaks",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2676&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1780"
+        }
+      ]
+    },
+    {
+      "page_id": 2673,
+      "title": "Crowns",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2673&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1534"
+        }
+      ]
+    },
+    {
+      "title": "Digging Tools",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/digging-tools",
+      "page_id": 1806,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1806&preview=true",
+      "sources": [
+        {
+          "label": "The three native kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1369-L1404"
+        },
+        {
+          "label": "Two fixed digging artifacts",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt#L1364-L1398"
+        },
+        {
+          "label": "Best-digger selection",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-util.c#L740-L790"
+        },
+        {
+          "label": "Tunneling command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-cave.c#L523-L568"
+        }
+      ]
+    },
+    {
+      "page_id": 2682,
+      "title": "Divine Books",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2682&preview=true",
+      "sources": [
+        {
+          "label": "Native realm definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L16-L20"
+        },
+        {
+          "label": "Class book assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        }
+      ]
+    },
+    {
+      "page_id": 2679,
+      "title": "Dragon Armor",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2679&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L4974"
+        }
+      ]
+    },
+    {
+      "title": "Dungeons",
+      "page_id": 4188,
+      "state": "qa-draft-linked",
+      "canonical_slug": "dungeons",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4188&preview=true",
+      "sources": [
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/constants.txt#L89-L107",
+          "label": "World depth and dungeon dimensions"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/dungeon_profile.txt",
+          "label": "Named level-generation profiles"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/quest.txt",
+          "label": "Required encounters"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/guide.rst#L16-L24",
+          "label": "Player guide objectives"
+        }
+      ],
+      "individual_article_rollout": {
+        "linked": 1,
+        "remaining": 0
+      }
+    },
+    {
+      "title": "Flasks and Fuel",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/flasks-and-fuel",
+      "page_id": 1785,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1785&preview=true",
+      "sources": [
+        {
+          "label": "Oil flask definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L218-L232"
+        },
+        {
+          "label": "Fuel-source eligibility",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-util.c#L741-L758"
+        },
+        {
+          "label": "Refilling and consuming a fuel source",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L1008-L1059"
+        },
+        {
+          "label": "Thrown oil handling",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-attack.c#L1288-L1304"
+        },
+        {
+          "label": "General Store stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt#L21-L48"
+        }
+      ]
+    },
+    {
+      "title": "Food",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/food-and-mushrooms",
+      "page_id": 1862,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1862&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L900-L915"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
+    },
+    {
+      "title": "Gems and Metals",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/gold-and-treasure",
+      "page_id": 1803,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1803&preview=true",
+      "sources": [
+        {
+          "label": "Native money kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L5229-L5272"
+        },
+        {
+          "label": "Money variety and generation",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L1264-L1325"
+        },
+        {
+          "label": "Adding money to the purse",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-pickup.c#L45-L118"
+        }
+      ],
+      "previous_title": "Gold and Treasure",
+      "planned_path": "/angband-catalog/gems-and-metals/"
+    },
+    {
+      "page_id": 2675,
+      "title": "Gloves",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2675&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1831"
+        }
+      ]
+    },
+    {
+      "title": "Gods",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/gods",
+      "page_id": 1747,
+      "state": "qa-draft-linked-editorial-review",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1747&preview=true",
+      "sources": [
+        {
+          "label": "Official Priest class guide",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst#L316-L328"
+        },
+        {
+          "label": "Divine realm in native data",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L9-L32"
+        },
+        {
+          "label": "Native study command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L1200-L1255"
+        },
+        {
+          "label": "Native data initializers",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/init.c#L4350-L4389"
+        }
+      ],
+      "review": "Editorial review: vanilla has no playable god roster. Keep this factual scope until Marc settles the final treatment."
+    },
+    {
+      "page_id": 2665,
+      "title": "Hafted Weapons",
+      "source_type": "hafted",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2665&preview=true",
+      "sources": [
+        {
+          "label": "Native object types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L10-L15"
+        },
+        {
+          "label": "Native ordinary kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L830-L984"
+        }
+      ]
+    },
+    {
+      "page_id": 2677,
+      "title": "Hard Armor",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2677&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1631"
+        }
+      ]
+    },
+    {
+      "page_id": 2674,
+      "title": "Helms",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2674&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1489"
+        }
+      ]
+    },
+    {
+      "title": "Light Sources",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/light-sources",
+      "page_id": 1773,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1773&preview=true",
+      "sources": [
+        {
+          "label": "Native light kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native artifact light definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+        }
+      ],
+      "individual_articles": {
+        "state": "qa-drafts-and-links-verified",
+        "count": 5,
+        "ordinary": 2,
+        "fixed_artifacts": 3,
+        "ids": [
+          2827,
+          2828,
+          2829,
+          2830,
+          2831
+        ],
+        "tracker_path": "wiki/research/reports/angband-catalog-item-detail-tracker.json"
+      }
+    },
+    {
+      "title": "Monsters",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/monster-lore",
+      "page_id": 1890,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1890&preview=true",
+      "sources": [
+        {
+          "label": "Native monster records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt"
+        },
+        {
+          "label": "Monster base families",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt"
+        },
+        {
+          "label": "Normal allocation and its rarity gate",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L71-L115"
+        },
+        {
+          "label": "Observation and lore",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-lore.c#L303-L358"
+        },
+        {
+          "label": "Complete per-entry verification and native effect records",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-monster-lore-verification.json"
+        }
+      ],
+      "verified_table_entries": 623,
+      "canonical_slug": "monsters",
+      "legacy_research_label": "Monster Lore",
+      "individual_article_rollout": "623 native monster records; queued"
+    },
+    {
+      "title": "Mushrooms",
+      "page_id": 2689,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2689&preview=true",
+      "sources": [
+        {
+          "label": "Native mushroom kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L466-L664"
+        }
+      ]
+    },
+    {
+      "page_id": 2683,
+      "title": "Nature Books",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2683&preview=true",
+      "sources": [
+        {
+          "label": "Native realm definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L22-L26"
+        },
+        {
+          "label": "Class book assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        }
+      ]
+    },
+    {
+      "page_id": 2662,
+      "title": "Polearms",
+      "source_type": "polearm",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2662&preview=true",
+      "sources": [
+        {
+          "label": "Native object types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L10-L15"
+        },
+        {
+          "label": "Native ordinary kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L989-L1184"
+        }
+      ]
+    },
+    {
+      "title": "Potions",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/potions/",
+      "ledger_id": "cat/potions",
+      "page_id": 1861,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1861&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L917-L936"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ],
+      "qa_sidebar_replacement_verified": true,
+      "individual_article_rollout": {
+        "linked": 41,
+        "remaining": 0
+      }
+    },
+    {
+      "title": "Quests",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/quests",
+      "page_id": 1772,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1772&preview=true",
+      "sources": [
+        {
+          "label": "Native quest definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/quest.txt"
+        },
+        {
+          "label": "Native quest completion checks",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-quest.c"
+        },
+        {
+          "label": "Official guide to the endgame",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/guide.rst"
+        }
+      ]
+    },
+    {
+      "title": "Races",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/races",
+      "page_id": 1805,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1805&preview=true",
+      "sources": [
+        {
+          "label": "Native playable race records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/p_race.txt"
+        },
+        {
+          "label": "Official race and character creation guide",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst"
+        }
+      ]
+    },
+    {
+      "title": "Rings",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/rings",
+      "page_id": 1875,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1875&preview=true",
+      "sources": [
+        {
+          "label": "Ordinary rings and properties",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Six fixed artifact rings",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+        },
+        {
+          "label": "Ring slots",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/body.txt"
+        }
+      ]
+    },
+    {
+      "title": "Rods",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/rods",
+      "page_id": 1864,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1864&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L832-L863"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
+    },
+    {
+      "title": "Scrolls",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/scrolls",
+      "page_id": 1865,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1865&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L739-L762"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
+    },
+    {
+      "page_id": 2681,
+      "title": "Shadow Books",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2681&preview=true",
+      "sources": [
+        {
+          "label": "Native realm definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L28-L32"
+        },
+        {
+          "label": "Class book assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        }
+      ]
+    },
+    {
+      "page_id": 2672,
+      "title": "Shields",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2672&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1908"
+        }
+      ]
+    },
+    {
+      "page_id": 2680,
+      "title": "Soft Armor",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2680&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1575"
+        }
+      ]
+    },
+    {
+      "title": "Spells",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/spells/",
+      "ledger_id": "cat/spells",
+      "page_id": 1891,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1891&preview=true",
+      "sources": [
+        {
+          "label": "Native class books and spell records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        },
+        {
+          "label": "Realm definitions and casting scores",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt"
+        },
+        {
+          "label": "Native spell learning and casting",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-spell.c"
+        },
+        {
+          "label": "Complete per-entry verification and native effect records",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-character-books-spells-verification.json"
+        }
+      ],
+      "qa_sidebar_replacement_verified": true,
+      "verified_table_entries": 163,
+      "individual_article_rollout": "163 class-specific native spell records; queued"
+    },
+    {
+      "title": "Staffs",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/staffs",
+      "page_id": 1863,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1863&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L764-L796"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
+    },
+    {
+      "title": "Stores",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/stores",
+      "page_id": 1804,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1804&preview=true",
+      "sources": [
+        {
+          "label": "Town entrance names and numerals",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/terrain.txt#L170-L243"
+        },
+        {
+          "label": "Native store stock and rules",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        },
+        {
+          "label": "Native pricing and Home logic",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/store.c"
+        }
+      ]
+    },
+    {
+      "page_id": 2663,
+      "title": "Swords",
+      "source_type": "sword",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2663&preview=true",
+      "sources": [
+        {
+          "label": "Native object types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L10-L15"
+        },
+        {
+          "label": "Native ordinary kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L665-L824"
+        }
+      ]
+    },
+    {
+      "title": "Towns",
+      "page_id": 4189,
+      "state": "qa-draft-linked",
+      "canonical_slug": "towns",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4189&preview=true",
+      "sources": [
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/gen-cave.c#L2590-L2695",
+          "label": "Town layout, stairs and resident generation"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/constants.txt#L23-L27",
+          "label": "Day and night resident counts"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/constants.txt#L103-L113",
+          "label": "World grid dimensions"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/dungeon_profile.txt#L68-L74",
+          "label": "Town generation profile"
+        }
+      ],
+      "individual_article_rollout": {
+        "linked": 1,
+        "remaining": 0
+      }
+    },
+    {
+      "title": "Vaults",
+      "page_id": 4191,
+      "state": "qa-draft-linked",
+      "canonical_slug": "vaults",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4191&preview=true",
+      "sources": [
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/vault.txt",
+          "label": "Vault records"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/gen-room.c#L1712-L1730",
+          "label": "Vault placement and rating"
+        }
+      ],
+      "individual_article_rollout": {
+        "linked": 0,
+        "remaining": 96
+      }
+    },
+    {
+      "title": "Wands",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/wands",
+      "page_id": 1860,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1860&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L798-L830"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
+    }
+  ],
+  "batch_1": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1750,
+      1747
+    ]
+  },
+  "batch_2": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1773,
+      1772,
+      1774
+    ]
+  },
+  "batch_3": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1783,
+      1780,
+      1785,
+      1788
+    ]
+  },
+  "batch_4": {
+    "scope": "Native 4.2.6: Ability Scores, Books, Digging Tools, Gold and Treasure, Races, Stores",
+    "page_ids": [
+      1801,
+      1805,
+      1806,
+      1803,
+      1804,
+      1802
+    ],
+    "verification": "Read back six exact QA draft bodies, section index, and scoped sidebar; unchanged remainder of sidebar. No signed-in browser visual check."
+  },
+  "batch_5": {
+    "scope": "Food and Mushrooms, Potions, Scrolls, Wands, Rods, Staffs",
+    "page_ids": [
+      1862,
+      1861,
+      1865,
+      1860,
+      1864,
+      1863
+    ],
+    "verification": "Verified QA draft bodies, index links, and scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "batch_6": {
+    "scope": "Armor, Weapons, Rings, Miscellaneous Objects, Items",
+    "page_ids": [
+      1876,
+      1879,
+      1875,
+      1878,
+      1877
+    ],
+    "verification": "QA draft bodies, index and scoped sidebar verified in WordPress; no visual browser check or production change."
+  },
+  "batch_7": {
+    "scope": "Fixed Artifacts, Monster Lore, Rare Enhancements, Spells",
+    "page_ids": [
+      1888,
+      1890,
+      1889,
+      1891
+    ],
+    "verification": "Read back complete QA draft bodies, index, scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "review_note": "All 30 native Angband 4.2.6 child drafts linked in both QA indexes. Gods remains an editorial review item: vanilla Angband has no selectable deity roster; draft explains that scope. No approval presumed, no QA drafts published, no production change.",
+  "qa_index_preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=1679&preview=true",
+  "retired_qa_drafts": [
+    {
+      "page_id": 1877,
+      "title": "Items",
+      "replacement_page": 1679
+    },
+    {
+      "page_id": 1879,
+      "title": "Weapons",
+      "replacement_pages": [
+        2665,
+        2662,
+        2663
+      ]
+    },
+    {
+      "page_id": 1876,
+      "title": "Armor",
+      "replacement_pages": [
+        2671,
+        2675,
+        2674,
+        2673,
+        2672,
+        2676,
+        2680,
+        2677,
+        2679
+      ]
+    },
+    {
+      "page_id": 1802,
+      "title": "Books",
+      "replacement_pages": [
+        2678,
+        2682,
+        2683,
+        2681
+      ]
+    },
+    {
+      "page_id": 1878,
+      "title": "Miscellaneous Objects",
+      "reason": "Four internal noncollectible records; reader-visible symbols moved to Reading the Angband Screen (#1593)."
+    },
+    {
+      "page_id": 1888,
+      "title": "Fixed Artifacts",
+      "state": "draft-retained-unlisted",
+      "approved_message": "Sentinel_9a5abed4a7408191b952b6621adba3aa",
+      "mechanics_page": 2429,
+      "reason": "Keep canonical individual artifacts in their item classes; no standalone Catalog index.",
+      "archived_record": {
+        "title": "Fixed Artifacts",
+        "existing_sidebar_link": null,
+        "ledger_id": "cat/fixed-artifacts",
+        "page_id": 1888,
+        "state": "qa-draft-linked",
+        "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1888&preview=true",
+        "sources": [
+          {
+            "label": "Native artifact definitions",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+          },
+          {
+            "label": "Native allocation and special artifact logic",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L573-L684"
+          },
+          {
+            "label": "Chosen drops",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L794-L823"
+          },
+          {
+            "label": "Complete per-entry verification and native effect records",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-fixed-artifacts-verification.json"
+          }
+        ],
+        "verified_table_entries": 138,
+        "cross_linked_light_source_artifacts": {
+          "state": "qa-links-verified",
+          "count": 3,
+          "ids": [
+            2829,
+            2830,
+            2831
+          ]
+        }
+      }
+    },
+    {
+      "page_id": 1889,
+      "title": "Ego Items",
+      "state": "draft-retained-unlisted",
+      "approved_message": "Sentinel_0e489086022c819185966df70fe1b2dc",
+      "replacement_page": 2431,
+      "reason": "Enhancement templates are Game Reference material; retain item-level compatibility only.",
+      "archived_record": {
+        "title": "Ego Items",
+        "existing_sidebar_link": null,
+        "ledger_id": "cat/rare-enhancements",
+        "page_id": 1889,
+        "state": "qa-draft-linked",
+        "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1889&preview=true",
+        "sources": [
+          {
+            "label": "Native template records",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
+          },
+          {
+            "label": "Native compatibility and named base kinds",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c#L2291-L2348"
+          },
+          {
+            "label": "Native depth and weighting",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L340-L387"
+          },
+          {
+            "label": "Complete per-entry verification and native effect records",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-catalog-scope-and-ego-verification.json"
+          }
+        ],
+        "verified_table_entries": 107
+      }
+    }
+  ]
+}

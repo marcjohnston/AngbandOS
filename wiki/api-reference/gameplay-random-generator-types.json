@@ -1,0 +1,173 @@
+{
+  "SourceCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
+  "VerifiedCommitSha": "264cd1392322aa82602d53f4904a2d214d58806d",
+  "scope": "Gameplay generator declarations and functional call contracts, including range and state get/set. No cryptographic claims.",
+  "evidence": {
+    "AngbandOS.Core/Interfaces/IRandomGenerator.cs": "06634106b5ce44120080216838f52d6de86245b0",
+    "AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs": "da43349739b5f18fc1feb51dbc6bb8d651e4aeaf",
+    "AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs": "e79679e0d13695458d57cdf4b63421c7114e23dd",
+    "AngbandOS.Core/AngbandOS.Core.csproj": "b6c5b308c1f7087c35d79d01cbace4e7af5fedb1"
+  },
+  "verified_against_dev_blobs_at": "264cd1392322aa82602d53f4904a2d214d58806d",
+  "navigation": {
+    "hash": "ca16aa97deee39f02c51f69a82f5dd9bd485d196",
+    "index": 4613,
+    "ids": [
+      6691,
+      6692
+    ]
+  },
+  "types": [
+    {
+      "title": "SystemRandomGenerator",
+      "slug": "systemrandomgenerator",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "path": "AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs",
+      "source_blob": "da43349739b5f18fc1feb51dbc6bb8d651e4aeaf",
+      "decl": "public sealed class SystemRandomGenerator : IRandomGenerator",
+      "summary": "A thin gameplay wrapper around System.Random with optional seeding and two public draw methods.",
+      "remarks": "The type delegates to the platform implementation and does not expose a state snapshot. Core’s IRandomGenerator interface is internal. Do not assume identical sequences across different .NET versions or use gameplay randomness for secrets.",
+      "refs": [
+        [
+          "AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs#L3",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/AngbandOS.Core.csproj#L3-L8",
+          "Assembly and target"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Constructor",
+          "anchor": "systemrandomgenerator",
+          "signature": "public SystemRandomGenerator()",
+          "line": 6,
+          "description": "Creates an instance using the platform’s default seeding."
+        },
+        {
+          "title": "Constructor (seed)",
+          "anchor": "systemrandomgenerator-seed",
+          "signature": "public SystemRandomGenerator(int seed)",
+          "line": 10,
+          "description": "Initializes the wrapped System.Random using the supplied integer seed."
+        },
+        {
+          "title": "Next(Int32)",
+          "anchor": "next-maxvalue",
+          "signature": "public int Next(int maxValue)",
+          "line": 15,
+          "description": "Returns a nonnegative integer below maxValue. The platform returns zero when maxValue is zero and rejects negative bounds with ArgumentOutOfRangeException."
+        },
+        {
+          "title": "NextDouble()",
+          "anchor": "nextdouble",
+          "signature": "public double NextDouble()",
+          "line": 19,
+          "description": "Returns a value in [0, 1) using the wrapped platform method."
+        }
+      ],
+      "body": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › SystemRandomGenerator\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>A thin gameplay wrapper around System.Random with optional seeding and two public draw methods.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Namespace: <code>AngbandOS.Core</code> · Assembly: <code>AngbandOS.Core</code> · Target: <code>net6.0</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed class SystemRandomGenerator : IRandomGenerator</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><a href=\"#systemrandomgenerator\">Constructor</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#systemrandomgenerator-seed\">Constructor (seed)</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#next-maxvalue\">Next(Int32)</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#nextdouble\">NextDouble()</a></li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"systemrandomgenerator\"} -->\n<h3 class=\"wp-block-heading\" id=\"systemrandomgenerator\">Constructor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public SystemRandomGenerator()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Creates an instance using the platform’s default seeding. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs#L6\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"systemrandomgenerator-seed\"} -->\n<h3 class=\"wp-block-heading\" id=\"systemrandomgenerator-seed\">Constructor (seed)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public SystemRandomGenerator(int seed)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Initializes the wrapped System.Random using the supplied integer seed. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs#L10\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"next-maxvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"next-maxvalue\">Next(Int32)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public int Next(int maxValue)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns a nonnegative integer below maxValue. The platform returns zero when maxValue is zero and rejects negative bounds with ArgumentOutOfRangeException. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs#L15\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nextdouble\"} -->\n<h3 class=\"wp-block-heading\" id=\"nextdouble\">NextDouble()</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public double NextDouble()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns a value in [0, 1) using the wrapped platform method. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs#L19\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The type delegates to the platform implementation and does not expose a state snapshot. Core’s IRandomGenerator interface is internal. Do not assume identical sequences across different .NET versions or use gameplay randomness for secrets.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>var rolls = new SystemRandomGenerator(1234);\nint face = rolls.Next(6) + 1;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/SystemRandomGenerator.cs#L3\">Type declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/AngbandOS.Core.csproj#L3-L8\">Assembly and target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://learn.microsoft.com/en-us/dotnet/api/system.random.next?view=net-6.0#system-random-next(system-int32)\">Microsoft .NET: Random.Next(Int32)</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://learn.microsoft.com/en-us/dotnet/api/system.random.nextdouble?view=net-6.0\">Microsoft .NET: Random.NextDouble</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified source revision: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/264cd1392322aa82602d53f4904a2d214d58806d\">264cd1392322</a>. Source-checked; no build test claimed.</p>\n<!-- /wp:paragraph -->",
+      "id": 6691,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6691&preview=true"
+    },
+    {
+      "title": "Xoshiro256RandomGenerator",
+      "slug": "xoshiro256randomgenerator",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "path": "AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs",
+      "source_blob": "e79679e0d13695458d57cdf4b63421c7114e23dd",
+      "decl": "public sealed class Xoshiro256RandomGenerator",
+      "summary": "A deterministic gameplay generator that can capture and restore its four-word state.",
+      "remarks": "Matching state and identical call order reproduce subsequent draws for this implementation. This type does not implement the internal IRandomGenerator interface at the pinned revision. It is for game simulation, not secret generation. The bounded two-argument overload computes the width with Int32 subtraction; use bounds whose difference fits in Int32.",
+      "refs": [
+        [
+          "AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L3",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/AngbandOS.Core.csproj#L3-L8",
+          "Assembly and target"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Constructor (seed)",
+          "anchor": "xoshiro256randomgenerator-seed",
+          "signature": "public Xoshiro256RandomGenerator(ulong seed)",
+          "line": 10,
+          "description": "Expands a single unsigned seed into a full generator state."
+        },
+        {
+          "title": "Constructor (state)",
+          "anchor": "xoshiro256randomgenerator-state",
+          "signature": "public Xoshiro256RandomGenerator(ulong s0, ulong s1, ulong s2, ulong s3)",
+          "line": 21,
+          "description": "Initializes the exact four-word state. Throws ArgumentException if all four words are zero."
+        },
+        {
+          "title": "GetState()",
+          "anchor": "getstate",
+          "signature": "public (ulong S0, ulong S1, ulong S2, ulong S3) GetState()",
+          "line": 36,
+          "description": "Returns the four current state words without drawing a new value."
+        },
+        {
+          "title": "SetState(UInt64, UInt64, UInt64, UInt64)",
+          "anchor": "setstate",
+          "signature": "public void SetState(ulong s0, ulong s1, ulong s2, ulong s3)",
+          "line": 39,
+          "description": "Replaces the current state. Throws ArgumentException before changing state when all four words are zero."
+        },
+        {
+          "title": "NextUInt64()",
+          "anchor": "nextuint64",
+          "signature": "public ulong NextUInt64()",
+          "line": 54,
+          "description": "Advances the generator and returns a 64-bit unsigned draw."
+        },
+        {
+          "title": "NextUInt32()",
+          "anchor": "nextuint32",
+          "signature": "public uint NextUInt32()",
+          "line": 72,
+          "description": "Advances once and returns the upper 32 bits of the unsigned draw."
+        },
+        {
+          "title": "Next()",
+          "anchor": "next",
+          "signature": "public int Next()",
+          "line": 77,
+          "description": "Returns a nonnegative Int32. Unlike an exclusive maximum bound, this overload can return Int32.MaxValue."
+        },
+        {
+          "title": "Next(Int32)",
+          "anchor": "next-maxvalue",
+          "signature": "public int Next(int maxValue)",
+          "line": 82,
+          "description": "Returns a nonnegative integer below maxValue. Throws ArgumentOutOfRangeException for zero or negative bounds."
+        },
+        {
+          "title": "Next(Int32, Int32)",
+          "anchor": "next-minvalue-maxvalue",
+          "signature": "public int Next(int minValue, int maxValue)",
+          "line": 90,
+          "description": "Returns a value from minValue (inclusive) to maxValue (exclusive) when the positive span fits in Int32. Throws ArgumentOutOfRangeException if minValue is not less than maxValue."
+        },
+        {
+          "title": "NextDouble()",
+          "anchor": "nextdouble",
+          "signature": "public double NextDouble()",
+          "line": 100,
+          "description": "Advances once and returns a value in [0, 1)."
+        }
+      ],
+      "body": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › Xoshiro256RandomGenerator\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>A deterministic gameplay generator that can capture and restore its four-word state.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Namespace: <code>AngbandOS.Core</code> · Assembly: <code>AngbandOS.Core</code> · Target: <code>net6.0</code></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed class Xoshiro256RandomGenerator</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><a href=\"#xoshiro256randomgenerator-seed\">Constructor (seed)</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#xoshiro256randomgenerator-state\">Constructor (state)</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#getstate\">GetState()</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#setstate\">SetState(UInt64, UInt64, UInt64, UInt64)</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#nextuint64\">NextUInt64()</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#nextuint32\">NextUInt32()</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#next\">Next()</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#next-maxvalue\">Next(Int32)</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#next-minvalue-maxvalue\">Next(Int32, Int32)</a></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"#nextdouble\">NextDouble()</a></li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"xoshiro256randomgenerator-seed\"} -->\n<h3 class=\"wp-block-heading\" id=\"xoshiro256randomgenerator-seed\">Constructor (seed)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Xoshiro256RandomGenerator(ulong seed)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Expands a single unsigned seed into a full generator state. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L10\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"xoshiro256randomgenerator-state\"} -->\n<h3 class=\"wp-block-heading\" id=\"xoshiro256randomgenerator-state\">Constructor (state)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Xoshiro256RandomGenerator(ulong s0, ulong s1, ulong s2, ulong s3)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Initializes the exact four-word state. Throws ArgumentException if all four words are zero. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L21\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"getstate\"} -->\n<h3 class=\"wp-block-heading\" id=\"getstate\">GetState()</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public (ulong S0, ulong S1, ulong S2, ulong S3) GetState()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the four current state words without drawing a new value. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L36\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"setstate\"} -->\n<h3 class=\"wp-block-heading\" id=\"setstate\">SetState(UInt64, UInt64, UInt64, UInt64)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public void SetState(ulong s0, ulong s1, ulong s2, ulong s3)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Replaces the current state. Throws ArgumentException before changing state when all four words are zero. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L39\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nextuint64\"} -->\n<h3 class=\"wp-block-heading\" id=\"nextuint64\">NextUInt64()</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public ulong NextUInt64()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Advances the generator and returns a 64-bit unsigned draw. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L54\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nextuint32\"} -->\n<h3 class=\"wp-block-heading\" id=\"nextuint32\">NextUInt32()</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public uint NextUInt32()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Advances once and returns the upper 32 bits of the unsigned draw. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L72\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"next\"} -->\n<h3 class=\"wp-block-heading\" id=\"next\">Next()</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public int Next()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns a nonnegative Int32. Unlike an exclusive maximum bound, this overload can return Int32.MaxValue. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L77\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"next-maxvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"next-maxvalue\">Next(Int32)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public int Next(int maxValue)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns a nonnegative integer below maxValue. Throws ArgumentOutOfRangeException for zero or negative bounds. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L82\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"next-minvalue-maxvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"next-minvalue-maxvalue\">Next(Int32, Int32)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public int Next(int minValue, int maxValue)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns a value from minValue (inclusive) to maxValue (exclusive) when the positive span fits in Int32. Throws ArgumentOutOfRangeException if minValue is not less than maxValue. <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L90\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nextdouble\"} -->\n<h3 class=\"wp-block-heading\" id=\"nextdouble\">NextDouble()</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public double NextDouble()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Advances once and returns a value in [0, 1). <a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L100\">Source</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Matching state and identical call order reproduce subsequent draws for this implementation. This type does not implement the internal IRandomGenerator interface at the pinned revision. It is for game simulation, not secret generation. The bounded two-argument overload computes the width with Int32 subtraction; use bounds whose difference fits in Int32.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>var rolls = new Xoshiro256RandomGenerator(1234UL);\nvar checkpoint = rolls.GetState();\nint first = rolls.Next(6);\nrolls.SetState(checkpoint.S0, checkpoint.S1, checkpoint.S2, checkpoint.S3);\nint replayed = rolls.Next(6); // Same result as first.</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/RandomGenerators/Xoshiro256RandomGenerator.cs#L3\">Type declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/264cd1392322aa82602d53f4904a2d214d58806d/AngbandOS.Core/AngbandOS.Core.csproj#L3-L8\">Assembly and target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified source revision: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/264cd1392322aa82602d53f4904a2d214d58806d\">264cd1392322</a>. Source-checked; no build test claimed.</p>\n<!-- /wp:paragraph -->",
+      "id": 6692,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6692&preview=true"
+    }
+  ],
+  "inventory": "wiki/api-reference/framework-public-declaration-inventory.json"
+}

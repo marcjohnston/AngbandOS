@@ -1,0 +1,283 @@
+{
+  "SourceCommitSha": "166113abafe9dca3fff095616cf85284ac0b3672",
+  "VerifiedCommitSha": "166113abafe9dca3fff095616cf85284ac0b3672",
+  "wp_id": 6631,
+  "source_declaration": {
+    "path": "AngbandOS.Interface/Enums/SystemScriptsEnum.cs",
+    "blob": "a90babe1dfb0f0f263c81bfca94d73708cd50110"
+  },
+  "projectile_configuration": {
+    "url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core.Interface.Configuration/ProjectileMonsterSpellGameConfiguration.cs",
+    "blob": "f80bbfcc8c870db7a783bc92705781ec1c722fff"
+  },
+  "projectile_runtime": {
+    "url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Singletons/ProjectileMonsterSpell.cs",
+    "blob": "a9ce7337c973a23697dc89e168c38744f2612794",
+    "observed_order": "At this revision, the runtime assigns the configured player post-hook to PreExecuteOnPlayerScript, overwriting the player pre-hook slot. The configured player post-hook therefore runs before the projectile, and the actual player post-hook slot is not populated by Bind(). The monster path binds both slots independently."
+  },
+  "keys": [
+    {
+      "name": "TeleportToMonsterSpellOnPlayerScript",
+      "number": 622,
+      "line": 631,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/TeleportToMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "dd770cd407398c4ae6a1913f8fca09a0f9625549",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/TeleportToMonsterSpellOnPlayerScript.cs",
+      "behavior": "Calls the player teleport routine using the caster’s coordinates as the destination reference."
+    },
+    {
+      "name": "TeleportSelfMonsterSpellOnPlayerScript",
+      "number": 623,
+      "line": 632,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/TeleportSelfMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "dedf6274ceecfc3ade68e95ebda98811d7848f05",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/TeleportSelfMonsterSpellOnPlayerScript.cs",
+      "behavior": "Teleports the caster away, not the player."
+    },
+    {
+      "name": "TeleportSelfMonsterSpellOnMonsterScript",
+      "number": 624,
+      "line": 633,
+      "dispatch": "Monster",
+      "handler_path": "AngbandOS.Core/Scripts/TeleportSelfMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "0955b6d9d8e0e1e9e30b97ae6b22971b356df634",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/TeleportSelfMonsterSpellOnMonsterScript.cs",
+      "behavior": "Teleports the caster away, not the supplied target monster."
+    },
+    {
+      "name": "TeleportLevelMonsterSpellOnPlayerScript",
+      "number": 625,
+      "line": 634,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/TeleportLevelMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "e22da5010c195ab47a20e587acf1b9f0f8dffbcb",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/TeleportLevelMonsterSpellOnPlayerScript.cs",
+      "behavior": "Calls the level-teleport script unless Nexus resistance or a successful saving throw prevents it; updates resistance learning."
+    },
+    {
+      "name": "TeleportAwayMonsterSpellOnMonsterScript",
+      "number": 627,
+      "line": 636,
+      "dispatch": "Monster",
+      "handler_path": "AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "f532badf8ff1cb5e89d544f486711249ef39c65d",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnMonsterScript.cs",
+      "behavior": "Teleports the target away unless it resists. Uniques with teleport resistance always resist; other resistant targets are checked by level."
+    },
+    {
+      "name": "MindBlastMonsterSpellOnPlayerScript",
+      "number": 633,
+      "line": 642,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/MindBlastMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "d64caf47a7b57a1e9f12cebfb0a130b13ea29efb",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/MindBlastMonsterSpellOnPlayerScript.cs",
+      "behavior": "On a failed saving throw, damages the player and can add confusion or hallucination if the relevant resistance does not prevent it."
+    },
+    {
+      "name": "MindBlastMonsterSpellOnMonsterScript",
+      "number": 634,
+      "line": 643,
+      "dispatch": "Monster",
+      "handler_path": "AngbandOS.Core/Scripts/MindBlastMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "e86f016d630d70cfe3d16f7d1659c47ecc6f8894",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/MindBlastMonsterSpellOnMonsterScript.cs",
+      "behavior": "Damages and confuses a target that is not unique or immune to confusion and fails the level-based check."
+    },
+    {
+      "name": "ForgetMonsterSpellOnPlayerScript",
+      "number": 641,
+      "line": 650,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/ForgetMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "863bd638b80f6c6999bd0666ba0ec794fa58ea10",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/ForgetMonsterSpellOnPlayerScript.cs",
+      "behavior": "Calls the game’s knowledge-loss routine if the player fails the saving throw."
+    },
+    {
+      "name": "DreadCurseMonsterSpellOnPlayerScript",
+      "number": 642,
+      "line": 651,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/DreadCurseMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "7077beec2793a220cfeb54a8316540f39350d30d",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/DreadCurseMonsterSpellOnPlayerScript.cs",
+      "behavior": "On a failed saving throw, reduces player health, attempts to curse equipment and sets health to one if the resulting value is below one."
+    },
+    {
+      "name": "DreadCurseMonsterSpellOnMonsterScript",
+      "number": 643,
+      "line": 652,
+      "dispatch": "Monster",
+      "handler_path": "AngbandOS.Core/Scripts/DreadCurseMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "c6f6231dc97f958d9ee81ec4aeddb064e902b3ee",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/DreadCurseMonsterSpellOnMonsterScript.cs",
+      "behavior": "Reduces a non-unique target’s current health on a successful opposed level roll, with a floor of one health."
+    },
+    {
+      "name": "DrainManaMonsterSpellOnPlayerScript",
+      "number": 644,
+      "line": 653,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/DrainManaMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "f6113f7233f4d43f9d6c2e666ff6dfd4c3ffdab7",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/DrainManaMonsterSpellOnPlayerScript.cs",
+      "behavior": "Drains available player mana and can heal the caster. It updates the caster’s knowledge even when no player mana was available."
+    },
+    {
+      "name": "DrainManaMonsterSpellOnMonsterScript",
+      "number": 645,
+      "line": 654,
+      "dispatch": "Monster",
+      "handler_path": "AngbandOS.Core/Scripts/DrainManaMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "5aa28e47bcedad67172cf3144fb77b9d136bc3ee",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/DrainManaMonsterSpellOnMonsterScript.cs",
+      "behavior": "Can heal the caster if the target’s race has monster spells. This implementation does not decrement a target mana value."
+    },
+    {
+      "name": "CreateTrapsMonsterSpellOnPlayerScript",
+      "number": 646,
+      "line": 655,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/CreateTrapsMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "13b34110d085632673e8c83836dd4380152e1857",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/CreateTrapsMonsterSpellOnPlayerScript.cs",
+      "behavior": "Runs the trap creation effect around the player’s grid."
+    },
+    {
+      "name": "CreateTrapsMonsterSpellOnMonsterScript",
+      "number": 647,
+      "line": 656,
+      "dispatch": "Monster",
+      "handler_path": "AngbandOS.Core/Scripts/CreateTrapsMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "95346a311eb637733d5412988b30ff5219a47c94",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/CreateTrapsMonsterSpellOnMonsterScript.cs",
+      "behavior": "Runs the trap creation effect around the target monster’s grid."
+    },
+    {
+      "name": "BrainSmashMonsterSpellOnPlayerScript",
+      "number": 650,
+      "line": 659,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "8414e03f2d9b4577aa303a03b869bf64a5724b16",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnPlayerScript.cs",
+      "behavior": "On a failed saving throw, deals damage and can apply slowing, other timed effects, and Intelligence or Wisdom loss. Resistance checks gate some effects."
+    },
+    {
+      "name": "BrainSmashMonsterSpellOnMonsterScript",
+      "number": 651,
+      "line": 660,
+      "dispatch": "Monster",
+      "handler_path": "AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "1e7c6b2f639c45e3fc9852970c9e6e016a81046b",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/BrainSmashMonsterSpellOnMonsterScript.cs",
+      "behavior": "Damages, confuses, slows and stuns a target if uniqueness, confusion immunity and the level check do not prevent the effect."
+    },
+    {
+      "name": "BlindnessMonsterSpellOnPlayerScript",
+      "number": 654,
+      "line": 663,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/BlindnessMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "1875aff838b46e44cbaa93e7cdf5486b5129f7e8",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/BlindnessMonsterSpellOnPlayerScript.cs",
+      "behavior": "Sets, rather than extends, the player’s blindness timer unless blindness resistance or a saving throw prevents it; updates resistance learning."
+    },
+    {
+      "name": "BlindnessMonsterSpellOnMonsterScript",
+      "number": 655,
+      "line": 664,
+      "dispatch": "Monster",
+      "handler_path": "AngbandOS.Core/Scripts/BlindnessMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "2ab7c71792394217a778199dba772a03be605b9b",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/BlindnessMonsterSpellOnMonsterScript.cs",
+      "behavior": "Despite the name, this implementation adds confusion, not blindness, unless confusion immunity or the level check prevents it."
+    },
+    {
+      "name": "DarknessMonsterSpellOnPlayerPostScript",
+      "number": 656,
+      "line": 665,
+      "dispatch": "Player projectile hook",
+      "handler_path": "AngbandOS.Core/Scripts/DarknessMonsterSpellOnPlayerPostScript.cs",
+      "handler_line": 9,
+      "handler_blob": "231df6de687bfba2517bbf124c32a6c3a14399f2",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/DarknessMonsterSpellOnPlayerPostScript.cs",
+      "behavior": "Removes light around the player when invoked. See the binding caveat below for the current projectile dispatch order."
+    },
+    {
+      "name": "DarknessMonsterSpellOnMonsterPostScript",
+      "number": 657,
+      "line": 666,
+      "dispatch": "Monster projectile hook",
+      "handler_path": "AngbandOS.Core/Scripts/DarknessMonsterSpellOnMonsterPostScript.cs",
+      "handler_line": 9,
+      "handler_blob": "839fbf037e7709034d0f6c417437ac70663e5f2e",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/DarknessMonsterSpellOnMonsterPostScript.cs",
+      "behavior": "Removes light from the room containing the target monster."
+    }
+  ],
+  "excluded": [
+    {
+      "name": "TeleportAwayMonsterSpellOnPlayerScript",
+      "number": 626,
+      "line": 635,
+      "dispatch": "Player",
+      "handler_path": "AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "d6771ad018b41c1c95a81f361548303dba1201ab",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/TeleportAwayMonsterSpellOnPlayerScript.cs",
+      "disposition": "player path delegates to a named pack-defined teleport preset; no independent framework-only behavior documented"
+    },
+    {
+      "name": "WaterBallMonsterSpellOnPlayerPostScript",
+      "number": 658,
+      "line": 667,
+      "dispatch": "Player projectile hook",
+      "handler_path": "AngbandOS.Core/Scripts/WaterBallMonsterSpellOnPlayerPostScript.cs",
+      "handler_line": 9,
+      "handler_blob": "521506be6754c2c2f2e72905005a69c52302e15b",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/WaterBallMonsterSpellOnPlayerPostScript.cs",
+      "disposition": "named water-ball presentation preset: message only, no independent effect"
+    },
+    {
+      "name": "WaterBallMonsterSpellOnMonsterPostScript",
+      "number": 659,
+      "line": 668,
+      "dispatch": "Monster projectile hook",
+      "handler_path": "AngbandOS.Core/Scripts/WaterBallMonsterSpellOnMonsterPostScript.cs",
+      "handler_line": 9,
+      "handler_blob": "517af8bab196b8dc7744474536aabc1fc8e7de37",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.Core/Scripts/WaterBallMonsterSpellOnMonsterPostScript.cs",
+      "disposition": "named water-ball presentation preset: message only, no independent effect"
+    }
+  ],
+  "exclusion_evidence": [
+    {
+      "public_key": "TeleportAwayMonsterSpellOnPlayerScript",
+      "called_preset_blob": "5b62023b4ac9db0322387aaba2db760182924729",
+      "called_preset_url": "https://github.com/marcjohnston/AngbandOS/blob/166113abafe9dca3fff095616cf85284ac0b3672/AngbandOS.GamePacks.Cthangband/TeleportSelfScripts/TeleportSelf100TeleportSelfScript.cs",
+      "note": "Research provenance only; the pack URL and preset are not linked or named in the Wiki QA framework article."
+    }
+  ]
+}

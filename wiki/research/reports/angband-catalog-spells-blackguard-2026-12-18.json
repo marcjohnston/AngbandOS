@@ -1,0 +1,1505 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Blackguard": 15
+  },
+  "sidebar_content_hash_at_write": "5af6532cc104b7f9755892f491311984129f3227",
+  "records": [
+    {
+      "identity": "Blackguard:Into the Shadows:Seek Battle",
+      "class": "Blackguard",
+      "book": "Into the Shadows",
+      "book_header_line": 1629,
+      "realm": "shadow",
+      "native_display_name": "Seek Battle",
+      "title": "Seek Battle (Blackguard)",
+      "wp_id": 5234,
+      "slug": "blackguard-into-the-shadows-seek-battle",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1631,
+        1635
+      ],
+      "level": 1,
+      "mana": 1,
+      "base_failure": 15,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 1631,
+          "value": "spell:Seek Battle:1:1:15:2"
+        },
+        {
+          "line": 1632,
+          "value": "effect:DETECT_FEARFUL_MONSTERS"
+        },
+        {
+          "line": 1633,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1634,
+          "value": "desc:Detects all monsters susceptible to fear in the immediate area,"
+        },
+        {
+          "line": 1635,
+          "value": "desc: for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1632,
+          "raw": [
+            "effect:DETECT_FEARFUL_MONSTERS",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1631-L1635",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1629-L1629",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1767-L1825",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1888-L1904",
+          "Pinned native source"
+        ],
+        [
+          "src/mon-predicate.c#L169-L172",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Into the Shadows:Berserk Strength",
+      "class": "Blackguard",
+      "book": "Into the Shadows",
+      "book_header_line": 1629,
+      "realm": "shadow",
+      "native_display_name": "Berserk Strength",
+      "title": "Berserk Strength (Blackguard)",
+      "wp_id": 5237,
+      "slug": "blackguard-into-the-shadows-berserk-strength",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1637,
+        1645
+      ],
+      "level": 3,
+      "mana": 2,
+      "base_failure": 20,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1637,
+          "value": "spell:Berserk Strength:3:2:20:4"
+        },
+        {
+          "line": 1638,
+          "value": "effect:CURE:AFRAID"
+        },
+        {
+          "line": 1639,
+          "value": "effect:TIMED_INC:SHERO:0:5"
+        },
+        {
+          "line": 1640,
+          "value": "dice:$B+d$S"
+        },
+        {
+          "line": 1641,
+          "value": "expr:B:PLAYER_LEVEL:+ 5"
+        },
+        {
+          "line": 1642,
+          "value": "expr:S:PLAYER_LEVEL:+ 5"
+        },
+        {
+          "line": 1643,
+          "value": "desc:Removes fear and grants you berserk strength (resistance to fear,"
+        },
+        {
+          "line": 1644,
+          "value": "desc: +75 melee skill, -10 to AC, and prevents healing"
+        },
+        {
+          "line": 1645,
+          "value": "desc: over time) for a level-dependent duration."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1638,
+          "raw": [
+            "effect:CURE:AFRAID"
+          ]
+        },
+        {
+          "at": 1639,
+          "raw": [
+            "effect:TIMED_INC:SHERO:0:5",
+            "dice:$B+d$S",
+            "expr:B:PLAYER_LEVEL:+ 5",
+            "expr:S:PLAYER_LEVEL:+ 5"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1637-L1645",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1629-L1629",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L554",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L629-L637",
+          "Pinned native source"
+        ],
+        [
+          "src/player-calcs.c#L2167-L2175",
+          "Pinned native source"
+        ],
+        [
+          "src/player-util.c#L436-L474",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L310-L316",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Into the Shadows:Whirlwind Attack",
+      "class": "Blackguard",
+      "book": "Into the Shadows",
+      "book_header_line": 1629,
+      "realm": "shadow",
+      "native_display_name": "Whirlwind Attack",
+      "title": "Whirlwind Attack (Blackguard)",
+      "wp_id": 5236,
+      "slug": "blackguard-into-the-shadows-whirlwind-attack",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1647,
+        1653
+      ],
+      "level": 5,
+      "mana": 4,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 6,
+      "directives": [
+        {
+          "line": 1647,
+          "value": "spell:Whirlwind Attack:5:4:25:6"
+        },
+        {
+          "line": 1648,
+          "value": "effect:SWEEP"
+        },
+        {
+          "line": 1649,
+          "value": "dice:$S"
+        },
+        {
+          "line": 1650,
+          "value": "expr:S:PLAYER_LEVEL:+ 10 / 15"
+        },
+        {
+          "line": 1651,
+          "value": "desc:Deals a level-dependent number of melee blows to each adjacent enemy."
+        },
+        {
+          "line": 1652,
+          "value": "desc:  At level 5 you do one blow and gain an additional blow every 15"
+        },
+        {
+          "line": 1653,
+          "value": "desc: levels (2 at 20, 3 at 35, and 4 at 50)."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1648,
+          "raw": [
+            "effect:SWEEP",
+            "dice:$S",
+            "expr:S:PLAYER_LEVEL:+ 10 / 15"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1647-L1653",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1629-L1629",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1955-L1976",
+          "Pinned native source"
+        ],
+        [
+          "src/player-attack.c#L751-L775",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Into the Shadows:Shatter Stone",
+      "class": "Blackguard",
+      "book": "Into the Shadows",
+      "book_header_line": 1629,
+      "realm": "shadow",
+      "native_display_name": "Shatter Stone",
+      "title": "Shatter Stone (Blackguard)",
+      "wp_id": 5235,
+      "slug": "blackguard-into-the-shadows-shatter-stone",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1655,
+        1659
+      ],
+      "level": 7,
+      "mana": 3,
+      "base_failure": 20,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 1655,
+          "value": "spell:Shatter Stone:7:3:20:8"
+        },
+        {
+          "line": 1656,
+          "value": "effect:SHORT_BEAM:KILL_WALL:1"
+        },
+        {
+          "line": 1657,
+          "value": "dice:20+1d30"
+        },
+        {
+          "line": 1658,
+          "value": "desc:Destroys an adjacent section of wall or rubble, unless it is a permanent"
+        },
+        {
+          "line": 1659,
+          "value": "desc: wall.  Deals 20+1d30 damage to monsters vulnerable to rock remover."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1656,
+          "raw": [
+            "effect:SHORT_BEAM:KILL_WALL:1",
+            "dice:20+1d30"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1655-L1659",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1629-L1629",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L852-L889",
+          "Pinned native source"
+        ],
+        [
+          "src/project-feat.c#L89-L145",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L753-L758",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Into the Shadows:Leap into Battle",
+      "class": "Blackguard",
+      "book": "Into the Shadows",
+      "book_header_line": 1629,
+      "realm": "shadow",
+      "native_display_name": "Leap into Battle",
+      "title": "Leap into Battle (Blackguard)",
+      "wp_id": 5238,
+      "slug": "blackguard-into-the-shadows-leap-into-battle",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1661,
+        1667
+      ],
+      "level": 10,
+      "mana": 5,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 1661,
+          "value": "spell:Leap into Battle:10:5:30:10"
+        },
+        {
+          "line": 1662,
+          "value": "effect:MOVE_ATTACK"
+        },
+        {
+          "line": 1663,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1664,
+          "value": "expr:B:PLAYER_LEVEL:+ 5 / 15"
+        },
+        {
+          "line": 1665,
+          "value": "desc:You run up to 4 spaces towards targeted enemy, then perform a"
+        },
+        {
+          "line": 1666,
+          "value": "desc: melee blow.  You gain an additional blow at levels 25 and 40.  If you"
+        },
+        {
+          "line": 1667,
+          "value": "desc: moved, the number of blows is reduced by 25% for each space, then rounded."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1662,
+          "raw": [
+            "effect:MOVE_ATTACK",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:+ 5 / 15"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1661-L1667",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1629-L1629",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1781-L1852",
+          "Pinned native source"
+        ],
+        [
+          "src/player-attack.c#L751-L775",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Into the Shadows:Grim Purpose",
+      "class": "Blackguard",
+      "book": "Into the Shadows",
+      "book_header_line": 1629,
+      "realm": "shadow",
+      "native_display_name": "Grim Purpose",
+      "title": "Grim Purpose (Blackguard)",
+      "wp_id": 5239,
+      "slug": "blackguard-into-the-shadows-grim-purpose",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1669,
+        1676
+      ],
+      "level": 13,
+      "mana": 8,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 12,
+      "directives": [
+        {
+          "line": 1669,
+          "value": "spell:Grim Purpose:13:8:30:12"
+        },
+        {
+          "line": 1670,
+          "value": "effect:SET_VALUE"
+        },
+        {
+          "line": 1671,
+          "value": "dice:12+d12"
+        },
+        {
+          "line": 1672,
+          "value": "effect:TIMED_INC:OPP_CONF"
+        },
+        {
+          "line": 1673,
+          "value": "effect:TIMED_INC:FREE_ACT"
+        },
+        {
+          "line": 1674,
+          "value": "effect:CLEAR_VALUE"
+        },
+        {
+          "line": 1675,
+          "value": "desc:Your mind becomes too focused to be slowed, paralyzed or confused"
+        },
+        {
+          "line": 1676,
+          "value": "desc: for 12+d12 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1670,
+          "raw": [
+            "effect:SET_VALUE",
+            "dice:12+d12"
+          ]
+        },
+        {
+          "at": 1672,
+          "raw": [
+            "effect:TIMED_INC:OPP_CONF"
+          ]
+        },
+        {
+          "at": 1673,
+          "raw": [
+            "effect:TIMED_INC:FREE_ACT"
+          ]
+        },
+        {
+          "at": 1674,
+          "raw": [
+            "effect:CLEAR_VALUE"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1669-L1676",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1629-L1629",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L58-L69",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L629-L637",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L3608-L3622",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L197-L226",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L392-L397",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L566-L571",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Fear and Torment:Maim Foe",
+      "class": "Blackguard",
+      "book": "Fear and Torment",
+      "book_header_line": 1678,
+      "realm": "shadow",
+      "native_display_name": "Maim Foe",
+      "title": "Maim Foe (Blackguard)",
+      "wp_id": 5241,
+      "slug": "blackguard-fear-and-torment-maim-foe",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1680,
+        1686
+      ],
+      "level": 15,
+      "mana": 6,
+      "base_failure": 35,
+      "first_success_experience_coefficient": 14,
+      "directives": [
+        {
+          "line": 1680,
+          "value": "spell:Maim Foe:15:6:35:14"
+        },
+        {
+          "line": 1681,
+          "value": "effect:MELEE_BLOWS:MON_STUN:6"
+        },
+        {
+          "line": 1682,
+          "value": "dice:$S"
+        },
+        {
+          "line": 1683,
+          "value": "expr:S:PLAYER_LEVEL:/ 15"
+        },
+        {
+          "line": 1684,
+          "value": "desc:Attempts a level-dependent number of melee blows against the targeted"
+        },
+        {
+          "line": 1685,
+          "value": "desc: enemy.  You get 1 blow for every 15 levels.  If any of these blows"
+        },
+        {
+          "line": 1686,
+          "value": "desc: damage the enemy, it will be stunned for 6 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1681,
+          "raw": [
+            "effect:MELEE_BLOWS:MON_STUN:6",
+            "dice:$S",
+            "expr:S:PLAYER_LEVEL:/ 15"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1680-L1686",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1678-L1678",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1907-L1953",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L976-L984",
+          "Pinned native source"
+        ],
+        [
+          "src/mon-timed.c#L92-L117",
+          "Pinned native source"
+        ],
+        [
+          "src/list-mon-timed.h#L18-L20",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Fear and Torment:Howl of the Damned",
+      "class": "Blackguard",
+      "book": "Fear and Torment",
+      "book_header_line": 1678,
+      "realm": "shadow",
+      "native_display_name": "Howl of the Damned",
+      "title": "Howl of the Damned (Blackguard)",
+      "wp_id": 5240,
+      "slug": "blackguard-fear-and-torment-howl-of-the-damned",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1688,
+        1694
+      ],
+      "level": 18,
+      "mana": 8,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 16,
+      "directives": [
+        {
+          "line": 1688,
+          "value": "spell:Howl of the Damned:18:8:30:16"
+        },
+        {
+          "line": 1689,
+          "value": "effect:PROJECT_LOS:TURN_ALL"
+        },
+        {
+          "line": 1690,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1691,
+          "value": "expr:B:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1692,
+          "value": "desc:Attempts to scare every monster in line of sight for a duration dependent"
+        },
+        {
+          "line": 1693,
+          "value": "desc: on player level and monster depth.  Monsters that resist fear are not"
+        },
+        {
+          "line": 1694,
+          "value": "desc: affected."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1689,
+          "raw": [
+            "effect:PROJECT_LOS:TURN_ALL",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:+ 0"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1688-L1694",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1678-L1678",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1088-L1117",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L843-L848",
+          "Pinned native source"
+        ],
+        [
+          "src/mon-timed.c#L71-L117",
+          "Pinned native source"
+        ],
+        [
+          "src/list-mon-timed.h#L18-L20",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Fear and Torment:Relentless Taunting",
+      "class": "Blackguard",
+      "book": "Fear and Torment",
+      "book_header_line": 1678,
+      "realm": "shadow",
+      "native_display_name": "Relentless Taunting",
+      "title": "Relentless Taunting (Blackguard)",
+      "wp_id": 5243,
+      "slug": "blackguard-fear-and-torment-relentless-taunting",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1696,
+        1700
+      ],
+      "level": 24,
+      "mana": 10,
+      "base_failure": 32,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 1696,
+          "value": "spell:Relentless Taunting:24:10:32:20"
+        },
+        {
+          "line": 1697,
+          "value": "effect:TIMED_INC:TAUNT"
+        },
+        {
+          "line": 1698,
+          "value": "dice:12+d12"
+        },
+        {
+          "line": 1699,
+          "value": "desc:Makes any monster that can move more inclined to run toward you, and less"
+        },
+        {
+          "line": 1700,
+          "value": "desc: likely to use a ranged attack (including spells and innate abilities)."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1697,
+          "raw": [
+            "effect:TIMED_INC:TAUNT",
+            "dice:12+d12"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1696-L1700",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1678-L1678",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/mon-move.c#L211-L238",
+          "Pinned native source"
+        ],
+        [
+          "src/mon-attack.c#L90-L124",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L629-L637",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Fear and Torment:Venom",
+      "class": "Blackguard",
+      "book": "Fear and Torment",
+      "book_header_line": 1678,
+      "realm": "shadow",
+      "native_display_name": "Venom",
+      "title": "Venom (Blackguard)",
+      "wp_id": 5242,
+      "slug": "blackguard-fear-and-torment-venom",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1702,
+        1705
+      ],
+      "level": 28,
+      "mana": 18,
+      "base_failure": 35,
+      "first_success_experience_coefficient": 30,
+      "directives": [
+        {
+          "line": 1702,
+          "value": "spell:Venom:28:18:35:30"
+        },
+        {
+          "line": 1703,
+          "value": "effect:TIMED_INC:ATT_POIS:0:5"
+        },
+        {
+          "line": 1704,
+          "value": "dice:18+d18"
+        },
+        {
+          "line": 1705,
+          "value": "desc:Coats all your melee weapons with poison for 18+d18 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1703,
+          "raw": [
+            "effect:TIMED_INC:ATT_POIS:0:5",
+            "dice:18+d18"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1702-L1705",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1678-L1678",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L629-L637",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L488-L492",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/brand.txt#L61-L68",
+          "Pinned native source"
+        ],
+        [
+          "src/obj-slays.c#L278-L304",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Fear and Torment:Werewolf Form",
+      "class": "Blackguard",
+      "book": "Fear and Torment",
+      "book_header_line": 1678,
+      "realm": "shadow",
+      "native_display_name": "Werewolf Form",
+      "title": "Werewolf Form (Blackguard)",
+      "wp_id": 5244,
+      "slug": "blackguard-fear-and-torment-werewolf-form",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1707,
+        1710
+      ],
+      "level": 32,
+      "mana": 30,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 1707,
+          "value": "spell:Werewolf Form:32:30:40:100"
+        },
+        {
+          "line": 1708,
+          "value": "effect:SHAPECHANGE:werewolf"
+        },
+        {
+          "line": 1709,
+          "value": "desc:With a blood-curdling cry you change into a half-man half-wolf!"
+        },
+        {
+          "line": 1710,
+          "value": "desc:  In this form you move, attack, and heal faster."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1708,
+          "raw": [
+            "effect:SHAPECHANGE:werewolf"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1707-L1710",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1678-L1678",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L3445-L3469",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/shape.txt#L147-L161",
+          "Pinned native source"
+        ],
+        [
+          "src/player-calcs.c#L1801-L1835",
+          "Pinned native source"
+        ],
+        [
+          "src/player-calcs.c#L2171-L2175",
+          "Pinned native source"
+        ],
+        [
+          "src/player-util.c#L436-L474",
+          "Pinned native source"
+        ],
+        [
+          "src/player-util.c#L1013-L1059",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1088-L1117",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L843-L848",
+          "Pinned native source"
+        ],
+        [
+          "src/mon-timed.c#L71-L117",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Deadly Powers:Bloodlust",
+      "class": "Blackguard",
+      "book": "Deadly Powers",
+      "book_header_line": 1712,
+      "realm": "shadow",
+      "native_display_name": "Bloodlust",
+      "title": "Bloodlust (Blackguard)",
+      "wp_id": 5246,
+      "slug": "blackguard-deadly-powers-bloodlust",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1714,
+        1719
+      ],
+      "level": 30,
+      "mana": 25,
+      "base_failure": 37,
+      "first_success_experience_coefficient": 80,
+      "directives": [
+        {
+          "line": 1714,
+          "value": "spell:Bloodlust:30:25:37:80"
+        },
+        {
+          "line": 1715,
+          "value": "effect:TIMED_INC:BLOODLUST:0:-1"
+        },
+        {
+          "line": 1716,
+          "value": "dice:10"
+        },
+        {
+          "line": 1717,
+          "value": "desc:Gives you a powerful desire to kill, increased every time you satisfy it."
+        },
+        {
+          "line": 1718,
+          "value": "desc:  Gives you extra melee damage and extra blows, but comes"
+        },
+        {
+          "line": 1719,
+          "value": "desc: with dangerous side-effects."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1715,
+          "raw": [
+            "effect:TIMED_INC:BLOODLUST:0:-1",
+            "dice:10"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1714-L1719",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1712-L1712",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L629-L637",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L546-L554",
+          "Pinned native source"
+        ],
+        [
+          "src/mon-util.c#L1099-L1117",
+          "Pinned native source"
+        ],
+        [
+          "src/player-calcs.c#L2207-L2210",
+          "Pinned native source"
+        ],
+        [
+          "src/player-util.c#L225-L244",
+          "Pinned native source"
+        ],
+        [
+          "src/cmd-core.c#L359-L388",
+          "Pinned native source"
+        ],
+        [
+          "src/game-world.c#L619-L627",
+          "Pinned native source"
+        ],
+        [
+          "src/player-attack.c#L765-L775",
+          "Pinned native source"
+        ],
+        [
+          "src/player-attack.c#L863-L875",
+          "Pinned native source"
+        ],
+        [
+          "src/player-util.c#L794-L883",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Deadly Powers:Unholy Reprieve",
+      "class": "Blackguard",
+      "book": "Deadly Powers",
+      "book_header_line": 1712,
+      "realm": "shadow",
+      "native_display_name": "Unholy Reprieve",
+      "title": "Unholy Reprieve (Blackguard)",
+      "wp_id": 5248,
+      "slug": "blackguard-deadly-powers-unholy-reprieve",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1721,
+        1728
+      ],
+      "level": 34,
+      "mana": 45,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 120,
+      "directives": [
+        {
+          "line": 1721,
+          "value": "spell:Unholy Reprieve:34:45:60:120"
+        },
+        {
+          "line": 1722,
+          "value": "effect:RESTORE_STAT:STR"
+        },
+        {
+          "line": 1723,
+          "value": "effect:RESTORE_STAT:INT"
+        },
+        {
+          "line": 1724,
+          "value": "effect:RESTORE_STAT:CON"
+        },
+        {
+          "line": 1725,
+          "value": "effect:RESTORE_EXP"
+        },
+        {
+          "line": 1726,
+          "value": "effect:DAMAGE"
+        },
+        {
+          "line": 1727,
+          "value": "dice:66"
+        },
+        {
+          "line": 1728,
+          "value": "desc:Restores STR, INT, CON, and experience at the cost of 66 HP."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1722,
+          "raw": [
+            "effect:RESTORE_STAT:STR"
+          ]
+        },
+        {
+          "at": 1723,
+          "raw": [
+            "effect:RESTORE_STAT:INT"
+          ]
+        },
+        {
+          "at": 1724,
+          "raw": [
+            "effect:RESTORE_STAT:CON"
+          ]
+        },
+        {
+          "at": 1725,
+          "raw": [
+            "effect:RESTORE_EXP"
+          ]
+        },
+        {
+          "at": 1726,
+          "raw": [
+            "effect:DAMAGE",
+            "dice:66"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1721-L1728",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1712-L1712",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L772-L797",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L892-L905",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L515-L537",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Deadly Powers:Forceful Blow",
+      "class": "Blackguard",
+      "book": "Deadly Powers",
+      "book_header_line": 1712,
+      "realm": "shadow",
+      "native_display_name": "Forceful Blow",
+      "title": "Forceful Blow (Blackguard)",
+      "wp_id": 5247,
+      "slug": "blackguard-deadly-powers-forceful-blow",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1730,
+        1734
+      ],
+      "level": 38,
+      "mana": 16,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 150,
+      "directives": [
+        {
+          "line": 1730,
+          "value": "spell:Forceful Blow:38:16:50:150"
+        },
+        {
+          "line": 1731,
+          "value": "effect:MELEE_BLOWS:FORCE:200"
+        },
+        {
+          "line": 1732,
+          "value": "dice:1"
+        },
+        {
+          "line": 1733,
+          "value": "desc:Attempts a melee blow that deals additional force damage when it hits,"
+        },
+        {
+          "line": 1734,
+          "value": "desc: knocking the target back with a chance to stun it."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1731,
+          "raw": [
+            "effect:MELEE_BLOWS:FORCE:200",
+            "dice:1"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1730-L1734",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1712-L1712",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1907-L1953",
+          "Pinned native source"
+        ],
+        [
+          "src/player-attack.c#L751-L775",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L687-L705",
+          "Pinned native source"
+        ],
+        [
+          "src/mon-timed.c#L92-L117",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Blackguard:Deadly Powers:Quake",
+      "class": "Blackguard",
+      "book": "Deadly Powers",
+      "book_header_line": 1712,
+      "realm": "shadow",
+      "native_display_name": "Quake",
+      "title": "Quake (Blackguard)",
+      "wp_id": 5245,
+      "slug": "blackguard-deadly-powers-quake",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1736,
+        1738
+      ],
+      "level": 44,
+      "mana": 39,
+      "base_failure": 55,
+      "first_success_experience_coefficient": 175,
+      "directives": [
+        {
+          "line": 1736,
+          "value": "spell:Quake:44:39:55:175"
+        },
+        {
+          "line": 1737,
+          "value": "effect:EARTHQUAKE:NONE:13"
+        },
+        {
+          "line": 1738,
+          "value": "desc:Causes a radius 13 earthquake centered around the player."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1737,
+          "raw": [
+            "effect:EARTHQUAKE:NONE:13"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1736-L1738",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1712-L1712",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1290-L1372",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1373-L1598",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}

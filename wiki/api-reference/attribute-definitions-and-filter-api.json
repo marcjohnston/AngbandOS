@@ -1,0 +1,443 @@
+{
+  "scope": "Seven public attribute configuration types and six declared properties; source-verified runtime and configuration boundaries, no build or gameplay test.",
+  "SourceCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+  "VerifiedCommitSha": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+  "verified_against_dev_blobs_at": "1676536cb4cddb3fcc8aa4da4270eebeb59f0507",
+  "standards": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "evidence": {
+    "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs": "efe784f2b08570f758abd1de8f824c2fe054345e",
+    "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs": "2a302b5f587dbf31f04aba573f7e6bacd054277f",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Singletons/AttributeFilter.cs": "53b344db6bf799579a5073c691b6e3149df3d577",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/BitwiseOrAttributeGameConfiguration.cs": "71180dd2b9713b68bef8664a449a3287325d793a",
+    "AngbandOS.Core/Attributes/BitwiseOrAttribute.cs": "0935308aa967d94250a766ba7fc9179372df306e",
+    "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/BitwiseOrEffectiveAttributeValue.cs": "e3fdaaf7a84f49f16e64ced66218c22ef7b0b859",
+    "AngbandOS.Core.Interface.Configuration/SummationAttributeGameConfiguration.cs": "345261627a16c425d6a8cb839ad5f8eb7a2b5593",
+    "AngbandOS.Core/Attributes/SummationAttribute.cs": "4ece0bc90de9b6b8445f65216cd5f692b08c6eeb",
+    "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/SummationEffectiveAttributeValue.cs": "e9ef3f6e75c49603afb3052f5e8c40cc9f4ca1a8",
+    "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs": "8200c2e79b8aab1c0a983b0a927e4ee830d3f36f",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core.Interface.Configuration/ColorEnumAttributeGameConfiguration.cs": "b6e7ba4a8e710f099899997262f728e64737cac8",
+    "AngbandOS.Core.Interface.Configuration/ScriptsAttributeGameConfiguration.cs": "87c6e4530fcbfd585f2ea2b2d367d52958fb7131",
+    "AngbandOS.Core/Attributes/ScriptsAttribute.cs": "36d2cf93fd91cb842cc84bccaf46cb0d5a1517a5",
+    "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/ScriptsListEffectiveAttributeValue.cs": "dfddffc227da867c5ea6dd9b1bd65f09176b3e28",
+    "AngbandOS.Core/AttributeValues/ListEffectiveAttributeValue.cs": "7fcc1302ea198ef4def2fe1e20bc49f398b44a30",
+    "AngbandOS.Core.Interface.Configuration/ArtifactBiasNullableReferenceAttributeGameConfiguration.cs": "a1104506ffd3e679d35592a986faa24a5f8ab77b",
+    "AngbandOS.Core/Attributes/ArtifactBiasAttribute.cs": "6b16606ef5f9bfdf199035c0ad5536018b7519b2",
+    "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/ArtifactBiasEffectiveAttributeValue.cs": "e75d38e01c139ee40380f92819d91edef6fbf1c6",
+    "AngbandOS.Core.Interface.Configuration/StringNullableReferenceAttributeGameConfiguration.cs": "69b89319f53bb02b5c27ce6e3c36167acbf69920"
+  },
+  "findings": [
+    "Boolean bindings are a public configuration property but are not copied, bound, tested or exported by the checked runtime.",
+    "Bitwise-Or, summation and script-list definitions are loaded before dependent singleton types.",
+    "Color, string and artifact-bias reference collections are discovered in assembly-based configuration but are not loaded as custom runtime attributes in the checked loader.",
+    "MergeWhenItemUnknown is applied when merging known attributes; the summation attribute’s own runtime export writes the key but not the merge flag."
+  ],
+  "types": [
+    {
+      "title": "AttributeFilterGameConfiguration",
+      "slug": "attribute-filter-game-configuration",
+      "decl": "public class AttributeFilterGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "efe784f2b08570f758abd1de8f824c2fe054345e",
+      "summary": "Defines tests against an effective attribute set: presence checks, exact Boolean matches, and inclusive integer bounds.",
+      "remarks": "Every active condition must pass. A null array and an empty array both add no conditions. A missing correctly typed attribute key fails singleton binding; it is not treated as a failed match. Boolean bindings in the separate tuple-array property are exposed in public configuration but are not wired into this runtime filter.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L390-L395",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L353-L375",
+          "System and configured singleton registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/AttributeFilter.cs#L13-L41",
+          "Constructor and configuration export"
+        ],
+        [
+          "AngbandOS.Core/Singletons/AttributeFilter.cs#L47-L68",
+          "Binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/AttributeFilter.cs#L73-L123",
+          "Runtime tests"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L71-L86",
+          "Missing key behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "BitwiseOrAttributeFilterBindings",
+          "signature": "public virtual (string AttributeKey, bool DesiredValue)[]? BitwiseOrAttributeFilterBindings { get; set; } = null;",
+          "line": 22,
+          "anchor": "bitwiseorattributefilterbindings",
+          "description": "Each tuple names a registered Bitwise-Or attribute and the Boolean it must equal. False matches an effective false result, including an attribute with no true modifiers. Tuples are combined with AND, even though modifiers within each attribute are combined with OR."
+        },
+        {
+          "title": "BoolAttributeFilterBindings",
+          "signature": "public virtual (string AttributeKey, bool?[] DesiredValue)[]? BoolAttributeFilterBindings { get; set; } = null;",
+          "line": 33,
+          "anchor": "boolattributefilterbindings",
+          "description": "Declares a key and an array of nullable Boolean values. This property is not read by the runtime constructor, bound, tested or copied by the runtime configuration export in the checked revision. Do not use it to enforce a filter."
+        },
+        {
+          "title": "SummationAttributeFilterBindings",
+          "signature": "public virtual (string AttributeKey, int? StartingValue, int? EndingValue)[]? SummationAttributeFilterBindings { get; set; } = null;",
+          "line": 47,
+          "anchor": "summationattributefilterbindings",
+          "description": "Each tuple identifies a registered summation attribute and optional starting and ending integer bounds. Populated endpoints are inclusive, with null leaving that side open. A starting bound higher than the ending bound makes that test unsatisfiable; the runtime does not reorder them."
+        },
+        {
+          "title": "ActivationAttributeNonNull",
+          "signature": "public virtual bool? ActivationAttributeNonNull { get; set; } = null;",
+          "line": 52,
+          "anchor": "activationattributenonnull",
+          "description": "True requires an activation, false requires its absence, and null skips this test. The test observes the effective activation, not a raw input field."
+        },
+        {
+          "title": "ArtifactBiasAttributeNonNull",
+          "signature": "public virtual bool? ArtifactBiasAttributeNonNull { get; set; } = null;",
+          "line": 57,
+          "anchor": "artifactbiasattributenonnull",
+          "description": "True requires an effective artifact bias, false requires none, and null skips this test."
+        }
+      ],
+      "id": 6175,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6175&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "BitwiseOrAttributeGameConfiguration",
+      "slug": "bitwise-or-attribute-game-configuration",
+      "decl": "public class BitwiseOrAttributeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/BitwiseOrAttributeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "71180dd2b9713b68bef8664a449a3287325d793a",
+      "summary": "Registers a named Boolean attribute whose effective value is true when any modifier is true.",
+      "remarks": "This class declares no additional members. Set the inherited Key explicitly for a standalone configuration instance; a subclass can use its class name as the fallback key. The loader registers these definitions before dependent singletons. No true modifier yields false, including an empty modifier list.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/BitwiseOrAttributeGameConfiguration.cs#L3",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L397-L402",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L353-L375",
+          "System and configured singleton registration"
+        ],
+        [
+          "AngbandOS.Core/Attributes/BitwiseOrAttribute.cs#L9-L24",
+          "Runtime attribute"
+        ],
+        [
+          "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/BitwiseOrEffectiveAttributeValue.cs#L63-L79",
+          "Boolean aggregation"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [],
+      "id": 6176,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6176&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "SummationAttributeGameConfiguration",
+      "slug": "summation-attribute-game-configuration",
+      "decl": "public class SummationAttributeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/SummationAttributeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "345261627a16c425d6a8cb839ad5f8eb7a2b5593",
+      "summary": "Registers a named integer attribute whose effective value is the sum of its contributions.",
+      "remarks": "An empty sum is zero. The runtime passes MergeWhenItemUnknown into the attribute used by the known-attribute merge. Its runtime JSON export writes only Key, so do not assume false survives export and reload; the configuration property initializer defaults to true.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/SummationAttributeGameConfiguration.cs#L3",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L404-L409",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L353-L375",
+          "System and configured singleton registration"
+        ],
+        [
+          "AngbandOS.Core/Attributes/SummationAttribute.cs#L9-L25",
+          "Runtime constructor and export"
+        ],
+        [
+          "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/SummationEffectiveAttributeValue.cs#L51-L73",
+          "Summation"
+        ],
+        [
+          "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs#L110-L127",
+          "Known attribute merge"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L3283-L3321",
+          "Equipment and knowledge sets"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "MergeWhenItemUnknown",
+          "signature": "public virtual bool MergeWhenItemUnknown { get; set; } = true;",
+          "line": 8,
+          "anchor": "mergewhenitemunknown",
+          "description": "Defaults to true. True includes this attribute’s contribution from an unidentified equipped item in KnownAttributeSet; false excludes it until the item is identified. It does not change the full EquipmentAttributeSet or make the entire item known."
+        }
+      ],
+      "id": 6178,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6178&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "ColorEnumAttributeGameConfiguration",
+      "slug": "color-enum-attribute-game-configuration",
+      "decl": "public class ColorEnumAttributeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ColorEnumAttributeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "b6e7ba4a8e710f099899997262f728e64737cac8",
+      "summary": "Public configuration shape for entries in GameConfiguration.ColorEnumAttributes.",
+      "remarks": "The class adds no members beyond its inherited key. Assembly-based configuration discovery includes this collection, but the checked singleton loader does not register custom color-enum attributes from it. Treat this as a configuration shape, not evidence of working custom color-attribute registration.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ColorEnumAttributeGameConfiguration.cs#L3",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L418-L423",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L353-L375",
+          "System and configured singleton registration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L130-L137",
+          "Assembly collection discovery"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [],
+      "id": 6180,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6180&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "ScriptsAttributeGameConfiguration",
+      "slug": "scripts-attribute-game-configuration",
+      "decl": "public class ScriptsAttributeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ScriptsAttributeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "87c6e4530fcbfd585f2ea2b2d367d52958fb7131",
+      "summary": "Registers a named list-valued attribute for UniversalScript references.",
+      "remarks": "The definition adds no member beyond its key and is loaded before dependent singletons. It defines the attribute identity, not any script or execution event. Effective values flatten contributed arrays in list order, preserving duplicate entries; the definition does not execute those scripts by itself.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ScriptsAttributeGameConfiguration.cs#L3",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L411-L416",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L353-L375",
+          "System and configured singleton registration"
+        ],
+        [
+          "AngbandOS.Core/Attributes/ScriptsAttribute.cs#L9-L24",
+          "Runtime attribute"
+        ],
+        [
+          "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/ScriptsListEffectiveAttributeValue.cs#L9-L26",
+          "Runtime list type"
+        ],
+        [
+          "AngbandOS.Core/AttributeValues/ListEffectiveAttributeValue.cs#L27-L52",
+          "List aggregation"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [],
+      "id": 6174,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6174&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "ArtifactBiasNullableReferenceAttributeGameConfiguration",
+      "slug": "artifact-bias-nullable-reference-attribute-game-configuration",
+      "decl": "public class ArtifactBiasNullableReferenceAttributeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ArtifactBiasNullableReferenceAttributeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "a1104506ffd3e679d35592a986faa24a5f8ab77b",
+      "summary": "Public configuration shape for GameConfiguration.ArtifactBiasAttributes, distinct from the built-in artifact-bias attribute.",
+      "remarks": "The assembly-based configuration collector reads this collection, but the checked bootstrap does not bind custom entries from it. The built-in system attribute creates a nullable bias value; its runtime value is the last contributed value, or null when empty. This does not let you register a new attribute or a new bias type through this marker alone.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ArtifactBiasNullableReferenceAttributeGameConfiguration.cs#L3",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L425-L430",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L353-L375",
+          "System and configured singleton registration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L122-L128",
+          "Assembly collection discovery"
+        ],
+        [
+          "AngbandOS.Core/Attributes/ArtifactBiasAttribute.cs#L9-L14",
+          "Built-in system attribute"
+        ],
+        [
+          "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/ArtifactBiasEffectiveAttributeValue.cs#L46-L58",
+          "Effective bias selection"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [],
+      "id": 6179,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6179&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "StringNullableReferenceAttributeGameConfiguration",
+      "slug": "string-nullable-reference-attribute-game-configuration",
+      "decl": "public class StringNullableReferenceAttributeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/StringNullableReferenceAttributeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "69b89319f53bb02b5c27ce6e3c36167acbf69920",
+      "summary": "Public configuration shape for entries in GameConfiguration.StringAttributes.",
+      "remarks": "This class adds no members beyond its inherited key. Assembly-based configuration discovery includes the collection, but the checked startup registration does not load custom string-reference attributes from it. The class does not store, resolve, or validate string values.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/StringNullableReferenceAttributeGameConfiguration.cs#L3",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L432-L437",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L353-L375",
+          "System and configured singleton registration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L189-L196",
+          "Assembly collection discovery"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [],
+      "id": 6177,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6177&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    }
+  ],
+  "navigation": {
+    "hash": "9f8824b27ab7512ff88eefe476474d499aaaa91e",
+    "api_index_id": 4613,
+    "linked_ids": [
+      6175,
+      6176,
+      6178,
+      6180,
+      6174,
+      6179,
+      6177
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": 3019,
+  "old": "35% chance to generate 1–3 scrolls of Phase Door; separate from ordinary drops.",
+  "val": "35% chance to generate 1 or 2 scrolls of Phase Door, separately from ordinary drops. The native record sets bounds of 1 and 3; the generator excludes the upper bound.",
+  "source": [
+    "lib/gamedata/monster.txt#L867-L888",
+    "src/mon-make.c#L828-L855",
+    "src/z-rand.h#L71-L78",
+    "src/z-rand.c#L168-L177"
+  ],
+  "verified": true,
+  "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "qa": "Exact edit and rendered draft verified, status/template/assets unchanged."
+}

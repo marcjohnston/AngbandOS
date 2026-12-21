@@ -1,0 +1,788 @@
+{
+  "source_commit": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+  "verified_commit": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+  "scope": "Eight accessible race, class, power, spell-association and starting-outfit configuration types, with pinned runtime bindings, ordered keys and initialization semantics.",
+  "wordpress_parent": 4613,
+  "verification": "Exact draft markup, rendered signature anchors and pinned source, and matching template, hierarchy, type index and scoped sidebar. Source verification, no runtime executions.",
+  "types": [
+    {
+      "title": "RaceGameConfiguration",
+      "slug": "race-game-configuration",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source": "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L6",
+      "source_blob": "377d98685f8cd6f3a56a4990a683ef45ce096a6a",
+      "draft_type": "Class",
+      "decl": "public class RaceGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Describes a playable race’s character-creation choices, traits, resource rules, and racial-power metadata.",
+      "remarks": "The runtime copies the configuration and resolves referenced classes, expressions, scripts and enhancements during binding. RacialPowerDescriptionBindings describe the powers shown to the player; they are distinct from the script that runs a power. An item-specific sustenance script takes priority over the default. Multiple matching scripts at the same priority raise an exception when the engine looks up the script.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/Race.cs#L13-L44",
+          "Runtime fields copied from the configuration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Race.cs#L99-L140",
+          "Binding scripts, expressions, classes, and descriptions"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Race.cs#L144-L168",
+          "Sustenance lookup order and errors"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "RacialPowerDescriptionBindings",
+          "line": 35,
+          "signature": "public virtual (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings { get; set; } = null;",
+          "description": "Nullable array of the displayed level, title and cost expression, optional named effect and ability key, and self-knowledge text. During binding, the engine parses both expressions and resolves the optional ability.",
+          "anchor": "racialpowerdescriptionbindings"
+        },
+        {
+          "title": "ExperienceLevelAndEnhancementBindingTuples",
+          "line": 46,
+          "signature": "public virtual (int ExperienceLevel, string ItemEnhancementBindingKey)[]? ExperienceLevelAndEnhancementBindingTuples { get; set; } = null;",
+          "description": "Nullable array of level thresholds and item-enhancement keys. Binding resolves the enhancement objects; this is not an inventory grant per level.",
+          "anchor": "experiencelevelandenhancementbindingtuples"
+        },
+        {
+          "title": "AgeRange",
+          "line": 51,
+          "signature": "public virtual int AgeRange { get; set; }",
+          "description": "Defines the range of possible starting ages for characters of this race.",
+          "anchor": "agerange"
+        },
+        {
+          "title": "BaseAge",
+          "line": 56,
+          "signature": "public virtual int BaseAge { get; set; }",
+          "description": "Defines the minimum starting age for characters of this race.",
+          "anchor": "baseage"
+        },
+        {
+          "title": "MeleeToHit",
+          "line": 61,
+          "signature": "public virtual int MeleeToHit { get; set; }",
+          "description": "Defines the race's bonus or penalty to melee attack accuracy.",
+          "anchor": "meleetohit"
+        },
+        {
+          "title": "RandomSelectionAvailableCharacterClassesBindingKeys",
+          "line": 66,
+          "signature": "public virtual string[] RandomSelectionAvailableCharacterClassesBindingKeys { get; set; }",
+          "description": "Character-class keys resolved by Race.Bind and stored as the race’s RandomSelectionAvailableCharacterClasses collection.",
+          "anchor": "randomselectionavailablecharacterclassesbindingkeys"
+        },
+        {
+          "title": "ExperienceFactor",
+          "line": 71,
+          "signature": "public virtual int ExperienceFactor { get; set; }",
+          "description": "Defines the experience multiplier used to determine how much experience characters of this race need to advance in level.",
+          "anchor": "experiencefactor"
+        },
+        {
+          "title": "HitDieBonus",
+          "line": 76,
+          "signature": "public virtual int HitDieBonus { get; set; }",
+          "description": "Defines the additional hit points characters of this race receive when determining their maximum health.",
+          "anchor": "hitdiebonus"
+        },
+        {
+          "title": "InfraVision",
+          "line": 81,
+          "signature": "public virtual int InfraVision { get; set; }",
+          "description": "Defines the race's infravision range, determining how far characters can see heat-emitting creatures in darkness.",
+          "anchor": "infravision"
+        },
+        {
+          "title": "Title",
+          "line": 86,
+          "signature": "public virtual string Title { get; set; }",
+          "description": "Defines the display name of the race.",
+          "anchor": "title"
+        },
+        {
+          "title": "Description",
+          "line": 91,
+          "signature": "public virtual string Description { get; set; }",
+          "description": "Race-description text exposed by the configuration. The annotation describes formatting for presentation; this property itself does not enforce line count.",
+          "anchor": "description"
+        },
+        {
+          "title": "Chart",
+          "line": 96,
+          "signature": "public virtual int Chart { get; set; }",
+          "description": "Specifies the player history chart used to generate the backstory fragments associated with this race during character creation.",
+          "anchor": "chart"
+        },
+        {
+          "title": "GenerateNameSyllableSetBindingKey",
+          "line": 101,
+          "signature": "public virtual string GenerateNameSyllableSetBindingKey { get; set; }",
+          "description": "Specifies the name syllable set used to generate character names for this race.",
+          "anchor": "generatenamesyllablesetbindingkey"
+        },
+        {
+          "title": "RestsTillDuskInsteadOfDawn",
+          "line": 106,
+          "signature": "public virtual bool RestsTillDuskInsteadOfDawn { get; set; } = false;",
+          "description": "Determines whether characters of this race rest until dusk instead of dawn.",
+          "anchor": "reststillduskinsteadofdawn"
+        },
+        {
+          "title": "IsBurnedBySunlight",
+          "line": 111,
+          "signature": "public virtual bool IsBurnedBySunlight { get; set; } = false;",
+          "description": "Determines whether characters of this race take damage when exposed to sunlight.",
+          "anchor": "isburnedbysunlight"
+        },
+        {
+          "title": "TurnCompletedScriptBindingKey",
+          "line": 116,
+          "signature": "public virtual string? TurnCompletedScriptBindingKey { get; set; } = null;",
+          "description": "Specifies the script executed after a turn is completed, allowing the race to apply special effects during world processing.",
+          "anchor": "turncompletedscriptbindingkey"
+        },
+        {
+          "title": "DisableRegenerationConditionalBindingKey",
+          "line": 121,
+          "signature": "public virtual string? DisableRegenerationConditionalBindingKey { get; set; } = null;",
+          "description": "Specifies the condition that determines whether characters of this race are prevented from regenerating health.",
+          "anchor": "disableregenerationconditionalbindingkey"
+        },
+        {
+          "title": "IsDamagedByDarkness",
+          "line": 126,
+          "signature": "public virtual bool IsDamagedByDarkness { get; set; } = true;",
+          "description": "Determines whether characters of this race take damage from darkness.",
+          "anchor": "isdamagedbydarkness"
+        },
+        {
+          "title": "SustenanceScriptsBindings",
+          "line": 131,
+          "signature": "public virtual (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[]? SustenanceScriptsBindings { get; set; } = null;",
+          "description": "Optional pairs of item-factory key and sustenance-script key. A null factory key supplies a fallback. Duplicate applicable bindings are rejected by the lookup.",
+          "anchor": "sustenancescriptsbindings"
+        },
+        {
+          "title": "SmashAfterConsumptionChanceAndMessage",
+          "line": 136,
+          "signature": "public virtual (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage { get; set; } = null;",
+          "description": "Defines the one-in-X chance that an item is smashed after consumption and the message displayed when it happens. When null, consumed items are not smashed.",
+          "anchor": "smashafterconsumptionchanceandmessage"
+        },
+        {
+          "title": "ImmuneToBleedingAtLevel",
+          "line": 141,
+          "signature": "public virtual int? ImmuneToBleedingAtLevel { get; set; } = null;",
+          "description": "Specifies the experience level at which characters of this race become immune to bleeding. A value of 1 grants immunity from the beginning, while null means the race never gains immunity.",
+          "anchor": "immunetobleedingatlevel"
+        },
+        {
+          "title": "NegatesNetherResistance",
+          "line": 146,
+          "signature": "public virtual bool NegatesNetherResistance { get; set; } = false;",
+          "description": "Determines whether the race is susceptible to nether damage that bypasses most nether resistance.",
+          "anchor": "negatesnetherresistance"
+        },
+        {
+          "title": "ProjectingNetherRestoresHealth",
+          "line": 151,
+          "signature": "public virtual bool ProjectingNetherRestoresHealth { get; set; } = false;",
+          "description": "Determines whether characters of this race recover health when projecting nether.",
+          "anchor": "projectingnetherrestoreshealth"
+        },
+        {
+          "title": "IsEthereal",
+          "line": 156,
+          "signature": "public virtual bool IsEthereal { get; set; } = false;",
+          "description": "Determines whether characters of this race can pass through walls.",
+          "anchor": "isethereal"
+        },
+        {
+          "title": "RacialPowerScriptBindingKey",
+          "line": 161,
+          "signature": "public virtual string? RacialPowerScriptBindingKey { get; set; } = null;",
+          "description": "Specifies the script that implements the additional racial powers available to characters of this race. When null, the race has no additional racial power script.",
+          "anchor": "racialpowerscriptbindingkey"
+        },
+        {
+          "title": "OutfitsWithScrollsOfLight",
+          "line": 166,
+          "signature": "public virtual bool OutfitsWithScrollsOfLight { get; set; } = false;",
+          "description": "Determines whether characters of this race automatically receive scrolls of light when starting the game.",
+          "anchor": "outfitswithscrollsoflight"
+        },
+        {
+          "title": "AutomaticallyGainsFirstLevelMutationAtBirth",
+          "line": 171,
+          "signature": "public virtual bool AutomaticallyGainsFirstLevelMutationAtBirth { get; set; } = false;",
+          "description": "Determines whether characters of this race automatically receive the first-level mutation when created.",
+          "anchor": "automaticallygainsfirstlevelmutationatbirth"
+        },
+        {
+          "title": "ChanceOfSanityBlastImmunityExpressionText",
+          "line": 176,
+          "signature": "public virtual string ChanceOfSanityBlastImmunityExpressionText { get; set; } = \"0\";",
+          "description": "Numeric expression text, with an initial value of \"0\". Race.Bind parses it; this field is not a precalculated probability.",
+          "anchor": "chanceofsanityblastimmunityexpressiontext"
+        },
+        {
+          "title": "CanBeStunned",
+          "line": 181,
+          "signature": "public virtual bool CanBeStunned { get; set; } = true;",
+          "description": "Determines whether characters of this race can be stunned by attacks and other game effects.",
+          "anchor": "canbestunned"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RaceGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Describes a playable race’s character-creation choices, traits, resource rules, and racial-power metadata.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RaceGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#racialpowerdescriptionbindings\">RacialPowerDescriptionBindings</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#experiencelevelandenhancementbindingtuples\">ExperienceLevelAndEnhancementBindingTuples</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#agerange\">AgeRange</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#baseage\">BaseAge</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#meleetohit\">MeleeToHit</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#randomselectionavailablecharacterclassesbindingkeys\">RandomSelectionAvailableCharacterClassesBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#experiencefactor\">ExperienceFactor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#hitdiebonus\">HitDieBonus</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#infravision\">InfraVision</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#title\">Title</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#description\">Description</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#chart\">Chart</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#generatenamesyllablesetbindingkey\">GenerateNameSyllableSetBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#reststillduskinsteadofdawn\">RestsTillDuskInsteadOfDawn</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isburnedbysunlight\">IsBurnedBySunlight</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#turncompletedscriptbindingkey\">TurnCompletedScriptBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#disableregenerationconditionalbindingkey\">DisableRegenerationConditionalBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isdamagedbydarkness\">IsDamagedByDarkness</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#sustenancescriptsbindings\">SustenanceScriptsBindings</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#smashafterconsumptionchanceandmessage\">SmashAfterConsumptionChanceAndMessage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#immunetobleedingatlevel\">ImmuneToBleedingAtLevel</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#negatesnetherresistance\">NegatesNetherResistance</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#projectingnetherrestoreshealth\">ProjectingNetherRestoresHealth</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isethereal\">IsEthereal</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#racialpowerscriptbindingkey\">RacialPowerScriptBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#outfitswithscrollsoflight\">OutfitsWithScrollsOfLight</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#automaticallygainsfirstlevelmutationatbirth\">AutomaticallyGainsFirstLevelMutationAtBirth</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#chanceofsanityblastimmunityexpressiontext\">ChanceOfSanityBlastImmunityExpressionText</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbestunned\">CanBeStunned</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"racialpowerdescriptionbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"racialpowerdescriptionbindings\">RacialPowerDescriptionBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Nullable array of the displayed level, title and cost expression, optional named effect and ability key, and self-knowledge text. During binding, the engine parses both expressions and resolves the optional ability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"experiencelevelandenhancementbindingtuples\"} -->\n<h3 class=\"wp-block-heading\" id=\"experiencelevelandenhancementbindingtuples\">ExperienceLevelAndEnhancementBindingTuples</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (int ExperienceLevel, string ItemEnhancementBindingKey)[]? ExperienceLevelAndEnhancementBindingTuples { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Nullable array of level thresholds and item-enhancement keys. Binding resolves the enhancement objects; this is not an inventory grant per level.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L46\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"agerange\"} -->\n<h3 class=\"wp-block-heading\" id=\"agerange\">AgeRange</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int AgeRange { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defines the range of possible starting ages for characters of this race.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L51\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"baseage\"} -->\n<h3 class=\"wp-block-heading\" id=\"baseage\">BaseAge</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int BaseAge { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defines the minimum starting age for characters of this race.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L56\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"meleetohit\"} -->\n<h3 class=\"wp-block-heading\" id=\"meleetohit\">MeleeToHit</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int MeleeToHit { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defines the race's bonus or penalty to melee attack accuracy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L61\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"randomselectionavailablecharacterclassesbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"randomselectionavailablecharacterclassesbindingkeys\">RandomSelectionAvailableCharacterClassesBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[] RandomSelectionAvailableCharacterClassesBindingKeys { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Character-class keys resolved by Race.Bind and stored as the race’s RandomSelectionAvailableCharacterClasses collection.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L66\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"experiencefactor\"} -->\n<h3 class=\"wp-block-heading\" id=\"experiencefactor\">ExperienceFactor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int ExperienceFactor { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defines the experience multiplier used to determine how much experience characters of this race need to advance in level.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L71\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"hitdiebonus\"} -->\n<h3 class=\"wp-block-heading\" id=\"hitdiebonus\">HitDieBonus</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int HitDieBonus { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defines the additional hit points characters of this race receive when determining their maximum health.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L76\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"infravision\"} -->\n<h3 class=\"wp-block-heading\" id=\"infravision\">InfraVision</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int InfraVision { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defines the race's infravision range, determining how far characters can see heat-emitting creatures in darkness.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L81\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"title\"} -->\n<h3 class=\"wp-block-heading\" id=\"title\">Title</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Title { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defines the display name of the race.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L86\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"description\"} -->\n<h3 class=\"wp-block-heading\" id=\"description\">Description</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Description { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Race-description text exposed by the configuration. The annotation describes formatting for presentation; this property itself does not enforce line count.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L91\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"chart\"} -->\n<h3 class=\"wp-block-heading\" id=\"chart\">Chart</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Chart { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the player history chart used to generate the backstory fragments associated with this race during character creation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L96\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"generatenamesyllablesetbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"generatenamesyllablesetbindingkey\">GenerateNameSyllableSetBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string GenerateNameSyllableSetBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the name syllable set used to generate character names for this race.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L101\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"reststillduskinsteadofdawn\"} -->\n<h3 class=\"wp-block-heading\" id=\"reststillduskinsteadofdawn\">RestsTillDuskInsteadOfDawn</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool RestsTillDuskInsteadOfDawn { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether characters of this race rest until dusk instead of dawn.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L106\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isburnedbysunlight\"} -->\n<h3 class=\"wp-block-heading\" id=\"isburnedbysunlight\">IsBurnedBySunlight</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsBurnedBySunlight { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether characters of this race take damage when exposed to sunlight.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L111\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"turncompletedscriptbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"turncompletedscriptbindingkey\">TurnCompletedScriptBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? TurnCompletedScriptBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the script executed after a turn is completed, allowing the race to apply special effects during world processing.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L116\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"disableregenerationconditionalbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"disableregenerationconditionalbindingkey\">DisableRegenerationConditionalBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? DisableRegenerationConditionalBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the condition that determines whether characters of this race are prevented from regenerating health.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L121\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isdamagedbydarkness\"} -->\n<h3 class=\"wp-block-heading\" id=\"isdamagedbydarkness\">IsDamagedByDarkness</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsDamagedByDarkness { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether characters of this race take damage from darkness.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L126\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"sustenancescriptsbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"sustenancescriptsbindings\">SustenanceScriptsBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[]? SustenanceScriptsBindings { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional pairs of item-factory key and sustenance-script key. A null factory key supplies a fallback. Duplicate applicable bindings are rejected by the lookup.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L131\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"smashafterconsumptionchanceandmessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"smashafterconsumptionchanceandmessage\">SmashAfterConsumptionChanceAndMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defines the one-in-X chance that an item is smashed after consumption and the message displayed when it happens. When null, consumed items are not smashed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L136\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"immunetobleedingatlevel\"} -->\n<h3 class=\"wp-block-heading\" id=\"immunetobleedingatlevel\">ImmuneToBleedingAtLevel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? ImmuneToBleedingAtLevel { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the experience level at which characters of this race become immune to bleeding. A value of 1 grants immunity from the beginning, while null means the race never gains immunity.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L141\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"negatesnetherresistance\"} -->\n<h3 class=\"wp-block-heading\" id=\"negatesnetherresistance\">NegatesNetherResistance</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool NegatesNetherResistance { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether the race is susceptible to nether damage that bypasses most nether resistance.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L146\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"projectingnetherrestoreshealth\"} -->\n<h3 class=\"wp-block-heading\" id=\"projectingnetherrestoreshealth\">ProjectingNetherRestoresHealth</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool ProjectingNetherRestoresHealth { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether characters of this race recover health when projecting nether.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L151\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isethereal\"} -->\n<h3 class=\"wp-block-heading\" id=\"isethereal\">IsEthereal</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IsEthereal { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether characters of this race can pass through walls.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L156\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"racialpowerscriptbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"racialpowerscriptbindingkey\">RacialPowerScriptBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? RacialPowerScriptBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the script that implements the additional racial powers available to characters of this race. When null, the race has no additional racial power script.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L161\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"outfitswithscrollsoflight\"} -->\n<h3 class=\"wp-block-heading\" id=\"outfitswithscrollsoflight\">OutfitsWithScrollsOfLight</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool OutfitsWithScrollsOfLight { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether characters of this race automatically receive scrolls of light when starting the game.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L166\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"automaticallygainsfirstlevelmutationatbirth\"} -->\n<h3 class=\"wp-block-heading\" id=\"automaticallygainsfirstlevelmutationatbirth\">AutomaticallyGainsFirstLevelMutationAtBirth</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool AutomaticallyGainsFirstLevelMutationAtBirth { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether characters of this race automatically receive the first-level mutation when created.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L171\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"chanceofsanityblastimmunityexpressiontext\"} -->\n<h3 class=\"wp-block-heading\" id=\"chanceofsanityblastimmunityexpressiontext\">ChanceOfSanityBlastImmunityExpressionText</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string ChanceOfSanityBlastImmunityExpressionText { get; set; } = \"0\";</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric expression text, with an initial value of \"0\". Race.Bind parses it; this field is not a precalculated probability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L176\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbestunned\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbestunned\">CanBeStunned</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool CanBeStunned { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Determines whether characters of this race can be stunned by attacks and other game effects.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L181\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime copies the configuration and resolves referenced classes, expressions, scripts and enhancements during binding. RacialPowerDescriptionBindings describe the powers shown to the player; they are distinct from the script that runs a power. An item-specific sustenance script takes priority over the default. Multiple matching scripts at the same priority raise an exception when the engine looks up the script.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L6\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/Race.cs#L13-L44\">Runtime fields copied from the configuration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/Race.cs#L99-L140\">Binding scripts, expressions, classes, and descriptions</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/Race.cs#L144-L168\">Sustenance lookup order and errors</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def\">ffc31e6</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5455,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RaceAbilityGameConfiguration",
+      "slug": "race-ability-game-configuration",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source": "AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs#L5",
+      "source_blob": "acef3357881b3c1ba4161a0e8ad3b6a6f36dad5d",
+      "draft_type": "Class",
+      "decl": "public class RaceAbilityGameConfiguration : CompositeSingletonGameConfiguration",
+      "summary": "Identifies an ability bonus record by race key and ability key.",
+      "remarks": "The public type describes the configuration row. Its sealed key override preserves this exact component order; it does not itself compute a character’s effective score.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44",
+          "String-key encoding"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7",
+          "Inherited composite key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CompositeKeys",
+          "line": 7,
+          "signature": "public sealed override string?[] CompositeKeys { get; }",
+          "description": "Returns the two components in this order: RaceBindingKey, AbilityBindingKey.",
+          "anchor": "compositekeys"
+        },
+        {
+          "title": "Bonus",
+          "line": 12,
+          "signature": "public virtual int Bonus { get; set; } = 0;",
+          "description": "Specifies the bonus applied to the race ability.",
+          "anchor": "bonus"
+        },
+        {
+          "title": "RaceBindingKey",
+          "line": 17,
+          "signature": "public virtual string RaceBindingKey { get; set; }",
+          "description": "Specifies the binding key of the associated race.",
+          "anchor": "racebindingkey"
+        },
+        {
+          "title": "AbilityBindingKey",
+          "line": 22,
+          "signature": "public virtual string AbilityBindingKey { get; set; }",
+          "description": "Specifies the binding key of the associated ability.",
+          "anchor": "abilitybindingkey"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RaceAbilityGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Identifies an ability bonus record by race key and ability key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RaceAbilityGameConfiguration : CompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#bonus\">Bonus</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#racebindingkey\">RaceBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#abilitybindingkey\">AbilityBindingKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed override string?[] CompositeKeys { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the two components in this order: RaceBindingKey, AbilityBindingKey.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"bonus\"} -->\n<h3 class=\"wp-block-heading\" id=\"bonus\">Bonus</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Bonus { get; set; } = 0;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the bonus applied to the race ability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"racebindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"racebindingkey\">RaceBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string RaceBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the binding key of the associated race.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"abilitybindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"abilitybindingkey\">AbilityBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string AbilityBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the binding key of the associated ability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs#L22\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The public type describes the configuration row. Its sealed key override preserves this exact component order; it does not itself compute a character’s effective score.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44\">String-key encoding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7\">Inherited composite key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def\">ffc31e6</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5457,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RaceGenderGameConfiguration",
+      "slug": "race-gender-game-configuration",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source": "AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs#L5",
+      "source_blob": "74a4b14e065c1f65c1fb29f662022a79cd22a130",
+      "draft_type": "Class",
+      "decl": "public class RaceGenderGameConfiguration : CompositeSingletonGameConfiguration",
+      "summary": "Maps a race and gender to weighted choices of physical attribute sets.",
+      "remarks": "The runtime resolves the race, gender and each physical attribute-set key before constructing the weighted selector. The array’s numeric weights are passed through to that selector.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/RaceGender.cs#L39-L46",
+          "Runtime key, lookups and weighted selection"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7",
+          "Inherited composite key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CompositeKeys",
+          "line": 7,
+          "signature": "public sealed override string?[] CompositeKeys { get; }",
+          "description": "Returns the race key followed by the gender key.",
+          "anchor": "compositekeys"
+        },
+        {
+          "title": "RaceBindingKey",
+          "line": 12,
+          "signature": "public virtual string RaceBindingKey { get; set; }",
+          "description": "Specifies the binding key for the race.",
+          "anchor": "racebindingkey"
+        },
+        {
+          "title": "GenderBindingKey",
+          "line": 18,
+          "signature": "public virtual string GenderBindingKey { get; set; }",
+          "description": "Specifies the binding key for the gender.",
+          "anchor": "genderbindingkey"
+        },
+        {
+          "title": "PhysicalAttributesWeightedRandomBindings",
+          "line": 31,
+          "signature": "public virtual (string PhysicalAttributesBindingKey, int Weight)[] PhysicalAttributesWeightedRandomBindings { get; set; }",
+          "description": "Pairs a PhysicalAttributeSet key with its integer weight. Binding resolves the keys and constructs a weighted selector.",
+          "anchor": "physicalattributesweightedrandombindings"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RaceGenderGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Maps a race and gender to weighted choices of physical attribute sets.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RaceGenderGameConfiguration : CompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#racebindingkey\">RaceBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#genderbindingkey\">GenderBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#physicalattributesweightedrandombindings\">PhysicalAttributesWeightedRandomBindings</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed override string?[] CompositeKeys { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the race key followed by the gender key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"racebindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"racebindingkey\">RaceBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string RaceBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the binding key for the race.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"genderbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"genderbindingkey\">GenderBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string GenderBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the binding key for the gender.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs#L18\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"physicalattributesweightedrandombindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"physicalattributesweightedrandombindings\">PhysicalAttributesWeightedRandomBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string PhysicalAttributesBindingKey, int Weight)[] PhysicalAttributesWeightedRandomBindings { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Pairs a PhysicalAttributeSet key with its integer weight. Binding resolves the keys and constructs a weighted selector.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs#L31\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime resolves the race, gender and each physical attribute-set key before constructing the weighted selector. The array’s numeric weights are passed through to that selector.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/RaceGender.cs#L39-L46\">Runtime key, lookups and weighted selection</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7\">Inherited composite key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def\">ffc31e6</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5458,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RacePowerGameConfiguration",
+      "slug": "race-power-game-configuration",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source": "AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs#L5",
+      "source_blob": "20fb546c84ab8b63cb38c964d8764bd3e68b0c47",
+      "draft_type": "Class",
+      "decl": "public class RacePowerGameConfiguration : CompositeSingletonGameConfiguration",
+      "summary": "Selects a racial power script by race and optional character class.",
+      "remarks": "The configuration and the runtime use the same three-component key, including the fixed type-name suffix. Null class is represented by a wildcard in the key; at binding the runtime leaves that CharacterClass reference absent.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/RacePower.cs#L21-L36",
+          "Runtime key construction and script binding"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44",
+          "String-key encoding"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7",
+          "Inherited composite key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CompositeKeys",
+          "line": 7,
+          "signature": "public sealed override string?[] CompositeKeys { get; }",
+          "description": "Returns, in order, RaceBindingKey, CharacterClassBindingKey, and the fixed literal generated by nameof(RacePowerGameConfiguration).",
+          "anchor": "compositekeys"
+        },
+        {
+          "title": "ScriptBindingKey",
+          "line": 12,
+          "signature": "public virtual string ScriptBindingKey { get; set; }",
+          "description": "Repository key resolved as an IScript during binding.",
+          "anchor": "scriptbindingkey"
+        },
+        {
+          "title": "RaceBindingKey",
+          "line": 17,
+          "signature": "public virtual string RaceBindingKey { get; set; }",
+          "description": "Specifies the binding key of the associated race.",
+          "anchor": "racebindingkey"
+        },
+        {
+          "title": "CharacterClassBindingKey",
+          "line": 22,
+          "signature": "public virtual string? CharacterClassBindingKey { get; set; } = null;",
+          "description": "Specifies the optional binding key of the associated character class.",
+          "anchor": "characterclassbindingkey"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RacePowerGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Selects a racial power script by race and optional character class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RacePowerGameConfiguration : CompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#scriptbindingkey\">ScriptBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#racebindingkey\">RaceBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassbindingkey\">CharacterClassBindingKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed override string?[] CompositeKeys { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns, in order, RaceBindingKey, CharacterClassBindingKey, and the fixed literal generated by nameof(RacePowerGameConfiguration).</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"scriptbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"scriptbindingkey\">ScriptBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string ScriptBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key resolved as an IScript during binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"racebindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"racebindingkey\">RaceBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string RaceBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the binding key of the associated race.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassbindingkey\">CharacterClassBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? CharacterClassBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the optional binding key of the associated character class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs#L22\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The configuration and the runtime use the same three-component key, including the fixed type-name suffix. Null class is represented by a wildcard in the key; at binding the runtime leaves that CharacterClass reference absent.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/RacePower.cs#L21-L36\">Runtime key construction and script binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44\">String-key encoding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7\">Inherited composite key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def\">ffc31e6</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5456,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RacialPowerTestGameConfiguration",
+      "slug": "racial-power-test-game-configuration",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source": "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs#L5",
+      "source_blob": "d3c5b23b5c72c537aaf87c0f3ed49271e0e42939",
+      "draft_type": "Class",
+      "decl": "public class RacialPowerTestGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Holds the minimum level, cost expression, governing ability and difficulty for a racial power test.",
+      "remarks": "The runtime copies the scalar values, resolves the ability reference and parses the cost expression during binding. The configuration type only stores the inputs; it does not run or price an activation itself.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/RacialPowerTest.cs#L16-L34",
+          "Inputs copied and bound by the runtime"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RacialPowerTest.cs#L51-L69",
+          "Runtime ability and cost members"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "MinLevel",
+          "line": 10,
+          "signature": "public virtual int MinLevel { get; set; }",
+          "description": "Specifies the minimum level required to use the racial power.",
+          "anchor": "minlevel"
+        },
+        {
+          "title": "CostExpression",
+          "line": 15,
+          "signature": "public virtual string CostExpression { get; set; }",
+          "description": "Expression text parsed as a numeric expression by the runtime; it is not a fixed cost value.",
+          "anchor": "costexpression"
+        },
+        {
+          "title": "UseAbilityBindingKey",
+          "line": 20,
+          "signature": "public virtual string UseAbilityBindingKey { get; set; }",
+          "description": "Repository key resolved as the governing Ability.",
+          "anchor": "useabilitybindingkey"
+        },
+        {
+          "title": "Difficulty",
+          "line": 25,
+          "signature": "public virtual int Difficulty { get; set; }",
+          "description": "Specifies the difficulty of the racial power test.",
+          "anchor": "difficulty"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RacialPowerTestGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Holds the minimum level, cost expression, governing ability and difficulty for a racial power test.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RacialPowerTestGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#minlevel\">MinLevel</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#costexpression\">CostExpression</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#useabilitybindingkey\">UseAbilityBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#difficulty\">Difficulty</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"minlevel\"} -->\n<h3 class=\"wp-block-heading\" id=\"minlevel\">MinLevel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int MinLevel { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the minimum level required to use the racial power.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"costexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"costexpression\">CostExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string CostExpression { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Expression text parsed as a numeric expression by the runtime; it is not a fixed cost value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"useabilitybindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"useabilitybindingkey\">UseAbilityBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string UseAbilityBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key resolved as the governing Ability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"difficulty\"} -->\n<h3 class=\"wp-block-heading\" id=\"difficulty\">Difficulty</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Difficulty { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Specifies the difficulty of the racial power test.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime copies the scalar values, resolves the ability reference and parses the cost expression during binding. The configuration type only stores the inputs; it does not run or price an activation itself.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/RacialPowerTest.cs#L16-L34\">Inputs copied and bound by the runtime</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/RacialPowerTest.cs#L51-L69\">Runtime ability and cost members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def\">ffc31e6</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5460,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "CharacterClassAbilityGameConfiguration",
+      "slug": "character-class-ability-game-configuration",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source": "AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs#L6",
+      "source_blob": "6180ebac04fbce8068b04b18d49721fe1289c6ca",
+      "draft_type": "Class",
+      "decl": "public class CharacterClassAbilityGameConfiguration : CompositeSingletonGameConfiguration",
+      "summary": "Identifies an ability bonus record by character-class key and ability key.",
+      "remarks": "This type declares the row and its composite key, not the final score calculation. The key uses character class first, then ability.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44",
+          "String-key encoding"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7",
+          "Inherited composite key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CompositeKeys",
+          "line": 8,
+          "signature": "public sealed override string?[] CompositeKeys { get; }",
+          "description": "Returns CharacterClassBindingKey followed by AbilityBindingKey.",
+          "anchor": "compositekeys"
+        },
+        {
+          "title": "Bonus",
+          "line": 13,
+          "signature": "public virtual int Bonus { get; set; } = 0;",
+          "description": "The bonus applied to the ability for this character class.",
+          "anchor": "bonus"
+        },
+        {
+          "title": "CharacterClassBindingKey",
+          "line": 18,
+          "signature": "public virtual string CharacterClassBindingKey { get; set; }",
+          "description": "The binding key identifying the character class.",
+          "anchor": "characterclassbindingkey"
+        },
+        {
+          "title": "AbilityBindingKey",
+          "line": 23,
+          "signature": "public virtual string AbilityBindingKey { get; set; }",
+          "description": "The binding key identifying the ability.",
+          "anchor": "abilitybindingkey"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › CharacterClassAbilityGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Identifies an ability bonus record by character-class key and ability key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class CharacterClassAbilityGameConfiguration : CompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#bonus\">Bonus</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassbindingkey\">CharacterClassBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#abilitybindingkey\">AbilityBindingKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed override string?[] CompositeKeys { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns CharacterClassBindingKey followed by AbilityBindingKey.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"bonus\"} -->\n<h3 class=\"wp-block-heading\" id=\"bonus\">Bonus</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Bonus { get; set; } = 0;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The bonus applied to the ability for this character class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassbindingkey\">CharacterClassBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string CharacterClassBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The binding key identifying the character class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs#L18\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"abilitybindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"abilitybindingkey\">AbilityBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string AbilityBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The binding key identifying the ability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs#L23\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>This type declares the row and its composite key, not the final score calculation. The key uses character class first, then ability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs#L6\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44\">String-key encoding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7\">Inherited composite key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def\">ffc31e6</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5461,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "CharacterClassSpellGameConfiguration",
+      "slug": "character-class-spell-game-configuration",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source": "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L11",
+      "source_blob": "0b045065dba1333acaba7cc40ff53593a4be9c24",
+      "draft_type": "Class",
+      "decl": "public class CharacterClassSpellGameConfiguration : CompositeSingletonGameConfiguration",
+      "summary": "Defines the availability, cost, failure baseline and first-cast experience of a spell for one class.",
+      "remarks": "The configuration and runtime compose the key in class-then-spell order. BaseFailure is the stored starting value, not a guarantee of the final chance for every caster or situation.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/CharacterClassSpell.cs#L13-L22",
+          "Values retained by the runtime"
+        ],
+        [
+          "AngbandOS.Core/Singletons/CharacterClassSpell.cs#L46-L57",
+          "Runtime class-then-spell key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Spell.cs#L192-L203",
+          "Runtime class-specific lookup"
+        ],
+        [
+          "AngbandOS.Core/Singletons/CharacterClass.cs#L151-L164",
+          "First-cast experience use"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7",
+          "Inherited composite key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CompositeKeys",
+          "line": 13,
+          "signature": "public sealed override string?[] CompositeKeys { get; }",
+          "description": "Returns CharacterClassName followed by SpellName.",
+          "anchor": "compositekeys"
+        },
+        {
+          "title": "SpellName",
+          "line": 18,
+          "signature": "public virtual string SpellName { get; set; }",
+          "description": "The name of the spell associated with the character class.",
+          "anchor": "spellname"
+        },
+        {
+          "title": "CharacterClassName",
+          "line": 23,
+          "signature": "public virtual string CharacterClassName { get; set; }",
+          "description": "The name of the character class associated with the spell.",
+          "anchor": "characterclassname"
+        },
+        {
+          "title": "Level",
+          "line": 28,
+          "signature": "public virtual int Level { get; set; }",
+          "description": "The character class level at which the spell becomes available.",
+          "anchor": "level"
+        },
+        {
+          "title": "ManaCost",
+          "line": 33,
+          "signature": "public virtual int ManaCost { get; set; }",
+          "description": "The amount of mana required to cast the spell.",
+          "anchor": "manacost"
+        },
+        {
+          "title": "BaseFailure",
+          "line": 38,
+          "signature": "public virtual int BaseFailure { get; set; }",
+          "description": "The base chance that casting the spell will fail.",
+          "anchor": "basefailure"
+        },
+        {
+          "title": "FirstCastExperience",
+          "line": 43,
+          "signature": "public virtual int FirstCastExperience { get; set; }",
+          "description": "Stored experience input used on the first successful casting path; the field is not an award performed by the setter.",
+          "anchor": "firstcastexperience"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › CharacterClassSpellGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines the availability, cost, failure baseline and first-cast experience of a spell for one class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class CharacterClassSpellGameConfiguration : CompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#spellname\">SpellName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassname\">CharacterClassName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#level\">Level</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#manacost\">ManaCost</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#basefailure\">BaseFailure</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#firstcastexperience\">FirstCastExperience</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed override string?[] CompositeKeys { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns CharacterClassName followed by SpellName.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"spellname\"} -->\n<h3 class=\"wp-block-heading\" id=\"spellname\">SpellName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string SpellName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The name of the spell associated with the character class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L18\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassname\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassname\">CharacterClassName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string CharacterClassName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The name of the character class associated with the spell.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L23\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"level\"} -->\n<h3 class=\"wp-block-heading\" id=\"level\">Level</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Level { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The character class level at which the spell becomes available.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L28\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"manacost\"} -->\n<h3 class=\"wp-block-heading\" id=\"manacost\">ManaCost</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int ManaCost { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The amount of mana required to cast the spell.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L33\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"basefailure\"} -->\n<h3 class=\"wp-block-heading\" id=\"basefailure\">BaseFailure</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int BaseFailure { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The base chance that casting the spell will fail.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L38\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"firstcastexperience\"} -->\n<h3 class=\"wp-block-heading\" id=\"firstcastexperience\">FirstCastExperience</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int FirstCastExperience { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stored experience input used on the first successful casting path; the field is not an award performed by the setter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L43\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The configuration and runtime compose the key in class-then-spell order. BaseFailure is the stored starting value, not a guarantee of the final chance for every caster or situation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/CharacterClassSpell.cs#L13-L22\">Values retained by the runtime</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/CharacterClassSpell.cs#L46-L57\">Runtime class-then-spell key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/Spell.cs#L192-L203\">Runtime class-specific lookup</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/CharacterClass.cs#L151-L164\">First-cast experience use</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs#L3-L7\">Inherited composite key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def\">ffc31e6</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5462,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "OutfitManifestGameConfiguration",
+      "slug": "outfit-manifest-game-configuration",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source": "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs#L5",
+      "source_blob": "8bb56e37cca64aa96af742722b74204c24753cb0",
+      "draft_type": "Class",
+      "decl": "public class OutfitManifestGameConfiguration : IGetKeyGameConfiguration",
+      "summary": "Matches starting characters by class, race and realms, then builds items from a list of factories.",
+      "remarks": "All three filters must match. A null filter is a wildcard; with a tuple, IsEqual tests inclusion or exclusion. For realms, inclusion accepts either primary or secondary realm and exclusion requires neither to match. The tuple overload writes underscore-delimited key sections and must not be confused with the string-key overload.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L54-L98",
+          "Equality-tuple key construction"
+        ],
+        [
+          "AngbandOS.Core/Singletons/OutfitManifest.cs#L32-L59",
+          "Binding and validation"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L4015-L4085",
+          "Character birth matching and item handling"
+        ]
+      ],
+      "members": [
+        {
+          "title": "GetKey",
+          "line": 7,
+          "signature": "public string GetKey { get; }",
+          "description": "Builds a key in order from the class, race and realm filters using the nullable equality-tuple overload.",
+          "anchor": "getkey"
+        },
+        {
+          "title": "CharacterClassBindingKey",
+          "line": 21,
+          "signature": "public virtual (string[] MatchValues, bool IsEqual)? CharacterClassBindingKey { get; set; } = null;",
+          "description": "Returns null to match all character classes, or specifies the character class values and equality operator used for matching.",
+          "anchor": "characterclassbindingkey"
+        },
+        {
+          "title": "RaceBindingKey",
+          "line": 32,
+          "signature": "public virtual (string[] MatchValues, bool IsEqual)? RaceBindingKey { get; set; } = null;",
+          "description": "Returns null to match all races, or specifies the race values and equality operator used for matching.",
+          "anchor": "racebindingkey"
+        },
+        {
+          "title": "RealmBindingKey",
+          "line": 43,
+          "signature": "public virtual (string[] MatchValues, bool IsEqual)? RealmBindingKey { get; set; } = null;",
+          "description": "Returns null to match all realms, or specifies the realm values and equality operator used for matching.",
+          "anchor": "realmbindingkey"
+        },
+        {
+          "title": "ItemFactoryAndEnhancementsBindings",
+          "line": 63,
+          "signature": "public virtual (string ItemFactoryBindingKey, string[]? ItemEnhancementBindingKey, string StackCountExpression, bool MakeKnown, bool WieldOne)[] ItemFactoryAndEnhancementsBindings { get; set; }",
+          "description": "Each row selects a factory, optional enhancements, a parsed stack-count expression, known/identified status and a wield request. Runtime outfitting fails if a row requests wielding and cannot wield the item.",
+          "anchor": "itemfactoryandenhancementsbindings"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › OutfitManifestGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Matches starting characters by class, race and realms, then builds items from a list of factories.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class OutfitManifestGameConfiguration : IGetKeyGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#getkey\">GetKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassbindingkey\">CharacterClassBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#racebindingkey\">RaceBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#realmbindingkey\">RealmBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#itemfactoryandenhancementsbindings\">ItemFactoryAndEnhancementsBindings</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"getkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"getkey\">GetKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public string GetKey { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Builds a key in order from the class, race and realm filters using the nullable equality-tuple overload.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassbindingkey\">CharacterClassBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string[] MatchValues, bool IsEqual)? CharacterClassBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns null to match all character classes, or specifies the character class values and equality operator used for matching.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"racebindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"racebindingkey\">RaceBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string[] MatchValues, bool IsEqual)? RaceBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns null to match all races, or specifies the race values and equality operator used for matching.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs#L32\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"realmbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"realmbindingkey\">RealmBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string[] MatchValues, bool IsEqual)? RealmBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns null to match all realms, or specifies the realm values and equality operator used for matching.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs#L43\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"itemfactoryandenhancementsbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"itemfactoryandenhancementsbindings\">ItemFactoryAndEnhancementsBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string ItemFactoryBindingKey, string[]? ItemEnhancementBindingKey, string StackCountExpression, bool MakeKnown, bool WieldOne)[] ItemFactoryAndEnhancementsBindings { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Each row selects a factory, optional enhancements, a parsed stack-count expression, known/identified status and a wield request. Runtime outfitting fails if a row requests wielding and cannot wield the item.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs#L63\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>All three filters must match. A null filter is a wildcard; with a tuple, IsEqual tests inclusion or exclusion. For realms, inclusion accepts either primary or secondary realm and exclusion requires neither to match. The tuple overload writes underscore-delimited key sections and must not be confused with the string-key overload.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L54-L98\">Equality-tuple key construction</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Singletons/OutfitManifest.cs#L32-L59\">Binding and validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core/Game.cs#L4015-L4085\">Character birth matching and item handling</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ffc31e65d3cad3a38fc3f607a15ff40b24cd8def\">ffc31e6</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5459,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,2582 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Priest": 28
+  },
+  "sidebar_content_hash_at_write": "6577991b98ed620123ba43cf1b83b9eeee72ceb1",
+  "records": [
+    {
+      "identity": "Priest:Novice's Handbook:Call Light",
+      "class": "Priest",
+      "book": "Novice's Handbook",
+      "book_header_line": 722,
+      "realm": "divine",
+      "native_display_name": "Call Light",
+      "title": "Call Light (Priest)",
+      "wp_id": 5119,
+      "slug": "priest-novices-handbook-call-light",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        727,
+        734
+      ],
+      "level": 1,
+      "mana": 1,
+      "base_failure": 10,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 727,
+          "value": "spell:Call Light:1:1:10:2"
+        },
+        {
+          "line": 728,
+          "value": "effect:LIGHT_AREA"
+        },
+        {
+          "line": 729,
+          "value": "effect:SPHERE:LIGHT_WEAK:1:10"
+        },
+        {
+          "line": 730,
+          "value": "dice:2d$S"
+        },
+        {
+          "line": 731,
+          "value": "expr:S:PLAYER_LEVEL:/ 2"
+        },
+        {
+          "line": 732,
+          "value": "desc:Lights up all squares in a level-dependent area, and hurts"
+        },
+        {
+          "line": 733,
+          "value": "desc: all light-sensitive monsters in the area of effect."
+        },
+        {
+          "line": 734,
+          "value": "desc:  If you are in a room, the entire room will be lit up as well."
+        }
+      ],
+      "effects": [
+        {
+          "at": 728,
+          "raw": [
+            "effect:LIGHT_AREA"
+          ]
+        },
+        {
+          "at": 729,
+          "raw": [
+            "effect:SPHERE:LIGHT_WEAK:1:10",
+            "dice:2d$S",
+            "expr:S:PLAYER_LEVEL:/ 2"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L727-L734",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L722-L724",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L3022-L3037",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L571-L589",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Novice's Handbook:Detect Evil",
+      "class": "Priest",
+      "book": "Novice's Handbook",
+      "book_header_line": 722,
+      "realm": "divine",
+      "native_display_name": "Detect Evil",
+      "title": "Detect Evil (Priest)",
+      "wp_id": 5120,
+      "slug": "priest-novices-handbook-detect-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        736,
+        740
+      ],
+      "level": 1,
+      "mana": 1,
+      "base_failure": 10,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 736,
+          "value": "spell:Detect Evil:1:1:10:4"
+        },
+        {
+          "line": 737,
+          "value": "effect:DETECT_EVIL"
+        },
+        {
+          "line": 738,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 739,
+          "value": "desc:Detects all evil monsters in the immediate area,"
+        },
+        {
+          "line": 740,
+          "value": "desc: for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 737,
+          "raw": [
+            "effect:DETECT_EVIL",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L736-L740",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L722-L724",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1911-L1933",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Novice's Handbook:Minor Healing",
+      "class": "Priest",
+      "book": "Novice's Handbook",
+      "book_header_line": 722,
+      "realm": "divine",
+      "native_display_name": "Minor Healing",
+      "title": "Minor Healing (Priest)",
+      "wp_id": 5123,
+      "slug": "priest-novices-handbook-minor-healing",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        742,
+        752
+      ],
+      "level": 1,
+      "mana": 2,
+      "base_failure": 15,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 742,
+          "value": "spell:Minor Healing:1:2:15:4"
+        },
+        {
+          "line": 743,
+          "value": "effect:HEAL_HP"
+        },
+        {
+          "line": 744,
+          "value": "dice:$B+m$M"
+        },
+        {
+          "line": 745,
+          "value": "expr:B:PLAYER_LEVEL:+ 10"
+        },
+        {
+          "line": 746,
+          "value": "expr:M:PLAYER_LEVEL:/ 4"
+        },
+        {
+          "line": 747,
+          "value": "effect:TIMED_DEC:CUT"
+        },
+        {
+          "line": 748,
+          "value": "dice:20"
+        },
+        {
+          "line": 749,
+          "value": "effect:TIMED_DEC:STUN"
+        },
+        {
+          "line": 750,
+          "value": "dice:20"
+        },
+        {
+          "line": 751,
+          "value": "desc:Heals a level-dependent amount or percentage of hitpoints, and"
+        },
+        {
+          "line": 752,
+          "value": "desc: cures 20 points worth of cuts and of stunning."
+        }
+      ],
+      "effects": [
+        {
+          "at": 743,
+          "raw": [
+            "effect:HEAL_HP",
+            "dice:$B+m$M",
+            "expr:B:PLAYER_LEVEL:+ 10",
+            "expr:M:PLAYER_LEVEL:/ 4"
+          ]
+        },
+        {
+          "at": 747,
+          "raw": [
+            "effect:TIMED_DEC:CUT",
+            "dice:20"
+          ]
+        },
+        {
+          "at": 749,
+          "raw": [
+            "effect:TIMED_DEC:STUN",
+            "dice:20"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L742-L752",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L722-L724",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L201-L235",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L685-L698",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Novice's Handbook:Bless",
+      "class": "Priest",
+      "book": "Novice's Handbook",
+      "book_header_line": 722,
+      "realm": "divine",
+      "native_display_name": "Bless",
+      "title": "Bless (Priest)",
+      "wp_id": 5122,
+      "slug": "priest-novices-handbook-bless",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        754,
+        760
+      ],
+      "level": 1,
+      "mana": 2,
+      "base_failure": 20,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 754,
+          "value": "spell:Bless:1:2:20:4"
+        },
+        {
+          "line": 755,
+          "value": "effect:TIMED_INC:BLESSED"
+        },
+        {
+          "line": 756,
+          "value": "dice:$B+d$S"
+        },
+        {
+          "line": 757,
+          "value": "expr:B:PLAYER_LEVEL:+ 10"
+        },
+        {
+          "line": 758,
+          "value": "expr:S:PLAYER_LEVEL:+ 10"
+        },
+        {
+          "line": 759,
+          "value": "desc:Blesses you, giving a bonus of +5 to AC and +10 to-hit, for a"
+        },
+        {
+          "line": 760,
+          "value": "desc: level-dependent number of turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 755,
+          "raw": [
+            "effect:TIMED_INC:BLESSED",
+            "dice:$B+d$S",
+            "expr:B:PLAYER_LEVEL:+ 10",
+            "expr:S:PLAYER_LEVEL:+ 10"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L754-L760",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L722-L724",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Novice's Handbook:Sense Invisible",
+      "class": "Priest",
+      "book": "Novice's Handbook",
+      "book_header_line": 722,
+      "realm": "divine",
+      "native_display_name": "Sense Invisible",
+      "title": "Sense Invisible (Priest)",
+      "wp_id": 5125,
+      "slug": "priest-novices-handbook-sense-invisible",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        762,
+        765
+      ],
+      "level": 3,
+      "mana": 4,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 762,
+          "value": "spell:Sense Invisible:3:4:25:4"
+        },
+        {
+          "line": 763,
+          "value": "effect:TIMED_INC:SINVIS"
+        },
+        {
+          "line": 764,
+          "value": "dice:24+d24"
+        },
+        {
+          "line": 765,
+          "value": "desc:Enables you to see invisible monsters for 24+1d24 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 763,
+          "raw": [
+            "effect:TIMED_INC:SINVIS",
+            "dice:24+d24"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L762-L765",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L722-L724",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Novice's Handbook:Heroism",
+      "class": "Priest",
+      "book": "Novice's Handbook",
+      "book_header_line": 722,
+      "realm": "divine",
+      "native_display_name": "Heroism",
+      "title": "Heroism (Priest)",
+      "wp_id": 5124,
+      "slug": "priest-novices-handbook-heroism",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        767,
+        777
+      ],
+      "level": 5,
+      "mana": 2,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 767,
+          "value": "spell:Heroism:5:2:30:5"
+        },
+        {
+          "line": 768,
+          "value": "effect:HEAL_HP"
+        },
+        {
+          "line": 769,
+          "value": "dice:10"
+        },
+        {
+          "line": 770,
+          "value": "effect:CURE:AFRAID"
+        },
+        {
+          "line": 771,
+          "value": "effect:TIMED_INC:HERO"
+        },
+        {
+          "line": 772,
+          "value": "dice:$B+d$S"
+        },
+        {
+          "line": 773,
+          "value": "expr:B:PLAYER_LEVEL:- 19"
+        },
+        {
+          "line": 774,
+          "value": "expr:S:PLAYER_LEVEL:- 19"
+        },
+        {
+          "line": 775,
+          "value": "desc:Cures 10 points of damage, removes fear and, from character level 20,"
+        },
+        {
+          "line": 776,
+          "value": "desc: grants you heroism (resistance to fear, and a bonus of +12 to-hit)"
+        },
+        {
+          "line": 777,
+          "value": "desc: for a level-dependent duration."
+        }
+      ],
+      "effects": [
+        {
+          "at": 768,
+          "raw": [
+            "effect:HEAL_HP",
+            "dice:10"
+          ]
+        },
+        {
+          "at": 770,
+          "raw": [
+            "effect:CURE:AFRAID"
+          ]
+        },
+        {
+          "at": 771,
+          "raw": [
+            "effect:TIMED_INC:HERO",
+            "dice:$B+d$S",
+            "expr:B:PLAYER_LEVEL:- 19",
+            "expr:S:PLAYER_LEVEL:- 19"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L767-L777",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L722-L724",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L201-L235",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Cleansing Power:Orb of Draining",
+      "class": "Priest",
+      "book": "Cleansing Power",
+      "book_header_line": 779,
+      "realm": "divine",
+      "native_display_name": "Orb of Draining",
+      "title": "Orb of Draining (Priest)",
+      "wp_id": 5121,
+      "slug": "priest-cleansing-power-orb-of-draining",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        783,
+        790
+      ],
+      "level": 7,
+      "mana": 7,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 783,
+          "value": "spell:Orb of Draining:7:7:40:4"
+        },
+        {
+          "line": 784,
+          "value": "effect:BALL:HOLY_ORB:2:30"
+        },
+        {
+          "line": 785,
+          "value": "dice:$B+3d6"
+        },
+        {
+          "line": 786,
+          "value": "expr:B:PLAYER_LEVEL:* 3 / 2"
+        },
+        {
+          "line": 787,
+          "value": "desc:Shoots a radius-2 or radius-3 ball that does unresistable"
+        },
+        {
+          "line": 788,
+          "value": "desc: damage to each monster in its area of effect."
+        },
+        {
+          "line": 789,
+          "value": "desc:  Evil monsters take double damage."
+        },
+        {
+          "line": 790,
+          "value": "desc:  The bigger area of effect is attained at character level 30."
+        }
+      ],
+      "effects": [
+        {
+          "at": 784,
+          "raw": [
+            "effect:BALL:HOLY_ORB:2:30",
+            "dice:$B+3d6",
+            "expr:B:PLAYER_LEVEL:* 3 / 2"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L783-L790",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L779-L781",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L594-L671",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L731-L736",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Cleansing Power:Spear of Light",
+      "class": "Priest",
+      "book": "Cleansing Power",
+      "book_header_line": 779,
+      "realm": "divine",
+      "native_display_name": "Spear of Light",
+      "title": "Spear of Light (Priest)",
+      "wp_id": 5127,
+      "slug": "priest-cleansing-power-spear-of-light",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        792,
+        796
+      ],
+      "level": 7,
+      "mana": 6,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 792,
+          "value": "spell:Spear of Light:7:6:30:5"
+        },
+        {
+          "line": 793,
+          "value": "effect:LINE:LIGHT_WEAK"
+        },
+        {
+          "line": 794,
+          "value": "dice:6d8"
+        },
+        {
+          "line": 795,
+          "value": "desc:Fires a beam that lights up each square and hurts each"
+        },
+        {
+          "line": 796,
+          "value": "desc: light-sensitive monster in its path."
+        }
+      ],
+      "effects": [
+        {
+          "at": 793,
+          "raw": [
+            "effect:LINE:LIGHT_WEAK",
+            "dice:6d8"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L792-L796",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L779-L781",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L168-L183",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L742-L746",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Cleansing Power:Dispel Undead",
+      "class": "Priest",
+      "book": "Cleansing Power",
+      "book_header_line": 779,
+      "realm": "divine",
+      "native_display_name": "Dispel Undead",
+      "title": "Dispel Undead (Priest)",
+      "wp_id": 5126,
+      "slug": "priest-cleansing-power-dispel-undead",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        798,
+        802
+      ],
+      "level": 10,
+      "mana": 14,
+      "base_failure": 55,
+      "first_success_experience_coefficient": 6,
+      "directives": [
+        {
+          "line": 798,
+          "value": "spell:Dispel Undead:10:14:55:6"
+        },
+        {
+          "line": 799,
+          "value": "effect:PROJECT_LOS_AWARE:DISP_UNDEAD"
+        },
+        {
+          "line": 800,
+          "value": "dice:d$S"
+        },
+        {
+          "line": 801,
+          "value": "expr:S:PLAYER_LEVEL:* 5"
+        },
+        {
+          "line": 802,
+          "value": "desc:Inflicts unresistable damage on each undead monster within line of sight."
+        }
+      ],
+      "effects": [
+        {
+          "at": 799,
+          "raw": [
+            "effect:PROJECT_LOS_AWARE:DISP_UNDEAD",
+            "dice:d$S",
+            "expr:S:PLAYER_LEVEL:* 5"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L798-L802",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L779-L781",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1125-L1157",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L850-L855",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Cleansing Power:Dispel Evil",
+      "class": "Priest",
+      "book": "Cleansing Power",
+      "book_header_line": 779,
+      "realm": "divine",
+      "native_display_name": "Dispel Evil",
+      "title": "Dispel Evil (Priest)",
+      "wp_id": 5128,
+      "slug": "priest-cleansing-power-dispel-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        804,
+        808
+      ],
+      "level": 12,
+      "mana": 20,
+      "base_failure": 70,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 804,
+          "value": "spell:Dispel Evil:12:20:70:10"
+        },
+        {
+          "line": 805,
+          "value": "effect:PROJECT_LOS_AWARE:DISP_EVIL"
+        },
+        {
+          "line": 806,
+          "value": "dice:d$S"
+        },
+        {
+          "line": 807,
+          "value": "expr:S:PLAYER_LEVEL:* 5"
+        },
+        {
+          "line": 808,
+          "value": "desc:Inflicts unresistable damage on each evil monster within line of sight."
+        }
+      ],
+      "effects": [
+        {
+          "at": 805,
+          "raw": [
+            "effect:PROJECT_LOS_AWARE:DISP_EVIL",
+            "dice:d$S",
+            "expr:S:PLAYER_LEVEL:* 5"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L804-L808",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L779-L781",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1125-L1157",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L856-L861",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Cleansing Power:Protection from Evil",
+      "class": "Priest",
+      "book": "Cleansing Power",
+      "book_header_line": 779,
+      "realm": "divine",
+      "native_display_name": "Protection from Evil",
+      "title": "Protection from Evil (Priest)",
+      "wp_id": 5133,
+      "slug": "priest-cleansing-power-protection-from-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        810,
+        816
+      ],
+      "level": 14,
+      "mana": 8,
+      "base_failure": 42,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 810,
+          "value": "spell:Protection from Evil:14:8:42:5"
+        },
+        {
+          "line": 811,
+          "value": "effect:TIMED_INC:PROTEVIL"
+        },
+        {
+          "line": 812,
+          "value": "dice:$B+d25"
+        },
+        {
+          "line": 813,
+          "value": "expr:B:PLAYER_LEVEL:* 3"
+        },
+        {
+          "line": 814,
+          "value": "desc:Protects you from evil for a level-dependent duration:"
+        },
+        {
+          "line": 815,
+          "value": "desc: all melee attacks by evil monsters have a chance to be repelled,"
+        },
+        {
+          "line": 816,
+          "value": "desc: unless the monster's level is higher than your character level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 811,
+          "raw": [
+            "effect:TIMED_INC:PROTEVIL",
+            "dice:$B+d25",
+            "expr:B:PLAYER_LEVEL:* 3"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L810-L816",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L779-L781",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Cleansing Power:Remove Curse",
+      "class": "Priest",
+      "book": "Cleansing Power",
+      "book_header_line": 779,
+      "realm": "divine",
+      "native_display_name": "Remove Curse",
+      "title": "Remove Curse (Priest)",
+      "wp_id": 5134,
+      "slug": "priest-cleansing-power-remove-curse",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        818,
+        824
+      ],
+      "level": 16,
+      "mana": 6,
+      "base_failure": 38,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 818,
+          "value": "spell:Remove Curse:16:6:38:8"
+        },
+        {
+          "line": 819,
+          "value": "effect:REMOVE_CURSE"
+        },
+        {
+          "line": 820,
+          "value": "dice:$B+d$S"
+        },
+        {
+          "line": 821,
+          "value": "expr:B:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 822,
+          "value": "expr:S:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 823,
+          "value": "desc:Attempts to remove a curse from an item, more effective at higher"
+        },
+        {
+          "line": 824,
+          "value": "desc: character levels."
+        }
+      ],
+      "effects": [
+        {
+          "at": 819,
+          "raw": [
+            "effect:REMOVE_CURSE",
+            "dice:$B+d$S",
+            "expr:B:PLAYER_LEVEL:+ 0",
+            "expr:S:PLAYER_LEVEL:+ 0"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L818-L824",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L779-L781",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1050-L1087",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Healing and Sanctuary:Portal",
+      "class": "Priest",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 826,
+      "realm": "divine",
+      "native_display_name": "Portal",
+      "title": "Portal (Priest)",
+      "wp_id": 5130,
+      "slug": "priest-healing-and-sanctuary-portal",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        830,
+        834
+      ],
+      "level": 10,
+      "mana": 4,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 830,
+          "value": "spell:Portal:10:4:30:8"
+        },
+        {
+          "line": 831,
+          "value": "effect:TELEPORT"
+        },
+        {
+          "line": 832,
+          "value": "dice:$B"
+        },
+        {
+          "line": 833,
+          "value": "expr:B:PLAYER_LEVEL:/ 2 + 30"
+        },
+        {
+          "line": 834,
+          "value": "desc:Teleports you randomly over a short distance."
+        }
+      ],
+      "effects": [
+        {
+          "at": 831,
+          "raw": [
+            "effect:TELEPORT",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:/ 2 + 30"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L830-L834",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L826-L828",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2506-L2596",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Healing and Sanctuary:Remembrance",
+      "class": "Priest",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 826,
+      "realm": "divine",
+      "native_display_name": "Remembrance",
+      "title": "Remembrance (Priest)",
+      "wp_id": 5129,
+      "slug": "priest-healing-and-sanctuary-remembrance",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        836,
+        838
+      ],
+      "level": 20,
+      "mana": 30,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 50,
+      "directives": [
+        {
+          "line": 836,
+          "value": "spell:Remembrance:20:30:90:50"
+        },
+        {
+          "line": 837,
+          "value": "effect:RESTORE_EXP"
+        },
+        {
+          "line": 838,
+          "value": "desc:Restores experience points to maximum if it is currently below maximum."
+        }
+      ],
+      "effects": [
+        {
+          "at": 837,
+          "raw": [
+            "effect:RESTORE_EXP"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L836-L838",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L826-L828",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L892-L916",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Healing and Sanctuary:Word of Recall",
+      "class": "Priest",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 826,
+      "realm": "divine",
+      "native_display_name": "Word of Recall",
+      "title": "Word of Recall (Priest)",
+      "wp_id": 5135,
+      "slug": "priest-healing-and-sanctuary-word-of-recall",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        840,
+        848
+      ],
+      "level": 25,
+      "mana": 30,
+      "base_failure": 75,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 840,
+          "value": "spell:Word of Recall:25:30:75:10"
+        },
+        {
+          "line": 841,
+          "value": "effect:RECALL"
+        },
+        {
+          "line": 842,
+          "value": "desc:Teleports you from the dungeon to the town or from the town to the"
+        },
+        {
+          "line": 843,
+          "value": "desc: deepest level you have visited in the dungeon."
+        },
+        {
+          "line": 844,
+          "value": "desc:  The recall effect is not immediate; it is delayed by 14+1d20 turns."
+        },
+        {
+          "line": 845,
+          "value": "desc:  During that delay, the prayer can be canceled by invoking the prayer"
+        },
+        {
+          "line": 846,
+          "value": "desc: of recall again."
+        },
+        {
+          "line": 847,
+          "value": "desc:  This prayer has no effect when the option to restrict the use of"
+        },
+        {
+          "line": 848,
+          "value": "desc: stairs and recall is set, unless Morgoth is dead."
+        }
+      ],
+      "effects": [
+        {
+          "at": 841,
+          "raw": [
+            "effect:RECALL"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L840-L848",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L826-L828",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1092-L1169",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Healing and Sanctuary:Healing",
+      "class": "Priest",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 826,
+      "realm": "divine",
+      "native_display_name": "Healing",
+      "title": "Healing (Priest)",
+      "wp_id": 5136,
+      "slug": "priest-healing-and-sanctuary-healing",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        850,
+        858
+      ],
+      "level": 30,
+      "mana": 50,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 850,
+          "value": "spell:Healing:30:50:80:100"
+        },
+        {
+          "line": 851,
+          "value": "effect:HEAL_HP"
+        },
+        {
+          "line": 852,
+          "value": "dice:2000"
+        },
+        {
+          "line": 853,
+          "value": "effect:CURE:CUT"
+        },
+        {
+          "line": 854,
+          "value": "effect:CURE:POISONED"
+        },
+        {
+          "line": 855,
+          "value": "effect:CURE:STUN"
+        },
+        {
+          "line": 856,
+          "value": "effect:CURE:AMNESIA"
+        },
+        {
+          "line": 857,
+          "value": "desc:Heals 2000 points of damage and cures all stunning, cuts, poison"
+        },
+        {
+          "line": 858,
+          "value": "desc: and amnesia."
+        }
+      ],
+      "effects": [
+        {
+          "at": 851,
+          "raw": [
+            "effect:HEAL_HP",
+            "dice:2000"
+          ]
+        },
+        {
+          "at": 853,
+          "raw": [
+            "effect:CURE:CUT"
+          ]
+        },
+        {
+          "at": 854,
+          "raw": [
+            "effect:CURE:POISONED"
+          ]
+        },
+        {
+          "at": 855,
+          "raw": [
+            "effect:CURE:STUN"
+          ]
+        },
+        {
+          "at": 856,
+          "raw": [
+            "effect:CURE:AMNESIA"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L850-L858",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L826-L828",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L201-L235",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L570",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Healing and Sanctuary:Restoration",
+      "class": "Priest",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 826,
+      "realm": "divine",
+      "native_display_name": "Restoration",
+      "title": "Restoration (Priest)",
+      "wp_id": 5138,
+      "slug": "priest-healing-and-sanctuary-restoration",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        860,
+        866
+      ],
+      "level": 35,
+      "mana": 70,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 130,
+      "directives": [
+        {
+          "line": 860,
+          "value": "spell:Restoration:35:70:90:130"
+        },
+        {
+          "line": 861,
+          "value": "effect:RESTORE_STAT:STR"
+        },
+        {
+          "line": 862,
+          "value": "effect:RESTORE_STAT:INT"
+        },
+        {
+          "line": 863,
+          "value": "effect:RESTORE_STAT:WIS"
+        },
+        {
+          "line": 864,
+          "value": "effect:RESTORE_STAT:DEX"
+        },
+        {
+          "line": 865,
+          "value": "effect:RESTORE_STAT:CON"
+        },
+        {
+          "line": 866,
+          "value": "desc:Restores to maximum all stats that are currently below maximum."
+        }
+      ],
+      "effects": [
+        {
+          "at": 861,
+          "raw": [
+            "effect:RESTORE_STAT:STR"
+          ]
+        },
+        {
+          "at": 862,
+          "raw": [
+            "effect:RESTORE_STAT:INT"
+          ]
+        },
+        {
+          "at": 863,
+          "raw": [
+            "effect:RESTORE_STAT:WIS"
+          ]
+        },
+        {
+          "at": 864,
+          "raw": [
+            "effect:RESTORE_STAT:DEX"
+          ]
+        },
+        {
+          "at": 865,
+          "raw": [
+            "effect:RESTORE_STAT:CON"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L860-L866",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L826-L828",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L772-L807",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Healing and Sanctuary:Clairvoyance",
+      "class": "Priest",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 826,
+      "realm": "divine",
+      "native_display_name": "Clairvoyance",
+      "title": "Clairvoyance (Priest)",
+      "wp_id": 5137,
+      "slug": "priest-healing-and-sanctuary-clairvoyance",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        868,
+        871
+      ],
+      "level": 37,
+      "mana": 50,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 150,
+      "directives": [
+        {
+          "line": 868,
+          "value": "spell:Clairvoyance:37:50:80:150"
+        },
+        {
+          "line": 869,
+          "value": "effect:LIGHT_LEVEL"
+        },
+        {
+          "line": 870,
+          "value": "desc:Lights up, maps out, and senses all objects on the complete current"
+        },
+        {
+          "line": 871,
+          "value": "desc: dungeon level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 869,
+          "raw": [
+            "effect:LIGHT_LEVEL"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L868-L871",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L826-L828",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2999-L3020",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Battle Blessings:Enchant Weapon",
+      "class": "Priest",
+      "book": "Battle Blessings",
+      "book_header_line": 873,
+      "realm": "divine",
+      "native_display_name": "Enchant Weapon",
+      "title": "Enchant Weapon (Priest)",
+      "wp_id": 5141,
+      "slug": "priest-battle-blessings-enchant-weapon",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        877,
+        880
+      ],
+      "level": 35,
+      "mana": 50,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 230,
+      "directives": [
+        {
+          "line": 877,
+          "value": "spell:Enchant Weapon:35:50:80:230"
+        },
+        {
+          "line": 878,
+          "value": "effect:ENCHANT:TOBOTH"
+        },
+        {
+          "line": 879,
+          "value": "dice:1d4"
+        },
+        {
+          "line": 880,
+          "value": "desc:Attempts to improve the to-hit bonus and the to-dam bonus of a weapon."
+        }
+      ],
+      "effects": [
+        {
+          "at": 878,
+          "raw": [
+            "effect:ENCHANT:TOBOTH",
+            "dice:1d4"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L877-L880",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L873-L875",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2095-L2121",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Battle Blessings:Enchant Armour",
+      "class": "Priest",
+      "book": "Battle Blessings",
+      "book_header_line": 873,
+      "realm": "divine",
+      "native_display_name": "Enchant Armour",
+      "title": "Enchant Armour (Priest)",
+      "wp_id": 5140,
+      "slug": "priest-battle-blessings-enchant-armour",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        882,
+        885
+      ],
+      "level": 37,
+      "mana": 60,
+      "base_failure": 85,
+      "first_success_experience_coefficient": 250,
+      "directives": [
+        {
+          "line": 882,
+          "value": "spell:Enchant Armour:37:60:85:250"
+        },
+        {
+          "line": 883,
+          "value": "effect:ENCHANT:TOAC"
+        },
+        {
+          "line": 884,
+          "value": "dice:1+1d3"
+        },
+        {
+          "line": 885,
+          "value": "desc:Attempts to improve the armour class bonus of a piece of armour."
+        }
+      ],
+      "effects": [
+        {
+          "at": 883,
+          "raw": [
+            "effect:ENCHANT:TOAC",
+            "dice:1+1d3"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L882-L885",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L873-L875",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2095-L2121",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Battle Blessings:Smite Evil",
+      "class": "Priest",
+      "book": "Battle Blessings",
+      "book_header_line": 873,
+      "realm": "divine",
+      "native_display_name": "Smite Evil",
+      "title": "Smite Evil (Priest)",
+      "wp_id": 5139,
+      "slug": "priest-battle-blessings-smite-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        887,
+        890
+      ],
+      "level": 25,
+      "mana": 20,
+      "base_failure": 70,
+      "first_success_experience_coefficient": 40,
+      "directives": [
+        {
+          "line": 887,
+          "value": "spell:Smite Evil:25:20:70:40"
+        },
+        {
+          "line": 888,
+          "value": "effect:TIMED_INC:ATT_EVIL:0:5"
+        },
+        {
+          "line": 889,
+          "value": "dice:20+d20"
+        },
+        {
+          "line": 890,
+          "value": "desc:Temporarily makes your melee attacks slay evil creatures."
+        }
+      ],
+      "effects": [
+        {
+          "at": 888,
+          "raw": [
+            "effect:TIMED_INC:ATT_EVIL:0:5",
+            "dice:20+d20"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L887-L890",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L873-L875",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Battle Blessings:Glyph of Warding",
+      "class": "Priest",
+      "book": "Battle Blessings",
+      "book_header_line": 873,
+      "realm": "divine",
+      "native_display_name": "Glyph of Warding",
+      "title": "Glyph of Warding (Priest)",
+      "wp_id": 5143,
+      "slug": "priest-battle-blessings-glyph-of-warding",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        892,
+        900
+      ],
+      "level": 20,
+      "mana": 40,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 35,
+      "directives": [
+        {
+          "line": 892,
+          "value": "spell:Glyph of Warding:20:40:90:35"
+        },
+        {
+          "line": 893,
+          "value": "effect:GLYPH:WARDING"
+        },
+        {
+          "line": 894,
+          "value": "desc:Inscribes a glyph of warding beneath you."
+        },
+        {
+          "line": 895,
+          "value": "desc:  Summoned monsters can't appear on the glyph."
+        },
+        {
+          "line": 896,
+          "value": "desc:  If a monster attempts to move onto the glyph or melee you while you"
+        },
+        {
+          "line": 897,
+          "value": "desc: are standing on the glyph, it must first succeed in breaking the glyph."
+        },
+        {
+          "line": 898,
+          "value": "desc:  Higher level monsters are more likely to break the glyph."
+        },
+        {
+          "line": 899,
+          "value": "desc:  The glyph will remain where it is, until a monster succeeds in"
+        },
+        {
+          "line": 900,
+          "value": "desc: breaking it, or until you leave the level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 893,
+          "raw": [
+            "effect:GLYPH:WARDING"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L892-L900",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L873-L875",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L699-L737",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Battle Blessings:Demon Bane",
+      "class": "Priest",
+      "book": "Battle Blessings",
+      "book_header_line": 873,
+      "realm": "divine",
+      "native_display_name": "Demon Bane",
+      "title": "Demon Bane (Priest)",
+      "wp_id": 5142,
+      "slug": "priest-battle-blessings-demon-bane",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        902,
+        905
+      ],
+      "level": 42,
+      "mana": 40,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 300,
+      "directives": [
+        {
+          "line": 902,
+          "value": "spell:Demon Bane:42:40:80:300"
+        },
+        {
+          "line": 903,
+          "value": "effect:TIMED_INC:ATT_DEMON:0:5"
+        },
+        {
+          "line": 904,
+          "value": "dice:20+d20"
+        },
+        {
+          "line": 905,
+          "value": "desc:Temporarily makes your melee attacks powerfully slay demons."
+        }
+      ],
+      "effects": [
+        {
+          "at": 903,
+          "raw": [
+            "effect:TIMED_INC:ATT_DEMON:0:5",
+            "dice:20+d20"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L902-L905",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L873-L875",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Wrath of the Valar:Banish Evil",
+      "class": "Priest",
+      "book": "Wrath of the Valar",
+      "book_header_line": 907,
+      "realm": "divine",
+      "native_display_name": "Banish Evil",
+      "title": "Banish Evil (Priest)",
+      "wp_id": 5145,
+      "slug": "priest-wrath-of-the-valar-banish-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        911,
+        914
+      ],
+      "level": 25,
+      "mana": 25,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 250,
+      "directives": [
+        {
+          "line": 911,
+          "value": "spell:Banish Evil:25:25:80:250"
+        },
+        {
+          "line": 912,
+          "value": "effect:PROJECT_LOS_AWARE:AWAY_EVIL"
+        },
+        {
+          "line": 913,
+          "value": "dice:100"
+        },
+        {
+          "line": 914,
+          "value": "desc:Teleports away each evil monster within line of sight."
+        }
+      ],
+      "effects": [
+        {
+          "at": 912,
+          "raw": [
+            "effect:PROJECT_LOS_AWARE:AWAY_EVIL",
+            "dice:100"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L911-L914",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L907-L909",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1125-L1157",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L788-L796",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Wrath of the Valar:Word of Destruction",
+      "class": "Priest",
+      "book": "Wrath of the Valar",
+      "book_header_line": 907,
+      "realm": "divine",
+      "native_display_name": "Word of Destruction",
+      "title": "Word of Destruction (Priest)",
+      "wp_id": 5148,
+      "slug": "priest-wrath-of-the-valar-word-of-destruction",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        916,
+        923
+      ],
+      "level": 35,
+      "mana": 35,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 115,
+      "directives": [
+        {
+          "line": 916,
+          "value": "spell:Word of Destruction:35:35:80:115"
+        },
+        {
+          "line": 917,
+          "value": "effect:DESTRUCTION:LIGHT:15"
+        },
+        {
+          "line": 918,
+          "value": "desc:Destroys everything in a 15-square radius circle around you."
+        },
+        {
+          "line": 919,
+          "value": "desc:  All monsters, objects, and terrain features in the area of"
+        },
+        {
+          "line": 920,
+          "value": "desc: effect are destroyed, except stairs and permanent walls."
+        },
+        {
+          "line": 921,
+          "value": "desc:  You will also be blinded for 10+1d10 turns, unless you"
+        },
+        {
+          "line": 922,
+          "value": "desc: have resistance to blindness or light."
+        },
+        {
+          "line": 923,
+          "value": "desc:  This prayer has no effect when used in the town."
+        }
+      ],
+      "effects": [
+        {
+          "at": 917,
+          "raw": [
+            "effect:DESTRUCTION:LIGHT:15"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L916-L923",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L907-L909",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1169-L1274",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Wrath of the Valar:Holy Word",
+      "class": "Priest",
+      "book": "Wrath of the Valar",
+      "book_header_line": 907,
+      "realm": "divine",
+      "native_display_name": "Holy Word",
+      "title": "Holy Word (Priest)",
+      "wp_id": 5146,
+      "slug": "priest-wrath-of-the-valar-holy-word",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        925,
+        937
+      ],
+      "level": 39,
+      "mana": 32,
+      "base_failure": 95,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 925,
+          "value": "spell:Holy Word:39:32:95:20"
+        },
+        {
+          "line": 926,
+          "value": "effect:PROJECT_LOS_AWARE:DISP_EVIL"
+        },
+        {
+          "line": 927,
+          "value": "dice:d$S"
+        },
+        {
+          "line": 928,
+          "value": "expr:S:PLAYER_LEVEL:* 4"
+        },
+        {
+          "line": 929,
+          "value": "effect:HEAL_HP"
+        },
+        {
+          "line": 930,
+          "value": "dice:1000"
+        },
+        {
+          "line": 931,
+          "value": "effect:CURE:AFRAID"
+        },
+        {
+          "line": 932,
+          "value": "effect:CURE:POISONED"
+        },
+        {
+          "line": 933,
+          "value": "effect:CURE:STUN"
+        },
+        {
+          "line": 934,
+          "value": "effect:CURE:CUT"
+        },
+        {
+          "line": 935,
+          "value": "desc:Inflicts unresistable damage on each evil monster within line of sight,"
+        },
+        {
+          "line": 936,
+          "value": "desc: cures 1000 points of damage, cures all stunning, heals all cut damage,"
+        },
+        {
+          "line": 937,
+          "value": "desc: neutralizes poison, and removes fear."
+        }
+      ],
+      "effects": [
+        {
+          "at": 926,
+          "raw": [
+            "effect:PROJECT_LOS_AWARE:DISP_EVIL",
+            "dice:d$S",
+            "expr:S:PLAYER_LEVEL:* 4"
+          ]
+        },
+        {
+          "at": 929,
+          "raw": [
+            "effect:HEAL_HP",
+            "dice:1000"
+          ]
+        },
+        {
+          "at": 931,
+          "raw": [
+            "effect:CURE:AFRAID"
+          ]
+        },
+        {
+          "at": 932,
+          "raw": [
+            "effect:CURE:POISONED"
+          ]
+        },
+        {
+          "at": 933,
+          "raw": [
+            "effect:CURE:STUN"
+          ]
+        },
+        {
+          "at": 934,
+          "raw": [
+            "effect:CURE:CUT"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L925-L937",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L907-L909",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1125-L1157",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L201-L235",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L570",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Wrath of the Valar:Spear of Oromë",
+      "class": "Priest",
+      "book": "Wrath of the Valar",
+      "book_header_line": 907,
+      "realm": "divine",
+      "native_display_name": "Spear of Oromë",
+      "title": "Spear of Oromë (Priest)",
+      "wp_id": 5147,
+      "slug": "priest-wrath-of-the-valar-spear-of-orome",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        939,
+        943
+      ],
+      "level": 40,
+      "mana": 10,
+      "base_failure": 75,
+      "first_success_experience_coefficient": 130,
+      "directives": [
+        {
+          "line": 939,
+          "value": "spell:Spear of Oromë:40:10:75:130"
+        },
+        {
+          "line": 940,
+          "value": "effect:BEAM:HOLY_ORB"
+        },
+        {
+          "line": 941,
+          "value": "dice:$Dd8"
+        },
+        {
+          "line": 942,
+          "value": "expr:D:PLAYER_LEVEL:/ 2"
+        },
+        {
+          "line": 943,
+          "value": "desc:Fires a beam of holy magic that does extra damage to evil creatures."
+        }
+      ],
+      "effects": [
+        {
+          "at": 940,
+          "raw": [
+            "effect:BEAM:HOLY_ORB",
+            "dice:$Dd8",
+            "expr:D:PLAYER_LEVEL:/ 2"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L939-L943",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L907-L909",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L141-L156",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L731-L736",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Priest:Wrath of the Valar:Light of Manwë",
+      "class": "Priest",
+      "book": "Wrath of the Valar",
+      "book_header_line": 907,
+      "realm": "divine",
+      "native_display_name": "Light of Manwë",
+      "title": "Light of Manwë (Priest)",
+      "wp_id": 5144,
+      "slug": "priest-wrath-of-the-valar-light-of-manwe",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        945,
+        952
+      ],
+      "level": 42,
+      "mana": 40,
+      "base_failure": 85,
+      "first_success_experience_coefficient": 200,
+      "directives": [
+        {
+          "line": 945,
+          "value": "spell:Light of Manwë:42:40:85:200"
+        },
+        {
+          "line": 946,
+          "value": "effect:BALL:LIGHT:4"
+        },
+        {
+          "line": 947,
+          "value": "dice:$B"
+        },
+        {
+          "line": 948,
+          "value": "expr:B:PLAYER_LEVEL:* 5"
+        },
+        {
+          "line": 949,
+          "value": "effect:PROJECT_LOS:LIGHT_WEAK"
+        },
+        {
+          "line": 950,
+          "value": "dice:100"
+        },
+        {
+          "line": 951,
+          "value": "desc:Casts a radius 4 ball of strong light, and then bathes the entire area"
+        },
+        {
+          "line": 952,
+          "value": "desc: in light doing 100 damage to every light-sensitive creature."
+        }
+      ],
+      "effects": [
+        {
+          "at": 946,
+          "raw": [
+            "effect:BALL:LIGHT:4",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 5"
+          ]
+        },
+        {
+          "at": 949,
+          "raw": [
+            "effect:PROJECT_LOS:LIGHT_WEAK",
+            "dice:100"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L945-L952",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L907-L909",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L594-L654",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1088-L1113",
+          "Pinned native source"
+        ],
+        [
+          "src/project-mon.c#L742-L746",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}

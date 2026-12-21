@@ -1,0 +1,1444 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Paladin": 16
+  },
+  "sidebar_content_hash_at_write": "f96e6dafdabc4ff865363ff12bb5293ec913845a",
+  "records": [
+    {
+      "identity": "Paladin:Novice's Handbook:Bless",
+      "class": "Paladin",
+      "book": "Novice's Handbook",
+      "book_header_line": 1249,
+      "realm": "divine",
+      "native_display_name": "Bless",
+      "title": "Bless (Paladin)",
+      "wp_id": 5205,
+      "slug": "paladin-novices-handbook-bless",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1251,
+        1257
+      ],
+      "level": 1,
+      "mana": 2,
+      "base_failure": 20,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1251,
+          "value": "spell:Bless:1:2:20:4"
+        },
+        {
+          "line": 1252,
+          "value": "effect:TIMED_INC:BLESSED"
+        },
+        {
+          "line": 1253,
+          "value": "dice:$B+d$S"
+        },
+        {
+          "line": 1254,
+          "value": "expr:B:PLAYER_LEVEL:+ 10"
+        },
+        {
+          "line": 1255,
+          "value": "expr:S:PLAYER_LEVEL:+ 10"
+        },
+        {
+          "line": 1256,
+          "value": "desc:Blesses you, giving a bonus of +5 to AC and +10 to-hit, for a"
+        },
+        {
+          "line": 1257,
+          "value": "desc: level-dependent number of turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1252,
+          "raw": [
+            "effect:TIMED_INC:BLESSED",
+            "dice:$B+d$S",
+            "expr:B:PLAYER_LEVEL:+ 10",
+            "expr:S:PLAYER_LEVEL:+ 10"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1251-L1257",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1249",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Novice's Handbook:Detect Evil",
+      "class": "Paladin",
+      "book": "Novice's Handbook",
+      "book_header_line": 1249,
+      "realm": "divine",
+      "native_display_name": "Detect Evil",
+      "title": "Detect Evil (Paladin)",
+      "wp_id": 5206,
+      "slug": "paladin-novices-handbook-detect-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1259,
+        1263
+      ],
+      "level": 3,
+      "mana": 2,
+      "base_failure": 10,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1259,
+          "value": "spell:Detect Evil:3:2:10:4"
+        },
+        {
+          "line": 1260,
+          "value": "effect:DETECT_EVIL"
+        },
+        {
+          "line": 1261,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1262,
+          "value": "desc:Detects all evil monsters in the immediate area,"
+        },
+        {
+          "line": 1263,
+          "value": "desc: for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1260,
+          "raw": [
+            "effect:DETECT_EVIL",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1259-L1263",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1249",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1911-L1933",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Novice's Handbook:Call Light",
+      "class": "Paladin",
+      "book": "Novice's Handbook",
+      "book_header_line": 1249,
+      "realm": "divine",
+      "native_display_name": "Call Light",
+      "title": "Call Light (Paladin)",
+      "wp_id": 5210,
+      "slug": "paladin-novices-handbook-call-light",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1265,
+        1272
+      ],
+      "level": 5,
+      "mana": 3,
+      "base_failure": 10,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 1265,
+          "value": "spell:Call Light:5:3:10:2"
+        },
+        {
+          "line": 1266,
+          "value": "effect:LIGHT_AREA"
+        },
+        {
+          "line": 1267,
+          "value": "effect:SPHERE:LIGHT_WEAK:1:10"
+        },
+        {
+          "line": 1268,
+          "value": "dice:2d$S"
+        },
+        {
+          "line": 1269,
+          "value": "expr:S:PLAYER_LEVEL:/ 2"
+        },
+        {
+          "line": 1270,
+          "value": "desc:Lights up all squares in a level-dependent area, and hurts"
+        },
+        {
+          "line": 1271,
+          "value": "desc: all light-sensitive monsters in the area of effect."
+        },
+        {
+          "line": 1272,
+          "value": "desc:  If you are in a room, the entire room will be lit up as well."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1266,
+          "raw": [
+            "effect:LIGHT_AREA"
+          ]
+        },
+        {
+          "at": 1267,
+          "raw": [
+            "effect:SPHERE:LIGHT_WEAK:1:10",
+            "dice:2d$S",
+            "expr:S:PLAYER_LEVEL:/ 2"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1265-L1272",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1249",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L3022-L3037",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L571-L589",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Novice's Handbook:Minor Healing",
+      "class": "Paladin",
+      "book": "Novice's Handbook",
+      "book_header_line": 1249,
+      "realm": "divine",
+      "native_display_name": "Minor Healing",
+      "title": "Minor Healing (Paladin)",
+      "wp_id": 5207,
+      "slug": "paladin-novices-handbook-minor-healing",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1274,
+        1284
+      ],
+      "level": 7,
+      "mana": 3,
+      "base_failure": 15,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1274,
+          "value": "spell:Minor Healing:7:3:15:4"
+        },
+        {
+          "line": 1275,
+          "value": "effect:HEAL_HP"
+        },
+        {
+          "line": 1276,
+          "value": "dice:$B+m$M"
+        },
+        {
+          "line": 1277,
+          "value": "expr:B:PLAYER_LEVEL:+ 10"
+        },
+        {
+          "line": 1278,
+          "value": "expr:M:PLAYER_LEVEL:/ 4"
+        },
+        {
+          "line": 1279,
+          "value": "effect:TIMED_DEC:CUT"
+        },
+        {
+          "line": 1280,
+          "value": "dice:20"
+        },
+        {
+          "line": 1281,
+          "value": "effect:TIMED_DEC:STUN"
+        },
+        {
+          "line": 1282,
+          "value": "dice:20"
+        },
+        {
+          "line": 1283,
+          "value": "desc:Heals a level-dependent amount or percentage of hitpoints, and"
+        },
+        {
+          "line": 1284,
+          "value": "desc: cures 20 points worth of cuts and of stunning."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1275,
+          "raw": [
+            "effect:HEAL_HP",
+            "dice:$B+m$M",
+            "expr:B:PLAYER_LEVEL:+ 10",
+            "expr:M:PLAYER_LEVEL:/ 4"
+          ]
+        },
+        {
+          "at": 1279,
+          "raw": [
+            "effect:TIMED_DEC:CUT",
+            "dice:20"
+          ]
+        },
+        {
+          "at": 1281,
+          "raw": [
+            "effect:TIMED_DEC:STUN",
+            "dice:20"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1274-L1284",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1249",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L201-L235",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L685-L698",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Novice's Handbook:Sense Invisible",
+      "class": "Paladin",
+      "book": "Novice's Handbook",
+      "book_header_line": 1249,
+      "realm": "divine",
+      "native_display_name": "Sense Invisible",
+      "title": "Sense Invisible (Paladin)",
+      "wp_id": 5212,
+      "slug": "paladin-novices-handbook-sense-invisible",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1286,
+        1289
+      ],
+      "level": 8,
+      "mana": 4,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1286,
+          "value": "spell:Sense Invisible:8:4:25:4"
+        },
+        {
+          "line": 1287,
+          "value": "effect:TIMED_INC:SINVIS"
+        },
+        {
+          "line": 1288,
+          "value": "dice:24+d24"
+        },
+        {
+          "line": 1289,
+          "value": "desc:Enables you to see invisible monsters for 24+1d24 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1287,
+          "raw": [
+            "effect:TIMED_INC:SINVIS",
+            "dice:24+d24"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1286-L1289",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1249",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Novice's Handbook:Heroism",
+      "class": "Paladin",
+      "book": "Novice's Handbook",
+      "book_header_line": 1249,
+      "realm": "divine",
+      "native_display_name": "Heroism",
+      "title": "Heroism (Paladin)",
+      "wp_id": 5209,
+      "slug": "paladin-novices-handbook-heroism",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1291,
+        1301
+      ],
+      "level": 12,
+      "mana": 5,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1291,
+          "value": "spell:Heroism:12:5:30:5"
+        },
+        {
+          "line": 1292,
+          "value": "effect:HEAL_HP"
+        },
+        {
+          "line": 1293,
+          "value": "dice:10"
+        },
+        {
+          "line": 1294,
+          "value": "effect:CURE:AFRAID"
+        },
+        {
+          "line": 1295,
+          "value": "effect:TIMED_INC:HERO"
+        },
+        {
+          "line": 1296,
+          "value": "dice:$B+d$S"
+        },
+        {
+          "line": 1297,
+          "value": "expr:B:PLAYER_LEVEL:- 14"
+        },
+        {
+          "line": 1298,
+          "value": "expr:S:PLAYER_LEVEL:- 14"
+        },
+        {
+          "line": 1299,
+          "value": "desc:Cures 10 points of damage, removes fear and, from character level 15,"
+        },
+        {
+          "line": 1300,
+          "value": "desc: grants you heroism (resistance to fear, and a bonus of +12 to-hit)"
+        },
+        {
+          "line": 1301,
+          "value": "desc: for a level-dependent duration."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1292,
+          "raw": [
+            "effect:HEAL_HP",
+            "dice:10"
+          ]
+        },
+        {
+          "at": 1294,
+          "raw": [
+            "effect:CURE:AFRAID"
+          ]
+        },
+        {
+          "at": 1295,
+          "raw": [
+            "effect:TIMED_INC:HERO",
+            "dice:$B+d$S",
+            "expr:B:PLAYER_LEVEL:- 14",
+            "expr:S:PLAYER_LEVEL:- 14"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1291-L1301",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1249",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L201-L235",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Healing and Sanctuary:Protection from Evil",
+      "class": "Paladin",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 1303,
+      "realm": "divine",
+      "native_display_name": "Protection from Evil",
+      "title": "Protection from Evil (Paladin)",
+      "wp_id": 5211,
+      "slug": "paladin-healing-and-sanctuary-protection-from-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1305,
+        1311
+      ],
+      "level": 15,
+      "mana": 8,
+      "base_failure": 42,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1305,
+          "value": "spell:Protection from Evil:15:8:42:5"
+        },
+        {
+          "line": 1306,
+          "value": "effect:TIMED_INC:PROTEVIL"
+        },
+        {
+          "line": 1307,
+          "value": "dice:$B+d25"
+        },
+        {
+          "line": 1308,
+          "value": "expr:B:PLAYER_LEVEL:* 3"
+        },
+        {
+          "line": 1309,
+          "value": "desc:Protects you from evil for a level-dependent duration:"
+        },
+        {
+          "line": 1310,
+          "value": "desc: all melee attacks by evil monsters have a chance to be repelled,"
+        },
+        {
+          "line": 1311,
+          "value": "desc: unless the monster's level is higher than your character level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1306,
+          "raw": [
+            "effect:TIMED_INC:PROTEVIL",
+            "dice:$B+d25",
+            "expr:B:PLAYER_LEVEL:* 3"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1305-L1311",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1303",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Healing and Sanctuary:Remove Curse",
+      "class": "Paladin",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 1303,
+      "realm": "divine",
+      "native_display_name": "Remove Curse",
+      "title": "Remove Curse (Paladin)",
+      "wp_id": 5208,
+      "slug": "paladin-healing-and-sanctuary-remove-curse",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1313,
+        1319
+      ],
+      "level": 20,
+      "mana": 12,
+      "base_failure": 38,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 1313,
+          "value": "spell:Remove Curse:20:12:38:8"
+        },
+        {
+          "line": 1314,
+          "value": "effect:REMOVE_CURSE"
+        },
+        {
+          "line": 1315,
+          "value": "dice:$B+d$S"
+        },
+        {
+          "line": 1316,
+          "value": "expr:B:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1317,
+          "value": "expr:S:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1318,
+          "value": "desc:Attempts to remove a curse from an item, more effective at higher"
+        },
+        {
+          "line": 1319,
+          "value": "desc: character levels."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1314,
+          "raw": [
+            "effect:REMOVE_CURSE",
+            "dice:$B+d$S",
+            "expr:B:PLAYER_LEVEL:+ 0",
+            "expr:S:PLAYER_LEVEL:+ 0"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1313-L1319",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1303",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1050-L1087",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Healing and Sanctuary:Word of Recall",
+      "class": "Paladin",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 1303,
+      "realm": "divine",
+      "native_display_name": "Word of Recall",
+      "title": "Word of Recall (Paladin)",
+      "wp_id": 5213,
+      "slug": "paladin-healing-and-sanctuary-word-of-recall",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1321,
+        1329
+      ],
+      "level": 25,
+      "mana": 30,
+      "base_failure": 75,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 1321,
+          "value": "spell:Word of Recall:25:30:75:10"
+        },
+        {
+          "line": 1322,
+          "value": "effect:RECALL"
+        },
+        {
+          "line": 1323,
+          "value": "desc:Teleports you from the dungeon to the town or from the town to the"
+        },
+        {
+          "line": 1324,
+          "value": "desc: deepest level you have visited in the dungeon."
+        },
+        {
+          "line": 1325,
+          "value": "desc:  The recall effect is not immediate; it is delayed by 14+1d20 turns."
+        },
+        {
+          "line": 1326,
+          "value": "desc:  During that delay, the prayer can be canceled by invoking the prayer"
+        },
+        {
+          "line": 1327,
+          "value": "desc: of recall again."
+        },
+        {
+          "line": 1328,
+          "value": "desc:  This prayer has no effect when the option to restrict the use of"
+        },
+        {
+          "line": 1329,
+          "value": "desc: stairs and recall is set, unless Morgoth is dead."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1322,
+          "raw": [
+            "effect:RECALL"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1321-L1329",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1303",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1092-L1169",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Healing and Sanctuary:Healing",
+      "class": "Paladin",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 1303,
+      "realm": "divine",
+      "native_display_name": "Healing",
+      "title": "Healing (Paladin)",
+      "wp_id": 5214,
+      "slug": "paladin-healing-and-sanctuary-healing",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1331,
+        1339
+      ],
+      "level": 30,
+      "mana": 50,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 1331,
+          "value": "spell:Healing:30:50:80:100"
+        },
+        {
+          "line": 1332,
+          "value": "effect:HEAL_HP"
+        },
+        {
+          "line": 1333,
+          "value": "dice:2000"
+        },
+        {
+          "line": 1334,
+          "value": "effect:CURE:CUT"
+        },
+        {
+          "line": 1335,
+          "value": "effect:CURE:POISONED"
+        },
+        {
+          "line": 1336,
+          "value": "effect:CURE:STUN"
+        },
+        {
+          "line": 1337,
+          "value": "effect:CURE:AMNESIA"
+        },
+        {
+          "line": 1338,
+          "value": "desc:Heals 2000 points of damage and cures all stunning, cuts, poison"
+        },
+        {
+          "line": 1339,
+          "value": "desc: and amnesia."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1332,
+          "raw": [
+            "effect:HEAL_HP",
+            "dice:2000"
+          ]
+        },
+        {
+          "at": 1334,
+          "raw": [
+            "effect:CURE:CUT"
+          ]
+        },
+        {
+          "at": 1335,
+          "raw": [
+            "effect:CURE:POISONED"
+          ]
+        },
+        {
+          "at": 1336,
+          "raw": [
+            "effect:CURE:STUN"
+          ]
+        },
+        {
+          "at": 1337,
+          "raw": [
+            "effect:CURE:AMNESIA"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1331-L1339",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1303",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L201-L235",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L570",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Healing and Sanctuary:Clairvoyance",
+      "class": "Paladin",
+      "book": "Healing and Sanctuary",
+      "book_header_line": 1303,
+      "realm": "divine",
+      "native_display_name": "Clairvoyance",
+      "title": "Clairvoyance (Paladin)",
+      "wp_id": 5215,
+      "slug": "paladin-healing-and-sanctuary-clairvoyance",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1341,
+        1344
+      ],
+      "level": 37,
+      "mana": 50,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 150,
+      "directives": [
+        {
+          "line": 1341,
+          "value": "spell:Clairvoyance:37:50:80:150"
+        },
+        {
+          "line": 1342,
+          "value": "effect:LIGHT_LEVEL"
+        },
+        {
+          "line": 1343,
+          "value": "desc:Lights up, maps out, and senses all objects on the complete current"
+        },
+        {
+          "line": 1344,
+          "value": "desc: dungeon level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1342,
+          "raw": [
+            "effect:LIGHT_LEVEL"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1341-L1344",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1303",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2999-L3020",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Battle Blessings:Smite Evil",
+      "class": "Paladin",
+      "book": "Battle Blessings",
+      "book_header_line": 1346,
+      "realm": "divine",
+      "native_display_name": "Smite Evil",
+      "title": "Smite Evil (Paladin)",
+      "wp_id": 5216,
+      "slug": "paladin-battle-blessings-smite-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1348,
+        1351
+      ],
+      "level": 25,
+      "mana": 20,
+      "base_failure": 70,
+      "first_success_experience_coefficient": 40,
+      "directives": [
+        {
+          "line": 1348,
+          "value": "spell:Smite Evil:25:20:70:40"
+        },
+        {
+          "line": 1349,
+          "value": "effect:TIMED_INC:ATT_EVIL:0:5"
+        },
+        {
+          "line": 1350,
+          "value": "dice:20+d20"
+        },
+        {
+          "line": 1351,
+          "value": "desc:Temporarily makes your melee attacks slay evil creatures."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1349,
+          "raw": [
+            "effect:TIMED_INC:ATT_EVIL:0:5",
+            "dice:20+d20"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1348-L1351",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1346",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Battle Blessings:Demon Bane",
+      "class": "Paladin",
+      "book": "Battle Blessings",
+      "book_header_line": 1346,
+      "realm": "divine",
+      "native_display_name": "Demon Bane",
+      "title": "Demon Bane (Paladin)",
+      "wp_id": 5220,
+      "slug": "paladin-battle-blessings-demon-bane",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1353,
+        1356
+      ],
+      "level": 30,
+      "mana": 40,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 150,
+      "directives": [
+        {
+          "line": 1353,
+          "value": "spell:Demon Bane:30:40:80:150"
+        },
+        {
+          "line": 1354,
+          "value": "effect:TIMED_INC:ATT_DEMON:0:5"
+        },
+        {
+          "line": 1355,
+          "value": "dice:20+d20"
+        },
+        {
+          "line": 1356,
+          "value": "desc:Temporarily makes your melee attacks powerfully slay demons."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1354,
+          "raw": [
+            "effect:TIMED_INC:ATT_DEMON:0:5",
+            "dice:20+d20"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1353-L1356",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1346",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L645",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Battle Blessings:Enchant Weapon",
+      "class": "Paladin",
+      "book": "Battle Blessings",
+      "book_header_line": 1346,
+      "realm": "divine",
+      "native_display_name": "Enchant Weapon",
+      "title": "Enchant Weapon (Paladin)",
+      "wp_id": 5219,
+      "slug": "paladin-battle-blessings-enchant-weapon",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1358,
+        1361
+      ],
+      "level": 35,
+      "mana": 50,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 230,
+      "directives": [
+        {
+          "line": 1358,
+          "value": "spell:Enchant Weapon:35:50:80:230"
+        },
+        {
+          "line": 1359,
+          "value": "effect:ENCHANT:TOBOTH"
+        },
+        {
+          "line": 1360,
+          "value": "dice:1d4"
+        },
+        {
+          "line": 1361,
+          "value": "desc:Attempts to improve the to-hit bonus and the to-dam bonus of a weapon."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1359,
+          "raw": [
+            "effect:ENCHANT:TOBOTH",
+            "dice:1d4"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1358-L1361",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1346",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2095-L2121",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Battle Blessings:Enchant Armour",
+      "class": "Paladin",
+      "book": "Battle Blessings",
+      "book_header_line": 1346,
+      "realm": "divine",
+      "native_display_name": "Enchant Armour",
+      "title": "Enchant Armour (Paladin)",
+      "wp_id": 5218,
+      "slug": "paladin-battle-blessings-enchant-armour",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1363,
+        1366
+      ],
+      "level": 37,
+      "mana": 60,
+      "base_failure": 85,
+      "first_success_experience_coefficient": 250,
+      "directives": [
+        {
+          "line": 1363,
+          "value": "spell:Enchant Armour:37:60:85:250"
+        },
+        {
+          "line": 1364,
+          "value": "effect:ENCHANT:TOAC"
+        },
+        {
+          "line": 1365,
+          "value": "dice:1+1d3"
+        },
+        {
+          "line": 1366,
+          "value": "desc:Attempts to improve the armour class bonus of a piece of armour."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1364,
+          "raw": [
+            "effect:ENCHANT:TOAC",
+            "dice:1+1d3"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1363-L1366",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1346",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2095-L2121",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Paladin:Battle Blessings:Single Combat",
+      "class": "Paladin",
+      "book": "Battle Blessings",
+      "book_header_line": 1346,
+      "realm": "divine",
+      "native_display_name": "Single Combat",
+      "title": "Single Combat (Paladin)",
+      "wp_id": 5217,
+      "slug": "paladin-battle-blessings-single-combat",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1368,
+        1371
+      ],
+      "level": 40,
+      "mana": 50,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 300,
+      "directives": [
+        {
+          "line": 1368,
+          "value": "spell:Single Combat:40:50:30:300"
+        },
+        {
+          "line": 1369,
+          "value": "effect:SINGLE_COMBAT"
+        },
+        {
+          "line": 1370,
+          "value": "desc:Encases you and the targeted monster in a stone cell from which only the"
+        },
+        {
+          "line": 1371,
+          "value": "desc: winner can emerge."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1369,
+          "raw": [
+            "effect:SINGLE_COMBAT"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1368-L1371",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1346",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L1857-L1904",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}

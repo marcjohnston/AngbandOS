@@ -1,0 +1,183 @@
+{
+  "checked_at": "2026-12-19T23:08:56.237Z",
+  "scope": "Current Wiki QA drafts and the agreed research roster; not a claim that every variant ever made is known.",
+  "ready_for": "Editorial review. No production changes.",
+  "sections": {
+    "variant_directory": 174,
+    "angbandos_web": 17,
+    "game_reference": {
+      "canonical": 69,
+      "owner_requested_additions": 2,
+      "total": 71
+    },
+    "angband_catalog": {
+      "top_level_children": 50,
+      "native_detail_pages": 1446,
+      "overview_pages": 44,
+      "extra_approved_entry": 4061,
+      "artifacts": 138,
+      "illustrations": "Separate ongoing schedule; not part of content sign-off."
+    }
+  },
+  "variant_verification": {
+    "verified_at": "2026-12-19T23:08:56.237Z",
+    "sidebar_hash": "9dfa9edd47e429724abc661f93def7ebd34ca2db",
+    "main": 174,
+    "sidebar_profiles": 174,
+    "linked_expectation": 174,
+    "unique": 174,
+    "shortcuts": [
+      {
+        "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1677&amp;preview=true",
+        "text": "Table of Contents",
+        "id": 1677
+      },
+      {
+        "url": "https://angbandos.skarstech.com/wiki-qa/angbandos-variants-genealogy-tree/",
+        "text": "Genealogy Tree",
+        "id": 0
+      }
+    ],
+    "first": {
+      "url": "https://angbandos.skarstech.com/wiki-qa/variants/angbandos/",
+      "text": "<strong>AngbandOS</strong>",
+      "id": 1707
+    },
+    "aliases": [
+      {
+        "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1814&amp;preview=true",
+        "text": "FAangbandCE (see FAangband)",
+        "id": 1814
+      },
+      {
+        "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1896&amp;preview=true",
+        "text": "PernAngband (see ToME)",
+        "id": 1896
+      }
+    ],
+    "orphans": [
+      {
+        "id": 6606,
+        "slug": "coffeeband",
+        "status": "draft",
+        "parent": 1677,
+        "title": "CoffeeBand (see Jackalband)"
+      },
+      {
+        "id": 6609,
+        "slug": "newartangband",
+        "status": "draft",
+        "parent": 1677,
+        "title": "Retired duplicate: NewArtAngband"
+      }
+    ],
+    "bad": [],
+    "absent": [],
+    "web": {
+      "tracked": 17,
+      "physical": 17,
+      "missing": []
+    },
+    "reference": {
+      "tracked": 71,
+      "physical": 74,
+      "missing": []
+    },
+    "catalog": {
+      "top_level_children": 50,
+      "native_detail_pages": 1446,
+      "overview_pages": 44,
+      "extra_approved_entry": 4061,
+      "artifacts": 138
+    },
+    "held_labels": [
+      "Dangband",
+      "Flavorband"
+    ],
+    "collation": "English alphabetical by displayed title; apostrophes ignored for collation only.",
+    "ordering_corrections": [
+      [
+        "RobertAngband",
+        "Rhengband"
+      ],
+      [
+        "TomeNET",
+        "ToME-SX"
+      ]
+    ],
+    "repaired_editor_blocks": 3,
+    "template_and_rendered_draft_verified": 6862,
+    "rendered_parent_links_verified": 174
+  },
+  "roster": {
+    "count": 127,
+    "linked_labels": 123,
+    "context_exclusions": 3,
+    "primary_source_hold": "Flavorband"
+  },
+  "other_evidence_holds": [
+    {
+      "name": "Dangband",
+      "reason": "R. Dan Henry’s own March 2005 post confirms he created a SLOW_LEARN flag but explicitly had not implemented the experience reduction. No released build or operating source was verified. Not Deskull’s D’angband."
+    },
+    {
+      "name": "Flavorband",
+      "reason": "Archived Blueyonder reference describes R2 and links original Windows ZIP; original ZIP, author page and attributable announcement not verified."
+    },
+    {
+      "name": "CAngband (Conviction Angband)",
+      "reason": "Roster and migrated forum lead checked; original discussion not retrieved. No verified author, release, source or game changes."
+    },
+    {
+      "name": "iband",
+      "reason": "Original/migrated forum leads not retrieved. Search hits do not identify an Angband derivative. Do not conflate with a similarly spelled band or variant."
+    },
+    {
+      "name": "Quenta",
+      "reason": "Surviving page attributes a prospective port/refactor to Leon Torres and describes a 3.0.5 plan. Its commentary reports no released code. Keep plan distinct from implementation; no runnable artifact or published change log verified."
+    },
+    {
+      "name": "Yakband",
+      "reason": "Roster stub attributes the idea to Israel Wohlmuth, marks the proposed parent uncertain and lists no release. No original release or source found."
+    },
+    {
+      "name": "TKKband (They Killed Kenny Angband)",
+      "reason": "Roster stub attributes a proposed Kamband derivative to George Quail, not a verified release or source tree. No public alpha found."
+    },
+    {
+      "name": "WoWband (War of Wrath)",
+      "reason": "Roster stub describes a proposed First Age setting and a PernAngband 5.1.1 base, but lists no alpha. Not World of Warcraft and not verified as a shipped variant."
+    },
+    {
+      "name": "Terminal Angband",
+      "reason": "Roster describes an experimental multi-terminal display, but official-site link uses a TeamAngband path. Without the distinct package/README, neither a separate release nor an alias is established."
+    },
+    {
+      "name": "DragonLance MAngband",
+      "reason": "Exact-name search found no attributable source, developer release, or first-party server record sufficient to distinguish a rules fork from a server label."
+    }
+  ],
+  "known_limits": [
+    "No authenticated editor-browser visual review in this final pass; WordPress rendered content and exact persisted navigation verified.",
+    "The existing genealogy artwork was not changed.",
+    "Historical aliases, proposal-only cases and ports are not new profile counts. Reviewed files and exclusions are in the referenced reports.",
+    "The legacy ladder is not a complete historical source."
+  ],
+  "references": [
+    "wiki/research/reports/variant-angbandplus-roster-reconciliation-2026-12-19.json",
+    "wiki/research/reports/variant-historical-candidate-reconciliation-2026-12-19.json",
+    "wiki/research/reports/variant-historical-archive-leads-2026-12-19.json"
+  ],
+  "resume_only_when": "New qualifying primary evidence or editorial changes requested. Separate illustration cadence unchanged.",
+  "standards_blobs": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+    "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+  ]
+}

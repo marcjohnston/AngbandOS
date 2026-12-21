@@ -1,0 +1,35 @@
+apiRules:
+- include:
+    uidRegex: '^AngbandOS\.Core\.GameServer(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.IViewPort(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.IConsoleAndViewPort(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.IReplayPersistentStorage(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Expressions\.ExpressionParser(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.Configuration\.Annotations\.ConfigurationPropertyAttribute(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.GameResults(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.GameReplayDetails(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.GameReplayStep(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.PrintLine(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.IGameMessage(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.PageOfGameMessages(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Expressions\.ParseLanguage(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.Configuration\.GameConfiguration(?:[.(]|$)'
+- include:
+    uidRegex: '^AngbandOS\.Core\.Interface\.Metadata\.PropertyMetadata(?:[.(]|$)'
+- exclude:
+    uidRegex: '.*'
+    type: Type
+

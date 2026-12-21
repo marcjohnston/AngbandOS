@@ -1,0 +1,2129 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Mage": 24
+  },
+  "sidebar_content_hash_at_write": "c071dd133426d4e27e651a63e60b4fcab681d17a",
+  "records": [
+    {
+      "identity": "Mage:First Spells:Magic Missile",
+      "class": "Mage",
+      "book": "First Spells",
+      "book_header_line": 206,
+      "realm": "arcane",
+      "native_display_name": "Magic Missile",
+      "title": "Magic Missile (Mage)",
+      "wp_id": 4999,
+      "slug": "mage-first-spells-magic-missile",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        211,
+        219
+      ],
+      "level": 1,
+      "mana": 1,
+      "base_failure": 22,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 211,
+          "value": "spell:Magic Missile:1:1:22:4"
+        },
+        {
+          "line": 212,
+          "value": "effect:BOLT_OR_BEAM:MISSILE:0:-10"
+        },
+        {
+          "line": 213,
+          "value": "dice:$Dd4"
+        },
+        {
+          "line": 214,
+          "value": "expr:D:PLAYER_LEVEL:- 1 / 5 + 3"
+        },
+        {
+          "line": 215,
+          "value": "desc:Fires a magic missile that always hits its target and does"
+        },
+        {
+          "line": 216,
+          "value": "desc: unresistable damage."
+        },
+        {
+          "line": 217,
+          "value": "desc:  Sometimes a beam is fired instead that hurts each monster"
+        },
+        {
+          "line": 218,
+          "value": "desc: in its path."
+        },
+        {
+          "line": 219,
+          "value": "desc:  The chance to get a beam goes up with your character level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 212,
+          "raw": [
+            "effect:BOLT_OR_BEAM:MISSILE:0:-10",
+            "dice:$Dd4",
+            "expr:D:PLAYER_LEVEL:- 1 / 5 + 3"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L211-L219",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L206-L208",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L158-L166",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:First Spells:Light Room",
+      "class": "Mage",
+      "book": "First Spells",
+      "book_header_line": 206,
+      "realm": "arcane",
+      "native_display_name": "Light Room",
+      "title": "Light Room (Mage)",
+      "wp_id": 5000,
+      "slug": "mage-first-spells-light-room",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        221,
+        227
+      ],
+      "level": 1,
+      "mana": 2,
+      "base_failure": 26,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 221,
+          "value": "spell:Light Room:1:2:26:4"
+        },
+        {
+          "line": 222,
+          "value": "effect:LIGHT_AREA"
+        },
+        {
+          "line": 223,
+          "value": "effect:SPHERE:LIGHT_WEAK:2"
+        },
+        {
+          "line": 224,
+          "value": "dice:1"
+        },
+        {
+          "line": 225,
+          "value": "desc:Lights up all squares within 2 grids of the player, and hurts"
+        },
+        {
+          "line": 226,
+          "value": "desc: all light-sensitive monsters in the area of effect."
+        },
+        {
+          "line": 227,
+          "value": "desc:  If you are in a room, the entire room will be lit up as well."
+        }
+      ],
+      "effects": [
+        {
+          "at": 222,
+          "raw": [
+            "effect:LIGHT_AREA"
+          ]
+        },
+        {
+          "at": 223,
+          "raw": [
+            "effect:SPHERE:LIGHT_WEAK:2",
+            "dice:1"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L221-L227",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L206-L208",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:First Spells:Find Traps, Doors & Stairs",
+      "class": "Mage",
+      "book": "First Spells",
+      "book_header_line": 206,
+      "realm": "arcane",
+      "native_display_name": "Find Traps, Doors & Stairs",
+      "title": "Find Traps, Doors & Stairs (Mage)",
+      "wp_id": 5001,
+      "slug": "mage-first-spells-find-traps-doors-stairs",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        229,
+        236
+      ],
+      "level": 1,
+      "mana": 1,
+      "base_failure": 20,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 229,
+          "value": "spell:Find Traps, Doors & Stairs:1:1:20:2"
+        },
+        {
+          "line": 230,
+          "value": "effect:DETECT_TRAPS"
+        },
+        {
+          "line": 231,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 232,
+          "value": "effect:DETECT_DOORS"
+        },
+        {
+          "line": 233,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 234,
+          "value": "effect:DETECT_STAIRS"
+        },
+        {
+          "line": 235,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 236,
+          "value": "desc:Detects all traps, doors, and stairs in the immediate area."
+        }
+      ],
+      "effects": [
+        {
+          "at": 230,
+          "raw": [
+            "effect:DETECT_TRAPS",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 232,
+          "raw": [
+            "effect:DETECT_DOORS",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 234,
+          "raw": [
+            "effect:DETECT_STAIRS",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L229-L236",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L206-L208",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:First Spells:Phase Door",
+      "class": "Mage",
+      "book": "First Spells",
+      "book_header_line": 206,
+      "realm": "arcane",
+      "native_display_name": "Phase Door",
+      "title": "Phase Door (Mage)",
+      "wp_id": 5002,
+      "slug": "mage-first-spells-phase-door",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        238,
+        241
+      ],
+      "level": 2,
+      "mana": 2,
+      "base_failure": 22,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 238,
+          "value": "spell:Phase Door:2:2:22:4"
+        },
+        {
+          "line": 239,
+          "value": "effect:TELEPORT"
+        },
+        {
+          "line": 240,
+          "value": "dice:10"
+        },
+        {
+          "line": 241,
+          "value": "desc:Teleports you randomly up to 10 squares away."
+        }
+      ],
+      "effects": [
+        {
+          "at": 239,
+          "raw": [
+            "effect:TELEPORT",
+            "dice:10"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L238-L241",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L206-L208",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2506-L2612",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:First Spells:Electric Arc",
+      "class": "Mage",
+      "book": "First Spells",
+      "book_header_line": 206,
+      "realm": "arcane",
+      "native_display_name": "Electric Arc",
+      "title": "Electric Arc (Mage)",
+      "wp_id": 5005,
+      "slug": "mage-first-spells-electric-arc",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        243,
+        249
+      ],
+      "level": 2,
+      "mana": 2,
+      "base_failure": 34,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 243,
+          "value": "spell:Electric Arc:2:2:34:4"
+        },
+        {
+          "line": 244,
+          "value": "effect:SHORT_BEAM:ELEC:0:1"
+        },
+        {
+          "line": 245,
+          "value": "dice:$Dd6"
+        },
+        {
+          "line": 246,
+          "value": "expr:D:PLAYER_LEVEL:- 1 / 5 + 3"
+        },
+        {
+          "line": 247,
+          "value": "desc:Creates an electrical discharge that hurts monsters and destroys"
+        },
+        {
+          "line": 248,
+          "value": "desc: vulnerable items in its path.  Length of the effect increases"
+        },
+        {
+          "line": 249,
+          "value": "desc: with player level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 244,
+          "raw": [
+            "effect:SHORT_BEAM:ELEC:0:1",
+            "dice:$Dd6",
+            "expr:D:PLAYER_LEVEL:- 1 / 5 + 3"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L243-L249",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L206-L208",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L852-L889",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:First Spells:Detect Monsters",
+      "class": "Mage",
+      "book": "First Spells",
+      "book_header_line": 206,
+      "realm": "arcane",
+      "native_display_name": "Detect Monsters",
+      "title": "Detect Monsters (Mage)",
+      "wp_id": 5003,
+      "slug": "mage-first-spells-detect-monsters",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        251,
+        255
+      ],
+      "level": 3,
+      "mana": 2,
+      "base_failure": 24,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 251,
+          "value": "spell:Detect Monsters:3:2:24:4"
+        },
+        {
+          "line": 252,
+          "value": "effect:DETECT_VISIBLE_MONSTERS"
+        },
+        {
+          "line": 253,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 254,
+          "value": "desc:Detects all non-invisible monsters in the immediate area,"
+        },
+        {
+          "line": 255,
+          "value": "desc: for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 252,
+          "raw": [
+            "effect:DETECT_VISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L251-L255",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L206-L208",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1846-L1870",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:First Spells:Fire Ball",
+      "class": "Mage",
+      "book": "First Spells",
+      "book_header_line": 206,
+      "realm": "arcane",
+      "native_display_name": "Fire Ball",
+      "title": "Fire Ball (Mage)",
+      "wp_id": 5006,
+      "slug": "mage-first-spells-fire-ball",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        257,
+        261
+      ],
+      "level": 6,
+      "mana": 5,
+      "base_failure": 33,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 257,
+          "value": "spell:Fire Ball:6:5:33:5"
+        },
+        {
+          "line": 258,
+          "value": "effect:BALL:FIRE:2"
+        },
+        {
+          "line": 259,
+          "value": "dice:$B"
+        },
+        {
+          "line": 260,
+          "value": "expr:B:PLAYER_LEVEL:* 2"
+        },
+        {
+          "line": 261,
+          "value": "desc:Shoots a radius-2 fire ball."
+        }
+      ],
+      "effects": [
+        {
+          "at": 258,
+          "raw": [
+            "effect:BALL:FIRE:2",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 2"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L257-L261",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L206-L208",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Attacks and Knowledge:Recharging",
+      "class": "Mage",
+      "book": "Attacks and Knowledge",
+      "book_header_line": 263,
+      "realm": "arcane",
+      "native_display_name": "Recharging",
+      "title": "Recharging (Mage)",
+      "wp_id": 5004,
+      "slug": "mage-attacks-and-knowledge-recharging",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        267,
+        274
+      ],
+      "level": 5,
+      "mana": 5,
+      "base_failure": 28,
+      "first_success_experience_coefficient": 6,
+      "directives": [
+        {
+          "line": 267,
+          "value": "spell:Recharging:5:5:28:6"
+        },
+        {
+          "line": 268,
+          "value": "effect:RECHARGE"
+        },
+        {
+          "line": 269,
+          "value": "dice:$B"
+        },
+        {
+          "line": 270,
+          "value": "expr:B:PLAYER_LEVEL:/ 8 + 6"
+        },
+        {
+          "line": 271,
+          "value": "desc:Adds charges to a stack of wands or staves."
+        },
+        {
+          "line": 272,
+          "value": "desc:  Chance of success and number of charges gained increase with your"
+        },
+        {
+          "line": 273,
+          "value": "desc: level and decrease with level of wand or staff and number of charges."
+        },
+        {
+          "line": 274,
+          "value": "desc:  A failed attempt to recharge destroys one wand or staff from the stack."
+        }
+      ],
+      "effects": [
+        {
+          "at": 268,
+          "raw": [
+            "effect:RECHARGE",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:/ 8 + 6"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L267-L274",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L263-L265",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2127-L2198",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Attacks and Knowledge:Identify Rune",
+      "class": "Mage",
+      "book": "Attacks and Knowledge",
+      "book_header_line": 263,
+      "realm": "arcane",
+      "native_display_name": "Identify Rune",
+      "title": "Identify Rune (Mage)",
+      "wp_id": 5008,
+      "slug": "mage-attacks-and-knowledge-identify-rune",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        276,
+        278
+      ],
+      "level": 8,
+      "mana": 7,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 276,
+          "value": "spell:Identify Rune:8:7:25:8"
+        },
+        {
+          "line": 277,
+          "value": "effect:IDENTIFY"
+        },
+        {
+          "line": 278,
+          "value": "desc:Reveals an unknown rune on an object."
+        }
+      ],
+      "effects": [
+        {
+          "at": 277,
+          "raw": [
+            "effect:IDENTIFY"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L276-L278",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L263-L265",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Attacks and Knowledge:Treasure Detection",
+      "class": "Mage",
+      "book": "Attacks and Knowledge",
+      "book_header_line": 263,
+      "realm": "arcane",
+      "native_display_name": "Treasure Detection",
+      "title": "Treasure Detection (Mage)",
+      "wp_id": 5007,
+      "slug": "mage-attacks-and-knowledge-treasure-detection",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        280,
+        287
+      ],
+      "level": 10,
+      "mana": 3,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 280,
+          "value": "spell:Treasure Detection:10:3:60:5"
+        },
+        {
+          "line": 281,
+          "value": "effect:DETECT_ORE"
+        },
+        {
+          "line": 282,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 283,
+          "value": "effect:SENSE_GOLD"
+        },
+        {
+          "line": 284,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 285,
+          "value": "effect:SENSE_OBJECTS"
+        },
+        {
+          "line": 286,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 287,
+          "value": "desc:Detects gold and senses objects in the immediate area."
+        }
+      ],
+      "effects": [
+        {
+          "at": 281,
+          "raw": [
+            "effect:DETECT_ORE",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 283,
+          "raw": [
+            "effect:SENSE_GOLD",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 285,
+          "raw": [
+            "effect:SENSE_OBJECTS",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L280-L287",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L263-L265",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Attacks and Knowledge:Frost Bolt",
+      "class": "Mage",
+      "book": "Attacks and Knowledge",
+      "book_header_line": 263,
+      "realm": "arcane",
+      "native_display_name": "Frost Bolt",
+      "title": "Frost Bolt (Mage)",
+      "wp_id": 5010,
+      "slug": "mage-attacks-and-knowledge-frost-bolt",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        289,
+        296
+      ],
+      "level": 13,
+      "mana": 5,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 6,
+      "directives": [
+        {
+          "line": 289,
+          "value": "spell:Frost Bolt:13:5:40:6"
+        },
+        {
+          "line": 290,
+          "value": "effect:BOLT_OR_BEAM:COLD"
+        },
+        {
+          "line": 291,
+          "value": "dice:$Dd8"
+        },
+        {
+          "line": 292,
+          "value": "expr:D:PLAYER_LEVEL:- 5 / 3 + 6"
+        },
+        {
+          "line": 293,
+          "value": "desc:Shoots a bolt of frost that always hits its target."
+        },
+        {
+          "line": 294,
+          "value": "desc:  Sometimes a beam is fired instead that hurts each monster"
+        },
+        {
+          "line": 295,
+          "value": "desc: in its path."
+        },
+        {
+          "line": 296,
+          "value": "desc:  The chance to get a beam goes up with your character level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 290,
+          "raw": [
+            "effect:BOLT_OR_BEAM:COLD",
+            "dice:$Dd8",
+            "expr:D:PLAYER_LEVEL:- 5 / 3 + 6"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L289-L296",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L263-L265",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L158-L166",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Attacks and Knowledge:Reveal Monsters",
+      "class": "Mage",
+      "book": "Attacks and Knowledge",
+      "book_header_line": 263,
+      "realm": "arcane",
+      "native_display_name": "Reveal Monsters",
+      "title": "Reveal Monsters (Mage)",
+      "wp_id": 5011,
+      "slug": "mage-attacks-and-knowledge-reveal-monsters",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        298,
+        303
+      ],
+      "level": 15,
+      "mana": 6,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 298,
+          "value": "spell:Reveal Monsters:15:6:40:8"
+        },
+        {
+          "line": 299,
+          "value": "effect:DETECT_INVISIBLE_MONSTERS"
+        },
+        {
+          "line": 300,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 301,
+          "value": "effect:DETECT_VISIBLE_MONSTERS"
+        },
+        {
+          "line": 302,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 303,
+          "value": "desc:Detects all monsters in the immediate area, for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 299,
+          "raw": [
+            "effect:DETECT_INVISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 301,
+          "raw": [
+            "effect:DETECT_VISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L298-L303",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L263-L265",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1846-L1893",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Attacks and Knowledge:Acid Spray",
+      "class": "Mage",
+      "book": "Attacks and Knowledge",
+      "book_header_line": 263,
+      "realm": "arcane",
+      "native_display_name": "Acid Spray",
+      "title": "Acid Spray (Mage)",
+      "wp_id": 5009,
+      "slug": "mage-attacks-and-knowledge-acid-spray",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        305,
+        309
+      ],
+      "level": 20,
+      "mana": 5,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 12,
+      "directives": [
+        {
+          "line": 305,
+          "value": "spell:Acid Spray:20:5:30:12"
+        },
+        {
+          "line": 306,
+          "value": "effect:ARC:ACID:10:60"
+        },
+        {
+          "line": 307,
+          "value": "dice:$Dd8"
+        },
+        {
+          "line": 308,
+          "value": "expr:D:PLAYER_LEVEL:/ 2"
+        },
+        {
+          "line": 309,
+          "value": "desc:Sprays acid in a 60-degree cone, hitting all monsters up to 10 grids away."
+        }
+      ],
+      "effects": [
+        {
+          "at": 306,
+          "raw": [
+            "effect:ARC:ACID:10:60",
+            "dice:$Dd8",
+            "expr:D:PLAYER_LEVEL:/ 2"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L305-L309",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L263-L265",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Magical Defences:Disable Traps, Destroy Doors",
+      "class": "Mage",
+      "book": "Magical Defences",
+      "book_header_line": 311,
+      "realm": "arcane",
+      "native_display_name": "Disable Traps, Destroy Doors",
+      "title": "Disable Traps, Destroy Doors (Mage)",
+      "wp_id": 5013,
+      "slug": "mage-magical-defences-disable-traps-destroy-doors",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        315,
+        318
+      ],
+      "level": 5,
+      "mana": 5,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 6,
+      "directives": [
+        {
+          "line": 315,
+          "value": "spell:Disable Traps, Destroy Doors:5:5:30:6"
+        },
+        {
+          "line": 316,
+          "value": "effect:TOUCH:KILL_DOOR"
+        },
+        {
+          "line": 317,
+          "value": "effect:TOUCH:KILL_TRAP"
+        },
+        {
+          "line": 318,
+          "value": "desc:Disables traps and destroys doors within a 1-square radius of you."
+        }
+      ],
+      "effects": [
+        {
+          "at": 316,
+          "raw": [
+            "effect:TOUCH:KILL_DOOR"
+          ]
+        },
+        {
+          "at": 317,
+          "raw": [
+            "effect:TOUCH:KILL_TRAP"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L315-L318",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L311-L313",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Magical Defences:Teleport Self",
+      "class": "Mage",
+      "book": "Magical Defences",
+      "book_header_line": 311,
+      "realm": "arcane",
+      "native_display_name": "Teleport Self",
+      "title": "Teleport Self (Mage)",
+      "wp_id": 5012,
+      "slug": "mage-magical-defences-teleport-self",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        320,
+        324
+      ],
+      "level": 7,
+      "mana": 6,
+      "base_failure": 35,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 320,
+          "value": "spell:Teleport Self:7:6:35:5"
+        },
+        {
+          "line": 321,
+          "value": "effect:TELEPORT"
+        },
+        {
+          "line": 322,
+          "value": "dice:M$M"
+        },
+        {
+          "line": 323,
+          "value": "expr:M:PLAYER_LEVEL:* 9 / 5"
+        },
+        {
+          "line": 324,
+          "value": "desc:Teleports you randomly within the current level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 321,
+          "raw": [
+            "effect:TELEPORT",
+            "dice:M$M",
+            "expr:M:PLAYER_LEVEL:* 9 / 5"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L320-L324",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L311-L313",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2506-L2612",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Magical Defences:Teleport Other",
+      "class": "Mage",
+      "book": "Magical Defences",
+      "book_header_line": 311,
+      "realm": "arcane",
+      "native_display_name": "Teleport Other",
+      "title": "Teleport Other (Mage)",
+      "wp_id": 5014,
+      "slug": "mage-magical-defences-teleport-other",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        326,
+        331
+      ],
+      "level": 15,
+      "mana": 10,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 12,
+      "directives": [
+        {
+          "line": 326,
+          "value": "spell:Teleport Other:15:10:30:12"
+        },
+        {
+          "line": 327,
+          "value": "effect:BOLT_STATUS:AWAY_ALL"
+        },
+        {
+          "line": 328,
+          "value": "dice:$B"
+        },
+        {
+          "line": 329,
+          "value": "expr:B:PLAYER_LEVEL:* 3"
+        },
+        {
+          "line": 330,
+          "value": "desc:Produces a bolt that teleports away the first monster in its path."
+        },
+        {
+          "line": 331,
+          "value": "desc:  Distance teleported increases with player level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 327,
+          "raw": [
+            "effect:BOLT_STATUS:AWAY_ALL",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 3"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L326-L331",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L311-L313",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Magical Defences:Resistance",
+      "class": "Mage",
+      "book": "Magical Defences",
+      "book_header_line": 311,
+      "realm": "arcane",
+      "native_display_name": "Resistance",
+      "title": "Resistance (Mage)",
+      "wp_id": 5047,
+      "slug": "mage-magical-defences-resistance",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        333,
+        341
+      ],
+      "level": 20,
+      "mana": 20,
+      "base_failure": 65,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 333,
+          "value": "spell:Resistance:20:20:65:20"
+        },
+        {
+          "line": 334,
+          "value": "effect:SET_VALUE"
+        },
+        {
+          "line": 335,
+          "value": "dice:20+d20"
+        },
+        {
+          "line": 336,
+          "value": "effect:TIMED_INC:OPP_ACID"
+        },
+        {
+          "line": 337,
+          "value": "effect:TIMED_INC:OPP_ELEC"
+        },
+        {
+          "line": 338,
+          "value": "effect:TIMED_INC:OPP_COLD"
+        },
+        {
+          "line": 339,
+          "value": "effect:TIMED_INC:OPP_FIRE"
+        },
+        {
+          "line": 340,
+          "value": "effect:CLEAR_VALUE"
+        },
+        {
+          "line": 341,
+          "value": "desc:Grants you resistance to acid, cold, fire and lightning for 20+1d20 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 334,
+          "raw": [
+            "effect:SET_VALUE",
+            "dice:20+d20"
+          ]
+        },
+        {
+          "at": 336,
+          "raw": [
+            "effect:TIMED_INC:OPP_ACID"
+          ]
+        },
+        {
+          "at": 337,
+          "raw": [
+            "effect:TIMED_INC:OPP_ELEC"
+          ]
+        },
+        {
+          "at": 338,
+          "raw": [
+            "effect:TIMED_INC:OPP_COLD"
+          ]
+        },
+        {
+          "at": 339,
+          "raw": [
+            "effect:TIMED_INC:OPP_FIRE"
+          ]
+        },
+        {
+          "at": 340,
+          "raw": [
+            "effect:CLEAR_VALUE"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L333-L341",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L311-L313",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L3604-L3623",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Magical Defences:Tap Magical Energy",
+      "class": "Mage",
+      "book": "Magical Defences",
+      "book_header_line": 311,
+      "realm": "arcane",
+      "native_display_name": "Tap Magical Energy",
+      "title": "Tap Magical Energy (Mage)",
+      "wp_id": 5046,
+      "slug": "mage-magical-defences-tap-magical-energy",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        343,
+        345
+      ],
+      "level": 22,
+      "mana": 2,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 12,
+      "directives": [
+        {
+          "line": 343,
+          "value": "spell:Tap Magical Energy:22:2:30:12"
+        },
+        {
+          "line": 344,
+          "value": "effect:TAP_DEVICE"
+        },
+        {
+          "line": 345,
+          "value": "desc:Turns wand or staff energy into mana; tapping stuns the player briefly."
+        }
+      ],
+      "effects": [
+        {
+          "at": 344,
+          "raw": [
+            "effect:TAP_DEVICE"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L343-L345",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L311-L313",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L3366-L3432",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Magical Defences:Mana Channel",
+      "class": "Mage",
+      "book": "Magical Defences",
+      "book_header_line": 311,
+      "realm": "arcane",
+      "native_display_name": "Mana Channel",
+      "title": "Mana Channel (Mage)",
+      "wp_id": 5048,
+      "slug": "mage-magical-defences-mana-channel",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        347,
+        350
+      ],
+      "level": 25,
+      "mana": 10,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 347,
+          "value": "spell:Mana Channel:25:10:50:20"
+        },
+        {
+          "line": 348,
+          "value": "effect:TIMED_INC:FASTCAST"
+        },
+        {
+          "line": 349,
+          "value": "dice:5+1d5"
+        },
+        {
+          "line": 350,
+          "value": "desc:Increases spellcasting speed by 33% for 5+1d5 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 348,
+          "raw": [
+            "effect:TIMED_INC:FASTCAST",
+            "dice:5+1d5"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L347-L350",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L311-L313",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Arcane Control:Door Creation",
+      "class": "Mage",
+      "book": "Arcane Control",
+      "book_header_line": 352,
+      "realm": "arcane",
+      "native_display_name": "Door Creation",
+      "title": "Door Creation (Mage)",
+      "wp_id": 5052,
+      "slug": "mage-arcane-control-door-creation",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        356,
+        359
+      ],
+      "level": 13,
+      "mana": 9,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 12,
+      "directives": [
+        {
+          "line": 356,
+          "value": "spell:Door Creation:13:9:40:12"
+        },
+        {
+          "line": 357,
+          "value": "effect:TOUCH:MAKE_DOOR"
+        },
+        {
+          "line": 358,
+          "value": "desc:A door is created on each empty floor space that is directly"
+        },
+        {
+          "line": 359,
+          "value": "desc: adjacent to you.  These doors are closed, but not locked."
+        }
+      ],
+      "effects": [
+        {
+          "at": 357,
+          "raw": [
+            "effect:TOUCH:MAKE_DOOR"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L356-L359",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L352-L354",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Arcane Control:Mana Bolt",
+      "class": "Mage",
+      "book": "Arcane Control",
+      "book_header_line": 352,
+      "realm": "arcane",
+      "native_display_name": "Mana Bolt",
+      "title": "Mana Bolt (Mage)",
+      "wp_id": 5051,
+      "slug": "mage-arcane-control-mana-bolt",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        361,
+        369
+      ],
+      "level": 25,
+      "mana": 8,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 30,
+      "directives": [
+        {
+          "line": 361,
+          "value": "spell:Mana Bolt:25:8:60:30"
+        },
+        {
+          "line": 362,
+          "value": "effect:BOLT_OR_BEAM:MISSILE"
+        },
+        {
+          "line": 363,
+          "value": "dice:$Dd8"
+        },
+        {
+          "line": 364,
+          "value": "expr:D:PLAYER_LEVEL:- 10"
+        },
+        {
+          "line": 365,
+          "value": "desc:Fires a magic missile that always hits its target and does"
+        },
+        {
+          "line": 366,
+          "value": "desc: unresistable damage."
+        },
+        {
+          "line": 367,
+          "value": "desc:  Sometimes a beam is fired instead that hurts each monster"
+        },
+        {
+          "line": 368,
+          "value": "desc: in its path."
+        },
+        {
+          "line": 369,
+          "value": "desc:  The chance to get a beam goes up with your character level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 362,
+          "raw": [
+            "effect:BOLT_OR_BEAM:MISSILE",
+            "dice:$Dd8",
+            "expr:D:PLAYER_LEVEL:- 10"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L361-L369",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L352-L354",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L158-L166",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Arcane Control:Teleport Level",
+      "class": "Mage",
+      "book": "Arcane Control",
+      "book_header_line": 352,
+      "realm": "arcane",
+      "native_display_name": "Teleport Level",
+      "title": "Teleport Level (Mage)",
+      "wp_id": 5050,
+      "slug": "mage-arcane-control-teleport-level",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        371,
+        374
+      ],
+      "level": 28,
+      "mana": 17,
+      "base_failure": 65,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 371,
+          "value": "spell:Teleport Level:28:17:65:20"
+        },
+        {
+          "line": 372,
+          "value": "effect:TELEPORT_LEVEL"
+        },
+        {
+          "line": 373,
+          "value": "desc:Teleports you 1 level up or 1 level down (chosen at random)."
+        },
+        {
+          "line": 374,
+          "value": "desc:  This spell may have no effect when the forced descent option is set."
+        }
+      ],
+      "effects": [
+        {
+          "at": 372,
+          "raw": [
+            "effect:TELEPORT_LEVEL"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L371-L374",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L352-L354",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2830-L2936",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Arcane Control:Detection",
+      "class": "Mage",
+      "book": "Arcane Control",
+      "book_header_line": 352,
+      "realm": "arcane",
+      "native_display_name": "Detection",
+      "title": "Detection (Mage)",
+      "wp_id": 5053,
+      "slug": "mage-arcane-control-detection",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        376,
+        394
+      ],
+      "level": 30,
+      "mana": 10,
+      "base_failure": 70,
+      "first_success_experience_coefficient": 30,
+      "directives": [
+        {
+          "line": 376,
+          "value": "spell:Detection:30:10:70:30"
+        },
+        {
+          "line": 377,
+          "value": "effect:DETECT_TRAPS"
+        },
+        {
+          "line": 378,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 379,
+          "value": "effect:DETECT_DOORS"
+        },
+        {
+          "line": 380,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 381,
+          "value": "effect:DETECT_STAIRS"
+        },
+        {
+          "line": 382,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 383,
+          "value": "effect:DETECT_ORE"
+        },
+        {
+          "line": 384,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 385,
+          "value": "effect:SENSE_GOLD"
+        },
+        {
+          "line": 386,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 387,
+          "value": "effect:SENSE_OBJECTS"
+        },
+        {
+          "line": 388,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 389,
+          "value": "effect:DETECT_INVISIBLE_MONSTERS"
+        },
+        {
+          "line": 390,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 391,
+          "value": "effect:DETECT_VISIBLE_MONSTERS"
+        },
+        {
+          "line": 392,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 393,
+          "value": "desc:Detects all traps, doors, stairs, treasure, objects and monsters in the"
+        },
+        {
+          "line": 394,
+          "value": "desc: immediate area."
+        }
+      ],
+      "effects": [
+        {
+          "at": 377,
+          "raw": [
+            "effect:DETECT_TRAPS",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 379,
+          "raw": [
+            "effect:DETECT_DOORS",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 381,
+          "raw": [
+            "effect:DETECT_STAIRS",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 383,
+          "raw": [
+            "effect:DETECT_ORE",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 385,
+          "raw": [
+            "effect:SENSE_GOLD",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 387,
+          "raw": [
+            "effect:SENSE_OBJECTS",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 389,
+          "raw": [
+            "effect:DETECT_INVISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ]
+        },
+        {
+          "at": 391,
+          "raw": [
+            "effect:DETECT_VISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L376-L394",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L352-L354",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1846-L1893",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Mage:Arcane Control:Dimension Door",
+      "class": "Mage",
+      "book": "Arcane Control",
+      "book_header_line": 352,
+      "realm": "arcane",
+      "native_display_name": "Dimension Door",
+      "title": "Dimension Door (Mage)",
+      "wp_id": 5049,
+      "slug": "mage-arcane-control-dimension-door",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        396,
+        398
+      ],
+      "level": 35,
+      "mana": 30,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 40,
+      "directives": [
+        {
+          "line": 396,
+          "value": "spell:Dimension Door:35:30:80:40"
+        },
+        {
+          "line": 397,
+          "value": "effect:TELEPORT_TO"
+        },
+        {
+          "line": 398,
+          "value": "desc:Teleports you to (or near to) a square of your choice."
+        }
+      ],
+      "effects": [
+        {
+          "at": 397,
+          "raw": [
+            "effect:TELEPORT_TO"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L396-L398",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L352-L354",
+          "Pinned native source"
+        ],
+        [
+          "src/init.c#L4107-L4120",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L2699-L2817",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}

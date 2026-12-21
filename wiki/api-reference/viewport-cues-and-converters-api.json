@@ -1,0 +1,1640 @@
+{
+  "source_commit": "c7ee6b21751692985d719575a824b33fcbda818d",
+  "verified_commit": "c7ee6b21751692985d719575a824b33fcbda818d",
+  "scope": "GameDetails, viewport and targeting enums, and the concrete expression conversions. Enum values are recorded exactly, and alias Default is counted as a declaration, not a different runtime behavior.",
+  "wordpress_parent": 4613,
+  "verification": "Exact QA edit block markup and rendered declarations/source links; matching hierarchy, template and draft status; index and scoped sidebar verified. No playback or gameplay testing.",
+  "types": [
+    {
+      "title": "GameDetails",
+      "slug": "game-details",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "kind": "Class",
+      "summary": "Carries additional character details that can be stored alongside game data.",
+      "remarks": "A mutable data holder, not the serialized game state or replay log. The class declares CharacterName and Comments as non-nullable strings, but supplies no constructor defaults or runtime null check. This declaration does not define who populates each field or in what format.",
+      "source": "AngbandOS.Interface/GameDetails.cs",
+      "source_blob": "0f2cad3436bbf9907ed57149b2dbd7cd64d0f48b",
+      "decl": "public class GameDetails",
+      "at": "AngbandOS.Interface/GameDetails.cs#L6",
+      "members": [
+        {
+          "title": "Level",
+          "description": "Integer character level.",
+          "anchor": "level",
+          "signature": "public int Level { get; set; }",
+          "line": 8,
+          "source": "AngbandOS.Interface/GameDetails.cs#L8"
+        },
+        {
+          "title": "Gold",
+          "description": "Integer amount of gold recorded with the character.",
+          "anchor": "gold",
+          "signature": "public int Gold { get; set; }",
+          "line": 9,
+          "source": "AngbandOS.Interface/GameDetails.cs#L9"
+        },
+        {
+          "title": "CharacterName",
+          "description": "Character name supplied by the caller.",
+          "anchor": "charactername",
+          "signature": "public string CharacterName { get; set; }",
+          "line": 10,
+          "source": "AngbandOS.Interface/GameDetails.cs#L10"
+        },
+        {
+          "title": "Comments",
+          "description": "Free-form comment field supplied by the caller; no format is enforced here.",
+          "anchor": "comments",
+          "signature": "public string Comments { get; set; }",
+          "line": 11,
+          "source": "AngbandOS.Interface/GameDetails.cs#L11"
+        },
+        {
+          "title": "IsDead",
+          "description": "Whether these character details represent a dead character.",
+          "anchor": "isdead",
+          "signature": "public bool IsDead { get; set; }",
+          "line": 12,
+          "source": "AngbandOS.Interface/GameDetails.cs#L12"
+        }
+      ],
+      "refs": [],
+      "see": [
+        [
+          4789,
+          "GameResults"
+        ],
+        [
+          4790,
+          "GameReplayDetails"
+        ]
+      ],
+      "target": "net6.0",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › GameDetails\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Carries additional character details that can be stored alongside game data.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class GameDetails</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#level\">Level</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#gold\">Gold</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#charactername\">CharacterName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#comments\">Comments</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isdead\">IsDead</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"level\"} -->\n<h3 class=\"wp-block-heading\" id=\"level\">Level</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public int Level { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Integer character level.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/GameDetails.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"gold\"} -->\n<h3 class=\"wp-block-heading\" id=\"gold\">Gold</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public int Gold { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Integer amount of gold recorded with the character.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/GameDetails.cs#L9\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"charactername\"} -->\n<h3 class=\"wp-block-heading\" id=\"charactername\">CharacterName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public string CharacterName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Character name supplied by the caller.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/GameDetails.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"comments\"} -->\n<h3 class=\"wp-block-heading\" id=\"comments\">Comments</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public string Comments { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Free-form comment field supplied by the caller; no format is enforced here.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/GameDetails.cs#L11\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isdead\"} -->\n<h3 class=\"wp-block-heading\" id=\"isdead\">IsDead</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public bool IsDead { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Whether these character details represent a dead character.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/GameDetails.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A mutable data holder, not the serialized game state or replay log. The class declares CharacterName and Comments as non-nullable strings, but supplies no constructor defaults or runtime null check. This declaration does not define who populates each field or in what format.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4789&amp;preview=true\">GameResults</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4790&amp;preview=true\">GameReplayDetails</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/GameDetails.cs#L6\">GameDetails declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/c7ee6b21751692985d719575a824b33fcbda818d\">c7ee6b2</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5054,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "BackgroundImageEnum",
+      "slug": "background-image-enum",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "kind": "Enum",
+      "summary": "Selects the background identifier passed to IViewPort.SetBackground.",
+      "remarks": "The engine forwards the identifier to the current viewport. What image is displayed, or whether a specific background is implemented, depends on that client. None is the declared zero member.",
+      "source": "AngbandOS.Interface/BackgroundImageEnum.cs",
+      "source_blob": "d9ce310afd3b84f70ed776425751434087a69f72",
+      "decl": "public enum BackgroundImageEnum",
+      "at": "AngbandOS.Interface/BackgroundImageEnum.cs#L3",
+      "members": [
+        {
+          "title": "None",
+          "signature": "None",
+          "value": 0,
+          "anchor": "none",
+          "line": 5,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L5"
+        },
+        {
+          "title": "Splash",
+          "signature": "Splash",
+          "value": 1,
+          "anchor": "splash",
+          "line": 6,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L6"
+        },
+        {
+          "title": "Normal",
+          "signature": "Normal",
+          "value": 2,
+          "anchor": "normal",
+          "line": 7,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L7"
+        },
+        {
+          "title": "Overhead",
+          "signature": "Overhead",
+          "value": 3,
+          "anchor": "overhead",
+          "line": 8,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L8"
+        },
+        {
+          "title": "Paper",
+          "signature": "Paper",
+          "value": 4,
+          "anchor": "paper",
+          "line": 9,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L9"
+        },
+        {
+          "title": "Menu",
+          "signature": "Menu",
+          "value": 5,
+          "anchor": "menu",
+          "line": 10,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L10"
+        },
+        {
+          "title": "Tomb",
+          "signature": "Tomb",
+          "value": 6,
+          "anchor": "tomb",
+          "line": 11,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L11"
+        },
+        {
+          "title": "Crown",
+          "signature": "Crown",
+          "value": 7,
+          "anchor": "crown",
+          "line": 12,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L12"
+        },
+        {
+          "title": "Sunset",
+          "signature": "Sunset",
+          "value": 8,
+          "anchor": "sunset",
+          "line": 13,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L13"
+        },
+        {
+          "title": "Map",
+          "signature": "Map",
+          "value": 9,
+          "anchor": "map",
+          "line": 14,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L14"
+        },
+        {
+          "title": "Options",
+          "signature": "Options",
+          "value": 10,
+          "anchor": "options",
+          "line": 15,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L15"
+        },
+        {
+          "title": "WildMap",
+          "signature": "WildMap",
+          "value": 11,
+          "anchor": "wildmap",
+          "line": 16,
+          "source": "AngbandOS.Interface/BackgroundImageEnum.cs#L16"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Interface/IViewPort.cs#L29-L35",
+          "Viewport background method"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L10334-L10337",
+          "Engine forwarding"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L836-L860",
+          "Game-over and victory uses"
+        ]
+      ],
+      "see": [
+        [
+          4625,
+          "IViewPort"
+        ]
+      ],
+      "target": "net6.0",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › BackgroundImageEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Selects the background identifier passed to IViewPort.SetBackground.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum BackgroundImageEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Enum</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>C# Member</th><th>Value</th></tr></thead><tbody><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L5\">None</a></code></td><td>0</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L6\">Splash</a></code></td><td>1</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L7\">Normal</a></code></td><td>2</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L8\">Overhead</a></code></td><td>3</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L9\">Paper</a></code></td><td>4</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L10\">Menu</a></code></td><td>5</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L11\">Tomb</a></code></td><td>6</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L12\">Crown</a></code></td><td>7</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L13\">Sunset</a></code></td><td>8</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L14\">Map</a></code></td><td>9</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L15\">Options</a></code></td><td>10</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L16\">WildMap</a></code></td><td>11</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The engine forwards the identifier to the current viewport. What image is displayed, or whether a specific background is implemented, depends on that client. None is the declared zero member.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4625&amp;preview=true\">IViewPort</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/BackgroundImageEnum.cs#L3\">BackgroundImageEnum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/IViewPort.cs#L29-L35\">Viewport background method</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core/Game.cs#L10334-L10337\">Engine forwarding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core/Game.cs#L836-L860\">Game-over and victory uses</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/c7ee6b21751692985d719575a824b33fcbda818d\">c7ee6b2</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5056,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "MusicTrackEnum",
+      "slug": "music-track-enum",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "kind": "Enum",
+      "summary": "Selects a music track or scene cue for IViewPort.PlayMusic.",
+      "remarks": "None is the zero member. The engine forwards the cue; this enum does not bundle audio files, map them to paths, or guarantee playback in every client.",
+      "source": "AngbandOS.Interface/MusicTrackEnum.cs",
+      "source_blob": "307a1035a02e616474bec15d7c680765b8ac7deb",
+      "decl": "public enum MusicTrackEnum",
+      "at": "AngbandOS.Interface/MusicTrackEnum.cs#L3",
+      "members": [
+        {
+          "title": "None",
+          "signature": "None",
+          "value": 0,
+          "anchor": "none",
+          "line": 5,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L5"
+        },
+        {
+          "title": "Menu",
+          "signature": "Menu",
+          "value": 1,
+          "anchor": "menu",
+          "line": 6,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L6"
+        },
+        {
+          "title": "Chargen",
+          "signature": "Chargen",
+          "value": 2,
+          "anchor": "chargen",
+          "line": 7,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L7"
+        },
+        {
+          "title": "Wilderness",
+          "signature": "Wilderness",
+          "value": 3,
+          "anchor": "wilderness",
+          "line": 8,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L8"
+        },
+        {
+          "title": "Town",
+          "signature": "Town",
+          "value": 4,
+          "anchor": "town",
+          "line": 9,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L9"
+        },
+        {
+          "title": "Dungeon",
+          "signature": "Dungeon",
+          "value": 5,
+          "anchor": "dungeon",
+          "line": 10,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L10"
+        },
+        {
+          "title": "QuestLevel",
+          "signature": "QuestLevel",
+          "value": 6,
+          "anchor": "questlevel",
+          "line": 11,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L11"
+        },
+        {
+          "title": "Victory",
+          "signature": "Victory",
+          "value": 7,
+          "anchor": "victory",
+          "line": 12,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L12"
+        },
+        {
+          "title": "Death",
+          "signature": "Death",
+          "value": 8,
+          "anchor": "death",
+          "line": 13,
+          "source": "AngbandOS.Interface/MusicTrackEnum.cs#L13"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Interface/IViewPort.cs#L41-L45",
+          "Viewport music method"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L10215-L10218",
+          "Engine forwarding"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L5405-L5427",
+          "Scene-based track selection"
+        ]
+      ],
+      "see": [
+        [
+          4625,
+          "IViewPort"
+        ]
+      ],
+      "target": "net6.0",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MusicTrackEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Selects a music track or scene cue for IViewPort.PlayMusic.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum MusicTrackEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Enum</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>C# Member</th><th>Value</th></tr></thead><tbody><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L5\">None</a></code></td><td>0</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L6\">Menu</a></code></td><td>1</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L7\">Chargen</a></code></td><td>2</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L8\">Wilderness</a></code></td><td>3</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L9\">Town</a></code></td><td>4</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L10\">Dungeon</a></code></td><td>5</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L11\">QuestLevel</a></code></td><td>6</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L12\">Victory</a></code></td><td>7</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L13\">Death</a></code></td><td>8</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>None is the zero member. The engine forwards the cue; this enum does not bundle audio files, map them to paths, or guarantee playback in every client.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4625&amp;preview=true\">IViewPort</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/MusicTrackEnum.cs#L3\">MusicTrackEnum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/IViewPort.cs#L41-L45\">Viewport music method</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core/Game.cs#L10215-L10218\">Engine forwarding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core/Game.cs#L5405-L5427\">Scene-based track selection</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/c7ee6b21751692985d719575a824b33fcbda818d\">c7ee6b2</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5055,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "SoundEffectEnum",
+      "slug": "sound-effect-enum",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "kind": "Enum",
+      "summary": "Identifies sound-event cues sent to the viewport.",
+      "remarks": "The enum explicitly assigns 126 values from 0 through 125. The engine forwards the identifier to the viewport, which decides how or whether to play it. The identifier Playerconfused is spelled with a lowercase c in the source.",
+      "source": "AngbandOS.Interface/SoundEffectEnum.cs",
+      "source_blob": "79b3df3917d76a266d8e253dca654ef2abce16db",
+      "decl": "public enum SoundEffectEnum",
+      "at": "AngbandOS.Interface/SoundEffectEnum.cs#L3",
+      "members": [
+        {
+          "title": "EnterTownDay",
+          "signature": "EnterTownDay = 0",
+          "value": 0,
+          "anchor": "entertownday",
+          "line": 5,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L5"
+        },
+        {
+          "title": "EnterTownNight",
+          "signature": "EnterTownNight = 1",
+          "value": 1,
+          "anchor": "entertownnight",
+          "line": 6,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L6"
+        },
+        {
+          "title": "EnterDungeon1",
+          "signature": "EnterDungeon1 = 2",
+          "value": 2,
+          "anchor": "enterdungeon1",
+          "line": 7,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L7"
+        },
+        {
+          "title": "EnterDungeon2",
+          "signature": "EnterDungeon2 = 3",
+          "value": 3,
+          "anchor": "enterdungeon2",
+          "line": 8,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L8"
+        },
+        {
+          "title": "EnterDungeon3",
+          "signature": "EnterDungeon3 = 4",
+          "value": 4,
+          "anchor": "enterdungeon3",
+          "line": 9,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L9"
+        },
+        {
+          "title": "EnterDungeon4",
+          "signature": "EnterDungeon4 = 5",
+          "value": 5,
+          "anchor": "enterdungeon4",
+          "line": 10,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L10"
+        },
+        {
+          "title": "EnterDungeon5",
+          "signature": "EnterDungeon5 = 6",
+          "value": 6,
+          "anchor": "enterdungeon5",
+          "line": 11,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L11"
+        },
+        {
+          "title": "StoreSoldWorthless",
+          "signature": "StoreSoldWorthless = 7",
+          "value": 7,
+          "anchor": "storesoldworthless",
+          "line": 12,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L12"
+        },
+        {
+          "title": "StoreSoldBargain",
+          "signature": "StoreSoldBargain = 8",
+          "value": 8,
+          "anchor": "storesoldbargain",
+          "line": 13,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L13"
+        },
+        {
+          "title": "StoreSoldCheaply",
+          "signature": "StoreSoldCheaply = 9",
+          "value": 9,
+          "anchor": "storesoldcheaply",
+          "line": 14,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L14"
+        },
+        {
+          "title": "StoreSoldExtraCheaply",
+          "signature": "StoreSoldExtraCheaply = 10",
+          "value": 10,
+          "anchor": "storesoldextracheaply",
+          "line": 15,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L15"
+        },
+        {
+          "title": "StoreTransaction",
+          "signature": "StoreTransaction = 11",
+          "value": 11,
+          "anchor": "storetransaction",
+          "line": 16,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L16"
+        },
+        {
+          "title": "EnterStore",
+          "signature": "EnterStore = 12",
+          "value": 12,
+          "anchor": "enterstore",
+          "line": 17,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L17"
+        },
+        {
+          "title": "LeaveStore",
+          "signature": "LeaveStore = 13",
+          "value": 13,
+          "anchor": "leavestore",
+          "line": 18,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L18"
+        },
+        {
+          "title": "MeleeHit",
+          "signature": "MeleeHit = 14",
+          "value": 14,
+          "anchor": "meleehit",
+          "line": 19,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L19"
+        },
+        {
+          "title": "HitGood",
+          "signature": "HitGood = 15",
+          "value": 15,
+          "anchor": "hitgood",
+          "line": 20,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L20"
+        },
+        {
+          "title": "HitGreat",
+          "signature": "HitGreat = 16",
+          "value": 16,
+          "anchor": "hitgreat",
+          "line": 21,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L21"
+        },
+        {
+          "title": "HitSuperb",
+          "signature": "HitSuperb = 17",
+          "value": 17,
+          "anchor": "hitsuperb",
+          "line": 22,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L22"
+        },
+        {
+          "title": "HitHiGreat",
+          "signature": "HitHiGreat = 18",
+          "value": 18,
+          "anchor": "hithigreat",
+          "line": 23,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L23"
+        },
+        {
+          "title": "HitHiSuperb",
+          "signature": "HitHiSuperb = 19",
+          "value": 19,
+          "anchor": "hithisuperb",
+          "line": 24,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L24"
+        },
+        {
+          "title": "Miss",
+          "signature": "Miss = 20",
+          "value": 20,
+          "anchor": "miss",
+          "line": 25,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L25"
+        },
+        {
+          "title": "Shoot",
+          "signature": "Shoot = 21",
+          "value": 21,
+          "anchor": "shoot",
+          "line": 26,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L26"
+        },
+        {
+          "title": "RangedHit",
+          "signature": "RangedHit = 22",
+          "value": 22,
+          "anchor": "rangedhit",
+          "line": 27,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L27"
+        },
+        {
+          "title": "HealthWarning",
+          "signature": "HealthWarning = 23",
+          "value": 23,
+          "anchor": "healthwarning",
+          "line": 28,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L28"
+        },
+        {
+          "title": "PlayerDeath",
+          "signature": "PlayerDeath = 24",
+          "value": 24,
+          "anchor": "playerdeath",
+          "line": 29,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L29"
+        },
+        {
+          "title": "PlayerBlind",
+          "signature": "PlayerBlind = 25",
+          "value": 25,
+          "anchor": "playerblind",
+          "line": 30,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L30"
+        },
+        {
+          "title": "Playerconfused",
+          "signature": "Playerconfused = 26",
+          "value": 26,
+          "anchor": "playerconfused",
+          "line": 31,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L31"
+        },
+        {
+          "title": "PlayerPoisoned",
+          "signature": "PlayerPoisoned = 27",
+          "value": 27,
+          "anchor": "playerpoisoned",
+          "line": 32,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L32"
+        },
+        {
+          "title": "PlayerAfraid",
+          "signature": "PlayerAfraid = 28",
+          "value": 28,
+          "anchor": "playerafraid",
+          "line": 33,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L33"
+        },
+        {
+          "title": "PlayerParalysed",
+          "signature": "PlayerParalysed = 29",
+          "value": 29,
+          "anchor": "playerparalysed",
+          "line": 34,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L34"
+        },
+        {
+          "title": "PlayerDrugged",
+          "signature": "PlayerDrugged = 30",
+          "value": 30,
+          "anchor": "playerdrugged",
+          "line": 35,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L35"
+        },
+        {
+          "title": "PlayerSlow",
+          "signature": "PlayerSlow = 31",
+          "value": 31,
+          "anchor": "playerslow",
+          "line": 36,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L36"
+        },
+        {
+          "title": "PlayerCut",
+          "signature": "PlayerCut = 32",
+          "value": 32,
+          "anchor": "playercut",
+          "line": 37,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L37"
+        },
+        {
+          "title": "PlayerStatDrain",
+          "signature": "PlayerStatDrain = 33",
+          "value": 33,
+          "anchor": "playerstatdrain",
+          "line": 38,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L38"
+        },
+        {
+          "title": "PlayerRecover",
+          "signature": "PlayerRecover = 34",
+          "value": 34,
+          "anchor": "playerrecover",
+          "line": 39,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L39"
+        },
+        {
+          "title": "PlayerHaste",
+          "signature": "PlayerHaste = 35",
+          "value": 35,
+          "anchor": "playerhaste",
+          "line": 40,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L40"
+        },
+        {
+          "title": "PlayerShield",
+          "signature": "PlayerShield = 36",
+          "value": 36,
+          "anchor": "playershield",
+          "line": 41,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L41"
+        },
+        {
+          "title": "PlayerBlessed",
+          "signature": "PlayerBlessed = 37",
+          "value": 37,
+          "anchor": "playerblessed",
+          "line": 42,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L42"
+        },
+        {
+          "title": "PlayerHeroism",
+          "signature": "PlayerHeroism = 38",
+          "value": 38,
+          "anchor": "playerheroism",
+          "line": 43,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L43"
+        },
+        {
+          "title": "PlayerBerserk",
+          "signature": "PlayerBerserk = 39",
+          "value": 39,
+          "anchor": "playerberserk",
+          "line": 44,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L44"
+        },
+        {
+          "title": "PlayerProtEvil",
+          "signature": "PlayerProtEvil = 40",
+          "value": 40,
+          "anchor": "playerprotevil",
+          "line": 45,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L45"
+        },
+        {
+          "title": "PlayerInvulnerable",
+          "signature": "PlayerInvulnerable = 41",
+          "value": 41,
+          "anchor": "playerinvulnerable",
+          "line": 46,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L46"
+        },
+        {
+          "title": "PlayerSeeInvisible",
+          "signature": "PlayerSeeInvisible = 42",
+          "value": 42,
+          "anchor": "playerseeinvisible",
+          "line": 47,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L47"
+        },
+        {
+          "title": "PlayerInfravision",
+          "signature": "PlayerInfravision = 43",
+          "value": 43,
+          "anchor": "playerinfravision",
+          "line": 48,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L48"
+        },
+        {
+          "title": "PlayerResistAcid",
+          "signature": "PlayerResistAcid = 44",
+          "value": 44,
+          "anchor": "playerresistacid",
+          "line": 49,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L49"
+        },
+        {
+          "title": "PlayerResistElectric",
+          "signature": "PlayerResistElectric = 45",
+          "value": 45,
+          "anchor": "playerresistelectric",
+          "line": 50,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L50"
+        },
+        {
+          "title": "PlayerResistFire",
+          "signature": "PlayerResistFire = 46",
+          "value": 46,
+          "anchor": "playerresistfire",
+          "line": 51,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L51"
+        },
+        {
+          "title": "PlayerResistCold",
+          "signature": "PlayerResistCold = 47",
+          "value": 47,
+          "anchor": "playerresistcold",
+          "line": 52,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L52"
+        },
+        {
+          "title": "PlayerResistPoison",
+          "signature": "PlayerResistPoison = 48",
+          "value": 48,
+          "anchor": "playerresistpoison",
+          "line": 53,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L53"
+        },
+        {
+          "title": "Hungry",
+          "signature": "Hungry = 49",
+          "value": 49,
+          "anchor": "hungry",
+          "line": 54,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L54"
+        },
+        {
+          "title": "PickUpMoney1",
+          "signature": "PickUpMoney1 = 50",
+          "value": 50,
+          "anchor": "pickupmoney1",
+          "line": 55,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L55"
+        },
+        {
+          "title": "PickUpMoney2",
+          "signature": "PickUpMoney2 = 51",
+          "value": 51,
+          "anchor": "pickupmoney2",
+          "line": 56,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L56"
+        },
+        {
+          "title": "PickUpMoney3",
+          "signature": "PickUpMoney3 = 52",
+          "value": 52,
+          "anchor": "pickupmoney3",
+          "line": 57,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L57"
+        },
+        {
+          "title": "Drop",
+          "signature": "Drop = 53",
+          "value": 53,
+          "anchor": "drop",
+          "line": 58,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L58"
+        },
+        {
+          "title": "LevelGain",
+          "signature": "LevelGain = 54",
+          "value": 54,
+          "anchor": "levelgain",
+          "line": 59,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L59"
+        },
+        {
+          "title": "Study",
+          "signature": "Study = 55",
+          "value": 55,
+          "anchor": "study",
+          "line": 60,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L60"
+        },
+        {
+          "title": "Teleport",
+          "signature": "Teleport = 56",
+          "value": 56,
+          "anchor": "teleport",
+          "line": 61,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L61"
+        },
+        {
+          "title": "Quaff",
+          "signature": "Quaff = 57",
+          "value": 57,
+          "anchor": "quaff",
+          "line": 62,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L62"
+        },
+        {
+          "title": "ZapRod",
+          "signature": "ZapRod = 58",
+          "value": 58,
+          "anchor": "zaprod",
+          "line": 63,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L63"
+        },
+        {
+          "title": "BumpWall",
+          "signature": "BumpWall = 59",
+          "value": 59,
+          "anchor": "bumpwall",
+          "line": 64,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L64"
+        },
+        {
+          "title": "Eat",
+          "signature": "Eat = 60",
+          "value": 60,
+          "anchor": "eat",
+          "line": 65,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L65"
+        },
+        {
+          "title": "Dig",
+          "signature": "Dig = 61",
+          "value": 61,
+          "anchor": "dig",
+          "line": 66,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L66"
+        },
+        {
+          "title": "OpenDoor",
+          "signature": "OpenDoor = 62",
+          "value": 62,
+          "anchor": "opendoor",
+          "line": 67,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L67"
+        },
+        {
+          "title": "ShutDoor",
+          "signature": "ShutDoor = 63",
+          "value": 63,
+          "anchor": "shutdoor",
+          "line": 68,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L68"
+        },
+        {
+          "title": "TeleportLevel",
+          "signature": "TeleportLevel = 64",
+          "value": 64,
+          "anchor": "teleportlevel",
+          "line": 69,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L69"
+        },
+        {
+          "title": "Bell",
+          "signature": "Bell = 65",
+          "value": 65,
+          "anchor": "bell",
+          "line": 70,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L70"
+        },
+        {
+          "title": "NothingToOpen",
+          "signature": "NothingToOpen = 66",
+          "value": 66,
+          "anchor": "nothingtoopen",
+          "line": 71,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L71"
+        },
+        {
+          "title": "LockpickFail",
+          "signature": "LockpickFail = 67",
+          "value": 67,
+          "anchor": "lockpickfail",
+          "line": 72,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L72"
+        },
+        {
+          "title": "LockpickSuccess",
+          "signature": "LockpickSuccess = 68",
+          "value": 68,
+          "anchor": "lockpicksuccess",
+          "line": 73,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L73"
+        },
+        {
+          "title": "DisarmTrap",
+          "signature": "DisarmTrap = 69",
+          "value": 69,
+          "anchor": "disarmtrap",
+          "line": 74,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L74"
+        },
+        {
+          "title": "StairsUp",
+          "signature": "StairsUp = 70",
+          "value": 70,
+          "anchor": "stairsup",
+          "line": 75,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L75"
+        },
+        {
+          "title": "StairsDown",
+          "signature": "StairsDown = 71",
+          "value": 71,
+          "anchor": "stairsdown",
+          "line": 76,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L76"
+        },
+        {
+          "title": "ActivateArtifact",
+          "signature": "ActivateArtifact = 72",
+          "value": 72,
+          "anchor": "activateartifact",
+          "line": 77,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L77"
+        },
+        {
+          "title": "UseStaff",
+          "signature": "UseStaff = 73",
+          "value": 73,
+          "anchor": "usestaff",
+          "line": 78,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L78"
+        },
+        {
+          "title": "DestroyItem",
+          "signature": "DestroyItem = 74",
+          "value": 74,
+          "anchor": "destroyitem",
+          "line": 79,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L79"
+        },
+        {
+          "title": "WieldWeapon",
+          "signature": "WieldWeapon = 75",
+          "value": 75,
+          "anchor": "wieldweapon",
+          "line": 80,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L80"
+        },
+        {
+          "title": "Cursed",
+          "signature": "Cursed = 76",
+          "value": 76,
+          "anchor": "cursed",
+          "line": 81,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L81"
+        },
+        {
+          "title": "FindSecretDoor",
+          "signature": "FindSecretDoor = 77",
+          "value": 77,
+          "anchor": "findsecretdoor",
+          "line": 82,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L82"
+        },
+        {
+          "title": "PseudoId",
+          "signature": "PseudoId = 78",
+          "value": 78,
+          "anchor": "pseudoid",
+          "line": 83,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L83"
+        },
+        {
+          "title": "CastSpell",
+          "signature": "CastSpell = 79",
+          "value": 79,
+          "anchor": "castspell",
+          "line": 84,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L84"
+        },
+        {
+          "title": "Pray",
+          "signature": "Pray = 80",
+          "value": 80,
+          "anchor": "pray",
+          "line": 85,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L85"
+        },
+        {
+          "title": "MonsterFlees",
+          "signature": "MonsterFlees = 81",
+          "value": 81,
+          "anchor": "monsterflees",
+          "line": 86,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L86"
+        },
+        {
+          "title": "MonsterDies",
+          "signature": "MonsterDies = 82",
+          "value": 82,
+          "anchor": "monsterdies",
+          "line": 87,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L87"
+        },
+        {
+          "title": "UniqueDies",
+          "signature": "UniqueDies = 83",
+          "value": 83,
+          "anchor": "uniquedies",
+          "line": 88,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L88"
+        },
+        {
+          "title": "QuestMonsterDies",
+          "signature": "QuestMonsterDies = 84",
+          "value": 84,
+          "anchor": "questmonsterdies",
+          "line": 89,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L89"
+        },
+        {
+          "title": "MonsterHits",
+          "signature": "MonsterHits = 85",
+          "value": 85,
+          "anchor": "monsterhits",
+          "line": 90,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L90"
+        },
+        {
+          "title": "MonsterTouches",
+          "signature": "MonsterTouches = 86",
+          "value": 86,
+          "anchor": "monstertouches",
+          "line": 91,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L91"
+        },
+        {
+          "title": "MonsterBashes",
+          "signature": "MonsterBashes = 87",
+          "value": 87,
+          "anchor": "monsterbashes",
+          "line": 92,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L92"
+        },
+        {
+          "title": "MonsterKicks",
+          "signature": "MonsterKicks = 88",
+          "value": 88,
+          "anchor": "monsterkicks",
+          "line": 93,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L93"
+        },
+        {
+          "title": "MonsterClaws",
+          "signature": "MonsterClaws = 89",
+          "value": 89,
+          "anchor": "monsterclaws",
+          "line": 94,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L94"
+        },
+        {
+          "title": "MonsterBites",
+          "signature": "MonsterBites = 90",
+          "value": 90,
+          "anchor": "monsterbites",
+          "line": 95,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L95"
+        },
+        {
+          "title": "MonsterStings",
+          "signature": "MonsterStings = 91",
+          "value": 91,
+          "anchor": "monsterstings",
+          "line": 96,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L96"
+        },
+        {
+          "title": "MonsterButts",
+          "signature": "MonsterButts = 92",
+          "value": 92,
+          "anchor": "monsterbutts",
+          "line": 97,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L97"
+        },
+        {
+          "title": "MonsterCrushes",
+          "signature": "MonsterCrushes = 93",
+          "value": 93,
+          "anchor": "monstercrushes",
+          "line": 98,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L98"
+        },
+        {
+          "title": "MonsterEngulf",
+          "signature": "MonsterEngulf = 94",
+          "value": 94,
+          "anchor": "monsterengulf",
+          "line": 99,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L99"
+        },
+        {
+          "title": "MonsterCrawls",
+          "signature": "MonsterCrawls = 95",
+          "value": 95,
+          "anchor": "monstercrawls",
+          "line": 100,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L100"
+        },
+        {
+          "title": "MonsterDrools",
+          "signature": "MonsterDrools = 96",
+          "value": 96,
+          "anchor": "monsterdrools",
+          "line": 101,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L101"
+        },
+        {
+          "title": "MonsterSpits",
+          "signature": "MonsterSpits = 97",
+          "value": 97,
+          "anchor": "monsterspits",
+          "line": 102,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L102"
+        },
+        {
+          "title": "MonsterGazes",
+          "signature": "MonsterGazes = 98",
+          "value": 98,
+          "anchor": "monstergazes",
+          "line": 103,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L103"
+        },
+        {
+          "title": "MonsterWails",
+          "signature": "MonsterWails = 99",
+          "value": 99,
+          "anchor": "monsterwails",
+          "line": 104,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L104"
+        },
+        {
+          "title": "MonsterSpores",
+          "signature": "MonsterSpores = 100",
+          "value": 100,
+          "anchor": "monsterspores",
+          "line": 105,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L105"
+        },
+        {
+          "title": "MonsterBegs",
+          "signature": "MonsterBegs = 101",
+          "value": 101,
+          "anchor": "monsterbegs",
+          "line": 106,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L106"
+        },
+        {
+          "title": "MonsterInsults",
+          "signature": "MonsterInsults = 102",
+          "value": 102,
+          "anchor": "monsterinsults",
+          "line": 107,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L107"
+        },
+        {
+          "title": "MonsterMoans",
+          "signature": "MonsterMoans = 103",
+          "value": 103,
+          "anchor": "monstermoans",
+          "line": 108,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L108"
+        },
+        {
+          "title": "MonsterShrieks",
+          "signature": "MonsterShrieks = 104",
+          "value": 104,
+          "anchor": "monstershrieks",
+          "line": 109,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L109"
+        },
+        {
+          "title": "MonsterCreatesTraps",
+          "signature": "MonsterCreatesTraps = 105",
+          "value": 105,
+          "anchor": "monstercreatestraps",
+          "line": 110,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L110"
+        },
+        {
+          "title": "MonsterCausesFear",
+          "signature": "MonsterCausesFear = 106",
+          "value": 106,
+          "anchor": "monstercausesfear",
+          "line": 111,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L111"
+        },
+        {
+          "title": "MonsterBreeds",
+          "signature": "MonsterBreeds = 107",
+          "value": 107,
+          "anchor": "monsterbreeds",
+          "line": 112,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L112"
+        },
+        {
+          "title": "SummonMonster",
+          "signature": "SummonMonster = 108",
+          "value": 108,
+          "anchor": "summonmonster",
+          "line": 113,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L113"
+        },
+        {
+          "title": "SummonAngel",
+          "signature": "SummonAngel = 109",
+          "value": 109,
+          "anchor": "summonangel",
+          "line": 114,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L114"
+        },
+        {
+          "title": "SummonUndead",
+          "signature": "SummonUndead = 110",
+          "value": 110,
+          "anchor": "summonundead",
+          "line": 115,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L115"
+        },
+        {
+          "title": "SummonAnimals",
+          "signature": "SummonAnimals = 111",
+          "value": 111,
+          "anchor": "summonanimals",
+          "line": 116,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L116"
+        },
+        {
+          "title": "SummonSpiders",
+          "signature": "SummonSpiders = 112",
+          "value": 112,
+          "anchor": "summonspiders",
+          "line": 117,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L117"
+        },
+        {
+          "title": "SummonHounds",
+          "signature": "SummonHounds = 113",
+          "value": 113,
+          "anchor": "summonhounds",
+          "line": 118,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L118"
+        },
+        {
+          "title": "SummonHydras",
+          "signature": "SummonHydras = 114",
+          "value": 114,
+          "anchor": "summonhydras",
+          "line": 119,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L119"
+        },
+        {
+          "title": "SummonDemons",
+          "signature": "SummonDemons = 115",
+          "value": 115,
+          "anchor": "summondemons",
+          "line": 120,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L120"
+        },
+        {
+          "title": "SummonDragons",
+          "signature": "SummonDragons = 116",
+          "value": 116,
+          "anchor": "summondragons",
+          "line": 121,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L121"
+        },
+        {
+          "title": "SummonGreaterUndead",
+          "signature": "SummonGreaterUndead = 117",
+          "value": 117,
+          "anchor": "summongreaterundead",
+          "line": 122,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L122"
+        },
+        {
+          "title": "SummonGreaterDragons",
+          "signature": "SummonGreaterDragons = 118",
+          "value": 118,
+          "anchor": "summongreaterdragons",
+          "line": 123,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L123"
+        },
+        {
+          "title": "SummonGreaterDemons",
+          "signature": "SummonGreaterDemons = 119",
+          "value": 119,
+          "anchor": "summongreaterdemons",
+          "line": 124,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L124"
+        },
+        {
+          "title": "SummonRingwraiths",
+          "signature": "SummonRingwraiths = 120",
+          "value": 120,
+          "anchor": "summonringwraiths",
+          "line": 125,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L125"
+        },
+        {
+          "title": "SummonUniques",
+          "signature": "SummonUniques = 121",
+          "value": 121,
+          "anchor": "summonuniques",
+          "line": 126,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L126"
+        },
+        {
+          "title": "BreathWeapon",
+          "signature": "BreathWeapon = 122",
+          "value": 122,
+          "anchor": "breathweapon",
+          "line": 127,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L127"
+        },
+        {
+          "title": "IdentifyBad",
+          "signature": "IdentifyBad = 123",
+          "value": 123,
+          "anchor": "identifybad",
+          "line": 128,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L128"
+        },
+        {
+          "title": "IdentifyGood",
+          "signature": "IdentifyGood = 124",
+          "value": 124,
+          "anchor": "identifygood",
+          "line": 129,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L129"
+        },
+        {
+          "title": "IdentifySpecial",
+          "signature": "IdentifySpecial = 125",
+          "value": 125,
+          "anchor": "identifyspecial",
+          "line": 130,
+          "source": "AngbandOS.Interface/SoundEffectEnum.cs#L130"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Interface/IViewPort.cs#L35-L40",
+          "Viewport sound method"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L10198-L10207",
+          "Engine forwarding"
+        ]
+      ],
+      "see": [
+        [
+          4625,
+          "IViewPort"
+        ]
+      ],
+      "target": "net6.0",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › SoundEffectEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Identifies sound-event cues sent to the viewport.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum SoundEffectEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Enum</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"travel-shops-and-combat\"} -->\n<h3 class=\"wp-block-heading\" id=\"travel-shops-and-combat\">Travel, Shops, and Combat</h3>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>C# Member</th><th>Value</th></tr></thead><tbody><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L5\">EnterTownDay = 0</a></code></td><td>0</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L6\">EnterTownNight = 1</a></code></td><td>1</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L7\">EnterDungeon1 = 2</a></code></td><td>2</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L8\">EnterDungeon2 = 3</a></code></td><td>3</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L9\">EnterDungeon3 = 4</a></code></td><td>4</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L10\">EnterDungeon4 = 5</a></code></td><td>5</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L11\">EnterDungeon5 = 6</a></code></td><td>6</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L12\">StoreSoldWorthless = 7</a></code></td><td>7</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L13\">StoreSoldBargain = 8</a></code></td><td>8</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L14\">StoreSoldCheaply = 9</a></code></td><td>9</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L15\">StoreSoldExtraCheaply = 10</a></code></td><td>10</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L16\">StoreTransaction = 11</a></code></td><td>11</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L17\">EnterStore = 12</a></code></td><td>12</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L18\">LeaveStore = 13</a></code></td><td>13</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L19\">MeleeHit = 14</a></code></td><td>14</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L20\">HitGood = 15</a></code></td><td>15</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L21\">HitGreat = 16</a></code></td><td>16</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L22\">HitSuperb = 17</a></code></td><td>17</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L23\">HitHiGreat = 18</a></code></td><td>18</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L24\">HitHiSuperb = 19</a></code></td><td>19</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L25\">Miss = 20</a></code></td><td>20</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L26\">Shoot = 21</a></code></td><td>21</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L27\">RangedHit = 22</a></code></td><td>22</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"player-status-items-and-actions\"} -->\n<h3 class=\"wp-block-heading\" id=\"player-status-items-and-actions\">Player Status, Items, and Actions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>C# Member</th><th>Value</th></tr></thead><tbody><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L28\">HealthWarning = 23</a></code></td><td>23</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L29\">PlayerDeath = 24</a></code></td><td>24</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L30\">PlayerBlind = 25</a></code></td><td>25</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L31\">Playerconfused = 26</a></code></td><td>26</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L32\">PlayerPoisoned = 27</a></code></td><td>27</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L33\">PlayerAfraid = 28</a></code></td><td>28</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L34\">PlayerParalysed = 29</a></code></td><td>29</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L35\">PlayerDrugged = 30</a></code></td><td>30</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L36\">PlayerSlow = 31</a></code></td><td>31</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L37\">PlayerCut = 32</a></code></td><td>32</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L38\">PlayerStatDrain = 33</a></code></td><td>33</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L39\">PlayerRecover = 34</a></code></td><td>34</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L40\">PlayerHaste = 35</a></code></td><td>35</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L41\">PlayerShield = 36</a></code></td><td>36</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L42\">PlayerBlessed = 37</a></code></td><td>37</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L43\">PlayerHeroism = 38</a></code></td><td>38</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L44\">PlayerBerserk = 39</a></code></td><td>39</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L45\">PlayerProtEvil = 40</a></code></td><td>40</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L46\">PlayerInvulnerable = 41</a></code></td><td>41</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L47\">PlayerSeeInvisible = 42</a></code></td><td>42</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L48\">PlayerInfravision = 43</a></code></td><td>43</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L49\">PlayerResistAcid = 44</a></code></td><td>44</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L50\">PlayerResistElectric = 45</a></code></td><td>45</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L51\">PlayerResistFire = 46</a></code></td><td>46</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L52\">PlayerResistCold = 47</a></code></td><td>47</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L53\">PlayerResistPoison = 48</a></code></td><td>48</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L54\">Hungry = 49</a></code></td><td>49</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L55\">PickUpMoney1 = 50</a></code></td><td>50</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L56\">PickUpMoney2 = 51</a></code></td><td>51</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L57\">PickUpMoney3 = 52</a></code></td><td>52</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L58\">Drop = 53</a></code></td><td>53</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L59\">LevelGain = 54</a></code></td><td>54</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L60\">Study = 55</a></code></td><td>55</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L61\">Teleport = 56</a></code></td><td>56</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L62\">Quaff = 57</a></code></td><td>57</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L63\">ZapRod = 58</a></code></td><td>58</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L64\">BumpWall = 59</a></code></td><td>59</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L65\">Eat = 60</a></code></td><td>60</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L66\">Dig = 61</a></code></td><td>61</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L67\">OpenDoor = 62</a></code></td><td>62</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L68\">ShutDoor = 63</a></code></td><td>63</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L69\">TeleportLevel = 64</a></code></td><td>64</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L70\">Bell = 65</a></code></td><td>65</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L71\">NothingToOpen = 66</a></code></td><td>66</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L72\">LockpickFail = 67</a></code></td><td>67</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L73\">LockpickSuccess = 68</a></code></td><td>68</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L74\">DisarmTrap = 69</a></code></td><td>69</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L75\">StairsUp = 70</a></code></td><td>70</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L76\">StairsDown = 71</a></code></td><td>71</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L77\">ActivateArtifact = 72</a></code></td><td>72</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L78\">UseStaff = 73</a></code></td><td>73</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L79\">DestroyItem = 74</a></code></td><td>74</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L80\">WieldWeapon = 75</a></code></td><td>75</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L81\">Cursed = 76</a></code></td><td>76</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L82\">FindSecretDoor = 77</a></code></td><td>77</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L83\">PseudoId = 78</a></code></td><td>78</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L84\">CastSpell = 79</a></code></td><td>79</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L85\">Pray = 80</a></code></td><td>80</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"monster-events-summoning-and-item-identification\"} -->\n<h3 class=\"wp-block-heading\" id=\"monster-events-summoning-and-item-identification\">Monster Events, Summoning, and Item Identification</h3>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>C# Member</th><th>Value</th></tr></thead><tbody><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L86\">MonsterFlees = 81</a></code></td><td>81</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L87\">MonsterDies = 82</a></code></td><td>82</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L88\">UniqueDies = 83</a></code></td><td>83</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L89\">QuestMonsterDies = 84</a></code></td><td>84</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L90\">MonsterHits = 85</a></code></td><td>85</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L91\">MonsterTouches = 86</a></code></td><td>86</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L92\">MonsterBashes = 87</a></code></td><td>87</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L93\">MonsterKicks = 88</a></code></td><td>88</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L94\">MonsterClaws = 89</a></code></td><td>89</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L95\">MonsterBites = 90</a></code></td><td>90</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L96\">MonsterStings = 91</a></code></td><td>91</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L97\">MonsterButts = 92</a></code></td><td>92</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L98\">MonsterCrushes = 93</a></code></td><td>93</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L99\">MonsterEngulf = 94</a></code></td><td>94</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L100\">MonsterCrawls = 95</a></code></td><td>95</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L101\">MonsterDrools = 96</a></code></td><td>96</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L102\">MonsterSpits = 97</a></code></td><td>97</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L103\">MonsterGazes = 98</a></code></td><td>98</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L104\">MonsterWails = 99</a></code></td><td>99</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L105\">MonsterSpores = 100</a></code></td><td>100</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L106\">MonsterBegs = 101</a></code></td><td>101</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L107\">MonsterInsults = 102</a></code></td><td>102</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L108\">MonsterMoans = 103</a></code></td><td>103</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L109\">MonsterShrieks = 104</a></code></td><td>104</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L110\">MonsterCreatesTraps = 105</a></code></td><td>105</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L111\">MonsterCausesFear = 106</a></code></td><td>106</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L112\">MonsterBreeds = 107</a></code></td><td>107</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L113\">SummonMonster = 108</a></code></td><td>108</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L114\">SummonAngel = 109</a></code></td><td>109</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L115\">SummonUndead = 110</a></code></td><td>110</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L116\">SummonAnimals = 111</a></code></td><td>111</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L117\">SummonSpiders = 112</a></code></td><td>112</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L118\">SummonHounds = 113</a></code></td><td>113</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L119\">SummonHydras = 114</a></code></td><td>114</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L120\">SummonDemons = 115</a></code></td><td>115</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L121\">SummonDragons = 116</a></code></td><td>116</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L122\">SummonGreaterUndead = 117</a></code></td><td>117</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L123\">SummonGreaterDragons = 118</a></code></td><td>118</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L124\">SummonGreaterDemons = 119</a></code></td><td>119</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L125\">SummonRingwraiths = 120</a></code></td><td>120</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L126\">SummonUniques = 121</a></code></td><td>121</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L127\">BreathWeapon = 122</a></code></td><td>122</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L128\">IdentifyBad = 123</a></code></td><td>123</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L129\">IdentifyGood = 124</a></code></td><td>124</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L130\">IdentifySpecial = 125</a></code></td><td>125</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The enum explicitly assigns 126 values from 0 through 125. The engine forwards the identifier to the viewport, which decides how or whether to play it. The identifier Playerconfused is spelled with a lowercase c in the source.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4625&amp;preview=true\">IViewPort</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/SoundEffectEnum.cs#L3\">SoundEffectEnum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/IViewPort.cs#L35-L40\">Viewport sound method</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core/Game.cs#L10198-L10207\">Engine forwarding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/c7ee6b21751692985d719575a824b33fcbda818d\">c7ee6b2</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5057,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "NonDirectionalProjectileModeEnum",
+      "slug": "non-directional-projectile-mode-enum",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "kind": "Enum",
+      "summary": "Chooses the target mode for a game projectile script invoked without an explicit direction.",
+      "remarks": "Default is an alias of PlayerSpecified, not a fifth mode. AllMonstersInLos checks whether each monster’s map tile is visible before it fires; it does not separately test whether the creature is revealed. An unrecognized value reaches the switch’s exception branch.",
+      "source": "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+      "source_blob": "54a9619ed94bfce11b1ed670779d2a369b04a543",
+      "decl": "public enum NonDirectionalProjectileModeEnum",
+      "at": "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L6",
+      "members": [
+        {
+          "title": "Default",
+          "signature": "Default = PlayerSpecified",
+          "value": 0,
+          "anchor": "default",
+          "line": 11,
+          "source": "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L11",
+          "description": "Alias of PlayerSpecified."
+        },
+        {
+          "title": "PlayerSpecified",
+          "signature": "PlayerSpecified = 0",
+          "value": 0,
+          "anchor": "playerspecified",
+          "line": 16,
+          "source": "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L16",
+          "description": "Prompts for aim. Cancelling marks the script as unused."
+        },
+        {
+          "title": "AllDirections",
+          "signature": "AllDirections = 1",
+          "value": 1,
+          "anchor": "alldirections",
+          "line": 21,
+          "source": "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L21",
+          "description": "Executes the targeted projection in the directions in the engine’s ordered direction list."
+        },
+        {
+          "title": "AllMonstersInLos",
+          "signature": "AllMonstersInLos = 2",
+          "value": 2,
+          "anchor": "allmonstersinlos",
+          "line": 26,
+          "source": "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L26",
+          "description": "Targets each monster on a map tile the engine marks visible."
+        },
+        {
+          "title": "AtPlayerLocation",
+          "signature": "AtPlayerLocation = 3",
+          "value": 3,
+          "anchor": "atplayerlocation",
+          "line": 31,
+          "source": "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L31",
+          "description": "Centers the effect on the player’s current map coordinates."
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/ProjectileScript.cs#L272-L343",
+          "Engine dispatch for all four values"
+        ]
+      ],
+      "see": [
+        [
+          4981,
+          "GameConfiguration"
+        ]
+      ],
+      "target": "net6.0",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › NonDirectionalProjectileModeEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Chooses the target mode for a game projectile script invoked without an explicit direction.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum NonDirectionalProjectileModeEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Enum</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>C# Member</th><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L11\">Default = PlayerSpecified</a></code></td><td>0</td><td>Alias of PlayerSpecified.</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L16\">PlayerSpecified = 0</a></code></td><td>0</td><td>Prompts for aim. Cancelling marks the script as unused.</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L21\">AllDirections = 1</a></code></td><td>1</td><td>Executes the targeted projection in the directions in the engine’s ordered direction list.</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L26\">AllMonstersInLos = 2</a></code></td><td>2</td><td>Targets each monster on a map tile the engine marks visible.</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L31\">AtPlayerLocation = 3</a></code></td><td>3</td><td>Centers the effect on the player’s current map coordinates.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Default is an alias of PlayerSpecified, not a fifth mode. AllMonstersInLos checks whether each monster’s map tile is visible before it fires; it does not separately test whether the creature is revealed. An unrecognized value reaches the switch’s exception branch.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4981&amp;preview=true\">GameConfiguration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs#L6\">NonDirectionalProjectileModeEnum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core/Singletons/ProjectileScript.cs#L272-L343\">Engine dispatch for all four values</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/c7ee6b21751692985d719575a824b33fcbda818d\">c7ee6b2</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5058,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "IntegerToDecimalExpressionTypeConverter",
+      "slug": "integer-to-decimal-expression-type-converter",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "kind": "Class",
+      "summary": "Converts a IntegerExpression node to a DecimalExpression node.",
+      "remarks": "The caller must pass the advertised input node type. This concrete converter uses a direct cast; it does not handle arbitrary expressions or try to compute the input first.",
+      "source": "AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs",
+      "source_blob": "347b8c9465769776b5e5ec2878e5f313ae04c348",
+      "decl": "public class IntegerToDecimalExpressionTypeConverter : ExpressionTypeConverter",
+      "at": "AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs#L4",
+      "members": [
+        {
+          "title": "FromExpressionType",
+          "description": "Returns typeof(IntegerExpression).",
+          "anchor": "fromexpressiontype",
+          "signature": "public override Type FromExpressionType => typeof(IntegerExpression);",
+          "line": 6,
+          "source": "AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs#L6"
+        },
+        {
+          "title": "ToExpressionType",
+          "description": "Returns typeof(DecimalExpression).",
+          "anchor": "toexpressiontype",
+          "signature": "public override Type ToExpressionType => typeof(DecimalExpression);",
+          "line": 7,
+          "source": "AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs#L7"
+        },
+        {
+          "title": "Convert",
+          "description": "Creates a DecimalExpression from the Int32 value. DecimalExpression uses double precision, not System.Decimal. Every Int32 is exactly representable as a double.",
+          "sections": [
+            [
+              "Parameters",
+              "expression: a IntegerExpression node."
+            ],
+            [
+              "Returns",
+              "A new DecimalExpression returned as Expression."
+            ],
+            [
+              "Exceptions",
+              "An incompatible input type throws InvalidCastException. The method does not accept or handle null."
+            ]
+          ],
+          "anchor": "convert",
+          "signature": "public override Expression Convert(Expression expression)",
+          "line": 8,
+          "source": "AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs#L8"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/Expression.cs#L20-L38",
+          "Converter selection from typed computation"
+        ]
+      ],
+      "see": [
+        [
+          4979,
+          "ExpressionTypeConverter"
+        ],
+        [
+          4918,
+          "IntegerExpression"
+        ],
+        [
+          4921,
+          "DecimalExpression"
+        ]
+      ],
+      "target": "net6.0",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › IntegerToDecimalExpressionTypeConverter\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Converts a IntegerExpression node to a DecimalExpression node.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class IntegerToDecimalExpressionTypeConverter : ExpressionTypeConverter</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#fromexpressiontype\">FromExpressionType</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#toexpressiontype\">ToExpressionType</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#convert\">Convert</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"fromexpressiontype\"} -->\n<h3 class=\"wp-block-heading\" id=\"fromexpressiontype\">FromExpressionType</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type FromExpressionType =&gt; typeof(IntegerExpression);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns typeof(IntegerExpression).</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"toexpressiontype\"} -->\n<h3 class=\"wp-block-heading\" id=\"toexpressiontype\">ToExpressionType</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type ToExpressionType =&gt; typeof(DecimalExpression);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns typeof(DecimalExpression).</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"convert\"} -->\n<h3 class=\"wp-block-heading\" id=\"convert\">Convert</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Convert(Expression expression)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Creates a DecimalExpression from the Int32 value. DecimalExpression uses double precision, not System.Decimal. Every Int32 is exactly representable as a double.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>expression: a IntegerExpression node.</td></tr><tr><td>Returns</td><td>A new DecimalExpression returned as Expression.</td></tr><tr><td>Exceptions</td><td>An incompatible input type throws InvalidCastException. The method does not accept or handle null.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The caller must pass the advertised input node type. This concrete converter uses a direct cast; it does not handle arbitrary expressions or try to compute the input first.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4979&amp;preview=true\">ExpressionTypeConverter</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4918&amp;preview=true\">IntegerExpression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4921&amp;preview=true\">DecimalExpression</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs#L4\">IntegerToDecimalExpressionTypeConverter declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/Expression.cs#L20-L38\">Converter selection from typed computation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/c7ee6b21751692985d719575a824b33fcbda818d\">c7ee6b2</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5059,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "DecimalToIntegerExpressionTypeConverter",
+      "slug": "decimal-to-integer-expression-type-converter",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "kind": "Class",
+      "summary": "Converts a DecimalExpression node to a IntegerExpression node.",
+      "remarks": "The caller must pass the advertised input node type. This concrete converter uses a direct cast; it does not handle arbitrary expressions or try to compute the input first.",
+      "source": "AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs",
+      "source_blob": "782505f9bd22d0baf1832dc5715d7261969826ec",
+      "decl": "public class DecimalToIntegerExpressionTypeConverter : ExpressionTypeConverter",
+      "at": "AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs#L4",
+      "members": [
+        {
+          "title": "FromExpressionType",
+          "description": "Returns typeof(DecimalExpression).",
+          "anchor": "fromexpressiontype",
+          "signature": "public override Type FromExpressionType => typeof(DecimalExpression);",
+          "line": 6,
+          "source": "AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs#L6"
+        },
+        {
+          "title": "ToExpressionType",
+          "description": "Returns typeof(IntegerExpression).",
+          "anchor": "toexpressiontype",
+          "signature": "public override Type ToExpressionType => typeof(IntegerExpression);",
+          "line": 7,
+          "source": "AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs#L7"
+        },
+        {
+          "title": "Convert",
+          "description": "Casts the Double value to Int32 without rounding to the nearest integer. For finite values in range, this truncates toward zero. The implementation does not validate range, infinity, or NaN before casting.",
+          "sections": [
+            [
+              "Parameters",
+              "expression: a DecimalExpression node."
+            ],
+            [
+              "Returns",
+              "A new IntegerExpression returned as Expression."
+            ],
+            [
+              "Exceptions",
+              "An incompatible input type throws InvalidCastException. The method does not accept or handle null."
+            ]
+          ],
+          "anchor": "convert",
+          "signature": "public override Expression Convert(Expression expression)",
+          "line": 8,
+          "source": "AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs#L8"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/Expression.cs#L20-L38",
+          "Converter selection from typed computation"
+        ]
+      ],
+      "see": [
+        [
+          4979,
+          "ExpressionTypeConverter"
+        ],
+        [
+          4918,
+          "IntegerExpression"
+        ],
+        [
+          4921,
+          "DecimalExpression"
+        ]
+      ],
+      "target": "net6.0",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DecimalToIntegerExpressionTypeConverter\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Converts a DecimalExpression node to a IntegerExpression node.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class DecimalToIntegerExpressionTypeConverter : ExpressionTypeConverter</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#fromexpressiontype\">FromExpressionType</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#toexpressiontype\">ToExpressionType</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#convert\">Convert</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"fromexpressiontype\"} -->\n<h3 class=\"wp-block-heading\" id=\"fromexpressiontype\">FromExpressionType</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type FromExpressionType =&gt; typeof(DecimalExpression);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns typeof(DecimalExpression).</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"toexpressiontype\"} -->\n<h3 class=\"wp-block-heading\" id=\"toexpressiontype\">ToExpressionType</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type ToExpressionType =&gt; typeof(IntegerExpression);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns typeof(IntegerExpression).</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"convert\"} -->\n<h3 class=\"wp-block-heading\" id=\"convert\">Convert</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Convert(Expression expression)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Casts the Double value to Int32 without rounding to the nearest integer. For finite values in range, this truncates toward zero. The implementation does not validate range, infinity, or NaN before casting.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>expression: a DecimalExpression node.</td></tr><tr><td>Returns</td><td>A new IntegerExpression returned as Expression.</td></tr><tr><td>Exceptions</td><td>An incompatible input type throws InvalidCastException. The method does not accept or handle null.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The caller must pass the advertised input node type. This concrete converter uses a direct cast; it does not handle arbitrary expressions or try to compute the input first.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4979&amp;preview=true\">ExpressionTypeConverter</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4918&amp;preview=true\">IntegerExpression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4921&amp;preview=true\">DecimalExpression</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs#L4\">DecimalToIntegerExpressionTypeConverter declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/Expression.cs#L20-L38\">Converter selection from typed computation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/c7ee6b21751692985d719575a824b33fcbda818d/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/c7ee6b21751692985d719575a824b33fcbda818d\">c7ee6b2</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5060,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    }
+  ]
+}

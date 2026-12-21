@@ -25,15 +25,46 @@ Governing principles:
 - Generated documentation is an editorial input, not automatically authoritative finished content.
 - Existing content and valuable information must be preserved during redesign and migration.
 
-All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with Leonardo da Vinci-inspired pencil illustrations, as specified in the related visual design standard. The [Wiki color standard](wiki-color-standard.md) is the sole palette authority and applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
+All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with illustrations governed by the [Visual Design Standard’s line-art requirements](wiki-design-standard.md#3-illustration-style). The [Wiki color standard](wiki-color-standard.md) is the sole palette authority and applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
+
+### Bookmark SLA by environment
+
+- **Production (`/wiki`), non-chapter Wiki sections only:** Once published, these public permalinks are covered by the bookmark SLA. Keep them stable. If an approved migration must change one, provide a permanent HTTP 301 from the old production URL directly to the corresponding new production URL. Update internal links to the canonical destination and verify that the old URL still reaches the intended content. Do not rely on WordPress to infer a redirect for renamed or moved Pages.
+- **Production (`/wiki`), chapter-based Wiki sections:** There is no bookmark SLA for these sections. When an approved chapter or section URL changes, update maintained internal links directly. Do not require redirects solely to preserve old chapter-section bookmarks.
+- **Non-production (`/wiki-qa` and other test/preview environments):** There is no bookmark SLA, even for pages published within QA. QA slugs may change as part of approved work. Do not create redirects solely to preserve old QA URLs or editor previews. Update the affected Table of Contents, sidebar, breadcrumbs, and other maintained links to the new QA destinations.
+- Promotion establishes a bookmark commitment only for a public production URL in a non-chapter Wiki section. It does not turn earlier QA URLs into redirect obligations. This policy does not override specifically protected URLs (such as Downloads) or authorize a production promotion.
+
+### Canonical Wiki paths
+
+Paths below are relative to the current Wiki environment root. A section's landing page is its Table of Contents; do not append a separate `table-of-contents` path. Use lowercase slugs with hyphens between words. The chapter path segment is `chapter` followed immediately by its assigned number.
+
+| Wiki section | Index path | Article path |
+| --- | --- | --- |
+| Getting Started with Angband | `/getting-started/` | `/getting-started/chapter1/` |
+| History of Angband | `/history-of-angband/` | `/history-of-angband/chapter1/` |
+| Angband Variant Directory | `/variants/` | `/variants/<variant>/` |
+| AngbandOS Web | `/angbandos-web/` | `/angbandos-web/chapter1/` |
+| Game Reference | `/game-reference/` | `/game-reference/<topic>/` |
+| Angband Catalog | `/angband-catalog/` | `/angband-catalog/<class>/<item>/` |
+| Game Designer | `/game-designer/` | `/game-designer/<family>/` and `/game-designer/<family>-<property>/` |
+
+The Catalog covers the enhanced-vanilla AngbandOS default, starting from the source-backed vanilla baseline. The public name remains **Angband Catalog**. Do not add variant designations or a cross-variant appearances field. The Catalog class landing page is its own index (`/angband-catalog/<class>/`). Do not insert generic Items, Weapons, Armor, or Books levels. List the nine native armor types and the Arcane, Divine, Nature, and Shadow book realms at the class level. Do not give internal placeholders their own Catalog category. Native Swords, Hafted Weapons, and Polearms are peers of Digging Tools and Bows and Launchers. Abilities indexes the five vanilla Angband 4.2.6 stats plus the owner-approved AngbandOS Charisma article, which must be labeled as an AngbandOS addition and kept separate from the vanilla roster. Gems and Metals indexes native money kinds at `/angband-catalog/gems-and-metals/`, including the individual gold record. Do not publish a separate Ego Items Catalog class or articles for reusable ego templates; their general behavior and any separately labeled native comparison belong in Game Reference. Item articles may still identify which enhancements apply to that item. Cross-indexes link to the canonical entry and do not create duplicate pages. Do not create a standalone Fixed Artifacts Catalog index. Place each fixed artifact under its actual item class and use the approved green marker and hover tint. The Fixed Artifacts chapter in Game Reference explains how the AngbandOS mechanic works. The same model applies to non-inventory entries, including `/angband-catalog/monsters/<monster>/` and spells keyed by class and spell identity under `/angband-catalog/spells/`. A topic with no catalogable native entries belongs in a scope note or in the appropriate mechanics reference, not an invented item index. Game Designer's **Overview** is a navigation label, not a separate URL suffix. Preserve the flat, source-generated family–property path. Non-chapter named slugs derive from the approved displayed titles, with documented disambiguation where a name needs it.
+
+An assigned chapter number identifies an article; do not implicitly renumber URLs when changing sidebar order. Drafts retain their intended slug and parent, but their QA editor links continue to use the page-ID preview until published. A plain QA publication never changes production or creates a bookmark SLA.
 
 ## 2. Wiki sections and other site destinations
 
-The eight major documentation areas are called **Wiki sections**. Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
+The major documentation areas are called **Wiki sections**; see the [approved hierarchy](wiki-table-of-contents-standard.md). Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
 
 ### WordPress content structure
 
 Use a WordPress Page for the homepage and a parent Page for each of the eight Wiki sections. Articles are child Pages under their section, including individual Angband Catalog entries. Generate the table of contents from the Page hierarchy in the approved section and article order. Use Posts for Latest News, development announcements and release announcements.
+
+### Chronology first, News second
+
+Enter a new AngbandOS milestone in the AngbandOS Chronology first, then write its companion Latest News post. Every new chronology milestone gets a companion News post; use an existing matching post rather than duplicating it. Link the two entries when the milestone already has a companion. A News post does not by itself justify or authorize a chronology entry.
+
+Use the first verified source commit as the chronology milestone date when there is one, displayed at month and year granularity. Distinguish an experiment, a QA installation and a release. For a retrospective, record the historical milestone separately from the actual date the post is published; do not imply it was reported at the time. Review and promotion remain governed by the site's existing environment rules.
 
 ## 2.1 Primary site areas and destinations
 
@@ -58,11 +89,11 @@ The four player-facing sections should be maintained as editorial documentation,
 
 ### History of Angband
 
-A unified historical section covering Angband and AngbandOS, including Cthangband foundations, GitHub-backed architectural evolution and the long-term vision. Article organization is deferred until research develops. Follow the canonical TOC order.
+Use the [approved History article hierarchy](wiki-table-of-contents-standard.md#2-history-of-angband) and the [history and variants cross-reference](../wiki/research/reports/history-variants-cross-reference.md). Document verified historical ancestry without treating it as current framework identity.
 
 ### Angband Variants Encyclopedia
 
-A separate top-level Wiki section for the Angband ecosystem, whose parent Page is the main article containing the introduction, family tree PNG image and Angband Variant Listing table. Create one canonical child Page per verified variant represented in the listing and tree, ordered by original release date (oldest first). Do not create separate introduction, family tree, directory or comparison Pages. Follow the [encyclopedia editorial requirements](wiki-angband-flavors.md). Directory summaries contain only two or three notable differences; detailed coverage belongs in the variant article.
+Follow the [TOC](wiki-table-of-contents-standard.md#3-angband-variants-encyclopedia) and the [Encyclopedia editorial standard](wiki-angband-flavors.md) for placement, article order and what belongs in the listing.
 
 ### 2.2 Game Designer
 
@@ -109,9 +140,11 @@ Expected subject areas include:
 - Architecture and major design concepts.
 - Source-code organization and important subsystems.
 - Development workflow, conventions, and standards.
-- API reference and GhostDoc-derived documentation.
+- C# framework API reference, based on versioned source and optionally supplemented by generated metadata.
 - Developer design notes.
 - Technical explanations, implementation guidance, and cross-references.
+
+The Developer Table of Contents has two ordered groups: **Developer Guides** first, **Framework API Reference** second. Guides are maintained editorial articles, with archived design intent distinguished from verified current behavior. The API Reference is a source-versioned .NET type and member catalog with signatures, namespaces, assemblies, parameters, return values, applicable exceptions, and verification links. The toolchain for extracting signatures may be changed without replacing WordPress as the reader-facing publication. Verify behavior against implementations when XML comments disagree.
 
 #### Developer design notes
 
@@ -201,7 +234,7 @@ A person using the Game Designer or a tool that displays AngbandOS configuration
 WordPress publishing and Game Designer help must use the same naming rules. Derive links from the configuration type and optional property name without manually maintained URLs, documentation keys or per-article lookup tables.
 
 1. Start with `https://angbandos.skarstech.com/wiki/game-designer/`.
-2. Remove the terminal `GameConfiguration` suffix from the type name. Split PascalCase into words and apply the [Game Designer title conventions](wiki-game-play-existing-content-inventory.md#5-game-designer). Use the approved natural plural and terminology, including **Weighted Choices** for the WeightedRandom families.
+2. Remove the terminal `GameConfiguration` suffix from the type name. Split PascalCase into words and apply the [Game Designer title conventions](wiki-table-of-contents-standard.md#7-game-designer). Use the approved natural plural and terminology, including **Weighted Choices** for the WeightedRandom families.
 3. Lowercase the title and join words with single hyphens to form the article slug.
 4. For property help, split the property identifier into words, lowercase them and join them with hyphens. Preserve the property's singular or plural form. Append one hyphen and the property slug to the article slug in the same path segment.
 
@@ -217,7 +250,7 @@ The property URL must open the documentation for **Name** within **Character Cla
 
 - Generate and check article and property paths together. Flag duplicate paths, mismatches with published titles and missing targets before exposing help links.
 - Verify each link reaches the intended published article or property. Suppress links for unpublished targets.
-- When a title or identifier changes the generated path, preserve the previous URL with a permanent redirect.
+- When a title or identifier changes the generated path, apply the [environment bookmark SLA](#bookmark-sla-by-environment): preserve affected URLs in published production non-chapter sections with permanent redirects; QA-only URLs carry no redirect requirement.
 
 ## 5. Integrated site search
 
@@ -272,7 +305,7 @@ The implementation may change the existing theme, menus, page templates, plugins
 
 ## 6.1 Getting Started with Angband article template
 
-**Approved for Getting Started with Angband.** All five lessons cover vanilla Angband only, including Winning the Game. Assume no RPG or Angband experience. Define terms in context and give concrete, verified instructions rather than pack-agnostic advice. Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Palatino Linotype headings and readable homepage body type. Omit bylines, publication dates and comments.
+**Approved for Getting Started with Angband.** Follow the [beginner scope](wiki-research-standards.md). Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Palatino Linotype headings and readable homepage body type. Omit bylines, publication dates and comments.
 
 ### Article sequence
 
@@ -288,30 +321,13 @@ Write directly to the reader in a friendly, encouraging voice. Assume no prior A
 
 Plan for image-rich articles throughout the section. Authors can repeat both kinds of media anywhere in the body, with or without a featured image.
 
-- Use borderless sepia pencil illustrations to introduce a scene or mark a transition.
+- Use borderless illustrations that meet the [line-art standard](wiki-design-standard.md#3-illustration-style) to introduce a scene or mark a transition.
 - Place actual gameplay screenshots beside the instructions they illustrate. Preserve interface colors and legibility. Use a thin ornamental PNG frame and a caption that tells the reader what to look for.
 - Fit images to the reading column without distortion. Allow readers to open detailed screenshots at full size. Provide meaningful alternative text for informative images and empty alt text for purely decorative artwork.
 
-### Reusable Gutenberg blocks
+### Template and presentation
 
-Use the shared Wiki palette and PNG artwork. Make these blocks available across Wiki sections. Authors can omit or repeat them as needed.
-
-| Block | Treatment |
-| --- | --- |
-| Adventurer's Tip | Pencil-drawn lantern beside practical advice |
-| Warning | Pencil-drawn skull beside a common mistake or danger |
-| Note | Quill and parchment for supporting context |
-| Example | Open book for a worked example |
-| Keyboard Command | Individually framed keycaps |
-| Screenshot | Framed gameplay image with caption |
-| Illustration | Borderless sepia pencil drawing |
-| What's Next | Short transition and a link with a decorative arrow |
-
-### Right pane
-
-- **On This Page** links to headings generated from the article body.
-- **Getting Started with Angband** lists all five lessons in reading order and highlights the current Page.
-- **Related Articles** optionally links to relevant articles in other Wiki sections. Hide the panel when empty.
+Use the optional reusable blocks and contextual right pane in [WordPress Rendering](wiki-wordpress-rendering-standard.md). Keep [article version metadata](wiki-article-versioning.md) distinct from a byline or publication date.
 
 ## 7. Implementation and migration requirements
 
@@ -379,7 +395,7 @@ The related `wiki-design-standard.md` remains authoritative for the visual ident
 
 - Warm parchment and sepia palette for the Wiki only.
 - Fantasy manuscript / illustrated codex atmosphere.
-- Leonardo da Vinci-inspired pencil line illustrations with graphite, ink, and restrained sepia tones.
+- Illustrations that follow the [Visual Design Standard](wiki-design-standard.md#3-illustration-style).
 - The separate AngbandOS Game Site remains strictly grayscale.
 - Shared AngbandOS identity across all eight Wiki sections.
 - Persistent contextual left navigation.

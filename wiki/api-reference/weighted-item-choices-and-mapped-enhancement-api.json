@@ -1,0 +1,354 @@
+{
+  "scope": "Weighted item enhancements, weighted item factories, artifact-bias selectors, and fixed-artifact mappings. Internal FixedArtifact excluded.",
+  "SourceCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+  "VerifiedCommitSha": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d",
+  "verified_against_dev_blobs_at": "7b0469cd93eeb7f7c8fbe1c746ed88bdf482d36e",
+  "standards": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "evidence": {
+    "AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs": "390af22bf2548e0cab688f22173ffec5e74aa97e",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs": "b870a118fc67e470d87b664c1fabaf255cdc440a",
+    "AngbandOS.Core/Singletons/WeightedRandom.cs": "d95849360653f57cce3c6fbdb523905de32f59e0",
+    "AngbandOS.Core/Models/Item.cs": "c023ccb5be79226ffc52d68e04206010e41953ad",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs": "c74265b2c5435dc9ab0c7ef1cc8fcd779001def7",
+    "AngbandOS.Core/ItemFactoryWeightedRandom.cs": "6d645dd16fb8fa07e832a1b88ef9336c66818a78",
+    "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs": "2a302b5f587dbf31f04aba573f7e6bacd054277f",
+    "AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs": "6e591560dfe90a3f042e9be579899a02defdb82d",
+    "AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs": "01468b793b321a636bf63a2f53e5ef321e236539",
+    "AngbandOS.Core/Singletons/ItemEnhancement.cs": "6f7b8fc4837ff381d0d1fb3c96c045018a86145b",
+    "AngbandOS.Core/Singletons/ItemFactory.cs": "fc2eea68b691c1f40208419a9306392df762a3f0",
+    "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs": "0b4b8b6a5b325a27c8d6fb15573017dc5c535204",
+    "AngbandOS.Core/Singletons/MappedItemEnhancement.cs": "6007ef7e599ae605f974d44750a58c6dfa5d5005",
+    "AngbandOS.Core/Singletons/FixedArtifact.cs": "9ce818a48831aca0aa996fb2132369a8364f22e3"
+  },
+  "findings": [
+    "Enhancement selector binding permits null, but GetItemEnhancement calls Choose, which throws on null or empty; fixed-artifact application calls GetItemEnhancement before checking for null.",
+    "An optional bias is returned by ChooseOrDefault in enhancement generation; other consumers such as the character-class selector in random-artifact setup call Choose.",
+    "Mapped enhancements choose one specificity tier; two simultaneous single-wildcard candidates throw, and matching duplicates within a tier are not silently resolved."
+  ],
+  "exclusions": [
+    {
+      "symbol": "AngbandOS.Core.FixedArtifact",
+      "path": "AngbandOS.Core/Singletons/FixedArtifact.cs",
+      "lines": [
+        9,
+        9
+      ],
+      "reason": "Internal abstract runtime class, not part of the accessible framework API. No public FixedArtifactGameConfiguration declaration or corresponding configured loader was found; the public MappedItemEnhancementGameConfiguration is documented separately.",
+      "support": "AngbandOS.Core/SingletonRepository.cs#L322",
+      "verified_commit": "2717723d0bc2bca03c0dbf0fc5fde1060df0627d"
+    }
+  ],
+  "types": [
+    {
+      "title": "ItemEnhancementWeightedRandomGameConfiguration",
+      "slug": "item-enhancement-weighted-random-game-configuration",
+      "decl": "public class ItemEnhancementWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "390af22bf2548e0cab688f22173ffec5e74aa97e",
+      "summary": "Defines a named selector whose weighted choices resolve to item enhancements.",
+      "remarks": "A non-null name resolves to an ItemEnhancement, not another selector. Although nullable names are accepted by binding, the current GetItemEnhancement method calls Choose, which throws when the selected value is null or no options exist. A null row is not a working no-enhancement choice on the fixed-artifact path despite comments describing it as one. Use a nonempty list of valid keys and positive weights.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs#L8",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L398",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs#L28-L38",
+          "Selection and binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122",
+          "Weighted draw and null handling"
+        ],
+        [
+          "AngbandOS.Core/Models/Item.cs#L1443-L1456",
+          "Fixed-artifact caller"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "NameAndWeightBindings",
+          "anchor": "nameandweightbindings",
+          "line": 15,
+          "signature": "public virtual (string? ItemEnhancementName, int Weight)[] NameAndWeightBindings { get; set; }",
+          "description": "Ordered tuples of an optional ItemEnhancementName and an integer Weight. The array has no initializer; supply it before binding. Each non-null name must resolve. Weights are accumulated without a positivity check.",
+          "runtime_constructor_line": 17,
+          "export_line": 51,
+          "binding_lines": [
+            38
+          ],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ItemEnhancementWeightedRandomGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a named selector whose weighted choices resolve to item enhancements.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ItemEnhancementWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#nameandweightbindings\">NameAndWeightBindings</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nameandweightbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"nameandweightbindings\">NameAndWeightBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string? ItemEnhancementName, int Weight)[] NameAndWeightBindings { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Ordered tuples of an optional ItemEnhancementName and an integer Weight. The array has no initializer; supply it before binding. Each non-null name must resolve. Weights are accumulated without a positivity check.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs#L15\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs#L17\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs#L51\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs#L38\">Binding line 38</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A non-null name resolves to an ItemEnhancement, not another selector. Although nullable names are accepted by binding, the current GetItemEnhancement method calls Choose, which throws when the selected value is null or no options exist. A null row is not a working no-enhancement choice on the fixed-artifact path despite comments describing it as one. Use a nonempty list of valid keys and positive weights.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A list with example keys Tempered and Polished at weights 3 and 1 favors Tempered by three to one when both keys resolve.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs#L8\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/SingletonRepository.cs#L398\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs#L28-L38\">Selection and binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122\">Weighted draw and null handling</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Models/Item.cs#L1443-L1456\">Fixed-artifact caller</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs",
+      "id": 6090,
+      "proof": "Exact draft, rendered breadcrumb, all anchored members and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6090&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6090&amp;preview=true\">ItemEnhancementWeightedRandomGameConfiguration</a>"
+    },
+    {
+      "title": "ItemFactoryWeightedRandomGameConfiguration",
+      "slug": "item-factory-weighted-random-game-configuration",
+      "decl": "public class ItemFactoryWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "c74265b2c5435dc9ab0c7ef1cc8fcd779001def7",
+      "summary": "Defines a named weighted list of item factories. The selector chooses a factory, not an item instance.",
+      "remarks": "Binding resolves every row to an ItemFactory using the required lookup. The tuple name is not nullable even though an internal comment says null is allowed. The binding method neither creates any items nor checks whether weights are positive. Supply a nonempty list with valid keys and positive weights.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs#L6",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L401",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core/ItemFactoryWeightedRandom.cs#L27-L43",
+          "Factory binding and export"
+        ],
+        [
+          "AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122",
+          "Weighted selector logic"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L696-L702",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/ItemFactoryWeightedRandom.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "NameAndWeightBindings",
+          "anchor": "nameandweightbindings",
+          "line": 13,
+          "signature": "public virtual (string Name, int Weight)[] NameAndWeightBindings { get; set; }",
+          "description": "Ordered tuples of a required ItemFactory repository key in Name and an integer Weight. The array has no initializer and is enumerated at binding. The tuple weights accumulate in order.",
+          "runtime_constructor_line": 14,
+          "export_line": 43,
+          "binding_lines": [
+            30
+          ],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ItemFactoryWeightedRandomGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a named weighted list of item factories. The selector chooses a factory, not an item instance.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ItemFactoryWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#nameandweightbindings\">NameAndWeightBindings</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nameandweightbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"nameandweightbindings\">NameAndWeightBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string Name, int Weight)[] NameAndWeightBindings { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Ordered tuples of a required ItemFactory repository key in Name and an integer Weight. The array has no initializer and is enumerated at binding. The tuple weights accumulate in order.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs#L13\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/ItemFactoryWeightedRandom.cs#L14\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/ItemFactoryWeightedRandom.cs#L43\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/ItemFactoryWeightedRandom.cs#L30\">Binding line 30</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Binding resolves every row to an ItemFactory using the required lookup. The tuple name is not nullable even though an internal comment says null is allowed. The binding method neither creates any items nor checks whether weights are positive. Supply a nonempty list with valid keys and positive weights.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A list with registered SmallFlask and LongFlask factory keys at weights 1 and 2 selects LongFlask twice as often in expectation. A caller is still needed to create an item from that factory.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs#L6\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/SingletonRepository.cs#L401\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/ItemFactoryWeightedRandom.cs#L27-L43\">Factory binding and export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122\">Weighted selector logic</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L696-L702\">Configuration collection</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/ItemFactoryWeightedRandom.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/ItemFactoryWeightedRandom.cs",
+      "id": 6092,
+      "proof": "Exact draft, rendered breadcrumb, all anchored members and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6092&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6092&amp;preview=true\">ItemFactoryWeightedRandomGameConfiguration</a>"
+    },
+    {
+      "title": "ArtifactBiasWeightedRandomGameConfiguration",
+      "slug": "artifact-bias-weighted-random-game-configuration",
+      "decl": "public class ArtifactBiasWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "6e591560dfe90a3f042e9be579899a02defdb82d",
+      "summary": "Defines a named weighted selector for an optional artifact bias.",
+      "remarks": "Null is a supported no-bias choice when a caller uses ChooseOrDefault, as ItemEnhancement.GenerateAttributeSet does. A different consumer, ItemFactory’s random-artifact setup, uses Choose for the character-class selector; that consumer throws if its configured selector draws null or has no choices. The class does not itself specify which consumer will draw from it.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs#L8",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L373",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs#L26-L44",
+          "Binding and export"
+        ],
+        [
+          "AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122",
+          "Draw and draw-or-default"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemEnhancement.cs#L65-L82",
+          "Enhancement generation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemFactory.cs#L1414-L1424",
+          "Random-artifact setup"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ArtifactBiasBindingKeyAndWeightTuples",
+          "anchor": "artifactbiasbindingkeyandweighttuples",
+          "line": 17,
+          "signature": "public virtual (string? ArtifactBiasBindingKey, int Weight)[] ArtifactBiasBindingKeyAndWeightTuples { get; set; }",
+          "description": "Ordered pairs of optional ArtifactBiasBindingKey and integer Weight. A non-null key must resolve to an artifact bias during binding. A null key contributes a weighted null option. The uninitialized array must be assigned; keep weights positive.",
+          "runtime_constructor_line": 17,
+          "export_line": 42,
+          "binding_lines": [
+            29
+          ],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ArtifactBiasWeightedRandomGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a named weighted selector for an optional artifact bias.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ArtifactBiasWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#artifactbiasbindingkeyandweighttuples\">ArtifactBiasBindingKeyAndWeightTuples</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"artifactbiasbindingkeyandweighttuples\"} -->\n<h3 class=\"wp-block-heading\" id=\"artifactbiasbindingkeyandweighttuples\">ArtifactBiasBindingKeyAndWeightTuples</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string? ArtifactBiasBindingKey, int Weight)[] ArtifactBiasBindingKeyAndWeightTuples { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Ordered pairs of optional ArtifactBiasBindingKey and integer Weight. A non-null key must resolve to an artifact bias during binding. A null key contributes a weighted null option. The uninitialized array must be assigned; keep weights positive.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs#L17\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs#L17\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs#L42\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs#L29\">Binding line 29</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Null is a supported no-bias choice when a caller uses ChooseOrDefault, as ItemEnhancement.GenerateAttributeSet does. A different consumer, ItemFactory’s random-artifact setup, uses Choose for the character-class selector; that consumer throws if its configured selector draws null or has no choices. The class does not itself specify which consumer will draw from it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A hypothetical Quickened bias with weight 3 and a null entry with weight 1 gives the enhancement generator a one-in-four chance to attach no artifact bias. Do not reuse this list for a consumer that requires a result.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs#L8\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/SingletonRepository.cs#L373\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs#L26-L44\">Binding and export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/WeightedRandom.cs#L86-L122\">Draw and draw-or-default</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ItemEnhancement.cs#L65-L82\">Enhancement generation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ItemFactory.cs#L1414-L1424\">Random-artifact setup</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs",
+      "id": 6093,
+      "proof": "Exact draft, rendered breadcrumb, all anchored members and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6093&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6093&amp;preview=true\">ArtifactBiasWeightedRandomGameConfiguration</a>"
+    },
+    {
+      "title": "MappedItemEnhancementGameConfiguration",
+      "slug": "mapped-item-enhancement-game-configuration",
+      "decl": "public class MappedItemEnhancementGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "0b4b8b6a5b325a27c8d6fb15573017dc5c535204",
+      "summary": "Maps a fixed artifact and character-class combination to an ordered list of enhancements. It does not create the fixed artifact.",
+      "remarks": "The engine first tries a mapping explicitly matching both keys. Otherwise it tries the two one-wildcard cases; if both match, it throws an ambiguity exception. Finally it tries a mapping with both arrays null. Multiple matches within a tested tier can fail SingleOrDefault. The first selected mapping is not merged with lower-priority mappings. Artifact existence is marked before the lookup; this is not an authoring or validation API.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs#L6",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L405",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L20-L44",
+          "Binding and export"
+        ],
+        [
+          "AngbandOS.Core/Models/Item.cs#L1393-L1462",
+          "Matching precedence and application"
+        ],
+        [
+          "AngbandOS.Core/Singletons/FixedArtifact.cs",
+          "Internal fixed artifact identity"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "FixedArtifactBindingKeys",
+          "anchor": "fixedartifactbindingkeys",
+          "line": 11,
+          "signature": "public virtual string[]? FixedArtifactBindingKeys { get; set; }",
+          "description": "Artifact keys matched against the selected artifact. Null is a wildcard; an empty array matches no artifact. The checked Bind only resolves enhancement keys, not these selectors.",
+          "runtime_constructor_line": 12,
+          "export_line": 32,
+          "binding_lines": [],
+          "actualSource": null
+        },
+        {
+          "title": "CharacterClassBindingKeys",
+          "anchor": "characterclassbindingkeys",
+          "line": 16,
+          "signature": "public virtual string[]? CharacterClassBindingKeys { get; set; }",
+          "description": "Character class keys matched against the current player’s class. Null is a wildcard; an empty array matches no class. These selectors are read at matching time.",
+          "runtime_constructor_line": 13,
+          "export_line": 33,
+          "binding_lines": [],
+          "actualSource": null
+        },
+        {
+          "title": "ItemEnhancementBindingKeys",
+          "anchor": "itemenhancementbindingkeys",
+          "line": 21,
+          "signature": "public virtual string[]? ItemEnhancementBindingKeys { get; set; }",
+          "description": "Optional ordered keys resolved as IItemEnhancement. Direct enhancements and registered weighted enhancement selectors are both eligible. Null and an empty array both give this mapping no enhancement entries. A weighted selector drawing a null option can throw before the caller’s null check.",
+          "runtime_constructor_line": 14,
+          "export_line": 34,
+          "binding_lines": [
+            23
+          ],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MappedItemEnhancementGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Maps a fixed artifact and character-class combination to an ordered list of enhancements. It does not create the fixed artifact.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class MappedItemEnhancementGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#fixedartifactbindingkeys\">FixedArtifactBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#characterclassbindingkeys\">CharacterClassBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#itemenhancementbindingkeys\">ItemEnhancementBindingKeys</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"fixedartifactbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"fixedartifactbindingkeys\">FixedArtifactBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? FixedArtifactBindingKeys { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Artifact keys matched against the selected artifact. Null is a wildcard; an empty array matches no artifact. The checked Bind only resolves enhancement keys, not these selectors.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs#L11\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L12\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L32\">Configuration export</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"characterclassbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"characterclassbindingkeys\">CharacterClassBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? CharacterClassBindingKeys { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Character class keys matched against the current player’s class. Null is a wildcard; an empty array matches no class. These selectors are read at matching time.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs#L16\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L13\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L33\">Configuration export</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"itemenhancementbindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"itemenhancementbindingkeys\">ItemEnhancementBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ItemEnhancementBindingKeys { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional ordered keys resolved as IItemEnhancement. Direct enhancements and registered weighted enhancement selectors are both eligible. Null and an empty array both give this mapping no enhancement entries. A weighted selector drawing a null option can throw before the caller’s null check.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs#L21\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L14\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L34\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L23\">Binding line 23</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The engine first tries a mapping explicitly matching both keys. Otherwise it tries the two one-wildcard cases; if both match, it throws an ambiguity exception. Finally it tries a mapping with both arrays null. Multiple matches within a tested tier can fail SingleOrDefault. The first selected mapping is not merged with lower-priority mappings. Artifact existence is marked before the lookup; this is not an authoring or validation API.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Map a hypothetical TravellersCharm to the Scout class with one direct enhancement key. It takes precedence over an artifact-only mapping for the same charm. With both selector arrays empty this entry would not match.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs#L6\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/SingletonRepository.cs#L405\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L20-L44\">Binding and export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Models/Item.cs#L1393-L1462\">Matching precedence and application</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/FixedArtifact.cs\">Internal fixed artifact identity</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/2717723d0bc2bca03c0dbf0fc5fde1060df0627d/AngbandOS.Core/Singletons/MappedItemEnhancement.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/MappedItemEnhancement.cs",
+      "id": 6091,
+      "proof": "Exact draft, rendered breadcrumb, all anchored members and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6091&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6091&amp;preview=true\">MappedItemEnhancementGameConfiguration</a>"
+    }
+  ],
+  "navigation": {
+    "hash": "bec3c697cbde0e678e533985a9ee6fc6ecb06abf",
+    "api_index_id": 4613,
+    "linked_ids": [
+      6090,
+      6092,
+      6093,
+      6091
+    ]
+  }
+}

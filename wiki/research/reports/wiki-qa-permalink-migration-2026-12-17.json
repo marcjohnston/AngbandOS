@@ -1,0 +1,894 @@
+{
+  "date": "2026-12-17",
+  "scope": "WordPress Wiki QA only. Production untouched. No redirects added. Existing draft status unchanged.",
+  "canonical_prefix": "https://angbandos.skarstech.com/wiki-qa/",
+  "draft_editor_link_policy": "Intended parent and slug are stored in WordPress. Route links to unpublished objects via their stable page-ID preview until publication.",
+  "chapter_assignments": [
+    {
+      "id": 1564,
+      "title": "Survival and Strategy",
+      "status": "draft",
+      "parent": 1560,
+      "old": "survival-and-strategy",
+      "slug": "chapter5",
+      "oldPath": "getting-started-with-angband/survival-and-strategy/",
+      "newPath": "getting-started/chapter5/"
+    },
+    {
+      "id": 1561,
+      "title": "Winning the Game",
+      "status": "draft",
+      "parent": 1560,
+      "old": "winning-the-game",
+      "slug": "chapter6",
+      "oldPath": "getting-started-with-angband/winning-the-game/",
+      "newPath": "getting-started/chapter6/"
+    },
+    {
+      "id": 1563,
+      "title": "Exploration and Progression",
+      "status": "draft",
+      "parent": 1560,
+      "old": "exploration-and-progression",
+      "slug": "chapter4",
+      "oldPath": "getting-started-with-angband/exploration-and-progression/",
+      "newPath": "getting-started/chapter4/"
+    },
+    {
+      "id": 1593,
+      "title": "Reading the Angband Screen",
+      "status": "publish",
+      "parent": 1560,
+      "old": "reading-the-angband-screen",
+      "slug": "chapter3",
+      "oldPath": "getting-started-with-angband/reading-the-angband-screen/",
+      "newPath": "getting-started/chapter3/"
+    },
+    {
+      "id": 1565,
+      "title": "Preparing for Your Adventure",
+      "status": "publish",
+      "parent": 1560,
+      "old": "preparing-for-your-adventure",
+      "slug": "chapter2",
+      "oldPath": "getting-started-with-angband/preparing-for-your-adventure/",
+      "newPath": "getting-started/chapter2/"
+    },
+    {
+      "id": 1562,
+      "title": "Quick Start",
+      "status": "publish",
+      "parent": 1560,
+      "old": "quick-start",
+      "slug": "chapter1",
+      "oldPath": "getting-started-with-angband/quick-start/",
+      "newPath": "getting-started/chapter1/"
+    },
+    {
+      "id": 1648,
+      "title": "AngbandOS Chronology",
+      "status": "draft",
+      "parent": 1644,
+      "old": "angbandos-chronology",
+      "slug": "chapter2",
+      "oldPath": "history-of-angband/angbandos-chronology/",
+      "newPath": "history-of-angband/chapter2/"
+    },
+    {
+      "id": 1646,
+      "title": "Origins of Angband",
+      "status": "draft",
+      "parent": 1644,
+      "old": "origins-of-angband",
+      "slug": "chapter1",
+      "oldPath": "history-of-angband/origins-of-angband/",
+      "newPath": "history-of-angband/chapter1/"
+    },
+    {
+      "id": 1649,
+      "title": "The Angband Community",
+      "status": "draft",
+      "parent": 1644,
+      "old": "the-angband-community",
+      "slug": "chapter4",
+      "oldPath": "history-of-angband/the-angband-community/",
+      "newPath": "history-of-angband/chapter4/"
+    },
+    {
+      "id": 1647,
+      "title": "Credits",
+      "status": "draft",
+      "parent": 1644,
+      "old": "credits",
+      "slug": "chapter5",
+      "oldPath": "history-of-angband/credits/",
+      "newPath": "history-of-angband/chapter5/"
+    },
+    {
+      "id": 1645,
+      "title": "The Vision for AngbandOS",
+      "status": "draft",
+      "parent": 1644,
+      "old": "the-vision-for-angbandos",
+      "slug": "chapter3",
+      "oldPath": "history-of-angband/the-vision-for-angbandos/",
+      "newPath": "history-of-angband/chapter3/"
+    },
+    {
+      "id": 1821,
+      "title": "Active Games",
+      "status": "draft",
+      "parent": 1675,
+      "old": "active-games",
+      "slug": "chapter5",
+      "oldPath": "angbandos-web/active-games/",
+      "newPath": "angbandos-web/chapter5/"
+    },
+    {
+      "id": 1820,
+      "title": "Recoverable Games",
+      "status": "draft",
+      "parent": 1675,
+      "old": "recoverable-games",
+      "slug": "chapter7",
+      "oldPath": "angbandos-web/recoverable-games/",
+      "newPath": "angbandos-web/chapter7/"
+    },
+    {
+      "id": 1822,
+      "title": "Your Saved Games",
+      "status": "draft",
+      "parent": 1675,
+      "old": "your-saved-games",
+      "slug": "chapter6",
+      "oldPath": "angbandos-web/your-saved-games/",
+      "newPath": "angbandos-web/chapter6/"
+    },
+    {
+      "id": 1819,
+      "title": "Game Listings",
+      "status": "draft",
+      "parent": 1675,
+      "old": "game-listings",
+      "slug": "chapter4",
+      "oldPath": "angbandos-web/game-listings/",
+      "newPath": "angbandos-web/chapter4/"
+    },
+    {
+      "id": 1769,
+      "title": "UI Designer",
+      "status": "draft",
+      "parent": 1675,
+      "old": "ui-designer",
+      "slug": "chapter13",
+      "oldPath": "angbandos-web/ui-designer/",
+      "newPath": "angbandos-web/chapter13/"
+    },
+    {
+      "id": 1766,
+      "title": "User Preferences",
+      "status": "draft",
+      "parent": 1675,
+      "old": "user-preferences",
+      "slug": "chapter14",
+      "oldPath": "angbandos-web/user-preferences/",
+      "newPath": "angbandos-web/chapter14/"
+    },
+    {
+      "id": 1770,
+      "title": "Replay and Recovery",
+      "status": "draft",
+      "parent": 1675,
+      "old": "replay-and-recovery",
+      "slug": "chapter11",
+      "oldPath": "angbandos-web/replay-and-recovery/",
+      "newPath": "angbandos-web/chapter11/"
+    },
+    {
+      "id": 1767,
+      "title": "Managing Games and Saves",
+      "status": "draft",
+      "parent": 1675,
+      "old": "managing-games-and-saves",
+      "slug": "chapter10",
+      "oldPath": "angbandos-web/managing-games-and-saves/",
+      "newPath": "angbandos-web/chapter10/"
+    },
+    {
+      "id": 1771,
+      "title": "Web Chat",
+      "status": "draft",
+      "parent": 1675,
+      "old": "web-chat",
+      "slug": "chapter17",
+      "oldPath": "angbandos-web/web-chat/",
+      "newPath": "angbandos-web/chapter17/"
+    },
+    {
+      "id": 1768,
+      "title": "Watching Live Games",
+      "status": "draft",
+      "parent": 1675,
+      "old": "watching-live-games",
+      "slug": "chapter16",
+      "oldPath": "angbandos-web/watching-live-games/",
+      "newPath": "angbandos-web/chapter16/"
+    },
+    {
+      "id": 1761,
+      "title": "Customization",
+      "status": "draft",
+      "parent": 1675,
+      "old": "customization",
+      "slug": "chapter3",
+      "oldPath": "angbandos-web/customization/",
+      "newPath": "angbandos-web/chapter3/"
+    },
+    {
+      "id": 1760,
+      "title": "Keymap",
+      "status": "draft",
+      "parent": 1675,
+      "old": "keymaps",
+      "slug": "chapter8",
+      "oldPath": "angbandos-web/keymaps/",
+      "newPath": "angbandos-web/chapter8/"
+    },
+    {
+      "id": 1765,
+      "title": "Visuals",
+      "status": "draft",
+      "parent": 1675,
+      "old": "visuals",
+      "slug": "chapter15",
+      "oldPath": "angbandos-web/visuals/",
+      "newPath": "angbandos-web/chapter15/"
+    },
+    {
+      "id": 1751,
+      "title": "Colors",
+      "status": "draft",
+      "parent": 1675,
+      "old": "colors",
+      "slug": "chapter2",
+      "oldPath": "angbandos-web/colors/",
+      "newPath": "angbandos-web/chapter2/"
+    },
+    {
+      "id": 1764,
+      "title": "Accounts and Sign-In",
+      "status": "draft",
+      "parent": 1675,
+      "old": "accounts-and-sign-in",
+      "slug": "chapter1",
+      "oldPath": "angbandos-web/accounts-and-sign-in/",
+      "newPath": "angbandos-web/chapter1/"
+    },
+    {
+      "id": 1763,
+      "title": "Macros",
+      "status": "draft",
+      "parent": 1675,
+      "old": "macros",
+      "slug": "chapter9",
+      "oldPath": "angbandos-web/macros/",
+      "newPath": "angbandos-web/chapter9/"
+    },
+    {
+      "id": 1746,
+      "title": "Subwindows",
+      "status": "draft",
+      "parent": 1675,
+      "old": "subwindows",
+      "slug": "chapter12",
+      "oldPath": "angbandos-web/subwindows/",
+      "newPath": "angbandos-web/chapter12/"
+    }
+  ],
+  "section_roots": [
+    {
+      "id": 1560,
+      "old": "getting-started-with-angband",
+      "slug": "getting-started",
+      "title": "Getting Started with Angband",
+      "status": "draft",
+      "parent": 0,
+      "oldPath": "getting-started-with-angband/",
+      "newPath": "getting-started/"
+    },
+    {
+      "id": 1644,
+      "old": "history-of-angband",
+      "slug": "history-of-angband",
+      "title": "History of Angband",
+      "status": "draft",
+      "parent": 0,
+      "oldPath": "history-of-angband/",
+      "newPath": "history-of-angband/"
+    },
+    {
+      "id": 1675,
+      "old": "angbandos-web",
+      "slug": "angbandos-web",
+      "title": "AngbandOS Web",
+      "status": "draft",
+      "parent": 0,
+      "oldPath": "angbandos-web/",
+      "newPath": "angbandos-web/"
+    },
+    {
+      "id": 1677,
+      "old": "angband-variants-encyclopedia",
+      "slug": "variants",
+      "title": "Angband Variant Directory",
+      "status": "draft",
+      "parent": 0,
+      "oldPath": "angband-variants-encyclopedia/",
+      "newPath": "variants/"
+    },
+    {
+      "id": 1678,
+      "old": "game-reference",
+      "slug": "game-reference",
+      "title": "Game Reference",
+      "status": "draft",
+      "parent": 0,
+      "oldPath": "game-reference/",
+      "newPath": "game-reference/"
+    },
+    {
+      "id": 1679,
+      "old": "angband-catalog",
+      "slug": "angband-catalog",
+      "title": "Angband Catalog",
+      "status": "draft",
+      "parent": 0,
+      "oldPath": "angband-catalog/",
+      "newPath": "angband-catalog/"
+    },
+    {
+      "id": 1742,
+      "old": "game-designer",
+      "slug": "game-designer",
+      "title": "Game Designer",
+      "status": "publish",
+      "parent": 0,
+      "oldPath": "game-designer/",
+      "newPath": "game-designer/"
+    }
+  ],
+  "changed_slugs": [
+    {
+      "id": 1560,
+      "verified": true,
+      "slug": "getting-started",
+      "status": "draft",
+      "parent": 0
+    },
+    {
+      "id": 1677,
+      "verified": true,
+      "slug": "variants",
+      "status": "draft",
+      "parent": 0
+    },
+    {
+      "id": 1593,
+      "verified": true,
+      "slug": "chapter3",
+      "status": "publish",
+      "parent": 1560
+    },
+    {
+      "id": 1565,
+      "verified": true,
+      "slug": "chapter2",
+      "status": "publish",
+      "parent": 1560
+    },
+    {
+      "id": 1562,
+      "verified": true,
+      "slug": "chapter1",
+      "status": "publish",
+      "parent": 1560
+    },
+    {
+      "id": 1564,
+      "verified": true,
+      "slug": "chapter5",
+      "status": "draft",
+      "parent": 1560
+    },
+    {
+      "id": 1561,
+      "verified": true,
+      "slug": "chapter6",
+      "status": "draft",
+      "parent": 1560
+    },
+    {
+      "id": 1563,
+      "verified": true,
+      "slug": "chapter4",
+      "status": "draft",
+      "parent": 1560
+    },
+    {
+      "id": 1648,
+      "verified": true,
+      "slug": "chapter2",
+      "status": "draft",
+      "parent": 1644
+    },
+    {
+      "id": 1646,
+      "verified": true,
+      "slug": "chapter1",
+      "status": "draft",
+      "parent": 1644
+    },
+    {
+      "id": 1649,
+      "verified": true,
+      "slug": "chapter4",
+      "status": "draft",
+      "parent": 1644
+    },
+    {
+      "id": 1647,
+      "verified": true,
+      "slug": "chapter5",
+      "status": "draft",
+      "parent": 1644
+    },
+    {
+      "id": 1645,
+      "verified": true,
+      "slug": "chapter3",
+      "status": "draft",
+      "parent": 1644
+    },
+    {
+      "id": 1821,
+      "verified": true,
+      "slug": "chapter5",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1820,
+      "verified": true,
+      "slug": "chapter7",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1822,
+      "verified": true,
+      "slug": "chapter6",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1819,
+      "verified": true,
+      "slug": "chapter4",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1769,
+      "verified": true,
+      "slug": "chapter13",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1766,
+      "verified": true,
+      "slug": "chapter14",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1770,
+      "verified": true,
+      "slug": "chapter11",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1767,
+      "verified": true,
+      "slug": "chapter10",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1771,
+      "verified": true,
+      "slug": "chapter17",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1768,
+      "verified": true,
+      "slug": "chapter16",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1761,
+      "verified": true,
+      "slug": "chapter3",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1760,
+      "verified": true,
+      "slug": "chapter8",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1765,
+      "verified": true,
+      "slug": "chapter15",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1751,
+      "verified": true,
+      "slug": "chapter2",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1764,
+      "verified": true,
+      "slug": "chapter1",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1763,
+      "verified": true,
+      "slug": "chapter9",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 1746,
+      "verified": true,
+      "slug": "chapter12",
+      "status": "draft",
+      "parent": 1675
+    },
+    {
+      "id": 2124,
+      "verified": true,
+      "slug": "jewel-evenstar",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2122,
+      "verified": true,
+      "slug": "necklace-of-the-dwarves",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2120,
+      "verified": true,
+      "slug": "amulet-of-carlammas",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2123,
+      "verified": true,
+      "slug": "elfstone-elessar",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2119,
+      "verified": true,
+      "slug": "wisdom",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2115,
+      "verified": true,
+      "slug": "teleportation",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2116,
+      "verified": true,
+      "slug": "the-magi",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2117,
+      "verified": true,
+      "slug": "trickery",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2118,
+      "verified": true,
+      "slug": "weaponmastery",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2113,
+      "verified": true,
+      "slug": "slow-digestion",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2112,
+      "verified": true,
+      "slug": "searching",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2111,
+      "verified": true,
+      "slug": "resistance",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2114,
+      "verified": true,
+      "slug": "sustenance",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2108,
+      "verified": true,
+      "slug": "regeneration",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2109,
+      "verified": true,
+      "slug": "resist-acid",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2110,
+      "verified": true,
+      "slug": "resist-lightning",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2107,
+      "verified": true,
+      "slug": "infravision",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2104,
+      "verified": true,
+      "slug": "devotion",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2106,
+      "verified": true,
+      "slug": "inertia",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2103,
+      "verified": true,
+      "slug": "adornment",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2105,
+      "verified": true,
+      "slug": "esp",
+      "status": "draft",
+      "parent": 1750
+    },
+    {
+      "id": 2121,
+      "verified": true,
+      "slug": "pendant-of-ingwe",
+      "status": "draft",
+      "parent": 1750
+    }
+  ],
+  "designer_families": [
+    {
+      "old": "spells",
+      "oldId": 361,
+      "id": 2612,
+      "slug": "spells",
+      "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/spells/"
+    },
+    {
+      "old": "dungeons",
+      "oldId": 937,
+      "id": 2610,
+      "slug": "dungeons",
+      "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons/"
+    },
+    {
+      "old": "character-class-abilities",
+      "oldId": 952,
+      "id": 2608,
+      "slug": "character-class-abilities",
+      "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-abilities/"
+    },
+    {
+      "old": "attribute-filters",
+      "oldId": 947,
+      "id": 2607,
+      "slug": "attribute-filters",
+      "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters/"
+    },
+    {
+      "old": "attacks-2",
+      "oldId": 945,
+      "id": 2604,
+      "slug": "attacks",
+      "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/attacks/"
+    },
+    {
+      "old": "animations",
+      "oldId": 941,
+      "id": 2602,
+      "slug": "animations",
+      "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations/"
+    },
+    {
+      "old": "activations",
+      "oldId": 939,
+      "id": 2601,
+      "slug": "activations",
+      "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations/"
+    }
+  ],
+  "legacy_designer_policy": "Legacy QA posts remain intact; Wiki navigation and property breadcrumbs use the new canonical nested QA Pages.",
+  "qa_verification": {
+    "published_canonical_urls": [
+      {
+        "id": 1593,
+        "url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter3/",
+        "pass": true
+      },
+      {
+        "id": 1565,
+        "url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter2/",
+        "pass": true
+      },
+      {
+        "id": 1562,
+        "url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter1/",
+        "pass": true
+      },
+      {
+        "id": 1707,
+        "url": "https://angbandos.skarstech.com/wiki-qa/variants/angbandos/",
+        "pass": true
+      },
+      {
+        "id": 1742,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/",
+        "pass": true
+      },
+      {
+        "id": 2556,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-name/",
+        "pass": true
+      },
+      {
+        "id": 2555,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-color/",
+        "pass": true
+      },
+      {
+        "id": 2558,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-sequence/",
+        "pass": true
+      },
+      {
+        "id": 2554,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-character/",
+        "pass": true
+      },
+      {
+        "id": 2557,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-alternate-color/",
+        "pass": true
+      },
+      {
+        "id": 2612,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/spells/",
+        "pass": true
+      },
+      {
+        "id": 2610,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons/",
+        "pass": true
+      },
+      {
+        "id": 2608,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-abilities/",
+        "pass": true
+      },
+      {
+        "id": 2607,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters/",
+        "pass": true
+      },
+      {
+        "id": 2604,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/attacks/",
+        "pass": true
+      },
+      {
+        "id": 2602,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations/",
+        "pass": true
+      },
+      {
+        "id": 2601,
+        "url": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations/",
+        "pass": true
+      }
+    ],
+    "live_https_samples": [
+      "getting-started/chapter1/ 200 https://angbandos.skarstech.com/wiki-qa/getting-started/chapter1/ Quick Start &#8211; AngbandOS Wiki True True",
+      "getting-started/chapter2/ 200 https://angbandos.skarstech.com/wiki-qa/getting-started/chapter2/ Preparing for Your Adventure &#8211; AngbandOS Wiki True True",
+      "getting-started/chapter3/ 200 https://angbandos.skarstech.com/wiki-qa/getting-started/chapter3/ Reading the Angband Screen &#8211; AngbandOS Wiki True True",
+      "variants/angbandos/ 200 https://angbandos.skarstech.com/wiki-qa/variants/angbandos/ AngbandOS &#8211; AngbandOS Wiki True True",
+      "game-designer/ 200 https://angbandos.skarstech.com/wiki-qa/game-designer/ Game Designer &#8211; AngbandOS Wiki True True",
+      "game-designer/animations/ 200 https://angbandos.skarstech.com/wiki-qa/game-designer/animations/ Animations &#8211; AngbandOS Wiki True True",
+      "game-designer/animations-character/ 200 https://angbandos.skarstech.com/wiki-qa/game-designer/animations-character/ Character &#8211; AngbandOS Wiki True True"
+    ],
+    "scan_count": 423,
+    "updated_content_ids": [
+      1563,
+      1560,
+      1565,
+      1593,
+      1562,
+      1677,
+      1985,
+      2555,
+      2556,
+      2558,
+      1742,
+      2554,
+      2557
+    ],
+    "sidebar_hash": "cf66b33f9594ad0f8a120c15aeed534f7f7ce97a",
+    "global_css": "AngbandOS fixed-first-variant styles retargeted to the new published URL."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "source": "src/project-mon.c",
+  "project_monster_blob": "803894553993cc3430e2a6419f2706139e63d53d",
+  "note": "Elemental IM_ flags used by the applicable project handlers divide damage by nine rather than guarantee immunity. Wolf-Sauron is non-undead and follows a separate IM_NETHER branch; audit preserves unaffected flags and bodies.",
+  "sources": [
+    "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/project-mon.c#L276-L286",
+    "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/project-mon.c#L498-L527",
+    "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/project-mon.c#L585-L618"
+  ],
+  "checked": [
+    3017,
+    3018,
+    3019,
+    3020,
+    3021,
+    3022,
+    5287,
+    5290,
+    5295,
+    5296,
+    5302,
+    5303,
+    5304
+  ],
+  "corrected": [
+    {
+      "id": 3017,
+      "slug": "red-mold",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 3020,
+      "slug": "wolf-sauron",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 3022,
+      "slug": "great-crystal-drake",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 5287,
+      "slug": "grey-mold",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 5290,
+      "slug": "grey-mushroom-patch",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 5295,
+      "slug": "small-kobold",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 5296,
+      "slug": "white-worm-mass",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 5302,
+      "slug": "kobold",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 5303,
+      "slug": "shrieker-mushroom-patch",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    },
+    {
+      "id": 5304,
+      "slug": "blubbering-icky-thing",
+      "ok": true,
+      "baseline": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+    }
+  ]
+}

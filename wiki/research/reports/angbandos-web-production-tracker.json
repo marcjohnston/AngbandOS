@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-16",
+  "parent_page": 1675,
+  "queue_state": "ready-for-editorial-review",
+  "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
+  "scope": "AngbandOS Web",
+  "entries": [
+    {
+      "title": "Accounts and Sign-In",
+      "ledger_id": null,
+      "page_id": 1764,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1764&preview=true",
+      "sources": [
+        {
+          "label": "Browser routes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/main.ts#L40-L56"
+        },
+        {
+          "label": "Account menu entries",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/login-menu/login-menu.component.html#L1-L20"
+        },
+        {
+          "label": "Registration form fields",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/accounts/registration/registration.component.html#L24-L55"
+        },
+        {
+          "label": "Browser game lobby",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        }
+      ]
+    },
+    {
+      "title": "Active Games",
+      "page_id": 1821,
+      "state": "qa-draft-linked",
+      "ledger_id": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1821&preview=true",
+      "sources": [
+        [
+          "Game lobby listings and action labels",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        ],
+        [
+          "Game lobby action routes and confirmation prompts",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L299"
+        ]
+      ],
+      "breadcrumb_final": "Active Games",
+      "breadcrumb_parent": "Game Listings"
+    },
+    {
+      "title": "Colors",
+      "ledger_id": "ui/colors",
+      "page_id": 1751,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1751&preview=true",
+      "sources": [
+        {
+          "label": "Browser color map",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/modules/colors-map/colors-map.module.ts#L3-L39"
+        },
+        {
+          "label": "Canvas foreground and background rendering",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/modules/html-console/html-console.module.ts#L224-L234"
+        },
+        {
+          "label": "Account preference fields",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Controllers/Accounts.cs#L533-L549"
+        }
+      ]
+    },
+    {
+      "title": "Customization",
+      "ledger_id": "ui/customization",
+      "page_id": 1761,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1761&preview=true",
+      "sources": [
+        {
+          "label": "Play toolbar and menus",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.html#L3-L45"
+        },
+        {
+          "label": "Macro Settings dialog",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/preferences-dialog/preferences-dialog.component.html#L1-L75"
+        },
+        {
+          "label": "Play console setup and resizing",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L464-L473"
+        },
+        {
+          "label": "UI Designer controls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/ui/ui.component.html#L3-L58"
+        }
+      ]
+    },
+    {
+      "title": "Game Listings",
+      "page_id": 1819,
+      "state": "qa-draft-linked",
+      "ledger_id": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1819&preview=true",
+      "sources": [
+        [
+          "Game lobby listings and action labels",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        ],
+        [
+          "Game lobby action routes and confirmation prompts",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L299"
+        ]
+      ],
+      "breadcrumb_final": "Game Listings"
+    },
+    {
+      "title": "Keymap",
+      "ledger_id": "ui/keymaps",
+      "page_id": 1760,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1760&preview=true",
+      "sources": [
+        {
+          "label": "Browser keyboard and game controls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L79-L224"
+        },
+        {
+          "label": "Core default mappings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L10240-L10318"
+        },
+        {
+          "label": "Command input expansion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L10418-L10438"
+        }
+      ],
+      "slug": "keymaps",
+      "breadcrumb_final": "Keymap"
+    },
+    {
+      "title": "Macros",
+      "ledger_id": "ui/macros",
+      "page_id": 1763,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1763&preview=true",
+      "sources": [
+        {
+          "label": "Macro Settings dialog",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/preferences-dialog/preferences-dialog.component.html#L1-L75"
+        },
+        {
+          "label": "Play toolbar and menus",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.html#L3-L45"
+        },
+        {
+          "label": "Browser keyboard and game controls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L79-L224"
+        },
+        {
+          "label": "Macro handling on the game server",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/GameHost.cs#L295-L308"
+        }
+      ]
+    },
+    {
+      "title": "Managing Games and Saves",
+      "ledger_id": null,
+      "page_id": 1767,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1767&preview=true",
+      "sources": [
+        {
+          "label": "Browser game lobby",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        },
+        {
+          "label": "Lobby actions and routes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L294"
+        },
+        {
+          "label": "Save and Quit menu",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L7714-L7755"
+        }
+      ]
+    },
+    {
+      "title": "Recoverable Games",
+      "page_id": 1820,
+      "state": "qa-draft-linked",
+      "ledger_id": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1820&preview=true",
+      "sources": [
+        [
+          "Game lobby listings and action labels",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        ],
+        [
+          "Game lobby action routes and confirmation prompts",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L299"
+        ],
+        [
+          "Recovery writes a fresh game save",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/Hubs/GameHostHub/ReplayGameRunContext.cs#L25-L65"
+        ]
+      ],
+      "breadcrumb_final": "Recoverable Games",
+      "breadcrumb_parent": "Game Listings"
+    },
+    {
+      "title": "Replay and Recovery",
+      "ledger_id": null,
+      "page_id": 1770,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1770&preview=true",
+      "sources": [
+        {
+          "label": "Browser game lobby",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        },
+        {
+          "label": "Lobby actions and routes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L294"
+        },
+        {
+          "label": "Replay and recovery implementation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/ReplayGameRunContext.cs#L25-L58"
+        },
+        {
+          "label": "Replay configuration and scope",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Services/GameService.cs#L255-L268"
+        }
+      ]
+    },
+    {
+      "title": "Subwindows",
+      "ledger_id": "ui/subwindows",
+      "page_id": 1746,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1746&preview=true",
+      "sources": [
+        {
+          "label": "Web play menu and visible controls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.html#L20-L34"
+        },
+        {
+          "label": "Show Messages handler",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L460-L463"
+        },
+        {
+          "label": "Message history updates and pagination",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/messages-window/messages-window.component.ts#L157-L243"
+        }
+      ]
+    },
+    {
+      "title": "UI Designer",
+      "ledger_id": null,
+      "existing_sidebar_link": null,
+      "page_id": 1769,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1769&preview=true",
+      "sources": [
+        {
+          "label": "UI Designer entry in the menu",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/login-menu/login-menu.component.html#L6-L12"
+        },
+        {
+          "label": "Designer settings and preview canvas",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/ui/ui.component.html#L3-L58"
+        },
+        {
+          "label": "Preview-only refresh and reset",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/ui/ui.component.ts#L69-L123"
+        }
+      ]
+    },
+    {
+      "title": "User Preferences",
+      "ledger_id": "ui/user-preferences",
+      "page_id": 1766,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1766&preview=true",
+      "sources": [
+        {
+          "label": "Macro Settings dialog",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/preferences-dialog/preferences-dialog.component.html#L1-L75"
+        },
+        {
+          "label": "Authenticated preference storage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Controllers/Accounts.cs#L513-L613"
+        },
+        {
+          "label": "Browser preference load and update",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L543-L591"
+        }
+      ]
+    },
+    {
+      "title": "Visuals",
+      "ledger_id": "ui/visuals",
+      "page_id": 1765,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1765&preview=true",
+      "sources": [
+        {
+          "label": "Default console dimensions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/modules/html-console/console-configuration.ts#L1-L10"
+        },
+        {
+          "label": "Canvas renderer and measuring",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/modules/html-console/html-console.module.ts#L123-L171"
+        },
+        {
+          "label": "Play window resize handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L464-L473"
+        }
+      ]
+    },
+    {
+      "title": "Watching Live Games",
+      "ledger_id": null,
+      "page_id": 1768,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1768&preview=true",
+      "sources": [
+        {
+          "label": "Browser game lobby",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        },
+        {
+          "label": "Lobby actions and routes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L294"
+        },
+        {
+          "label": "Read-only spectator connection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/SpectatorHub/SpectatorHub.cs#L38-L58"
+        }
+      ]
+    },
+    {
+      "title": "Web Chat",
+      "ledger_id": null,
+      "page_id": 1771,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1771&preview=true",
+      "sources": [
+        {
+          "label": "Chat history and message box",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/chat/chat.component.html#L1-L31"
+        },
+        {
+          "label": "Chat input and history requests",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/chat/chat.component.ts#L77-L113"
+        }
+      ]
+    },
+    {
+      "title": "Your Saved Games",
+      "page_id": 1822,
+      "state": "qa-draft-linked",
+      "ledger_id": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1822&preview=true",
+      "sources": [
+        [
+          "Game lobby listings and action labels",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        ],
+        [
+          "Game lobby action routes and confirmation prompts",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L299"
+        ]
+      ],
+      "breadcrumb_final": "Your Saved Games",
+      "breadcrumb_parent": "Game Listings"
+    }
+  ],
+  "batch_1": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1751,
+      1746
+    ]
+  },
+  "review_note": "All 17 browser articles and both TOCs verified in QA. Commands and Targeting are engine documentation under Game Reference, not Web. The front-end heading is Your Saved Games. No production changes.",
+  "batch_2": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1759,
+      1761,
+      1760,
+      1763,
+      1762,
+      1766,
+      1765,
+      1764,
+      1767,
+      1768,
+      1770,
+      1771,
+      1769
+    ]
+  },
+  "editorial_correction": {
+    "moved_to_game_reference": [
+      1759,
+      1762
+    ],
+    "game_listings_ids": [
+      1819,
+      1821,
+      1822,
+      1820
+    ],
+    "all_article_breadcrumbs_include_final_title": true,
+    "keymap_title": "Keymap",
+    "existing_keymap_slug_preserved": "keymaps"
+  }
+}

@@ -1,0 +1,860 @@
+{
+  "source_commit": "1a3a1591869499af33bf566dca864c55b882e5d3",
+  "verified_commit": "1a3a1591869499af33bf566dca864c55b882e5d3",
+  "scope": "Identifier value and sign dispatch, numeric arithmetic evaluation and minimization, and exactly typed equality. Scope ends with the reusable expression assembly; checked provider forwarding, integer-vs-decimal results, sign and identity shortcuts, decimal flooring precedence, and preserved symbolic nodes.",
+  "wordpress_parent": 4613,
+  "verification": "Exact QA edit block markup and rendered declarations/source links; matching hierarchy, template and draft status; index and scoped sidebar verified. No runtime execution.",
+  "types": [
+    {
+      "title": "IdentifierExpression",
+      "slug": "identifier-expression",
+      "kind": "Abstract class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/IdentifierExpression.cs",
+      "source_blob": "79061fe28f2c546480194cf1344b84365989c6dc",
+      "at": "AngbandOS.Core.Expressions/IdentifierExpression.cs#L3",
+      "decl": "public abstract class IdentifierExpression : Expression",
+      "summary": "Abstract expression node for a named value supplied by a subclass, with an optional sign.",
+      "remarks": "Compute applies only a negative sign. Absence of a sign and explicit plus both return the computed child unchanged, even if it is not numeric. Unlike ParenthesisExpression.Compute, this type returns the negated numeric node when minus is present. Text still distinguishes an explicit plus from an absent sign.",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/IdentifierFactorParser.cs#L5-L43",
+          "Identifier parser and sign convention"
+        ],
+        [
+          "AngbandOS.Core.Expressions/ParenthesisExpression.cs#L14-L39",
+          "Contrasting parenthesis behavior"
+        ]
+      ],
+      "see": [
+        [
+          4917,
+          "Expression"
+        ],
+        [
+          4915,
+          "InfixExpression"
+        ],
+        [
+          5176,
+          "IdentifierFactorParser"
+        ],
+        [
+          5178,
+          "ParenthesisExpression"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Identifier",
+          "line": 5,
+          "signature": "public readonly string Identifier;",
+          "description": "The identifier spelling stored by the constructor.",
+          "sections": [],
+          "anchor": "identifier",
+          "source": "AngbandOS.Core.Expressions/IdentifierExpression.cs#L5"
+        },
+        {
+          "title": "Sign",
+          "line": 6,
+          "signature": "public readonly bool? Sign;",
+          "description": "Stored sign: true for explicit plus, false for minus, null for none.",
+          "sections": [],
+          "anchor": "sign",
+          "source": "AngbandOS.Core.Expressions/IdentifierExpression.cs#L6"
+        },
+        {
+          "title": "Constructor",
+          "line": 8,
+          "signature": "public IdentifierExpression(string identifier, bool? sign = null)",
+          "description": "Initializes the identifier and optional sign.",
+          "sections": [
+            [
+              "Parameters",
+              "identifier: stored identifier text. sign: distinguishes plus, minus and absent sign."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Expressions/IdentifierExpression.cs#L8"
+        },
+        {
+          "title": "ComputeIdentifier",
+          "line": 17,
+          "signature": "protected abstract Expression ComputeIdentifier(Dictionary<string, object> providers);",
+          "description": "Protected evaluator supplied by subclasses. It returns the unsigned result, prior to the wrapper’s sign handling.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: values or services supplied by the caller."
+            ],
+            [
+              "Returns",
+              "The subclass’s computed expression."
+            ]
+          ],
+          "anchor": "computeidentifier",
+          "source": "AngbandOS.Core.Expressions/IdentifierExpression.cs#L17"
+        },
+        {
+          "title": "Compute",
+          "line": 19,
+          "signature": "public override Expression Compute(Dictionary<string, object> providers)",
+          "description": "Computes the named value; applies a minus sign when requested.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: forwarded to ComputeIdentifier."
+            ],
+            [
+              "Returns",
+              "The subclass result unchanged for plus or no sign, or a new negated integer or decimal node for minus."
+            ],
+            [
+              "Exceptions",
+              "Exception if a negative sign is applied to a result other than IntegerExpression or DecimalExpression."
+            ]
+          ],
+          "anchor": "compute",
+          "source": "AngbandOS.Core.Expressions/IdentifierExpression.cs#L19"
+        },
+        {
+          "title": "Text",
+          "line": 39,
+          "signature": "public override string Text { get; }",
+          "description": "Formats the stored identifier with any explicit plus or minus sign.",
+          "sections": [],
+          "anchor": "text",
+          "source": "AngbandOS.Core.Expressions/IdentifierExpression.cs#L39"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › IdentifierExpression\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Abstract expression node for a named value supplied by a subclass, with an optional sign.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public abstract class IdentifierExpression : Expression</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Abstract class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#identifier\">Identifier</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#sign\">Sign</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#constructor\">Constructor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#computeidentifier\">ComputeIdentifier</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#compute\">Compute</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#text\">Text</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"identifier\"} -->\n<h3 class=\"wp-block-heading\" id=\"identifier\">Identifier</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly string Identifier;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The identifier spelling stored by the constructor.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/IdentifierExpression.cs#L5\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"sign\"} -->\n<h3 class=\"wp-block-heading\" id=\"sign\">Sign</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly bool? Sign;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stored sign: true for explicit plus, false for minus, null for none.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/IdentifierExpression.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor\">Constructor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public IdentifierExpression(string identifier, bool? sign = null)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Initializes the identifier and optional sign.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>identifier: stored identifier text. sign: distinguishes plus, minus and absent sign.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/IdentifierExpression.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"computeidentifier\"} -->\n<h3 class=\"wp-block-heading\" id=\"computeidentifier\">ComputeIdentifier</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>protected abstract Expression ComputeIdentifier(Dictionary&lt;string, object&gt; providers);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Protected evaluator supplied by subclasses. It returns the unsigned result, prior to the wrapper’s sign handling.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: values or services supplied by the caller.</td></tr><tr><td>Returns</td><td>The subclass’s computed expression.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/IdentifierExpression.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compute\"} -->\n<h3 class=\"wp-block-heading\" id=\"compute\">Compute</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Compute(Dictionary&lt;string, object&gt; providers)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Computes the named value; applies a minus sign when requested.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: forwarded to ComputeIdentifier.</td></tr><tr><td>Returns</td><td>The subclass result unchanged for plus or no sign, or a new negated integer or decimal node for minus.</td></tr><tr><td>Exceptions</td><td>Exception if a negative sign is applied to a result other than IntegerExpression or DecimalExpression.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/IdentifierExpression.cs#L19\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"text\"} -->\n<h3 class=\"wp-block-heading\" id=\"text\">Text</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override string Text { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Formats the stored identifier with any explicit plus or minus sign.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/IdentifierExpression.cs#L39\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Compute applies only a negative sign. Absence of a sign and explicit plus both return the computed child unchanged, even if it is not numeric. Unlike ParenthesisExpression.Compute, this type returns the negated numeric node when minus is present. Text still distinguishes an explicit plus from an absent sign.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4917&amp;preview=true\">Expression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4915&amp;preview=true\">InfixExpression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=5176&amp;preview=true\">IdentifierFactorParser</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=5178&amp;preview=true\">ParenthesisExpression</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/IdentifierExpression.cs#L3\">IdentifierExpression declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/IdentifierFactorParser.cs#L5-L43\">Identifier parser and sign convention</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/ParenthesisExpression.cs#L14-L39\">Contrasting parenthesis behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1a3a1591869499af33bf566dca864c55b882e5d3\">1a3a159</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5271,
+      "template": "article",
+      "qa_proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderMembers": true,
+        "renderFinalCrumb": true,
+        "status": "draft",
+        "parent": 4613,
+        "template": "article"
+      }
+    },
+    {
+      "title": "AdditionInfixExpression",
+      "slug": "addition-infix-expression",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs",
+      "source_blob": "140f455d233da41a52d3c7844fabc2fe59f28fb8",
+      "at": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L3",
+      "decl": "public class AdditionInfixExpression : InfixExpression",
+      "summary": "Adds two evaluated numeric operands.",
+      "remarks": "Two integer operands produce an integer; a mixed or decimal pair produces a DecimalExpression. Minimize can return an operand directly before attempting a numeric fold, so the result node type need not match the result of a direct Compute on the original expression.",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L9-L79",
+          "Evaluation and reduction implementation"
+        ],
+        [
+          "AngbandOS.Core.Expressions/AdditionInfixOperator.cs#L3-L6",
+          "Matching operator factory"
+        ]
+      ],
+      "see": [
+        [
+          4917,
+          "Expression"
+        ],
+        [
+          4915,
+          "InfixExpression"
+        ],
+        [
+          5177,
+          "AdditionInfixOperator"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Constructor",
+          "line": 5,
+          "signature": "public AdditionInfixExpression(Expression addend1, Expression addend2)",
+          "description": "Constructs the node without computing either operand.",
+          "sections": [
+            [
+              "Parameters",
+              "addend1: left addend. addend2: right addend."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L5"
+        },
+        {
+          "title": "Addend1",
+          "line": 6,
+          "signature": "public Expression Addend1 => Operand1;",
+          "description": "Returns the stored left operand.",
+          "sections": [],
+          "anchor": "addend1",
+          "source": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L6"
+        },
+        {
+          "title": "Addend2",
+          "line": 7,
+          "signature": "public Expression Addend2 => Operand2;",
+          "description": "Returns the stored right operand.",
+          "sections": [],
+          "anchor": "addend2",
+          "source": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L7"
+        },
+        {
+          "title": "ResultTypes",
+          "line": 8,
+          "signature": "public override Type[] ResultTypes => new Type[] { typeof(IntegerExpression), typeof(DecimalExpression) };",
+          "description": "Declares IntegerExpression and DecimalExpression results.",
+          "sections": [],
+          "anchor": "resulttypes",
+          "source": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L8"
+        },
+        {
+          "title": "Compute",
+          "line": 9,
+          "signature": "public override Expression Compute(Dictionary<string, object> providers)",
+          "description": "Adds two evaluated numeric operands.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: values and services forwarded to each child’s Compute method."
+            ],
+            [
+              "Returns",
+              "An IntegerExpression for two integers; otherwise a DecimalExpression when one or both numeric operands are decimal."
+            ],
+            [
+              "Exceptions",
+              "Exception if the evaluated operands are not a supported numeric pair."
+            ]
+          ],
+          "anchor": "compute",
+          "source": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L9"
+        },
+        {
+          "title": "Text",
+          "line": 21,
+          "signature": "public override string Text => $\"{Addend1}+{Addend2}\";",
+          "description": "Formats the operands separated by +, with no inserted spaces.",
+          "sections": [],
+          "anchor": "text",
+          "source": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L21"
+        },
+        {
+          "title": "Minimize",
+          "line": 48,
+          "signature": "public override Expression Minimize(Dictionary<string, object> providers, MinimizeOptions? options = null)",
+          "description": "Minimizes both operands, removes a literal zero on either side, then folds a numeric pair when possible.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: forwarded to each child. options: optional folding and simplification settings."
+            ],
+            [
+              "Returns",
+              "The other child for a zero identity, a numeric constant for a fold, or a new addition node holding minimized children."
+            ]
+          ],
+          "anchor": "minimize",
+          "source": "AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L48"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › AdditionInfixExpression\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Adds two evaluated numeric operands.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class AdditionInfixExpression : InfixExpression</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#constructor\">Constructor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#addend1\">Addend1</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#addend2\">Addend2</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resulttypes\">ResultTypes</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#compute\">Compute</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#text\">Text</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#minimize\">Minimize</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor\">Constructor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public AdditionInfixExpression(Expression addend1, Expression addend2)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Constructs the node without computing either operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>addend1: left addend. addend2: right addend.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L5\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"addend1\"} -->\n<h3 class=\"wp-block-heading\" id=\"addend1\">Addend1</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression Addend1 =&gt; Operand1;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored left operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"addend2\"} -->\n<h3 class=\"wp-block-heading\" id=\"addend2\">Addend2</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression Addend2 =&gt; Operand2;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored right operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resulttypes\"} -->\n<h3 class=\"wp-block-heading\" id=\"resulttypes\">ResultTypes</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type[] ResultTypes =&gt; new Type[] { typeof(IntegerExpression), typeof(DecimalExpression) };</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declares IntegerExpression and DecimalExpression results.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compute\"} -->\n<h3 class=\"wp-block-heading\" id=\"compute\">Compute</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Compute(Dictionary&lt;string, object&gt; providers)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds two evaluated numeric operands.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: values and services forwarded to each child’s Compute method.</td></tr><tr><td>Returns</td><td>An IntegerExpression for two integers; otherwise a DecimalExpression when one or both numeric operands are decimal.</td></tr><tr><td>Exceptions</td><td>Exception if the evaluated operands are not a supported numeric pair.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L9\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"text\"} -->\n<h3 class=\"wp-block-heading\" id=\"text\">Text</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override string Text =&gt; $&quot;{Addend1}+{Addend2}&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Formats the operands separated by +, with no inserted spaces.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"minimize\"} -->\n<h3 class=\"wp-block-heading\" id=\"minimize\">Minimize</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Minimize(Dictionary&lt;string, object&gt; providers, MinimizeOptions? options = null)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Minimizes both operands, removes a literal zero on either side, then folds a numeric pair when possible.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: forwarded to each child. options: optional folding and simplification settings.</td></tr><tr><td>Returns</td><td>The other child for a zero identity, a numeric constant for a fold, or a new addition node holding minimized children.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L48\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Two integer operands produce an integer; a mixed or decimal pair produces a DecimalExpression. Minimize can return an operand directly before attempting a numeric fold, so the result node type need not match the result of a direct Compute on the original expression.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4917&amp;preview=true\">Expression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4915&amp;preview=true\">InfixExpression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=5177&amp;preview=true\">AdditionInfixOperator</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L3\">AdditionInfixExpression declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixExpression.cs#L9-L79\">Evaluation and reduction implementation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AdditionInfixOperator.cs#L3-L6\">Matching operator factory</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1a3a1591869499af33bf566dca864c55b882e5d3\">1a3a159</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5273,
+      "template": "article",
+      "qa_proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderMembers": true,
+        "renderFinalCrumb": true,
+        "status": "draft",
+        "parent": 4613,
+        "template": "article"
+      }
+    },
+    {
+      "title": "SubtractionInfixExpression",
+      "slug": "subtraction-infix-expression",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs",
+      "source_blob": "a39febb75689e1afc409c84e56c7d15697bca216",
+      "at": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L4",
+      "decl": "public class SubtractionInfixExpression : InfixExpression",
+      "summary": "Subtracts the evaluated right operand from the evaluated left operand.",
+      "remarks": "Operand order matters. A negative parenthesis produced by the zero-minus rewrite follows ParenthesisExpression.Minimize. At the pinned revision, its direct Compute validates a sign but returns the inner computed expression rather than the signed replacement.",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L10-L75",
+          "Evaluation and reduction implementation"
+        ],
+        [
+          "AngbandOS.Core.Expressions/SubtractionInfixOperator.cs#L3-L6",
+          "Matching operator factory"
+        ]
+      ],
+      "see": [
+        [
+          4917,
+          "Expression"
+        ],
+        [
+          4915,
+          "InfixExpression"
+        ],
+        [
+          5179,
+          "SubtractionInfixOperator"
+        ],
+        [
+          5178,
+          "ParenthesisExpression"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Constructor",
+          "line": 6,
+          "signature": "public SubtractionInfixExpression(Expression minuend, Expression subtrahend)",
+          "description": "Constructs the node without computing either operand.",
+          "sections": [
+            [
+              "Parameters",
+              "minuend: amount to subtract from. subtrahend: amount to subtract."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L6"
+        },
+        {
+          "title": "Minuend",
+          "line": 7,
+          "signature": "public Expression Minuend => Operand1;",
+          "description": "Returns the stored left operand.",
+          "sections": [],
+          "anchor": "minuend",
+          "source": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L7"
+        },
+        {
+          "title": "Subtrahend",
+          "line": 8,
+          "signature": "public Expression Subtrahend => Operand2;",
+          "description": "Returns the stored right operand.",
+          "sections": [],
+          "anchor": "subtrahend",
+          "source": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L8"
+        },
+        {
+          "title": "ResultTypes",
+          "line": 9,
+          "signature": "public override Type[] ResultTypes => new Type[] { typeof(IntegerExpression), typeof(DecimalExpression) };",
+          "description": "Declares IntegerExpression and DecimalExpression results.",
+          "sections": [],
+          "anchor": "resulttypes",
+          "source": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L9"
+        },
+        {
+          "title": "Compute",
+          "line": 10,
+          "signature": "public override Expression Compute(Dictionary<string, object> providers)",
+          "description": "Subtracts the evaluated right operand from the evaluated left operand.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: values and services forwarded to each child’s Compute method."
+            ],
+            [
+              "Returns",
+              "An IntegerExpression for two integers; otherwise a DecimalExpression when one or both numeric operands are decimal."
+            ],
+            [
+              "Exceptions",
+              "Exception if the evaluated operands are not a supported numeric pair."
+            ]
+          ],
+          "anchor": "compute",
+          "source": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L10"
+        },
+        {
+          "title": "Text",
+          "line": 48,
+          "signature": "public override string Text => $\"{Minuend}-{Subtrahend}\";",
+          "description": "Formats the operands separated by -, with no inserted spaces.",
+          "sections": [],
+          "anchor": "text",
+          "source": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L48"
+        },
+        {
+          "title": "Minimize",
+          "line": 49,
+          "signature": "public override Expression Minimize(Dictionary<string, object> providers, MinimizeOptions? options = null)",
+          "description": "Minimizes children, removes a right-side literal zero, rewrites zero minus a child as a negatively signed parenthesis and minimizes that, or folds two numeric literals.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: forwarded to each child. options: optional folding and simplification settings."
+            ],
+            [
+              "Returns",
+              "A minimized expression, or a new subtraction node if the values cannot be folded."
+            ]
+          ],
+          "anchor": "minimize",
+          "source": "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L49"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › SubtractionInfixExpression\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Subtracts the evaluated right operand from the evaluated left operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class SubtractionInfixExpression : InfixExpression</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#constructor\">Constructor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#minuend\">Minuend</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#subtrahend\">Subtrahend</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resulttypes\">ResultTypes</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#compute\">Compute</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#text\">Text</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#minimize\">Minimize</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor\">Constructor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public SubtractionInfixExpression(Expression minuend, Expression subtrahend)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Constructs the node without computing either operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>minuend: amount to subtract from. subtrahend: amount to subtract.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"minuend\"} -->\n<h3 class=\"wp-block-heading\" id=\"minuend\">Minuend</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression Minuend =&gt; Operand1;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored left operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"subtrahend\"} -->\n<h3 class=\"wp-block-heading\" id=\"subtrahend\">Subtrahend</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression Subtrahend =&gt; Operand2;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored right operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resulttypes\"} -->\n<h3 class=\"wp-block-heading\" id=\"resulttypes\">ResultTypes</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type[] ResultTypes =&gt; new Type[] { typeof(IntegerExpression), typeof(DecimalExpression) };</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declares IntegerExpression and DecimalExpression results.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L9\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compute\"} -->\n<h3 class=\"wp-block-heading\" id=\"compute\">Compute</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Compute(Dictionary&lt;string, object&gt; providers)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Subtracts the evaluated right operand from the evaluated left operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: values and services forwarded to each child’s Compute method.</td></tr><tr><td>Returns</td><td>An IntegerExpression for two integers; otherwise a DecimalExpression when one or both numeric operands are decimal.</td></tr><tr><td>Exceptions</td><td>Exception if the evaluated operands are not a supported numeric pair.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"text\"} -->\n<h3 class=\"wp-block-heading\" id=\"text\">Text</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override string Text =&gt; $&quot;{Minuend}-{Subtrahend}&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Formats the operands separated by -, with no inserted spaces.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L48\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"minimize\"} -->\n<h3 class=\"wp-block-heading\" id=\"minimize\">Minimize</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Minimize(Dictionary&lt;string, object&gt; providers, MinimizeOptions? options = null)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Minimizes children, removes a right-side literal zero, rewrites zero minus a child as a negatively signed parenthesis and minimizes that, or folds two numeric literals.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: forwarded to each child. options: optional folding and simplification settings.</td></tr><tr><td>Returns</td><td>A minimized expression, or a new subtraction node if the values cannot be folded.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L49\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Operand order matters. A negative parenthesis produced by the zero-minus rewrite follows ParenthesisExpression.Minimize. At the pinned revision, its direct Compute validates a sign but returns the inner computed expression rather than the signed replacement.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4917&amp;preview=true\">Expression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4915&amp;preview=true\">InfixExpression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=5179&amp;preview=true\">SubtractionInfixOperator</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=5178&amp;preview=true\">ParenthesisExpression</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L4\">SubtractionInfixExpression declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixExpression.cs#L10-L75\">Evaluation and reduction implementation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/SubtractionInfixOperator.cs#L3-L6\">Matching operator factory</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1a3a1591869499af33bf566dca864c55b882e5d3\">1a3a159</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5272,
+      "template": "article",
+      "qa_proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderMembers": true,
+        "renderFinalCrumb": true,
+        "status": "draft",
+        "parent": 4613,
+        "template": "article"
+      }
+    },
+    {
+      "title": "MultiplicationInfixExpression",
+      "slug": "multiplication-infix-expression",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs",
+      "source_blob": "6364ed81066b29c7873adb1a0702205eabe477d2",
+      "at": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L4",
+      "decl": "public class MultiplicationInfixExpression : InfixExpression",
+      "summary": "Multiplies two evaluated numeric operands.",
+      "remarks": "The pinned right-side decimal identity branch tests Factor1 again instead of Factor2. A symbolic left operand paired with decimal 0.0 or 1.0 can therefore remain unsimplified; two numeric children can still fold. The left numeric branch can also skip the right-side shortcut checks, since they are an else-if chain. The zero shortcut explicitly constructs an integer zero, including for a left decimal zero.",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L11-L103",
+          "Evaluation and reduction implementation"
+        ],
+        [
+          "AngbandOS.Core.Expressions/MultiplicationInfixOperator.cs#L3-L6",
+          "Matching operator factory"
+        ]
+      ],
+      "see": [
+        [
+          4917,
+          "Expression"
+        ],
+        [
+          4915,
+          "InfixExpression"
+        ],
+        [
+          5180,
+          "MultiplicationInfixOperator"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Constructor",
+          "line": 6,
+          "signature": "public MultiplicationInfixExpression(Expression factor1, Expression factor2)",
+          "description": "Constructs the node without computing either operand.",
+          "sections": [
+            [
+              "Parameters",
+              "factor1: left factor. factor2: right factor."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L6"
+        },
+        {
+          "title": "Factor1",
+          "line": 7,
+          "signature": "public Expression Factor1 => Operand1;",
+          "description": "Returns the stored left operand.",
+          "sections": [],
+          "anchor": "factor1",
+          "source": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L7"
+        },
+        {
+          "title": "Factor2",
+          "line": 8,
+          "signature": "public Expression Factor2 => Operand2;",
+          "description": "Returns the stored right operand.",
+          "sections": [],
+          "anchor": "factor2",
+          "source": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L8"
+        },
+        {
+          "title": "ResultTypes",
+          "line": 10,
+          "signature": "public override Type[] ResultTypes => new Type[] { typeof(IntegerExpression), typeof(DecimalExpression) };",
+          "description": "Declares IntegerExpression and DecimalExpression results.",
+          "sections": [],
+          "anchor": "resulttypes",
+          "source": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L10"
+        },
+        {
+          "title": "Compute",
+          "line": 11,
+          "signature": "public override Expression Compute(Dictionary<string, object> providers)",
+          "description": "Multiplies two evaluated numeric operands.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: values and services forwarded to each child’s Compute method."
+            ],
+            [
+              "Returns",
+              "An IntegerExpression for two integers; otherwise a DecimalExpression when one or both numeric operands are decimal."
+            ],
+            [
+              "Exceptions",
+              "Exception if the evaluated operands are not a supported numeric pair."
+            ]
+          ],
+          "anchor": "compute",
+          "source": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L11"
+        },
+        {
+          "title": "Text",
+          "line": 50,
+          "signature": "public override string Text => $\"{Factor1}*{Factor2}\";",
+          "description": "Formats the operands separated by *, with no inserted spaces.",
+          "sections": [],
+          "anchor": "text",
+          "source": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L50"
+        },
+        {
+          "title": "Minimize",
+          "line": 51,
+          "signature": "public override Expression Minimize(Dictionary<string, object> providers, MinimizeOptions? options = null)",
+          "description": "Minimizes both children, attempts literal-one and literal-zero simplifications, then folds two numeric literals when possible.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: forwarded to each child. options: optional folding and simplification settings."
+            ],
+            [
+              "Returns",
+              "A child expression, an IntegerExpression zero for the shortcut, a folded numeric constant, or a new multiplication node."
+            ]
+          ],
+          "anchor": "minimize",
+          "source": "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L51"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MultiplicationInfixExpression\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Multiplies two evaluated numeric operands.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class MultiplicationInfixExpression : InfixExpression</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#constructor\">Constructor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#factor1\">Factor1</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#factor2\">Factor2</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resulttypes\">ResultTypes</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#compute\">Compute</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#text\">Text</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#minimize\">Minimize</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor\">Constructor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public MultiplicationInfixExpression(Expression factor1, Expression factor2)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Constructs the node without computing either operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>factor1: left factor. factor2: right factor.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"factor1\"} -->\n<h3 class=\"wp-block-heading\" id=\"factor1\">Factor1</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression Factor1 =&gt; Operand1;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored left operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"factor2\"} -->\n<h3 class=\"wp-block-heading\" id=\"factor2\">Factor2</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression Factor2 =&gt; Operand2;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored right operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resulttypes\"} -->\n<h3 class=\"wp-block-heading\" id=\"resulttypes\">ResultTypes</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type[] ResultTypes =&gt; new Type[] { typeof(IntegerExpression), typeof(DecimalExpression) };</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declares IntegerExpression and DecimalExpression results.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compute\"} -->\n<h3 class=\"wp-block-heading\" id=\"compute\">Compute</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Compute(Dictionary&lt;string, object&gt; providers)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Multiplies two evaluated numeric operands.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: values and services forwarded to each child’s Compute method.</td></tr><tr><td>Returns</td><td>An IntegerExpression for two integers; otherwise a DecimalExpression when one or both numeric operands are decimal.</td></tr><tr><td>Exceptions</td><td>Exception if the evaluated operands are not a supported numeric pair.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L11\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"text\"} -->\n<h3 class=\"wp-block-heading\" id=\"text\">Text</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override string Text =&gt; $&quot;{Factor1}*{Factor2}&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Formats the operands separated by *, with no inserted spaces.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L50\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"minimize\"} -->\n<h3 class=\"wp-block-heading\" id=\"minimize\">Minimize</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Minimize(Dictionary&lt;string, object&gt; providers, MinimizeOptions? options = null)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Minimizes both children, attempts literal-one and literal-zero simplifications, then folds two numeric literals when possible.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: forwarded to each child. options: optional folding and simplification settings.</td></tr><tr><td>Returns</td><td>A child expression, an IntegerExpression zero for the shortcut, a folded numeric constant, or a new multiplication node.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L51\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The pinned right-side decimal identity branch tests Factor1 again instead of Factor2. A symbolic left operand paired with decimal 0.0 or 1.0 can therefore remain unsimplified; two numeric children can still fold. The left numeric branch can also skip the right-side shortcut checks, since they are an else-if chain. The zero shortcut explicitly constructs an integer zero, including for a left decimal zero.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4917&amp;preview=true\">Expression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4915&amp;preview=true\">InfixExpression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=5180&amp;preview=true\">MultiplicationInfixOperator</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L4\">MultiplicationInfixExpression declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs#L11-L103\">Evaluation and reduction implementation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MultiplicationInfixOperator.cs#L3-L6\">Matching operator factory</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1a3a1591869499af33bf566dca864c55b882e5d3\">1a3a159</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5275,
+      "template": "article",
+      "qa_proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderMembers": true,
+        "renderFinalCrumb": true,
+        "status": "draft",
+        "parent": 4613,
+        "template": "article"
+      }
+    },
+    {
+      "title": "DivisionInfixExpression",
+      "slug": "division-infix-expression",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs",
+      "source_blob": "3fe39e3a5ac9194295219466c766b4b259824dec",
+      "at": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L3",
+      "decl": "public class DivisionInfixExpression : InfixExpression",
+      "summary": "Divides the evaluated left operand by the evaluated right operand.",
+      "remarks": "Exact integer quotients stay integer. A fractional integer quotient or division with a decimal operand returns DecimalExpression. The floor option runs before the integer-only option, so when both are enabled a fractional quotient can fold to its floor. The divisor-of-one shortcut runs before both options, even for decimal one. Minimize can throw on a known zero divisor.",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L9-L94",
+          "Evaluation and reduction implementation"
+        ],
+        [
+          "AngbandOS.Core.Expressions/DivisionInfixOperator.cs#L3-L6",
+          "Matching operator factory"
+        ],
+        [
+          "AngbandOS.Core.Expressions/MinimizeOptions.cs",
+          "Division minimization options"
+        ]
+      ],
+      "see": [
+        [
+          4917,
+          "Expression"
+        ],
+        [
+          4915,
+          "InfixExpression"
+        ],
+        [
+          5181,
+          "DivisionInfixOperator"
+        ],
+        [
+          4978,
+          "MinimizeOptions"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Constructor",
+          "line": 5,
+          "signature": "public DivisionInfixExpression(Expression dividend, Expression divisor)",
+          "description": "Constructs the node without computing either operand.",
+          "sections": [
+            [
+              "Parameters",
+              "dividend: numerator or left operand. divisor: denominator or right operand."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L5"
+        },
+        {
+          "title": "Dividend",
+          "line": 6,
+          "signature": "public Expression Dividend => Operand1;",
+          "description": "Returns the stored left operand.",
+          "sections": [],
+          "anchor": "dividend",
+          "source": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L6"
+        },
+        {
+          "title": "Divisor",
+          "line": 7,
+          "signature": "public Expression Divisor => Operand2;",
+          "description": "Returns the stored right operand.",
+          "sections": [],
+          "anchor": "divisor",
+          "source": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L7"
+        },
+        {
+          "title": "ResultTypes",
+          "line": 8,
+          "signature": "public override Type[] ResultTypes => new Type[] { typeof(IntegerExpression), typeof(DecimalExpression) };",
+          "description": "Declares IntegerExpression and DecimalExpression results.",
+          "sections": [],
+          "anchor": "resulttypes",
+          "source": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L8"
+        },
+        {
+          "title": "Compute",
+          "line": 9,
+          "signature": "public override Expression Compute(Dictionary<string, object> providers)",
+          "description": "Divides the evaluated left operand by the evaluated right operand.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: values and services forwarded to each child’s Compute method."
+            ],
+            [
+              "Returns",
+              "An IntegerExpression for an exact integer quotient; otherwise a DecimalExpression for supported fractional or mixed numeric operands."
+            ],
+            [
+              "Exceptions",
+              "Exception for a supported numeric zero divisor or an incompatible operand combination."
+            ]
+          ],
+          "anchor": "compute",
+          "source": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L9"
+        },
+        {
+          "title": "Text",
+          "line": 21,
+          "signature": "public override string Text => $\"{Dividend}/{Divisor}\";",
+          "description": "Formats the operands separated by /, with no inserted spaces.",
+          "sections": [],
+          "anchor": "text",
+          "source": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L21"
+        },
+        {
+          "title": "Minimize",
+          "line": 66,
+          "signature": "public override Expression Minimize(Dictionary<string, object> providers, MinimizeOptions? minimizeOptions = null)",
+          "description": "Minimizes both operands using the supplied options or defaults. Removes a literal divisor of one, tries a numeric fold, and optionally floors a decimal quotient.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: forwarded to each child. minimizeOptions: optional folding and simplification settings."
+            ],
+            [
+              "Returns",
+              "A reduced node or a new division node. With DivideOnlyIfIntegerResult set, a fractional result from two integer children is left as a division, unless the earlier floor option already converted it to an integer."
+            ],
+            [
+              "Exceptions",
+              "Exception for a numeric zero divisor discovered while trying to fold."
+            ]
+          ],
+          "anchor": "minimize",
+          "source": "AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L66"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DivisionInfixExpression\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Divides the evaluated left operand by the evaluated right operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class DivisionInfixExpression : InfixExpression</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#constructor\">Constructor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dividend\">Dividend</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#divisor\">Divisor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resulttypes\">ResultTypes</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#compute\">Compute</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#text\">Text</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#minimize\">Minimize</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor\">Constructor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public DivisionInfixExpression(Expression dividend, Expression divisor)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Constructs the node without computing either operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>dividend: numerator or left operand. divisor: denominator or right operand.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L5\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dividend\"} -->\n<h3 class=\"wp-block-heading\" id=\"dividend\">Dividend</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression Dividend =&gt; Operand1;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored left operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"divisor\"} -->\n<h3 class=\"wp-block-heading\" id=\"divisor\">Divisor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression Divisor =&gt; Operand2;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored right operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resulttypes\"} -->\n<h3 class=\"wp-block-heading\" id=\"resulttypes\">ResultTypes</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type[] ResultTypes =&gt; new Type[] { typeof(IntegerExpression), typeof(DecimalExpression) };</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declares IntegerExpression and DecimalExpression results.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compute\"} -->\n<h3 class=\"wp-block-heading\" id=\"compute\">Compute</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Compute(Dictionary&lt;string, object&gt; providers)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Divides the evaluated left operand by the evaluated right operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: values and services forwarded to each child’s Compute method.</td></tr><tr><td>Returns</td><td>An IntegerExpression for an exact integer quotient; otherwise a DecimalExpression for supported fractional or mixed numeric operands.</td></tr><tr><td>Exceptions</td><td>Exception for a supported numeric zero divisor or an incompatible operand combination.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L9\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"text\"} -->\n<h3 class=\"wp-block-heading\" id=\"text\">Text</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override string Text =&gt; $&quot;{Dividend}/{Divisor}&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Formats the operands separated by /, with no inserted spaces.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"minimize\"} -->\n<h3 class=\"wp-block-heading\" id=\"minimize\">Minimize</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Minimize(Dictionary&lt;string, object&gt; providers, MinimizeOptions? minimizeOptions = null)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Minimizes both operands using the supplied options or defaults. Removes a literal divisor of one, tries a numeric fold, and optionally floors a decimal quotient.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: forwarded to each child. minimizeOptions: optional folding and simplification settings.</td></tr><tr><td>Returns</td><td>A reduced node or a new division node. With DivideOnlyIfIntegerResult set, a fractional result from two integer children is left as a division, unless the earlier floor option already converted it to an integer.</td></tr><tr><td>Exceptions</td><td>Exception for a numeric zero divisor discovered while trying to fold.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L66\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Exact integer quotients stay integer. A fractional integer quotient or division with a decimal operand returns DecimalExpression. The floor option runs before the integer-only option, so when both are enabled a fractional quotient can fold to its floor. The divisor-of-one shortcut runs before both options, even for decimal one. Minimize can throw on a known zero divisor.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4917&amp;preview=true\">Expression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4915&amp;preview=true\">InfixExpression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=5181&amp;preview=true\">DivisionInfixOperator</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4978&amp;preview=true\">MinimizeOptions</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L3\">DivisionInfixExpression declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixExpression.cs#L9-L94\">Evaluation and reduction implementation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/DivisionInfixOperator.cs#L3-L6\">Matching operator factory</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/MinimizeOptions.cs\">Division minimization options</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1a3a1591869499af33bf566dca864c55b882e5d3\">1a3a159</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5274,
+      "template": "article",
+      "qa_proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderMembers": true,
+        "renderFinalCrumb": true,
+        "status": "draft",
+        "parent": 4613,
+        "template": "article"
+      }
+    },
+    {
+      "title": "EqualsInfixExpression",
+      "slug": "equals-infix-expression",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs",
+      "source_blob": "e9b7a2907dca864630cb7f287888778d8f204656",
+      "at": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L3",
+      "decl": "public class EqualsInfixExpression : InfixExpression",
+      "summary": "Evaluates both operands, then compares their values when they are supported and have the same runtime type.",
+      "remarks": "No numeric coercion: an IntegerExpression and DecimalExpression with equal numbers are not comparable here. Two matching IntegerExpression, DecimalExpression, or BooleanExpression instances compare their stored values. There is no local Minimize override; inherited optimization behavior is not an equality-specific fold.",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L9-L34",
+          "Evaluation and reduction implementation"
+        ],
+        [
+          "AngbandOS.Core.Expressions/EqualsInfixOperator.cs#L3-L6",
+          "Matching operator factory"
+        ]
+      ],
+      "see": [
+        [
+          4917,
+          "Expression"
+        ],
+        [
+          4915,
+          "InfixExpression"
+        ],
+        [
+          5182,
+          "EqualsInfixOperator"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Constructor",
+          "line": 5,
+          "signature": "public EqualsInfixExpression(Expression leftExpression, Expression rightExpression)",
+          "description": "Constructs the node without computing either operand.",
+          "sections": [
+            [
+              "Parameters",
+              "leftExpression: left comparison operand. rightExpression: right comparison operand."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L5"
+        },
+        {
+          "title": "LeftExpression",
+          "line": 6,
+          "signature": "public Expression LeftExpression => Operand1;",
+          "description": "Returns the stored left operand.",
+          "sections": [],
+          "anchor": "leftexpression",
+          "source": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L6"
+        },
+        {
+          "title": "RightExpression",
+          "line": 7,
+          "signature": "public Expression RightExpression => Operand2;",
+          "description": "Returns the stored right operand.",
+          "sections": [],
+          "anchor": "rightexpression",
+          "source": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L7"
+        },
+        {
+          "title": "ResultTypes",
+          "line": 8,
+          "signature": "public override Type[] ResultTypes => new Type[] { typeof(BooleanExpression) };",
+          "description": "Declares a BooleanExpression result.",
+          "sections": [],
+          "anchor": "resulttypes",
+          "source": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L8"
+        },
+        {
+          "title": "Compute",
+          "line": 9,
+          "signature": "public override Expression Compute(Dictionary<string, object> providers)",
+          "description": "Evaluates both operands, then compares their values when they are supported and have the same runtime type.",
+          "sections": [
+            [
+              "Parameters",
+              "providers: values and services forwarded to each child’s Compute method."
+            ],
+            [
+              "Returns",
+              "A BooleanExpression comparing the two stored values."
+            ],
+            [
+              "Exceptions",
+              "Exception for mismatched runtime types or unsupported operand types."
+            ]
+          ],
+          "anchor": "compute",
+          "source": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L9"
+        },
+        {
+          "title": "Text",
+          "line": 33,
+          "signature": "public override string Text => $\"{LeftExpression}=={RightExpression}\";",
+          "description": "Formats the operands separated by ==, with no inserted spaces.",
+          "sections": [],
+          "anchor": "text",
+          "source": "AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L33"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › EqualsInfixExpression\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Evaluates both operands, then compares their values when they are supported and have the same runtime type.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class EqualsInfixExpression : InfixExpression</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#constructor\">Constructor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#leftexpression\">LeftExpression</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#rightexpression\">RightExpression</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#resulttypes\">ResultTypes</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#compute\">Compute</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#text\">Text</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor\">Constructor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public EqualsInfixExpression(Expression leftExpression, Expression rightExpression)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Constructs the node without computing either operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>leftExpression: left comparison operand. rightExpression: right comparison operand.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L5\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"leftexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"leftexpression\">LeftExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression LeftExpression =&gt; Operand1;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored left operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"rightexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"rightexpression\">RightExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public Expression RightExpression =&gt; Operand2;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns the stored right operand.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"resulttypes\"} -->\n<h3 class=\"wp-block-heading\" id=\"resulttypes\">ResultTypes</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Type[] ResultTypes =&gt; new Type[] { typeof(BooleanExpression) };</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declares a BooleanExpression result.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compute\"} -->\n<h3 class=\"wp-block-heading\" id=\"compute\">Compute</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression Compute(Dictionary&lt;string, object&gt; providers)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Evaluates both operands, then compares their values when they are supported and have the same runtime type.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>providers: values and services forwarded to each child’s Compute method.</td></tr><tr><td>Returns</td><td>A BooleanExpression comparing the two stored values.</td></tr><tr><td>Exceptions</td><td>Exception for mismatched runtime types or unsupported operand types.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L9\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"text\"} -->\n<h3 class=\"wp-block-heading\" id=\"text\">Text</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override string Text =&gt; $&quot;{LeftExpression}=={RightExpression}&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Formats the operands separated by ==, with no inserted spaces.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L33\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>No numeric coercion: an IntegerExpression and DecimalExpression with equal numbers are not comparable here. Two matching IntegerExpression, DecimalExpression, or BooleanExpression instances compare their stored values. There is no local Minimize override; inherited optimization behavior is not an equality-specific fold.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4917&amp;preview=true\">Expression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4915&amp;preview=true\">InfixExpression</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=5182&amp;preview=true\">EqualsInfixOperator</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L3\">EqualsInfixExpression declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixExpression.cs#L9-L34\">Evaluation and reduction implementation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/EqualsInfixOperator.cs#L3-L6\">Matching operator factory</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/1a3a1591869499af33bf566dca864c55b882e5d3/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/1a3a1591869499af33bf566dca864c55b882e5d3\">1a3a159</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5276,
+      "template": "article",
+      "qa_proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderMembers": true,
+        "renderFinalCrumb": true,
+        "status": "draft",
+        "parent": 4613,
+        "template": "article"
+      }
+    }
+  ]
+}

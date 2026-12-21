@@ -1,0 +1,919 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Ranger": 11
+  },
+  "sidebar_content_hash_at_write": "8e753d11f03a40b8eff27e47a46b9d09c847f8c8",
+  "records": [
+    {
+      "identity": "Ranger:Lesser Charms:Remove Hunger",
+      "class": "Ranger",
+      "book": "Lesser Charms",
+      "book_header_line": 1518,
+      "realm": "nature",
+      "native_display_name": "Remove Hunger",
+      "title": "Remove Hunger (Ranger)",
+      "wp_id": 5221,
+      "slug": "ranger-lesser-charms-remove-hunger",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1520,
+        1523
+      ],
+      "level": 3,
+      "mana": 1,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 1520,
+          "value": "spell:Remove Hunger:3:1:25:2"
+        },
+        {
+          "line": 1521,
+          "value": "effect:NOURISH:INC_TO"
+        },
+        {
+          "line": 1522,
+          "value": "dice:50"
+        },
+        {
+          "line": 1523,
+          "value": "desc:Magically renders you comfortably fed (but not satiated)."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1521,
+          "raw": [
+            "effect:NOURISH:INC_TO",
+            "dice:50"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1520-L1523",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1518-L1518",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L500-L528",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Lesser Charms:Detect Life",
+      "class": "Ranger",
+      "book": "Lesser Charms",
+      "book_header_line": 1518,
+      "realm": "nature",
+      "native_display_name": "Detect Life",
+      "title": "Detect Life (Ranger)",
+      "wp_id": 5222,
+      "slug": "ranger-lesser-charms-detect-life",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1525,
+        1528
+      ],
+      "level": 5,
+      "mana": 2,
+      "base_failure": 23,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 1525,
+          "value": "spell:Detect Life:5:2:23:2"
+        },
+        {
+          "line": 1526,
+          "value": "effect:DETECT_LIVING_MONSTERS"
+        },
+        {
+          "line": 1527,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1528,
+          "value": "desc:Detects all living monsters in the immediate area, for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1526,
+          "raw": [
+            "effect:DETECT_LIVING_MONSTERS",
+            "effect-yx:22:40"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1525-L1528",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1518-L1518",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1767-L1843",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Lesser Charms:Herbal Curing",
+      "class": "Ranger",
+      "book": "Lesser Charms",
+      "book_header_line": 1518,
+      "realm": "nature",
+      "native_display_name": "Herbal Curing",
+      "title": "Herbal Curing (Ranger)",
+      "wp_id": 5223,
+      "slug": "ranger-lesser-charms-herbal-curing",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1530,
+        1535
+      ],
+      "level": 9,
+      "mana": 6,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1530,
+          "value": "spell:Herbal Curing:9:6:30:4"
+        },
+        {
+          "line": 1531,
+          "value": "effect:CURE:CUT"
+        },
+        {
+          "line": 1532,
+          "value": "effect:CURE:POISONED"
+        },
+        {
+          "line": 1533,
+          "value": "effect:CURE:STUN"
+        },
+        {
+          "line": 1534,
+          "value": "effect:CURE:BLACKBREATH"
+        },
+        {
+          "line": 1535,
+          "value": "desc:Cures all cuts, poison, stunning and black breath."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1531,
+          "raw": [
+            "effect:CURE:CUT"
+          ]
+        },
+        {
+          "at": 1532,
+          "raw": [
+            "effect:CURE:POISONED"
+          ]
+        },
+        {
+          "at": 1533,
+          "raw": [
+            "effect:CURE:STUN"
+          ]
+        },
+        {
+          "at": 1534,
+          "raw": [
+            "effect:CURE:BLACKBREATH"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1530-L1535",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1518-L1518",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L555",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Lesser Charms:Resist Poison",
+      "class": "Ranger",
+      "book": "Lesser Charms",
+      "book_header_line": 1518,
+      "realm": "nature",
+      "native_display_name": "Resist Poison",
+      "title": "Resist Poison (Ranger)",
+      "wp_id": 5224,
+      "slug": "ranger-lesser-charms-resist-poison",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1537,
+        1540
+      ],
+      "level": 12,
+      "mana": 10,
+      "base_failure": 32,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1537,
+          "value": "spell:Resist Poison:12:10:32:5"
+        },
+        {
+          "line": 1538,
+          "value": "effect:TIMED_INC:OPP_POIS"
+        },
+        {
+          "line": 1539,
+          "value": "dice:20+d20"
+        },
+        {
+          "line": 1540,
+          "value": "desc:Grants you resistance to poison for 20+1d20 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1538,
+          "raw": [
+            "effect:TIMED_INC:OPP_POIS",
+            "dice:20+d20"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1537-L1540",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1518-L1518",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L639",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L383-L390",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Lesser Charms:Turn Stone to Mud",
+      "class": "Ranger",
+      "book": "Lesser Charms",
+      "book_header_line": 1518,
+      "realm": "nature",
+      "native_display_name": "Turn Stone to Mud",
+      "title": "Turn Stone to Mud (Ranger)",
+      "wp_id": 5225,
+      "slug": "ranger-lesser-charms-turn-stone-to-mud",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1542,
+        1547
+      ],
+      "level": 15,
+      "mana": 5,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1542,
+          "value": "spell:Turn Stone to Mud:15:5:25:5"
+        },
+        {
+          "line": 1543,
+          "value": "effect:LINE:KILL_WALL"
+        },
+        {
+          "line": 1544,
+          "value": "dice:20+1d30"
+        },
+        {
+          "line": 1545,
+          "value": "desc:Produces a beam that destroys the first section of wall it hits,"
+        },
+        {
+          "line": 1546,
+          "value": "desc: unless it is a permanent wall.  Each monster caught in the beam that"
+        },
+        {
+          "line": 1547,
+          "value": "desc: is susceptible to rock remover takes 20+1d30 points of damage."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1543,
+          "raw": [
+            "effect:LINE:KILL_WALL",
+            "dice:20+1d30"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1542-L1547",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1518-L1518",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-attack.c#L173-L179",
+          "Pinned native source"
+        ],
+        [
+          "src/project-feat.c#L89-L133",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Lesser Charms:Sense Surroundings",
+      "class": "Ranger",
+      "book": "Lesser Charms",
+      "book_header_line": 1518,
+      "realm": "nature",
+      "native_display_name": "Sense Surroundings",
+      "title": "Sense Surroundings (Ranger)",
+      "wp_id": 5228,
+      "slug": "ranger-lesser-charms-sense-surroundings",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1549,
+        1554
+      ],
+      "level": 20,
+      "mana": 8,
+      "base_failure": 35,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 1549,
+          "value": "spell:Sense Surroundings:20:8:35:8"
+        },
+        {
+          "line": 1550,
+          "value": "effect:MAP_AREA"
+        },
+        {
+          "line": 1551,
+          "value": "dice:$Dd$S"
+        },
+        {
+          "line": 1552,
+          "value": "expr:D:PLAYER_LEVEL:/ 30 + 1 * 22"
+        },
+        {
+          "line": 1553,
+          "value": "expr:S:PLAYER_LEVEL:/ 30 + 1 * 44"
+        },
+        {
+          "line": 1554,
+          "value": "desc:Maps the nearby area."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1550,
+          "raw": [
+            "effect:MAP_AREA",
+            "dice:$Dd$S",
+            "expr:D:PLAYER_LEVEL:/ 30 + 1 * 22",
+            "expr:S:PLAYER_LEVEL:/ 30 + 1 * 44"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1549-L1554",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1518-L1518",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L1200-L1251",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Nature Craft:Cover Tracks",
+      "class": "Ranger",
+      "book": "Nature Craft",
+      "book_header_line": 1557,
+      "realm": "nature",
+      "native_display_name": "Cover Tracks",
+      "title": "Cover Tracks (Ranger)",
+      "wp_id": 5227,
+      "slug": "ranger-nature-craft-cover-tracks",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1559,
+        1564
+      ],
+      "level": 20,
+      "mana": 20,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 40,
+      "directives": [
+        {
+          "line": 1559,
+          "value": "spell:Cover Tracks:20:20:40:40"
+        },
+        {
+          "line": 1560,
+          "value": "effect:TIMED_INC:COVERTRACKS:0:5"
+        },
+        {
+          "line": 1561,
+          "value": "dice:$B+d20"
+        },
+        {
+          "line": 1562,
+          "value": "expr:B:PLAYER_LEVEL:* 2"
+        },
+        {
+          "line": 1563,
+          "value": "desc:Prevents you from leaving scent for monsters to track you by for a"
+        },
+        {
+          "line": 1564,
+          "value": "desc: level-dependent duration."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1560,
+          "raw": [
+            "effect:TIMED_INC:COVERTRACKS:0:5",
+            "dice:$B+d20",
+            "expr:B:PLAYER_LEVEL:* 2"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1559-L1564",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1557-L1557",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L639",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L531-L539",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Nature Craft:Create Arrows",
+      "class": "Ranger",
+      "book": "Nature Craft",
+      "book_header_line": 1557,
+      "realm": "nature",
+      "native_display_name": "Create Arrows",
+      "title": "Create Arrows (Ranger)",
+      "wp_id": 5226,
+      "slug": "ranger-nature-craft-create-arrows",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1566,
+        1569
+      ],
+      "level": 22,
+      "mana": 20,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 40,
+      "directives": [
+        {
+          "line": 1566,
+          "value": "spell:Create Arrows:22:20:40:40"
+        },
+        {
+          "line": 1567,
+          "value": "effect:CREATE_ARROWS"
+        },
+        {
+          "line": 1568,
+          "value": "desc:Allows the player to turn a staff into a stack of arrows, with quality"
+        },
+        {
+          "line": 1569,
+          "value": "desc: depending on staff level and player level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1567,
+          "raw": [
+            "effect:CREATE_ARROWS"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1566-L1569",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1557-L1557",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L3311-L3358",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Nature Craft:Haste Self",
+      "class": "Ranger",
+      "book": "Nature Craft",
+      "book_header_line": 1557,
+      "realm": "nature",
+      "native_display_name": "Haste Self",
+      "title": "Haste Self (Ranger)",
+      "wp_id": 5231,
+      "slug": "ranger-nature-craft-haste-self",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1571,
+        1575
+      ],
+      "level": 25,
+      "mana": 12,
+      "base_failure": 65,
+      "first_success_experience_coefficient": 15,
+      "directives": [
+        {
+          "line": 1571,
+          "value": "spell:Haste Self:25:12:65:15"
+        },
+        {
+          "line": 1572,
+          "value": "effect:TIMED_INC:FAST:0:5"
+        },
+        {
+          "line": 1573,
+          "value": "dice:$B+d20"
+        },
+        {
+          "line": 1574,
+          "value": "expr:B:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1575,
+          "value": "desc:Hastes you (+10 to speed) for a level-dependent duration."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1572,
+          "raw": [
+            "effect:TIMED_INC:FAST:0:5",
+            "dice:$B+d20",
+            "expr:B:PLAYER_LEVEL:+ 0"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1571-L1575",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1557-L1557",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L639",
+          "Pinned native source"
+        ],
+        [
+          "src/player-calcs.c#L2176-L2178",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Nature Craft:Decoy",
+      "class": "Ranger",
+      "book": "Nature Craft",
+      "book_header_line": 1557,
+      "realm": "nature",
+      "native_display_name": "Decoy",
+      "title": "Decoy (Ranger)",
+      "wp_id": 5230,
+      "slug": "ranger-nature-craft-decoy",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1577,
+        1579
+      ],
+      "level": 30,
+      "mana": 30,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 60,
+      "directives": [
+        {
+          "line": 1577,
+          "value": "spell:Decoy:30:30:40:60"
+        },
+        {
+          "line": 1578,
+          "value": "effect:GLYPH:DECOY"
+        },
+        {
+          "line": 1579,
+          "value": "desc:Leaves a magical decoy that looks and sounds like the player."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1578,
+          "raw": [
+            "effect:GLYPH:DECOY"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1577-L1579",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1557-L1557",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L699-L723",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Ranger:Nature Craft:Brand Ammunition",
+      "class": "Ranger",
+      "book": "Nature Craft",
+      "book_header_line": 1557,
+      "realm": "nature",
+      "native_display_name": "Brand Ammunition",
+      "title": "Brand Ammunition (Ranger)",
+      "wp_id": 5229,
+      "slug": "ranger-nature-craft-brand-ammunition",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1581,
+        1587
+      ],
+      "level": 40,
+      "mana": 60,
+      "base_failure": 95,
+      "first_success_experience_coefficient": 120,
+      "directives": [
+        {
+          "line": 1581,
+          "value": "spell:Brand Ammunition:40:60:95:120"
+        },
+        {
+          "line": 1582,
+          "value": "effect:BRAND_AMMO"
+        },
+        {
+          "line": 1583,
+          "value": "desc:Brands one stack of ammunition with fire, cold, or poison"
+        },
+        {
+          "line": 1584,
+          "value": "desc: (selected at random) and at the same time attempts to improve"
+        },
+        {
+          "line": 1585,
+          "value": "desc: the to-hit bonus and the to-dam bonus of the same ammunition."
+        },
+        {
+          "line": 1586,
+          "value": "desc:  The spell has no effect if the ammunition is already branded, has a"
+        },
+        {
+          "line": 1587,
+          "value": "desc: slay, is broken, or is cursed."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1582,
+          "raw": [
+            "effect:BRAND_AMMO"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1581-L1587",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/class.txt#L1557-L1557",
+          "Pinned native source"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Pinned native source"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L427-L476",
+          "Pinned native source"
+        ],
+        [
+          "src/effect-handler-general.c#L3247-L3273",
+          "Pinned native source"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}

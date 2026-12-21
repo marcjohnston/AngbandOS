@@ -1,0 +1,1692 @@
+{
+  "scope": "Two public Interface enums with 82 declared values; runtime filter and player projectile behavior verified from Core bodies.",
+  "SourceCommitSha": "dfc833591a0a414fa9623a7c024ef287f6b0dece",
+  "VerifiedCommitSha": "dfc833591a0a414fa9623a7c024ef287f6b0dece",
+  "verified_against_dev_blobs_at": "dfc833591a0a414fa9623a7c024ef287f6b0dece",
+  "standards": [
+    {
+      "path": "Markdowns/angbandos-master-standards-index.md",
+      "sha": "c522d4fc128cb66899096940590eecae63975886"
+    },
+    {
+      "path": "Markdowns/github-and-source-control-strategy.md",
+      "sha": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+    },
+    {
+      "path": "Markdowns/wiki-wordpress-rendering-standard.md",
+      "sha": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+    },
+    {
+      "path": "Markdowns/wiki-research-standards.md",
+      "sha": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
+    },
+    {
+      "path": "Markdowns/wiki-table-of-contents-standard.md",
+      "sha": "405893ae5ebc9c7723b92811e1a57448aa40fd32"
+    },
+    {
+      "path": "Markdowns/wiki-content-and-publishing-architecture.md",
+      "sha": "312576853f6d1408e5b682143a3c361baab4348c"
+    },
+    {
+      "path": "Markdowns/wiki-article-versioning.md",
+      "sha": "796f49f4d4b6588c3cdccac12c743364465161d0"
+    }
+  ],
+  "evidence": {
+    "AngbandOS.Interface/Enums/MonsterRaceFiltersEnum.cs": "f62f83ea8368543b6796234e23baea5139c5a6c4",
+    "AngbandOS.Interface/AngbandOS.Core.Interface.csproj": "85b639a9300b96113bfb717ab666275ca95fc9f5",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Singletons/MonsterRaceFilter.cs": "b87e5b1ce58a857a0aaab4ca414af440f1bfbed8",
+    "AngbandOS.Core/Singletons/MonsterSelector.cs": "8240e52f0ad7f7c31650da36b17fb90ccc7c5cf5",
+    "AngbandOS.Core/SystemMonsterRaceFilters/KinSystemMonsterRaceFilter.cs": "f07dc650cfb4236743ec6575a071a9467478743a",
+    "AngbandOS.Core/MonsterRaceFilters/AcidBreathingDragonMonsterRaceFilter.cs": "b0a8a10f69690146e468bc2466a4b7a76a85b4b7",
+    "AngbandOS.Core/MonsterRaceFilters/AnimalMonsterRaceFilter.cs": "0b10dc1e2674ef4d2f60b6aced300fc950da4d5f",
+    "AngbandOS.Core/MonsterRaceFilters/AnimalRangerMonsterRaceFilter.cs": "881492e5c4448bf000ddc4164543ba20e0914a97",
+    "AngbandOS.Core/MonsterRaceFilters/AntMonsterRaceFilter.cs": "ed98b0040f60fc4d191417c0d5cca023e591efd9",
+    "AngbandOS.Core/MonsterRaceFilters/AnyBreathingDragonMonsterRaceFilter.cs": "98dd82ae362ce143c84fdfb6d18f58a3c52f75a8",
+    "AngbandOS.Core/MonsterRaceFilters/AvatarMonsterRaceFilter.cs": "a64b9aa657b945a03bbbff3fe7edd8d84396ff4b",
+    "AngbandOS.Core/MonsterRaceFilters/Bizarre1MonsterRaceFilter.cs": "ab5e7a19efd78b980f4a03167695afc859f04ea4",
+    "AngbandOS.Core/MonsterRaceFilters/Bizarre2MonsterRaceFilter.cs": "ee478ef74c865463ca592c0fcb5eccd5866e08bc",
+    "AngbandOS.Core/MonsterRaceFilters/Bizarre3MonsterRaceFilter.cs": "49f48d14c8a39e736951572d0e8bcc1d3cbdf202",
+    "AngbandOS.Core/MonsterRaceFilters/Bizarre4MonsterRaceFilter.cs": "d7632be9a6ba73ce06f9b5edf8d299b9274cbc9d",
+    "AngbandOS.Core/MonsterRaceFilters/Bizarre5MonsterRaceFilter.cs": "6861b735c312c3a02bc561a1e3dba0739d7a11ad",
+    "AngbandOS.Core/MonsterRaceFilters/Bizarre6MonsterRaceFilter.cs": "8e64e5e29f85daad3c7993b355a4ac6cba6fbbca",
+    "AngbandOS.Core/MonsterRaceFilters/ChapelMonsterRaceFilter.cs": "fd86a368b5b17096b2ed2a4c21f661f71e7d5970",
+    "AngbandOS.Core/MonsterRaceFilters/ColdBreathingDragonMonsterRaceFilter.cs": "7ddc8b1f05c5246067d347bdc99a895e55dac7ce",
+    "AngbandOS.Core/MonsterRaceFilters/CthuloidMonsterRaceFilter.cs": "38cca3a3a183ecefd1ac4014611e071b324bd1a2",
+    "AngbandOS.Core/MonsterRaceFilters/CultMonsterRaceFilter.cs": "78146104c59119e2299b55f8266973c522ace10d",
+    "AngbandOS.Core/MonsterRaceFilters/DemonMonsterRaceFilter.cs": "9615b2182b464fe17d285db1aa5d2bf8d44453f2",
+    "AngbandOS.Core/MonsterRaceFilters/DragonMonsterRaceFilter.cs": "2b2bf52a37bbf496e8be749095dbc35e7180f81b",
+    "AngbandOS.Core/MonsterRaceFilters/ElementalMonsterRaceFilter.cs": "eb6d26d03f431a063c52ca705def7a3b932c8784",
+    "AngbandOS.Core/MonsterRaceFilters/FireBreathingDragonMonsterRaceFilter.cs": "c73d85d31b5410860cbab17f92118e08e6cfb7ac",
+    "AngbandOS.Core/MonsterRaceFilters/GreatOldOneMonsterRaceFilter.cs": "ac43b8725ce9e9c269d44edac2378fcc082dec70",
+    "AngbandOS.Core/MonsterRaceFilters/GiantMonsterRaceFilter.cs": "2c5b35999103b12f65ff5c4270d7f00d498a26f9",
+    "AngbandOS.Core/MonsterRaceFilters/HiDragonMonsterRaceFilter.cs": "a9d1ef98459f1323b36ea9d3bef71d42399d2097",
+    "AngbandOS.Core/MonsterRaceFilters/HiDragonNoUniquesMonsterRaceFilter.cs": "bc1180abc385bbf9a094e629e7f17e04f6c2337b",
+    "AngbandOS.Core/MonsterRaceFilters/HiUndeadMonsterRaceFilter.cs": "cfaefae9efa2d67b75291b7d6de5e7e0c9e50f76",
+    "AngbandOS.Core/MonsterRaceFilters/HiUndeadNoUniquesMonsterRaceFilter.cs": "d7bc0e5e07b1768b40e1a2c6f34e32419ea8e49c",
+    "AngbandOS.Core/MonsterRaceFilters/HoundMonsterRaceFilter.cs": "2191c5dffc76b35a3d6ef3b55bca4222020ca6ef",
+    "AngbandOS.Core/MonsterRaceFilters/HumanMonsterRaceFilter.cs": "2a60ed946658b387f8835adc223e6b5de6f5f67b",
+    "AngbandOS.Core/MonsterRaceFilters/HydraMonsterRaceFilter.cs": "3120ec2938b722e2048e12214cf307bb6b5517cf",
+    "AngbandOS.Core/MonsterRaceFilters/JellyMonsterRaceFilter.cs": "a054616667d0c8bc73e13aa349e5870b98f3814a",
+    "AngbandOS.Core/MonsterRaceFilters/KennelMonsterRaceFilter.cs": "679d3fa36600ebf8a006da6bb27bc7a4cb7439e1",
+    "AngbandOS.Core/MonsterSelectors/KinMonsterSelector.cs": "d30db4a11111beeb0f906d4c7cde2309519b5c23",
+    "AngbandOS.Core/MonsterRaceFilters/KoboldMonsterRaceFilter.cs": "8a3d154d266450f27b2f39a4008aac36fb60e4e1",
+    "AngbandOS.Core/MonsterRaceFilters/LightningBreathingDragonMonsterRaceFilter.cs": "d0cdc9e74f783ac8e8a8fcc2a2ce52e882c75f89",
+    "AngbandOS.Core/MonsterRaceFilters/NoUniquesMonsterRaceFilter.cs": "e55e3109017b52db83191350b7a719e10868ff78",
+    "AngbandOS.Core/MonsterRaceFilters/OrcMonsterRaceFilter.cs": "d6dea7798d1f952c8209d7ca9d55759060b2b042",
+    "AngbandOS.Core/MonsterRaceFilters/PhantomMonsterRaceFilter.cs": "32469312617fd4eac0af8db650d3f8fd5a9b2d57",
+    "AngbandOS.Core/MonsterRaceFilters/PoisonBreathingDragonMonsterRaceFilter.cs": "aef51b936f5b2028bfe8130b91bc0ce67182da64",
+    "AngbandOS.Core/MonsterRaceFilters/ReaverMonsterRaceFilter.cs": "3c764fd2df7d97b5e0a14f9a1e5dcc5c1d7ddc76",
+    "AngbandOS.Core/MonsterRaceFilters/SpiderMonsterRaceFilter.cs": "3b32f860ca868516d62b49e1f4e3d1bae37c4299",
+    "AngbandOS.Core/MonsterRaceFilters/TreasureMonsterRaceFilter.cs": "62142fac9b041ec49c3493ad25dba356a1d9819b",
+    "AngbandOS.Core/MonsterRaceFilters/TrollMonsterRaceFilter.cs": "34a2bba14471c65901b54c5373a2769d889db0c4",
+    "AngbandOS.Core/MonsterRaceFilters/UndeadMonsterRaceFilter.cs": "63cb9766148704b70b2d7ca761eb9a4aca1a179c",
+    "AngbandOS.Core/MonsterRaceFilters/UniqueMonsterRaceFilter.cs": "9d985e5888e55eb34a8eb8687a308b4eb48e3b2a",
+    "AngbandOS.Core/MonsterRaceFilters/YeekMonsterRaceFilter.cs": "2dcefd88ea9864601dd3d85f8aa7ae51e864e639",
+    "AngbandOS.Interface/Enums/PlayerEffectScriptsEnum.cs": "85f7b9c8d19b891f298ac25dd9dbd0f5d70a4ccc",
+    "AngbandOS.Core/Singletons/Projectile.cs": "b25ae42096f352557a0cd393251289220aa5acae",
+    "AngbandOS.Core/Singletons/PlayerEffectUniversalScript.cs": "14991d60eb9b9de1fab6a7c6912637e4ad3e5019",
+    "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs": "5c8162c2d35805bc380e343b3c70954edce59052",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/AcidPlayerEffect.cs": "938dd8779247d4fbed64c49f5633dfcc625dadca",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ArrowPlayerEffect.cs": "ed5e31942b3d9d1e3b62ef4d7d3017519e56e481",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ChaosPlayerEffect.cs": "3fa6d4f134448681b1381ff27eec81803c4acefd",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ColdPlayerEffect.cs": "d1194dbe71542a6c119d932b47d85229115dc847",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ConfusionPlayerEffect.cs": "bbca79fcfdd72f8e9c0fced748a581436107a103",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/DarknessPlayerEffect.cs": "4d56cf9f2abe62aa6a0f25965733a4a8fb1ed8e2",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/DisenchantPlayerEffect.cs": "752f0cefc0ea08e2d109e5385952680f3e73410a",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/DisintegratePlayerEffect.cs": "e5c98c06ead350fe0e7ac85062ddb05542e38533",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ElectricityPlayerEffect.cs": "0399f64ce57cdf5c76bbc8e4886f58c0a6e13eed",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ExplodePlayerEffect.cs": "1c21b140114a89939a51367ebdf33dd254cd32b7",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/FirePlayerEffect.cs": "f4ed9b2eb25e36c9c8e7e75a3fb3030cf1cc2610",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ForcePlayerEffect.cs": "c6cea338bb9b36b2741836dfdc68df10109b42d6",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/GravityPlayerEffect.cs": "4e9c5ea6330314a84b53b04581a47a3aaf25d98d",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs": "4a0daa3e62ab1702510616d1ae531996b7a0199a",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs": "6b985d2d813ed6003804e250935794000492b7a9",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/IcePlayerEffect.cs": "8b4bf57706e17f85549d2dc73ead8fd957dc935d",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/InertiaPlayerEffect.cs": "17ea288c63ed85f6297bbe3f5a6cad7bc8358cd9",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/LightPlayerEffect.cs": "1ed25342f35ccdd85b27fbd2e355dfa9f6f9dcea",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ManaPlayerEffect.cs": "fec92b8129721c3e51432fcfd74dfea86c52add6",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/MeteorPlayerEffect.cs": "1d280c71e97ed279423f985d3a86817b89c39cb0",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/MissilePlayerEffect.cs": "5da1422ba64bd8176bb66ee73a896c039368c10f",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/NetherPlayerEffect.cs": "0e82acdbacafcfcadc6d78c5129060785d7003b0",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/NexusPlayerEffect.cs": "7ed636299d194d59b4b5f7a2270101b5bff212a7",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/NoticedPlayerEffect.cs": "ea619efa8846eb973ff51b7ecd9345760c498c96",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/NukePlayerEffect.cs": "b40ae34bdbd3b95075dee4fde798b8fad98a52ff",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/OldHealPlayerEffect.cs": "afa5a3a256faff632235f12b4aeaf175dc73131f",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSleepPlayerEffect.cs": "6170cba67f2634e4de0c30feb27bad3e25e259c1",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSlowPlayerEffect.cs": "f8dbd99411cfb8fe817916dc767774ca1e1303e3",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSpeedPlayerEffect.cs": "9375f49c82d85c3570ea2018b06d854e115891a1",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/PlasmaPlayerEffect.cs": "64ef2d1970db3c2cc89ad45c5617ddee28a6432c",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/PoisonGasPlayerEffect.cs": "3b8765509db6e1f93898f74caee1de1edf709d1f",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/ShardPlayerEffect.cs": "d90e7eb6ed8b3b358a91d1d8b75147b22850d8b0",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/SoundPlayerEffect.cs": "d5730567d0e6e169029ed655318bcb9bc76b475c",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/TimePlayerEffect.cs": "ab1c778663c59e2fe1a9d57c3586469f9489ecfb",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/WaterPlayerEffect.cs": "a845224633b17c12ac46c3e3453824bb1e3fd690",
+    "AngbandOS.Core/Scripts/PlayerEffectScripts/WizardBoltPlayerEffect.cs": "2a1db36fd2db56901151814a32805940f4134afa"
+  },
+  "findings": [
+    "Monster race filter keys use reusable runtime predicates; the kin value is a contextual selector. Goo has no same-named Core implementation in the verified tree.",
+    "Player effect is a dedicated projectile stage with separate defaults and dispatched distance-adjusted amount. NoticedPlayerEffect returns true without applying damage or a condition. Sound, shard and explode effects apply their respective stun or bleeding when resistance is absent."
+  ],
+  "types": [
+    {
+      "title": "MonsterRaceFiltersEnum",
+      "slug": "monsterracefiltersenum",
+      "decl": "public enum MonsterRaceFiltersEnum",
+      "path": "AngbandOS.Interface/Enums/MonsterRaceFiltersEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "f62f83ea8368543b6796234e23baea5139c5a6c4",
+      "summary": "Names built-in predicates and one contextual selector for choosing eligible monster races.",
+      "remarks": "These values name engine implementations, not a list of monster races. For filters that use the base binding mechanism, a configured symbol, race or spell group must match; a null group adds no restriction. Specialized filters can override the predicate. A matching race is eligible for later selection, not necessarily guaranteed to appear.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/MonsterRaceFiltersEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L335-L336",
+          "Filter and selector indexes"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MonsterRaceFilter.cs#L23-L68",
+          "Binding and predicate behavior"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MonsterSelector.cs#L9-L25",
+          "Contextual selector base"
+        ],
+        [
+          "AngbandOS.Core/SystemMonsterRaceFilters/KinSystemMonsterRaceFilter.cs#L9-L23",
+          "Kin predicate"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/AcidBreathingDragonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/AnimalMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/AnimalRangerMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/AntMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/AnyBreathingDragonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/AvatarMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/Bizarre1MonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/Bizarre2MonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/Bizarre3MonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/Bizarre4MonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/Bizarre5MonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/Bizarre6MonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/ChapelMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/ColdBreathingDragonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/CthuloidMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/CultMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/DemonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/DragonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/ElementalMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/FireBreathingDragonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/GreatOldOneMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/GiantMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/HiDragonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/HiDragonNoUniquesMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/HiUndeadMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/HiUndeadNoUniquesMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/HoundMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/HumanMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/HydraMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/JellyMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/KennelMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterSelectors/KinMonsterSelector.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/KoboldMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/LightningBreathingDragonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/NoUniquesMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/OrcMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/PhantomMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/PoisonBreathingDragonMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/ReaverMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/SpiderMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/TreasureMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/TrollMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/UndeadMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/UniqueMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/MonsterRaceFilters/YeekMonsterRaceFilter.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AcidBreathingDragonMonsterRaceFilter",
+          "signature": "AcidBreathingDragonMonsterRaceFilter",
+          "anchor": "acidbreathingdragonmonsterracefilter",
+          "line": 11,
+          "value": 0,
+          "description": "Requires a dragon symbol (D or d) and the acid-breath spell binding.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/AcidBreathingDragonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "AnimalMonsterRaceFilter",
+          "signature": "AnimalMonsterRaceFilter",
+          "anchor": "animalmonsterracefilter",
+          "line": 12,
+          "value": 1,
+          "description": "Requires the Animal flag and excludes unique races.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/AnimalMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "AnimalRangerMonsterRaceFilter",
+          "signature": "AnimalRangerMonsterRaceFilter",
+          "anchor": "animalrangermonsterracefilter",
+          "line": 13,
+          "value": 2,
+          "description": "Requires an Animal flag, an allowed symbol and no monster spells, with additional category and uniqueness exclusions.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/AnimalRangerMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "AntMonsterRaceFilter",
+          "signature": "AntMonsterRaceFilter",
+          "anchor": "antmonsterracefilter",
+          "line": 14,
+          "value": 3,
+          "description": "Matches non-unique races with symbol a.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/AntMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "AnyBreathingDragonMonsterRaceFilter",
+          "signature": "AnyBreathingDragonMonsterRaceFilter",
+          "anchor": "anybreathingdragonmonsterracefilter",
+          "line": 15,
+          "value": 4,
+          "description": "Requires a dragon symbol (D or d) and at least one of the configured acid, lightning, fire, cold or poison breaths.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/AnyBreathingDragonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "AvatarMonsterRaceFilter",
+          "signature": "AvatarMonsterRaceFilter",
+          "anchor": "avatarmonsterracefilter",
+          "line": 16,
+          "value": 5,
+          "description": "Checks one exact engine-defined display name and excludes uniques; it is not a general avatar category.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/AvatarMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Bizarre1MonsterRaceFilter",
+          "signature": "Bizarre1MonsterRaceFilter",
+          "anchor": "bizarre1monsterracefilter",
+          "line": 17,
+          "value": 6,
+          "description": "Matches non-unique races with symbol m.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/Bizarre1MonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Bizarre2MonsterRaceFilter",
+          "signature": "Bizarre2MonsterRaceFilter",
+          "anchor": "bizarre2monsterracefilter",
+          "line": 18,
+          "value": 7,
+          "description": "Matches non-unique races with symbol b.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/Bizarre2MonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Bizarre3MonsterRaceFilter",
+          "signature": "Bizarre3MonsterRaceFilter",
+          "anchor": "bizarre3monsterracefilter",
+          "line": 19,
+          "value": 8,
+          "description": "Matches non-unique races with symbol Q.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/Bizarre3MonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Bizarre4MonsterRaceFilter",
+          "signature": "Bizarre4MonsterRaceFilter",
+          "anchor": "bizarre4monsterracefilter",
+          "line": 20,
+          "value": 9,
+          "description": "Matches non-unique races with symbol v.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/Bizarre4MonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Bizarre5MonsterRaceFilter",
+          "signature": "Bizarre5MonsterRaceFilter",
+          "anchor": "bizarre5monsterracefilter",
+          "line": 21,
+          "value": 10,
+          "description": "Matches non-unique races with symbol $.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/Bizarre5MonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "Bizarre6MonsterRaceFilter",
+          "signature": "Bizarre6MonsterRaceFilter",
+          "anchor": "bizarre6monsterracefilter",
+          "line": 22,
+          "value": 11,
+          "description": "Matches non-unique races with any of the symbols !, ?, =, $, or |.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/Bizarre6MonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ChapelMonsterRaceFilter",
+          "signature": "ChapelMonsterRaceFilter",
+          "anchor": "chapelmonsterracefilter",
+          "line": 23,
+          "value": 12,
+          "description": "Matches non-unique races whose display name contains the case-sensitive substring haman.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/ChapelMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ColdBreathingDragonMonsterRaceFilter",
+          "signature": "ColdBreathingDragonMonsterRaceFilter",
+          "anchor": "coldbreathingdragonmonsterracefilter",
+          "line": 24,
+          "value": 13,
+          "description": "Requires a dragon symbol (D or d) and the cold-breath spell binding.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/ColdBreathingDragonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "CthuloidMonsterRaceFilter",
+          "signature": "CthuloidMonsterRaceFilter",
+          "anchor": "cthuloidmonsterracefilter",
+          "line": 25,
+          "value": 14,
+          "description": "Requires the corresponding Core race flag and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/CthuloidMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "CultMonsterRaceFilter",
+          "signature": "CultMonsterRaceFilter",
+          "anchor": "cultmonsterracefilter",
+          "line": 26,
+          "value": 15,
+          "description": "Matches non-unique races with Cult in the display name.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/CultMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DemonMonsterRaceFilter",
+          "signature": "DemonMonsterRaceFilter",
+          "anchor": "demonmonsterracefilter",
+          "line": 27,
+          "value": 16,
+          "description": "Requires the Demon flag and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/DemonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DragonMonsterRaceFilter",
+          "signature": "DragonMonsterRaceFilter",
+          "anchor": "dragonmonsterracefilter",
+          "line": 28,
+          "value": 17,
+          "description": "Requires the Dragon flag and excludes uniques; this differs from the dragon-symbol filters.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/DragonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ElementalMonsterRaceFilter",
+          "signature": "ElementalMonsterRaceFilter",
+          "anchor": "elementalmonsterracefilter",
+          "line": 29,
+          "value": 18,
+          "description": "Matches non-unique races whose display name contains the case-sensitive substring lemental.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/ElementalMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "FireBreathingDragonMonsterRaceFilter",
+          "signature": "FireBreathingDragonMonsterRaceFilter",
+          "anchor": "firebreathingdragonmonsterracefilter",
+          "line": 30,
+          "value": 19,
+          "description": "Requires a dragon symbol (D or d) and the fire-breath spell binding.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/FireBreathingDragonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "GreatOldOneMonsterRaceFilter",
+          "signature": "GreatOldOneMonsterRaceFilter",
+          "anchor": "greatoldonemonsterracefilter",
+          "line": 31,
+          "value": 20,
+          "description": "Checks the corresponding Core race flag without excluding uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/GreatOldOneMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "GiantMonsterRaceFilter",
+          "signature": "GiantMonsterRaceFilter",
+          "anchor": "giantmonsterracefilter",
+          "line": 32,
+          "value": 21,
+          "description": "Matches non-unique races with symbol P.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/GiantMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "GooMonsterRaceFilter",
+          "signature": "GooMonsterRaceFilter",
+          "anchor": "goomonsterracefilter",
+          "line": 33,
+          "value": 22,
+          "description": "Declared enum value. No same-named concrete Core filter is present in the verified tree.",
+          "source_links": []
+        },
+        {
+          "title": "HiDragonMonsterRaceFilter",
+          "signature": "HiDragonMonsterRaceFilter",
+          "anchor": "hidragonmonsterracefilter",
+          "line": 34,
+          "value": 23,
+          "description": "Matches symbol D without excluding uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/HiDragonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HiDragonNoUniquesMonsterRaceFilter",
+          "signature": "HiDragonNoUniquesMonsterRaceFilter",
+          "anchor": "hidragonnouniquesmonsterracefilter",
+          "line": 35,
+          "value": 24,
+          "description": "Matches symbol D and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/HiDragonNoUniquesMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HiUndeadMonsterRaceFilter",
+          "signature": "HiUndeadMonsterRaceFilter",
+          "anchor": "hiundeadmonsterracefilter",
+          "line": 36,
+          "value": 25,
+          "description": "Matches symbols L, V or W without excluding uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/HiUndeadMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HiUndeadNoUniquesMonsterRaceFilter",
+          "signature": "HiUndeadNoUniquesMonsterRaceFilter",
+          "anchor": "hiundeadnouniquesmonsterracefilter",
+          "line": 37,
+          "value": 26,
+          "description": "Matches symbols L, V or W and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/HiUndeadNoUniquesMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HoundMonsterRaceFilter",
+          "signature": "HoundMonsterRaceFilter",
+          "anchor": "houndmonsterracefilter",
+          "line": 38,
+          "value": 27,
+          "description": "Matches symbols C or Z and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/HoundMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HumanMonsterRaceFilter",
+          "signature": "HumanMonsterRaceFilter",
+          "anchor": "humanmonsterracefilter",
+          "line": 39,
+          "value": 28,
+          "description": "Matches non-unique races with symbol p.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/HumanMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HydraMonsterRaceFilter",
+          "signature": "HydraMonsterRaceFilter",
+          "anchor": "hydramonsterracefilter",
+          "line": 40,
+          "value": 29,
+          "description": "Matches non-unique races with symbol M.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/HydraMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "JellyMonsterRaceFilter",
+          "signature": "JellyMonsterRaceFilter",
+          "anchor": "jellymonsterracefilter",
+          "line": 41,
+          "value": 30,
+          "description": "Matches symbols i, j, m or comma, excluding evil and unique races.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/JellyMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "KennelMonsterRaceFilter",
+          "signature": "KennelMonsterRaceFilter",
+          "anchor": "kennelmonsterracefilter",
+          "line": 42,
+          "value": 31,
+          "description": "Matches symbols Z or C and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/KennelMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "KinMonsterSelector",
+          "signature": "KinMonsterSelector",
+          "anchor": "kinmonsterselector",
+          "line": 43,
+          "value": 32,
+          "description": "A selector, not a plain filter: creates a filter for the originating race’s symbol and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterSelectors/KinMonsterSelector.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "KoboldMonsterRaceFilter",
+          "signature": "KoboldMonsterRaceFilter",
+          "anchor": "koboldmonsterracefilter",
+          "line": 44,
+          "value": 33,
+          "description": "Matches non-unique races with symbol k.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/KoboldMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LightningBreathingDragonMonsterRaceFilter",
+          "signature": "LightningBreathingDragonMonsterRaceFilter",
+          "anchor": "lightningbreathingdragonmonsterracefilter",
+          "line": 45,
+          "value": 34,
+          "description": "Requires a dragon symbol (D or d) and the lightning-breath spell binding.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/LightningBreathingDragonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "NoUniquesMonsterRaceFilter",
+          "signature": "NoUniquesMonsterRaceFilter",
+          "anchor": "nouniquesmonsterracefilter",
+          "line": 46,
+          "value": 35,
+          "description": "Matches any non-unique race.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/NoUniquesMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "OrcMonsterRaceFilter",
+          "signature": "OrcMonsterRaceFilter",
+          "anchor": "orcmonsterracefilter",
+          "line": 47,
+          "value": 36,
+          "description": "Matches non-unique races with symbol o.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/OrcMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "PhantomMonsterRaceFilter",
+          "signature": "PhantomMonsterRaceFilter",
+          "anchor": "phantommonsterracefilter",
+          "line": 48,
+          "value": 37,
+          "description": "Matches non-unique races with Phantom in the display name.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/PhantomMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "PoisonBreathingDragonMonsterRaceFilter",
+          "signature": "PoisonBreathingDragonMonsterRaceFilter",
+          "anchor": "poisonbreathingdragonmonsterracefilter",
+          "line": 49,
+          "value": 38,
+          "description": "Requires a dragon symbol (D or d) and the poison-breath spell binding.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/PoisonBreathingDragonMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ReaverMonsterRaceFilter",
+          "signature": "ReaverMonsterRaceFilter",
+          "anchor": "reavermonsterracefilter",
+          "line": 50,
+          "value": 39,
+          "description": "Requires the corresponding Core race flag and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/ReaverMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "SpiderMonsterRaceFilter",
+          "signature": "SpiderMonsterRaceFilter",
+          "anchor": "spidermonsterracefilter",
+          "line": 51,
+          "value": 40,
+          "description": "Matches non-unique races with symbol S.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/SpiderMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "TreasureMonsterRaceFilter",
+          "signature": "TreasureMonsterRaceFilter",
+          "anchor": "treasuremonsterracefilter",
+          "line": 52,
+          "value": 41,
+          "description": "Matches non-unique races with symbols !, |, $, ?, or =.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/TreasureMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "TrollMonsterRaceFilter",
+          "signature": "TrollMonsterRaceFilter",
+          "anchor": "trollmonsterracefilter",
+          "line": 53,
+          "value": 42,
+          "description": "Matches non-unique races with symbol T.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/TrollMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "UndeadMonsterRaceFilter",
+          "signature": "UndeadMonsterRaceFilter",
+          "anchor": "undeadmonsterracefilter",
+          "line": 54,
+          "value": 43,
+          "description": "Requires the Undead flag and excludes uniques.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/UndeadMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "UniqueMonsterRaceFilter",
+          "signature": "UniqueMonsterRaceFilter",
+          "anchor": "uniquemonsterracefilter",
+          "line": 55,
+          "value": 44,
+          "description": "Matches only unique races.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/UniqueMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "YeekMonsterRaceFilter",
+          "signature": "YeekMonsterRaceFilter",
+          "anchor": "yeekmonsterracefilter",
+          "line": 56,
+          "value": 45,
+          "description": "Matches non-unique races with symbol y.",
+          "source_links": [
+            [
+              "AngbandOS.Core/MonsterRaceFilters/YeekMonsterRaceFilter.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        }
+      ],
+      "id": 6524,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6524&preview=true"
+    },
+    {
+      "title": "PlayerEffectScriptsEnum",
+      "slug": "playereffectscriptsenum",
+      "decl": "public enum PlayerEffectScriptsEnum",
+      "path": "AngbandOS.Interface/Enums/PlayerEffectScriptsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "85f7b9c8d19b891f298ac25dd9dbd0f5d70a4ccc",
+      "summary": "Names built-in handlers for the player phase of an AngbandOS projectile.",
+      "remarks": "The projectile binds a string key to a player effect, independently from the grid, item and monster bindings. The base script caps the damage input and adjusts it for distance before calling the handler. A hit can report that its effect was noticed even if it dealt no damage. The enum’s integer values are declaration ordinals, not damage values.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/PlayerEffectScriptsEnum.cs#L9",
+          "Enum declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L341",
+          "Registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Projectile.cs#L46-L56",
+          "Projectile binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/PlayerEffectUniversalScript.cs#L31-L49",
+          "Effect dispatch"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs#L17-L20",
+          "Default player binding"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/AcidPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ArrowPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ChaosPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ColdPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ConfusionPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/DarknessPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/DisenchantPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/DisintegratePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ElectricityPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ExplodePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/FirePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ForcePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/GravityPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/IcePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/InertiaPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/LightPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ManaPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/MeteorPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/MissilePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/NetherPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/NexusPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/NoticedPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/NukePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/OldHealPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSleepPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSlowPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSpeedPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/PlasmaPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/PoisonGasPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/ShardPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/SoundPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/TimePlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/WaterPlayerEffect.cs#L9",
+          "Runtime definition"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PlayerEffectScripts/WizardBoltPlayerEffect.cs#L9",
+          "Runtime definition"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AcidPlayerEffect",
+          "signature": "AcidPlayerEffect",
+          "anchor": "acidplayereffect",
+          "line": 11,
+          "value": 0,
+          "description": "Routes damage through the standard acid-damage handler.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/AcidPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ArrowPlayerEffect",
+          "signature": "ArrowPlayerEffect",
+          "anchor": "arrowplayereffect",
+          "line": 12,
+          "value": 1,
+          "description": "Applies the adjusted projectile damage directly.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ArrowPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ChaosPlayerEffect",
+          "signature": "ChaosPlayerEffect",
+          "anchor": "chaosplayereffect",
+          "line": 13,
+          "value": 2,
+          "description": "Adjusts damage for chaos resistance. Can apply confusion or hallucinations, drain experience, trigger mutation or affect carried items, subject to the separate checks in this handler.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ChaosPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ColdPlayerEffect",
+          "signature": "ColdPlayerEffect",
+          "anchor": "coldplayereffect",
+          "line": 14,
+          "value": 3,
+          "description": "Routes damage through the standard cold-damage handler.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ColdPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ConfusionPlayerEffect",
+          "signature": "ConfusionPlayerEffect",
+          "anchor": "confusionplayereffect",
+          "line": 15,
+          "value": 4,
+          "description": "Confusion resistance reduces damage and prevents the added confusion duration.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ConfusionPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DarknessPlayerEffect",
+          "signature": "DarknessPlayerEffect",
+          "anchor": "darknessplayereffect",
+          "line": 16,
+          "value": 5,
+          "description": "Can blind a susceptible sighted player. Dark resistance reduces the amount, and some races take none. An ethereal player is healed by the adjusted amount rather than taking a hit.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/DarknessPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DisenchantPlayerEffect",
+          "signature": "DisenchantPlayerEffect",
+          "anchor": "disenchantplayereffect",
+          "line": 17,
+          "value": 6,
+          "description": "Disenchantment resistance reduces damage; without it, the handler also applies the engine’s disenchantment effect.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/DisenchantPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "DisintegratePlayerEffect",
+          "signature": "DisintegratePlayerEffect",
+          "anchor": "disintegrateplayereffect",
+          "line": 18,
+          "value": 7,
+          "description": "Applies the adjusted projectile damage directly.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/DisintegratePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ElectricityPlayerEffect",
+          "signature": "ElectricityPlayerEffect",
+          "anchor": "electricityplayereffect",
+          "line": 19,
+          "value": 8,
+          "description": "Routes damage through the standard electricity-damage handler.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ElectricityPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ExplodePlayerEffect",
+          "signature": "ExplodePlayerEffect",
+          "anchor": "explodeplayereffect",
+          "line": 20,
+          "value": 9,
+          "description": "Shard resistance reduces damage; without it, the handler adds bleeding. Inventory damage has a separate check.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ExplodePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "FirePlayerEffect",
+          "signature": "FirePlayerEffect",
+          "anchor": "fireplayereffect",
+          "line": 21,
+          "value": 10,
+          "description": "Routes damage through the standard fire-damage handler.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/FirePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ForcePlayerEffect",
+          "signature": "ForcePlayerEffect",
+          "anchor": "forceplayereffect",
+          "line": 22,
+          "value": 11,
+          "description": "Applies damage and adds stun if the player lacks sound resistance.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ForcePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "GravityPlayerEffect",
+          "signature": "GravityPlayerEffect",
+          "anchor": "gravityplayereffect",
+          "line": 23,
+          "value": 12,
+          "description": "Triggers short-range self-teleport. Feather fall can suppress slow and stun, reduce damage, and reduce the chance of inventory damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/GravityPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HellfirePlayerEffect",
+          "signature": "HellfirePlayerEffect",
+          "anchor": "hellfireplayereffect",
+          "line": 24,
+          "value": 13,
+          "description": "Equipped magic-realm susceptibility or resistance settings modify damage; resistance takes priority.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "HolyFirePlayerEffect",
+          "signature": "HolyFirePlayerEffect",
+          "anchor": "holyfireplayereffect",
+          "line": 25,
+          "value": 14,
+          "description": "Uses the same realm resistance and susceptibility checks as the hellfire handler.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "IcePlayerEffect",
+          "signature": "IcePlayerEffect",
+          "anchor": "iceplayereffect",
+          "line": 26,
+          "value": 15,
+          "description": "Runs cold damage and separate shard-resistance and sound-resistance checks for bleeding and stun. Can also attempt cold inventory damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/IcePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "InertiaPlayerEffect",
+          "signature": "InertiaPlayerEffect",
+          "anchor": "inertiaplayereffect",
+          "line": 27,
+          "value": 16,
+          "description": "Adds slow, then applies damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/InertiaPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "LightPlayerEffect",
+          "signature": "LightPlayerEffect",
+          "anchor": "lightplayereffect",
+          "line": 28,
+          "value": 17,
+          "description": "Can blind a susceptible sighted player. Sunlight-sensitive races take increased damage, and the effect ends ethereal form.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/LightPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ManaPlayerEffect",
+          "signature": "ManaPlayerEffect",
+          "anchor": "manaplayereffect",
+          "line": 29,
+          "value": 18,
+          "description": "Applies the adjusted projectile damage directly.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ManaPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "MeteorPlayerEffect",
+          "signature": "MeteorPlayerEffect",
+          "anchor": "meteorplayereffect",
+          "line": 30,
+          "value": 19,
+          "description": "Applies damage and can damage items vulnerable to fire or cold. Fire immunity protects against the fire inventory step.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/MeteorPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "MissilePlayerEffect",
+          "signature": "MissilePlayerEffect",
+          "anchor": "missileplayereffect",
+          "line": 31,
+          "value": 20,
+          "description": "Applies the adjusted projectile damage directly.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/MissilePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "NetherPlayerEffect",
+          "signature": "NetherPlayerEffect",
+          "anchor": "netherplayereffect",
+          "line": 32,
+          "value": 21,
+          "description": "Can drain experience without nether resistance. A race configured to restore health from nether is healed instead of taking the nether hit.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/NetherPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "NexusPlayerEffect",
+          "signature": "NexusPlayerEffect",
+          "anchor": "nexusplayereffect",
+          "line": 33,
+          "value": 22,
+          "description": "Nexus resistance reduces damage; otherwise the engine applies the nexus side effect before the hit.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/NexusPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "NoticedPlayerEffect",
+          "signature": "NoticedPlayerEffect",
+          "anchor": "noticedplayereffect",
+          "line": 34,
+          "value": 23,
+          "description": "Returns true without causing player damage or applying a condition. This is the default player-effect binding.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/NoticedPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "NukePlayerEffect",
+          "signature": "NukePlayerEffect",
+          "anchor": "nukeplayereffect",
+          "line": 35,
+          "value": 24,
+          "description": "Poison resistance affects damage and poisoning. The radiation path can also cause mutation.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/NukePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "OldHealPlayerEffect",
+          "signature": "OldHealPlayerEffect",
+          "anchor": "oldhealplayereffect",
+          "line": 36,
+          "value": 25,
+          "description": "Restores health using the adjusted projectile amount instead of applying damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/OldHealPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "OldSleepPlayerEffect",
+          "signature": "OldSleepPlayerEffect",
+          "anchor": "oldsleepplayereffect",
+          "line": 37,
+          "value": 26,
+          "description": "Free action prevents the effect and yields false; otherwise adds to the paralysis timer.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSleepPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "OldSlowPlayerEffect",
+          "signature": "OldSlowPlayerEffect",
+          "anchor": "oldslowplayereffect",
+          "line": 38,
+          "value": 27,
+          "description": "Adds the handler’s slow duration without applying hit damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSlowPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "OldSpeedPlayerEffect",
+          "signature": "OldSpeedPlayerEffect",
+          "anchor": "oldspeedplayereffect",
+          "line": 39,
+          "value": 28,
+          "description": "Adds to the haste timer without applying hit damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/OldSpeedPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "PlasmaPlayerEffect",
+          "signature": "PlasmaPlayerEffect",
+          "anchor": "plasmaplayereffect",
+          "line": 40,
+          "value": 29,
+          "description": "Applies damage and can stun without sound resistance. Without fire resistance or immunity it applies the acid-vulnerability inventory check.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/PlasmaPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "PoisonGasPlayerEffect",
+          "signature": "PoisonGasPlayerEffect",
+          "anchor": "poisongasplayereffect",
+          "line": 41,
+          "value": 30,
+          "description": "Permanent and timed poison resistance modify damage. Without either, the handler can also reduce Constitution or start poisoning.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/PoisonGasPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "ShardPlayerEffect",
+          "signature": "ShardPlayerEffect",
+          "anchor": "shardplayereffect",
+          "line": 42,
+          "value": 31,
+          "description": "Shard resistance reduces damage and prevents bleeding. Sound resistance separately prevents the added stun.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/ShardPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "SoundPlayerEffect",
+          "signature": "SoundPlayerEffect",
+          "anchor": "soundplayereffect",
+          "line": 43,
+          "value": 32,
+          "description": "Sound resistance reduces damage and prevents added stun. A separate roll can still affect cold-vulnerable inventory.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/SoundPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "TimePlayerEffect",
+          "signature": "TimePlayerEffect",
+          "anchor": "timeplayereffect",
+          "line": 44,
+          "value": 33,
+          "description": "Time resistance reduces damage. Unresisted side effects can reduce experience or ability scores.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/TimePlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "WaterPlayerEffect",
+          "signature": "WaterPlayerEffect",
+          "anchor": "waterplayereffect",
+          "line": 45,
+          "value": 34,
+          "description": "Can stun and confuse independently when the relevant resistance is absent, then applies damage.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/WaterPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        },
+        {
+          "title": "WizardBoltPlayerEffect",
+          "signature": "WizardBoltPlayerEffect",
+          "anchor": "wizardboltplayereffect",
+          "line": 46,
+          "value": 35,
+          "description": "Applies the adjusted projectile damage directly.",
+          "source_links": [
+            [
+              "AngbandOS.Core/Scripts/PlayerEffectScripts/WizardBoltPlayerEffect.cs#L9",
+              "Runtime definition"
+            ]
+          ]
+        }
+      ],
+      "id": 6525,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6525&preview=true"
+    }
+  ],
+  "navigation": {
+    "hash": "84bcfa31823dd191103c9b33a800ee07da0a2ec3",
+    "linked": [
+      6524,
+      6525
+    ],
+    "index": 4613
+  }
+}

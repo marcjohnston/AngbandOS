@@ -1,0 +1,440 @@
+{
+  "schema": 1,
+  "title": "Expression Grammar and Designer Metadata",
+  "source_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+  "verified_at": "2026-12-18T18:41:28.109Z",
+  "types": [
+    {
+      "title": "ParseLanguage",
+      "slug": "parse-language",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Expressions/ParseLanguage.cs",
+      "source_blob": "1d6c25f6960fcaa564b11d7647d521c9d40d13b2",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L16-L48",
+          "Operator registration"
+        ],
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L79-L115",
+          "Factor order and precedence"
+        ],
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L129-L136",
+          "Whitespace rule"
+        ],
+        [
+          "AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs#L18-L49",
+          "Engine grammar example"
+        ]
+      ],
+      "members": [
+        {
+          "title": "WhitespaceCharacters",
+          "description": "Characters the parser skips as whitespace. The default is space and tab, not all Unicode whitespace.",
+          "signature": "public virtual string WhitespaceCharacters { get; set; } = \" \\t\";",
+          "anchor": "whitespacecharacters",
+          "source": "AngbandOS.Core.Expressions/ParseLanguage.cs#L8"
+        },
+        {
+          "title": "FactorParsers",
+          "description": "Ordered factor parsers. The first non-null result wins. Put a parser for a more specific token before one that can consume its prefix.",
+          "signature": "public abstract FactorParser[] FactorParsers { get; }",
+          "anchor": "factorparsers",
+          "source": "AngbandOS.Core.Expressions/ParseLanguage.cs#L16"
+        },
+        {
+          "title": "InfixOperators",
+          "description": "Operator definitions paired with integer precedence. The default is null. Zero is the lowest parsed precedence; larger values bind more tightly.",
+          "signature": "public virtual (int precedence, InfixOperator infixOperator)[]? InfixOperators => null;",
+          "anchor": "infixoperators",
+          "source": "AngbandOS.Core.Expressions/ParseLanguage.cs#L23"
+        }
+      ],
+      "remarks": "Configure infix operators before constructing ExpressionParser. Its constructor indexes the table, while factor parsers and whitespace are read from the language during parsing. At one precedence, duplicate symbols are rejected and longer symbols are tried first.",
+      "summary": "Defines the factor parsers, whitespace, and optional infix operator table an ExpressionParser uses.",
+      "id": 4864,
+      "uid": "AngbandOS.Core.Expressions.ParseLanguage"
+    },
+    {
+      "title": "FactorParser",
+      "slug": "factor-parser",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Expressions/FactorParser.cs",
+      "source_blob": "9f10d6f8567ad179b355b0165ab8add35d415e66",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L79-L93",
+          "Factor dispatch"
+        ],
+        [
+          "AngbandOS.Core.Expressions/IntegerFactorParser.cs#L8-L30",
+          "Integer parser example"
+        ]
+      ],
+      "members": [
+        {
+          "title": "TryParse",
+          "description": "Return the parsed expression on a match and advance the index. Return null on a non-match and leave the index unchanged.",
+          "params": [
+            [
+              "parser",
+              "ExpressionParser",
+              "Parser available for recursive parsing."
+            ],
+            [
+              "text",
+              "string",
+              "Full expression text."
+            ],
+            [
+              "characterIndex",
+              "ref int",
+              "Zero-based cursor into text; updates in place."
+            ]
+          ],
+          "signature": "public abstract Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex);",
+          "anchor": "tryparse",
+          "source": "AngbandOS.Core.Expressions/FactorParser.cs#L12"
+        }
+      ],
+      "remarks": "The base class does not enforce cursor preservation. ExpressionParser tries another parser using the same by-reference cursor after a null result, so a non-matching implementation must not advance it.",
+      "summary": "Recognizes one factor in an expression, such as an integer or a parenthesized subexpression.",
+      "id": 4865,
+      "uid": "AngbandOS.Core.Expressions.FactorParser"
+    },
+    {
+      "title": "InfixOperator",
+      "slug": "infix-operator",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Expressions/InfixOperator.cs",
+      "source_blob": "e404f1470199bb9164d1712ff093160cd7aed1ea",
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L16-L48",
+          "Registration"
+        ],
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L95-L123",
+          "Operand construction"
+        ],
+        [
+          "AngbandOS.Core.Expressions/AdditionInfixOperator.cs#L3-L7",
+          "Addition operator example"
+        ]
+      ],
+      "members": [
+        {
+          "title": "OperatorSymbol",
+          "description": "Symbol the parser looks for between operands; precedence comes from the ParseLanguage registration, not from this property.",
+          "signature": "public abstract string OperatorSymbol { get; }",
+          "anchor": "operatorsymbol",
+          "source": "AngbandOS.Core.Expressions/InfixOperator.cs#L5"
+        },
+        {
+          "title": "CreateExpression",
+          "description": "Creates the operator expression node for these operands. This is a construction contract, not an evaluation step.",
+          "params": [
+            [
+              "operand1",
+              "Expression",
+              "Left operand."
+            ],
+            [
+              "operand2",
+              "Expression",
+              "Right operand."
+            ]
+          ],
+          "signature": "public abstract InfixExpression CreateExpression(Expression operand1, Expression operand2);",
+          "anchor": "createexpression",
+          "source": "AngbandOS.Core.Expressions/InfixOperator.cs#L6"
+        }
+      ],
+      "remarks": "The parser groups registrations by precedence and passes the accumulated left expression and newly parsed right expression to CreateExpression. The operator type does not assign its own precedence.",
+      "summary": "Pairs an infix symbol with a method that turns two operands into an expression node.",
+      "id": 4867,
+      "uid": "AngbandOS.Core.Expressions.InfixOperator"
+    },
+    {
+      "title": "PropertyMetadata",
+      "slug": "property-metadata",
+      "namespace": "AngbandOS.Core.Interface.Metadata",
+      "assembly": "AngbandOS.Core.Interface.Metadata",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs",
+      "source_blob": "6c5a1001e9e1655b8af0f7cbb2a05979fdd45f3f",
+      "refs": [
+        [
+          "AngbandOS.Web/Controllers/GamesController.cs#L181-L186",
+          "Metadata endpoint"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Type",
+          "description": "Editor data-type identifier, not necessarily the name of the C# CLR type.",
+          "signature": "public string Type { get; set; }",
+          "anchor": "type",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L33"
+        },
+        {
+          "title": "PropertyName",
+          "description": "Source or metadata property name, distinct from its user-facing title.",
+          "signature": "public string PropertyName { get; set; }",
+          "anchor": "propertyname",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L41"
+        },
+        {
+          "title": "Title",
+          "description": "Optional display title. Null leaves the property name as the fallback.",
+          "signature": "public string? Title { get; set; } = null;",
+          "anchor": "title",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L49"
+        },
+        {
+          "title": "CategoryTitle",
+          "description": "Grouping label for presentation. Defaults to the empty string.",
+          "signature": "public string CategoryTitle { get; set; } = \"\";",
+          "anchor": "categorytitle",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L57"
+        },
+        {
+          "title": "LabelIfNullable",
+          "description": "A non-null label marks a nullable field, including the empty string. Null marks non-nullable in this metadata convention.",
+          "signature": "public string? LabelIfNullable { get; set; } = null;",
+          "anchor": "labelifnullable",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L77"
+        },
+        {
+          "title": "Description",
+          "description": "Longer text that explains the property. Defaults to the empty string.",
+          "signature": "public string Description { get; set; } = \"\";",
+          "anchor": "description",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L85"
+        },
+        {
+          "title": "DefaultValue",
+          "description": "Optional array of textual default-value components. A null array means no default is declared by this metadata field.",
+          "signature": "public string?[]? DefaultValue { get; set; } = null;",
+          "anchor": "defaultvalue",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L102"
+        },
+        {
+          "title": "EntityKeyPropertyName",
+          "description": "Name of the property used as a collection entry’s key, where applicable.",
+          "signature": "public string? EntityKeyPropertyName { get; set; } = null;",
+          "anchor": "entitykeypropertyname",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L114"
+        },
+        {
+          "title": "EntityNamePropertyName",
+          "description": "Name of the collection entry’s display-name property, where applicable. It is separate from the key-property field.",
+          "signature": "public string? EntityNamePropertyName { get; set; } = null;",
+          "anchor": "entitynamepropertyname",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L126"
+        },
+        {
+          "title": "EntityNounTitle",
+          "description": "Singular display label for a collection entry.",
+          "signature": "public string? EntityNounTitle { get; set; } = null;",
+          "anchor": "entitynountitle",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L138"
+        },
+        {
+          "title": "ForeignCollectionName",
+          "description": "Name of the target collection for a foreign-key field, where applicable.",
+          "signature": "public string? ForeignCollectionName { get; set; } = null;",
+          "anchor": "foreigncollectionname",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L147"
+        },
+        {
+          "title": "Inline",
+          "description": "Optional hint for displaying a referenced entity inline instead of only selecting it.",
+          "signature": "public bool? Inline { get; set; } = null;",
+          "anchor": "inline",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L156"
+        },
+        {
+          "title": "AssociatedProperties",
+          "description": "Nested descriptors, such as collection fields, tuple components, or array element metadata.",
+          "signature": "public PropertyMetadata[]? AssociatedProperties { get; set; } = null;",
+          "anchor": "associatedproperties",
+          "source": "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs#L167"
+        }
+      ],
+      "remarks": "The class is concrete and all 13 declared setters are public. Older remarks in the source describe a protected-setter design that is not the current declaration. The metadata object does not itself enforce schema rules, resolve foreign keys, or apply gameplay defaults.",
+      "summary": "Mutable metadata describing one Game Designer property or collection slot.",
+      "id": 4866,
+      "uid": "AngbandOS.Core.Interface.Metadata.PropertyMetadata"
+    },
+    {
+      "title": "GameMetadata",
+      "slug": "game-metadata",
+      "namespace": "AngbandOS.Core.Interface.Metadata",
+      "assembly": "AngbandOS.Core.Interface.Metadata",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Interface.Metadata/GameMetadata.cs",
+      "source_blob": "d5786fbf9d3537c52eec6f028dc40c1830c4d07a",
+      "refs": [
+        [
+          "AngbandOS.Web/Controllers/GamesController.cs#L181-L186",
+          "Metadata endpoint"
+        ]
+      ],
+      "members": [
+        {
+          "title": "GameMetadata",
+          "description": "Stores the provided arrays without cloning them.",
+          "params": [
+            [
+              "properties",
+              "PropertyMetadata[]",
+              "Top-level property descriptors."
+            ],
+            [
+              "enums",
+              "EnumMetadata[]",
+              "Enumeration definitions."
+            ]
+          ],
+          "signature": "public GameMetadata(PropertyMetadata[] properties, EnumMetadata[] enums)",
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Interface.Metadata/GameMetadata.cs#L7"
+        },
+        {
+          "title": "Properties",
+          "description": "Top-level property descriptors. The setter is protected; an array returned by the getter is still mutable.",
+          "signature": "public PropertyMetadata[] Properties { get; protected set; } = null!;",
+          "anchor": "properties",
+          "source": "AngbandOS.Core.Interface.Metadata/GameMetadata.cs#L5"
+        },
+        {
+          "title": "Enums",
+          "description": "The reusable enumeration definitions. The setter is protected.",
+          "signature": "public EnumMetadata[] Enums { get; protected set; } = null!;",
+          "anchor": "enums",
+          "source": "AngbandOS.Core.Interface.Metadata/GameMetadata.cs#L6"
+        }
+      ],
+      "remarks": "The current web controller wraps the property and enum descriptor arrays in GameMetadata. This object describes the designer schema; it is not a particular game configuration or GamePack.",
+      "summary": "Container for configuration property metadata and reusable enumeration definitions.",
+      "id": 4870,
+      "uid": "AngbandOS.Core.Interface.Metadata.GameMetadata"
+    },
+    {
+      "title": "EnumMetadata",
+      "slug": "enum-metadata",
+      "namespace": "AngbandOS.Core.Interface.Metadata",
+      "assembly": "AngbandOS.Core.Interface.Metadata",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Interface.Metadata/EnumMetadata.cs",
+      "source_blob": "90ca375cfc80107616e7e068579302980f5e0079",
+      "refs": [
+        [
+          "AngbandOS.Web/Controllers/GamesController.cs#L181-L186",
+          "Metadata endpoint"
+        ]
+      ],
+      "members": [
+        {
+          "title": "EnumMetadata",
+          "description": "Stores the name and option array without copying the array.",
+          "params": [
+            [
+              "name",
+              "string",
+              "Enumeration type name."
+            ],
+            [
+              "options",
+              "EnumOptionMetadata[]",
+              "Selectable enumeration values."
+            ]
+          ],
+          "signature": "public EnumMetadata(string name, EnumOptionMetadata[] options)",
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Interface.Metadata/EnumMetadata.cs#L8"
+        },
+        {
+          "title": "Name",
+          "description": "Enumeration type name.",
+          "signature": "public string Name { get; }",
+          "anchor": "name",
+          "source": "AngbandOS.Core.Interface.Metadata/EnumMetadata.cs#L17"
+        },
+        {
+          "title": "Options",
+          "description": "Array of defined options. The property cannot be reassigned through this object; its elements can be replaced.",
+          "signature": "public EnumOptionMetadata[] Options { get; }",
+          "anchor": "options",
+          "source": "AngbandOS.Core.Interface.Metadata/EnumMetadata.cs#L22"
+        }
+      ],
+      "remarks": "This type carries metadata, not a runtime System.Enum instance. It does not check array ordering or validate individual labels or values.",
+      "summary": "A named reusable enumeration definition in configuration metadata.",
+      "id": 4868,
+      "uid": "AngbandOS.Core.Interface.Metadata.EnumMetadata"
+    },
+    {
+      "title": "EnumOptionMetadata",
+      "slug": "enum-option-metadata",
+      "namespace": "AngbandOS.Core.Interface.Metadata",
+      "assembly": "AngbandOS.Core.Interface.Metadata",
+      "target": "net6.0",
+      "source": "AngbandOS.Core.Interface.Metadata/EnumOptionMetadata.cs",
+      "source_blob": "1faeed8c692cb2a0f03a320f4b374ec0c0650bf9",
+      "refs": [
+        [
+          "AngbandOS.Web/Controllers/GamesController.cs#L181-L186",
+          "Metadata endpoint"
+        ]
+      ],
+      "members": [
+        {
+          "title": "EnumOptionMetadata",
+          "description": "Stores the name and value unchanged.",
+          "params": [
+            [
+              "name",
+              "string",
+              "Option name."
+            ],
+            [
+              "value",
+              "long",
+              "Signed numeric value."
+            ]
+          ],
+          "signature": "public EnumOptionMetadata( string name, long value)",
+          "anchor": "constructor",
+          "source": "AngbandOS.Core.Interface.Metadata/EnumOptionMetadata.cs#L8-L10"
+        },
+        {
+          "title": "Name",
+          "description": "Name of the option.",
+          "signature": "public string Name { get; }",
+          "anchor": "name",
+          "source": "AngbandOS.Core.Interface.Metadata/EnumOptionMetadata.cs#L16"
+        },
+        {
+          "title": "Value",
+          "description": "Numeric value as a C# long.",
+          "signature": "public long Value { get; }",
+          "anchor": "value",
+          "source": "AngbandOS.Core.Interface.Metadata/EnumOptionMetadata.cs#L18"
+        }
+      ],
+      "remarks": "The class does not interpret, restrict, or combine values. A containing EnumMetadata associates options with a named enumeration.",
+      "summary": "One selectable enumeration name and its signed 64-bit value.",
+      "id": 4869,
+      "uid": "AngbandOS.Core.Interface.Metadata.EnumOptionMetadata"
+    }
+  ]
+}

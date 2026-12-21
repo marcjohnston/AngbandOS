@@ -1,0 +1,186 @@
+{
+  "SourceCommitSha": "abd9bae51967a92f8d037629c237a3855ba99ed3",
+  "VerifiedCommitSha": "abd9bae51967a92f8d037629c237a3855ba99ed3",
+  "source_declaration": {
+    "path": "AngbandOS.Interface/Enums/SystemScriptsEnum.cs",
+    "sha": "a90babe1dfb0f0f263c81bfca94d73708cd50110"
+  },
+  "bindings": [
+    {
+      "url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+      "sha": "a6042af0f2231a563b61ee8292fefbe20f156e7c"
+    },
+    {
+      "url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+      "sha": "c7c6405d05fa8bab9ea5f4f9b53ea26ddc7236a4"
+    }
+  ],
+  "wp_id": 6631,
+  "keys": [
+    {
+      "name": "SlowMonsterSpellOnPlayerScript",
+      "number": 628,
+      "line": 637,
+      "target": "Player",
+      "behavior": "Extends the player's slow timer unless Free Action or a successful saving throw prevents it. Updates resistance learning for the caster.",
+      "handler_path": "AngbandOS.Core/Scripts/SlowMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "913cd8f04e155d9f696feffd72d0cf5762b254a8",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/SlowMonsterSpellOnPlayerScript.cs"
+    },
+    {
+      "name": "SlowMonsterSpellOnMonsterScript",
+      "number": 629,
+      "line": 638,
+      "target": "Monster",
+      "behavior": "Reduces the target monster's speed if it is not unique and fails the level-based resistance check.",
+      "handler_path": "AngbandOS.Core/Scripts/SlowMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "2cb648417bac3120eeaee7dfcdf8c3f0f43b9e9f",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/SlowMonsterSpellOnMonsterScript.cs"
+    },
+    {
+      "name": "ShriekMonsterSpellOnPlayerScript",
+      "number": 630,
+      "line": 639,
+      "target": "Player",
+      "behavior": "Calls the game’s monster-aggravation routine with the casting monster. No paired monster-target key is declared.",
+      "handler_path": "AngbandOS.Core/Scripts/ShriekMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "c9a21db1e4f14715ad5eed631d4facd8dec87a33",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/ShriekMonsterSpellOnPlayerScript.cs"
+    },
+    {
+      "name": "ScareMonsterSpellOnPlayerScript",
+      "number": 631,
+      "line": 640,
+      "target": "Player",
+      "behavior": "Extends the player's fear timer unless fear resistance or a saving throw prevents it. Updates resistance learning for the caster.",
+      "handler_path": "AngbandOS.Core/Scripts/ScareMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "db3ac9cc19fdadd989782fb2fc576ed89517608b",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/ScareMonsterSpellOnPlayerScript.cs"
+    },
+    {
+      "name": "ScareMonsterSpellOnMonsterScript",
+      "number": 632,
+      "line": 641,
+      "target": "Monster",
+      "behavior": "Adds fear when neither immunity nor the level check prevents it. Sets the target's sleep level to zero even when fear is resisted.",
+      "handler_path": "AngbandOS.Core/Scripts/ScareMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "0fdc096b161e627f99675fa3bfeec4b7d9195ce1",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/ScareMonsterSpellOnMonsterScript.cs"
+    },
+    {
+      "name": "HoldMonsterSpellOnPlayerScript",
+      "number": 635,
+      "line": 644,
+      "target": "Player",
+      "behavior": "Extends the player's paralysis timer unless Free Action or a saving throw prevents it. Updates resistance learning for the caster.",
+      "handler_path": "AngbandOS.Core/Scripts/HoldMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "9e3dde279bc54afdac33fc4afd5b7261d68205cc",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/HoldMonsterSpellOnPlayerScript.cs"
+    },
+    {
+      "name": "HoldMonsterSpellOnMonsterScript",
+      "number": 636,
+      "line": 645,
+      "target": "Monster",
+      "behavior": "Adds stun, not a player-style paralysis timer, unless uniqueness, stun immunity, or the level check prevents it.",
+      "handler_path": "AngbandOS.Core/Scripts/HoldMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "4f301485f6028fcecefe5aac5cd2079bd8dad525",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/HoldMonsterSpellOnMonsterScript.cs"
+    },
+    {
+      "name": "HealMonsterSpellOnPlayerScript",
+      "number": 637,
+      "line": 646,
+      "target": "Player",
+      "behavior": "Heals the caster up to maximum health and clears its fear. The player is not healed.",
+      "handler_path": "AngbandOS.Core/Scripts/HealMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "cb0826fbbc50009374e30253337895cb972d44c7",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/HealMonsterSpellOnPlayerScript.cs"
+    },
+    {
+      "name": "HealMonsterSpellOnMonsterScript",
+      "number": 638,
+      "line": 647,
+      "target": "Monster",
+      "behavior": "Heals the caster up to its maximum and clears its fear. This handler does not heal the supplied target monster.",
+      "handler_path": "AngbandOS.Core/Scripts/HealMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "3ae467260414968e42bc9aab6ef79601f153865c",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/HealMonsterSpellOnMonsterScript.cs"
+    },
+    {
+      "name": "HasteMonsterSpellOnPlayerScript",
+      "number": 639,
+      "line": 648,
+      "target": "Player",
+      "behavior": "Increases the caster's speed in steps relative to its race's base speed. It does not hasten the player.",
+      "handler_path": "AngbandOS.Core/Scripts/HasteMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "1cf615f75a216be18267311dacd53e9d9dfdfa55",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/HasteMonsterSpellOnPlayerScript.cs"
+    },
+    {
+      "name": "HasteMonsterSpellOnMonsterScript",
+      "number": 640,
+      "line": 649,
+      "target": "Monster",
+      "behavior": "Increases the caster's speed using the same thresholds. The target monster's speed is unchanged.",
+      "handler_path": "AngbandOS.Core/Scripts/HasteMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "a7a355d42fad3c7c77a189ef1fdcbf650618e41b",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/HasteMonsterSpellOnMonsterScript.cs"
+    },
+    {
+      "name": "ConfuseMonsterSpellOnPlayerScript",
+      "number": 648,
+      "line": 657,
+      "target": "Player",
+      "behavior": "Extends the player's confusion timer unless confusion resistance or a saving throw prevents it. Updates resistance learning for the caster.",
+      "handler_path": "AngbandOS.Core/Scripts/ConfuseMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "201db5aae65f8ef822918ab0f7bb8acdee448dcf",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/ConfuseMonsterSpellOnPlayerScript.cs"
+    },
+    {
+      "name": "ConfuseMonsterSpellOnMonsterScript",
+      "number": 649,
+      "line": 658,
+      "target": "Monster",
+      "behavior": "Adds confusion when the target is not immune and fails the level-based resistance check.",
+      "handler_path": "AngbandOS.Core/Scripts/ConfuseMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "1d219e236f3811b452c6ea3a6075aadc35815deb",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/ConfuseMonsterSpellOnMonsterScript.cs"
+    },
+    {
+      "name": "BlinkMonsterSpellOnPlayerScript",
+      "number": 652,
+      "line": 661,
+      "target": "Player",
+      "behavior": "Teleports the casting monster a short distance. The player does not move.",
+      "handler_path": "AngbandOS.Core/Scripts/BlinkMonsterSpellOnPlayerScript.cs",
+      "handler_line": 9,
+      "handler_blob": "abe8ab6f091793735307c638f594c3e730868207",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/BlinkMonsterSpellOnPlayerScript.cs"
+    },
+    {
+      "name": "BlinkMonsterSpellOnMonsterScript",
+      "number": 653,
+      "line": 662,
+      "target": "Monster",
+      "behavior": "Teleports the casting monster a short distance. The supplied target does not move.",
+      "handler_path": "AngbandOS.Core/Scripts/BlinkMonsterSpellOnMonsterScript.cs",
+      "handler_line": 9,
+      "handler_blob": "171e60f6e6d9ed10b9a2de014e3085ee40b629c3",
+      "handler_url": "https://github.com/marcjohnston/AngbandOS/blob/abd9bae51967a92f8d037629c237a3855ba99ed3/AngbandOS.Core/Scripts/BlinkMonsterSpellOnMonsterScript.cs"
+    }
+  ]
+}

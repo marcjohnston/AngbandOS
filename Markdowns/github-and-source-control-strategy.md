@@ -97,3 +97,7 @@ Do not invent or perform these procedures. Ask the user if a decision is needed.
 5. Stop. The user manually handles promotion from `dev` to `qa` and all subsequent downstream steps.
 
 This document records the current AngbandOS source-control policy. The assistant must follow it unless the user explicitly changes it.
+
+## ChatGPT image production
+
+Use ChatGPT for image generation and editing. Validated, authorized assets may be committed directly to `dev` in batches without individual PR approvals. Use the [standards index](angbandos-master-standards-index.md) to retrieve and validate all applicable standards before the commit. Do not use the legacy AI Image Edit GitHub Actions workflow for new image work. QA promotion remains user-controlled. A historical workflow file or repository secret is not an active instruction.

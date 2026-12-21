@@ -1,0 +1,3003 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-18",
+  "parent_page": 1678,
+  "queue_state": "qa-drafts-ready-for-editorial-review",
+  "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
+  "scope": "Game Reference",
+  "entries": [
+    {
+      "title": "Abilities",
+      "ledger_id": "gr/abilities",
+      "page_id": 1910,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1910&preview=true",
+      "sources": [
+        {
+          "label": "Racial power gate, resource use, and success check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L7809-L7876"
+        },
+        {
+          "label": "Racial power test dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Singletons/RacialPowerTest.cs#L64-L72"
+        },
+        {
+          "label": "Use racial power",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Scripts/UseRacialPowerScript.cs#L10-L26"
+        }
+      ],
+      "source_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "verified_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine inspection, no runtime tests or formulas."
+    },
+    {
+      "title": "Ability Scores",
+      "ledger_id": "gr/ability-scores",
+      "page_id": 1909,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1909&preview=true",
+      "sources": [
+        {
+          "label": "Innate and adjusted score values",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Abilities/Ability.cs#L43-L89"
+        },
+        {
+          "label": "Bonuses and adjusted scores",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L3479-L3514"
+        },
+        {
+          "label": "Drain and permanent loss",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L12593-L12693"
+        },
+        {
+          "label": "Restoring the current value",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L12852-L12860"
+        },
+        {
+          "label": "Ordinary sustain check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L13123-L13142"
+        },
+        {
+          "label": "Character sheet rendering",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L174-L190"
+        }
+      ],
+      "source_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "verified_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine inspection, no runtime tests or formulas."
+    },
+    {
+      "title": "Armor",
+      "ledger_id": "gr/armor",
+      "page_id": 1942,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+      "sources": [
+        {
+          "label": "Base, effective and known armor",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L3440-L3477"
+        },
+        {
+          "label": "Monster hit check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Models/Monster.cs#L3353-L3370"
+        },
+        {
+          "label": "Normal physical damage effect",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/AttackEffects/HurtAttackEffect.cs#L15-L29"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
+    },
+    {
+      "title": "Attributes",
+      "ledger_id": "gr/attributes",
+      "page_id": 1911,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/attributes/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
+      "sources": [
+        {
+          "label": "Player, equipment, inventory, and known sets",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L3266-L3330"
+        },
+        {
+          "label": "Additional speed, timer, and armor handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L3424-L3476"
+        },
+        {
+          "label": "Ability bonuses and derived values",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L3479-L3514"
+        }
+      ],
+      "source_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "verified_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine inspection, no runtime tests or formulas.",
+      "qa_sidebar_replacement_verified": true
+    },
+    {
+      "title": "Casting",
+      "ledger_id": "gr/casting",
+      "page_id": 1912,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+      "sources": [
+        {
+          "label": "Cast entry and anti-magic shell",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Scripts/UniversalScripts/CastScript.cs#L17-L28"
+        },
+        {
+          "label": "Book checks, selection, and resource use",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Singletons/CharacterClass.cs#L89-L181"
+        },
+        {
+          "label": "Talent checks and resource use",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Singletons/CharacterClass.cs#L183-L261"
+        },
+        {
+          "label": "Mindcrafter dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/CharacterClasses/MindcrafterCharacterClass.cs#L28-L43"
+        }
+      ],
+      "source_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "verified_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine inspection, no runtime tests or formulas."
+    },
+    {
+      "title": "Character Advancement",
+      "ledger_id": "gr/character-advancement",
+      "page_id": 1781,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verified_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verification_scope": "checked cited current implementation; save runtime check is earlier same-build evidence",
+      "verified_date": "2026-12-16",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+      "sources": [
+        {
+          "label": "Experience thresholds and highest-level rewards",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L12469-L12542"
+        },
+        {
+          "label": "Level and armor-dependent class effects",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Singletons/CharacterClass.cs#L401-L435"
+        }
+      ]
+    },
+    {
+      "title": "Character Classes",
+      "ledger_id": "gr/character-classes",
+      "page_id": 1924,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/character-classes/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+      "sources": [
+        {
+          "label": "Class attribute contributions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Singletons/CharacterClass.cs#L401-L435"
+        },
+        {
+          "label": "Eligible spell realms",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Singletons/CharacterClass.cs#L442-L454"
+        },
+        {
+          "label": "Starting items and outfit matches",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L3989-L4089"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication.",
+      "qa_sidebar_replacement_verified": true
+    },
+    {
+      "title": "Character Creation",
+      "ledger_id": "gr/character-creation",
+      "page_id": 1925,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1925&preview=true",
+      "sources": [
+        {
+          "label": "Manual, random, and previous-character options",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/BirthStages/IntroductionBirthStage.cs#L67-L148"
+        },
+        {
+          "label": "Score generation and confirmation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs#L17-L106"
+        },
+        {
+          "label": "Editable name",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/BirthStages/NamingBirthStage.cs#L12-L25"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication."
+    },
+    {
+      "title": "Character Status and Information",
+      "ledger_id": "gr/character-status-and-information",
+      "page_id": 2052,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2052&preview=true",
+      "sources": [
+        {
+          "label": "Character overlay, rename and return",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/ViewCharacterScript.cs#L19-L53"
+        },
+        {
+          "label": "Known equipment bonuses",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L78-L100"
+        },
+        {
+          "label": "Health, mana, history and skill ratings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L347-L442"
+        },
+        {
+          "label": "Character-sheet binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/ViewCharacterGameCommand.cs"
+        },
+        {
+          "label": "Hunger display bands",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/Widgets/RangedWidgets/HungerRangedWidget.cs"
+        }
+      ],
+      "source_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "verified_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
+    },
+    {
+      "title": "Combat",
+      "ledger_id": "gr/combat",
+      "page_id": 1938,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+      "sources": [
+        {
+          "label": "Movement versus melee",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8306-L8344"
+        },
+        {
+          "label": "Attack gates and round",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8720-L8774"
+        },
+        {
+          "label": "Monster attack sequence",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Models/Monster.cs#L2716-L2805"
+        },
+        {
+          "label": "Survivor fear",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L14882-L14908"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
+    },
+    {
+      "title": "Commands",
+      "ledger_id": null,
+      "existing_sidebar_link": null,
+      "page_id": 1759,
+      "state": "qa-draft-linked",
+      "slug": "commands",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+      "source_commit_sha": "58af7658c87c243fd412151491832c09669ab56c",
+      "verified_commit_sha": "58af7658c87c243fd412151491832c09669ab56c",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Core source paths inspected; no runtime test. Reused same QA draft ID from Web and confirmed reparenting.",
+      "sources": [
+        {
+          "label": "Default command help",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs#L23-L89"
+        },
+        {
+          "label": "Enabled command dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L7714-L7755"
+        },
+        {
+          "label": "Normal-play menu and input processing",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L10216-L10318"
+        }
+      ]
+    },
+    {
+      "title": "Cursed Items",
+      "ledger_id": "gr/cursed-items",
+      "page_id": 1965,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+      "sources": [
+        {
+          "label": "Take Off checks curse",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/UniversalScripts/TakeOffScript.cs#L18-L42"
+        },
+        {
+          "label": "Wielding and replacement checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/WieldScript.cs#L103-L126"
+        },
+        {
+          "label": "Equipped removal eligibility",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Game.cs#L7689-L7709"
+        },
+        {
+          "label": "Ordinary removal",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/RemoveCurseScript.cs#L45-L71"
+        },
+        {
+          "label": "Heavy curse removal",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/RemoveAllCurseScript.cs#L17-L27"
+        },
+        {
+          "label": "Uncursed inscription",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L178-L190"
+        }
+      ],
+      "source_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "verified_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned engine scripts and item model checked; drafts and scoped navigation read back. No live gameplay, authenticated browser display, or production validation."
+    },
+    {
+      "title": "Damage",
+      "ledger_id": "gr/damage",
+      "page_id": 1940,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1940&preview=true",
+      "sources": [
+        {
+          "label": "Weapon damage and cap at zero",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8857-L8917"
+        },
+        {
+          "label": "Physical mitigation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/AttackEffects/HurtAttackEffect.cs#L15-L29"
+        },
+        {
+          "label": "Player health and warnings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L13052-L13119"
+        },
+        {
+          "label": "Monster health",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L14793-L14809"
+        },
+        {
+          "label": "Monster fear after damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L14882-L14908"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
+    },
+    {
+      "title": "Death",
+      "ledger_id": "gr/death",
+      "page_id": 2059,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+      "sources": [
+        {
+          "label": "Damage, death, and warning",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L13053-L13120"
+        },
+        {
+          "label": "Tomb and victory handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L834-L915"
+        },
+        {
+          "label": "Esc menu",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L10220-L10253"
+        },
+        {
+          "label": "Give-up and retirement script",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/UniversalScripts/RetireScript.cs"
+        },
+        {
+          "label": "Default Q binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/GameCommands/RetireGameCommand.cs"
+        },
+        {
+          "label": "Existing Web run death flag",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs#L36-L55"
+        },
+        {
+          "label": "Stored alive flag",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs#L84-L94"
+        }
+      ],
+      "source_files": [
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RetireScript.cs",
+        "AngbandOS.GamePacks.Cthangband/GameCommands/RetireGameCommand.cs",
+        "AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs",
+        "AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs"
+      ],
+      "source_symbols": [
+        "TakeHit",
+        "CloseGame / PrintTomb / Kingly",
+        "RequestCommand",
+        "RetireScript.ExecuteScript",
+        "RetireGameCommand.KeyChar",
+        "PlayExistingGameRunContext",
+        "WriteGame"
+      ],
+      "source_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "verified_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
+    },
+    {
+      "title": "Digging and Mining",
+      "ledger_id": "gr/digging-and-mining",
+      "page_id": 1988,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/mining/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1988&preview=true",
+      "sources": [
+        {
+          "label": "Target selection and command exceptions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Scripts/GameCommandScripts/TunnelScript.cs#L23-L52"
+        },
+        {
+          "label": "Equipment contributions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L3518-L3552"
+        },
+        {
+          "label": "Weight contributions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L3695-L3703"
+        },
+        {
+          "label": "Terrain branches, energy and rewards",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L9526-L9659"
+        },
+        {
+          "label": "Remove obstacle and refresh the map",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L9814-L9829"
+        }
+      ],
+      "source_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
+    },
+    {
+      "title": "Disarming",
+      "ledger_id": "gr/disarming",
+      "page_id": 1893,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1893&preview=true",
+      "sources": [
+        {
+          "label": "Chest disarm and trap activation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L8108-L8158"
+        },
+        {
+          "label": "Floor disarm and movement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L8168-L8213"
+        },
+        {
+          "label": "Movement toward a revealed trap",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L8345-L8357"
+        }
+      ],
+      "source_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "verified_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned dev source, cited engine and command paths; no runtime test or formulas."
+    },
+    {
+      "title": "Distance Attacks",
+      "ledger_id": "gr/distance-attacks",
+      "page_id": 1745,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
+      "verified_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
+      "verification_scope": "checked cited implementation; not runtime tested in this batch",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+      "sources": [
+        {
+          "label": "Throw selection, distance, and action cost",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L9227-L9278"
+        },
+        {
+          "label": "Thrown object travel and outcome",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L9327-L9408"
+        },
+        {
+          "label": "Launcher behavior",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs#L19-L76"
+        },
+        {
+          "label": "Spell projectile shapes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Singletons/Projectile.cs#L166-L259"
+        }
+      ]
+    },
+    {
+      "title": "Doors",
+      "ledger_id": "gr/doors",
+      "page_id": 1810,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+      "sources": [
+        {
+          "label": "Open command dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/GameCommandScripts/OpenScript.cs#L41-L105"
+        },
+        {
+          "label": "Door opening and lockpicking",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L9679-L9735"
+        },
+        {
+          "label": "Bashing and closing",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L7764-L7798"
+        },
+        {
+          "label": "Broken door handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L7884-L7900"
+        },
+        {
+          "label": "Secret-door reveal",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs#L45-L61"
+        }
+      ],
+      "source_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "verified_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Referenced AngbandOS engine paths inspected at pinned dev revision; no runtime test in this batch."
+    },
+    {
+      "title": "Dungeon Feelings",
+      "ledger_id": "gr/dungeon-feelings",
+      "page_id": 1990,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1990&preview=true",
+      "sources": [
+        {
+          "label": "Treasure assessment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L1077-L1137"
+        },
+        {
+          "label": "Danger and combined level assessment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L2866-L2925"
+        },
+        {
+          "label": "Message composition and underground check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Scripts/UniversalScripts/SayFeelingScript.cs#L19-L77"
+        },
+        {
+          "label": "Level-entry clock and reveal threshold",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L10534-L10568"
+        },
+        {
+          "label": "Automatic announcement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L5463-L5478"
+        }
+      ],
+      "source_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
+    },
+    {
+      "title": "Dungeon Generation and Layout",
+      "ledger_id": "gr/dungeon-generation-and-layout",
+      "page_id": 1991,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1991&preview=true",
+      "sources": [
+        {
+          "label": "Surface dispatch, grid reset and retry",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L2779-L2933"
+        },
+        {
+          "label": "Dungeons, towers, caverns, guardians",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L85-L166"
+        },
+        {
+          "label": "Stair placement restrictions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L470-L491"
+        },
+        {
+          "label": "Room and corridor construction",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L887-L1049"
+        }
+      ],
+      "source_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
+    },
+    {
+      "title": "Economy",
+      "ledger_id": "gr/economy",
+      "page_id": 2032,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+      "sources": [
+        {
+          "label": "Knowledge-sensitive item value",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Item.cs#L1353-L1391"
+        },
+        {
+          "label": "Merchant buy and sell price paths",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Store.cs#L540-L619"
+        },
+        {
+          "label": "Sales and storage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/SellScript.cs#L78-L155"
+        },
+        {
+          "label": "House deed transaction",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/BuyHouseScript.cs#L36-L69"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
+    },
+    {
+      "title": "Ego Items",
+      "ledger_id": "gr/item-enhancements",
+      "page_id": 2431,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
+      "sources": [
+        {
+          "label": "Rare enhancement marker",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1225-L1231"
+        },
+        {
+          "label": "Applying and removing a rare enhancement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1760-L1793"
+        },
+        {
+          "label": "Properties an enhancement can add",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemEnhancement.cs#L53-L127"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test."
+    },
+    {
+      "title": "Equipment",
+      "ledger_id": "gr/equipment",
+      "page_id": 1928,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+      "sources": [
+        {
+          "label": "Choose an eligible container and find space",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Scripts/WieldScript.cs#L46-L109"
+        },
+        {
+          "label": "Curse gates and moving equipped items",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Scripts/WieldScript.cs#L110-L163"
+        },
+        {
+          "label": "Takeoff to inventory",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Models/Item.cs#L513-L536"
+        },
+        {
+          "label": "Pack insertion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L13228-L13258"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication."
+    },
+    {
+      "title": "Experience",
+      "ledger_id": "gr/experience",
+      "page_id": 2060,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+      "sources": [
+        {
+          "label": "Point bounds, thresholds, and level updates",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L12469-L12538"
+        },
+        {
+          "label": "Gain and tracked maximum",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L12695-L12703"
+        },
+        {
+          "label": "Drain",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L12769-L12777"
+        },
+        {
+          "label": "Experience from defeated monsters",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L14835-L14868"
+        },
+        {
+          "label": "First spell attempt",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Singletons/CharacterClass.cs#L140-L160"
+        },
+        {
+          "label": "Experience drain and Hold Life",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/AttackEffects/ExpAttackEffect.cs#L14-L40"
+        },
+        {
+          "label": "Restore Life Levels",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/RestoreLevelScript.cs#L19-L36"
+        },
+        {
+          "label": "Potion binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/ItemFactories/PotionItemFactories/RestoreLifeLevelsPotionItemFactory.cs"
+        },
+        {
+          "label": "GamePack progression table",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/CthangbandGameConfiguration.cs#L9-L19"
+        }
+      ],
+      "source_files": [
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs",
+        "AngbandOS.Core/Scripts/RestoreLevelScript.cs",
+        "AngbandOS.GamePacks.Cthangband/ItemFactories/PotionItemFactories/RestoreLifeLevelsPotionItemFactory.cs",
+        "AngbandOS.GamePacks.Cthangband/CthangbandGameConfiguration.cs"
+      ],
+      "source_symbols": [
+        "CheckExperience",
+        "GainExperience",
+        "LoseExperience",
+        "monster death experience dispatch",
+        "spell first attempt",
+        "ExpAttackEffect.ApplyToPlayer",
+        "RestoreLevelScript.ExecuteEatOrQuaffScript",
+        "RestoreLifeLevelsPotionItemFactory.QuaffBindingTuple",
+        "RequiredExperiencePerLevel"
+      ],
+      "source_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "verified_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
+    },
+    {
+      "title": "Fighting",
+      "ledger_id": "gr/fighting",
+      "page_id": 1939,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+      "sources": [
+        {
+          "label": "Melee skill sources",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L3530-L3568"
+        },
+        {
+          "label": "Timed bonuses and stun",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L3571-L3597"
+        },
+        {
+          "label": "Skill progression",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L3772-L3780"
+        },
+        {
+          "label": "Fighting and damage display",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L389-L432"
+        },
+        {
+          "label": "Target-specific accuracy",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L9745-L9763"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
+    },
+    {
+      "title": "Fixed Artifacts",
+      "ledger_id": "gr/item-rarity",
+      "page_id": 2429,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2429&preview=true",
+      "sources": [
+        {
+          "label": "Fixed artifact identity and base kind",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/FixedArtifact.cs#L43-L66"
+        },
+        {
+          "label": "Creation tracking and class mapping",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1393-L1462"
+        },
+        {
+          "label": "Direct generation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3057-L3095"
+        },
+        {
+          "label": "Compatible conversion and enchantment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1473-L1586"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test."
+    },
+    {
+      "title": "Gods",
+      "ledger_id": "gr/gods",
+      "page_id": 2058,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+      "sources": [
+        {
+          "label": "Patron initialization, favor adjustment, and decay",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L15959-L16021"
+        },
+        {
+          "label": "Favor state and persistence",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Singletons/God.cs#L9-L64"
+        },
+        {
+          "label": "GamePack deity definitions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/Gods"
+        },
+        {
+          "label": "Temple command binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/StoreCommands/SacrificeStoreCommand.cs"
+        },
+        {
+          "label": "Sacrifice prompts, item removal, and feedback",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/SacrificeItemScript.cs"
+        },
+        {
+          "label": "Fatal-hit protection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L13053-L13118"
+        },
+        {
+          "label": "Life-drain protection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/AttackEffects/ExpAttackEffect.cs#L14-L40"
+        },
+        {
+          "label": "Highest-level reward gate",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L12506-L12538"
+        },
+        {
+          "label": "Separate reward handler",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Singletons/Patron.cs"
+        }
+      ],
+      "source_files": [
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/God.cs",
+        "AngbandOS.GamePacks.Cthangband/Gods",
+        "AngbandOS.GamePacks.Cthangband/StoreCommands/SacrificeStoreCommand.cs",
+        "AngbandOS.Core/Scripts/SacrificeItemScript.cs",
+        "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs",
+        "AngbandOS.Core/Singletons/Patron.cs"
+      ],
+      "source_symbols": [
+        "RefreshGods / AddFavor / DecayFavour",
+        "God.SaveGame / God.RestoreGame / AdjustedFavour",
+        "configured deity definitions",
+        "SacrificeStoreCommand",
+        "SacrificeItemScript.ExecuteStoreCommandScript",
+        "TakeHit",
+        "ExpAttackEffect.ApplyToPlayer",
+        "CheckExperience",
+        "Patron.GetReward"
+      ],
+      "source_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "verified_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
+    },
+    {
+      "title": "Haggling",
+      "ledger_id": "gr/haggling",
+      "page_id": 4062,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+      "sources": [
+        {
+          "label": "Buying and the fixed-price path",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L76-L106"
+        },
+        {
+          "label": "The purchase offer and accept prompt",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L196-L211"
+        },
+        {
+          "label": "The sale offer and shopkeeper purse cap",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Scripts/SellScript.cs#L176-L198"
+        },
+        {
+          "label": "Displayed prices and the F marker",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Models/Store.cs#L167-L183"
+        },
+        {
+          "label": "Price adjustments",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Models/Store.cs#L538-L605"
+        },
+        {
+          "label": "Price refresh after Charisma changes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Models/Store.cs#L627-L685"
+        },
+        {
+          "label": "Vanilla 4.2.6 buy and sell path",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/store.c#L1688-L1706"
+        },
+        {
+          "label": "Umoria counteroffers",
+          "url": "https://github.com/dungeons-of-moria/umoria/blob/3bf8abc4f76812810e59d738492c7b61fb8f1bb6/src/store.cpp#L398-L516"
+        }
+      ],
+      "source_commit_sha": "5492361c122c83088b45f0bc7673e8cc60bedfbc",
+      "verified_commit_sha": "5492361c122c83088b45f0bc7673e8cc60bedfbc",
+      "generated_date": "2026-12-18",
+      "verified_date": "2026-12-18",
+      "verification_scope": "Pinned source and QA draft, REST rendering, ordered index and sidebar readback. No browser gameplay or production deployment."
+    },
+    {
+      "title": "Help",
+      "ledger_id": "gr/help",
+      "page_id": 2050,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2050&preview=true",
+      "sources": [
+        {
+          "label": "Help overlay contents",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs#L17-L95"
+        },
+        {
+          "label": "Question-mark binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/CommandListGameCommand.cs"
+        },
+        {
+          "label": "Wait without pickup",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/StayGameCommand.cs"
+        },
+        {
+          "label": "Pickup request",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/StayAndPickupGameCommand.cs"
+        },
+        {
+          "label": "Normal Escape handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L10220-L10253"
+        },
+        {
+          "label": "Startup manual hook",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L10330-L10332"
+        }
+      ],
+      "source_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "verified_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
+    },
+    {
+      "title": "Hunger and Food",
+      "ledger_id": "gr/hunger-and-food",
+      "page_id": 1811,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1811&preview=true",
+      "sources": [
+        {
+          "label": "Eating, sustenance and item use",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/UniversalScripts/EatScript.cs#L14-L78"
+        },
+        {
+          "label": "Digestion, recovery and fainting",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L5894-L5958"
+        },
+        {
+          "label": "Hunger states and messages",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L12899-L13012"
+        },
+        {
+          "label": "Speed and gorging",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L3425-L3435"
+        }
+      ],
+      "source_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "verified_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Referenced AngbandOS engine paths inspected at pinned dev revision; no runtime test in this batch."
+    },
+    {
+      "title": "Input",
+      "ledger_id": "gr/input",
+      "page_id": 2051,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2051&preview=true",
+      "sources": [
+        {
+          "label": "Text input and cancellation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L1395-L1458"
+        },
+        {
+          "label": "Command entry, count and mappings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L10220-L10325"
+        },
+        {
+          "label": "Browser focus and keyboard translation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L75-L162"
+        }
+      ],
+      "source_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "verified_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
+    },
+    {
+      "title": "Inscriptions",
+      "ledger_id": "gr/inscriptions",
+      "page_id": 1979,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1979&preview=true",
+      "sources": [
+        {
+          "label": "Inscription save and restore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L21-L60"
+        },
+        {
+          "label": "Stack compatibility",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L973-L991"
+        },
+        {
+          "label": "Description labels",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1032-L1068"
+        },
+        {
+          "label": "Automatic sensing note",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Scripts/SenseInventoryScript.cs#L38-L80"
+        },
+        {
+          "label": "Curse removal note",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L178-L190"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned engine scripts, allocation, and item model inspected. QA draft and scoped indexes read back; no signed-in browser, gameplay, or production test."
+    },
+    {
+      "title": "Inventory",
+      "ledger_id": "gr/inventory",
+      "page_id": 1927,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1927&preview=true",
+      "sources": [
+        {
+          "label": "Pack capacity and merge order",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L13228-L13300"
+        },
+        {
+          "label": "Overflow handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L5644-L5659"
+        },
+        {
+          "label": "Gold and ordinary pickup",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L8601-L8647"
+        },
+        {
+          "label": "Weight and speed",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L3427-L3436"
+        },
+        {
+          "label": "Item carrying check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Models/Item.cs#L543-L562"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication."
+    },
+    {
+      "title": "Item Identification",
+      "ledger_id": "gr/item-identification",
+      "page_id": 1963,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1963&preview=true",
+      "sources": [
+        {
+          "label": "Standard identification",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/IdentifyItemScript.cs#L30-L67"
+        },
+        {
+          "label": "Full identification",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/IdentifyItemFullyScript.cs#L18-L60"
+        },
+        {
+          "label": "Item Attributes display",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L1172-L1213"
+        },
+        {
+          "label": "Scroll reading and consumption",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/UniversalScripts/ReadScrollScript.cs#L54-L83"
+        },
+        {
+          "label": "Review learned attributes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/UniversalScripts/ExamineScript.cs#L17-L43"
+        }
+      ],
+      "source_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "verified_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned engine scripts and item model checked; drafts and scoped navigation read back. No live gameplay, authenticated browser display, or production validation."
+    },
+    {
+      "title": "Item Knowledge",
+      "ledger_id": "gr/item-knowledge",
+      "page_id": 1962,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1962&preview=true",
+      "sources": [
+        {
+          "label": "Individual knowledge and Easy Know",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L1215-L1227"
+        },
+        {
+          "label": "Sensing quality",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/SenseInventoryScript.cs#L25-L82"
+        },
+        {
+          "label": "Known and effective gear",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Game.cs#L3297-L3321"
+        },
+        {
+          "label": "Unknown-item display rules",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs#L114-L126"
+        },
+        {
+          "label": "Examine",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/UniversalScripts/ExamineScript.cs#L17-L43"
+        }
+      ],
+      "source_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "verified_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned engine scripts and item model checked; drafts and scoped navigation read back. No live gameplay, authenticated browser display, or production validation."
+    },
+    {
+      "title": "Items",
+      "ledger_id": "gr/items",
+      "page_id": 1981,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/items/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1981&preview=true",
+      "sources": [
+        {
+          "label": "Individual item state",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L15-L56"
+        },
+        {
+          "label": "Kind-defined operations",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L236-L269"
+        },
+        {
+          "label": "Equipment and pack attributes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3290-L3330"
+        },
+        {
+          "label": "Lantern refill",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Scripts/RefillLightSourceFromFlaskScript.cs#L15-L53"
+        },
+        {
+          "label": "Eating and nutrition",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Scripts/UniversalScripts/EatScript.cs#L17-L73"
+        },
+        {
+          "label": "Base-kind allocation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L5482-L5540"
+        },
+        {
+          "label": "Item generation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3055-L3122"
+        },
+        {
+          "label": "Floor placement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L14162-L14190"
+        },
+        {
+          "label": "Shop stock",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Store.cs#L245-L301"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned engine scripts, allocation, and item model inspected. QA draft and scoped indexes read back; no signed-in browser, gameplay, or production test."
+    },
+    {
+      "title": "Light and Darkness",
+      "ledger_id": "gr/light-and-darkness",
+      "page_id": 1949,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1949&preview=true",
+      "sources": [
+        {
+          "label": "Equipment light and glow",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/FlaggedActions/UpdateTorchRadiusFlaggedAction.cs#L29-L58"
+        },
+        {
+          "label": "Light around the player",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/FlaggedActions/UpdateLightFlaggedAction.cs#L18-L96"
+        },
+        {
+          "label": "Fuel use and warnings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/EquipmentInventoryContainers/LightsourceEquipmentInventoryContainer.cs#L29-L69"
+        },
+        {
+          "label": "Lantern fuel filter",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.GamePacks.Cthangband/ItemFilters/LanternFuelItemFilter.cs#L9-L15"
+        },
+        {
+          "label": "Lantern refill",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Scripts/RefillLightSourceFromFlaskScript.cs#L15-L53"
+        },
+        {
+          "label": "Torch refill",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Scripts/RefillLightSourceFromTorchScript.cs#L15-L54"
+        },
+        {
+          "label": "Town daylight",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L5771-L5805"
+        }
+      ],
+      "source_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "verified_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
+    },
+    {
+      "title": "Line of Sight / LOS",
+      "ledger_id": "gr/line-of-sight",
+      "page_id": 1950,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1950&preview=true",
+      "sources": [
+        {
+          "label": "Terrain line traversal",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L13840-L14005"
+        },
+        {
+          "label": "Terrain sight-blocking property",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L14365-L14369"
+        },
+        {
+          "label": "Sight and projectile tests",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L14205-L14256"
+        },
+        {
+          "label": "Monster targetability",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L11796-L11814"
+        }
+      ],
+      "source_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "verified_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
+    },
+    {
+      "title": "Magical Devices",
+      "ledger_id": "gr/magical-devices",
+      "page_id": 2020,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2020&preview=true",
+      "sources": [
+        {
+          "label": "Wand aim and skill check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Scripts/UniversalScripts/AimWandScript.cs#L21-L57"
+        },
+        {
+          "label": "Wand charge and channeling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Scripts/UniversalScripts/AimWandScript.cs#L55-L92"
+        },
+        {
+          "label": "Staff skill, charges, use and channeling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Scripts/UniversalScripts/UseStaffScript.cs#L28-L96"
+        },
+        {
+          "label": "Rod aiming and cooldown",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Scripts/ZapRodScript.cs#L63-L138"
+        },
+        {
+          "label": "Mana debit",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L8220-L8251"
+        },
+        {
+          "label": "Staff example in checked GamePack",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.GamePacks.Cthangband/ItemFactories/StaffItemFactories/CureLightWoundsStaffItemFactory.cs"
+        }
+      ],
+      "source_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "verified_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and relevant GamePack configuration checked; exact QA body and scoped navigation read back. No signed-in browser or live gameplay test."
+    },
+    {
+      "title": "Map Knowledge",
+      "ledger_id": "gr/map-knowledge",
+      "page_id": 1880,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1880&preview=true",
+      "sources": [
+        {
+          "label": "Observation, object notice, and remembered terrain",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Game.cs#L14047-L14093"
+        },
+        {
+          "label": "Zoomed-out map display priority",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs#L85-L119"
+        },
+        {
+          "label": "Fresh level grid",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L2779-L2811"
+        }
+      ],
+      "source_commit_sha": "8e8bd9af72cc589df2c1329461df48bc36fdfa7a",
+      "verified_commit_sha": "8e8bd9af72cc589df2c1329461df48bc36fdfa7a",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Inspected relevant pinned dev engine and display paths. No new runtime test; no formulas published."
+    },
+    {
+      "title": "Melee Combat",
+      "ledger_id": "gr/melee",
+      "page_id": 1941,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1941&preview=true",
+      "sources": [
+        {
+          "label": "Attack gates and blows",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8708-L8784"
+        },
+        {
+          "label": "Weapon damage and martial arts",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8784-L8917"
+        },
+        {
+          "label": "Contact and extra attacks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8918-L8933"
+        },
+        {
+          "label": "Natural attack follow-through",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L9022-L9035"
+        },
+        {
+          "label": "Accuracy check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L9745-L9763"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
+    },
+    {
+      "title": "Messages and Notifications",
+      "ledger_id": "gr/messages-and-notifications",
+      "page_id": 2049,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2049&preview=true",
+      "sources": [
+        {
+          "label": "Message line and continuation prompt",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Singletons/GameMessageWidget.cs#L69-L128"
+        },
+        {
+          "label": "Message aggregation and trimming",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L2565-L2649"
+        },
+        {
+          "label": "Message recall controls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/MessagesScript.cs#L17-L88"
+        },
+        {
+          "label": "Single-message command",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/MessageOneGameCommand.cs"
+        },
+        {
+          "label": "Recall command binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/MessagesGameCommand.cs"
+        },
+        {
+          "label": "Saved history fields",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L322-L325"
+        },
+        {
+          "label": "Web history paging",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L2502-L2562"
+        },
+        {
+          "label": "Web message subscription",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Web/Hubs/GameMessagesHub/GameMessagesHub.cs#L26-L45"
+        }
+      ],
+      "source_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "verified_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
+    },
+    {
+      "title": "Monster Behavior",
+      "ledger_id": "gr/monster-behavior",
+      "page_id": 2003,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2003&preview=true",
+      "sources": [
+        {
+          "label": "Readiness and awareness",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L9919-L9993"
+        },
+        {
+          "label": "Sleep and waking",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L633-L691"
+        },
+        {
+          "label": "Erratic movement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L847-L885"
+        },
+        {
+          "label": "Doors and walls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L956-L1039"
+        },
+        {
+          "label": "Cornered monsters",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L1323-L1333"
+        },
+        {
+          "label": "Spell selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L3209-L3250"
+        }
+      ],
+      "source_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "verified_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev implementation and relevant equipment configuration checked; exact QA bodies and scoped navigation read back. No signed-in browser, live gameplay or production verification."
+    },
+    {
+      "title": "Monster Drops",
+      "ledger_id": "gr/monster-drops",
+      "page_id": 2004,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2004&preview=true",
+      "sources": [
+        {
+          "label": "Carried property and generated reward counts",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L4834-L4928"
+        },
+        {
+          "label": "Generation and observed lore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L4929-L4964"
+        },
+        {
+          "label": "Clone flag",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L15165-L15183"
+        },
+        {
+          "label": "Normal summon placement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L15452-L15496"
+        }
+      ],
+      "source_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "verified_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev implementation and relevant equipment configuration checked; exact QA bodies and scoped navigation read back. No signed-in browser, live gameplay or production verification."
+    },
+    {
+      "title": "Monster Knowledge",
+      "ledger_id": "gr/monster-knowledge",
+      "page_id": 2005,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2005&preview=true",
+      "sources": [
+        {
+          "label": "Visible-monster look and recall",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L11885-L11923"
+        },
+        {
+          "label": "Lore storage and restore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/MonsterKnowledge.cs#L32-L94"
+        },
+        {
+          "label": "Race saves lore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Singletons/MonsterRace.cs#L11-L25"
+        },
+        {
+          "label": "Race restores lore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Singletons/MonsterRace.cs#L544-L554"
+        },
+        {
+          "label": "Lore observation when waking",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L655-L683"
+        },
+        {
+          "label": "Treasure description",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/MonsterKnowledge.cs#L810-L861"
+        }
+      ],
+      "source_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "verified_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev implementation and relevant equipment configuration checked; exact QA bodies and scoped navigation read back. No signed-in browser, live gameplay or production verification."
+    },
+    {
+      "title": "Movement",
+      "ledger_id": "gr/movement",
+      "page_id": 1868,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1868&preview=true",
+      "sources": [
+        {
+          "label": "Movement, enemy contact, and auto-disarm",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8285-L8356"
+        },
+        {
+          "label": "Terrain obstruction checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8356-L8528"
+        },
+        {
+          "label": "What happens after entering a square",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8549-L8592"
+        }
+      ],
+      "source_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "verified_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Checked current cited engine paths at pinned dev revision. No runtime test for movement, running, or traps in this batch; no unapproved formulas."
+    },
+    {
+      "title": "Mutations and Racial Powers",
+      "ledger_id": "gr/mutations-and-racial-powers",
+      "page_id": 2057,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2057&preview=true",
+      "sources": [
+        {
+          "label": "Powers command binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/GameCommands/MutantPowerGameCommand.cs"
+        },
+        {
+          "label": "Menu, filtering, and selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs"
+        },
+        {
+          "label": "Race and class precedence",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/UseRacialPowerScript.cs#L9-L28"
+        },
+        {
+          "label": "Dwarf configuration and detection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/Races/DwarfRace.cs"
+        },
+        {
+          "label": "Dwarf effect",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/DwarfRacialPowerScript.cs"
+        },
+        {
+          "label": "Concentration, cost, and turn",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L7809-L7876"
+        },
+        {
+          "label": "Mutation acquisition and passive effects",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L1179-L1233"
+        },
+        {
+          "label": "Initial player mutation gate",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L5590-L5597"
+        },
+        {
+          "label": "Random mutation selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/GainMutationScript.cs#L20-L49"
+        },
+        {
+          "label": "Blink",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Mutations/ActiveMutations/BlinkActiveMutation.cs"
+        },
+        {
+          "label": "Albino",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Mutations/PassiveMutations/AlbinoPassiveMutation.cs"
+        },
+        {
+          "label": "Random Speed world binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/ItemEnhancements/SpeedFluxRandomMutationItemEnhancement.cs"
+        }
+      ],
+      "source_files": [
+        "AngbandOS.GamePacks.Cthangband/GameCommands/MutantPowerGameCommand.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs",
+        "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+        "AngbandOS.GamePacks.Cthangband/Races/DwarfRace.cs",
+        "AngbandOS.Core/Scripts/DwarfRacialPowerScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/GainMutationScript.cs",
+        "AngbandOS.Core/Mutations/ActiveMutations/BlinkActiveMutation.cs",
+        "AngbandOS.Core/Mutations/PassiveMutations/AlbinoPassiveMutation.cs",
+        "AngbandOS.GamePacks.Cthangband/ItemEnhancements/SpeedFluxRandomMutationItemEnhancement.cs"
+      ],
+      "source_symbols": [
+        "MutantPowerGameCommand.KeyChar",
+        "MutantPowerScript.ExecuteScript",
+        "UseRacialPowerScript.ExecuteScript",
+        "DwarfRace.RacialPowerDescriptionBindings",
+        "DwarfRacialPowerScript.ExecuteScript",
+        "CheckIfRacialPowerWorks",
+        "GainMutation / GetMutationsAttributeSet",
+        "ProcessPlayer",
+        "GainMutationScript.ExecuteScript",
+        "BlinkActiveMutation.ActivationBinding",
+        "AlbinoPassiveMutation",
+        "SpeedFluxRandomMutationItemEnhancement"
+      ],
+      "source_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "verified_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
+    },
+    {
+      "title": "Perception",
+      "ledger_id": "gr/perception",
+      "page_id": 1894,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1894&preview=true",
+      "sources": [
+        {
+          "label": "Passive perception trigger",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L1080-L1087"
+        },
+        {
+          "label": "Moving and Search Mode",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L8564-L8571"
+        },
+        {
+          "label": "Search checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs#L20-L82"
+        },
+        {
+          "label": "Monster awareness gates",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L9965-L9987"
+        }
+      ],
+      "source_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "verified_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned dev source, cited engine and command paths; no runtime test or formulas."
+    },
+    {
+      "title": "Quests",
+      "ledger_id": "gr/quests",
+      "page_id": 2033,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2033&preview=true",
+      "sources": [
+        {
+          "label": "Configured and random quest assignment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L12207-L12311"
+        },
+        {
+          "label": "Discovery on entry",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L5390-L5397"
+        },
+        {
+          "label": "Progress and discovery messages",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L12313-L12352"
+        },
+        {
+          "label": "Journal description",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Quest.cs#L38-L90"
+        },
+        {
+          "label": "Guardian counts and rewards",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L4915-L4928"
+        },
+        {
+          "label": "Stairs and victory",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L4965-L4997"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
+    },
+    {
+      "title": "Races",
+      "ledger_id": "gr/races",
+      "page_id": 1926,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1926&preview=true",
+      "sources": [
+        {
+          "label": "Level-gated racial enhancements",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Singletons/Race.cs#L51-L66"
+        },
+        {
+          "label": "Race-specific sustenance",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Singletons/Race.cs#L144-L167"
+        },
+        {
+          "label": "Birth race record",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L4193-L4203"
+        },
+        {
+          "label": "Current race changes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L12457-L12467"
+        },
+        {
+          "label": "Outfit criteria",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L3989-L4061"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication."
+    },
+    {
+      "title": "Random Artifacts",
+      "ledger_id": "gr/item-generation",
+      "page_id": 2430,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2430&preview=true",
+      "sources": [
+        {
+          "label": "Artifact identity",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L665-L677"
+        },
+        {
+          "label": "Conversion, naming, and identification",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1598-L1633"
+        },
+        {
+          "label": "Generated attributes and theme",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemFactory.cs#L967-L1004"
+        },
+        {
+          "label": "Possible drawbacks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemFactory.cs#L1180-L1210"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test."
+    },
+    {
+      "title": "Resistance",
+      "ledger_id": "gr/resistance",
+      "page_id": 2021,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2021&preview=true",
+      "sources": [
+        {
+          "label": "Resistance and immunity flags",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L3358-L3392"
+        },
+        {
+          "label": "Acid damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L6159-L6191"
+        },
+        {
+          "label": "Cold damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L6367-L6395"
+        },
+        {
+          "label": "Lightning damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L6912-L6940"
+        },
+        {
+          "label": "Fire damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L7098-L7126"
+        },
+        {
+          "label": "Poison on melee impact",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/AttackEffects/PoisonAttackEffect.cs#L14-L32"
+        }
+      ],
+      "source_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "verified_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and relevant GamePack configuration checked; exact QA body and scoped navigation read back. No signed-in browser or live gameplay test."
+    },
+    {
+      "title": "Resting and Recovery",
+      "ledger_id": "gr/resting-and-recovery",
+      "page_id": 1895,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1895&preview=true",
+      "sources": [
+        {
+          "label": "Rest choices",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Scripts/GameCommandScripts/RestInPlaceScript.cs#L23-L70"
+        },
+        {
+          "label": "Rest completion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L5608-L5627"
+        },
+        {
+          "label": "Mana and health paths",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L5951-L6003"
+        },
+        {
+          "label": "Disturbance rules",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L4433-L4454"
+        }
+      ],
+      "source_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "verified_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned dev source, cited engine and command paths; no runtime test or formulas."
+    },
+    {
+      "title": "Running",
+      "ledger_id": "gr/running",
+      "page_id": 1867,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1867&preview=true",
+      "sources": [
+        {
+          "label": "Start, continue, and charge a running step",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L9115-L9148"
+        },
+        {
+          "label": "Navigation and reasons to stop",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L2804-L2928"
+        },
+        {
+          "label": "Detection-boundary stop",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8531-L8547"
+        }
+      ],
+      "source_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "verified_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Checked current cited engine paths at pinned dev revision. No runtime test for movement, running, or traps in this batch; no unapproved formulas."
+    },
+    {
+      "title": "Save and Restore",
+      "ledger_id": "gr/save-and-restore",
+      "page_id": 1782,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verified_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verification_scope": "checked cited current implementation; save runtime check is earlier same-build evidence",
+      "verified_date": "2026-12-16",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1782&preview=true",
+      "sources": [
+        {
+          "label": "Save and Quit menu",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L10221-L10243"
+        },
+        {
+          "label": "Snapshot and replay entry points",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/GameServer.cs#L199-L226"
+        },
+        {
+          "label": "Saved-object references",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/GameStateBag/RestoreGameState.cs#L374-L412"
+        },
+        {
+          "label": "Same-build runtime verification",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/wiki/research/reports/implementation-verification-39.md"
+        }
+      ]
+    },
+    {
+      "title": "Saving Throws",
+      "ledger_id": "gr/saving-throws",
+      "page_id": 2018,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2018&preview=true",
+      "sources": [
+        {
+          "label": "Saving Throw assembly",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L3406-L3409"
+        },
+        {
+          "label": "Nexus effect branches",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L6325-L6363"
+        },
+        {
+          "label": "Free Action and save after melee impact",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/AttackEffects/ParalyzeAttackEffect.cs#L14-L36"
+        },
+        {
+          "label": "Blind melee resistance",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/AttackEffects/BlindAttackEffect.cs#L14-L26"
+        }
+      ],
+      "source_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "verified_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and relevant GamePack configuration checked; exact QA body and scoped navigation read back. No signed-in browser or live gameplay test."
+    },
+    {
+      "title": "Scent",
+      "ledger_id": "gr/scent",
+      "page_id": 1952,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1952&preview=true",
+      "sources": [
+        {
+          "label": "Terrain and scent propagation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/FlaggedActions/UpdateScentFlaggedAction.cs#L31-L100"
+        },
+        {
+          "label": "Notice and processing gate",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L9961-L9988"
+        },
+        {
+          "label": "Scent avoidance helper",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Models/Monster.cs#L2470-L2530"
+        },
+        {
+          "label": "Scent pursuit helper",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Models/Monster.cs#L2537-L2596"
+        },
+        {
+          "label": "Smell Monsters power",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Scripts/SmellMonstersMutationScript.cs#L9-L17"
+        }
+      ],
+      "source_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "verified_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
+    },
+    {
+      "title": "Searching",
+      "ledger_id": "gr/searching",
+      "page_id": 1809,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1809&preview=true",
+      "sources": [
+        {
+          "label": "The Search action, penalties, and discoveries",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs#L16-L83"
+        },
+        {
+          "label": "Search while moving",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L8548-L8574"
+        },
+        {
+          "label": "Toggle Search Mode",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/UniversalScripts/ToggleSearchScript.cs#L15-L23"
+        },
+        {
+          "label": "Speed penalty",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L3425-L3435"
+        }
+      ],
+      "source_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "verified_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Referenced AngbandOS engine paths inspected at pinned dev revision; no runtime test in this batch."
+    },
+    {
+      "title": "Shooting",
+      "ledger_id": "gr/shooting",
+      "page_id": 1748,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
+      "verified_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
+      "verification_scope": "checked cited implementation; not runtime tested in this batch",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+      "sources": [
+        {
+          "label": "Firing, ammunition selection, aiming and energy",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs#L19-L76"
+        },
+        {
+          "label": "Shot impacts and final landing",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs#L125-L189"
+        },
+        {
+          "label": "Ammunition eligibility",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/GetItemProperties/CanBeFiredBooleanGetItemProperty.cs#L15-L22"
+        }
+      ]
+    },
+    {
+      "title": "Speed",
+      "ledger_id": "gr/speed",
+      "page_id": 1881,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1881&preview=true",
+      "sources": [
+        {
+          "label": "Effective and visible speed",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Game.cs#L3424-L3442"
+        },
+        {
+          "label": "Energy scheduling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Game.cs#L5598-L5606"
+        },
+        {
+          "label": "Fast and Slow display",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/FlaggedActions/RedrawSpeedFlaggedAction.cs#L14-L34"
+        },
+        {
+          "label": "Default energy configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L998-L1023"
+        }
+      ],
+      "source_commit_sha": "8e8bd9af72cc589df2c1329461df48bc36fdfa7a",
+      "verified_commit_sha": "8e8bd9af72cc589df2c1329461df48bc36fdfa7a",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Inspected relevant pinned dev engine and display paths. No new runtime test; no formulas published."
+    },
+    {
+      "title": "Stealth",
+      "ledger_id": "gr/stealth",
+      "page_id": 2006,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2006&preview=true",
+      "sources": [
+        {
+          "label": "Character and equipment attributes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L3266-L3329"
+        },
+        {
+          "label": "Stealth bounds",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L3413-L3422"
+        },
+        {
+          "label": "Noise and awareness filters",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L9919-L9993"
+        },
+        {
+          "label": "Sleep and aggravation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L633-L690"
+        },
+        {
+          "label": "Boots configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.GamePacks.Cthangband/ItemEnhancements/BootsOfStealthItemEnhancement.cs"
+        },
+        {
+          "label": "Ring configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.GamePacks.Cthangband/ItemEnhancements/AggravateMonsterRingItemFactoryItemEnhancement.cs"
+        }
+      ],
+      "source_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "verified_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev implementation and relevant equipment configuration checked; exact QA bodies and scoped navigation read back. No signed-in browser, live gameplay or production verification."
+    },
+    {
+      "title": "Stores",
+      "ledger_id": "gr/stores",
+      "page_id": 2035,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2035&preview=true",
+      "sources": [
+        {
+          "label": "Entering and locked doors",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/UniversalScripts/EnterStoreScript.cs#L17-L40"
+        },
+        {
+          "label": "Checkout, gold and pack checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L58-L150"
+        },
+        {
+          "label": "Sale and transfer",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/SellScript.cs#L78-L155"
+        },
+        {
+          "label": "Store-generated items",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Store.cs#L245-L301"
+        },
+        {
+          "label": "Stock maintenance",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Store.cs#L738-L801"
+        },
+        {
+          "label": "Midnight scheduling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L5806-L5817"
+        },
+        {
+          "label": "Configured home",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.GamePacks.Cthangband/StoreFactories/HomeStoreFactory.cs"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
+    },
+    {
+      "title": "Sums of Products",
+      "ledger_id": null,
+      "page_id": 2726,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2726&preview=true",
+      "sources": [
+        {
+          "label": "Conditional evaluator: grouping, polarity, and any matching group",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Singletons/Conditional.cs#L83-L106"
+        },
+        {
+          "label": "Conditional scripts and widgets",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Singletons/ConditionalScript.cs#L71-L103"
+        },
+        {
+          "label": "Widget selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Singletons/ConditionalWidget.cs#L83-L102"
+        },
+        {
+          "label": "Game expression language",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs#L19-L48"
+        },
+        {
+          "label": "Dice-roll evaluation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Expressions/DiceRollInfixExpression.cs#L25-L65"
+        },
+        {
+          "label": "Boolean truth tables and normal forms (Cornell University)",
+          "url": "https://www.cs.cornell.edu/courses/cs3410/2025fa/lectures/06_laeufer.pdf#page=63"
+        },
+        {
+          "label": "Polynomial multiplication (OpenStax)",
+          "url": "https://openstax.org/books/college-algebra/pages/1-4-polynomials"
+        }
+      ],
+      "source_commit_sha": "783e3556f4f764870a3b7d973f79609563937b37",
+      "verified_commit_sha": "783e3556f4f764870a3b7d973f79609563937b37",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "New topic outside the original verification ledger; pinned source inspection and independent Boolean/arithmetic references. No runtime tests or specific game formulas."
+    },
+    {
+      "title": "Targeting",
+      "ledger_id": "gr/targeting",
+      "page_id": 1762,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "slug": "targeting",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
+      "source_commit_sha": "58af7658c87c243fd412151491832c09669ab56c",
+      "verified_commit_sha": "58af7658c87c243fd412151491832c09669ab56c",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Core source paths inspected; no runtime test. Reused same QA draft ID from Web and confirmed reparenting.",
+      "sources": [
+        {
+          "label": "Aim prompt, reuse and confusion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L11533-L11592"
+        },
+        {
+          "label": "Target selection and cancellation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L11595-L11691"
+        },
+        {
+          "label": "Monster eligibility",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L11796-L11815"
+        }
+      ]
+    },
+    {
+      "title": "Terrain",
+      "ledger_id": "gr/terrain",
+      "page_id": 1989,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1989&preview=true",
+      "sources": [
+        {
+          "label": "Current feature and background",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/GridTile.cs#L19-L47"
+        },
+        {
+          "label": "Passability and occupancy",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L13805-L13813"
+        },
+        {
+          "label": "Attack path and terrain reversion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L14238-L14277"
+        },
+        {
+          "label": "Sight blocking",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L14365-L14368"
+        },
+        {
+          "label": "Ordinary wall configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.GamePacks.Cthangband/Tiles/WallBasicTile.cs"
+        },
+        {
+          "label": "Permanent wall configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.GamePacks.Cthangband/Tiles/WallPermentSolidTile.cs"
+        }
+      ],
+      "source_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
+    },
+    {
+      "title": "Timed Effects",
+      "ledger_id": "gr/timed-effects",
+      "page_id": 2019,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2019&preview=true",
+      "sources": [
+        {
+          "label": "Timer transitions and periodic countdown",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Singletons/Timer.cs#L89-L199"
+        },
+        {
+          "label": "World timer dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L5985-L6015"
+        },
+        {
+          "label": "Haste messages",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Timers/HasteTimer.cs#L11-L24"
+        },
+        {
+          "label": "Poison recovery",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Timers/PoisoningTimer.cs#L11-L28"
+        },
+        {
+          "label": "Bleeding severity and recovery",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Timers/BleedingTimer.cs#L11-L121"
+        }
+      ],
+      "source_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "verified_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and relevant GamePack configuration checked; exact QA body and scoped navigation read back. No signed-in browser or live gameplay test."
+    },
+    {
+      "title": "Towns",
+      "ledger_id": "gr/towns",
+      "page_id": 2034,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+      "sources": [
+        {
+          "label": "Surface setup and town positions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L5150-L5195"
+        },
+        {
+          "label": "Town facilities and linked dungeon",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Singletons/Town.cs#L95-L132"
+        },
+        {
+          "label": "Shop entrance",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/UniversalScripts/EnterStoreScript.cs#L17-L40"
+        },
+        {
+          "label": "Walking across a town boundary",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L8469-L8509"
+        },
+        {
+          "label": "Explicit relocation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L16140-L16149"
+        },
+        {
+          "label": "Ulthar example",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.GamePacks.Cthangband/Towns/UltharTown.cs"
+        },
+        {
+          "label": "Nir example",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.GamePacks.Cthangband/Towns/NirTown.cs"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
+    },
+    {
+      "title": "Traps",
+      "ledger_id": "gr/traps",
+      "page_id": 1866,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/traps/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+      "sources": [
+        {
+          "label": "Panel detection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L6593-L6619"
+        },
+        {
+          "label": "Disarm attempt and outcomes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8168-L8205"
+        },
+        {
+          "label": "Discovering and triggering traps while moving",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8574-L8592"
+        },
+        {
+          "label": "Native AngbandOS trap selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L14100-L14138"
+        },
+        {
+          "label": "Trap door and Feather Fall",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Scripts/TrapDoorScript.cs#L28-L58"
+        }
+      ],
+      "source_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "verified_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Checked current cited engine paths at pinned dev revision. No runtime test for movement, running, or traps in this batch; no unapproved formulas.",
+      "qa_sidebar_replacement_verified": true
+    },
+    {
+      "title": "Turn Scheduling and Energy",
+      "ledger_id": "gr/turn-scheduling-and-energy",
+      "page_id": 1784,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verified_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verification_scope": "checked cited current implementation; save runtime check is earlier same-build evidence",
+      "verified_date": "2026-12-16",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+      "sources": [
+        {
+          "label": "The main player, monster, and world cycle",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L5427-L5470"
+        },
+        {
+          "label": "Player energy and command loop",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L5590-L5700"
+        },
+        {
+          "label": "Monster scheduling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L9919-L9989"
+        },
+        {
+          "label": "Shooting's energy cost",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs#L56-L75"
+        }
+      ]
+    },
+    {
+      "title": "Visibility",
+      "ledger_id": "gr/visibility",
+      "page_id": 1951,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+      "sources": [
+        {
+          "label": "Current tile sight and projectile reach",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L14205-L14256"
+        },
+        {
+          "label": "Monster targeting checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L11796-L11814"
+        },
+        {
+          "label": "Personal lighting",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/FlaggedActions/UpdateLightFlaggedAction.cs#L18-L96"
+        }
+      ],
+      "source_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "verified_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
+    },
+    {
+      "title": "Wilderness",
+      "ledger_id": "gr/wilderness",
+      "page_id": 2036,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+      "sources": [
+        {
+          "label": "World setup and terrain regions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L5133-L5150"
+        },
+        {
+          "label": "Surface edge generation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L2581-L2607"
+        },
+        {
+          "label": "Movement and border gate",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L8347-L8425"
+        },
+        {
+          "label": "Region crossing and arrival",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L8469-L8509"
+        },
+        {
+          "label": "Island legend and quest colors",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L4359-L4426"
+        },
+        {
+          "label": "Map selection and cursor",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs#L21-L50"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
+    }
+  ],
+  "editorial_direction": "Marc’s later correction (Sentinel_e036df99d26c8191b9d7b9a75794f958) controls Game Reference: use AngbandOS dev source code and relevant configuration as authority for all mechanics; the earlier corpus/1I ledger are evidence maps and checkpoints, not a substitute for current-code verification. Do the research needed to document as much as possible: cross-check normal and edge paths, player-observable behavior and default vs configurable values; do not publish unapproved formulas. The section should read like a book: give it a guided reading path alongside the approved alphabetical reference index, with coherent chapter prose, useful examples, transitions/related topics and links between chapters. Do not treat a thin reference stub as complete.",
+  "index_presentation": {
+    "canonical_sidebar": "alphabetical, preserve stable titles and URLs",
+    "book_path": [
+      "The character",
+      "Exploring the dungeon",
+      "Time and movement",
+      "Combat and targeting",
+      "Magic and powers",
+      "Equipment and knowledge",
+      "Survival, economy, and saving"
+    ],
+    "note": "Group the eventual guided path using actual approved chapter titles; cross-link without creating duplicate articles."
+  },
+  "batch_1": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1748,
+      1745
+    ]
+  },
+  "batch_2": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1784,
+      1782,
+      1781
+    ]
+  },
+  "batch_3": {
+    "scope": "Exploring the dungeon reading path: Searching, Doors, Hunger and Food",
+    "page_ids": [
+      1809,
+      1811,
+      1810
+    ],
+    "verification": "Exact draft, index, and scoped sidebar readback; original legacy links preserved. No signed-in browser visual check."
+  },
+  "web_scope_correction": {
+    "added_scope": "Commands",
+    "reclassified": "Targeting",
+    "approved_count": 69,
+    "linked_article_count": 27
+  },
+  "batch_4": {
+    "scope": "Movement, Running, Traps",
+    "page_ids": [
+      1868,
+      1867,
+      1866
+    ],
+    "verification": "Verified QA draft bodies, index links, and scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "batch_5": {
+    "scope": "Speed, Map Knowledge",
+    "page_ids": [
+      1881,
+      1880
+    ],
+    "verification": "QA draft bodies, index and scoped sidebar verified in WordPress; no visual browser check or production change."
+  },
+  "batch_6": {
+    "scope": "Disarming, Perception, Resting and Recovery",
+    "page_ids": [
+      1893,
+      1894,
+      1895
+    ],
+    "verification": "Read back complete QA draft bodies, index, scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "batch_7": {
+    "scope": "Ability Scores, Attributes, Abilities, Casting",
+    "page_ids": [
+      1909,
+      1911,
+      1910,
+      1912
+    ],
+    "verification": "QA drafts and scoped navigation read back. No production or genealogy artwork changes; no signed-in browser visual check."
+  },
+  "batch_8": {
+    "scope": "Character Creation, Character Classes, Races, Inventory, Equipment",
+    "page_ids": [
+      1925,
+      1924,
+      1926,
+      1927,
+      1928
+    ],
+    "verification": "QA bodies, cross-links, and scoped navigation read back. No signed-in browser check or production change."
+  },
+  "batch_9": {
+    "scope": "Combat, Melee, Fighting, Armor and Damage",
+    "page_ids": [
+      1942,
+      1941,
+      1939,
+      1940,
+      1938
+    ],
+    "verification": "Pinned implementation checked; added Fighting up close reading path and verified both QA indexes. No runtime or signed-in browser test."
+  },
+  "batch_10": {
+    "scope": "Light and Darkness, Line of Sight, Visibility and Scent",
+    "page_ids": [
+      1949,
+      1950,
+      1951,
+      1952
+    ],
+    "verification": "Verified implementation sources, scoped indexes, and Seeing and being noticed reading path. No runtime or signed-in browser test."
+  },
+  "batch_11": {
+    "scope": "Item Knowledge, Item Identification, Cursed Items and Item Enhancements",
+    "page_ids": [
+      1962,
+      1963,
+      1965,
+      1964
+    ],
+    "verification": "Pinned implementation checked and Recognizing and improving gear reading path verified in QA."
+  },
+  "batch_12": {
+    "scope": "Items, Item Generation, Item Rarity and Inscriptions",
+    "page_ids": [
+      1981,
+      1980,
+      1978,
+      1979
+    ],
+    "verification": "New Items draft verified before redirecting the QA index and sidebar link; legacy page not edited. Added Where items come from guided path."
+  },
+  "batch_13": {
+    "scope": "Dungeon Generation and Layout, Dungeon Feelings, Terrain, Digging and Mining",
+    "page_ids": [
+      1991,
+      1990,
+      1989,
+      1988
+    ],
+    "verification": "Pinned implementation and selected GamePack terrain checked; all four drafts and both scoped QA indexes read back exactly. Added Reading the dungeon itself guided path. Replaced QA navigation pointer for Digging and Mining without editing the legacy page.",
+    "source_revision": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+    "notes": [
+      "Pillar-specific tunneling is supported in the engine, but the checked GamePack PillarTile does not set IsPillar; no promise about pillar tunneling in the draft.",
+      "The archived meagre message spelling is still present in current source. Article paraphrases in American English.",
+      "Full commit checkpoints recorded in tracker and linked from each QA draft; native custom-field registration remains unverified."
+    ]
+  },
+  "batch_14": {
+    "scope": "Monster Behavior, Monster Drops, Monster Knowledge, Stealth",
+    "page_ids": [
+      2003,
+      2004,
+      2005,
+      2006
+    ],
+    "source_revision": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+    "verification": "Verified four interlinked drafts and both QA TOCs. Added Monsters and what you learn from them guided path. No production changes.",
+    "notes": [
+      "Potential retreat coordinate issue noted in 1I ledger was not characterized as player behavior; no runtime reproduction.",
+      "The synthetic clone-plus-guardian case is not represented as reachable during play.",
+      "Full commit metadata recorded in tracker and displayed on QA pages; not verified as registered native WordPress custom fields."
+    ]
+  },
+  "batch_15": {
+    "scope": "Magical Devices, Resistance, Saving Throws, Timed Effects",
+    "page_ids": [
+      2021,
+      2018,
+      2019,
+      2020
+    ],
+    "source_revision": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+    "verification": "Four drafts, cross-links and both QA TOCs verified exactly. Added Magic, protection, and recovery guided path.",
+    "notes": [
+      "Staff channeling still reads ZapTuple after staff use even for the checked Cure Light Wounds staff; no claim about a live failure.",
+      "Acid, fire and lightning temporary-only paths differ from cold; no numeric formula published.",
+      "Anti-magic floor from the 1I ledger not represented as established player behavior.",
+      "Full commit checkpoints tracked in dev and shown in drafts; native WordPress custom fields not verified."
+    ]
+  },
+  "batch_16": {
+    "scope": "Economy, Stores, Towns, Wilderness, Quests",
+    "page_ids": [
+      2032,
+      2035,
+      2034,
+      2036,
+      2033
+    ],
+    "source_revision": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+    "verification": "Five draft bodies, cross-links, index and scoped sidebar verified. Added Travel, trade, and quests reading path.",
+    "notes": [
+      "Game Reference uses AngbandOS implementation, not native Angband’s no-selling default or its fixed quest roster.",
+      "Journal's plural entry can still show the original target count; level progress message subtracts kills.",
+      "Full commit checkpoints recorded on dev and linked in drafts; WordPress custom-field registration unverified."
+    ]
+  },
+  "batch_17": {
+    "scope": "Character Status and Information, Help, Input, Messages and Notifications",
+    "page_ids": [
+      2052,
+      2050,
+      2051,
+      2049
+    ],
+    "source_revision": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+    "verification": "Four QA bodies, cross-links, index and scoped sidebar verified. Added Know what the game is asking reading path.",
+    "notes": [
+      "Static help labels g as pickup but the checked binding waits without pickup; comma requests pickup.",
+      "Web history paging source limitation distinguished from in-game recall. No live rollover reproduced.",
+      "Full commit checkpoints recorded on dev and linked in drafts; WordPress custom-field registration unverified."
+    ]
+  },
+  "batch_18": {
+    "scope": "Death, Experience, Gods, Mutations and Racial Powers",
+    "page_ids": [
+      2059,
+      2060,
+      2058,
+      2057
+    ],
+    "source_revision": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+    "verification": "Four exact draft bodies read back; all 69 title and page-ID pairs are drafts under parent 1678 and linked in identical alphabetical order in the index and scoped shared sidebar. Added How characters change and how runs end to the guided reading path.",
+    "notes": [
+      "Gods documents the checked five-deity favor adjustment cancellation and distinguishes favor from separate patron rewards; no unapproved probability or formula.",
+      "Death distinguishes normal save/quit from permanent give-up or winner retirement.",
+      "No browser/gameplay replay exercised. Full checkpoint fields recorded on dev for this batch and abbreviated links in the QA drafts; WordPress-native custom field registration not verified. No production promotion."
+    ]
+  },
+  "qa_reconciliation": {
+    "approved_titles": 71,
+    "linked_child_drafts": 71,
+    "qa_index_page_id": 1678,
+    "verified_date": "2026-12-18",
+    "source_revision_final_batch": "5492361c122c83088b45f0bc7673e8cc60bedfbc",
+    "status": "ready-for-editorial-review",
+    "browser_rendering": "not-tested",
+    "production": "unchanged",
+    "metadata_limit": "No claim of registered/native WordPress custom field implementation.",
+    "retired_draft_pointers": [
+      1964,
+      1978,
+      1980
+    ]
+  },
+  "item_chapter_consolidation": {
+    "approved_message": "Sentinel_6d4d3cb44ba48191b96ccb8730fe9e3a",
+    "canonical_page_id": 1980,
+    "retired_page_ids": [
+      1964,
+      1978
+    ],
+    "archive_path": "wiki/research/reports/game-reference-item-chapter-consolidation-2026-12-17.json",
+    "historical_entries": [
+      {
+        "title": "Item Enhancements",
+        "ledger_id": "gr/item-enhancements",
+        "page_id": 1964,
+        "state": "qa-draft-linked",
+        "existing_sidebar_link": null,
+        "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1964&preview=true",
+        "sources": [
+          {
+            "label": "Configured attributes and activations",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Singletons/ItemEnhancement.cs#L53-L127"
+          },
+          {
+            "label": "Fixed artifact mappings",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L1393-L1462"
+          },
+          {
+            "label": "Factory enchantment and early exit",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L1547-L1586"
+          }
+        ],
+        "source_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+        "verified_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+        "generated_date": "2026-12-16",
+        "verified_date": "2026-12-16",
+        "verification_scope": "Pinned engine scripts and item model checked; drafts and scoped navigation read back. No live gameplay, authenticated browser display, or production validation."
+      },
+      {
+        "title": "Item Generation",
+        "ledger_id": "gr/item-generation",
+        "page_id": 1980,
+        "state": "qa-draft-linked",
+        "existing_sidebar_link": null,
+        "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1980&preview=true",
+        "sources": [
+          {
+            "label": "Allocation records",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L5482-L5540"
+          },
+          {
+            "label": "Ordinary and artifact generation",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3055-L3122"
+          },
+          {
+            "label": "Floor placement",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L14162-L14189"
+          },
+          {
+            "label": "Shop recirculation and generation",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Store.cs#L245-L301"
+          }
+        ],
+        "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+        "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+        "generated_date": "2026-12-17",
+        "verified_date": "2026-12-17",
+        "verification_scope": "Pinned engine scripts, allocation, and item model inspected. QA draft and scoped indexes read back; no signed-in browser, gameplay, or production test."
+      },
+      {
+        "title": "Item Rarity",
+        "ledger_id": "gr/item-rarity",
+        "page_id": 1978,
+        "state": "qa-draft-linked",
+        "existing_sidebar_link": null,
+        "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1978&preview=true",
+        "sources": [
+          {
+            "label": "Base allocation records",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L5482-L5540"
+          },
+          {
+            "label": "Direct artifact selection",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3057-L3095"
+          },
+          {
+            "label": "Rare enhancement marker",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1225-L1231"
+          },
+          {
+            "label": "Compatible artifact enchantment",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1473-L1507"
+          }
+        ],
+        "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+        "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+        "generated_date": "2026-12-17",
+        "verified_date": "2026-12-17",
+        "verification_scope": "Pinned engine scripts, allocation, and item model inspected. QA draft and scoped indexes read back; no signed-in browser, gameplay, or production test."
+      }
+    ]
+  },
+  "item_chapter_split": {
+    "approved_message": "Sentinel_b61d99dcadf0819183d5cc57b44e0fad",
+    "canonical_overview": 1981,
+    "topic_ids": {
+      "Ego Items": 2431,
+      "Random Artifacts": 2430,
+      "Fixed Artifacts": 2429
+    },
+    "retired_page_ids": [
+      1964,
+      1978,
+      1980
+    ],
+    "previous_consolidated_entry": {
+      "title": "How Items Are Generated",
+      "ledger_id": "gr/item-generation",
+      "page_id": 1980,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1980&preview=true",
+      "sources": [
+        {
+          "label": "Allocation and selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L5482-L5540"
+        },
+        {
+          "label": "Main generation and direct artifacts",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3055-L3122"
+        },
+        {
+          "label": "Enhancement properties",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemEnhancement.cs#L53-L127"
+        },
+        {
+          "label": "Rare enhancement marker",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1225-L1231"
+        },
+        {
+          "label": "Fixed-artifact mappings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1393-L1462"
+        },
+        {
+          "label": "Compatible artifacts and enchantment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1473-L1586"
+        },
+        {
+          "label": "Random artifact conversion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1598-L1633"
+        },
+        {
+          "label": "Floor placement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L14162-L14190"
+        },
+        {
+          "label": "Shop stock",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Store.cs#L245-L301"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS engine source checked, QA rendered chapter and exact scoped index/sidebar readback; no runtime or production validation.",
+      "ledger_ids": [
+        "gr/item-enhancements",
+        "gr/item-generation",
+        "gr/item-rarity"
+      ]
+    },
+    "archive_path": "wiki/research/reports/game-reference-item-chapter-consolidation-2026-12-17.json",
+    "catalog_cross_reference": {
+      "date": "2026-12-17",
+      "approved_message": "Sentinel_9a5abed4a7408191b952b6621adba3aa",
+      "page_id": 2429,
+      "catalog_index": 1679,
+      "example_page": 2121,
+      "retired_catalog_index": 1888,
+      "note": "Mechanics remain source-pinned AngbandOS; the native example is separately labeled. Removed obsolete index links without changing the chapter’s mechanics or source metadata."
+    },
+    "ego_catalog_migration": {
+      "date": "2026-12-17",
+      "approved_message": "Sentinel_0e489086022c819185966df70fe1b2dc",
+      "page_id": 2431,
+      "retired_catalog_index": 1889,
+      "appendix": "Vanilla Angband 4.2.6 comparison (107 records retained and labeled separately)",
+      "framework_mechanics_source_unchanged": true,
+      "native_reference": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
+    }
+  },
+  "haggling_addition": {
+    "approved_message": "Sentinel_639fe81152c88191a5ff6d87793a6f16",
+    "scope_correction": "Sentinel_fa325f27e4d08191a91f779e900ad6c4",
+    "qa_id": 4062,
+    "previous_linked_children_including_sums_of_products": 70,
+    "verified_linked_children": 71,
+    "related_ids": [
+      2032,
+      2035,
+      4061
+    ],
+    "sidebar_hash": "86366d01ad5139fb4c3af5313c52e9589b074ec5"
+  }
+}

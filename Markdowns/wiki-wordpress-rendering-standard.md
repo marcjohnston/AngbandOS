@@ -1,0 +1,135 @@
+# AngbandOS Wiki WordPress Rendering Standard
+
+This standard owns implementation and visual regression checks for WordPress. For the design intent see [Visual Design](wiki-design-standard.md); for page types and editorial requirements see [Publishing Architecture](wiki-content-and-publishing-architecture.md); for navigation hierarchy see [the TOC](wiki-table-of-contents-standard.md). Apply changes only to the requested site and approved scope. WordPress edits and promotion are separate from standards approval.
+
+## Shared templates, navigation and component boundaries
+
+- Use shared header, footer, titled article template and template parts where specified. Preserve the approved parchment background in shared surfaces, including footer. Retain breadcrumbs, title, content, optional local headings and related navigation as applicable. Check both landing pages and child or dynamically rendered pages when a shared template changes.
+- **Site footer:** The shared `angbandos-wiki-footer` part adapts the [AngbandOS web footer copyright line](https://github.com/marcjohnston/AngbandOS/blob/278fa121dce4ad557b4522e0d5b8c35b2dd274a3/AngbandOS.Web/ClientApp/src/app/footer/footer.component.html). Keep the parchment and use a wrapping, accessible footer navigation for Wiki Home, Play AngbandOS, Downloads, Forums, Source on GitHub, and Contact Us. Play AngbandOS opens the game in a new tab. Keep 2022 as the copyright start year and let the footer display the current year at render time; without JavaScript, show the start year alone. Do not copy the web client's build number into the Wiki footer; the Wiki and game can be deployed independently. Keep per-article Views and Last updated in the separate article metadata part.
+- Header buttons, in order: **Home**, **Downloads**, **Forums**, **Play Now**, **About Us**. Contact Us remains a page reached from About Us, not a sixth active header button. The artwork may be retained.
+- Use approved precomposed normal and hover images, bottom-left masthead positioning above the frame, actionable links with accessible names, and keyboard-visible focus. The [button artwork standard](wiki-button-image-generation-standard.md) owns image assembly and typography. Keep the approved Downloads and Play Now destinations from [Publishing Architecture](wiki-content-and-publishing-architecture.md); verify the applicable QA or production URL and linked page, not just markup.
+- Check Wiki search remains in its own frame above Leaderboard. Preserve left TOC, center body, and applicable right-pane cards. Preserve the approved responsive appearance; a layout change needs a separate request.
+- Preserve the approved 231 × 303 px frame-six card and 133 px top image when using that card design. The image may fit the window non-proportionally, aligns to its upper edges, and remains underneath the transparent frame. Keep card title, body and button bottom-aligned. Other article screenshots follow their own aspect-ratio requirements.
+
+### Reusable Gutenberg blocks
+
+Use the shared Wiki palette and PNG artwork. Make these blocks available across Wiki sections. Authors can omit or repeat them as needed.
+
+| Block | Treatment |
+| --- | --- |
+| Adventurer's Tip | Pencil-drawn lantern beside practical advice |
+| Warning | Pencil-drawn skull beside a common mistake or danger |
+| Note | Quill and parchment for supporting context |
+| Example | Open book for a worked example |
+| Keyboard Command | Individually framed keycaps |
+| Screenshot | Framed gameplay image with caption |
+| Illustration | Borderless sepia pencil drawing |
+| What's Next | Short transition and a link with a decorative arrow |
+
+### Right pane
+
+- **On This Page** links to headings generated from the article body.
+- **Getting Started with Angband** lists the lessons and screen reference in approved TOC order and highlights the current Page.
+- **Related Articles** optionally links to relevant articles in other Wiki sections. Hide the panel when empty.
+
+## Text wrap around floated illustrations
+
+Use **text wrap around a floated image** when a small illustration or control screenshot directly explains nearby prose. In WordPress, place the image and its related paragraphs in one group. Put the image before the text in source order and float it to one side so the lines flow alongside it and resume their full width beneath it. This is not an inline image. Right is the default for small examples; use left if it makes the reading sequence or composition clearer.
+
+- Keep the float within the related paragraph group; clear it before the next heading or unrelated block. In the Shared Titled Article template, use the `angbandos-wrap-block` group and `angbandos-float-right` or `angbandos-float-left` on the Image block. Keep an obvious gap beside the image and leave enough width for comfortable reading.
+- On narrow screens, stop floating and stack the image and text in reading order. Keep the image at its intended size where possible, never stretched or wider than the column.
+- Use a standalone figure for a wide or detailed screenshot, diagram, table, or large illustration that would leave a narrow strip of text. Preserve the approved image treatment, captions and alternative text. A screenshot of a button is an image, not an interactive button.
+- Before release, check that text actually wraps beside the image on desktop, the image stacks on a narrow viewport, and the float does not affect the next heading. Quick Start’s Play New Game example is the reference implementation.
+
+## Approved WordPress TOC and frame rendering
+
+These requirements supersede earlier conflicting interaction or frame styling guidance. Preserve them during content-only changes, template revisions and stylesheet refactoring.
+
+### TOC interaction and geometry
+
+- Section headings use background highlighting only on hover. No hover underline, persistent selection box, selection background or mouse-focus outline. Expanded and collapsed headings use identical styling except for the disclosure arrow. Preserve keyboard-visible focus indicators and semantic navigation state.
+- Article links retain hover highlighting without underlining.
+- Preserve existing horizontal section dividers exactly, including their color, thickness, length and positioning. Do not introduce vertical borders. The approved QA implementation retains the existing divider declaration `1px solid #817A71` and hover background `#D6CBBE`. These are existing implementation values to preserve, not additions to the master artwork palette; do not silently recolor them.
+- Use 5px top and bottom padding on each top-level TOC summary and 5px top and bottom padding on its enclosing details element. This provides equal internal highlight padding and equal unhighlighted spacing above and below collapsed headings, without changing the original total vertical spacing. Scope these rules to the TOC.
+- In the shared Wiki Table of Contents part (`wiki-shared-toc`), use `.15em` of space before the first row and between rows within each section and nested Catalog class. This matches the Amulets-to-Table of Contents gap (2.4 CSS px at a 16px list font). Do not stack a second gap after a nested list; keep the existing bottom spacing and divider geometry between top-level Wiki sections.
+- The TOC grows naturally when sections expand: height auto, no maximum height, visible overflow, no internal scrollbar. The enclosing decorative frame must grow with its content; text must never extend across the bottom frame.
+
+### Full-width title flourish
+
+- The shared **Wiki Title Flourish** part is used by Titled Article, Variant Article, and Catalog Detail between title and excerpt. Its three lossless, alpha-preserving PNGs live under `Images/Wiki/Frames`. The 528 × 26 source is split left 207 px, center 154 px, and right 167 px; joining them at native size reproduces the original pixels.
+- Keep the 154 × 26 center unwarped and centered. Only the plain outer rules may change width; their 26 px height is constant. The flourish fills the space beside a floated featured image and the full article header width when no image floats. Do not stretch the whole ornament, change the breadcrumb ornaments, or replace the original source PNG.
+
+### Heavy and light frame rendering
+
+- All decorative frame containers must have transparent backgrounds so the underlying page parchment texture shows through exterior transparent pixels. Do not add solid or translucent parchment fills to the container. Preserve intentional artwork backgrounds and interactive hover fills.
+- The heavy nine-slice frame uses a 1px overlap at each adjoining edge to eliminate visible seams caused by independent browser scaling/positioning. Keep corner dimensions and positions fixed; extend horizontal and vertical edge spans by 2px total, centered, and extend the center slice by 2px in both dimensions. Preserve the existing corner-first background layer order and nonrepeating slices.
+- QA CSS reference: `--w:calc(100% - 2 * var(--c) + 2px)` and `--h:calc(100% - 2 * var(--c) + 2px)`. Preserve asset-specific corner sizes (42px for the main heavy frame, 28px for the TOC and narrow-screen heavy frames) and existing content padding.
+- The overlap is a rendering correction only; do not change, regenerate, or overlap the source PNG slices themselves. See the [asset namespace standard](wiki-asset-namespace-standard.md).
+
+### Regression checks before publishing
+
+- On QA, hover, click, expand and collapse TOC headings; check keyboard focus separately. Verify balanced spacing, unchanged dividers and no persistent mouse selection decoration or underline.
+- Expand a long TOC section and confirm the frame follows the content without clipping or internal scrolling.
+- Inspect all four corners and edges of each heavy frame at multiple viewport widths and browser zoom levels for white seams or dark overlap artifacts.
+- Inspect the exterior of heavy and light frames for uninterrupted underlying parchment texture; confirm that no container background masks transparent asset pixels.
+- Verify existing images, links, masthead, buttons, cards, colors and layout remain unchanged outside the authorized scope. Read back saved CSS and distinguish that check from actual browser visual verification. Do not promote QA changes to production without user authorization.
+
+- For permalink changes, follow the [bookmark SLA by environment](wiki-content-and-publishing-architecture.md#bookmark-sla-by-environment). On QA, verify that the sidebar, Table of Contents, breadcrumbs, and affected links go directly to the new URLs; old non-production bookmarks are not an acceptance test. Apply the same direct-link checks when URLs in a production chapter-based section change; old chapter-section bookmarks are not an acceptance test. For an approved production migration in a non-chapter Wiki section, verify that the old public URL returns a 301 and lands on the intended new public article without an avoidable redirect chain.
+
+## Additional acceptance tests
+
+| Change | Check on the affected templates |
+| --- | --- |
+| Template parts | Check representative landing, article, Downloads and Forums list/detail states. Confirm shared parts, correct links and no missing content or unwanted fallback template. |
+| Responsive styling | Check desktop and narrow widths, keyboard reachability, theme headings, readable contrast and scrollable long code blocks. |
+| Article components | Verify intentional illustration vs screenshot treatment, alt text, heading anchors, and Previous/Next eligibility. |
+| Deployment | Read back changes and state separately what was observed in a browser. Document untested states; never claim that QA or production was updated if only the files changed. |
+
+## Shared article breadcrumbs
+
+- **Presentation owner:** the **Wiki Breadcrumb** template part (`wiki-breadcrumb`). Include it once in Titled Article, Blank Article, Variant Article and Catalog Detail. Maintain type, weight, spacing, separator shape and both end ornaments in this part only, not in copies of template CSS. The decorative article-title divider is separate and must not change with breadcrumb work.
+- **Trail owner:** the article's **Wiki Breadcrumb** synced pattern and its `Breadcrumb Trail` override. Keep the verified order from section through any category or chapter to the current article. Link parent crumbs, keep the current page as plain text, and preserve chapter numbers and special cross-listing placement. Do not infer the trail from page hierarchy or hard-code decorative separator graphics in article bodies.
+- In titled article headers, the visual and reading order is breadcrumb, title, decorative divider, then excerpt. The shared part moves the existing trail above the title without rewriting its text or links; Blank Article retains the trail's authored position. With JavaScript disabled, the original trail remains readable at its authored position. The authored ` › ` is the readable fallback without JavaScript or the decorative CSS. No plugin or article-body migration is required for this implementation. Do not decorate text inside links or add a separator before the first or after the last crumb.
+- Use the [approved breadcrumb artwork direction](wiki-design-standard.md#breadcrumb-ornaments). Verify a section index, a numbered chapter, a variant and a nested Catalog trail; compare desktop and narrow layouts, link destinations, sidebar state and text fallback. Preserve template/editor HTML and authoring accessibility.
+
+## Fixed-artifact TOC markers
+
+- In the Angband Catalog branch of the shared `wiki-shared-toc` part, mark a verified fixed artifact link row with `aw-fixed-artifact`. The shared CSS renders the faceted jewel in place of the hollow bullet. Its inset span is ornamental and hidden from assistive technology; the link's accessible label adds “fixed artifact.” If clip-path is unavailable the ordinary bullet remains. Forced-colors mode retains the diamond silhouette without relying on green.
+- **Fixed-artifact hover:** In `wiki-shared-toc`, use softened sage (`#B5BEAB`) behind marked fixed-artifact links only. Keep their ordinary dark link color on hover, without an underline. In forced-colors mode use the browser’s system highlight and highlight text. Ordinary links and section headings retain their standard shading.
+- **Marker alignment:** The faceted diamond stays in the same hanging column as the ordinary hollow bullets and aligns with the first line of the row. Move the outer and inner facets as a unit. At the reference 16px font, the current shared part uses inline start offsets of `-1.16em` for the outline and `-1.08em` for the inset. Use the original green (`#53634D`) only within the inset.
+- Classify from pinned native Angband fixed artifact source, never its displayed name, rarity, ego enhancement or generated powers. Use the marker for any cross-index link to the same verified item; a cross-index is not a second article. Leave ordinary items and category/TOC links unchanged. See [marker design](wiki-design-standard.md#fixed-artifact-table-of-contents-marker) and the [palette exception](wiki-color-standard.md#fixed-artifact-toc-marker-exception).
+
+## Shared article metadata
+
+- Use the shared **Wiki Article Metadata** template part for the divider and metadata row: Views at the left and Last updated at the right. **Welcome to AngbandOS** uses the same row on the Wiki homepage. Retain the existing non-home utility page exclusions. Use the recorded editorial content date, not the date of a layout-only edit. If no editorial date is recorded, follow the [display-only current date and time fallback](wiki-article-versioning.md#date-based-metadata-all-other-wiki-sections). Preserve existing dates, source badges, and the counter.
+
+## Catalog Detail tables
+
+- **Property / Details** is the default presentation for native Angband Catalog facts. Use an editable Gutenberg Table with the two visible header cells `Property` and `Details`, and the shared class `angbandos-catalog-directives`. Group fields under meaningful article headings such as Item details, When worn, or When activated. Provide the full item reference in these tables; a trading card is optional and only summarizes it.
+- Apply the format to individual Catalog records and to substantive class/category facts on overview articles. Browsing links, multi-record comparison rosters, and source lists can retain their best format. Do not stuff a whole roster into one cell, duplicate canonical item pages, or invent properties for absent or internal-only records.
+- Trace every fact to the pinned vanilla Angband source. Use player-facing labels, readable units, and clearly distinguish fixed values, rolled values, defaults, and derived behavior. Keep exact source identities and directives in the research tracker. Verify the table headers and existing breadcrumbs in rendered QA pages. A category facts table does not certify the completeness of each record.
+
+## Shared sidebar: FAQ and Latest News
+
+- FAQ shows 5–10 curated question links in editorial order. Link to stable question anchors on the FAQ page; keep answers on that page. Do not use sticky posts for FAQ.
+- Latest News lists up to three published posts from the site’s **News** category, newest by publication date, with no sticky priority. Use the target site's own News term ID when migrating. Show an empty state until the first real announcement is published. Do not include general documentation posts, drafts, or sample announcements in the live list.
+The sidebar links to the complete FAQ at `/faq/` and to a paginated news archive at `/latest-news/`. The full archive uses the same News category filter and date order as the sidebar.
+
+### Contact Us form
+
+On Wiki QA, the Contact Us page uses Contact Form 7 form `675`. The page-scoped `body.page-id-689 #aw .wpcf7` rules keep the fields in a single column inside the article, independent of the masthead search layout. Use the equivalent page ID when promoting. Keep labels above their controls, give controls visible keyboard focus, and let the message field resize vertically without expanding into the sidebar. This is presentation only; preserve the form, validation, mail recipients and delivery settings.
+
+```css
+/* Wiki QA Contact Us: separate this form from the masthead search layout. */
+body.page-id-689 #aw .wpcf7 {inline-size:100%;max-inline-size:42rem;margin:0 0 1.5rem}
+body.page-id-689 #aw .wpcf7 form.wpcf7-form {display:grid;grid-area:auto;justify-self:stretch;align-self:auto;gap:.9rem;inline-size:100%;min-inline-size:0;margin:0;z-index:auto}
+body.page-id-689 #aw .wpcf7 form.wpcf7-form > p {min-inline-size:0;margin:0;padding:0}
+body.page-id-689 #aw .wpcf7 label {display:block;color:#40372D;font-weight:600}
+body.page-id-689 #aw .wpcf7 .wpcf7-form-control-wrap {display:block;margin-block-start:.25rem}
+body.page-id-689 #aw .wpcf7 :is(input[type=text],input[type=email],textarea) {display:block;box-sizing:border-box;inline-size:100%;max-inline-size:100%;min-inline-size:0;min-block-size:2.75rem;padding:.55rem .7rem;border:1px solid #797065;border-radius:.2rem;background:#FDF3E8;color:#40372D;font:inherit;font-weight:400}
+body.page-id-689 #aw .wpcf7 textarea {min-block-size:8rem;block-size:9rem;resize:vertical}
+body.page-id-689 #aw .wpcf7 input[type=submit] {min-block-size:2.75rem;padding:.45rem 1.15rem;border:1px solid #595045;border-radius:.2rem;background:#E9DED3;color:#000;font:inherit;font-weight:600;cursor:pointer}
+body.page-id-689 #aw .wpcf7 input[type=submit]:hover {background:#A2978C}
+body.page-id-689 #aw .wpcf7 :is(input,textarea):focus-visible {outline:2px solid #40372D;outline-offset:2px}
+body.page-id-689 #aw .wpcf7 .wpcf7-response-output {margin:0;overflow-wrap:anywhere}
+```

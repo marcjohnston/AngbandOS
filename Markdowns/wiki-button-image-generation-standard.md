@@ -4,7 +4,7 @@
 
 ## 1. Surgical construction only
 
-Use existing approved artwork and deterministic raster operations. Never regenerate, redraw, restyle, or replace the original frame or parchment. A request to generate a button is not a request for a mockup. Preserve original pixels and work exclusively in lossless PNG. If supplied legacy sources are WebP, decode once to PNG before working; do not treat them as new masters or claim lost detail was recovered. No SVG.
+Use approved source slices and follow the [asset standard](wiki-asset-namespace-standard.md) for surgical preservation and master formats. Do not redraw the approved frame or parchment. A request for an asset is not permission to redesign it.
 
 ## 2. Source and output mapping
 
@@ -15,7 +15,7 @@ Use existing approved artwork and deterministic raster operations. Never regener
 | Forums | wiki-v2-button3 | wiki-v2-button-forums |
 | Play Now | wiki-v2-button4 | wiki-v2-button-play-now |
 | About Us | wiki-v2-button5 | wiki-v2-button-about-us |
-| Contact Us | wiki-v2-button6 | wiki-v2-button-contact-us |
+| Contact Us (legacy artwork; not an active header button) | wiki-v2-button6 | wiki-v2-button-contact-us |
 
 Each source requires top-left, top-center, top-right, middle-left, middle-center, middle-right, bottom-left, bottom-center and bottom-right. Follow [asset namespace](wiki-asset-namespace-standard.md). Never substitute another button's slices.
 
@@ -33,7 +33,7 @@ Use geometry-based transparency masking, not color-based removal. Trace a closed
 
 - Never use global RGB, brown-intensity, brightness or color-to-alpha thresholds to decide transparency. An unconstrained color-based flood fill is prohibited.
 - If exterior flood fill is used, constrain it to the region outside the closed protective contour. Close gaps in the mask, not in the original artwork.
-- Every pixel inside the protected contour must have alpha 255, regardless of RGB value. Only pixels outside the contour may be removed; partial alpha is permitted only along the outermost antialiased silhouette.
+- Preserve intended existing frame and interior alpha. Remove only unintended exterior fill. Retain smooth semitransparent detail as governed by the [Master Color Standard](wiki-color-standard.md); do not make intact strokes or interior decoration opaque or transparent just to force a mask.
 - Apply the mask to the original assembled lossless PNG without altering its RGB values. Preserve the original frame and parchment; do not repaint or regenerate missing pixels.
 - When the contour is ambiguous, favor pixel preservation over aggressive background removal. Retain a few exterior parchment pixels rather than remove any legitimate frame pixels.
 - Reuse the exact same alpha mask for normal and hover states. The hover highlight and lettering must not modify alpha.
@@ -43,18 +43,18 @@ The revised Downloads buttons approved on December 15, 2026 establish the accept
 
 ## 6. Normal and hover
 
-Produce two precomposed states with identical dimensions, frame geometry, label placement and alpha. Preserve normal frame and parchment. Hover shading uses the medium graphite color explicitly assigned in the [color standard](wiki-color-standard.md) (#A2978C); lettering remains true black (#000000). The color standard is authoritative for these values. Match approved Home hover treatment; use the rectangular highlight geometry in section 9. Do not invent percentage darkening, gradients, tints or alternate text colors.
+Produce two precomposed states with identical dimensions, frame geometry, label placement and alpha. Preserve normal frame and parchment. Hover shading uses the medium graphite color explicitly assigned in the [color standard](wiki-color-standard.md); lettering remains the approved true black. The color standard is authoritative for these values. Match approved Home hover treatment; use the rectangular highlight geometry in section 9. Do not invent percentage darkening, gradients, tints or alternate text colors.
 
 ## 7. Masters and publishing
 
-Save lossless RGBA PNG masters: wiki-v2-button-<label>.png and wiki-v2-button-<label>-hover.png. Intentional WebP conversion is exclusively a final publishing step from approved lossless PNG masters, for file-size reduction. Platform-imposed PNG-to-WebP conversion on upload is acceptable for references. Use such references for geometric measurements when dimensions are preserved, not as exact palette authorities or replacement masters. Prefer lossless WebP and preserve dimensions and alpha; never replace masters. Verify canonical Home filename before changing existing references. Use precomposed images for fixed-label navigation, not runtime nine-slice reconstruction. Preserve accessible link names, keyboard focus, responsive behavior, the exact Downloads permalink https://angbandos.skarstech.com/wiki/downloads/ and verified existing Play Now destination. Do not deploy until approved.
+Save normal and hover masters under the approved basenames above, with `-hover` for the hover state. Use the [asset standard](wiki-asset-namespace-standard.md) for masters and publishing derivatives, and [WordPress Rendering](wiki-wordpress-rendering-standard.md) for active placement and exact link verification. Keep the original Home reference check.
 
 ## 8. Validation gate
 
 - Verify source mapping, all nine slices, target dimensions and original frame/texture preservation.
 - Verify spelling, actual font identity, typography and black lettering.
 - Check seams, clipped ornaments, exterior remnants and interior transparency leaks.
-- Compare alpha masks pixel-for-pixel; verify every protected frame and interior pixel is fully opaque, with partial alpha confined to the outer silhouette. Compare the unlettered masked artwork against the original assembly for RGB preservation; reject any interior pixel loss. Favor conservative contour retention over frame erosion.
+- Compare normal and hover alpha masks pixel-for-pixel. Compare the unlettered masked artwork to the original protected region for RGB/alpha preservation, and test the silhouette over parchment for erased strokes or opaque fill.
 - Verify visible hover contrast and approved color use.
 - Audit PNG colors and alpha against the color standard; report legacy exceptions without unauthorized recoloring.
 - Verify WebP dimensions, transparency and visual fidelity; compare decoded visible pixels for lossless derivatives.

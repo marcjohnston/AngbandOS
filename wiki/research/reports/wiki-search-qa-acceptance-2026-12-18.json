@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-18",
+  "environment": "Wiki QA only",
+  "search_template": "twentytwentyfive//search",
+  "rendered_title": "Search Results",
+  "public_inventory": {
+    "posts": 164,
+    "pages": 28,
+    "legacy_products": 173
+  },
+  "search_scope": "Native main query; published posts, pages and al_product records observed. Native title, excerpt and content search; do not infer media or attachment text search. Draft examples checked for absence in the results list.",
+  "template_verification": {
+    "single_sidebar_search": true,
+    "query_outside_title_without_quotes": true,
+    "default_flourish": true,
+    "result_title_bottom_border_px": 0,
+    "separator_bottom_border_rgb": [
+      0,
+      0,
+      0
+    ],
+    "pagination_separator": "|",
+    "page_2_checked": true,
+    "search_use_count": "Not implemented; do not substitute post view counts or count paginated views as searches."
+  },
+  "archive_commit": "e40fe29582d003e69dca1e21ad0c107a7dac5658",
+  "art": [
+    {
+      "filename": "wiki-v2-search-no-results.png",
+      "media_id": 4212,
+      "sha256": "359e5598d275a4441e5145cdd3c7ee652e8ec1137697fcc7fd70fffd1e7c11d4",
+      "blob": "2c43b3744d69c275f61d3653eb3ebb463ca4c863",
+      "width": 1254,
+      "height": 1254,
+      "verification": "0"
+    },
+    {
+      "filename": "wiki-v2-search-no-results.webp",
+      "media_id": 4210,
+      "sha256": "a482a33c34241c073ff5517989452c4b70b592778e881993f8bd3d6e70f51d64",
+      "blob": "8dd0dc05d403d1df0bbaba366fb68888dee020b6",
+      "width": 480,
+      "height": 480,
+      "verification": "same bytes"
+    }
+  ],
+  "art_direction": "Tolkien-inspired traveler and blank fingerpost; subtle local movement of hawthorn foliage. Animated WebP 480x480 with 40 frames / four seconds, alpha, infinite loop; published WebP byte-identical. Full palette PNG fallback via prefers-reduced-motion; art present only in query-no-results.",
+  "test_cases": [
+    {
+      "term": "AngbandOS",
+      "status": 200,
+      "first_page_count": 10,
+      "examples": [
+        [
+          "AngbandOS",
+          "/variants/angbandos/"
+        ],
+        [
+          "Welcome to AngbandOS",
+          "/"
+        ],
+        [
+          "Welcome to AngbandOS",
+          "/products/introduction/"
+        ],
+        [
+          "Welcome to AngbandOS",
+          "/products/introduction-2/"
+        ],
+        [
+          "Latest News",
+          "/latest-news/"
+        ],
+        [
+          "FAQ",
+          "/faq/"
+        ],
+        [
+          "Activations",
+          "/game-designer/activations/"
+        ],
+        [
+          "Animations",
+          "/game-designer/animations/"
+        ]
+      ],
+      "empty_art": false,
+      "pagination_items": 4
+    },
+    {
+      "term": "Contact Us",
+      "status": 200,
+      "first_page_count": 3,
+      "examples": [
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "FAQ",
+          "/faq/"
+        ],
+        [
+          "Non-melee attacks and resistances",
+          "/non-melee-attacks-and-resistances/"
+        ]
+      ],
+      "empty_art": false,
+      "pagination_items": 0
+    },
+    {
+      "term": "Attribute Filters",
+      "status": 200,
+      "first_page_count": 3,
+      "examples": [
+        [
+          "Attribute Filters",
+          "/game-designer/attribute-filters/"
+        ],
+        [
+          "Attribute Filters",
+          "/attribute-filters/"
+        ],
+        [
+          "Game Designer",
+          "/game-designer/"
+        ]
+      ],
+      "empty_art": false,
+      "pagination_items": 0
+    },
+    {
+      "term": "mana",
+      "status": 200,
+      "first_page_count": 10,
+      "examples": [
+        [
+          "Restore Mana",
+          "/products/restore-mana/"
+        ],
+        [
+          "Spells",
+          "/game-designer/spells/"
+        ],
+        [
+          "Reading the Angband Screen",
+          "/getting-started/chapter3/"
+        ],
+        [
+          "Widgets Take Over Parts of the Game Display",
+          "/retrospective-2024-03-05-widgets-take-over-parts-of-the-game-display/"
+        ],
+        [
+          "Charisma",
+          "/products/charisma-4/"
+        ],
+        [
+          "Wisdom",
+          "/products/wisdom-4/"
+        ],
+        [
+          "Use that stuff",
+          "/use-that-stuff/"
+        ],
+        [
+          "Spell Commands",
+          "/spell-commands/"
+        ]
+      ],
+      "empty_art": false,
+      "pagination_items": 4
+    },
+    {
+      "term": "replay mode",
+      "status": 200,
+      "first_page_count": 3,
+      "examples": [
+        [
+          "Replay Mode Begins Recording Runs",
+          "/retrospective-2024-11-19-replay-mode-begins-recording-runs/"
+        ],
+        [
+          "AngbandOS",
+          "/variants/angbandos/"
+        ],
+        [
+          "Random Number Generation",
+          "/random-number-generation/"
+        ]
+      ],
+      "empty_art": false,
+      "pagination_items": 0
+    },
+    {
+      "term": "Kokaband",
+      "status": 200,
+      "first_page_count": 0,
+      "examples": [],
+      "empty_art": true,
+      "pagination_items": 0
+    },
+    {
+      "term": "Pendant of Ingwë",
+      "status": 200,
+      "first_page_count": 0,
+      "examples": [],
+      "empty_art": true,
+      "pagination_items": 0
+    },
+    {
+      "term": "multi-hued",
+      "status": 200,
+      "first_page_count": 0,
+      "examples": [],
+      "empty_art": true,
+      "pagination_items": 0
+    },
+    {
+      "term": "multihued",
+      "status": 200,
+      "first_page_count": 0,
+      "examples": [],
+      "empty_art": true,
+      "pagination_items": 0
+    },
+    {
+      "term": "xyz-qa-00099-no-result",
+      "status": 200,
+      "first_page_count": 0,
+      "examples": [],
+      "empty_art": true,
+      "pagination_items": 0
+    },
+    {
+      "term": "browser-playable Cthangband descendant",
+      "status": 200,
+      "first_page_count": 1,
+      "examples": [
+        [
+          "AngbandOS",
+          "/variants/angbandos/"
+        ]
+      ],
+      "empty_art": false,
+      "pagination_items": 0
+    },
+    {
+      "term": "Morgoth",
+      "status": 200,
+      "first_page_count": 4,
+      "examples": [
+        [
+          "The basics",
+          "/the-basics-2/"
+        ],
+        [
+          "A note on speed",
+          "/a-note-on-speed/"
+        ],
+        [
+          "Non-melee attacks and resistances",
+          "/non-melee-attacks-and-resistances/"
+        ],
+        [
+          "Winning The Game",
+          "/winning-the-game/"
+        ]
+      ],
+      "empty_art": false,
+      "pagination_items": 0
+    }
+  ],
+  "open_recommendation": "Review duplicate published Welcome to AngbandOS pages and superseded Attribute Filters page; do not exclude all legacy products. No search scope changes were made.",
+  "animation_revision_3": {
+    "date": "2026-12-18",
+    "status": "Installed and verified in Wiki QA; supersedes the v2 warp",
+    "asset_commit": "caf5743809cb99e4fa3238a22ea7346a0c4265d2",
+    "assets": [
+      {
+        "blob": "166ac23529682543a776816c03ad8253ce8d399f",
+        "repoPath": "Images/Wiki/Illustrations/wiki-v3-search-no-results-crossroads.png",
+        "filename": "wiki-v3-search-no-results-crossroads.png",
+        "size": 537005
+      },
+      {
+        "blob": "8c7e695e4c961680a3bac60fd6caaaa48b5533c0",
+        "repoPath": "Images/Wiki/Illustrations/wiki-v3-search-no-results-crossroads-traveler-poses.png",
+        "filename": "wiki-v3-search-no-results-crossroads-traveler-poses.png",
+        "size": 474734
+      },
+      {
+        "blob": "0bc393e0220f7d04c2180e0f269c6f471832a80b",
+        "repoPath": "Images/Wiki/Illustrations/wiki-v3-search-no-results-crossroads-map.png",
+        "filename": "wiki-v3-search-no-results-crossroads-map.png",
+        "size": 107602
+      },
+      {
+        "blob": "5c2eb75e31f217f17407c14c96b0fb00b6fec532",
+        "repoPath": "Images/Wiki/Illustrations/wiki-v3-search-no-results-crossroads.webp",
+        "filename": "wiki-v3-search-no-results-crossroads.webp",
+        "size": 928684
+      }
+    ],
+    "animated_wp_id": 4335,
+    "animated_wp_source_url": "https://angbandos.skarstech.com/wiki-qa/wp-content/uploads/2026/12/wiki-v3-search-no-results-crossroads.webp",
+    "webp_width": 480,
+    "webp_height": 480,
+    "frames": 18,
+    "duration_ms": 2000,
+    "play_count": 1,
+    "alpha": true,
+    "creative_brief": "Original fantasy scene: a gust lifts a cloaked traveler's map at a crossroads, and the traveler lunges and catches it. No reproduced film shot or named character.",
+    "production": "Three transparent drawn source assets: fixed clean plate, four separately illustrated traveler poses and a loose map cutout. Static backgrounds; each animation frame composites a distinct pose and/or map position. No texture warp, no blend between poses. Script placed frames on 480 x 480 canvas then losslessly encoded WebP at 10 fps; identical poses collapsed on encoding.",
+    "timing_frames": [
+      {
+        "i": 0,
+        "pose": 0,
+        "ax": 49,
+        "ay": 185,
+        "prop": null
+      },
+      {
+        "i": 1,
+        "pose": 0,
+        "ax": 49,
+        "ay": 185,
+        "prop": null
+      },
+      {
+        "i": 2,
+        "pose": 0,
+        "ax": 49,
+        "ay": 185,
+        "prop": null
+      },
+      {
+        "i": 3,
+        "pose": 1,
+        "ax": 50,
+        "ay": 182,
+        "prop": {
+          "x": 183,
+          "y": 247,
+          "angle": -14
+        }
+      },
+      {
+        "i": 4,
+        "pose": 1,
+        "ax": 52,
+        "ay": 182,
+        "prop": {
+          "x": 192,
+          "y": 238,
+          "angle": 3
+        }
+      },
+      {
+        "i": 5,
+        "pose": 1,
+        "ax": 54,
+        "ay": 182,
+        "prop": {
+          "x": 201,
+          "y": 228,
+          "angle": 18
+        }
+      },
+      {
+        "i": 6,
+        "pose": 1,
+        "ax": 56,
+        "ay": 182,
+        "prop": {
+          "x": 211,
+          "y": 220,
+          "angle": 30
+        }
+      },
+      {
+        "i": 7,
+        "pose": 1,
+        "ax": 58,
+        "ay": 182,
+        "prop": {
+          "x": 220,
+          "y": 212,
+          "angle": 38
+        }
+      },
+      {
+        "i": 8,
+        "pose": 2,
+        "ax": 57,
+        "ay": 214,
+        "prop": {
+          "x": 229,
+          "y": 206,
+          "angle": 41
+        }
+      },
+      {
+        "i": 9,
+        "pose": 2,
+        "ax": 60,
+        "ay": 214,
+        "prop": {
+          "x": 238,
+          "y": 200,
+          "angle": 38
+        }
+      },
+      {
+        "i": 10,
+        "pose": 2,
+        "ax": 63,
+        "ay": 214,
+        "prop": {
+          "x": 247,
+          "y": 197,
+          "angle": 30
+        }
+      },
+      {
+        "i": 11,
+        "pose": 2,
+        "ax": 66,
+        "ay": 214,
+        "prop": {
+          "x": 257,
+          "y": 194,
+          "angle": 18
+        }
+      },
+      {
+        "i": 12,
+        "pose": 2,
+        "ax": 69,
+        "ay": 214,
+        "prop": {
+          "x": 266,
+          "y": 194,
+          "angle": 3
+        }
+      },
+      {
+        "i": 13,
+        "pose": 2,
+        "ax": 72,
+        "ay": 214,
+        "prop": {
+          "x": 275,
+          "y": 195,
+          "angle": -14
+        }
+      },
+      {
+        "i": 14,
+        "pose": 3,
+        "ax": 74,
+        "ay": 185,
+        "prop": null
+      },
+      {
+        "i": 15,
+        "pose": 3,
+        "ax": 73,
+        "ay": 185,
+        "prop": null
+      },
+      {
+        "i": 16,
+        "pose": 3,
+        "ax": 72,
+        "ay": 185,
+        "prop": null
+      },
+      {
+        "i": 17,
+        "pose": 3,
+        "ax": 71,
+        "ay": 185,
+        "prop": null
+      },
+      {
+        "i": 18,
+        "pose": 3,
+        "ax": 70,
+        "ay": 185,
+        "prop": null
+      },
+      {
+        "i": 19,
+        "pose": 3,
+        "ax": 69,
+        "ay": 185,
+        "prop": null
+      }
+    ],
+    "reduced_motion": "Original v2 still remains the img fallback; annotated source selects animated v3 only when prefers-reduced-motion is no-preference.",
+    "checks": [
+      "WordPress original animated WebP byte-identical to local output",
+      "Parsed animation frame count, time and alpha",
+      "Compared five story frames over approved parchment",
+      "Verified live QA empty query receives v3 and successful query does not"
+    ]
+  },
+  "looping_illustration": {
+    "new_derivative": "Images/Wiki/Illustrations/wiki-v3-search-no-results-crossroads-loop.webp",
+    "archive_commit": "7fdad4302cf1510fa2ccacd624c600ee1422a63a",
+    "wordpress_media_id": 4431,
+    "sha256": "c590d2c05669c3989e7c0ba9b0440140c952bf192189bb5b80f9a4bad95796ab",
+    "frames": 18,
+    "action_ms": 2000,
+    "final_hold_added_ms": 800,
+    "cycle_ms": 2800,
+    "repeat": "infinite",
+    "reduced_motion": "unchanged static PNG",
+    "page_control": "Show still illustration",
+    "placements": [
+      "search no-results only",
+      "Wiki Sidebar Adventure Awaits"
+    ],
+    "relocation": "Previous Adventure Awaits PNG below copy in Leaderboard card",
+    "verified": [
+      "exact byte readback",
+      "home",
+      "no-result search",
+      "positive search",
+      "template and part readback"
+    ]
+  }
+}

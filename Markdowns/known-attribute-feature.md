@@ -6,6 +6,8 @@ The Known Attribute feature provides an equipment attribute set that reflects wh
 
 The feature does not replace the player's actual attribute calculations. `PlayerAttributeSet` and `EquipmentAttributeSet` continue to represent actual gameplay values. `KnownAttributeSet` is the filtered equipment attribute set intended for known/display-oriented calculations.
 
+The framework defines the attribute and its general behavior. Any override in the GamePack section below is local configuration, not the vanilla Angband Catalog or the framework-wide default.
+
 ## Configuration
 
 The policy is configured on `SummationAttributeGameConfiguration` through the `MergeWhenItemUnknown` property.
@@ -16,7 +18,7 @@ The policy is configured on `SummationAttributeGameConfiguration` through the `M
 
 The property belongs to the configuration model, not to a hard-coded runtime attribute rule. The runtime `SummationAttribute` receives the configured value and the runtime `Attribute` exposes that value for aggregation.
 
-### Cthangband configuration
+### Cthangband GamePack configuration
 
 These three attributes override the default and do not merge when their item is unknown:
 
@@ -67,4 +69,3 @@ The final implementation incorporates these corrections to the initial implement
 - The Cthangband configuration overrides are on `MeleeToHitAttribute`, `ToDamageAttribute`, and `BonusArmorClassAttribute`.
 - Verification is performed only by the character render screen. It is not performed in `BuildPlayerEffectiveAttributeSets` or during ordinary game updates.
 - The verification preserves the existing display behavior and throws only when the new known equipment aggregate differs from the corresponding existing equipment aggregate.
-

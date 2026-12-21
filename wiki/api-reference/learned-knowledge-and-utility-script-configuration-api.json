@@ -1,0 +1,580 @@
+{
+  "schema": 1,
+  "scope": "Eight explicitly accessible configuration types: four learned-knowledge classes and four utility scripts. Exact source declarations and observed implementation, not a compatibility promise.",
+  "SourceCommitSha": "7d898bbf90220472ae3bb1c09b7d013c6fea40c1",
+  "VerifiedCommitSha": "08c2bce10b16e4b17cdb28be9ce89188b80772e7",
+  "verified_source_blobs": {
+    "AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs": "4c181669090e02cec1ae62f99a0cee17e305d51f",
+    "AngbandOS.Core/Singletons/DamageLearnedKnowledge.cs": "fc4987e09103eca7f2dd7ac410bccc6c1cc22438",
+    "AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs": "21d076be9b56265840784ccfb0a86b65c34ad6ba",
+    "AngbandOS.Core/Singletons/DurationLearnedKnowledge.cs": "fd60b10e3514a98108504f44687c2ae0d27270f0",
+    "AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs": "69b828312d9e2f845ac21e0016473077a97600fd",
+    "AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs": "8d6f1e4137ceec0c156eae934fa4518f7fe0bac2",
+    "AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs": "39aafbf229b39b2b52e7b289a1d1d38fd78e5ef5",
+    "AngbandOS.Core/Singletons/RangeLearnedKnowledge.cs": "1a42fbb125148051d9b0fd23c13873943226bd92",
+    "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs": "146f4ce34e1f92b70395a3c65238989fab593fad",
+    "AngbandOS.Core/Singletons/RechargeItemScript.cs": "25a4af3e13a08840500847575f576ca6ee2c59b6",
+    "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs": "a9a3affa2ae463a7eca4069573962171bdba6899",
+    "AngbandOS.Core/Singletons/RenderMessageScript.cs": "d8828913daa7ab6a4cc0f7cb61309e94c6e7b643",
+    "AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs": "1ce8147f99360f635b67ec4a132cbb3e57e67376",
+    "AngbandOS.Core/Singletons/TeleportSelfScript.cs": "17277ee26d54d177915424559a4ec4f2d8884af2",
+    "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs": "566858393e15455f2a0b6eced44de51e4a55b401",
+    "AngbandOS.Core/Singletons/TimerScript.cs": "a367b2aa8837d848fca77679b1cae8dd3a0ea32c",
+    "AngbandOS.Core/Singletons/Timer.cs": "e3fa857f209addb4e45511dc403e6e6e6efa379f",
+    "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs": "a285f40c77e69d7580880d8233c675a5b91ff8ca",
+    "AngbandOS.Core/Singletons/UniversalScript.cs": "e16c794e8ccc2fb23cf585c452ddfc1b68744241",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core/Singletons/LearnedKnowledge.cs": "767ff68e97473052d0c8ab8d7f0856cea2fceb1f"
+  },
+  "notable_runtime_findings": [
+    "Experience details select ordered inclusive threshold rows; null is unbounded, and an empty set fails binding.",
+    "Recharge turns are passed to the selected item’s own script, not scheduled by the wrapper.",
+    "TimerScript stores Used without overriding UsesItem. Quiet uses the direct assignment path; PreMessage prints before the enabled conditional."
+  ],
+  "qa_base": "https://angbandos.skarstech.com/wiki-qa/",
+  "runtime_gameplay_tested": false,
+  "types": [
+    {
+      "title": "DamageLearnedKnowledgeGameConfiguration",
+      "slug": "damage-learned-knowledge-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "4c181669090e02cec1ae62f99a0cee17e305d51f",
+      "kind": "Class",
+      "decl": "public class DamageLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines the damage expression displayed when a knowledge entry is revealed.",
+      "remarks": "The singleton parses the numeric expression at binding and minimizes it when creating the damage detail, prefixed “dam”. The common learned-knowledge minimize options floor decimal division results. JSON export preserves the original expression text. This class supplies a display detail; it does not apply damage.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/DamageLearnedKnowledge.cs#L13-L26",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/DamageLearnedKnowledge.cs#L29-L39",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/LearnedKnowledge.cs#L9-L20",
+          "Shared minimize options"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "DamageExpressionText",
+          "anchor": "damageexpressiontext",
+          "line": 10,
+          "signature": "public virtual string DamageExpressionText { get; set; }",
+          "description": "Numeric expression text parsed when the singleton binds. There is no property initializer. The learned detail is based on the minimized expression, not on an attack result."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DamageLearnedKnowledgeGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines the damage expression displayed when a knowledge entry is revealed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class DamageLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#damageexpressiontext\">DamageExpressionText</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"damageexpressiontext\"} -->\n<h3 class=\"wp-block-heading\" id=\"damageexpressiontext\">DamageExpressionText</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string DamageExpressionText { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric expression text parsed when the singleton binds. There is no property initializer. The learned detail is based on the minimized expression, not on an attack result.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The singleton parses the numeric expression at binding and minimizes it when creating the damage detail, prefixed “dam”. The common learned-knowledge minimize options floor decimal division results. JSON export preserves the original expression text. This class supplies a display detail; it does not apply damage.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For example, expression text &quot;12&quot; describes a displayed damage value of 12; constructing this configuration does not perform an attack.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/DamageLearnedKnowledge.cs#L13-L26\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/DamageLearnedKnowledge.cs#L29-L39\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/LearnedKnowledge.cs#L9-L20\">Shared minimize options</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7d898bbf90220472ae3bb1c09b7d013c6fea40c1\">7d898bb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5663,
+      "ok": true,
+      "proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "DurationLearnedKnowledgeGameConfiguration",
+      "slug": "duration-learned-knowledge-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "21d076be9b56265840784ccfb0a86b65c34ad6ba",
+      "kind": "Class",
+      "decl": "public class DurationLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines the duration expression displayed when a knowledge entry is revealed.",
+      "remarks": "The runtime parses the text during binding and produces a learned detail prefixed “dur”. It minimizes the expression using the shared learned-knowledge options and preserves the authored text on JSON export. It does not start or modify a timer.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/DurationLearnedKnowledge.cs#L13-L26",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/DurationLearnedKnowledge.cs#L29-L38",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/LearnedKnowledge.cs#L9-L20",
+          "Shared minimize options"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "DurationExpressionText",
+          "anchor": "durationexpressiontext",
+          "line": 10,
+          "signature": "public virtual string DurationExpressionText { get; set; }",
+          "description": "Numeric expression text for the displayed duration. The property has no initializer; the runtime parses the supplied value at binding."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DurationLearnedKnowledgeGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines the duration expression displayed when a knowledge entry is revealed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class DurationLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#durationexpressiontext\">DurationExpressionText</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"durationexpressiontext\"} -->\n<h3 class=\"wp-block-heading\" id=\"durationexpressiontext\">DurationExpressionText</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string DurationExpressionText { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric expression text for the displayed duration. The property has no initializer; the runtime parses the supplied value at binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime parses the text during binding and produces a learned detail prefixed “dur”. It minimizes the expression using the shared learned-knowledge options and preserves the authored text on JSON export. It does not start or modify a timer.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For example, expression text &quot;8&quot; can describe a duration without setting any timer state.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/DurationLearnedKnowledge.cs#L13-L26\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/DurationLearnedKnowledge.cs#L29-L38\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/LearnedKnowledge.cs#L9-L20\">Shared minimize options</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7d898bbf90220472ae3bb1c09b7d013c6fea40c1\">7d898bb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5664,
+      "ok": true,
+      "proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "ExperienceLearnedKnowledgeGameConfiguration",
+      "slug": "experience-learned-knowledge-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "69b828312d9e2f845ac21e0016473077a97600fd",
+      "kind": "Class",
+      "decl": "public class ExperienceLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Chooses another learned-knowledge entry according to the player’s current experience level.",
+      "remarks": "At binding, the runtime rejects an empty array by throwing an exception, resolves each key, and preserves the supplied row order. When details are requested it advances past each non-null maximum strictly below the player’s level. The first applicable entry supplies its own LearnedDetails. Equality stays in the current row; a null maximum stops the search. The loop does not guard against exhausting the array, so use ascending bounded rows and an unbounded final row if the configured maxima do not cover every possible level.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs#L17-L30",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs#L37-L50",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs#L54-L63",
+          "Runtime implementation 3"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ExperienceLearnedKnowledgeBindingTuples",
+          "anchor": "experiencelearnedknowledgebindingtuples",
+          "line": 16,
+          "signature": "public virtual (int? MaxExperienceLevel, string LearnedKnowledgeBindingKey)[] ExperienceLearnedKnowledgeBindingTuples { get; set; }",
+          "description": "Ordered rows of an inclusive nullable maximum experience level and a key resolving to another LearnedKnowledge instance. A null maximum is unbounded: rows after it are unreachable in this selection loop."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ExperienceLearnedKnowledgeGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Chooses another learned-knowledge entry according to the player’s current experience level.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ExperienceLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#experiencelearnedknowledgebindingtuples\">ExperienceLearnedKnowledgeBindingTuples</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"experiencelearnedknowledgebindingtuples\"} -->\n<h3 class=\"wp-block-heading\" id=\"experiencelearnedknowledgebindingtuples\">ExperienceLearnedKnowledgeBindingTuples</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (int? MaxExperienceLevel, string LearnedKnowledgeBindingKey)[] ExperienceLearnedKnowledgeBindingTuples { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Ordered rows of an inclusive nullable maximum experience level and a key resolving to another LearnedKnowledge instance. A null maximum is unbounded: rows after it are unreachable in this selection loop.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>At binding, the runtime rejects an empty array by throwing an exception, resolves each key, and preserves the supplied row order. When details are requested it advances past each non-null maximum strictly below the player’s level. The first applicable entry supplies its own LearnedDetails. Equality stays in the current row; a null maximum stops the search. The loop does not guard against exhausting the array, so use ascending bounded rows and an unbounded final row if the configured maxima do not cover every possible level.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A row with maximum 10 followed by a null-maximum row selects the first entry at level 10 and the second at level 11. The two keys must resolve to entries configured in the project.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs#L17-L30\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs#L37-L50\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs#L54-L63\">Runtime implementation 3</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7d898bbf90220472ae3bb1c09b7d013c6fea40c1\">7d898bb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5665,
+      "ok": true,
+      "proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RangeLearnedKnowledgeGameConfiguration",
+      "slug": "range-learned-knowledge-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "39aafbf229b39b2b52e7b289a1d1d38fd78e5ef5",
+      "kind": "Class",
+      "decl": "public class RangeLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Defines the range expression displayed when a knowledge entry is revealed.",
+      "remarks": "The runtime parses the supplied numeric expression at binding, returns a minimized expression with the prefix “range”, and exports the original text when serialized. This configuration does not calculate a target point or apply a distance limit to another command.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/RangeLearnedKnowledge.cs#L13-L26",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RangeLearnedKnowledge.cs#L29-L38",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/LearnedKnowledge.cs#L9-L20",
+          "Shared minimize options"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "RangeExpressionText",
+          "anchor": "rangeexpressiontext",
+          "line": 10,
+          "signature": "public virtual string RangeExpressionText { get; set; }",
+          "description": "Numeric expression for the displayed range. There is no property initializer. The detail uses the common learned-knowledge minimize options."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RangeLearnedKnowledgeGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines the range expression displayed when a knowledge entry is revealed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RangeLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#rangeexpressiontext\">RangeExpressionText</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"rangeexpressiontext\"} -->\n<h3 class=\"wp-block-heading\" id=\"rangeexpressiontext\">RangeExpressionText</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string RangeExpressionText { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric expression for the displayed range. There is no property initializer. The detail uses the common learned-knowledge minimize options.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime parses the supplied numeric expression at binding, returns a minimized expression with the prefix “range”, and exports the original text when serialized. This configuration does not calculate a target point or apply a distance limit to another command.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Numeric text &quot;6&quot; can provide a learned range detail without altering targeting rules.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/RangeLearnedKnowledge.cs#L13-L26\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/RangeLearnedKnowledge.cs#L29-L38\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/LearnedKnowledge.cs#L9-L20\">Shared minimize options</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7d898bbf90220472ae3bb1c09b7d013c6fea40c1\">7d898bb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5662,
+      "ok": true,
+      "proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RechargeItemScriptGameConfiguration",
+      "slug": "recharge-item-script-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "146f4ce34e1f92b70395a3c65238989fab593fad",
+      "kind": "Class",
+      "decl": "public class RechargeItemScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures a script that selects an item and delegates recharging to the item’s own script.",
+      "remarks": "The runtime parses the turns expression at binding. It invokes item selection with a rechargeable-item filter, checks for a selected item and its RechargeScript, then passes the evaluated integer to that script and returns a successful Used result. The value is not a delay scheduled by this configuration; how it affects an item is decided by the selected item’s recharge script.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/RechargeItemScript.cs#L11-L34",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RechargeItemScript.cs#L37-L51",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RechargeItemScript.cs#L53-L72",
+          "Runtime implementation 3"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "TurnsExpression",
+          "anchor": "turnsexpression",
+          "line": 10,
+          "signature": "public virtual string TurnsExpression { get; set; } = \"60\";",
+          "description": "Numeric expression passed to the item’s recharge script as an integer. The declared default is \"60\"."
+        },
+        {
+          "title": "SelectItemMessage",
+          "anchor": "selectitemmessage",
+          "line": 15,
+          "signature": "public virtual string SelectItemMessage { get; set; } = \"Recharge which item? \";",
+          "description": "Text passed into the item selector as its prompt; the declaration includes a trailing space in the default."
+        },
+        {
+          "title": "NonRechargeableItemMessage",
+          "anchor": "nonrechargeableitemmessage",
+          "line": 20,
+          "signature": "public virtual string NonRechargeableItemMessage { get; set; } = \"That is not rechargeable!\";",
+          "description": "Message printed if the selector returns an item with no RechargeScript. This branch returns an unused result."
+        },
+        {
+          "title": "NothingRechargeableMessage",
+          "anchor": "nothingrechargeablemessage",
+          "line": 25,
+          "signature": "public virtual string NothingRechargeableMessage { get; set; } = \"You have nothing to recharge.\";",
+          "description": "Message printed when the selector returns false. A separate null-item branch returns unused without printing this message."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RechargeItemScriptGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a script that selects an item and delegates recharging to the item’s own script.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RechargeItemScriptGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#turnsexpression\">TurnsExpression</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#selectitemmessage\">SelectItemMessage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#nonrechargeableitemmessage\">NonRechargeableItemMessage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#nothingrechargeablemessage\">NothingRechargeableMessage</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"turnsexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"turnsexpression\">TurnsExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string TurnsExpression { get; set; } = &quot;60&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric expression passed to the item’s recharge script as an integer. The declared default is &quot;60&quot;.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"selectitemmessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"selectitemmessage\">SelectItemMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string SelectItemMessage { get; set; } = &quot;Recharge which item? &quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text passed into the item selector as its prompt; the declaration includes a trailing space in the default.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nonrechargeableitemmessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"nonrechargeableitemmessage\">NonRechargeableItemMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string NonRechargeableItemMessage { get; set; } = &quot;That is not rechargeable!&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Message printed if the selector returns an item with no RechargeScript. This branch returns an unused result.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"nothingrechargeablemessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"nothingrechargeablemessage\">NothingRechargeableMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string NothingRechargeableMessage { get; set; } = &quot;You have nothing to recharge.&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Message printed when the selector returns false. A separate null-item branch returns unused without printing this message.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime parses the turns expression at binding. It invokes item selection with a rechargeable-item filter, checks for a selected item and its RechargeScript, then passes the evaluated integer to that script and returns a successful Used result. The value is not a delay scheduled by this configuration; how it affects an item is decided by the selected item’s recharge script.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>An expression of &quot;12&quot; passes the integer 12 to the selected rechargeable item’s script. This does not guarantee a particular charge amount.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/RechargeItemScript.cs#L11-L34\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/RechargeItemScript.cs#L37-L51\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/RechargeItemScript.cs#L53-L72\">Runtime implementation 3</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7d898bbf90220472ae3bb1c09b7d013c6fea40c1\">7d898bb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5666,
+      "ok": true,
+      "proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RenderMessageScriptGameConfiguration",
+      "slug": "render-message-script-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "a9a3affa2ae463a7eca4069573962171bdba6899",
+      "kind": "Class",
+      "decl": "public class RenderMessageScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures a universal script that posts one message and carries separate item-use and item-identification flags.",
+      "remarks": "The runtime copies and re-exports the message and the two flags. ExecuteScript posts the text; the base universal adapters read the flags when their calling mechanism needs a Used or Identified result. The flags alone do not change the message or prove that an item was consumed or identified by every caller.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/RenderMessageScript.cs#L12-L18",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RenderMessageScript.cs#L26-L46",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/UniversalScript.cs#L33-L80",
+          "Result flags across calling adapters"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Message",
+          "anchor": "message",
+          "line": 10,
+          "signature": "public virtual string Message { get; set; }",
+          "description": "Text forwarded to the game’s message output when the script executes."
+        },
+        {
+          "title": "UsesItem",
+          "anchor": "usesitem",
+          "line": 15,
+          "signature": "public virtual bool UsesItem { get; set; } = false;",
+          "description": "Flag used by the universal adapters for their item-use outcome; defaults to false."
+        },
+        {
+          "title": "IdentifiesItem",
+          "anchor": "identifiesitem",
+          "line": 20,
+          "signature": "public virtual bool IdentifiesItem { get; set; } = false;",
+          "description": "Flag used by the universal adapters for their identification outcome; defaults to false."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RenderMessageScriptGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a universal script that posts one message and carries separate item-use and item-identification flags.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RenderMessageScriptGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#message\">Message</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#usesitem\">UsesItem</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#identifiesitem\">IdentifiesItem</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"message\"} -->\n<h3 class=\"wp-block-heading\" id=\"message\">Message</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Message { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text forwarded to the game’s message output when the script executes.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"usesitem\"} -->\n<h3 class=\"wp-block-heading\" id=\"usesitem\">UsesItem</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool UsesItem { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Flag used by the universal adapters for their item-use outcome; defaults to false.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"identifiesitem\"} -->\n<h3 class=\"wp-block-heading\" id=\"identifiesitem\">IdentifiesItem</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool IdentifiesItem { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Flag used by the universal adapters for their identification outcome; defaults to false.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime copies and re-exports the message and the two flags. ExecuteScript posts the text; the base universal adapters read the flags when their calling mechanism needs a Used or Identified result. The flags alone do not change the message or prove that an item was consumed or identified by every caller.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>With a message such as &quot;The room falls quiet.&quot; and both flags left false, the script posts the text without indicating item use or identification through those flags.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/RenderMessageScript.cs#L12-L18\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/RenderMessageScript.cs#L26-L46\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/UniversalScript.cs#L33-L80\">Result flags across calling adapters</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7d898bbf90220472ae3bb1c09b7d013c6fea40c1\">7d898bb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5668,
+      "ok": true,
+      "proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "TeleportSelfScriptGameConfiguration",
+      "slug": "teleport-self-script-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "1ce8147f99360f635b67ec4a132cbb3e57e67376",
+      "kind": "Class",
+      "decl": "public class TeleportSelfScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures the numeric range of the player’s self-teleport script.",
+      "remarks": "The runtime binds the expression, displays a minimized range detail, then evaluates it for execution. Anti-teleport state stops the move. The initial outer search range is capped at 200 and the initial minimum is half the capped range using integer division. If no acceptable destination is found in a round, the outer search widens (again subject to the cap) and the minimum shrinks. The destination must be in bounds, satisfy the grid occupancy and terrain rule, and not lie inside a vault. The script flags itself as used and identifying through its inherited universal adapters.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/TeleportSelfScript.cs#L17-L22",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TeleportSelfScript.cs#L27-L44",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TeleportSelfScript.cs#L51-L103",
+          "Runtime implementation 3"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TeleportSelfScript.cs#L104-L145",
+          "Runtime implementation 4"
+        ],
+        [
+          "AngbandOS.Core/Singletons/UniversalScript.cs#L33-L80",
+          "Calling adapters"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "DistanceExpression",
+          "anchor": "distanceexpression",
+          "line": 16,
+          "signature": "public virtual string DistanceExpression { get; set; } = \"10\";",
+          "description": "Numeric expression used for the initial search range. It is not a request for an exact landing distance. The declared default is \"10\"."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › TeleportSelfScriptGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures the numeric range of the player’s self-teleport script.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class TeleportSelfScriptGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#distanceexpression\">DistanceExpression</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"distanceexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"distanceexpression\">DistanceExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string DistanceExpression { get; set; } = &quot;10&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric expression used for the initial search range. It is not a request for an exact landing distance. The declared default is &quot;10&quot;.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime binds the expression, displays a minimized range detail, then evaluates it for execution. Anti-teleport state stops the move. The initial outer search range is capped at 200 and the initial minimum is half the capped range using integer division. If no acceptable destination is found in a round, the outer search widens (again subject to the cap) and the minimum shrinks. The destination must be in bounds, satisfy the grid occupancy and terrain rule, and not lie inside a vault. The script flags itself as used and identifying through its inherited universal adapters.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For a positive value of 10, the first search round looks for destinations whose game distance is from 5 to 10. It may widen the search; an exact displacement is not promised.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/TeleportSelfScript.cs#L17-L22\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/TeleportSelfScript.cs#L27-L44\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/TeleportSelfScript.cs#L51-L103\">Runtime implementation 3</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/TeleportSelfScript.cs#L104-L145\">Runtime implementation 4</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/UniversalScript.cs#L33-L80\">Calling adapters</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7d898bbf90220472ae3bb1c09b7d013c6fea40c1\">7d898bb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5669,
+      "ok": true,
+      "proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "TimerScriptGameConfiguration",
+      "slug": "timer-script-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+      "at": "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "source_blob": "566858393e15455f2a0b6eced44de51e4a55b401",
+      "kind": "Class",
+      "decl": "public class TimerScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures a named timer adjustment, optional enable condition and custom learned detail.",
+      "remarks": "A non-null value is evaluated as an integer adjustment; null resets the timer. Quiet updates call SetValue directly and return an unidentified result, bypassing the base timer’s normal clamping and notification path. Non-quiet updates use AddTimer or ResetTimer and return whether the timer reported a noticed transition. The pre-message is posted before the enabled check. The configuration’s Used value is retained and serialized, but the current runtime does not override the inherited UsesItem flag with it.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/TimerScript.cs#L11-L35",
+          "Runtime implementation 1"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TimerScript.cs#L53-L67",
+          "Runtime implementation 2"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TimerScript.cs#L68-L99",
+          "Runtime implementation 3"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TimerScript.cs#L104-L125",
+          "Runtime implementation 4"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Timer.cs#L77-L85",
+          "Normal adjustment delegates to SetTimer"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Timer.cs#L142-L189",
+          "Normal bounds and notices versus direct assignment"
+        ],
+        [
+          "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs#L27-L56",
+          "Base UsesItem and calling adapters"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited key contract"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Used",
+          "anchor": "used",
+          "line": 13,
+          "signature": "public virtual bool Used { get; set; } = true;",
+          "description": "Stored script configuration and export flag, initialized to true; the current eat/drink script adapters query the inherited UsesItem property rather than this field."
+        },
+        {
+          "title": "ValueExpression",
+          "anchor": "valueexpression",
+          "line": 21,
+          "signature": "public virtual string? ValueExpression { get; set; }",
+          "description": "Nullable numeric expression. Positive or negative results add or subtract time. Null requests a reset rather than adding zero."
+        },
+        {
+          "title": "TimerBindingKey",
+          "anchor": "timerbindingkey",
+          "line": 29,
+          "signature": "public virtual string TimerBindingKey { get; set; }",
+          "description": "Required key resolved to the timer singleton during binding."
+        },
+        {
+          "title": "CustomLearnedDetails",
+          "anchor": "customlearneddetails",
+          "line": 34,
+          "signature": "public virtual string? CustomLearnedDetails { get; set; } = null;",
+          "description": "Optional text that replaces the automatically generated learned detail. Without a custom value, a change displays a minimized “dur” expression; a reset displays an empty detail."
+        },
+        {
+          "title": "Quiet",
+          "anchor": "quiet",
+          "line": 39,
+          "signature": "public virtual bool Quiet { get; set; } = false;",
+          "description": "Defaults to false. True uses direct timer assignment and returns unidentified. It does not suppress a separately configured PreMessage."
+        },
+        {
+          "title": "PreMessage",
+          "anchor": "premessage",
+          "line": 44,
+          "signature": "public virtual string? PreMessage { get; set; } = null;",
+          "description": "Optional message printed before the enable condition is checked, so it can still print for a disabled script."
+        },
+        {
+          "title": "EnabledBoolPosFunctionBindingKey",
+          "anchor": "enabledboolposfunctionbindingkey",
+          "line": 49,
+          "signature": "public virtual string? EnabledBoolPosFunctionBindingKey { get; set; } = null;",
+          "description": "Optional key resolving to a Conditional singleton. A false condition prevents timer changes; no bound condition leaves the script enabled."
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › TimerScriptGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a named timer adjustment, optional enable condition and custom learned detail.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class TimerScriptGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#used\">Used</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#valueexpression\">ValueExpression</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#timerbindingkey\">TimerBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#customlearneddetails\">CustomLearnedDetails</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#quiet\">Quiet</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#premessage\">PreMessage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#enabledboolposfunctionbindingkey\">EnabledBoolPosFunctionBindingKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"used\"} -->\n<h3 class=\"wp-block-heading\" id=\"used\">Used</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Used { get; set; } = true;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stored script configuration and export flag, initialized to true; the current eat/drink script adapters query the inherited UsesItem property rather than this field.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"valueexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"valueexpression\">ValueExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? ValueExpression { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Nullable numeric expression. Positive or negative results add or subtract time. Null requests a reset rather than adding zero.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"timerbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"timerbindingkey\">TimerBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string TimerBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required key resolved to the timer singleton during binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs#L29\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"customlearneddetails\"} -->\n<h3 class=\"wp-block-heading\" id=\"customlearneddetails\">CustomLearnedDetails</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? CustomLearnedDetails { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional text that replaces the automatically generated learned detail. Without a custom value, a change displays a minimized “dur” expression; a reset displays an empty detail.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs#L34\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"quiet\"} -->\n<h3 class=\"wp-block-heading\" id=\"quiet\">Quiet</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool Quiet { get; set; } = false;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Defaults to false. True uses direct timer assignment and returns unidentified. It does not suppress a separately configured PreMessage.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs#L39\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"premessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"premessage\">PreMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? PreMessage { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional message printed before the enable condition is checked, so it can still print for a disabled script.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs#L44\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"enabledboolposfunctionbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"enabledboolposfunctionbindingkey\">EnabledBoolPosFunctionBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? EnabledBoolPosFunctionBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional key resolving to a Conditional singleton. A false condition prevents timer changes; no bound condition leaves the script enabled.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs#L49\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A non-null value is evaluated as an integer adjustment; null resets the timer. Quiet updates call SetValue directly and return an unidentified result, bypassing the base timer’s normal clamping and notification path. Non-quiet updates use AddTimer or ResetTimer and return whether the timer reported a noticed transition. The pre-message is posted before the enabled check. The configuration’s Used value is retained and serialized, but the current runtime does not override the inherited UsesItem flag with it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A null value requests a reset. If Quiet is true, that reset takes the direct assignment path and does not report identification, even though the new timer value is zero.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/TimerScript.cs#L11-L35\">Runtime implementation 1</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/TimerScript.cs#L53-L67\">Runtime implementation 2</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/TimerScript.cs#L68-L99\">Runtime implementation 3</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/TimerScript.cs#L104-L125\">Runtime implementation 4</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/Timer.cs#L77-L85\">Normal adjustment delegates to SetTimer</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/Timer.cs#L142-L189\">Normal bounds and notices versus direct assignment</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs#L27-L56\">Base UsesItem and calling adapters</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited key contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7d898bbf90220472ae3bb1c09b7d013c6fea40c1/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7d898bbf90220472ae3bb1c09b7d013c6fea40c1\">7d898bb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5667,
+      "ok": true,
+      "proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    }
+  ]
+}

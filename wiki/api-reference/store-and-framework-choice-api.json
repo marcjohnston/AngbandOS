@@ -1,0 +1,1288 @@
+{
+  "scope": "StoreFactory and Shopkeeper public configuration plus three framework-native enums, totaling 61 declared members; source verification, no build or gameplay tests.",
+  "SourceCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+  "VerifiedCommitSha": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+  "verified_against_dev_blobs_at": "8fb51d6a0a651ba539883f66f940eaa46f80d649",
+  "standards": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "evidence": {
+    "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs": "346897a8962e04cf8390bbd00e1ec9991a58ecb9",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core/Singletons/Shopkeeper.cs": "830d8c0b4730f8c77a7c36c836e8ef4d931c0743",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs": "2a302b5f587dbf31f04aba573f7e6bacd054277f",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Scripts/SellScript.cs": "5536a0e13711b61d4899eab9db8368bd9720a495",
+    "AngbandOS.Core/Models/Store.cs": "7aa2fee6993fa59327a22815c73d6d6f27336e11",
+    "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs": "e46511034f251ac69b83fc9e61c71bf5284ea944",
+    "AngbandOS.Core/Singletons/StoreFactory.cs": "43e2372b8e718d50f09b7b02c0ecae13e6186d2b",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/Scripts/ExamineStoreItemScript.cs": "5be6b8a5921214b3bdec4636fe88605b6d1fb43f",
+    "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs": "abca8a9204ca96e838eade2cb2c2018ebc439807",
+    "AngbandOS.Interface/Enums/AbilitiesEnum.cs": "4105b5c5c53b14154a863fe332ebd8f9fa7d89b8",
+    "AngbandOS.Interface/AngbandOS.Core.Interface.csproj": "85b639a9300b96113bfb717ab666275ca95fc9f5",
+    "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs": "f4857a51c0c7897416ea9707587044bd9fe8cc5a",
+    "AngbandOS.Core/Abilities/CharismaAbility.cs": "1dc61b5a7bedfd9a42432f4c1e92b2084cf24b0e",
+    "AngbandOS.Core/Abilities/ConstitutionAbility.cs": "c5790e505c444adf91e98ebcd981b0dcdb0f1cd7",
+    "AngbandOS.Core/Abilities/DexterityAbility.cs": "6146d555202b901b04e313fa712cf4e3d1327419",
+    "AngbandOS.Core/Abilities/IntelligenceAbility.cs": "fddc511acd4c39f50b244105190f0f8219380581",
+    "AngbandOS.Core/Abilities/StrengthAbility.cs": "9f70a8323c73825130e7a28b82c652c8d58bc1d5",
+    "AngbandOS.Core/Abilities/WisdomAbility.cs": "fae2763a67f64655886be9affa61b4a4660bf5c1",
+    "AngbandOS.Interface/Enums/AlignmentsEnum.cs": "1d753ae99ed7418433cb2ccd49aaca80e9e71486",
+    "AngbandOS.Core/Singletons/TextWidget.cs": "cc273ab74e94899d9efc3444520175320b2ed80f",
+    "AngbandOS.Core/Alignments/TopAlignment.cs": "b4ace7682238164c6f54829c84a954bed0c2ad16",
+    "AngbandOS.Core/Alignments/MiddleAlignment.cs": "ef34f10f05a2b43c792fac1dfd1d14c6c6908ffb",
+    "AngbandOS.Core/Alignments/BottomAlignment.cs": "c502bfc57a964c262f7f72721f534f37bca99409",
+    "AngbandOS.Interface/Enums/AlterActionsEnum.cs": "28ce16ea4dbcb48177e8915128ce2a2b02047355",
+    "AngbandOS.Core/AlterActions/AlterAction.cs": "8c696d75a0c7123b0a8b2a798b2fb9bd9b0b41ff",
+    "AngbandOS.Core/AlterActions/BashAlterAction.cs": "ae19fef1be223d30db52c0a26bbb92f94177ce83",
+    "AngbandOS.Core/AlterActions/CloseAlterAction.cs": "8e8c59e696cf9c63d9853341b67dcd0259140250",
+    "AngbandOS.Core/AlterActions/DisarmAlterAction.cs": "75f0020359104b2858e3f3a191fce5db467b59f9",
+    "AngbandOS.Core/AlterActions/OpenAlterAction.cs": "7ad3cebf3994b3ed0caf2e49aac6e19f6f62cf96",
+    "AngbandOS.Core/AlterActions/TunnelAlterAction.cs": "86af7158523f5ba68f4f8e7dc5ccad8a5aac8587"
+  },
+  "findings": [
+    "StoreFactory declares 43 settings; a working restocking configuration needs nonempty viable stock input and valid limits.",
+    "OwnerName is retained by the factory but the checked base Store header uses the selected Shopkeeper’s name and race.",
+    "Shopkeeper MaxCost caps a per-unit offer before stack multiplication; MinInflate feeds both pricing directions.",
+    "Ability, vertical alignment and terrain action names are AngbandOS framework enums; they do not imply a pack roster or stable wire contract."
+  ],
+  "types": [
+    {
+      "title": "ShopkeeperGameConfiguration",
+      "slug": "shopkeeper-game-configuration",
+      "decl": "public class ShopkeeperGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "346897a8962e04cf8390bbd00e1ec9991a58ecb9",
+      "summary": "Defines a shopkeeper’s display identity, race reference, purse limit, and input to store pricing.",
+      "remarks": "Register shopkeepers separately from stores. A store resolves its ShopkeeperNames to choose an owner. The economy uses the owner’s settings as inputs; this definition does not specify the shop’s inventory or restocking behavior.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs#L11",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Shopkeeper.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L226",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L431",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L176-L197",
+          "Behavior source: SellScript L176-L197"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L543-L605",
+          "Behavior source: Store L543-L605"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L720-L729",
+          "Behavior source: Store L720-L729"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Shopkeeper.cs#L47-L63",
+          "Behavior source: Shopkeeper L47-L63"
+        ]
+      ],
+      "members": [
+        {
+          "title": "MaxCost",
+          "kind": "property",
+          "signature": "public virtual int MaxCost { get; set; }",
+          "anchor": "maxcost",
+          "line": 16,
+          "description": "Shopkeeper’s purse limit for the per-item sale offer. The final quote applies stack count afterwards, so the total can exceed this number.",
+          "runtime_constructor_line": 16,
+          "source_links": [
+            "AngbandOS.Core/Scripts/SellScript.cs#L176-L197"
+          ]
+        },
+        {
+          "title": "MinInflate",
+          "kind": "property",
+          "signature": "public virtual int MinInflate { get; set; }",
+          "anchor": "mininflate",
+          "line": 21,
+          "description": "Owner-specific price input combined with the player’s Charisma price adjustment in both buy and sell calculations. It is not a standalone percentage of the final price.",
+          "runtime_constructor_line": 17,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L543-L605"
+          ]
+        },
+        {
+          "title": "Name",
+          "kind": "property",
+          "signature": "public virtual string Name { get; set; }",
+          "anchor": "name",
+          "line": 26,
+          "description": "Mechanically distinct from the registration key, this display name is read from the selected shopkeeper in the store header.",
+          "runtime_constructor_line": 18,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L720-L729"
+          ]
+        },
+        {
+          "title": "RaceName",
+          "kind": "property",
+          "signature": "public virtual string? RaceName { get; set; }",
+          "anchor": "racename",
+          "line": 31,
+          "description": "Optional key resolving to a registered Race; null yields no race suffix. A non-null missing key fails binding. Export uses the resolved race’s key.",
+          "runtime_constructor_line": 19,
+          "source_links": [
+            "AngbandOS.Core/Singletons/Shopkeeper.cs#L47-L63"
+          ]
+        }
+      ],
+      "id": 6293,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6293&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "StoreFactoryGameConfiguration",
+      "slug": "store-factory-game-configuration",
+      "decl": "public class StoreFactoryGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "e46511034f251ac69b83fc9e61c71bf5284ea944",
+      "summary": "Defines a store’s map presence, owner pool, stock generation, visible controls, and transaction behavior.",
+      "remarks": "The factory resolves keys for its tile, owners, item filters, stock entries and advertised commands. If maintenance is enabled, give it a viable stock source, compatible value threshold and room below maximum capacity. Replenishment retries until it reaches its target and does not stop at the outer loop if generation never succeeds. Hiding a price or a hint does not disable the underlying operation.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs#L11",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L324",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L434",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L157-L161",
+          "Behavior source: StoreFactory L157-L161"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L163-L166",
+          "Behavior source: StoreFactory L163-L166"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L168-L171",
+          "Behavior source: StoreFactory L168-L171"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L109-L124",
+          "Behavior source: Store L109-L124"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L132-L145",
+          "Behavior source: SellScript L132-L145"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L137-L142",
+          "Behavior source: StoreFactory L137-L142"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L187-L198",
+          "Behavior source: StoreFactory L187-L198"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L218-L233",
+          "Behavior source: StoreFactory L218-L233"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L738-L800",
+          "Behavior source: Store L738-L800"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L779-L800",
+          "Behavior source: Store L779-L800"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L144-L153",
+          "Behavior source: StoreFactory L144-L153"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L30-L48",
+          "Behavior source: Store L30-L48"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L245-L276",
+          "Behavior source: Store L245-L276"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L803-L819",
+          "Behavior source: Store L803-L819"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L130-L134",
+          "Behavior source: StoreFactory L130-L134"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L240-L243",
+          "Behavior source: Store L240-L243"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L121-L128",
+          "Behavior source: StoreFactory L121-L128"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L630-L646",
+          "Behavior source: Store L630-L646"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L321-L367",
+          "Behavior source: Store L321-L367"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L149-L164",
+          "Behavior source: Store L149-L164"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L165-L188",
+          "Behavior source: Store L165-L188"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L703-L713",
+          "Behavior source: Store L703-L713"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L720-L729",
+          "Behavior source: Store L720-L729"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L703-L714",
+          "Behavior source: Store L703-L714"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L369-L397",
+          "Behavior source: Store L369-L397"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L46-L60",
+          "Behavior source: SellScript L46-L60"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L377-L387",
+          "Behavior source: StoreFactory L377-L387"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L543-L570",
+          "Behavior source: Store L543-L570"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StoreFactory.cs#L389-L391",
+          "Behavior source: StoreFactory L389-L391"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L578-L605",
+          "Behavior source: Store L578-L605"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L10608-L10623",
+          "Behavior source: Game L10608-L10623"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L738-L743",
+          "Behavior source: Store L738-L743"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L245-L277",
+          "Behavior source: Store L245-L277"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L279-L299",
+          "Behavior source: Store L279-L299"
+        ],
+        [
+          "AngbandOS.Core/Scripts/ExamineStoreItemScript.cs#L17-L23",
+          "Behavior source: ExamineStoreItemScript L17-L23"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L19-L25",
+          "Behavior source: PurchaseStoreItemScript L19-L25"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L24-L38",
+          "Behavior source: PurchaseStoreItemScript L24-L38"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L83-L150",
+          "Behavior source: PurchaseStoreItemScript L83-L150"
+        ],
+        [
+          "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L106-L118",
+          "Behavior source: PurchaseStoreItemScript L106-L118"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L51-L61",
+          "Behavior source: SellScript L51-L61"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L84-L91",
+          "Behavior source: SellScript L84-L91"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L76-L87",
+          "Behavior source: SellScript L76-L87"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L93-L138",
+          "Behavior source: SellScript L93-L138"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L116-L130",
+          "Behavior source: SellScript L116-L130"
+        ],
+        [
+          "AngbandOS.Core/Models/Store.cs#L421-L435",
+          "Behavior source: Store L421-L435"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L102-L112",
+          "Behavior source: SellScript L102-L112"
+        ],
+        [
+          "AngbandOS.Core/Scripts/SellScript.cs#L110-L127",
+          "Behavior source: SellScript L110-L127"
+        ]
+      ],
+      "members": [
+        {
+          "title": "IsEmptyLot",
+          "kind": "property",
+          "signature": "public virtual bool IsEmptyLot { get; set; } = false;",
+          "anchor": "isemptylot",
+          "line": 24,
+          "description": "Marks a town lot as empty rather than a built store. The runtime definition carries the flag separately from its inventory settings.",
+          "runtime_constructor_line": 16,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L157-L161"
+          ]
+        },
+        {
+          "title": "BuildingsMadeFromPermanentRock",
+          "kind": "property",
+          "signature": "public virtual bool BuildingsMadeFromPermanentRock { get; set; } = true;",
+          "anchor": "buildingsmadefrompermanentrock",
+          "line": 32,
+          "description": "Chooses permanent rather than removable material for a non-empty store’s building definition.",
+          "runtime_constructor_line": 17,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L163-L166"
+          ]
+        },
+        {
+          "title": "StoreEntranceDoorsAreBlownOff",
+          "kind": "property",
+          "signature": "public virtual bool StoreEntranceDoorsAreBlownOff { get; set; } = false;",
+          "anchor": "storeentrancedoorsareblownoff",
+          "line": 40,
+          "description": "Authorizes randomized entrance placement in the building definition; this is distinct from the ownership-based access check.",
+          "runtime_constructor_line": 18,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L168-L171"
+          ]
+        },
+        {
+          "title": "PageSize",
+          "kind": "property",
+          "signature": "public virtual int PageSize { get; set; } = 26;",
+          "anchor": "pagesize",
+          "line": 48,
+          "description": "Number of displayed inventory slots and the scroll increment. Use a positive value; page calculations divide by it, and it does not change the stock limit.",
+          "runtime_constructor_line": 19,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L109-L124"
+          ]
+        },
+        {
+          "title": "UseHomeCarry",
+          "kind": "property",
+          "signature": "public virtual bool UseHomeCarry { get; set; } = false;",
+          "anchor": "usehomecarry",
+          "line": 53,
+          "description": "Uses the home-style carry routine instead of standard store carry when an item is deposited or sold.",
+          "runtime_constructor_line": 20,
+          "source_links": [
+            "AngbandOS.Core/Scripts/SellScript.cs#L132-L145"
+          ]
+        },
+        {
+          "title": "ItemFilterNames",
+          "kind": "property",
+          "signature": "public virtual string[] ItemFilterNames { get; set; } = new string[] { };",
+          "anchor": "itemfilternames",
+          "line": 62,
+          "description": "Keys of item filters used for acceptance. Matching any bound filter is enough; an empty list matches no items.",
+          "runtime_constructor_line": 21,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L137-L142",
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L187-L198"
+          ]
+        },
+        {
+          "title": "IsHomeThatCanBeBought",
+          "kind": "property",
+          "signature": "public virtual bool IsHomeThatCanBeBought { get; set; } = false;",
+          "anchor": "ishomethatcanbebought",
+          "line": 71,
+          "description": "Enables home-ownership locking. With this flag true, the current town must be the owned-home town; without an owned home, access is locked.",
+          "runtime_constructor_line": 22,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L218-L233"
+          ]
+        },
+        {
+          "title": "MaintainsStockLevels",
+          "kind": "property",
+          "signature": "public virtual bool MaintainsStockLevels { get; set; } = true;",
+          "anchor": "maintainsstocklevels",
+          "line": 80,
+          "description": "Enables automatic turnover/restocking. This is distinct from StoreMaintainsInventory, which gates inventory presentation and the selling command.",
+          "runtime_constructor_line": 23,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L738-L800"
+          ]
+        },
+        {
+          "title": "MaxInventory",
+          "kind": "property",
+          "signature": "public virtual int MaxInventory { get; set; } = 26; // TODO: This should default to the page size.",
+          "anchor": "maxinventory",
+          "line": 88,
+          "description": "Capacity in inventory entries, independently initialized from PageSize. Automatic restocking aims to leave room below this cap.",
+          "runtime_constructor_line": 24,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L779-L800"
+          ]
+        },
+        {
+          "title": "MinInventory",
+          "kind": "property",
+          "signature": "public virtual int MinInventory { get; set; } = 6;",
+          "anchor": "mininventory",
+          "line": 96,
+          "description": "Lower target for automatic inventory maintenance, still constrained by the requirement to leave capacity below MaxInventory.",
+          "runtime_constructor_line": 25,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L779-L800"
+          ]
+        },
+        {
+          "title": "StoreTurnover",
+          "kind": "property",
+          "signature": "public virtual int StoreTurnover { get; set; } = 9;",
+          "anchor": "storeturnover",
+          "line": 104,
+          "description": "Controls separate rolls for the deletion target and the replenishment amount during maintenance; it is not an exact number of items removed.",
+          "runtime_constructor_line": 26,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L738-L800"
+          ]
+        },
+        {
+          "title": "StoreStockManifestDefinitions",
+          "kind": "property",
+          "signature": "public virtual (string ItemFactoryName, int Weight)[]? StoreStockManifestDefinitions { get; set; } = null;",
+          "anchor": "storestockmanifestdefinitions",
+          "line": 119,
+          "description": "Optional list of named item factories with integer weights. Positive weights act as repeated tickets; zero or negative values supply no tickets. Supply at least one positive ticket if automatic stock generation uses this manifest.",
+          "runtime_constructor_line": 27,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L144-L153",
+            "AngbandOS.Core/Models/Store.cs#L30-L48",
+            "AngbandOS.Core/Models/Store.cs#L245-L276"
+          ]
+        },
+        {
+          "title": "ShufflesOwnersAndPricing",
+          "kind": "property",
+          "signature": "public virtual bool ShufflesOwnersAndPricing { get; set; } = true;",
+          "anchor": "shufflesownersandpricing",
+          "line": 128,
+          "description": "Allows StoreShuffle to choose a new owner, mark stock as on sale, clear fixed prices and discount non-random-artifact stock. It does not schedule the shuffle by itself.",
+          "runtime_constructor_line": 28,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L803-L819"
+          ]
+        },
+        {
+          "title": "ShopkeeperNames",
+          "kind": "property",
+          "signature": "public virtual string[] ShopkeeperNames { get; set; }",
+          "anchor": "shopkeepernames",
+          "line": 137,
+          "description": "Required registered shopkeeper keys. Owner selection draws uniformly by array slot, so repeated keys increase selection weight. An empty array gives owner selection no valid index.",
+          "runtime_constructor_line": 29,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L130-L134",
+            "AngbandOS.Core/Models/Store.cs#L240-L243"
+          ]
+        },
+        {
+          "title": "AdvertisedStoreCommand1Name",
+          "kind": "property",
+          "signature": "public virtual string? AdvertisedStoreCommand1Name { get; set; } = null;",
+          "anchor": "advertisedstorecommand1name",
+          "line": 142,
+          "description": "Optional registered StoreCommand for hint slot 1. Null leaves the slot blank. Advertising a command is separate from allowing it in the command dispatcher.",
+          "runtime_constructor_line": 30,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L121-L128",
+            "AngbandOS.Core/Models/Store.cs#L630-L646",
+            "AngbandOS.Core/Models/Store.cs#L321-L367"
+          ]
+        },
+        {
+          "title": "AdvertisedStoreCommand2Name",
+          "kind": "property",
+          "signature": "public virtual string? AdvertisedStoreCommand2Name { get; set; } = null;",
+          "anchor": "advertisedstorecommand2name",
+          "line": 147,
+          "description": "Optional registered StoreCommand for hint slot 2. Null leaves the slot blank. Advertising a command is separate from allowing it in the command dispatcher.",
+          "runtime_constructor_line": 31,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L121-L128",
+            "AngbandOS.Core/Models/Store.cs#L630-L646",
+            "AngbandOS.Core/Models/Store.cs#L321-L367"
+          ]
+        },
+        {
+          "title": "AdvertisedStoreCommand3Name",
+          "kind": "property",
+          "signature": "public virtual string? AdvertisedStoreCommand3Name { get; set; } = null;",
+          "anchor": "advertisedstorecommand3name",
+          "line": 152,
+          "description": "Optional registered StoreCommand for hint slot 3. Null leaves the slot blank. Advertising a command is separate from allowing it in the command dispatcher.",
+          "runtime_constructor_line": 32,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L121-L128",
+            "AngbandOS.Core/Models/Store.cs#L630-L646",
+            "AngbandOS.Core/Models/Store.cs#L321-L367"
+          ]
+        },
+        {
+          "title": "AdvertisedStoreCommand4Name",
+          "kind": "property",
+          "signature": "public virtual string? AdvertisedStoreCommand4Name { get; set; } = null;",
+          "anchor": "advertisedstorecommand4name",
+          "line": 157,
+          "description": "Optional registered StoreCommand for hint slot 4. Null leaves the slot blank. Advertising a command is separate from allowing it in the command dispatcher.",
+          "runtime_constructor_line": 33,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L121-L128",
+            "AngbandOS.Core/Models/Store.cs#L630-L646",
+            "AngbandOS.Core/Models/Store.cs#L321-L367"
+          ]
+        },
+        {
+          "title": "AdvertisedStoreCommand5Name",
+          "kind": "property",
+          "signature": "public virtual string? AdvertisedStoreCommand5Name { get; set; } = null;",
+          "anchor": "advertisedstorecommand5name",
+          "line": 162,
+          "description": "Optional registered StoreCommand for hint slot 5. Null leaves the slot blank. Advertising a command is separate from allowing it in the command dispatcher.",
+          "runtime_constructor_line": 34,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L121-L128",
+            "AngbandOS.Core/Models/Store.cs#L630-L646",
+            "AngbandOS.Core/Models/Store.cs#L321-L367"
+          ]
+        },
+        {
+          "title": "WidthOfDescriptionColumn",
+          "kind": "property",
+          "signature": "public virtual int WidthOfDescriptionColumn { get; set; } = 58;",
+          "anchor": "widthofdescriptioncolumn",
+          "line": 170,
+          "description": "Maximum text length for the inventory description. The draw path truncates longer descriptions; avoid negative values.",
+          "runtime_constructor_line": 35,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L149-L164"
+          ]
+        },
+        {
+          "title": "RenderWeightUnitOfMeasurement",
+          "kind": "property",
+          "signature": "public virtual bool RenderWeightUnitOfMeasurement { get; set; } = false;",
+          "anchor": "renderweightunitofmeasurement",
+          "line": 178,
+          "description": "Appends the literal lb to the inventory weight. It does not hide the weight when false.",
+          "runtime_constructor_line": 36,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L165-L188"
+          ]
+        },
+        {
+          "title": "TileName",
+          "kind": "property",
+          "signature": "public virtual string TileName { get; set; }",
+          "anchor": "tilename",
+          "line": 183,
+          "description": "Required registered Tile key. The bound tile is used for the store and supplies the fallback title text.",
+          "runtime_constructor_line": 37,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L130-L134",
+            "AngbandOS.Core/Models/Store.cs#L703-L713"
+          ]
+        },
+        {
+          "title": "ItemsRenderFlavorAware",
+          "kind": "property",
+          "signature": "public virtual bool ItemsRenderFlavorAware { get; set; } = true;",
+          "anchor": "itemsrenderflavoraware",
+          "line": 193,
+          "description": "Presentation setting stored by the factory. The checked base inventory draw uses the item’s own description and flavor symbol without reading this flag there.",
+          "runtime_constructor_line": 38,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L149-L164"
+          ]
+        },
+        {
+          "title": "OwnerName",
+          "kind": "property",
+          "signature": "public virtual string? OwnerName { get; set; } = null;",
+          "anchor": "ownername",
+          "line": 201,
+          "description": "Optional stored name override. The checked base Store header reads the selected Shopkeeper’s name and race instead; do not rely on this field to override that screen.",
+          "runtime_constructor_line": 39,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L720-L729"
+          ]
+        },
+        {
+          "title": "Title",
+          "kind": "property",
+          "signature": "public virtual string? Title { get; set; } = null;",
+          "anchor": "title",
+          "line": 209,
+          "description": "Optional store title. Null uses the tile description followed by the current owner’s purse limit.",
+          "runtime_constructor_line": 40,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L703-L714"
+          ]
+        },
+        {
+          "title": "StoreMaintainsInventory",
+          "kind": "property",
+          "signature": "public virtual bool StoreMaintainsInventory { get; set; } = true;",
+          "anchor": "storemaintainsinventory",
+          "line": 218,
+          "description": "Controls whether the base store shows inventory headers and whether the Sell command proceeds. It is separate from automatic turnover.",
+          "runtime_constructor_line": 41,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L369-L397",
+            "AngbandOS.Core/Scripts/SellScript.cs#L46-L60"
+          ]
+        },
+        {
+          "title": "ShowItemPricing",
+          "kind": "property",
+          "signature": "public virtual bool ShowItemPricing { get; set; } = true;",
+          "anchor": "showitempricing",
+          "line": 226,
+          "description": "Controls whether the base inventory display shows a price column; does not itself permit or prevent transactions.",
+          "runtime_constructor_line": 42,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L165-L188"
+          ]
+        },
+        {
+          "title": "MarkupRate",
+          "kind": "property",
+          "signature": "public virtual int MarkupRate { get; set; } = 100;",
+          "anchor": "markuprate",
+          "line": 234,
+          "description": "Store-level percent multiplier used when the player buys; 100 is neutral at this step, before the owner and Charisma adjustment.",
+          "runtime_constructor_line": 43,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L377-L387",
+            "AngbandOS.Core/Models/Store.cs#L543-L570"
+          ]
+        },
+        {
+          "title": "MarkdownRate",
+          "kind": "property",
+          "signature": "public virtual int MarkdownRate { get; set; } = 100;",
+          "anchor": "markdownrate",
+          "line": 242,
+          "description": "Store-level percent multiplier used when the player sells; 100 is neutral at this step, before the owner and Charisma adjustment.",
+          "runtime_constructor_line": 44,
+          "source_links": [
+            "AngbandOS.Core/Singletons/StoreFactory.cs#L389-L391",
+            "AngbandOS.Core/Models/Store.cs#L578-L605"
+          ]
+        },
+        {
+          "title": "PerformsMaintenanceWhenResting",
+          "kind": "property",
+          "signature": "public virtual bool PerformsMaintenanceWhenResting { get; set; } = true;",
+          "anchor": "performsmaintenancewhenresting",
+          "line": 247,
+          "description": "Controls whether this store participates in the player’s rest maintenance. The maintenance routine still respects MaintainsStockLevels.",
+          "runtime_constructor_line": 45,
+          "source_links": [
+            "AngbandOS.Core/Game.cs#L10608-L10623",
+            "AngbandOS.Core/Models/Store.cs#L738-L743"
+          ]
+        },
+        {
+          "title": "LevelForRandomItemCreation",
+          "kind": "property",
+          "signature": "public virtual int? LevelForRandomItemCreation { get; set; } = null;",
+          "anchor": "levelforrandomitemcreation",
+          "line": 258,
+          "description": "A specified base level switches replenishment to the general random item path, with a random level offset. Null uses the store’s weighted item-factory manifest.",
+          "runtime_constructor_line": 46,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L245-L277"
+          ]
+        },
+        {
+          "title": "MinimumItemValue",
+          "kind": "property",
+          "signature": "public virtual int MinimumItemValue { get; set; } = 0;",
+          "anchor": "minimumitemvalue",
+          "line": 263,
+          "description": "Newly generated store stock below this item value is skipped. This check is not the item-filter rule for player sales.",
+          "runtime_constructor_line": 47,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L279-L299"
+          ]
+        },
+        {
+          "title": "NoStockMessage",
+          "kind": "property",
+          "signature": "public virtual string NoStockMessage { get; set; } = \"I am currently out of stock.\";",
+          "anchor": "nostockmessage",
+          "line": 268,
+          "description": "Text shown when the player examines or tries to buy from empty stock.",
+          "runtime_constructor_line": 48,
+          "source_links": [
+            "AngbandOS.Core/Scripts/ExamineStoreItemScript.cs#L17-L23",
+            "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L19-L25"
+          ]
+        },
+        {
+          "title": "PurchaseMessage",
+          "kind": "property",
+          "signature": "public virtual string PurchaseMessage { get; set; } = \"Which item are you interested in? \";",
+          "anchor": "purchasemessage",
+          "line": 273,
+          "description": "Selection prompt when buying or taking an inventory entry.",
+          "runtime_constructor_line": 49,
+          "source_links": [
+            "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L24-L38"
+          ]
+        },
+        {
+          "title": "StoreSellsItems",
+          "kind": "property",
+          "signature": "public virtual bool StoreSellsItems { get; set; } = true;",
+          "anchor": "storesellsitems",
+          "line": 282,
+          "description": "Selects the paid purchase path; false uses the non-sale take path. It is not a substitute for hiding advertised commands.",
+          "runtime_constructor_line": 50,
+          "source_links": [
+            "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L83-L150"
+          ]
+        },
+        {
+          "title": "BoughtMessageAsBoughtBack",
+          "kind": "property",
+          "signature": "public virtual bool BoughtMessageAsBoughtBack { get; set; } = false;",
+          "anchor": "boughtmessageasboughtback",
+          "line": 291,
+          "description": "Selects bought back instead of bought in the paid acquisition confirmation; it does not change the price.",
+          "runtime_constructor_line": 51,
+          "source_links": [
+            "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L106-L118"
+          ]
+        },
+        {
+          "title": "SellPrompt",
+          "kind": "property",
+          "signature": "public virtual string SellPrompt { get; set; } = \"Sell which item? \";",
+          "anchor": "sellprompt",
+          "line": 296,
+          "description": "Prompt shown while selecting an item to sell or put into this store.",
+          "runtime_constructor_line": 52,
+          "source_links": [
+            "AngbandOS.Core/Scripts/SellScript.cs#L51-L61"
+          ]
+        },
+        {
+          "title": "StoreFullMessage",
+          "kind": "property",
+          "signature": "public virtual string StoreFullMessage { get; set; } = \"I have not the room in my Stores to keep it.\";",
+          "anchor": "storefullmessage",
+          "line": 301,
+          "description": "Feedback displayed when the store cannot accept another entry or stack.",
+          "runtime_constructor_line": 53,
+          "source_links": [
+            "AngbandOS.Core/Scripts/SellScript.cs#L84-L91"
+          ]
+        },
+        {
+          "title": "StoreMaintainsInscription",
+          "kind": "property",
+          "signature": "public virtual bool StoreMaintainsInscription { get; set; } = false;",
+          "anchor": "storemaintainsinscription",
+          "line": 309,
+          "description": "If false, clears the inscription on the item copy while preparing the transfer.",
+          "runtime_constructor_line": 54,
+          "source_links": [
+            "AngbandOS.Core/Scripts/SellScript.cs#L76-L87"
+          ]
+        },
+        {
+          "title": "StoreBuysItems",
+          "kind": "property",
+          "signature": "public virtual bool StoreBuysItems { get; set; } = true;",
+          "anchor": "storebuysitems",
+          "line": 317,
+          "description": "Selects the paid selling path. When false, the sell command can instead deposit the item without paying gold.",
+          "runtime_constructor_line": 55,
+          "source_links": [
+            "AngbandOS.Core/Scripts/SellScript.cs#L93-L138"
+          ]
+        },
+        {
+          "title": "BoughtVerb",
+          "kind": "property",
+          "signature": "public virtual string BoughtVerb { get; set; } = \"sold\";",
+          "anchor": "boughtverb",
+          "line": 325,
+          "description": "Verb interpolated into the paid sale confirmation. The non-sale deposit path uses a separate message.",
+          "runtime_constructor_line": 56,
+          "source_links": [
+            "AngbandOS.Core/Scripts/SellScript.cs#L116-L130"
+          ]
+        },
+        {
+          "title": "StoreIdentifiesItems",
+          "kind": "property",
+          "signature": "public virtual bool StoreIdentifiesItems { get; set; } = true;",
+          "anchor": "storeidentifiesitems",
+          "line": 333,
+          "description": "Controls identification changes on store carry and on paid sales, where the sold player item is marked flavor-aware and known.",
+          "runtime_constructor_line": 57,
+          "source_links": [
+            "AngbandOS.Core/Models/Store.cs#L421-L435",
+            "AngbandOS.Core/Scripts/SellScript.cs#L102-L112"
+          ]
+        },
+        {
+          "title": "StoreAnalyzesPurchases",
+          "kind": "property",
+          "signature": "public virtual bool StoreAnalyzesPurchases { get; set; } = true;",
+          "anchor": "storeanalyzespurchases",
+          "line": 338,
+          "description": "Controls whether the paid sale compares the item’s revised value to its initial estimate. The reaction routine is still called when false, but receives the original estimate as both values.",
+          "runtime_constructor_line": 58,
+          "source_links": [
+            "AngbandOS.Core/Scripts/SellScript.cs#L110-L127"
+          ]
+        }
+      ],
+      "id": 6296,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6296&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "AbilitiesEnum",
+      "slug": "abilities-enum",
+      "decl": "public enum AbilitiesEnum",
+      "path": "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "4105b5c5c53b14154a863fe332ebd8f9fa7d89b8",
+      "summary": "Names six engine ability singletons. The enum identifies an ability; it is not a player’s score.",
+      "remarks": "Generic enum binding matches the enum name to a registered singleton key. The numeric values are default zero-based ordinals in declaration order. This is the AngbandOS interface, not a statement about ability rosters in vanilla Angband.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/AbilitiesEnum.cs#L9",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L161-L178",
+          "Enum-to-key resolution"
+        ],
+        [
+          "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs#L24-L43",
+          "Example consumer and known mismatch"
+        ],
+        [
+          "AngbandOS.Core/Abilities/CharismaAbility.cs",
+          "Behavior source: CharismaAbility"
+        ],
+        [
+          "AngbandOS.Core/Abilities/ConstitutionAbility.cs",
+          "Behavior source: ConstitutionAbility"
+        ],
+        [
+          "AngbandOS.Core/Abilities/DexterityAbility.cs",
+          "Behavior source: DexterityAbility"
+        ],
+        [
+          "AngbandOS.Core/Abilities/IntelligenceAbility.cs",
+          "Behavior source: IntelligenceAbility"
+        ],
+        [
+          "AngbandOS.Core/Abilities/StrengthAbility.cs",
+          "Behavior source: StrengthAbility"
+        ],
+        [
+          "AngbandOS.Core/Abilities/WisdomAbility.cs",
+          "Behavior source: WisdomAbility"
+        ]
+      ],
+      "members": [
+        {
+          "title": "CharismaAbility",
+          "kind": "enum value",
+          "signature": "CharismaAbility",
+          "anchor": "charismaability",
+          "line": 11,
+          "description": "Social ability used by store price adjustment.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Abilities/CharismaAbility.cs"
+          ],
+          "value": 0
+        },
+        {
+          "title": "ConstitutionAbility",
+          "kind": "enum value",
+          "signature": "ConstitutionAbility",
+          "anchor": "constitutionability",
+          "line": 12,
+          "description": "Constitution ability key, separate from its current numeric score.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Abilities/ConstitutionAbility.cs"
+          ],
+          "value": 1
+        },
+        {
+          "title": "DexterityAbility",
+          "kind": "enum value",
+          "signature": "DexterityAbility",
+          "anchor": "dexterityability",
+          "line": 13,
+          "description": "Dexterity ability key, separate from its current numeric score.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Abilities/DexterityAbility.cs"
+          ],
+          "value": 2
+        },
+        {
+          "title": "IntelligenceAbility",
+          "kind": "enum value",
+          "signature": "IntelligenceAbility",
+          "anchor": "intelligenceability",
+          "line": 14,
+          "description": "Intelligence ability key. AbilityScoreScript currently modifies this ability in both directions, even if another value is configured.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Abilities/IntelligenceAbility.cs"
+          ],
+          "value": 3
+        },
+        {
+          "title": "StrengthAbility",
+          "kind": "enum value",
+          "signature": "StrengthAbility",
+          "anchor": "strengthability",
+          "line": 15,
+          "description": "Strength ability key.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Abilities/StrengthAbility.cs"
+          ],
+          "value": 4
+        },
+        {
+          "title": "WisdomAbility",
+          "kind": "enum value",
+          "signature": "WisdomAbility",
+          "anchor": "wisdomability",
+          "line": 16,
+          "description": "Wisdom ability key.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Abilities/WisdomAbility.cs"
+          ],
+          "value": 5
+        }
+      ],
+      "id": 6295,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6295&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "AlignmentsEnum",
+      "slug": "alignments-enum",
+      "decl": "public enum AlignmentsEnum",
+      "path": "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "1d753ae99ed7418433cb2ccd49aaca80e9e71486",
+      "summary": "Selects a vertical text alignment strategy, separate from horizontal justification.",
+      "remarks": "Strategies act on a line array and minimum height. They do not perform the TextWidget’s final row limit; the widget applies that separately after alignment. TopAlignment is the zero-valued default.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/AlignmentsEnum.cs#L9",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L161-L178",
+          "Enum-to-key resolution"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TextWidget.cs#L36-L41",
+          "Widget binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TextWidget.cs#L98-L113",
+          "Paint order"
+        ],
+        [
+          "AngbandOS.Core/Alignments/TopAlignment.cs",
+          "Behavior source: TopAlignment"
+        ],
+        [
+          "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+          "Behavior source: MiddleAlignment"
+        ],
+        [
+          "AngbandOS.Core/Alignments/BottomAlignment.cs",
+          "Behavior source: BottomAlignment"
+        ]
+      ],
+      "members": [
+        {
+          "title": "TopAlignment",
+          "kind": "enum value",
+          "signature": "TopAlignment",
+          "anchor": "topalignment",
+          "line": 11,
+          "description": "Pads shorter text at the bottom, leaving the first line at the top.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Alignments/TopAlignment.cs"
+          ],
+          "value": 0
+        },
+        {
+          "title": "MiddleAlignment",
+          "kind": "enum value",
+          "signature": "MiddleAlignment",
+          "anchor": "middlealignment",
+          "line": 12,
+          "description": "Adds leading blank lines to vertically position a shorter block near the middle. This strategy itself does not append bottom padding.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Alignments/MiddleAlignment.cs"
+          ],
+          "value": 1
+        },
+        {
+          "title": "BottomAlignment",
+          "kind": "enum value",
+          "signature": "BottomAlignment",
+          "anchor": "bottomalignment",
+          "line": 13,
+          "description": "Pads shorter text above the first line, pushing the content to the bottom.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/Alignments/BottomAlignment.cs"
+          ],
+          "value": 2
+        }
+      ],
+      "id": 6297,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6297&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "AlterActionsEnum",
+      "slug": "alter-actions-enum",
+      "decl": "public enum AlterActionsEnum",
+      "path": "AngbandOS.Interface/Enums/AlterActionsEnum.cs",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "source_blob": "28ce16ea4dbcb48177e8915128ce2a2b02047355",
+      "summary": "Names the engine’s alter-action singletons for terrain interactions.",
+      "remarks": "These names describe handlers, not fixed success outcomes. Each selected internal action delegates to a game method that decides the result for the particular tile. The enum does not make an otherwise invalid action work.",
+      "refs": [
+        [
+          "AngbandOS.Interface/Enums/AlterActionsEnum.cs#L9",
+          "Declaration"
+        ],
+        [
+          "AngbandOS.Interface/AngbandOS.Core.Interface.csproj#L1-L8",
+          "Target framework"
+        ],
+        [
+          "AngbandOS.Core/AlterActions/AlterAction.cs#L11-L29",
+          "Handler contract and key"
+        ],
+        [
+          "AngbandOS.Core/AlterActions/BashAlterAction.cs",
+          "Behavior source: BashAlterAction"
+        ],
+        [
+          "AngbandOS.Core/AlterActions/CloseAlterAction.cs",
+          "Behavior source: CloseAlterAction"
+        ],
+        [
+          "AngbandOS.Core/AlterActions/DisarmAlterAction.cs",
+          "Behavior source: DisarmAlterAction"
+        ],
+        [
+          "AngbandOS.Core/AlterActions/OpenAlterAction.cs",
+          "Behavior source: OpenAlterAction"
+        ],
+        [
+          "AngbandOS.Core/AlterActions/TunnelAlterAction.cs",
+          "Behavior source: TunnelAlterAction"
+        ]
+      ],
+      "members": [
+        {
+          "title": "BashAlterAction",
+          "kind": "enum value",
+          "signature": "BashAlterAction",
+          "anchor": "bashalteraction",
+          "line": 11,
+          "description": "Calls the closed-door bash action for the selected tile.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/AlterActions/BashAlterAction.cs"
+          ],
+          "value": 0
+        },
+        {
+          "title": "CloseAlterAction",
+          "kind": "enum value",
+          "signature": "CloseAlterAction",
+          "anchor": "closealteraction",
+          "line": 12,
+          "description": "Calls the door-close action.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/AlterActions/CloseAlterAction.cs"
+          ],
+          "value": 1
+        },
+        {
+          "title": "DisarmAlterAction",
+          "kind": "enum value",
+          "signature": "DisarmAlterAction",
+          "anchor": "disarmalteraction",
+          "line": 13,
+          "description": "Calls the trap-disarm action.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/AlterActions/DisarmAlterAction.cs"
+          ],
+          "value": 2
+        },
+        {
+          "title": "OpenAlterAction",
+          "kind": "enum value",
+          "signature": "OpenAlterAction",
+          "anchor": "openalteraction",
+          "line": 14,
+          "description": "Calls the door-open action.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/AlterActions/OpenAlterAction.cs"
+          ],
+          "value": 3
+        },
+        {
+          "title": "TunnelAlterAction",
+          "kind": "enum value",
+          "signature": "TunnelAlterAction",
+          "anchor": "tunnelalteraction",
+          "line": 15,
+          "description": "Calls the tunnel-through-tile action.",
+          "runtime_constructor_line": null,
+          "source_links": [
+            "AngbandOS.Core/AlterActions/TunnelAlterAction.cs"
+          ],
+          "value": 4
+        }
+      ],
+      "id": 6294,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6294&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    }
+  ],
+  "navigation": {
+    "hash": "c4a9d76f1f2225a18b6b2c2355943be7a352d215",
+    "api_index_id": 4613,
+    "linked_ids": [
+      6293,
+      6296,
+      6295,
+      6297,
+      6294
+    ]
+  }
+}

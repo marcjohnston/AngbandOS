@@ -1,0 +1,855 @@
+{
+  "scope": "Nine public gameplay and text configuration types with 33 declared properties. Source-verified runtime and configuration boundaries, no build or gameplay test.",
+  "SourceCommitSha": "0cce1c1b95ab8da3f0e93ff38c6045f20b98e7ed",
+  "VerifiedCommitSha": "0cce1c1b95ab8da3f0e93ff38c6045f20b98e7ed",
+  "verified_against_dev_blobs_at": "0cce1c1b95ab8da3f0e93ff38c6045f20b98e7ed",
+  "standards": [
+    "c522d4fc128cb66899096940590eecae63975886",
+    "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "312576853f6d1408e5b682143a3c361baab4348c",
+    "796f49f4d4b6588c3cdccac12c743364465161d0"
+  ],
+  "evidence": {
+    "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs": "363d3e8017068ff301dc8180a2c3f050c15ed753",
+    "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs": "2a302b5f587dbf31f04aba573f7e6bacd054277f",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs": "f4857a51c0c7897416ea9707587044bd9fe8cc5a",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Interface/Enums/AbilitiesEnum.cs": "4105b5c5c53b14154a863fe332ebd8f9fa7d89b8",
+    "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs": "a285f40c77e69d7580880d8233c675a5b91ff8ca",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/ChestTrapGameConfiguration.cs": "8865d8290886af19924b26cb902fedc1a6fadc5a",
+    "AngbandOS.Core/Singletons/ChestTrap.cs": "bf93522a3fad3847cfdf5e7d1972f2d01ac463de",
+    "AngbandOS.Core/Singletons/GridTileScript.cs": "41ce7fcb90e0ef62511baa66f0f99adffe21263e",
+    "AngbandOS.Core.Interface.Configuration/ChestTrapCombinationGameConfiguration.cs": "01f1478f16144dbedfbcd7401fa2b0e9ce868569",
+    "AngbandOS.Core/Singletons/ChestTrapCombination.cs": "6a1d726f87d5262ad544ebc842c56eb9ba30706e",
+    "AngbandOS.Core.Interface.Configuration/GodGameConfiguration.cs": "bba96a361ae9d8369195e9932485b0df85af627d",
+    "AngbandOS.Core/Singletons/God.cs": "3aaa0135f291f03be7be3891d39e83613be5d3d4",
+    "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs": "e88640e828cea5a2b28115ca0847a2e77d096b41",
+    "AngbandOS.Core/Singletons/Patron.cs": "6261e6b7bedf555aece49e68d18fd4bb60516e18",
+    "AngbandOS.Core.Interface.Configuration/PluralGameConfiguration.cs": "7bda8c5ec61ebd279c5cea956e934e223d957482",
+    "AngbandOS.Core/Plural.cs": "70bea8dc7119ab0a0c0ab98b98a420d54c360d4e",
+    "AngbandOS.Core.Interface.Configuration/SyllableSetGameConfiguration.cs": "cb075ab4bbb59c32a6e2e9b119658edaecf64578",
+    "AngbandOS.Core/Singletons/SyllableSet.cs": "2bfd01ac28a5d7089ed2f042d784f2ddaebd0c2f",
+    "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs": "8a89754753ba2ccea1e1245c9fc28e797b58f9f9",
+    "AngbandOS.Core/Singletons/Talent.cs": "40b13e39fec75a5521eada47db321f8463a79ce1",
+    "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs": "e51f07161dec5b6345f98d58c963841e9a2dbd9d",
+    "AngbandOS.Core/Singletons/TextWidget.cs": "cc273ab74e94899d9efc3444520175320b2ed80f",
+    "AngbandOS.Core/Singletons/Widget.cs": "dbe1a991efd87eac83a0068e311b937b9521b25c",
+    "AngbandOS.Interface/Enums/AlignmentsEnum.cs": "1d753ae99ed7418433cb2ccd49aaca80e9e71486",
+    "AngbandOS.Interface/Enums/JustificationsEnum.cs": "7f4e7ad0cf430b5075f2e3c6ce147896d5b78bf7"
+  },
+  "findings": [
+    "AbilityScoreScript binds its enum but execution always targets Intelligence; item-use adapters report the UsesItem flag.",
+    "Chest trap activation resolves a required GridTileScript and passes the player’s map coordinates; combinations bind ordered lists.",
+    "God favor state and the separate Patron reward table are not interchangeable. Patron runtime can use all of its first twenty reward entries.",
+    "Syllable name generation retries over-length results without a retry cap. TextWidget copies width and height but omits both from JSON export.",
+    "Talent.Use only dispatches its script; the failure calculation is a separate runtime method."
+  ],
+  "types": [
+    {
+      "title": "AbilityScoreScriptGameConfiguration",
+      "slug": "ability-score-script-game-configuration",
+      "decl": "public class AbilityScoreScriptGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "363d3e8017068ff301dc8180a2c3f050c15ed753",
+      "summary": "Configures an eat-or-quaff script that attempts to change an ability score.",
+      "remarks": "The constructor stores all four settings and binding resolves the configured enum. However, both execution branches use Intelligence instead of the resolved Ability. A successful restore/increase can identify the item; a blocked decrease can also identify it. Do not use this class to target another ability until the execution path changes.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L730",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L370",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L13123-L13158",
+          "Increase and decrease outcomes"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L161-L178",
+          "Enum and singleton lookup"
+        ],
+        [
+          "AngbandOS.Interface/Enums/AbilitiesEnum.cs#L9-L16",
+          "Ability enum and its first value"
+        ],
+        [
+          "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs#L34-L62",
+          "How adapters report item use"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "LearnedDetails",
+          "type": "string",
+          "signature": "public virtual string LearnedDetails { get; set; } = \"\";",
+          "line": 10,
+          "anchor": "learneddetails",
+          "description": "Text carried by the script for its learned item details. Defaults to the empty string.",
+          "constructor_line": 14,
+          "export_line": null
+        },
+        {
+          "title": "UsesItem",
+          "type": "bool",
+          "signature": "public virtual bool UsesItem { get; set; } = true;",
+          "line": 15,
+          "anchor": "usesitem",
+          "description": "Controls the used flag returned by activation, scroll/staff and rod adapters. Defaults to true. It does not prevent the underlying ability-change attempt.",
+          "constructor_line": 15,
+          "export_line": null
+        },
+        {
+          "title": "AbilityEnumValue",
+          "type": "AbilitiesEnum",
+          "signature": "public virtual AbilitiesEnum AbilityEnumValue { get; set; }",
+          "line": 20,
+          "anchor": "abilityenumvalue",
+          "description": "Selects the ability resolved during binding. An invalid enum value or missing registered ability causes binding to fail. Execution currently ignores the bound ability and always uses Intelligence.",
+          "constructor_line": 16,
+          "export_line": null
+        },
+        {
+          "title": "TrueToIncreaseFalseToDecrease",
+          "type": "bool",
+          "signature": "public virtual bool TrueToIncreaseFalseToDecrease { get; set; }",
+          "line": 25,
+          "anchor": "truetoincreasefalsetodecrease",
+          "description": "True selects attempted restoration and increase; false selects attempted decrease. As an uninitialized Boolean property it defaults to false. Both branches currently affect Intelligence.",
+          "constructor_line": 17,
+          "export_line": null
+        }
+      ],
+      "id": 6246,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6246&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "ChestTrapGameConfiguration",
+      "slug": "chest-trap-game-configuration",
+      "decl": "public class ChestTrapGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ChestTrapGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "8865d8290886af19924b26cb902fedc1a6fadc5a",
+      "summary": "Defines one in-game chest trap as a description and a script reference.",
+      "remarks": "Binding requires a registered GridTileScript. The runtime stores the description separately from execution. When processing a closed, trapped chest, the engine calls each configured script using the player’s current map coordinates. It uses the returned destruction flag, ignores the notice flag in this caller, and does not break the iteration when a script destroys the contents.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ChestTrapGameConfiguration.cs#L6",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L850",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L379",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ChestTrap.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L4342-L4357",
+          "In-game activation rules"
+        ],
+        [
+          "AngbandOS.Core/Singletons/GridTileScript.cs#L19-L26",
+          "Script return contract"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ActivationGridTileScriptBindingKey",
+          "type": "string",
+          "signature": "public virtual string ActivationGridTileScriptBindingKey { get; set; }",
+          "line": 11,
+          "anchor": "activationgridtilescriptbindingkey",
+          "description": "Required key for the GridTileScript called when the trap triggers. A null or missing key cannot be resolved by the required lookup.",
+          "constructor_line": 21,
+          "export_line": null
+        },
+        {
+          "title": "Description",
+          "type": "string",
+          "signature": "public virtual string Description { get; set; }",
+          "line": 16,
+          "anchor": "description",
+          "description": "Text stored on the trap and retained in configuration export. It does not change the script, and the chest activation loop does not print it automatically.",
+          "constructor_line": 20,
+          "export_line": null
+        }
+      ],
+      "id": 6244,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6244&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "ChestTrapCombinationGameConfiguration",
+      "slug": "chest-trap-combination-game-configuration",
+      "decl": "public class ChestTrapCombinationGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ChestTrapCombinationGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "01f1478f16144dbedfbcd7401fa2b0e9ce868569",
+      "summary": "Defines an ordered collection of trap keys for a chest configuration.",
+      "remarks": "The binder looks up every key as a ChestTrap. The resulting list preserves order; an empty array represents no traps. Use an empty array rather than null. This type defines composition, not any individual trap’s effect.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ChestTrapCombinationGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L737",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L380",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ChestTrapCombination.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L4342-L4357",
+          "Ordered activation loop"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L224-L260",
+          "Required array binding"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ChestTrapBindingKeys",
+          "type": "string[]",
+          "signature": "public virtual string[] ChestTrapBindingKeys { get; set; }",
+          "line": 10,
+          "anchor": "chesttrapbindingkeys",
+          "description": "Required array of ChestTrap keys. The binder resolves each supplied key, in array order; a missing registered key fails lookup. An empty array produces an untrapped combination.",
+          "constructor_line": 16,
+          "export_line": null
+        }
+      ],
+      "id": 6243,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6243&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "GodGameConfiguration",
+      "slug": "god-game-configuration",
+      "decl": "public class GodGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/GodGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "bba96a361ae9d8369195e9932485b0df85af627d",
+      "summary": "Defines the names and favor-description text of a god known to the AngbandOS engine.",
+      "remarks": "The definition is distinct from PatronGameConfiguration and does not by itself create a selectable patron. Favor, the patron flag and resting favor are runtime save/restore data, not fields on this configuration class. The constructor and JSON export preserve the three display fields.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/GodGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L443",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L393",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/God.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L15959-L16006",
+          "God state initialization"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "LongName",
+          "type": "string",
+          "signature": "public virtual string LongName { get; set; }",
+          "line": 10,
+          "anchor": "longname",
+          "description": "Full display name copied verbatim by the runtime.",
+          "constructor_line": 22,
+          "export_line": null
+        },
+        {
+          "title": "ShortName",
+          "type": "string",
+          "signature": "public virtual string ShortName { get; set; }",
+          "line": 15,
+          "anchor": "shortname",
+          "description": "Short display name. This is separate from the lookup key.",
+          "constructor_line": 23,
+          "export_line": null
+        },
+        {
+          "title": "FavorDescription",
+          "type": "string",
+          "signature": "public virtual string FavorDescription { get; set; }",
+          "line": 20,
+          "anchor": "favordescription",
+          "description": "Text describing the god’s favor. It is not the current favor amount or an expression that computes it.",
+          "constructor_line": 24,
+          "export_line": null
+        }
+      ],
+      "id": 6247,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6247&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "PatronGameConfiguration",
+      "slug": "patron-game-configuration",
+      "decl": "public class PatronGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "e88640e828cea5a2b28115ca0847a2e77d096b41",
+      "summary": "Defines a patron’s names, optional preferred ability, and ordered reward table.",
+      "remarks": "Binding resolves named Reward singletons. The runtime may select any of the first 20 positions before it checks the alternate mutation path; supply at least 20 valid references. No length guard ensures a shorter table is safe. RewardReceived is saved separately and short-circuits subsequent requests while set. This is not the same type used for God favor state.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L745",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L411",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Patron.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L71-L86",
+          "Nullable keyed lookup"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L224-L260",
+          "Required reward array lookup"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "LongName",
+          "type": "string",
+          "signature": "public virtual string LongName { get; set; }",
+          "line": 10,
+          "anchor": "longname",
+          "description": "Full display name copied from the definition.",
+          "constructor_line": 16,
+          "export_line": null
+        },
+        {
+          "title": "PreferredAbilityBindingKey",
+          "type": "string?",
+          "signature": "public virtual string? PreferredAbilityBindingKey { get; set; }",
+          "line": 15,
+          "anchor": "preferredabilitybindingkey",
+          "description": "Optional ability key; null means no preferred ability. A supplied key must identify a registered ability.",
+          "constructor_line": 17,
+          "export_line": null
+        },
+        {
+          "title": "RewardBindingKeys",
+          "type": "string[]",
+          "signature": "public virtual string[] RewardBindingKeys { get; set; }",
+          "line": 20,
+          "anchor": "rewardbindingkeys",
+          "description": "Required ordered list of reward keys. Outcome indices are zero through nineteen; the engine accesses the selected entry before checking the alternate mutation result.",
+          "constructor_line": 18,
+          "export_line": null
+        },
+        {
+          "title": "ShortName",
+          "type": "string",
+          "signature": "public virtual string ShortName { get; set; }",
+          "line": 25,
+          "anchor": "shortname",
+          "description": "Compact display name used in patron messages and in the runtime string representation.",
+          "constructor_line": 19,
+          "export_line": null
+        }
+      ],
+      "id": 6245,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6245&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "PluralGameConfiguration",
+      "slug": "plural-game-configuration",
+      "decl": "public class PluralGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/PluralGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "7bda8c5ec61ebd279c5cea956e934e223d957482",
+      "summary": "Maps one singular spelling to its configured plural form.",
+      "remarks": "The number-aware helper returns the unchanged input for a count of one, otherwise checks the configured singular key before using built-in suffix rules. The runtime stores the string verbatim; this is not a general inflection engine.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/PluralGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L380",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L413",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Plural.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L15921-L15957",
+          "Lookup and fallback rules"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "PluralForm",
+          "type": "string",
+          "signature": "public virtual string PluralForm { get; set; }",
+          "line": 10,
+          "anchor": "pluralform",
+          "description": "Literal plural returned when the singular key matches and the count is not one.",
+          "constructor_line": 10,
+          "export_line": null
+        }
+      ],
+      "id": 6248,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6248&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "SyllableSetGameConfiguration",
+      "slug": "syllable-set-game-configuration",
+      "decl": "public class SyllableSetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/SyllableSetGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "cb075ab4bbb59c32a6e2e9b119658edaecf64578",
+      "summary": "Supplies three pools of syllable fragments for generated names.",
+      "remarks": "Each attempt draws one fragment from each pool, concatenates them in beginning–middle–ending order, and retries if the result is over 12 characters. Supply nonempty arrays and ensure at least one possible result fits. There is no retry limit, separator, or capitalization step in this method.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/SyllableSetGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L450",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L440",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/SyllableSet.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L15910-L15919",
+          "Random index helper"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "BeginningSyllables",
+          "type": "string[]",
+          "signature": "public virtual string[] BeginningSyllables { get; set; }",
+          "line": 10,
+          "anchor": "beginningsyllables",
+          "description": "Required nonempty array supplying the first fragment.",
+          "constructor_line": 18,
+          "export_line": null
+        },
+        {
+          "title": "MiddleSyllables",
+          "type": "string[]",
+          "signature": "public virtual string[] MiddleSyllables { get; set; }",
+          "line": 15,
+          "anchor": "middlesyllables",
+          "description": "Required nonempty array supplying the middle fragment. Include an empty string as a selectable fragment if a name may omit that part.",
+          "constructor_line": 19,
+          "export_line": null
+        },
+        {
+          "title": "EndingSyllables",
+          "type": "string[]",
+          "signature": "public virtual string[] EndingSyllables { get; set; }",
+          "line": 20,
+          "anchor": "endingsyllables",
+          "description": "Required nonempty array supplying the final fragment. The combined length, not each array independently, determines whether an attempt is accepted.",
+          "constructor_line": 20,
+          "export_line": null
+        }
+      ],
+      "id": 6249,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6249&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "TalentGameConfiguration",
+      "slug": "talent-game-configuration",
+      "decl": "public class TalentGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "8a89754753ba2ccea1e1245c9fc28e797b58f9f9",
+      "summary": "Defines a named talent’s availability metadata, starting failure chance, usage script, and optional learned details.",
+      "remarks": "FailureChance adjusts the base chance for level, spell ability, mana and stun, with a class minimum before applying stun and a final cap. The internal Use method itself only calls the bound script; it does not directly deduct ManaCost or roll failure there. Do not rely on this method alone to enforce availability.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L822",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L443",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Talent.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L71-L86",
+          "Binding validation"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Name",
+          "type": "string",
+          "signature": "public virtual string Name { get; set; }",
+          "line": 10,
+          "anchor": "name",
+          "description": "Display name used by the talent summary.",
+          "constructor_line": 17,
+          "export_line": null
+        },
+        {
+          "title": "Level",
+          "type": "int",
+          "signature": "public virtual int Level { get; set; }",
+          "line": 15,
+          "anchor": "level",
+          "description": "Level value shown in the summary and used as the reference in the level-based failure adjustment.",
+          "constructor_line": 18,
+          "export_line": null
+        },
+        {
+          "title": "ManaCost",
+          "type": "int",
+          "signature": "public virtual int ManaCost { get; set; }",
+          "line": 20,
+          "anchor": "manacost",
+          "description": "Configured mana cost shown in the summary; insufficient current mana raises the computed failure chance.",
+          "constructor_line": 19,
+          "export_line": null
+        },
+        {
+          "title": "BaseFailure",
+          "type": "int",
+          "signature": "public virtual int BaseFailure { get; set; }",
+          "line": 25,
+          "anchor": "basefailure",
+          "description": "Starting point for the computed failure percentage, not the final chance.",
+          "constructor_line": 20,
+          "export_line": null
+        },
+        {
+          "title": "UseScriptBindingKey",
+          "type": "string",
+          "signature": "public virtual string UseScriptBindingKey { get; set; }",
+          "line": 30,
+          "anchor": "usescriptbindingkey",
+          "description": "Required key for the IScript executed by the talent’s Use method.",
+          "constructor_line": 21,
+          "export_line": null
+        },
+        {
+          "title": "LearnedKnowledgeBindingKey",
+          "type": "string?",
+          "signature": "public virtual string? LearnedKnowledgeBindingKey { get; set; } = null;",
+          "line": 35,
+          "anchor": "learnedknowledgebindingkey",
+          "description": "Optional key for learned knowledge. Null, the default, yields an empty learned-details string; a non-null key must bind.",
+          "constructor_line": 22,
+          "export_line": null
+        }
+      ],
+      "id": 6251,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6251&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    },
+    {
+      "title": "TextWidgetGameConfiguration",
+      "slug": "text-widget-game-configuration",
+      "decl": "public class TextWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "e51f07161dec5b6345f98d58c963841e9a2dbd9d",
+      "summary": "Configures a rectangular text widget whose lines come from a named text source.",
+      "remarks": "At paint time, null text falls back to one empty line; the runtime aligns vertically, limits the result to Height, and justifies each line to Width before printing. The constructor copies dimensions, but the current runtime JSON export omits Width and Height. Preserve the original configuration if those values must round-trip.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L625",
+          "Configuration collection"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L445",
+          "Runtime registration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TextWidget.cs",
+          "Runtime implementation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Widget.cs#L49-L76",
+          "Tracker-driven invalidation"
+        ],
+        [
+          "AngbandOS.Interface/Enums/AlignmentsEnum.cs#L9-L14",
+          "Vertical alignment choices"
+        ],
+        [
+          "AngbandOS.Interface/Enums/JustificationsEnum.cs#L9-L14",
+          "Horizontal justification choices"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key and fallback"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj#L2-L6",
+          "Target framework"
+        ]
+      ],
+      "members": [
+        {
+          "title": "NullableStringsValueName",
+          "type": "string",
+          "signature": "public virtual string NullableStringsValueName { get; set; }",
+          "line": 10,
+          "anchor": "nullablestringsvaluename",
+          "description": "Required binding key for the ITextValue used by the widget. The source’s value may be null; the binding key itself must resolve.",
+          "constructor_line": 14,
+          "export_line": 134
+        },
+        {
+          "title": "Color",
+          "type": "ColorEnum",
+          "signature": "public virtual ColorEnum Color { get; set; }",
+          "line": 15,
+          "anchor": "color",
+          "description": "Color passed to the screen printer for each rendered line.",
+          "constructor_line": 15,
+          "export_line": null
+        },
+        {
+          "title": "X",
+          "type": "int",
+          "signature": "public virtual int X { get; set; }",
+          "line": 20,
+          "anchor": "x",
+          "description": "Screen column where the rendered line starts.",
+          "constructor_line": 16,
+          "export_line": null
+        },
+        {
+          "title": "Y",
+          "type": "int",
+          "signature": "public virtual int Y { get; set; }",
+          "line": 25,
+          "anchor": "y",
+          "description": "Screen row where the rendered text starts.",
+          "constructor_line": 17,
+          "export_line": null
+        },
+        {
+          "title": "Width",
+          "type": "int",
+          "signature": "public virtual int Width { get; set; }",
+          "line": 30,
+          "anchor": "width",
+          "description": "Configured line width passed to the justification formatter. Copied by the constructor but omitted by runtime JSON export.",
+          "constructor_line": 18,
+          "export_line": null
+        },
+        {
+          "title": "Height",
+          "type": "int",
+          "signature": "public virtual int Height { get; set; }",
+          "line": 35,
+          "anchor": "height",
+          "description": "Configured number of rows; used for alignment and to limit line count. Copied by the constructor but omitted by runtime JSON export.",
+          "constructor_line": 19,
+          "export_line": null
+        },
+        {
+          "title": "JustificationEnumValue",
+          "type": "JustificationsEnum",
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "line": 40,
+          "anchor": "justificationenumvalue",
+          "description": "Horizontal formatting within Width; the configuration initializer selects LeftJustification.",
+          "constructor_line": 20,
+          "export_line": null
+        },
+        {
+          "title": "AlignmentEnumValue",
+          "type": "AlignmentsEnum",
+          "signature": "public virtual AlignmentsEnum AlignmentEnumValue { get; set; }",
+          "line": 45,
+          "anchor": "alignmentenumvalue",
+          "description": "Vertical formatting within Height. The first enum value, TopAlignment, is the default when no value is assigned.",
+          "constructor_line": 21,
+          "export_line": null
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "type": "string[]?",
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "line": 50,
+          "anchor": "changetrackernames",
+          "description": "Optional keys that bind to IChangeTracker instances; tracker changes can invalidate this widget so it repaints.",
+          "constructor_line": 22,
+          "export_line": null
+        }
+      ],
+      "id": 6250,
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6250&preview=true",
+      "status": "draft",
+      "verified": "Exact edit and rendered breadcrumb, source links, definitions and member anchors."
+    }
+  ],
+  "navigation": {
+    "hash": "8d4c78699c80497c6733f45a335e34f514682ad7",
+    "api_index_id": 4613,
+    "linked_ids": [
+      6246,
+      6244,
+      6243,
+      6247,
+      6245,
+      6248,
+      6249,
+      6251,
+      6250
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# The Archivist: Wiki QA integration
+
+- History of Angband Chapter 7, WordPress draft 5638, `article` template and `chapter7` slug. [Editor preview](https://angbandos.skarstech.com/wiki-qa/?page_id=5638&preview=true). Production and the no-results page are unchanged.
+- [Original model, editable Blender scene, source, viewer, grayscale poster, runtime license, and Khronos report](https://github.com/marcjohnston/AngbandOS/tree/bc68f699243e8b268a9c2969d0c1eb0b33cff5db/wiki/prototypes/archivist-wizard) are pinned to the first asset commit.
+- The page contains an isolated, scripts-only article-local iframe. No identifiers, user accounts, or WordPress cookies are passed to its asset fetch. The four-byte GLB file signature and the archived SHA-256 of the exact downloaded model match; the pinned asset endpoints return HTTP 200 with CORS.
+- Image first; optional 3D after activation. The embed adjusts the initial camera to 114% distance to keep the hat and boots in frame within the article. The wizard model and fallback are monochrome; controls inherit the Wiki's appearance.
+- Validation: the original GLB passed the Khronos validator without errors or warnings. Chromium verified touch orbit, pinch, scrolling, keyboard controls, reduced motion, one-shot Wave back to Idle, and the poster fallback in the original viewer. The WordPress-rendered block was retrieved separately, then exercised with the exact served assets, including CORS module load, camera buttons, wave, and reduced motion. Draft access requires a WordPress editor session under the existing policy.

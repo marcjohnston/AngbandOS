@@ -1,0 +1,754 @@
+{
+  "schema": 1,
+  "scope": "Declared public configuration classes; source-only verification, no gameplay execution or external pack examples.",
+  "SourceCommitSha": "008a1e976037415c041911084194bb3f83900644",
+  "VerifiedCommitSha": "008a1e976037415c041911084194bb3f83900644",
+  "verified_source_blobs": {
+    "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs": "485a677fa43ead6f70db9b19f006dcacabc1c8c2",
+    "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs": "d78aa6439beb77acbf288a2b24c4dc56f1fc02e2",
+    "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs": "c6f9d68455782f00ae37e864e1e39143edbf077e",
+    "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs": "bf6998b948b892b63a416f35c3cfe52d333af02c",
+    "AngbandOS.Core/Singletons/ItemFlavor.cs": "07c7e05ba0954d36b0cef1b2f7bf0bc063767990",
+    "AngbandOS.Core/Singletons/ItemIdentification.cs": "5e176b5a5dd20f7a4dba5f9b1b84d0bcabefde05",
+    "AngbandOS.Core/Singletons/ItemFilter.cs": "14a0c2f284fffba82c8958a9adcf764496478bb6",
+    "AngbandOS.Core/Singletons/ItemEnhancement.cs": "6f7b8fc4837ff381d0d1fb3c96c045018a86145b",
+    "AngbandOS.Core/Game.cs": "852444399862561d2f4bce0448f86d425c16d70a",
+    "AngbandOS.Core/SingletonRepository.cs": "611328ac6d71dddc36edab1e882bf210c513fe5a",
+    "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj": "51af96056a131e9360b2eade8908b3f88c9d1936",
+    "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs": "0192e705affe24fff7b6dd094bb173df656028f9",
+    "AngbandOS.Core/AttributeValues/EffectiveAttributeValue.cs": "d319e8fde55024936545748029c14a4bbb6feb8c",
+    "AngbandOS.Core/GetItemProperties/ArtifactBiasBooleanGetItemProperty.cs": "7a2557c20054390543e372eef68fc6afc4c8d067",
+    "AngbandOS.Core/GetItemProperties/ArtifactBiasCanSlayBooleanGetItemProperty.cs": "4563c26799162e52ff365e82d1354638c4f1d401",
+    "AngbandOS.Core/GetItemProperties/CanBeActivatedBooleanGetItemProperty.cs": "20cd9f93a734f3a0b2319642e7a7fcdd5c0a40b7",
+    "AngbandOS.Core/GetItemProperties/CanBeAimedBooleanGetItemProperty.cs": "f353fcc387675e9bb9caac0e02bd79d6d5fb9b4c",
+    "AngbandOS.Core/GetItemProperties/CanBeFiredBooleanGetItemProperty.cs": "f9b0918c74cfbfb333e5d4ba35a2a1f1736c9c9b",
+    "AngbandOS.Core/GetItemProperties/CanBeQuaffedBooleanGetItemProperty.cs": "b7054765f4c241e89f455b9e21ae8dd14b4ee9d4",
+    "AngbandOS.Core/GetItemProperties/CanBeReadBooleanGetItemProperty.cs": "f1b620601abe75f70885af5f882f2e15be96c595",
+    "AngbandOS.Core/GetItemProperties/CanBeUsedBooleanGetItemProperty.cs": "2db6f0b07a1a22d81389206d5dc46736778c38cd",
+    "AngbandOS.Core/GetItemProperties/CanBeZappedBooleanGetItemProperty.cs": "8f22a5fa8fcef131ce92783e515bc74b3e18a723",
+    "AngbandOS.Core/GetItemProperties/CanProjectArrowsBooleanGetItemProperty.cs": "2f2dff7fdf2806d714da1a87c054823321576f73",
+    "AngbandOS.Core/GetItemProperties/HeavyCurseBooleanGetItemProperty.cs": "175297719a14609bad67d62a707eb2b12fb272d2",
+    "AngbandOS.Core/GetItemProperties/IsCursedBooleanGetItemProperty.cs": "04d5b45b9c86114e4ba7c39a765440ff7f39caaa",
+    "AngbandOS.Core/GetItemProperties/IsKnownBooleanGetItemProperty.cs": "7c4cae280b11b695db63402983d619dc6be3676e",
+    "AngbandOS.Core/GetItemProperties/IsOfValueBooleanGetItemProperty.cs": "0895b6940f49a1ec5248a49dcdc9833c797f921c",
+    "AngbandOS.Core/GetItemProperties/IsTooHeavyToWieldBooleanGetItemProperty.cs": "060b97a1730ca5b368bc374b2f3cb199f5babbac",
+    "AngbandOS.Core/GetItemProperties/IsUsableSpellBookBooleanGetItemProperty.cs": "0b2ce1940bb88019ce13911bf9bb713c54c5a3d7",
+    "AngbandOS.Core/GetItemProperties/ItemClassGetItemProperty.cs": "7ad74ae8ad701618d74d81531b8dcbef5ed390f1",
+    "AngbandOS.Core/GetItemProperties/ItemFactoryGetItemProperty.cs": "a49c9940d1d985ca3745d93320ec1a32ed4275a9",
+    "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs": "fc59b84ccbb8951a64bfe4f8477927e88251ac66",
+    "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs": "5eb6cacd922f1980123b8deaec872b27be7cce7c",
+    "AngbandOS.Core/Models/Item.cs": "c023ccb5be79226ffc52d68e04206010e41953ad",
+    "AngbandOS.Core/Singletons/ItemClass.cs": "522bb31af13d75e17fe80f3e255c6ff50623758c",
+    "AngbandOS.Core/Singletons/ItemFactory.cs": "fc2eea68b691c1f40208419a9306392df762a3f0"
+  },
+  "owner_standard_blobs": {
+    "Markdowns/angbandos-master-standards-index.md": "c522d4fc128cb66899096940590eecae63975886",
+    "Markdowns/github-and-source-control-strategy.md": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+    "Markdowns/wiki-wordpress-rendering-standard.md": "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+    "Markdowns/wiki-research-standards.md": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+    "Markdowns/wiki-table-of-contents-standard.md": "405893ae5ebc9c7723b92811e1a57448aa40fd32",
+    "Markdowns/wiki-content-and-publishing-architecture.md": "312576853f6d1408e5b682143a3c361baab4348c",
+    "Markdowns/wiki-article-versioning.md": "796f49f4d4b6588c3cdccac12c743364465161d0"
+  },
+  "findings": [
+    "ItemFilter CanBeRecharged tests readability rather than recharge capability.",
+    "ItemFlavor CanBeAssigned persists but is not consulted by the checked new-game flavor assignment routine.",
+    "ItemIdentification lays out a flat ordered argument list and formats each output line independently.",
+    "ItemEnhancement binds its additional selector but does not use it in the checked GenerateAttributeSet implementation."
+  ],
+  "runtime_gameplay_tested": false,
+  "wordpress": {
+    "site": "259721002",
+    "parent": 4613,
+    "sidebar_content_hash": "938c8dfd713f410090444964ae2e6ce24c6997ee"
+  },
+  "types": [
+    {
+      "title": "ItemFlavorGameConfiguration",
+      "slug": "item-flavor-game-configuration",
+      "decl": "public class ItemFlavorGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "485a677fa43ead6f70db9b19f006dcacabc1c8c2",
+      "summary": "Defines a named item flavor with its own display symbol and color. A flavor changes how a factory’s items are presented before identification.",
+      "remarks": "The item-class pool and a factory’s preassigned key control how flavors are used. In the checked new-game path a preassigned flavor bypasses the random draw. A random draw removes its chosen entry from that class’s working pool. The CanBeAssigned flag is stored and exported but is not consulted by this assignment routine.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemFlavor.cs#L13-L43",
+          "Runtime construction, export and binding"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L3876-L3985",
+          "New-game flavor assignment"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemClass.cs#L31-L42",
+          "Item class flavor support"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L403",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemFlavor.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "SymbolName",
+          "anchor": "symbolname",
+          "line": 10,
+          "signature": "public virtual string SymbolName { get; set; }",
+          "description": "Required key for the Symbol resolved during binding. This is a repository key, not a raw display character.",
+          "runtime_constructor_line": 18,
+          "export_line": 32,
+          "binding_lines": [
+            51
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "Color",
+          "anchor": "color",
+          "line": 15,
+          "signature": "public virtual ColorEnum Color { get; set; } = ColorEnum.White;",
+          "description": "Color used for this flavor, defaulting to ColorEnum.White. The new-game assignment path copies the selected flavor’s color to the factory’s assigned color.",
+          "runtime_constructor_line": 19,
+          "export_line": 33,
+          "binding_lines": [],
+          "actualSource": null
+        },
+        {
+          "title": "Name",
+          "anchor": "name",
+          "line": 20,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Display name of the flavor. It is distinct from its inherited singleton key; item description formatting can substitute the flavor name.",
+          "runtime_constructor_line": 17,
+          "export_line": 35,
+          "binding_lines": [
+            51
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "CanBeAssigned",
+          "anchor": "canbeassigned",
+          "line": 25,
+          "signature": "public virtual bool CanBeAssigned { get; set; }",
+          "description": "Boolean storage and export field. With no initializer, its C# default is false. The checked assignment code does not test it when drawing a flavor from the item-class pool or using its preassignment.",
+          "runtime_constructor_line": 20,
+          "export_line": 34,
+          "binding_lines": [],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ItemFlavorGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a named item flavor with its own display symbol and color. A flavor changes how a factory’s items are presented before identification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ItemFlavorGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#symbolname\">SymbolName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbeassigned\">CanBeAssigned</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"symbolname\"} -->\n<h3 class=\"wp-block-heading\" id=\"symbolname\">SymbolName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string SymbolName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required key for the Symbol resolved during binding. This is a repository key, not a raw display character.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs#L10\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L18\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L32\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L51\">Binding line 51</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Color used for this flavor, defaulting to ColorEnum.White. The new-game assignment path copies the selected flavor’s color to the factory’s assigned color.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs#L15\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L19\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L33\">Configuration export</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Display name of the flavor. It is distinct from its inherited singleton key; item description formatting can substitute the flavor name.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs#L20\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L17\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L35\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L51\">Binding line 51</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbeassigned\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbeassigned\">CanBeAssigned</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool CanBeAssigned { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Boolean storage and export field. With no initializer, its C# default is false. The checked assignment code does not test it when drawing a flavor from the item-class pool or using its preassignment.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs#L25\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L20\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L34\">Configuration export</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The item-class pool and a factory’s preassigned key control how flavors are used. In the checked new-game path a preassigned flavor bypasses the random draw. A random draw removes its chosen entry from that class’s working pool. The CanBeAssigned flag is stored and exported but is not consulted by this assignment routine.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>If a class receives three predefined flavors and three factories draw from its pool without a preassignment, each draw consumes one pool entry. A fourth such factory has no flavor left in that pool.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L13-L43\">Runtime construction, export and binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Game.cs#L3876-L3985\">New-game flavor assignment</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemClass.cs#L31-L42\">Item class flavor support</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/SingletonRepository.cs#L403\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFlavor.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ItemFlavor.cs",
+      "id": 6019,
+      "proof": "Exact native article draft, rendered breadcrumb, all declared member sections and links, and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6019&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6019&amp;preview=true\">ItemFlavorGameConfiguration</a>"
+    },
+    {
+      "title": "ItemIdentificationGameConfiguration",
+      "slug": "item-identification-game-configuration",
+      "decl": "public class ItemIdentificationGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "d78aa6439beb77acbf288a2b24c4dc56f1fc02e2",
+      "summary": "Defines one rule for rendering lines of item-identification text from an item’s effective attributes.",
+      "remarks": "A required attribute filter first tests the effective attribute set. The formatting pass builds one flat list of string arguments: one configured attribute can contribute more than one parameter. Each description line is independently passed to String.Format using that list. It does not interpolate attribute names directly.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs#L11",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemIdentification.cs#L35-L73",
+          "Binding, matching and rendering"
+        ],
+        [
+          "AngbandOS.Core/Models/Item.cs#L1175-L1186",
+          "Item identification call site"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L399",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemIdentification.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AttributeFilterBindingKey",
+          "anchor": "attributefilterbindingkey",
+          "line": 16,
+          "signature": "public virtual string AttributeFilterBindingKey { get; set; }",
+          "description": "Required repository key for the AttributeFilter. The rule only emits lines for an item whose effective attribute set passes the filter. An unresolved or null required key fails binding.",
+          "runtime_constructor_line": 16,
+          "export_line": 31,
+          "binding_lines": [
+            46
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "InterpolationExpressionAttributeNames",
+          "anchor": "interpolationexpressionattributenames",
+          "line": 21,
+          "signature": "public virtual string[]? InterpolationExpressionAttributeNames { get; set; } = null;",
+          "description": "Optional ordered array of registered Attribute keys. Rendering appends each attribute value’s RenderForItemIdentification strings to one list, in that order. Null or empty yields no positional arguments.",
+          "runtime_constructor_line": 17,
+          "export_line": 32,
+          "binding_lines": [
+            47
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "EffectDescription",
+          "anchor": "effectdescription",
+          "line": 26,
+          "signature": "public virtual string[] EffectDescription { get; set; }",
+          "description": "Array of composite-format lines. The runtime formats each line in array order, returning a corresponding array of strings. Use zero-based positional placeholders such as {0}; invalid formatting or an out-of-range index can fail at rendering time.",
+          "runtime_constructor_line": 18,
+          "export_line": 33,
+          "binding_lines": [
+            73
+          ],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ItemIdentificationGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines one rule for rendering lines of item-identification text from an item’s effective attributes.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ItemIdentificationGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#attributefilterbindingkey\">AttributeFilterBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#interpolationexpressionattributenames\">InterpolationExpressionAttributeNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#effectdescription\">EffectDescription</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attributefilterbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"attributefilterbindingkey\">AttributeFilterBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string AttributeFilterBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Required repository key for the AttributeFilter. The rule only emits lines for an item whose effective attribute set passes the filter. An unresolved or null required key fails binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs#L16\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L16\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L31\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L46\">Binding line 46</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"interpolationexpressionattributenames\"} -->\n<h3 class=\"wp-block-heading\" id=\"interpolationexpressionattributenames\">InterpolationExpressionAttributeNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? InterpolationExpressionAttributeNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional ordered array of registered Attribute keys. Rendering appends each attribute value’s RenderForItemIdentification strings to one list, in that order. Null or empty yields no positional arguments.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs#L21\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L17\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L32\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L47\">Binding line 47</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"effectdescription\"} -->\n<h3 class=\"wp-block-heading\" id=\"effectdescription\">EffectDescription</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[] EffectDescription { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Array of composite-format lines. The runtime formats each line in array order, returning a corresponding array of strings. Use zero-based positional placeholders such as {0}; invalid formatting or an out-of-range index can fail at rendering time.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs#L26\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L18\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L33\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L73\">Binding line 73</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A required attribute filter first tests the effective attribute set. The formatting pass builds one flat list of string arguments: one configured attribute can contribute more than one parameter. Each description line is independently passed to String.Format using that list. It does not interpolate attribute names directly.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A line such as &quot;Treatment: {0}&quot; inserts the first available formatted attribute value. With no interpolation fields, use a literal sentence without placeholders.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L35-L73\">Binding, matching and rendering</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Models/Item.cs#L1175-L1186\">Item identification call site</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/SingletonRepository.cs#L399\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemIdentification.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ItemIdentification.cs",
+      "id": 6020,
+      "proof": "Exact native article draft, rendered breadcrumb, all declared member sections and links, and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6020&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6020&amp;preview=true\">ItemIdentificationGameConfiguration</a>"
+    },
+    {
+      "title": "ItemFilterGameConfiguration",
+      "slug": "item-filter-game-configuration",
+      "decl": "public class ItemFilterGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "c6f9d68455782f00ae37e864e1e39143edbf077e",
+      "summary": "Defines composable selection criteria for an AngbandOS item.",
+      "remarks": "The optional attribute filter and every configured matcher must pass. Null boolean criteria add no matcher; true and false match opposite results. A non-null empty allow list rejects every item, whereas an empty exclusion list excludes none. List entries resolve to registered item classes or factories, not display-name substring tests. The current CanBeRecharged criterion uses the read predicate, not a recharge predicate.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L5",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemFilter.cs#L92-L186",
+          "Matcher binding and evaluation"
+        ],
+        [
+          "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs#L20-L25",
+          "Boolean matching"
+        ],
+        [
+          "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs#L20-L25",
+          "Contains matching"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L402",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemFilter.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "AttributeFilterBindingKey",
+          "anchor": "attributefilterbindingkey",
+          "line": 10,
+          "signature": "public virtual string? AttributeFilterBindingKey { get; set; } = null;",
+          "description": "Optional repository key for a filter applied to the item’s effective attribute set. A failed attribute filter immediately rejects the item.",
+          "runtime_constructor_line": 28,
+          "export_line": 65,
+          "binding_lines": [
+            142
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "AnyMatchingItemClassNames",
+          "anchor": "anymatchingitemclassnames",
+          "line": 15,
+          "signature": "public virtual string[]? AnyMatchingItemClassNames { get; set; } = null;",
+          "description": "Allowed ItemClass keys. The item’s bound class must occur in this array if it is provided.",
+          "runtime_constructor_line": 23,
+          "export_line": 80,
+          "binding_lines": [
+            137
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "AllNonMatchingItemClassNames",
+          "anchor": "allnonmatchingitemclassnames",
+          "line": 20,
+          "signature": "public virtual string[]? AllNonMatchingItemClassNames { get; set; } = null;",
+          "description": "Excluded ItemClass keys. The item fails if its class occurs in this array.",
+          "runtime_constructor_line": 24,
+          "export_line": 81,
+          "binding_lines": [
+            138
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "AnyMatchingItemFactoryNames",
+          "anchor": "anymatchingitemfactorynames",
+          "line": 25,
+          "signature": "public virtual string[]? AnyMatchingItemFactoryNames { get; set; } = null;",
+          "description": "Allowed ItemFactory keys. The item’s factory must occur in the supplied array.",
+          "runtime_constructor_line": 25,
+          "export_line": 82,
+          "binding_lines": [
+            139
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "AllNonMatchingItemFactoryNames",
+          "anchor": "allnonmatchingitemfactorynames",
+          "line": 30,
+          "signature": "public virtual string[]? AllNonMatchingItemFactoryNames { get; set; } = null;",
+          "description": "Excluded ItemFactory keys. The item fails if its factory occurs in the supplied array.",
+          "runtime_constructor_line": 26,
+          "export_line": 83,
+          "binding_lines": [
+            140
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "CanBeActivated",
+          "anchor": "canbeactivated",
+          "line": 35,
+          "signature": "public virtual bool? CanBeActivated { get; set; } = null;",
+          "description": "Tests whether the item’s effective attributes include a non-null activation.",
+          "runtime_constructor_line": 30,
+          "export_line": 67,
+          "binding_lines": [
+            146
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanBeActivatedBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "CanBeAimed",
+          "anchor": "canbeaimed",
+          "line": 40,
+          "signature": "public virtual bool? CanBeAimed { get; set; } = null;",
+          "description": "Tests for a non-null aiming tuple; this predicate does not inspect remaining charges.",
+          "runtime_constructor_line": 31,
+          "export_line": 68,
+          "binding_lines": [
+            147
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanBeAimedBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "CanBeFired",
+          "anchor": "canbefired",
+          "line": 45,
+          "signature": "public virtual bool? CanBeFired { get; set; } = null;",
+          "description": "Requires an equipped ranged weapon and ammunition whose factory appears in that weapon’s allowed ammunition factories.",
+          "runtime_constructor_line": 32,
+          "export_line": 69,
+          "binding_lines": [
+            148
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanBeFiredBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "CanBeQuaffed",
+          "anchor": "canbequaffed",
+          "line": 50,
+          "signature": "public virtual bool? CanBeQuaffed { get; set; } = null;",
+          "description": "Tests for a non-null quaff tuple.",
+          "runtime_constructor_line": 33,
+          "export_line": 70,
+          "binding_lines": [
+            149
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanBeQuaffedBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "CanBeRead",
+          "anchor": "canberead",
+          "line": 55,
+          "signature": "public virtual bool? CanBeRead { get; set; } = null;",
+          "description": "Tests for a non-null bound read tuple via the item’s CanBeRead property.",
+          "runtime_constructor_line": 34,
+          "export_line": 71,
+          "binding_lines": [
+            150,
+            151
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanBeReadBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "CanBeRecharged",
+          "anchor": "canberecharged",
+          "line": 60,
+          "signature": "public virtual bool? CanBeRecharged { get; set; } = null;",
+          "description": "Despite its name, the runtime binds this to CanBeReadBooleanGetItemProperty. True matches readable items and false matches unreadable items, not actual recharge capability.",
+          "runtime_constructor_line": 35,
+          "export_line": 72,
+          "binding_lines": [
+            151
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanBeReadBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "CanBeUsed",
+          "anchor": "canbeused",
+          "line": 65,
+          "signature": "public virtual bool? CanBeUsed { get; set; } = null;",
+          "description": "Tests for a non-null use tuple; this predicate does not inspect remaining charges.",
+          "runtime_constructor_line": 36,
+          "export_line": 73,
+          "binding_lines": [
+            152
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanBeUsedBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "CanBeZapped",
+          "anchor": "canbezapped",
+          "line": 70,
+          "signature": "public virtual bool? CanBeZapped { get; set; } = null;",
+          "description": "Tests for a non-null zap tuple; this predicate does not inspect the current recharge state.",
+          "runtime_constructor_line": 37,
+          "export_line": 74,
+          "binding_lines": [
+            153
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanBeZappedBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "CanProjectArrows",
+          "anchor": "canprojectarrows",
+          "line": 75,
+          "signature": "public virtual bool? CanProjectArrows { get; set; } = null;",
+          "description": "Tests the item factory’s CanProjectArrows flag, not compatibility with a particular stack of ammunition.",
+          "runtime_constructor_line": 38,
+          "export_line": 75,
+          "binding_lines": [
+            154
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/CanProjectArrowsBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "IsKnown",
+          "anchor": "isknown",
+          "line": 80,
+          "signature": "public virtual bool? IsKnown { get; set; } = null;",
+          "description": "Compares the result of Item.IsKnown().",
+          "runtime_constructor_line": 39,
+          "export_line": 76,
+          "binding_lines": [
+            155
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/IsKnownBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "IsOfValue",
+          "anchor": "isofvalue",
+          "line": 85,
+          "signature": "public virtual bool? IsOfValue { get; set; } = null;",
+          "description": "True requires Item.Value() greater than zero; false accepts zero or less.",
+          "runtime_constructor_line": 40,
+          "export_line": 77,
+          "binding_lines": [
+            156
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/IsOfValueBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "IsTooHeavyToWield",
+          "anchor": "istooheavytowield",
+          "line": 90,
+          "signature": "public virtual bool? IsTooHeavyToWield { get; set; } = null;",
+          "description": "Compares the player’s current strength-based weapon-weight limit with effective item weight divided by ten using integer division.",
+          "runtime_constructor_line": 41,
+          "export_line": 78,
+          "binding_lines": [
+            157
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/IsTooHeavyToWieldBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "IsUsableSpellBook",
+          "anchor": "isusablespellbook",
+          "line": 95,
+          "signature": "public virtual bool? IsUsableSpellBook { get; set; } = null;",
+          "description": "Tests whether the item factory is listed as a spellbook in the player’s current primary or secondary realm.",
+          "runtime_constructor_line": 42,
+          "export_line": 79,
+          "binding_lines": [
+            158
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/IsUsableSpellBookBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "ArtifactBiasCanSlay",
+          "anchor": "artifactbiascanslay",
+          "line": 100,
+          "signature": "public virtual bool? ArtifactBiasCanSlay { get; set; } = null;",
+          "description": "Tests an effective Bitwise-Or attribute. This does not directly test whether the effective artifact-bias object exists.",
+          "runtime_constructor_line": 44,
+          "export_line": 84,
+          "binding_lines": [
+            162
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/ArtifactBiasCanSlayBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "ArtifactBias",
+          "anchor": "artifactbias",
+          "line": 105,
+          "signature": "public virtual bool? ArtifactBias { get; set; } = null;",
+          "description": "Tests whether the item has an effective artifact-bias object.",
+          "runtime_constructor_line": 44,
+          "export_line": 85,
+          "binding_lines": [
+            162,
+            163
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/ArtifactBiasBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "IsCursed",
+          "anchor": "iscursed",
+          "line": 110,
+          "signature": "public virtual bool? IsCursed { get; set; } = null;",
+          "description": "Compares the item’s effective cursed state.",
+          "runtime_constructor_line": 46,
+          "export_line": 86,
+          "binding_lines": [
+            164
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/IsCursedBooleanGetItemProperty.cs"
+        },
+        {
+          "title": "HeavyCurse",
+          "anchor": "heavycurse",
+          "line": 115,
+          "signature": "public virtual bool? HeavyCurse { get; set; } = null;",
+          "description": "Tests the effective HeavyCurse Bitwise-Or attribute.",
+          "runtime_constructor_line": 47,
+          "export_line": 87,
+          "binding_lines": [
+            165
+          ],
+          "actualSource": "AngbandOS.Core/GetItemProperties/HeavyCurseBooleanGetItemProperty.cs"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ItemFilterGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines composable selection criteria for an AngbandOS item.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ItemFilterGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#attributefilterbindingkey\">AttributeFilterBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#anymatchingitemclassnames\">AnyMatchingItemClassNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#allnonmatchingitemclassnames\">AllNonMatchingItemClassNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#anymatchingitemfactorynames\">AnyMatchingItemFactoryNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#allnonmatchingitemfactorynames\">AllNonMatchingItemFactoryNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbeactivated\">CanBeActivated</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbeaimed\">CanBeAimed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbefired\">CanBeFired</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbequaffed\">CanBeQuaffed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canberead\">CanBeRead</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canberecharged\">CanBeRecharged</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbeused\">CanBeUsed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canbezapped\">CanBeZapped</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#canprojectarrows\">CanProjectArrows</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isknown\">IsKnown</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isofvalue\">IsOfValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#istooheavytowield\">IsTooHeavyToWield</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isusablespellbook\">IsUsableSpellBook</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#artifactbiascanslay\">ArtifactBiasCanSlay</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#artifactbias\">ArtifactBias</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#iscursed\">IsCursed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#heavycurse\">HeavyCurse</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"attributefilterbindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"attributefilterbindingkey\">AttributeFilterBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? AttributeFilterBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional repository key for a filter applied to the item’s effective attribute set. A failed attribute filter immediately rejects the item.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L10\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L28\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L65\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L142\">Binding line 142</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"anymatchingitemclassnames\"} -->\n<h3 class=\"wp-block-heading\" id=\"anymatchingitemclassnames\">AnyMatchingItemClassNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? AnyMatchingItemClassNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allowed ItemClass keys. The item’s bound class must occur in this array if it is provided.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L15\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L23\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L80\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L137\">Binding line 137</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"allnonmatchingitemclassnames\"} -->\n<h3 class=\"wp-block-heading\" id=\"allnonmatchingitemclassnames\">AllNonMatchingItemClassNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? AllNonMatchingItemClassNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Excluded ItemClass keys. The item fails if its class occurs in this array.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L20\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L24\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L81\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L138\">Binding line 138</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"anymatchingitemfactorynames\"} -->\n<h3 class=\"wp-block-heading\" id=\"anymatchingitemfactorynames\">AnyMatchingItemFactoryNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? AnyMatchingItemFactoryNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allowed ItemFactory keys. The item’s factory must occur in the supplied array.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L25\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L25\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L82\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L139\">Binding line 139</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"allnonmatchingitemfactorynames\"} -->\n<h3 class=\"wp-block-heading\" id=\"allnonmatchingitemfactorynames\">AllNonMatchingItemFactoryNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? AllNonMatchingItemFactoryNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Excluded ItemFactory keys. The item fails if its factory occurs in the supplied array.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L30\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L26\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L83\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L140\">Binding line 140</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbeactivated\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbeactivated\">CanBeActivated</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanBeActivated { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests whether the item’s effective attributes include a non-null activation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L35\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L30\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L67\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L146\">Binding line 146</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanBeActivatedBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbeaimed\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbeaimed\">CanBeAimed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanBeAimed { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests for a non-null aiming tuple; this predicate does not inspect remaining charges.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L40\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L31\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L68\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L147\">Binding line 147</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanBeAimedBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbefired\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbefired\">CanBeFired</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanBeFired { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Requires an equipped ranged weapon and ammunition whose factory appears in that weapon’s allowed ammunition factories.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L45\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L32\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L69\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L148\">Binding line 148</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanBeFiredBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbequaffed\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbequaffed\">CanBeQuaffed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanBeQuaffed { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests for a non-null quaff tuple.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L50\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L33\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L70\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L149\">Binding line 149</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanBeQuaffedBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canberead\"} -->\n<h3 class=\"wp-block-heading\" id=\"canberead\">CanBeRead</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanBeRead { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests for a non-null bound read tuple via the item’s CanBeRead property.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L55\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L34\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L71\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L150\">Binding line 150</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L151\">Binding line 151</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanBeReadBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canberecharged\"} -->\n<h3 class=\"wp-block-heading\" id=\"canberecharged\">CanBeRecharged</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanBeRecharged { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Despite its name, the runtime binds this to CanBeReadBooleanGetItemProperty. True matches readable items and false matches unreadable items, not actual recharge capability.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L60\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L35\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L72\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L151\">Binding line 151</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanBeReadBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbeused\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbeused\">CanBeUsed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanBeUsed { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests for a non-null use tuple; this predicate does not inspect remaining charges.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L65\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L36\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L73\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L152\">Binding line 152</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanBeUsedBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canbezapped\"} -->\n<h3 class=\"wp-block-heading\" id=\"canbezapped\">CanBeZapped</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanBeZapped { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests for a non-null zap tuple; this predicate does not inspect the current recharge state.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L70\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L37\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L74\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L153\">Binding line 153</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanBeZappedBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"canprojectarrows\"} -->\n<h3 class=\"wp-block-heading\" id=\"canprojectarrows\">CanProjectArrows</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? CanProjectArrows { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests the item factory’s CanProjectArrows flag, not compatibility with a particular stack of ammunition.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L75\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L38\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L75\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L154\">Binding line 154</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/CanProjectArrowsBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isknown\"} -->\n<h3 class=\"wp-block-heading\" id=\"isknown\">IsKnown</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? IsKnown { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Compares the result of Item.IsKnown().</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L80\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L39\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L76\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L155\">Binding line 155</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/IsKnownBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isofvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"isofvalue\">IsOfValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? IsOfValue { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>True requires Item.Value() greater than zero; false accepts zero or less.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L85\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L40\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L77\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L156\">Binding line 156</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/IsOfValueBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"istooheavytowield\"} -->\n<h3 class=\"wp-block-heading\" id=\"istooheavytowield\">IsTooHeavyToWield</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? IsTooHeavyToWield { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Compares the player’s current strength-based weapon-weight limit with effective item weight divided by ten using integer division.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L90\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L41\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L78\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L157\">Binding line 157</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/IsTooHeavyToWieldBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isusablespellbook\"} -->\n<h3 class=\"wp-block-heading\" id=\"isusablespellbook\">IsUsableSpellBook</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? IsUsableSpellBook { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests whether the item factory is listed as a spellbook in the player’s current primary or secondary realm.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L95\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L42\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L79\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L158\">Binding line 158</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/IsUsableSpellBookBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"artifactbiascanslay\"} -->\n<h3 class=\"wp-block-heading\" id=\"artifactbiascanslay\">ArtifactBiasCanSlay</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? ArtifactBiasCanSlay { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests an effective Bitwise-Or attribute. This does not directly test whether the effective artifact-bias object exists.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L100\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L44\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L84\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L162\">Binding line 162</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/ArtifactBiasCanSlayBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"artifactbias\"} -->\n<h3 class=\"wp-block-heading\" id=\"artifactbias\">ArtifactBias</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? ArtifactBias { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests whether the item has an effective artifact-bias object.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L105\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L44\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L85\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L162\">Binding line 162</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L163\">Binding line 163</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/ArtifactBiasBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"iscursed\"} -->\n<h3 class=\"wp-block-heading\" id=\"iscursed\">IsCursed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? IsCursed { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Compares the item’s effective cursed state.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L110\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L46\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L86\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L164\">Binding line 164</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/IsCursedBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"heavycurse\"} -->\n<h3 class=\"wp-block-heading\" id=\"heavycurse\">HeavyCurse</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual bool? HeavyCurse { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Tests the effective HeavyCurse Bitwise-Or attribute.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L115\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L47\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L87\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L165\">Binding line 165</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/GetItemProperties/HeavyCurseBooleanGetItemProperty.cs\">Evaluated property</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The optional attribute filter and every configured matcher must pass. Null boolean criteria add no matcher; true and false match opposite results. A non-null empty allow list rejects every item, whereas an empty exclusion list excludes none. List entries resolve to registered item classes or factories, not display-name substring tests. The current CanBeRecharged criterion uses the read predicate, not a recharge predicate.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For example, with IsKnown = true and IsOfValue = false, the item must be known and worth zero or less. Leave an unrelated criterion null to omit it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L92-L186\">Matcher binding and evaluation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/ItemMatches/BooleanItemMatch.cs#L20-L25\">Boolean matching</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/ItemMatches/ContainsItemMatch.cs#L20-L25\">Contains matching</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/SingletonRepository.cs#L402\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemFilter.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ItemFilter.cs",
+      "id": 6022,
+      "proof": "Exact native article draft, rendered breadcrumb, all declared member sections and links, and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6022&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6022&amp;preview=true\">ItemFilterGameConfiguration</a>"
+    },
+    {
+      "title": "ItemEnhancementGameConfiguration",
+      "slug": "item-enhancement-game-configuration",
+      "decl": "public class ItemEnhancementGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "path": "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "source_blob": "bf6998b948b892b63a416f35c3cfe52d333af02c",
+      "summary": "Defines a set of item attribute changes to evaluate and turn into a read-only enhancement result.",
+      "remarks": "Binding resolves typed attribute, script and repository references. Generation evaluates numeric and Boolean expressions, attaches scripts and optional activation, selects an optional artifact bias, and returns a read-only value set. The checked GenerateAttributeSet method does not consume the additional-enhancement selector and does not itself test AppliesTo.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L15",
+          "Type declaration"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemEnhancement.cs#L44-L118",
+          "Value generation, applicability and binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemEnhancement.cs#L124-L142",
+          "Configuration export"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L175-L187",
+          "Enum resolution"
+        ],
+        [
+          "AngbandOS.Core/SingletonRepository.cs#L397",
+          "Repository registration"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+          "Project target"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "Inherited singleton key"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ItemEnhancement.cs#L12-L44",
+          "Runtime storage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "SummationAttributeAndExpressionBindings",
+          "anchor": "summationattributeandexpressionbindings",
+          "line": 22,
+          "signature": "public virtual (string AttributeName, string Expression)[]? SummationAttributeAndExpressionBindings { get; set; } = null;",
+          "description": "Pairs registered SummationAttribute keys with numeric expressions. Generation evaluates integer values and appends them to the corresponding attributes. Duplicate resolved attributes are rejected by the binding dictionary.",
+          "runtime_constructor_line": 21,
+          "export_line": 138,
+          "binding_lines": [
+            101
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "BitwiseOrAttributeAndExpressionBindings",
+          "anchor": "bitwiseorattributeandexpressionbindings",
+          "line": 29,
+          "signature": "public virtual (string AttributeName, string BooleanExpression)[]? BitwiseOrAttributeAndExpressionBindings { get; set; } = null;",
+          "description": "Pairs registered BitwiseOrAttribute keys with Boolean expressions. Generation evaluates and sets the Boolean values. Duplicate resolved attributes are rejected by the binding dictionary.",
+          "runtime_constructor_line": 22,
+          "export_line": 139,
+          "binding_lines": [
+            114
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "ScriptsAttributeAndScriptBindings",
+          "anchor": "scriptsattributeandscriptbindings",
+          "line": 36,
+          "signature": "public virtual (string AttributeName, string[] ScriptNames)[]? ScriptsAttributeAndScriptBindings { get; set; } = null;",
+          "description": "Binds a ScriptsAttribute plus an ordered array of UniversalScript keys for each row. Generation adds those scripts to the attribute’s script list; it does not execute them in this method.",
+          "runtime_constructor_line": 23,
+          "export_line": 140,
+          "binding_lines": [
+            122
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "ApplicableItemFactoryBindingKeys",
+          "anchor": "applicableitemfactorybindingkeys",
+          "line": 45,
+          "signature": "public virtual string[]? ApplicableItemFactoryBindingKeys { get; set; } = null;",
+          "description": "Optional factory allow list for AppliesTo. Null returns true for all factories; an empty array returns false for all. This is a check for callers, not a filter inside GenerateAttributeSet.",
+          "runtime_constructor_line": 26,
+          "export_line": 144,
+          "binding_lines": [
+            127
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "AdditionalItemEnhancementWeightedRandomBindingKey",
+          "anchor": "additionalitemenhancementweightedrandombindingkey",
+          "line": 50,
+          "signature": "public virtual string? AdditionalItemEnhancementWeightedRandomBindingKey { get; set; } = null;",
+          "description": "Optional enhancement-selector key. The runtime binds and exports it, but the checked GenerateAttributeSet method does not select or apply an extra enhancement from it.",
+          "runtime_constructor_line": 25,
+          "export_line": 143,
+          "binding_lines": [
+            125
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "FriendlyName",
+          "anchor": "friendlyname",
+          "line": 58,
+          "signature": "public virtual string? FriendlyName { get; set; } = null;",
+          "description": "Optional display naming value stored in the generated FriendlyNameAttribute. Null contributes no configured name.",
+          "runtime_constructor_line": 28,
+          "export_line": 146,
+          "binding_lines": [
+            82
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "ActivationEnumValue",
+          "anchor": "activationenumvalue",
+          "line": 68,
+          "signature": "public virtual ActivationsEnum? ActivationEnumValue { get; set; }",
+          "description": "Optional activation enum mapped to a repository key by the enum constant name. If supplied and resolved, it becomes the generated activation; null adds none.",
+          "runtime_constructor_line": 24,
+          "export_line": 142,
+          "binding_lines": [
+            123
+          ],
+          "actualSource": null
+        },
+        {
+          "title": "ArtifactBiasWeightedRandomBindingKey",
+          "anchor": "artifactbiasweightedrandombindingkey",
+          "line": 73,
+          "signature": "public virtual string? ArtifactBiasWeightedRandomBindingKey { get; set; } = null;",
+          "description": "Optional key for a weighted artifact-bias selector. A generation calls ChooseOrDefault on a configured selector, so the result may still have no bias.",
+          "runtime_constructor_line": 27,
+          "export_line": 145,
+          "binding_lines": [
+            126
+          ],
+          "actualSource": null
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ItemEnhancementGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Defines a set of item attribute changes to evaluate and turn into a read-only enhancement result.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ItemEnhancementGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#summationattributeandexpressionbindings\">SummationAttributeAndExpressionBindings</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#bitwiseorattributeandexpressionbindings\">BitwiseOrAttributeAndExpressionBindings</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#scriptsattributeandscriptbindings\">ScriptsAttributeAndScriptBindings</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#applicableitemfactorybindingkeys\">ApplicableItemFactoryBindingKeys</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#additionalitemenhancementweightedrandombindingkey\">AdditionalItemEnhancementWeightedRandomBindingKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#friendlyname\">FriendlyName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#activationenumvalue\">ActivationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#artifactbiasweightedrandombindingkey\">ArtifactBiasWeightedRandomBindingKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"summationattributeandexpressionbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"summationattributeandexpressionbindings\">SummationAttributeAndExpressionBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string AttributeName, string Expression)[]? SummationAttributeAndExpressionBindings { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Pairs registered SummationAttribute keys with numeric expressions. Generation evaluates integer values and appends them to the corresponding attributes. Duplicate resolved attributes are rejected by the binding dictionary.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L22\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L21\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L138\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L101\">Binding line 101</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"bitwiseorattributeandexpressionbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"bitwiseorattributeandexpressionbindings\">BitwiseOrAttributeAndExpressionBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string AttributeName, string BooleanExpression)[]? BitwiseOrAttributeAndExpressionBindings { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Pairs registered BitwiseOrAttribute keys with Boolean expressions. Generation evaluates and sets the Boolean values. Duplicate resolved attributes are rejected by the binding dictionary.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L29\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L22\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L139\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L114\">Binding line 114</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"scriptsattributeandscriptbindings\"} -->\n<h3 class=\"wp-block-heading\" id=\"scriptsattributeandscriptbindings\">ScriptsAttributeAndScriptBindings</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (string AttributeName, string[] ScriptNames)[]? ScriptsAttributeAndScriptBindings { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Binds a ScriptsAttribute plus an ordered array of UniversalScript keys for each row. Generation adds those scripts to the attribute’s script list; it does not execute them in this method.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L36\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L23\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L140\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L122\">Binding line 122</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"applicableitemfactorybindingkeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"applicableitemfactorybindingkeys\">ApplicableItemFactoryBindingKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ApplicableItemFactoryBindingKeys { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional factory allow list for AppliesTo. Null returns true for all factories; an empty array returns false for all. This is a check for callers, not a filter inside GenerateAttributeSet.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L45\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L26\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L144\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L127\">Binding line 127</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"additionalitemenhancementweightedrandombindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"additionalitemenhancementweightedrandombindingkey\">AdditionalItemEnhancementWeightedRandomBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? AdditionalItemEnhancementWeightedRandomBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional enhancement-selector key. The runtime binds and exports it, but the checked GenerateAttributeSet method does not select or apply an extra enhancement from it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L50\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L25\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L143\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L125\">Binding line 125</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"friendlyname\"} -->\n<h3 class=\"wp-block-heading\" id=\"friendlyname\">FriendlyName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? FriendlyName { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display naming value stored in the generated FriendlyNameAttribute. Null contributes no configured name.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L58\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L28\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L146\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L82\">Binding line 82</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"activationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"activationenumvalue\">ActivationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ActivationsEnum? ActivationEnumValue { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional activation enum mapped to a repository key by the enum constant name. If supplied and resolved, it becomes the generated activation; null adds none.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L68\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L24\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L142\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L123\">Binding line 123</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"artifactbiasweightedrandombindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"artifactbiasweightedrandombindingkey\">ArtifactBiasWeightedRandomBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? ArtifactBiasWeightedRandomBindingKey { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional key for a weighted artifact-bias selector. A generation calls ChooseOrDefault on a configured selector, so the result may still have no bias.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L73\">Declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L27\">Constructor copy</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L145\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L126\">Binding line 126</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Binding resolves typed attribute, script and repository references. Generation evaluates numeric and Boolean expressions, attaches scripts and optional activation, selects an optional artifact bias, and returns a read-only value set. The checked GenerateAttributeSet method does not consume the additional-enhancement selector and does not itself test AppliesTo.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A numeric expression of &quot;2&quot; for one registered summation attribute contributes two on every generation. A Boolean row is evaluated separately and the resulting read-only attribute set can be merged by its caller.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs#L15\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L44-L118\">Value generation, applicability and binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L124-L142\">Configuration export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/SingletonRepository.cs#L175-L187\">Enum resolution</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/SingletonRepository.cs#L397\">Repository registration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs\">Inherited singleton key</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/008a1e976037415c041911084194bb3f83900644/AngbandOS.Core/Singletons/ItemEnhancement.cs#L12-L44\">Runtime storage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verified against AngbandOS development source. Public visibility is not a stable SDK guarantee.</p>\n<!-- /wp:paragraph -->",
+      "runtime": "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+      "id": 6021,
+      "proof": "Exact native article draft, rendered breadcrumb, all declared member sections and links, and pinned sources verified.",
+      "url": "https://angbandos.skarstech.com/wiki-qa/?page_id=6021&preview=true",
+      "link": "<a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=6021&amp;preview=true\">ItemEnhancementGameConfiguration</a>"
+    }
+  ]
+}

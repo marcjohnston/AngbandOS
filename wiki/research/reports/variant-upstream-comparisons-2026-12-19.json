@@ -1,0 +1,77 @@
+{
+  "verified": "2026-12-19",
+  "variants": [
+    {
+      "title": "Angstband",
+      "id": 6800,
+      "revision": "5020798abdc18a9c4fcfd646579c56187da26878",
+      "parent": "Angband 3.2.0"
+    },
+    {
+      "title": "Siegband",
+      "id": 6801,
+      "revision": "6723d08bed172db3ecc1d9e5fb99a069bf2f0d68",
+      "parent": "FrogComposband"
+    }
+  ],
+  "angstband_comparison": {
+    "vanilla_tag": "v3.2.0",
+    "vanilla_commit": "6e81b4a3da6bd6ad63747ed792488c6d6a95ec4a",
+    "checked_blobs": 441,
+    "different_or_fork_only_blobs": 46,
+    "evidence": [
+      {
+        "path": "lib/edit/p_race.txt",
+        "fork_blob": "fcc5070614a684acf7992778219716da21ee31dd",
+        "baseline_blob": "594ed6674c50ceef4af326334ef987f0965b4e5e"
+      },
+      {
+        "path": "lib/edit/p_class.txt",
+        "fork_blob": "d866b09bd4cc493eb41322348d0e7f008213c94a",
+        "baseline_blob": "aa373bd8a15aa5ebb4387b1487ea2540f16f2265"
+      },
+      {
+        "path": "lib/edit/store.txt",
+        "fork_blob": "e09a574a34cff546ddd687f6b01f35f578e48bf0",
+        "baseline_blob": "bc3c26405f9d7efedb1657f4f100309892a46b29"
+      },
+      {
+        "path": "src/birth.c",
+        "fork_blob": "86bbc0db3ef95cefadbf809591b2e78f364ea2fd",
+        "baseline_blob": "64b6dd0acf5a450e515202f9a65dc410cff12b50"
+      },
+      {
+        "path": "src/monster/monster2.c",
+        "fork_blob": "3562955f653fde4426a1bee9e97b7f52fd518e93",
+        "baseline_blob": "69b5e181ac38733f3573271fff45ffec1dd17e93"
+      },
+      {
+        "path": "src/player/calcs.c",
+        "fork_blob": "176c03763001c9c20db1cfad60891aab3c59ebdc",
+        "baseline_blob": "cf7743c7ede21340e1654ceaa6ed9295174e3cff"
+      },
+      {
+        "path": "src/win/angband.rc",
+        "fork_blob": "c512bba766f851c974377d805c091ad30f6c3774",
+        "baseline_blob": "2ced7d76bb70da980545b6e3fd9a8d814304ce3b"
+      },
+      {
+        "path": "src/defines.h",
+        "fork_blob": "18bc786e9f5ee67ac41aba619b3bb349fa622a81",
+        "baseline_blob": "9143d8cd774ac97574e13726e77e37695b4d82af"
+      }
+    ],
+    "limits": "Archived binary exists; executable was not run. Exact pre-archive release date and original author unknown."
+  },
+  "siegband_comparison": {
+    "parent": "sulkasormi/frogcomposband",
+    "base": "3d28f6b1d28a0246a1c4923414455eb669ea34b8",
+    "first_gameplay_commit": "3b7cd6c1f9a37ff5d6e3a68be573a623a86d70a6",
+    "note": "First fork commit implements, registers and exposes Hyperborean; pet evolution reporting is source-backed. Chapter templates are not proof of completed subraces."
+  },
+  "mitzeband": {
+    "repo": "ThatGitMITZE/MITZEband-Old",
+    "github_repository_id": 338101162,
+    "conclusion": "MITZEband API endpoint redirects to same repository ID, so these repository names are not two independent variants. Head merge changes compile support only; source of any distinguishing gameplay remains to be verified."
+  }
+}
