@@ -149,3 +149,7 @@ Approved 2026-12-21 on Wiki QA. In the Shared Titled Article template, use 44% o
 ## Mobile featured image sizing
 
 Approved 2026-12-21 on Wiki QA. At viewport widths of 700px or less, use 100% of available article width for the homepage featured image and 65% for other articles. Neither has a fixed maximum width. Preserve aspect ratio, center images above the title and disable floating. Preserve the separately approved desktop sizing.
+
+## Shared article width and margins
+
+Approved 2026-12-21 on Wiki QA. Use the homepage's shared article content width and horizontal margins for all articles using the Shared Titled Article template, on desktop and mobile. Do not impose section-specific content width restrictions, centering or horizontal margin overrides on ordinary article headers or bodies, including Getting Started. Preserve intentional component-specific spacing and the separately approved featured image proportions. The QA template readback for this approval is `b89c146f7a124ea5d5d71bfe3437e5f4cc84a1a3`.
