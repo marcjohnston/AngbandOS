@@ -141,3 +141,7 @@ Approved 2026-12-21. Supersedes the decorative lantern tip treatment. Use unfram
 ## Shared article typography spacing
 
 Approved 2026-12-21 on Wiki QA. Ordinary article paragraphs use the site-wide paragraph spacing and line height, including Getting Started and the homepage; do not introduce section-specific overrides. Ordinary topic headings (h2) use 1em above and .25em below, with zero top margin on an immediately following paragraph. Preserve intentional specialized component spacing. The shared Wiki Title Flourish uses 2px top and 10px bottom margins; preserve its 26px artwork height. Keep these rules shared rather than page-specific. Verify desktop and mobile rendering before production promotion.
+
+## Desktop featured image sizing
+
+Approved 2026-12-21 on Wiki QA. In the Shared Titled Article template, use 44% of available article width for the homepage featured image and 32% for other articles on desktop. Neither has a fixed maximum width; preserve image aspect ratio and proportional scaling. Mobile sizing is governed separately and is unchanged by this approval.
