@@ -1223,46 +1223,51 @@
       "id": 2649,
       "title": "Mithril Shot",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2650,
       "title": "Iron Shot",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2651,
       "title": "Arrow",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2652,
       "title": "Mithril Arrow",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2653,
       "title": "Seeker Arrow",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2654,
