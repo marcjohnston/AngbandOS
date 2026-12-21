@@ -43,46 +43,51 @@
       "id": 1565,
       "title": "Preparing for Your Adventure",
       "publication_status": "publish",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1593,
       "title": "Reading the Angband Screen",
       "publication_status": "publish",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1645,
       "title": "The Vision for AngbandOS",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1648,
       "title": "AngbandOS Chronology",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1649,
       "title": "The Angband Community",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1677,
