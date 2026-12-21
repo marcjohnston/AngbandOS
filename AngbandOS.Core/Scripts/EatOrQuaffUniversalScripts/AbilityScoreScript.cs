@@ -35,11 +35,11 @@ internal class AbilityScoreScript : EatOrQuaffUniversalScript, IGetKey, IToJson
     {
         if (TrueToIncreaseFalseToDecrease)
         {
-            return Game.TryIncreasingAbilityScore(Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)));
+            return Game.TryIncreasingAbilityScore(Ability);
         }
         else
         {
-            return Game.TryDecreasingAbilityScore(Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)));
+            return Game.TryDecreasingAbilityScore(Ability);
         }
     }
 
