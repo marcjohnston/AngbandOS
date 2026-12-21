@@ -1473,19 +1473,21 @@
       "id": 2700,
       "title": "GilAngband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged; legacy anchors preserved"
     },
     {
       "id": 2708,
       "title": "FAQ",
       "publication_status": "publish",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged; legacy anchors preserved"
     },
     {
       "id": 2727,
