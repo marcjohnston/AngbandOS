@@ -93,19 +93,21 @@
       "id": 1677,
       "title": "Angband Variant Directory",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1678,
       "title": "Game Reference",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1679,
@@ -120,19 +122,21 @@
       "id": 1707,
       "title": "AngbandOS",
       "publication_status": "publish",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1744,
       "title": "Hengband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "reconciled",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Recovery readback: no remaining vanilla in content/excerpt; publication status preserved; exact original comparison unavailable"
     },
     {
       "id": 1747,
