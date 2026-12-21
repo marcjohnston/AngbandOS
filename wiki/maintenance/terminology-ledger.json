@@ -1103,46 +1103,51 @@
       "id": 2471,
       "title": "diamonds",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2472,
       "title": "adamantite",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2473,
       "title": "mithril",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2480,
       "title": "Small Wooden Chest",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2481,
       "title": "Large Wooden Chest",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2482,
