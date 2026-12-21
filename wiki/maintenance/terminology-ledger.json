@@ -2031,1351 +2031,1504 @@
       "id": 2980,
       "title": "Blade of Chaos",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 2981,
       "title": "Executioner&#8217;s Sword",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 2982,
       "title": "Bastard Sword",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 2983,
       "title": "GSN2band",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 2984,
       "title": "Jackalband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged",
+      "exception_reason": "Preserve existing source URL containing /vanilla/"
     },
     {
       "id": 3017,
       "title": "red mold",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3018,
       "title": "crow of Durthang",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3019,
       "title": "cutpurse",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3020,
       "title": "Wolf-Sauron",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3021,
       "title": "potion mimic",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3022,
       "title": "great crystal drake",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3052,
       "title": "Pair of Leather Sandals",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3053,
       "title": "Pair of Steel Shod Boots",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3054,
       "title": "Pair of Leather Boots",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3055,
       "title": "Pair of Iron Shod Boots",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3056,
       "title": "Pair of Mithril Shod Boots",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3057,
       "title": "Pair of Ethereal Slippers",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3058,
       "title": "Pair of Leather Boots ‘Dal-i-thalion’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3059,
       "title": "Pair of Leather Boots of Fëanor",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3060,
       "title": "Pair of Mithril Shod Boots ‘Stormwalker’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3061,
       "title": "Pair of Steel Shod Boots of Thrór",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3062,
       "title": "Pair of Leather Boots of Radagast",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3063,
       "title": "Pair of Leather Boots of Wormtongue",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3162,
       "title": "Elven Cloak",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3163,
       "title": "Ethereal Cloak",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3164,
       "title": "Cloak",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3165,
       "title": "Fur Cloak",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3188,
       "title": "Cloak of Thorongil",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3189,
       "title": "Cloak ‘Colluin’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3190,
       "title": "Cloak ‘Holcolleth’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3191,
       "title": "Cloak of Thingol",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3192,
       "title": "Cloak ‘Colannon’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3193,
       "title": "Elven Cloak of Lúthien",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3194,
       "title": "Ethereal Cloak of Tuor",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3195,
       "title": "Eband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged",
+      "exception_reason": "Preserve existing source URL containing /vanilla/"
     },
     {
       "id": 3229,
       "title": "Cryptband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "exception",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Readback: only source URL contains vanilla; no editorial change required",
+      "exception_reason": "Preserve existing source URL containing /vanilla/"
     },
     {
       "id": 3264,
       "title": "Robe",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3265,
       "title": "Soft Leather Armour",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3266,
       "title": "Studded Leather Armour",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3267,
       "title": "Hard Leather Armour",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3268,
       "title": "Leather Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3269,
       "title": "Soft Leather Armour ‘Hithlomir’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3270,
       "title": "Hard Leather Armour of Himring",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3271,
       "title": "Leather Scale Mail ‘Thalkettoth’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3304,
       "title": "Blue Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3305,
       "title": "Multi-Hued Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3333,
       "title": "Iso-PernAngband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3348,
       "title": "Red Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3349,
       "title": "White Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3350,
       "title": "Green Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3351,
       "title": "Black Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3352,
       "title": "Gold Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3387,
       "title": "Power Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3388,
       "title": "Law Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3389,
       "title": "Chaos Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3390,
       "title": "Shining Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3391,
       "title": "Balance Dragon Scale Mail ‘Mediator’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3392,
       "title": "Balance Dragon Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3393,
       "title": "Multi-Hued Dragon Scale Mail ‘Razorback’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3394,
       "title": "Power Dragon Scale Mail ‘Bladeturner’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3411,
       "title": "SillyBand",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3431,
       "title": "Set of Alchemist&#8217;s Gloves",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3432,
       "title": "Set of Mithril Gauntlets",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3433,
       "title": "Set of Gauntlets",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3434,
       "title": "Set of Caestus",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3435,
       "title": "Set of Leather Gloves",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3436,
       "title": "Set of Leather Gloves ‘Cambeleg’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3437,
       "title": "Set of Gauntlets ‘Pauraegen’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3438,
       "title": "Set of Gauntlets ‘Paurnimmen’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3439,
       "title": "Set of Gauntlets ‘Paurhach’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3440,
       "title": "Set of Leather Gloves ‘Cammithrim’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3441,
       "title": "Set of Gauntlets ‘Camlost’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3442,
       "title": "Set of Gauntlets ‘Paurnen’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3443,
       "title": "Set of Caestus of Fingolfin",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3444,
       "title": "Set of Gauntlets of Eöl",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3495,
       "title": "Hard Leather Cap",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3496,
       "title": "Hard Leather Cap of Thranduil",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3497,
       "title": "Metal Cap",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3498,
       "title": "Iron Helm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3499,
       "title": "Steel Helm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3500,
       "title": "Metal Cap of Thengel",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3501,
       "title": "Iron Helm of Dor-Lómin",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3502,
       "title": "Metal Cap of Celebrimbor",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3503,
       "title": "Iron Helm of Gorlim",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3504,
       "title": "Iron Helm ‘Holhenneth’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3505,
       "title": "Steel Helm of Hammerhand",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3541,
       "title": "NuAngband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3580,
       "title": "Small Metal Shield",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3581,
       "title": "Wicker Shield",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3582,
       "title": "Wicker Shield of Elros",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3583,
       "title": "Knight&#8217;s Shield",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3584,
       "title": "Leather Shield",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3585,
       "title": "Mithril Shield",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3586,
       "title": "Large Metal Shield",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3587,
       "title": "Small Metal Shield of Thorin",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3588,
       "title": "Leather Shield of Celegorm",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3589,
       "title": "Large Metal Shield of Anárion",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3590,
       "title": "Knight&#8217;s Shield of Eärendil",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3591,
       "title": "Mithril Shield of Gil-galad",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3592,
       "title": "Leather Shield of the Haradrim",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3628,
       "title": "Prfnoff’s Angband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3669,
       "title": "Chain Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3670,
       "title": "Metal Scale Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3671,
       "title": "Augmented Chain Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3672,
       "title": "Metal Brigandine Armour",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3673,
       "title": "Bar Chain Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3674,
       "title": "Metal Lamellar Armour",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3675,
       "title": "Partial Plate Armour",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3676,
       "title": "Full Plate Armour",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3677,
       "title": "Mithril Plate Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3678,
       "title": "Augmented Chain Mail of Caspanion",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3679,
       "title": "Adamantite Plate Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3680,
       "title": "Chain Mail of Arvedui",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3681,
       "title": "Mithril Chain Mail",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3682,
       "title": "Ribbed Plate Armour",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3683,
       "title": "Full Plate Armour of Isildur",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3684,
       "title": "Metal Brigandine Armour of the Rohirrim",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3685,
       "title": "Adamantite Plate Mail ‘Soulkeeper’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3686,
       "title": "Mithril Chain Mail ‘Belegennon’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3687,
       "title": "Mithril Plate Mail of Celeborn",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3755,
       "title": "Hard Biscuit",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3756,
       "title": "Slime Mold",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3757,
       "title": "Handful of Dried Fruits",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3758,
       "title": "Apple",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3759,
       "title": "Honey-cake",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3760,
       "title": "Ration of Food",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3761,
       "title": "Scrap of Flesh",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3762,
       "title": "Slice of Meat",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3763,
       "title": "Pint of Fine Wine",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3764,
       "title": "Flask of Whisky",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3765,
       "title": "Mushroom of Second Sight",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3766,
       "title": "Sip of Miruvor",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3767,
       "title": "Draught of the Ents",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3768,
       "title": "Piece of Elvish Waybread",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3769,
       "title": "Mushroom of Fast Recovery",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3770,
       "title": "Swig of Orcish Liquor",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3771,
       "title": "Mushroom of Clear Mind",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3772,
       "title": "Mushroom of Vigor",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3773,
       "title": "Mushroom of Emergency",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3774,
       "title": "Mushroom of Terror",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3775,
       "title": "Mushroom of Sprinting",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3776,
       "title": "Mushroom of Stoneskin",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3778,
       "title": "Mushroom of Debility",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3779,
       "title": "Mushroom of Purging",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3780,
       "title": "Mushroom of Shadows",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3876,
       "title": "Strength",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3877,
       "title": "Wisdom",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3878,
       "title": "Dexterity",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3879,
       "title": "Intelligence",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3880,
       "title": "Constitution",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-20",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response; publication status unchanged"
     },
     {
       "id": 3929,
