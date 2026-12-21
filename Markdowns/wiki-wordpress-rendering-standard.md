@@ -17,7 +17,7 @@ Use the shared Wiki palette and PNG artwork. Make these blocks available across 
 
 | Block | Treatment |
 | --- | --- |
-| Adventurer's Tip | Pencil-drawn lantern beside practical advice |
+| Adventurer's Tip | Unframed, left-aligned text tip; see the approved tip formatting below |
 | Warning | Pencil-drawn skull beside a common mistake or danger |
 | Note | Quill and parchment for supporting context |
 | Example | Open book for a worked example |
@@ -133,3 +133,7 @@ body.page-id-689 #aw .wpcf7 input[type=submit]:hover {background:#A2978C}
 body.page-id-689 #aw .wpcf7 :is(input,textarea):focus-visible {outline:2px solid #40372D;outline-offset:2px}
 body.page-id-689 #aw .wpcf7 .wpcf7-response-output {margin:0;overflow-wrap:anywhere}
 ```
+
+## Text tip formatting
+
+Approved 2026-12-21. Supersedes the decorative lantern tip treatment. Use unframed text, normal body font size and color, a bold title prefixed `Tip - `, and a single line break before the advice in the same paragraph. Left-align title and advice. Use 24px left and right margins, 1em external vertical margins, line-height 1.15, and zero internal paragraph margins. Scope these settings to tips only; do not alter ordinary article spacing. No decorative frames or screenshots are required. Reference implementation: Survival and Strategy, WordPress QA page 1564, modified 2026-12-21 15:13:58 (site time).
