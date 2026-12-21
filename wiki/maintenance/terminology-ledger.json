@@ -1623,46 +1623,51 @@
       "id": 2793,
       "title": "Mattock",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2794,
       "title": "Pick of Erebor",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2795,
       "title": "Mattock of Náin",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2827,
       "title": "Wooden Torch",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2828,
       "title": "Lantern",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2829,
