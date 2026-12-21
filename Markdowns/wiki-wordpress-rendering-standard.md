@@ -145,3 +145,7 @@ Approved 2026-12-21 on Wiki QA. Ordinary article paragraphs use the site-wide pa
 ## Desktop featured image sizing
 
 Approved 2026-12-21 on Wiki QA. In the Shared Titled Article template, use 44% of available article width for the homepage featured image and 32% for other articles on desktop. Neither has a fixed maximum width; preserve image aspect ratio and proportional scaling. Mobile sizing is governed separately and is unchanged by this approval.
+
+## Mobile featured image sizing
+
+Approved 2026-12-21 on Wiki QA. At viewport widths of 700px or less, use 100% of available article width for the homepage featured image and 65% for other articles. Neither has a fixed maximum width. Preserve aspect ratio, center images above the title and disable floating. Preserve the separately approved desktop sizing.
