@@ -48,7 +48,7 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 ### TOC interaction and geometry
 
 - Section headings use background highlighting only on hover. No hover underline, persistent selection box, selection background or mouse-focus outline. Expanded and collapsed headings use identical styling except for the disclosure arrow. Preserve keyboard-visible focus indicators and semantic navigation state.
-- Article links retain hover highlighting without underlining.
+- Article links within the TOC retain hover highlighting without underlining.
 - Preserve existing horizontal section dividers exactly, including their color, thickness, length and positioning. Do not introduce vertical borders. The approved QA implementation retains the existing divider declaration `1px solid #817A71` and hover background `#D6CBBE`. These are existing implementation values to preserve, not additions to the master artwork palette; do not silently recolor them.
 - Use 5px top and bottom padding on each top-level TOC summary and 5px top and bottom padding on its enclosing details element. This provides equal internal highlight padding and equal unhighlighted spacing above and below collapsed headings, without changing the original total vertical spacing. Scope these rules to the TOC.
 - In the shared Wiki Table of Contents part (`wiki-shared-toc`), use `.15em` of space before the first row and between rows within each section and nested Catalog class. This matches the Amulets-to-Table of Contents gap (2.4 CSS px at a 16px list font). Do not stack a second gap after a nested list; keep the existing bottom spacing and divider geometry between top-level Wiki sections.
@@ -153,3 +153,8 @@ Approved 2026-12-21 on Wiki QA. At viewport widths of 700px or less, use 100% of
 ## Shared article width and margins
 
 Approved 2026-12-21 on Wiki QA. Use the homepage's shared article content width and horizontal margins for all articles using the Shared Titled Article template, on desktop and mobile. Do not impose section-specific content width restrictions, centering or horizontal margin overrides on ordinary article headers or bodies, including Getting Started. Preserve intentional component-specific spacing and the separately approved featured image proportions. The QA template readback for this approval is `b89c146f7a124ea5d5d71bfe3437e5f4cc84a1a3`.
+
+
+## Inline article hyperlinks
+
+Approved 2026-12-21. Underline ordinary inline text hyperlinks in Wiki article content in their normal and hover states so readers can identify them without hovering. Retain the existing hover background highlighting and keyboard-visible focus treatment. Apply this consistently through shared article styling on desktop and mobile; do not introduce per-article styling exceptions. This rule does not change TOC navigation, header buttons, or other dedicated navigation components, which retain their separately approved styling.
