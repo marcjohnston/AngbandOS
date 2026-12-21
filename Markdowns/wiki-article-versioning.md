@@ -39,7 +39,7 @@ Implementation and migration are separate from approval of this standard. Do not
 
 ## Date-based metadata: all other Wiki sections
 
-Approved 2026-12-21. WordPress native publication and modification timestamps are authoritative; no separate substantive-update date or manual date maintenance is required. Display published articles as `Published Dec 16, 2026 - Updated Dec 21, 2026`, using actual dates formatted as abbreviated English month, unpadded day and four-digit year in the reader's local browser time zone. Display dates only, not times or time-zone labels.
+Approved 2026-12-21. WordPress native publication and modification timestamps are authoritative; no separate substantive-update date or manual date maintenance is required. Display published articles on desktop as `Published December 16, 2026 - Updated December 21, 2026` (full English month, unpadded day and four-digit year), and on mobile as `Published 12/16/2026 - Updated 12/21/2026` (MM/DD/YYYY, zero-padded month and day). Use actual dates in the reader's local browser time zone. Use the existing 700px mobile breakpoint and refresh the format when the viewport crosses it. Display dates only, not times or time-zone labels.
 
 For drafts, omit Published; display Updated only if native modification metadata is available. A draft with no displayed date is acceptable. Do not infer publication status from the presence of a date. Do not fabricate dates, substitute the current time, or fall back to hardcoded editorial dates. Do not require a custom plugin solely to obtain draft dates.
 
