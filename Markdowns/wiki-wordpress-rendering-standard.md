@@ -137,3 +137,7 @@ body.page-id-689 #aw .wpcf7 .wpcf7-response-output {margin:0;overflow-wrap:anywh
 ## Text tip formatting
 
 Approved 2026-12-21. Supersedes the decorative lantern tip treatment. Use unframed text, normal body font size and color, a bold title prefixed `Tip - `, and a single line break before the advice in the same paragraph. Left-align title and advice. Use 24px left and right margins, 1em external vertical margins, line-height 1.15, and zero internal paragraph margins. Scope these settings to tips only; do not alter ordinary article spacing. No decorative frames or screenshots are required. Reference implementation: Survival and Strategy, WordPress QA page 1564, modified 2026-12-21 15:13:58 (site time).
+
+## Shared article typography spacing
+
+Approved 2026-12-21 on Wiki QA. Ordinary article paragraphs use the site-wide paragraph spacing and line height, including Getting Started and the homepage; do not introduce section-specific overrides. Ordinary topic headings (h2) use 1em above and .25em below, with zero top margin on an immediately following paragraph. Preserve intentional specialized component spacing. The shared Wiki Title Flourish uses 2px top and 10px bottom margins; preserve its 26px artwork height. Keep these rules shared rather than page-specific. Verify desktop and mobile rendering before production promotion.
