@@ -7,9 +7,7 @@
   "sections": [
     {
       "root": 1560,
-      "draft_ids": [
-        1561
-      ],
+      "draft_ids": [],
       "legacy_published_ids": [
         1560,
         1562
@@ -28,6 +26,11 @@
         {
           "id": 1593,
           "modified_site": "2026-12-21T15:19:55",
+          "status": "publish"
+        },
+        {
+          "id": 1561,
+          "modified_site": "2026-12-21T15:37:13",
           "status": "publish"
         }
       ],
