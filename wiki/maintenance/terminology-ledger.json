@@ -923,28 +923,31 @@
       "id": 2123,
       "title": "Elfstone ‘Elessar’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2124,
       "title": "Jewel ‘Evenstar’",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2127,
       "title": "GSNband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2138,
@@ -959,10 +962,11 @@
       "id": 2141,
       "title": "Conglomoband",
       "publication_status": "draft",
-      "state": "pending",
+      "state": "verified",
       "original_hash": null,
       "corrected_hash": null,
-      "verified_at": null
+      "verified_at": "2026-12-21",
+      "verification_method": "Exact content and excerpt comparison with WordPress update response and independent readback; publication status unchanged"
     },
     {
       "id": 2158,
