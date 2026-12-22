@@ -170,3 +170,33 @@ Approved 2026-12-21 on Wiki QA. Use the homepage's shared article content width 
 ## Inline article hyperlinks
 
 Approved 2026-12-21. Underline ordinary inline text hyperlinks in Wiki article content in their normal and hover states so readers can identify them without hovering. Retain the existing hover background highlighting and keyboard-visible focus treatment. Apply this consistently through shared article styling on desktop and mobile; do not introduce per-article styling exceptions. This rule does not change TOC navigation, header buttons, or other dedicated navigation components, which retain their separately approved styling.
+
+## Shared article references
+
+Approved 2026-12-22 for Wiki QA. The [Research Standards](wiki-research-standards.md#references-and-bibliography) own citation eligibility, attribution, registry and bibliography requirements; this section owns presentation and WordPress storage.
+
+- Use **Wiki Article References** (`wiki-article-references`) in Titled Article immediately after post content, before breadcrumb and metadata parts. The part owns the References H2 and list presentation. Keep technical Sources and Related Articles separate.
+- In the AngbandOS Wiki ACF field group, use optional WYSIWYG field `article_references` on Pages, empty by default, REST access enabled and Allow Access to Value in Editor UI enabled. Store ordered-list HTML only, preserving order, inline formatting, links and citation anchor IDs; omit the heading and Gutenberg serialization comments.
+- Use Block Visibility on the template-part block with current-post context and nonempty condition. QA field key `field_6b2ae1a10aa2e`; verify per environment.
+
+```json
+{"blockVisibility":{"controlSets":[{"id":1,"enable":true,"controls":{"acf":{"ruleSets":[{"enable":true,"rules":[{"field":"field_6b2ae1a10aa2e","subField":"post","operator":"notEmpty"}]}]}}}]}}
+```
+
+- Render with native ACF shortcode `[acf field="article_references"]` in a Shortcode block. Never hardcode a post ID. Enable ACF Settings > Features > API & Scripts > Shortcode. On QA the active Code Snippets PHP snippet allows execution outside article content in block themes:
+
+```php
+add_filter('acf/shortcode/allow_in_block_themes_outside_content', '__return_true');
+```
+
+- Run the snippet on the site front end. Native shortcode access is site-wide, not a field-specific allowlist. QA and production each had one registered administrator when checked on 2026-12-22; anonymous forum submission and shortcode processing were not audited. Reassess before enabling untrusted authoring, registration or shortcode-capable submissions and before production deployment. Do not assume production has QA settings.
+- Approved density: three columns above 700px; one column at 700px or below. Preserve ordinary article typography, existing Palatino numerals, underlined links, hover and focus behavior, continuous numbering and intact list entries across column breaks. Do not introduce lining-numeral overrides. Current scoped QA CSS:
+
+```css
+#aw .aw-article-references ol{column-count:3;column-gap:2em; padding-inline-start:1.5em}
+#aw .aw-article-references li{break-inside:avoid;overflow-wrap:anywhere;margin-block-start:0!important}
+@media(max-width:700px){#aw .aw-article-references ol{column-count:1}}
+```
+
+- Migration: copy the current eligible References list into the field, read back and compare HTML, order, links and anchor IDs; verify rendering before removing the original heading/list. Avoid duplicate anchor IDs in the final article. Preserve unrelated content, publication state and concurrent editorial work. Check populated and empty fields, desktop and mobile layout, numbering, citation navigation and link styling. Do not publish drafts merely to test them.
+- QA evidence: Chronology page 1648 demonstrated native shortcode rendering and single-column mobile behavior; the owner subsequently approved three-column desktop density. The prototype retains its original list pending concurrent research completion; final migration, post-migration citation navigation and broader rollout remain unverified. The signed-out renderer cannot inspect the draft preview. No production deployment is implied.
