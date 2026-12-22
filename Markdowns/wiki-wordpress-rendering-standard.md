@@ -85,11 +85,23 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 | Article components | Verify intentional illustration vs screenshot treatment, alt text, heading anchors, and Previous/Next eligibility. |
 | Deployment | Read back changes and state separately what was observed in a browser. Document untested states; never claim that QA or production was updated if only the files changed. |
 
+## Conditional article heading
+
+- Use the shared **Wiki Article Heading** template part (`wiki-article-heading`) in Titled Article. It owns the featured image, native post title, Wiki Title Flourish and excerpt. The former Blank Article layout is provided by Titled Article with the heading disabled; do not create a separate blank template or hardcode article exceptions.
+- Use Advanced Custom Fields (ACF) for article metadata and Block Visibility for server-side conditional block rendering. The page Boolean `show_article_heading` defaults to true and is exposed through the REST API. Set it false to omit the heading part without changing the native title or article body.
+- QA configuration captured from the Gutenberg editor (ACF 6.8.13.1, Block Visibility 3.8.2): the True condition uses the ACF field key, current-post context and `notEmpty` operator. Verify the field key and plugin compatibility separately in each environment before deployment.
+
+```json
+{"blockVisibility":{"controlSets":[{"id":1,"enable":true,"controls":{"acf":{"ruleSets":[{"enable":true,"rules":[{"field":"field_6b2ac9d6f155f","subField":"post","operator":"notEmpty"}]}]}}}]}}
+```
+
+- Preserve existing heading styling and text wrapping, including the template-part wrapper in the affected direct-child selectors. Verify both Boolean states, default behavior on existing pages, native title metadata, breadcrumbs, and desktop/mobile appearance before retiring any superseded template.
+
 ## Shared article breadcrumbs
 
-- **Presentation owner:** the **Wiki Breadcrumb** template part (`wiki-breadcrumb`). Include it once in Titled Article, Blank Article, Variant Article and Catalog Detail. Maintain type, weight, spacing, separator shape and both end ornaments in this part only, not in copies of template CSS. The decorative article-title divider is separate and must not change with breadcrumb work.
+- **Presentation owner:** the **Wiki Breadcrumb** template part (`wiki-breadcrumb`). Include it once in Titled Article, Variant Article and Catalog Detail. Maintain type, weight, spacing, separator shape and both end ornaments in this part only, not in copies of template CSS. The decorative article-title divider is separate and must not change with breadcrumb work.
 - **Trail owner:** the article's **Wiki Breadcrumb** synced pattern and its `Breadcrumb Trail` override. Keep the verified order from section through any category or chapter to the current article. Link parent crumbs, keep the current page as plain text, and preserve chapter numbers and special cross-listing placement. Do not infer the trail from page hierarchy or hard-code decorative separator graphics in article bodies.
-- In titled article headers, the visual and reading order is breadcrumb, title, decorative divider, then excerpt. The shared part moves the existing trail above the title without rewriting its text or links; Blank Article retains the trail's authored position. With JavaScript disabled, the original trail remains readable at its authored position. The authored ` › ` is the readable fallback without JavaScript or the decorative CSS. No plugin or article-body migration is required for this implementation. Do not decorate text inside links or add a separator before the first or after the last crumb.
+- In titled article headers, the visual and reading order is breadcrumb, title, decorative divider, then excerpt. The shared part moves the existing trail above the title without rewriting its text or links; Titled Article with its heading disabled retains the trail's authored position. With JavaScript disabled, the original trail remains readable at its authored position. The authored ` › ` is the readable fallback without JavaScript or the decorative CSS. No plugin or article-body migration is required for this implementation. Do not decorate text inside links or add a separator before the first or after the last crumb.
 - Use the [approved breadcrumb artwork direction](wiki-design-standard.md#breadcrumb-ornaments). Verify a section index, a numbered chapter, a variant and a nested Catalog trail; compare desktop and narrow layouts, link destinations, sidebar state and text fallback. Preserve template/editor HTML and authoring accessibility.
 
 ## Fixed-artifact TOC markers
