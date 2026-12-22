@@ -51,7 +51,33 @@
       "explicit_approvals": [],
       "published_reconciled_ids": [
         1644
-      ]
+      ],
+      "editorial_review": {
+        "standard_revision": "5b829a6f553bd360fd18334aa19bb6b8f2e0963c",
+        "status": "editorial corrections saved and verified; independent source and browser validation pending; not ready for formal QA",
+        "pages": [
+          {
+            "id": 1648,
+            "modified": "2026-12-21T22:27:33"
+          },
+          {
+            "id": 1645,
+            "modified": "2026-12-21T22:27:40"
+          },
+          {
+            "id": 1649,
+            "modified": "2026-12-21T22:27:46"
+          },
+          {
+            "id": 1647,
+            "modified": "2026-12-21T22:27:53"
+          },
+          {
+            "id": 5638,
+            "modified": "2026-12-21T22:27:58"
+          }
+        ]
+      }
     },
     {
       "root": 1678,
