@@ -45,7 +45,8 @@
         1647,
         1648,
         1649,
-        5638
+        5638,
+        9055
       ],
       "legacy_published_ids": [],
       "explicit_approvals": [],
@@ -54,7 +55,7 @@
       ],
       "editorial_review": {
         "standard_revision": "5b829a6f553bd360fd18334aa19bb6b8f2e0963c",
-        "status": "editorial corrections saved and verified; independent source and browser validation pending; not ready for formal QA",
+        "status": "Prior editorial corrections recorded; chapter breadcrumbs changed and new prototype draft added; current revisions require validation before formal QA",
         "pages": [
           {
             "id": 1648,
