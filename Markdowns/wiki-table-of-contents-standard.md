@@ -27,8 +27,7 @@ A concrete, sequential guide to vanilla Angband, from creating a character to wi
 
 A unified historical section covering the origins and evolution of Angband and the history of AngbandOS, including its Cthangband foundation, refactoring and architectural evolution evidenced by GitHub commits, and the long-term AngbandOS vision. Cross-reference the Angband Variant Directory rather than duplicating its family tree, listing or variant articles. The approved standalone articles, in TOC order, are:
 
-- **Origins of Angband** — Rogue, Moria, UMoria, the creation of Angband, major releases, maintainership changes and historical evolution.
-- **AngbandOS Chronology** — dated milestones from its Cthangband foundation through refactoring, modernization and architectural evolution, supported by GitHub commit history.
+- **Angband Chronology** — dated milestones covering Rogue, Moria, UMoria, the creation and evolution of Angband, major releases and maintainership changes, and AngbandOS from its Cthangband foundation through refactoring, modernization and architectural evolution, supported by primary sources and GitHub commit history.
 - **The Vision for AngbandOS** — project purpose, design philosophy, configurability, future direction and long-term objectives.
 - **The Angband Community** — community history, collaboration and preservation, plus links to currently active forums, discussion groups and other community resources. Verify links periodically and distinguish inactive historical communities from active ones.
 - **Credits** — standalone article acknowledging creators, maintainers and contributors to Angband, AngbandOS and their predecessor projects, with verified attribution.
