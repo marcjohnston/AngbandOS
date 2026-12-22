@@ -17,7 +17,7 @@ The Wiki is not merely a place to display generated API reference pages. It is a
 Governing principles:
 
 - One WordPress site and one consistent visual identity.
-- Five broad documentation destinations: **Player Documentation**, **History of Angband**, **Angband Variants Encyclopedia**, **Game Designer**, and **AngbandOS Developer**. Player Documentation contains the four player-facing Wiki sections: Getting Started with Angband, AngbandOS Web, Game Reference, and Angband Catalog.
+- Five broad documentation destinations: **Player Documentation**, **The Angband Story**, **Angband Variants Encyclopedia**, **Game Designer**, and **AngbandOS Developer**. Player Documentation contains the four player-facing Wiki sections: Getting Started with Angband, AngbandOS Web, Game Reference, and Angband Catalog.
 - A dedicated **Downloads** destination with its existing URL preserved exactly.
 - A rebuilt **Forums** destination.
 - Site-wide search that can find content across the documentation areas.
@@ -41,7 +41,7 @@ Paths below are relative to the current Wiki environment root. A section's landi
 | Wiki section | Index path | Article path |
 | --- | --- | --- |
 | Getting Started with Angband | `/getting-started/` | `/getting-started/chapter1/` |
-| History of Angband | `/history-of-angband/` | `/history-of-angband/chapter1/` |
+| The Angband Story | `/history-of-angband/` | `/history-of-angband/chapter1/` |
 | Angband Variant Directory | `/variants/` | `/variants/<variant>/` |
 | AngbandOS Web | `/angbandos-web/` | `/angbandos-web/chapter1/` |
 | Game Reference | `/game-reference/` | `/game-reference/<topic>/` |
@@ -87,7 +87,7 @@ Expected subject areas include:
 
 The four player-facing sections should be maintained as editorial documentation, not as a raw dump of technical configuration.
 
-### History of Angband
+### The Angband Story
 
 Use the [approved History article hierarchy](wiki-table-of-contents-standard.md#2-history-of-angband) and the [history and variants cross-reference](../wiki/research/reports/history-variants-cross-reference.md). Document verified historical ancestry without treating it as current framework identity.
 
@@ -263,7 +263,7 @@ Search is a first-class Wiki feature, not merely a small default WordPress searc
 - Make search available from all Wiki areas.
 - Present results in a readable, consistent style.
 - Where useful, show which area contains each result.
-- Support filtering or grouping results by Getting Started with Angband, AngbandOS Web, Game Reference, Angband Catalog, History of Angband, Angband Variants Encyclopedia, Game Designer, AngbandOS Developer, and Downloads.
+- Support filtering or grouping results by Getting Started with Angband, AngbandOS Web, Game Reference, Angband Catalog, The Angband Story, Angband Variants Encyclopedia, Game Designer, AngbandOS Developer, and Downloads.
 
 ### Search coverage
 
@@ -273,7 +273,7 @@ Search should cover published, visitor-accessible content across:
 - AngbandOS Web.
 - Game Reference.
 - Angband Catalog.
-- History of Angband.
+- The Angband Story.
 - Angband Variants Encyclopedia.
 - Game Designer.
 - AngbandOS Developer, including official API reference pages and Developer design notes.
