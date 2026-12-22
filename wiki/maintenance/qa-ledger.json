@@ -41,9 +41,7 @@
     {
       "root": 1644,
       "draft_ids": [
-        1644,
         1645,
-        1646,
         1647,
         1648,
         1649,
@@ -52,7 +50,9 @@
       ],
       "legacy_published_ids": [],
       "explicit_approvals": [],
-      "published_reconciled_ids": []
+      "published_reconciled_ids": [
+        1644
+      ]
     },
     {
       "root": 1678,
