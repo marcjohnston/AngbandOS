@@ -8,7 +8,7 @@ The **Table of Contents** is the master organization and naming authority for th
 
 In the shared Wiki navigation, put a **Table of Contents** link first under each Wiki section. Link it to the section’s parent Page, not to an additional child article. For Angband Variant Directory, the main directory article is that parent Page. Keep all child articles in their established order. Do not count the parent Page as a chapter. The section contents pages may share the approved contents illustration. Regular articles use distinct, subject-specific illustrations, not the shared contents image.
 
-Getting Started with Angband and History of Angband use numbered chapters. Their parent Pages list chapters in order, and each article’s breadcrumb links to its parent and shows `Chapter N of M`. AngbandOS Web and Angband Variant Directory articles instead end their breadcrumb with the current article title, as plain text. The three listing topics also link through Game Listings.
+Getting Started with Angband and The Angband Story use numbered chapters. Their parent Pages list chapters in order, and each article’s breadcrumb links to its parent and shows `Chapter N of M`. AngbandOS Web and Angband Variant Directory articles instead end their breadcrumb with the current article title, as plain text. The three listing topics also link through Game Listings.
 
 ### 1. Getting Started with Angband
 
@@ -23,9 +23,9 @@ A concrete, sequential guide to vanilla Angband, from creating a character to wi
 | 5 | Survival and Strategy | Provides practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. |
 | 6 | Winning the Game | Explains vanilla Angband’s objective, verified milestones, and route to victory for a first-time RPG player. |
 
-### 2. History of Angband
+### 2. The Angband Story
 
-A unified historical section covering the origins and evolution of Angband and the history of AngbandOS, including its Cthangband foundation, refactoring and architectural evolution evidenced by GitHub commits, and the long-term AngbandOS vision. Cross-reference the Angband Variant Directory rather than duplicating its family tree, listing or variant articles. The approved standalone articles, in TOC order, are:
+A unified section covering the origins and evolution of Angband and the history of AngbandOS, including its Cthangband foundation, refactoring and architectural evolution evidenced by GitHub commits, and the long-term AngbandOS vision. Cross-reference the Angband Variant Directory rather than duplicating its family tree, listing or variant articles. The approved standalone articles, in TOC order, are:
 
 - **The Chronology of Angband** — dated milestones covering Rogue, Moria, UMoria, the creation and evolution of Angband, major releases and maintainership changes, and AngbandOS from its Cthangband foundation through refactoring, modernization and architectural evolution, supported by primary sources and GitHub commit history.
 - **The Vision for AngbandOS** — project purpose, design philosophy, configurability, future direction and long-term objectives.
