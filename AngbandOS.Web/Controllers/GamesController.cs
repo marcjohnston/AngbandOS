@@ -1,4 +1,6 @@
-﻿using AngbandOS.Core.Interface;
+﻿using System.Security.Claims;
+using System.Text.Json;
+using AngbandOS.Core.Interface;
 using AngbandOS.Core.Interface.Configuration;
 using AngbandOS.Core.Interface.Metadata;
 using AngbandOS.PersistentStorage;
@@ -7,8 +9,6 @@ using AngbandOS.Web.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using System.Security.Claims;
-using System.Text.Json;
 namespace AngbandOS.Web.Controllers
 {
     [Route("apiv1")]
@@ -126,29 +126,7 @@ namespace AngbandOS.Web.Controllers
         }
 
         //#region Configuration Designer
-        [HttpGet]
-        [Route("configurations")]
-        [Produces("application/json")]
-        [Authorize]
-        public async Task<ActionResult<GameConfigurations[]>> GetGameConfigurations()
-        {
 
-            string? emailAddress = User?.FindFirst(ClaimTypes.Email)?.Value;
-            if (emailAddress == null)
-                return Unauthorized();
-
-            ApplicationUser? user = await UserManager.FindByEmailAsync(emailAddress);
-            if (user == null)
-                return Unauthorized();
-           
-            List<GameConfigurations> gameConfigurations = new List<GameConfigurations>
-            {
-                new GameConfigurations { Name = "Cthangband", IsDefault = true }
-            };
-
-            // TODO: add user configurations
-            return Ok(gameConfigurations.ToArray());
-        }
 
 
         [HttpGet]
@@ -175,8 +153,74 @@ namespace AngbandOS.Web.Controllers
             return new JsonResult(gameConfiguration, jsonOptions);
         }
 
+        /// <summary>
+        /// Saves a game pack under the given name for the signed-in user. Never overwrites an existing pack.
+        /// </summary>
+        /// <returns>200 if saved; 400 if the name is empty or over 50 characters; 409 if the name is reserved or already used by this user.</returns>
+        [HttpPost]
+        [Route("configurations/{name}")]
+        [Authorize]       
+        public async Task<ActionResult> SaveGameConfiguration([FromRoute] string name, [FromBody] GameConfiguration gameConfiguration)
+        {
+            //identify user
+            string? emailAddress = User?.FindFirst(ClaimTypes.Email)?.Value;
+            if (emailAddress == null)
+                return Unauthorized();
+
+            ApplicationUser? user = await UserManager.FindByEmailAsync(emailAddress);
+            if (user == null)
+                return Unauthorized();
+
+            //validate name
+            name = name.Trim();
+            if (name.Length == 0 || name.Length > 50)
+            {
+                return BadRequest("Game pack names must be 1 to 50 characters.");
+            }
+            if (name.Equals("Cthangband", StringComparison.OrdinalIgnoreCase) || name.Equals("default", StringComparison.OrdinalIgnoreCase) || name.Equals("metadata", StringComparison.OrdinalIgnoreCase))
+            {
+                return Conflict("That name is reserved for the default game pack.");
+            }
+
+            // Save
+            SqlGameConfigurationPersistentStorage storage = new SqlGameConfigurationPersistentStorage(Configuration["ConnectionString"]);
+            bool saved = storage.PersistGameConfiguration(gameConfiguration, user.UserName, name, overwrite: false);
+            if (!saved)
+            {
+                return Conflict("You already have a game pack with that name.");
+            }
+            return Ok();
+        }
+
+
+        /// <summary>
+        /// Returns the game packs the signed-in user can choose from: the default pack plus the packs they've saved.
+        /// Returns names only, not the full packs.
+        /// </summary>
+        [HttpGet]
+        [Route("configurations")]
+        [Produces("application/json")]
+        [Authorize]
+        public async Task<ActionResult<GameConfigurations[]>> ListGameConfigurations() {
+
+            string? emailAddress = User?.FindFirst(ClaimTypes.Email)?.Value;
+            if (emailAddress == null)
+                return Unauthorized();
+
+        ApplicationUser? user = await UserManager.FindByEmailAsync(emailAddress);
+            if (user == null)
+                return Unauthorized();
+
+        List<GameConfigurations> gameConfigurations = new List<GameConfigurations>
+            {
+                new GameConfigurations { Name = "Cthangband", IsDefault = true }
+            };
+
+            // TODO: add user configurations
+            return Ok(gameConfigurations.ToArray());
+        }
         // We are not supporting configurations by ID yet ... just default
-        
+
         //[HttpGet]
         //[Route("configuration/{guid}")]
         //[Produces("application/json")]

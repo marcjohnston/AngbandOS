@@ -24,13 +24,13 @@ namespace AngbandOS.PersistentStorage
         }
 
         private string[] RetrieveEntities(string repositoryName)
-        {
-            using AngbandOSSqlContext context = new AngbandOSSqlContext(ConnectionString);
-            return context.RepositoryEntities
-                .Where(_repositoryEntity => _repositoryEntity.RepositoryName == repositoryName)
-                .Select(_repositoryEntity => _repositoryEntity.JsonData)
-                .ToArray();
-        }
+        //{
+        //    using AngbandOSSqlContext context = new AngbandOSSqlContext(ConnectionString);
+        //    return context.RepositoryEntities
+        //        .Where(_repositoryEntity => _repositoryEntity.RepositoryName == repositoryName)
+        //        .Select(_repositoryEntity => _repositoryEntity.JsonData)
+        //        .ToArray();
+        //}
 
         /// <inheritdoc />
         /// <param name="repositoryName"></param>
@@ -174,6 +174,17 @@ namespace AngbandOS.PersistentStorage
 
             Core.Interface.Configuration.GameConfiguration gameConfiguration = JsonSerializer.Deserialize<Core.Interface.Configuration.GameConfiguration>(userGameConfiguration.JsonData);
             return gameConfiguration;
+        }
+        public string[] GetUserConfigurations(string username)
+        {
+            using AngbandOSSqlContext context = new AngbandOSSqlContext(ConnectionString);
+            //retrive all game configurations made by user 
+            IQueryable<UserGameConfiguration> userGameConfigurations = context.UserGameConfigurations.Where(_userGameConfiguration => _userGameConfiguration.Username == username);
+            List<string> configNames = new List<string>();
+            foreach(UserGameConfiguration config in userGameConfigurations) {
+                configNames.Add(config.Name);
+            }
+            return configNames.ToArray();
         }
     }
 }
