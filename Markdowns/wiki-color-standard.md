@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Master Color Standard
 
-**Version:** 2.9
+**Version:** 2.10
 **Status:** Authoritative color standard
 **Scope:** WordPress Wiki only. The separate Game Site remains strictly grayscale.
 
@@ -35,15 +35,23 @@ For quality review, measure visible pixels within a recorded mask of the named p
 
 For the approved **Multi-Hued** treatment, feather the selected hues together **within each scale**, retaining their identity rather than assigning one solid color per scale. Use tightly interleaved discrete color strokes where practical to achieve the soft visual blend; this scoped treatment does not permit unrelated fills or change the approved RGB set. See the [Illustration Standard](wiki-illustration-standard.md#named-color-interpretation) for the owner’s visual interpretation and acceptance examples.
 
-Use a discrete set of tint swatches and record the exception word and approved RGB values for the asset. The base whitelist still applies outside the target part. Preserve master alpha and validate both transparency and the palette before installing any approved PNG. This exception does not change the general palette, TOC greens, screenshots, trading cards or Game Site.
+Use a discrete set of tint swatches and record the exception word and approved RGB values for the asset. The base whitelist still applies outside the target part. Preserve master alpha and validate both transparency and the palette before installing any approved PNG. This illustration exception does not change the general palette, TOC greens, screenshots or Game Site. Trading cards have the separate scoped rule below.
+
+## Trading cards — Master Variation #1
+
+Approved December 24, 2026. Trading cards using Master Variation #1 have their own color authority: the approved master artwork, identified in the project files as `wiki-trading-card-master-variation1.webp`. Preserve its neutral sepia and graphite tonal range and fixed design; the general Wiki ten-color whitelist and discrete-shade restriction do not apply to this card variation. The repository PNG master archival remains to be verified.
+
+Apply the named-color eligibility rule and regional coverage target above to the central item illustration only: exactly one explicit color word in the displayed item name may authorize color; a hyphenated term such as Multi-Hued counts as one word, not one hue. Target approximately 90% of the named or implied material, retaining graphite contours, hatching and neutral highlights. For Multi-Hued, mingle the hues within the named material as described above. Record the exception word, target region, tint swatches and coverage assessment. No color inferred from lore, gemstones, magical effects or artistic preference is permitted. Items without an eligible color word remain in the master-specific sepia treatment.
+
+Keep the frame, masthead, parchment, title scroll, class plaque and description outside the color exception. Preserve approved fixed artwork and validate the item region visually against the master. This card-specific exception does not alter the general Wiki palette, Catalog illustration requirements, TOC colors or Game Site. Existing card artwork is not automatically recolored by this policy.
 
 ## Mandatory restrictions and validation
 
-- Use only the approved discrete colors for new artwork and Wiki CSS; apply only the scoped exceptions described above. The named-color exception is for item illustrations, not Wiki CSS. No gradients, continuous tonal ranges or new intermediate source RGB shades. Preserve the documented existing TOC CSS values in the [WordPress Rendering Standard](wiki-wordpress-rendering-standard.md); these are implementation exceptions, not artwork swatches.
+- Use only the approved discrete colors for new artwork and Wiki CSS; apply only the scoped exceptions described above. Named-color exceptions apply only to eligible item illustrations and the scoped trading-card treatment above, not Wiki CSS. No gradients, continuous tonal ranges or new intermediate source RGB shades. Preserve the documented existing TOC CSS values in the [WordPress Rendering Standard](wiki-wordpress-rendering-standard.md); these are implementation exceptions, not artwork swatches.
 - Create shading through pencil strokes, hatching and crosshatching. Button hover uses the medium graphite swatch, not arbitrary percentage darkening.
 - All alpha values from 0 to 255 are valid. Prefer partial transparency for new and legacy artwork where it preserves smooth edges, fine strokes or ornaments. Outside the intended artwork, where the surface should show through, the background must be fully transparent. Binary alpha remains acceptable where appropriate; do not force it onto approved artwork. Validate underlying RGB for every nonzero-alpha source pixel; alpha-zero RGB and colors produced by display compositing are exempt.
 - For surgical preservation and source formats, follow the [asset standard](wiki-asset-namespace-standard.md). Report existing unapproved source colors; do not silently recolor or degrade approved legacy artwork.
-- Validate every nontransparent master pixel against the applicable whitelist and check alpha. Record scoped exceptions and do not claim compliance where validation fails. Audit publishing derivatives for visual fidelity, dimensions and transparency.
+- Validate every nontransparent master pixel against the applicable whitelist and check alpha; for Master Variation #1 trading cards, validate against the card-specific rule above instead of the general Wiki whitelist. Record scoped exceptions and do not claim compliance where validation fails. Audit publishing derivatives for visual fidelity, dimensions and transparency.
 - The original Wiki mock is a layout reference, not a color authority.
 - Changes to this palette require explicit approval and a version update.
 
