@@ -65,6 +65,12 @@ Use `middle-center`, not `center`, and `center`, not `centre`. All nine position
 - Do not use SVG for Wiki image assets.
 - Slice dimensions are asset-specific and are not encoded in filenames.
 
+### Mandatory lossless WebP policy — December 24, 2026
+
+All AngbandOS WebP assets, including Wiki, game site, trading cards, animated assets and publishing derivatives, must use lossless encoding. Lossy and near-lossless encoding are prohibited. Encode from the approved lossless source, preserve dimensions, exact decoded RGBA values (including transparent RGB), and applicable color profiles. For animation, preserve frame count, decoded composited frames, durations and loop behavior. Inspect the WebP bitstream for lossless VP8L image payloads and compare decoded pixels against the source; reject any mismatch. A quality setting of 100 alone is not evidence of lossless encoding. Validate served WordPress derivatives and disable or correct any processing that introduces lossy WebP.
+
+Audit existing WebP assets; recover authoritative originals and regenerate affected derivatives. Re-encoding a lossy file cannot restore discarded information. Where originals cannot be recovered, retain historical evidence and obtain explicit approval for a new baseline before treating it as authoritative. Preserve existing deployed assets until replacements are verified. The three existing trading cards are historical references pending rebuilding from locked masters under the inheritance gate.
+
 ### Repository handoff
 
 Give each approved new or edited Wiki image its final namespace-compliant filename and commit the full-resolution, lossless PNG master to `Images/` on `dev`. Use the same asset basename for uploads and any publishing derivative. Check the file at its committed path and verify it matches the approved master. A WordPress upload alone does not archive the master. Keep discarded generations and review-only proofs out of `Images/`.
