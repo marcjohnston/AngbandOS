@@ -88,3 +88,13 @@ Source slices must reconstruct the original without overlaps or gaps. This asset
 ## Surgical edits and source integrity
 
 Use ChatGPT for approved image work under the [repository strategy](github-and-source-control-strategy.md). For exact preservation use deterministic raster operations or a checked mask. Keep approved masters, native dimensions, and RGB and alpha outside the authorized edit; dimensions may change only when the requested task calls for it. Do not use a lossy derivative as a color authority. Check every output for dimensions, naming, alpha and scope; use the [Master Color Standard](wiki-color-standard.md) for the palette and alpha rules.
+
+## Trading card asset inheritance — mandatory production gate
+
+A master variation is the root of a fixed trading card design. Every class master must be derived directly from its approved master variation, and every individual card must be derived directly from the approved master for its class. Full-card generation is prohibited except when explicitly designing a new master variation. Never substitute a visually similar reconstruction for the actual parent file.
+
+- Class masters: change only class lettering within the existing plaque. Preserve diamonds, plaque geometry and all other pixels.
+- Individual cards: change only title lettering, central item illustration and description lettering. Class lettering is inherited without modification.
+- Retrieve the actual approved parent before production; if unavailable, stop. Use image generation only for standalone item illustrations, not card assembly. Assemble derivatives using deterministic raster compositing within explicitly defined edit masks. Follow the Master Color Standard for illustration tones and accents.
+- Record parent identity and hash, editable masks, dimensions and alpha. Compare the completed derivative with the parent pixel by pixel; require zero RGB or alpha differences outside authorized masks. Inspect the actual result for typography, illustration fit and color compliance. Reject failures before presenting an approval candidate or publishing.
+- Preserve the original parent and archive approved lossless PNG derivatives under the existing repository handoff rules. Do not treat an unapproved proof as a master.
