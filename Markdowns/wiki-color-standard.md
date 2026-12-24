@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Master Color Standard
 
-**Version:** 2.10
+**Version:** 2.11
 **Status:** Authoritative color standard
 **Scope:** WordPress Wiki only. The separate Game Site remains strictly grayscale.
 
@@ -41,7 +41,7 @@ Use a discrete set of tint swatches and record the exception word and approved R
 
 Approved December 24, 2026. Trading cards using Master Variation #1 have their own color authority: the approved master artwork, identified in the project files as `wiki-trading-card-master-variation1.webp`. Preserve its neutral sepia and graphite tonal range and fixed design; the general Wiki ten-color whitelist and discrete-shade restriction do not apply to this card variation. The repository PNG master archival remains to be verified.
 
-Apply the named-color eligibility rule and regional coverage target above to the central item illustration only: exactly one explicit color word in the displayed item name may authorize color; a hyphenated term such as Multi-Hued counts as one word, not one hue. Target approximately 90% of the named or implied material, retaining graphite contours, hatching and neutral highlights. For Multi-Hued, mingle the hues within the named material as described above. Record the exception word, target region, tint swatches and coverage assessment. No color inferred from lore, gemstones, magical effects or artistic preference is permitted. Items without an eligible color word remain in the master-specific sepia treatment.
+Apply the named-color eligibility rule and regional coverage target above to the central item illustration only: exactly one explicit color word in the displayed item name may authorize color; a hyphenated term such as Multi-Hued counts as one word, not one hue. Target approximately 90% of the named or implied material, retaining graphite contours, hatching and neutral highlights. For Multi-Hued, mingle the hues within the named material as described above. Record the exception word, target region, tint swatches and coverage assessment. In addition to the named-color exception, every trading card may optionally use one additional accent hue, regardless of its displayed item name. Tonal variations of that hue are permitted. Restrict the accent to a selected region of the central item illustration; retain graphite contours and hatching, and record the chosen hue and region. The named-color exception and its approximately 90% regional target remain unchanged; the optional accent has no mandatory coverage target. The Amulet of ESP may use purple on its eye. All other areas retain the master-specific sepia treatment.
 
 Keep the frame, masthead, parchment, title scroll, class plaque and description outside the color exception. Preserve approved fixed artwork and validate the item region visually against the master. This card-specific exception does not alter the general Wiki palette, Catalog illustration requirements, TOC colors or Game Site. Existing card artwork is not automatically recolored by this policy.
 
