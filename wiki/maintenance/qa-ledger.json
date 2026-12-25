@@ -448,24 +448,24 @@
           },
           {
             "id": 1645,
-            "modified": "2026-12-24T22:39:07",
+            "modified": "2026-12-24T23:04:56",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "not_recorded",
               "scope": "AI vision passage only, covering smarter monsters, MCP integration and the new Borg; earlier article revisions remain subject to final article-level QA.",
-              "article_revision_sha256": "ce52b20cfafb1a1173339c232ce150d70cf8008cf9ca2e49ccdde67446f00cc6",
-              "standards_revision": "04d8bf4602450563148ec25b99563519f2c51531",
+              "article_revision_sha256": "39b8d9cddbca26d3194ac5ec530a10f97a56b41c988aefb06cbfd3428c1a5289",
+              "standards_revision": "9b788ea0be57e068b11b7fe3f2c53a943647585b",
               "passages": [
                 {
                   "passage_id": "1645:artificial-intelligence-and-mcp",
                   "heading": "Artificial intelligence and MCP",
                   "anchor": "artificial-intelligence-and-mcp",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1645&preview=true#artificial-intelligence-and-mcp",
-                  "reason": "Owner clarified AI vision: smarter monsters, AI integration via MCP and a new Borg.",
+                  "reason": "Owner clarified AI vision: smarter monsters, AI integration via MCP and a new Borg. Clarify that the Borg is an autonomous AI agent interacting with AngbandOS through the planned MCP server.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-24T22:39:07",
-                  "revision_sha256": "d556584da3aa3063ca581891f4a58ee901d10e55d17d8daa6ea36d55f9995c87",
+                  "modified_site": "2026-12-24T23:04:56",
+                  "revision_sha256": "7e9b35b6bffe5716ef2a8ddc2cf695b607511eaf4597644afd88653f78fb40ce",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
