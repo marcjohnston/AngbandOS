@@ -1,6 +1,14 @@
 # AngbandOS Master Standards Index
 
-GitHub is the source of truth. Start here for each AngbandOS task. Open the current documents below at a recorded revision before changing anything. A conversation or historical artifact does not substitute for those files.
+GitHub is the source of truth. Start here for each AngbandOS task. Read the applicable current owners below before changing anything. A conversation or historical artifact is not a substitute.
+
+## Retrieval efficiency — v2
+
+- Pin the current remote `dev` commit at execution or batch start. Retrieve each applicable owner once; deduplicate overlapping routes. Reuse within that execution or batch while its revision remains current.
+- Project copies are caches only. Verify exact file bytes against the Git blob identity at the pinned commit using repository metadata; on mismatch or missing verification, retrieve the authoritative file. Never rely on a filename, timestamp or remembered approval. Record the commit and applicable blob identities.
+- Refresh affected standards when `dev` changes their contents or task scope expands. Do not retrieve unrelated owners or historical evidence unless needed to resolve a decision. Existing full-owner routes remain mandatory until explicitly migrated.
+- Token budgets are optimization targets, never permission to omit requirements. Report revision, validation outcome and exceptions concisely; do not restate unchanged rules.
+- Keep one authoritative owner per requirement. Separate active requirements from history and preserve prior approvals.
 
 ## Owners and required retrieval
 
@@ -22,7 +30,7 @@ The [Gameplay Documentation Catalog](wiki-game-play-documentation-catalog.md) is
 
 ## Required execution and validation
 
-1. Identify the affected product, branch/environment, files, and owning standards. Read the current owner text; record the revision. If retrieval fails, proceed only on unaffected work.
+1. Identify the affected product, branch/environment, files, and owning standards. Read the current owner text (or verified exact cache); record the revision. If retrieval fails, proceed only on unaffected work.
 2. Compare requirements before execution. Apply the authoritative owner for each requirement. Preserve approved files/behavior outside scope. Resolve apparent conflicts from recorded approvals; raise any policy conflict they do not settle.
 3. Validate the actual deliverable against each applicable owner. For assets, check format, geometry, alpha, source preservation, naming, and approved colors. For WordPress, read back changes and test the affected browser states; document missing tests. For articles, verify scope, sources, navigation and update/verification metadata. For repository/code changes, check the diff and run appropriate checks.
 4. Report the result and limitations. Keep approvals and revisions traceable. No silent deviations, unsupported compliance claims, or automatic QA/prod promotion. Do not alter an approved standard without explicit authorization; update the owner rather than maintaining duplicate rules.
