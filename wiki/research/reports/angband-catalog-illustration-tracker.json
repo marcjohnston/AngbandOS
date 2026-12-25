@@ -17188,10 +17188,86 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching where appropriate, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Ancient spectral sorcerer king in flowing ceremonial hooded robe with a small ornamental crown atop hood, dark empty face, draped sleeves and gloved hands visible, shadowed fine fabric folds, standing at rest, no weapon or film likeness."
       }
+    },
+    {
+      "title": "Kavlax the Many-Headed",
+      "page_id": 6043,
+      "media_id": 9280,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-kavlax-the-many-headed.png",
+      "master_commit": "731cb315b41fb88034a7b20b65359407a7e48299",
+      "master_sha256": "1747a0ddf4fb5862eef3afa87252e479e28ef9b46392cc6f07239fe03cfb86fc",
+      "master_blob": "6ea86731e8a19db1df0515f9781e3f21970c7ab1",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 336 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A distinctive massive hydra-like named dragon with several separate serpentine necks and heads (five clearly visible heads), all attached naturally to one powerful quadrupedal winged body, clear four-leg anatomy, resting calmly without fire or combat."
+      }
+    },
+    {
+      "title": "Khamûl, the Black Easterling",
+      "page_id": 6274,
+      "media_id": 9277,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-khamul-the-black-easterling.png",
+      "master_commit": "731cb315b41fb88034a7b20b65359407a7e48299",
+      "master_sha256": "b4a0253be152d4803e808f8234b457a09cab74edf5ee6150e04f347ce185c20c",
+      "master_blob": "0198543a0477564007448a35e3a86ce0c18ef471",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 275 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only; Black Easterling is a sobriquet.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Original spectral warrior-king in dark layered eastern-inspired medieval robes and fine embroidered mantle with a tall pointed hood and shadowed face; empty gloved hands, dignified upright pose, no weapon, no film likeness."
+      }
+    },
+    {
+      "title": "killer fire beetle",
+      "page_id": 5812,
+      "media_id": 9278,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-killer-fire-beetle.png",
+      "master_commit": "731cb315b41fb88034a7b20b65359407a7e48299",
+      "master_sha256": "3be8dc57d3d67f7f6f9de3fc4c34c78798ac8b535435f890ae57e825ef5a7466",
+      "master_blob": "c427ba24275bf91aff6331e59cc56df312226be3",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 820 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous fantasy beetle with six coherent legs, ribbed angular carapace and compact flame-like pointed curls directly along shell edges, no detached marks or flame scenery, natural stance."
+      }
+    },
+    {
+      "title": "killer iridescent beetle",
+      "page_id": 5983,
+      "media_id": 9279,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-killer-iridescent-beetle.png",
+      "master_commit": "731cb315b41fb88034a7b20b65359407a7e48299",
+      "master_sha256": "1454267e7a0f487c3404e4db2775b5cbb0793cce7462a804f5898163f7a168f3",
+      "master_blob": "f937242135c2cfab9658197090d6f4e708a6efc7",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 583 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only; iridescence represented through neutral hatching because no specific hue is named.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous beetle with six anatomically coherent legs, two antennae and shimmering ridged shell indicated by finely patterned alternate graphite hatch density, curved metallic-looking shell edges, no literal color, no other effects."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: Kavlax the Many-Headed #6043, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: killer red beetle #5781, then continue Monsters in current TOC order. Preserve earlier holds; Khîm #5769 and killer brown beetle #5607 remain unillustrated.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -17279,16 +17355,14 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T13:33:14.329Z",
+    "verified_at": "2026-12-25T13:59:44.077Z",
     "pages": [
-      5935,
-      5760,
-      5564,
-      6135,
-      6201,
-      6265
+      6043,
+      6274,
+      5812,
+      5983
     ],
-    "art_commit": "cdfbc3969caa510e682a8257e0ded73b56e8e003",
+    "art_commit": "731cb315b41fb88034a7b20b65359407a7e48299",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -17299,10 +17373,20 @@
     "index_blob": "ad69ac753d9906a8da54c7e2cc7640731dd8e25a"
   },
   "generation_holds": {
+    "5607": {
+      "title": "killer brown beetle",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-25T13:59:44.077Z"
+    },
     "5733": {
       "title": "Bolg, Son of Azog",
       "reason": "Built-in generation did not return a usable image; the other five targets were unaffected.",
       "last_checked": "2026-12-19T22:30:11.855Z"
+    },
+    "5769": {
+      "title": "Khîm, Son of Mîm",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-25T13:59:44.076Z"
     }
   }
 }
