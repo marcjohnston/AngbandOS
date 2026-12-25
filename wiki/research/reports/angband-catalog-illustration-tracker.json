@@ -22451,10 +22451,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A short nimble fantasy orc tracker in rugged hooded leather, crouching low and sniffing the air with keen eyes."
       }
+    },
+    {
+      "title": "Orfax, Son of Boldor",
+      "page_id": 5541,
+      "media_id": 9405,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-orfax-son-of-boldor.png",
+      "master_commit": "ccd728b325957e4cb4915a38dcc773997804b13b",
+      "master_sha256": "13c14135ddb474c1078bb801e9dce973ce20915a4984fd934014d733ce6738fb",
+      "master_blob": "fa019daf9647b87a7666b52b77e270e468bca471",
+      "width": 1224,
+      "height": 1360,
+      "alpha": "Removed 692 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small slender yeek sorcerer, fantastical goblin-like humanoid with large pointed ears and prominent eyes, intricate little princely cloak and a delicate circlet, empty hands, standing proudly."
+      }
+    },
+    {
+      "title": "Ossë, Herald of Ulmo",
+      "page_id": 6219,
+      "media_id": 9409,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-osse-herald-of-ulmo.png",
+      "master_commit": "ccd728b325957e4cb4915a38dcc773997804b13b",
+      "master_sha256": "927a8ff117afc85f8b285d0da5ec8cc2df811f3336a1c9fe844e17a4bc435bae",
+      "master_blob": "2f22596ed26e2a12f2f5643843843e04be0653ce",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1136 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original mythic ocean spirit, humanoid face and torso emerging from sculpted swirling waves forming the lower body, long hair like rolling surf, ancient sea wreath, no scenery."
+      }
+    },
+    {
+      "title": "osyluth",
+      "page_id": 6196,
+      "media_id": 9406,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-osyluth.png",
+      "master_commit": "ccd728b325957e4cb4915a38dcc773997804b13b",
+      "master_sha256": "280e43f7708050b15342d4b870bf1093deab2e1d2b890f77f7ff887d30250066",
+      "master_blob": "e2dd8d173f6155b97bdf6df585eb8d41202f37ca",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 935 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantastical skeletal demon with narrow bony torso, long jointed limbs and a curved scorpionlike tail, seated at rest, no injury or gore."
+      }
+    },
+    {
+      "title": "paladin",
+      "page_id": 5745,
+      "media_id": 9407,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-paladin.png",
+      "master_commit": "ccd728b325957e4cb4915a38dcc773997804b13b",
+      "master_sha256": "2016c525939fdfe7d3751ac4138200eea31ac255cef00168a2d6781cbf0cdfaf",
+      "master_blob": "be3f75c2d662bf812e15dd8af2cf5ae7256a8c9a",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 446 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original solemn medieval holy warrior in polished but engraved ancient armor, long mantle with abstract sun motif, hands folded peacefully, no weapons or insignia of any real organization."
+      }
+    },
+    {
+      "title": "panther",
+      "page_id": 5550,
+      "media_id": 9410,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-panther.png",
+      "master_commit": "ccd728b325957e4cb4915a38dcc773997804b13b",
+      "master_sha256": "92102e389663862b9be029c2c124b7a58f072256de99c4ca66daffec0026e88d",
+      "master_blob": "709e27039685f4bf63008fcd7f02acd8c0828739",
+      "width": 2019,
+      "height": 829,
+      "alpha": "Removed 158 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A powerful large panther, dark graphite fur, sleek muscular body, long tail, relaxed natural walking profile."
+      }
+    },
+    {
+      "title": "patriarch",
+      "page_id": 6015,
+      "media_id": 9408,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-patriarch.png",
+      "master_commit": "ccd728b325957e4cb4915a38dcc773997804b13b",
+      "master_sha256": "27139d75d202c6db36bfe1c92164f29be6911db5d812223146d46dfee15d6282",
+      "master_blob": "b7f801b30a3722c43c4c057164603c08572960c0",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 137 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An elderly powerful priest in elaborate ancient ceremonial vestments, long beard and ornate cap, calmly standing with hands folded."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: Orfax, Son of Boldor #5541, Ossë, Herald of Ulmo #6219, osyluth #6196, paladin #5745, panther #5550, patriarch #6015; then Pazuzu, Lord of Air #6271 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Pazuzu, Lord of Air #6271, phantom #6008, phase spider #5757, pit fiend #6234, pitiful-looking beggar #5191, plasma hound #6130; then plasma vortex #5986 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -22542,17 +22656,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T23:01:45.794Z",
+    "verified_at": "2026-12-25T23:32:23.410Z",
     "pages": [
-      6222,
-      5965,
-      5614,
-      5697,
-      5513,
-      5501
+      5541,
+      6219,
+      6196,
+      5745,
+      5550,
+      6015
     ],
-    "art_commit": "8cd6d989e450d1416d742125ba119deb3afd8441",
-    "pinned_standards_commit": "6e6d216043bb3ca04201349257acc3f8215a32d8",
+    "art_commit": "ccd728b325957e4cb4915a38dcc773997804b13b",
+    "pinned_standards_commit": "03f1373d0b81feedd1a8bada3921da504ca20c1f",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
