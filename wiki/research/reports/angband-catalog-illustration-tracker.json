@@ -16095,10 +16095,533 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small gray mold colony, rounded uneven cluster of dry feathery mycelium patches and granular tiny spores, no mushrooms, no scenery or surface beneath it, silhouette compact."
       }
+    },
+    {
+      "title": "grey mushroom patch",
+      "page_id": 5290,
+      "media_id": 9243,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grey-mushroom-patch.png",
+      "master_commit": "cd344b1f59c75575383bfc1dac17ff1ae1a3a6ea",
+      "master_sha256": "60ada3e554c3c99f72d0d762f0917ae45e4848a233f9698bd9fde4ce557312dc",
+      "master_blob": "e5eb926883fb93eea68197bd9e81ef5d8f3a80e4",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 247 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Grey tint.",
+      "color_exception": {
+        "word": "Grey",
+        "swatches": [
+          "#DFDFDF",
+          "#C9C9C9",
+          "#B1B1B1",
+          "#9A9A9A",
+          "#838383",
+          "#6C6C6C",
+          "#575757",
+          "#444444",
+          "#363636"
+        ],
+        "scope": "Visible mushroom caps and gills, stems neutral; approximate traced masks.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              416,
+              264
+            ],
+            [
+              462,
+              163
+            ],
+            [
+              539,
+              97
+            ],
+            [
+              651,
+              25
+            ],
+            [
+              763,
+              3
+            ],
+            [
+              880,
+              30
+            ],
+            [
+              973,
+              86
+            ],
+            [
+              1058,
+              195
+            ],
+            [
+              1069,
+              291
+            ],
+            [
+              1026,
+              336
+            ],
+            [
+              896,
+              352
+            ],
+            [
+              808,
+              355
+            ],
+            [
+              816,
+              264
+            ],
+            [
+              685,
+              256
+            ],
+            [
+              672,
+              352
+            ],
+            [
+              534,
+              352
+            ],
+            [
+              451,
+              323
+            ]
+          ],
+          [
+            [
+              267,
+              531
+            ],
+            [
+              283,
+              438
+            ],
+            [
+              347,
+              371
+            ],
+            [
+              424,
+              342
+            ],
+            [
+              504,
+              352
+            ],
+            [
+              587,
+              379
+            ],
+            [
+              651,
+              440
+            ],
+            [
+              656,
+              523
+            ],
+            [
+              600,
+              573
+            ],
+            [
+              523,
+              589
+            ],
+            [
+              496,
+              518
+            ],
+            [
+              430,
+              518
+            ],
+            [
+              448,
+              589
+            ],
+            [
+              334,
+              600
+            ],
+            [
+              272,
+              571
+            ]
+          ],
+          [
+            [
+              789,
+              432
+            ],
+            [
+              819,
+              360
+            ],
+            [
+              893,
+              318
+            ],
+            [
+              989,
+              307
+            ],
+            [
+              1077,
+              326
+            ],
+            [
+              1162,
+              376
+            ],
+            [
+              1218,
+              435
+            ],
+            [
+              1234,
+              499
+            ],
+            [
+              1197,
+              531
+            ],
+            [
+              1109,
+              547
+            ],
+            [
+              1032,
+              539
+            ],
+            [
+              1045,
+              480
+            ],
+            [
+              989,
+              467
+            ],
+            [
+              968,
+              536
+            ],
+            [
+              920,
+              528
+            ],
+            [
+              909,
+              475
+            ],
+            [
+              837,
+              475
+            ]
+          ],
+          [
+            [
+              717,
+              592
+            ],
+            [
+              733,
+              547
+            ],
+            [
+              779,
+              491
+            ],
+            [
+              856,
+              483
+            ],
+            [
+              923,
+              510
+            ],
+            [
+              965,
+              552
+            ],
+            [
+              992,
+              595
+            ],
+            [
+              970,
+              635
+            ],
+            [
+              877,
+              664
+            ],
+            [
+              869,
+              603
+            ],
+            [
+              824,
+              603
+            ],
+            [
+              808,
+              664
+            ],
+            [
+              739,
+              640
+            ]
+          ],
+          [
+            [
+              416,
+              779
+            ],
+            [
+              432,
+              723
+            ],
+            [
+              472,
+              688
+            ],
+            [
+              536,
+              677
+            ],
+            [
+              584,
+              707
+            ],
+            [
+              619,
+              760
+            ],
+            [
+              616,
+              789
+            ],
+            [
+              589,
+              824
+            ],
+            [
+              552,
+              811
+            ],
+            [
+              544,
+              779
+            ],
+            [
+              496,
+              784
+            ],
+            [
+              502,
+              824
+            ],
+            [
+              430,
+              819
+            ]
+          ],
+          [
+            [
+              904,
+              720
+            ],
+            [
+              933,
+              669
+            ],
+            [
+              986,
+              643
+            ],
+            [
+              1045,
+              643
+            ],
+            [
+              1096,
+              669
+            ],
+            [
+              1125,
+              720
+            ],
+            [
+              1120,
+              757
+            ],
+            [
+              1090,
+              787
+            ],
+            [
+              1026,
+              787
+            ],
+            [
+              1024,
+              733
+            ],
+            [
+              981,
+              733
+            ],
+            [
+              963,
+              779
+            ],
+            [
+              909,
+              755
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 83.0286–237.0378 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 326756,
+        "visible_region_pixels": 363054,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact patch of edible-looking mushrooms growing closely together, slender stems and rounded smooth domed caps of several sizes, no soil or background. Keep cap and stem clearly distinct for later scoped hue."
+      }
+    },
+    {
+      "title": "grey wraith",
+      "page_id": 6069,
+      "media_id": 9245,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grey-wraith.png",
+      "master_commit": "cd344b1f59c75575383bfc1dac17ff1ae1a3a6ea",
+      "master_sha256": "429ce6223ad849864850c39f75362da99b33807fa6e641931a7243f3efa8b814",
+      "master_blob": "0e0c555b68c198bb14b24ec26ec8e6683c8d92ea",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 149 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Grey tint.",
+      "color_exception": {
+        "word": "Grey",
+        "swatches": [
+          "#DFDFDF",
+          "#C9C9C9",
+          "#B1B1B1",
+          "#9A9A9A",
+          "#838383",
+          "#6C6C6C",
+          "#575757",
+          "#444444",
+          "#363636"
+        ],
+        "scope": "Visible spectral drapery and partly solid shape, dark interior contours preserved.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 70.6785–204.1782 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 440209,
+        "visible_region_pixels": 489122,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A partly solid spectral wraith, tall draped hooded figure with indistinct face and tapered lower robe fading to wisps within its silhouette; empty covered hands, no weapons, no fog or detached marks."
+      }
+    },
+    {
+      "title": "griffon",
+      "page_id": 5628,
+      "media_id": 9244,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-griffon.png",
+      "master_commit": "cd344b1f59c75575383bfc1dac17ff1ae1a3a6ea",
+      "master_sha256": "9419eda03086fe06d2a1826f76a7e9869a5b32bea2d23d35085bfa0db3a2c68a",
+      "master_blob": "003448026110ca1fd2487775ddd00be3df747d86",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 614 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A majestic griffon standing on four anatomically coherent limbs, eagle head and feathered wings, lion hindquarters and long tufted tail, front talons, wings half folded, attentive posture."
+      }
+    },
+    {
+      "title": "Grip, Farmer Maggot's Dog",
+      "page_id": 5345,
+      "media_id": 9242,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grip-farmer-maggots-dog.png",
+      "master_commit": "cd344b1f59c75575383bfc1dac17ff1ae1a3a6ea",
+      "master_sha256": "1164c91138a40a95e87d64692a742cc7eb4722f19cb6c05ead5bb6afddd33a95",
+      "master_blob": "4c01af27e2f17641fd47c8e86157e3487073ee98",
+      "width": 1484,
+      "height": 1122,
+      "alpha": "Removed 780 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An alert sturdy farm watchdog, four legs, lean muscular medium-large canine build, broad muzzle and pricked ears, wearing a simple leather collar, standing calmly and watchfully."
+      }
+    },
+    {
+      "title": "Grishnákh, the Hill Orc",
+      "page_id": 5540,
+      "media_id": 9241,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grishnakh-the-hill-orc.png",
+      "master_commit": "cd344b1f59c75575383bfc1dac17ff1ae1a3a6ea",
+      "master_sha256": "337ab8063b53bcafcc0bcf86319e5036291dffe77be9515804248dc2e01bae01",
+      "master_blob": "5de55144e839643c79597c395247aac5cdaf602e",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 518 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Original fantasy hill orc, devious expression, broad rough-featured adult face, slightly pointed ears, modest rugged layered wool and leather travel clothing, upright relaxed standing pose, hands empty, no weapons, no movie resemblance."
+      }
+    },
+    {
+      "title": "grizzly bear",
+      "page_id": 5687,
+      "media_id": 9246,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grizzly-bear.png",
+      "master_commit": "cd344b1f59c75575383bfc1dac17ff1ae1a3a6ea",
+      "master_sha256": "cae268d7f14fbd435d5d5bc1eb826e3b4df6effeeb07ef394652f7bf43989d0f",
+      "master_blob": "80ee4f04481cc77bd1c07006e17069fad7c45efb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 616 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Exceptionally large grizzly bear, realistic heavy shaggy fur, muscular shoulder hump, four clearly coherent legs, short round ears, standing peacefully at an angle, mouth closed."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: grey mushroom patch #5290, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: guardian naga #5624, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -16186,16 +16709,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T10:32:47.559Z",
+    "verified_at": "2026-12-25T11:02:48.101Z",
     "pages": [
-      5504,
-      5408,
-      5366,
-      5350,
-      5415,
-      5287
+      5290,
+      6069,
+      5628,
+      5345,
+      5540,
+      5687
     ],
-    "art_commit": "042afbc356c7317e653b9d47581a671e19fc3cf2",
+    "art_commit": "cd344b1f59c75575383bfc1dac17ff1ae1a3a6ea",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
