@@ -15048,10 +15048,496 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A quivering mound of densely overlapping dragonlike scales, alien ovoid mass composed of layered scales and a few scaly folds, anatomically abstract, no face or limbs, no separate creatures."
       }
+    },
+    {
+      "title": "greater rotting quylthulg",
+      "page_id": 6217,
+      "media_id": 9234,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-greater-rotting-quylthulg.png",
+      "master_commit": "2f55fb128d72aea3d6beff8b06901bea8bd8bdbd",
+      "master_sha256": "5239e9d6fccb07b149ce585ab7c1a400e12a848447bb45757a0207780f0d3856",
+      "master_blob": "a420680703301e8a5e2a2ff4da5ebc5e44839c4b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 133 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An abstract mound-like rotting quylthulg, a strange nonhuman fantasy blob made of wrinkled collapsed folds and uneven dry crust, no wounds, organs, exposed anatomy, blood or graphic details, a single compact mass."
+      }
+    },
+    {
+      "title": "greater titan",
+      "page_id": 6198,
+      "media_id": 9232,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-greater-titan.png",
+      "master_commit": "2f55fb128d72aea3d6beff8b06901bea8bd8bdbd",
+      "master_sha256": "5fe870f0babb0850843d44e8021546931b8ee2971074f80f0863dfdff3a4d2f8",
+      "master_blob": "32ab11ea40327ca0f061693f1a8d1ed3a48fb5e0",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 270 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A very tall, powerfully built mythic giant, full figure, imposing proportion, wearing a rugged modest knee-length belted ancient tunic, boots and wrist wraps, standing calmly with empty hands. No weapons."
+      }
+    },
+    {
+      "title": "green elf archer",
+      "page_id": 5834,
+      "media_id": 9230,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-elf-archer.png",
+      "master_commit": "2f55fb128d72aea3d6beff8b06901bea8bd8bdbd",
+      "master_sha256": "35cd5530a6f4a4719c754a0e66f453b5f6fb6fdf0b3541ab9e97e73fece67cb5",
+      "master_blob": "5850d0a5ce9679876e7ccf6f9bb886d5bbe5a055",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 331 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Approximate visible woodland cloak and hood cloth only; skin, hair, clasp, tunic, hands, belt, trousers and boots remain neutral.",
+        "excluded_polygons_native": [
+          [
+            [
+              456,
+              280
+            ],
+            [
+              499,
+              280
+            ],
+            [
+              515,
+              310
+            ],
+            [
+              486,
+              334
+            ],
+            [
+              456,
+              315
+            ]
+          ]
+        ],
+        "mask_polygons_native": [
+          [
+            [
+              392,
+              222
+            ],
+            [
+              360,
+              232
+            ],
+            [
+              331,
+              243
+            ],
+            [
+              312,
+              280
+            ],
+            [
+              312,
+              326
+            ],
+            [
+              286,
+              379
+            ],
+            [
+              270,
+              430
+            ],
+            [
+              264,
+              494
+            ],
+            [
+              248,
+              560
+            ],
+            [
+              219,
+              720
+            ],
+            [
+              200,
+              931
+            ],
+            [
+              280,
+              986
+            ],
+            [
+              235,
+              1024
+            ],
+            [
+              278,
+              1056
+            ],
+            [
+              283,
+              1098
+            ],
+            [
+              363,
+              1072
+            ],
+            [
+              358,
+              896
+            ],
+            [
+              352,
+              883
+            ],
+            [
+              336,
+              872
+            ],
+            [
+              312,
+              853
+            ],
+            [
+              296,
+              816
+            ],
+            [
+              288,
+              747
+            ],
+            [
+              280,
+              675
+            ],
+            [
+              296,
+              595
+            ],
+            [
+              318,
+              536
+            ],
+            [
+              331,
+              480
+            ],
+            [
+              355,
+              438
+            ],
+            [
+              382,
+              403
+            ],
+            [
+              416,
+              368
+            ],
+            [
+              462,
+              336
+            ],
+            [
+              475,
+              312
+            ],
+            [
+              472,
+              294
+            ],
+            [
+              448,
+              272
+            ],
+            [
+              411,
+              264
+            ]
+          ],
+          [
+            [
+              523,
+              278
+            ],
+            [
+              568,
+              222
+            ],
+            [
+              608,
+              232
+            ],
+            [
+              651,
+              278
+            ],
+            [
+              677,
+              310
+            ],
+            [
+              707,
+              363
+            ],
+            [
+              717,
+              432
+            ],
+            [
+              731,
+              502
+            ],
+            [
+              736,
+              627
+            ],
+            [
+              741,
+              717
+            ],
+            [
+              752,
+              805
+            ],
+            [
+              771,
+              880
+            ],
+            [
+              725,
+              893
+            ],
+            [
+              723,
+              944
+            ],
+            [
+              707,
+              970
+            ],
+            [
+              659,
+              1002
+            ],
+            [
+              648,
+              909
+            ],
+            [
+              656,
+              859
+            ],
+            [
+              675,
+              811
+            ],
+            [
+              685,
+              749
+            ],
+            [
+              685,
+              683
+            ],
+            [
+              680,
+              637
+            ],
+            [
+              672,
+              581
+            ],
+            [
+              651,
+              523
+            ],
+            [
+              629,
+              475
+            ],
+            [
+              600,
+              416
+            ],
+            [
+              558,
+              374
+            ],
+            [
+              512,
+              342
+            ],
+            [
+              494,
+              320
+            ],
+            [
+              510,
+              299
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 63.8292–175.1020 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90.02,
+        "tint_pixels": 130825,
+        "visible_region_pixels": 145335,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A woodland elf archer resting between expeditions, full-body figure with pointed ears, plain hooded short woodland cloak draped clearly over shoulders and down sides, neutral tunic, belt and boots, gloved empty hands; no weapons. Render the cloak cloth distinctly from the other garments so the name's green tint can be confined to it."
+      }
+    },
+    {
+      "title": "green glutton ghost",
+      "page_id": 5407,
+      "media_id": 9231,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-glutton-ghost.png",
+      "master_commit": "2f55fb128d72aea3d6beff8b06901bea8bd8bdbd",
+      "master_sha256": "bffccf2fd2140d4082902d867aeb17d9287958916da53c0c7579194d1bb758ba",
+      "master_blob": "e9ffa0b53843df577f4879b263db0180fb40f5dc",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 232 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Isolated spectral body and cloak of the ghost, retaining dark graphite details.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 114.4498–236.5890 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 594424,
+        "visible_region_pixels": 660421,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A gluttonous ghost, single compact plump ethereal apparition with folded draped spectral form, comically hungry facial expression, tapered wispy bottom, no separate haze or marks, no nudity, no gore."
+      }
+    },
+    {
+      "title": "green icky thing",
+      "page_id": 5493,
+      "media_id": 9233,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-icky-thing.png",
+      "master_commit": "2f55fb128d72aea3d6beff8b06901bea8bd8bdbd",
+      "master_sha256": "7b8d0ea02589076603c862d87a76e677a1f0449fdbc6799f7063ff1bed3e30b2",
+      "master_blob": "652d2df748260cd7b7571bd5ce9fb404baf24930",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 688 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Visible slimy creature surface only; dark neutral contours preserved.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 82.5954–227.9708 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 633660,
+        "visible_region_pixels": 704066,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Small slimy creature, a rounded lump with short soft antennae, small eyes, textured rippled slick skin, an asymmetrical squat compact silhouette, no detached slime or puddle."
+      }
+    },
+    {
+      "title": "green jelly",
+      "page_id": 5412,
+      "media_id": 9229,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-jelly.png",
+      "master_commit": "2f55fb128d72aea3d6beff8b06901bea8bd8bdbd",
+      "master_sha256": "75b6fd1c9b98f0e2569230580a1deb1affee4fb9dcb1589fa5b63d0c868ae705",
+      "master_blob": "849585f4c19be57277059b508848c447af7a2277",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 268 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Visible jelly tissue, no background; graphite shadows preserved.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 97.6664–231.6086 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 840552,
+        "visible_region_pixels": 933918,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large pulsing jelly monster, a single smooth rounded squat dome of gelatinous organic material with softly folded ripples, dark interior contour lines, no human face, no limbs, no scenery, no gore."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: greater rotting quylthulg #6217, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: green mold #5504, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -15139,16 +15625,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T09:31:45.190Z",
+    "verified_at": "2026-12-25T10:03:31.289Z",
     "pages": [
-      6272,
-      6218,
-      6279,
-      6065,
-      6214,
-      6212
+      6217,
+      6198,
+      5834,
+      5407,
+      5493,
+      5412
     ],
-    "art_commit": "dbe1b325ce196c3b56e66a64a2e49d64b1005e77",
+    "art_commit": "2f55fb128d72aea3d6beff8b06901bea8bd8bdbd",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
