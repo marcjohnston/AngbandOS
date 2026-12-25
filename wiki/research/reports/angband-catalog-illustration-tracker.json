@@ -18825,10 +18825,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mythic marilith, original supernatural serpent-bodied creature with six symmetrically paired arms, all hands empty and at rest, modest ornate cloth and scales, complete coiled silhouette."
       }
+    },
+    {
+      "title": "master lich",
+      "page_id": 6042,
+      "media_id": 9335,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-master-lich.png",
+      "master_commit": "85c88c57e9164db998870a7da783d7932c173da8",
+      "master_sha256": "3fa8768783a31879d5f4663090fbfd69006163a41a337c69e086edd131f2c93f",
+      "master_blob": "5481d5dd7d209fb98dffdd882e3b79a5d9a008d0",
+      "width": 1181,
+      "height": 1410,
+      "alpha": "Removed 76 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A master lich, imposing robed skeleton with ornate high hood, ceremonial layered mantle and elegant bony hands loosely clasped, distinguished from an ordinary lich by richly intricate robe embroidery."
+      }
+    },
+    {
+      "title": "master mystic",
+      "page_id": 6088,
+      "media_id": 9336,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-master-mystic.png",
+      "master_commit": "85c88c57e9164db998870a7da783d7932c173da8",
+      "master_sha256": "94e6aae3703123d06470ac457235cfc7ebb2de04bddaebccd9bb364d1d8a884d",
+      "master_blob": "5fba6db64872c4a69d9bba0e0d09afb0d586eb16",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 281 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A master mystic, adult serene martial-arts sage and nature magician, in layered cloth training robes with leaf-inspired stitched hem, calm meditative stance, both hands relaxed."
+      }
+    },
+    {
+      "title": "master quylthulg",
+      "page_id": 6231,
+      "media_id": 9340,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-master-quylthulg.png",
+      "master_commit": "85c88c57e9164db998870a7da783d7932c173da8",
+      "master_sha256": "787f138dcb4d00b2948393fbdaef2d3efebc89081678ab81fd5a681378d1e44f",
+      "master_blob": "f3c107372e9706553402722dcb9a54b821045bea",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 529 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A master quylthulg, enormous original alien fantasy creature shaped like an irregular restless organic mass, a cluster of rounded lobes, short flexible tendrils and unusual small eyes, nonviolent at rest, full silhouette."
+      }
+    },
+    {
+      "title": "master thief",
+      "page_id": 5927,
+      "media_id": 9337,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-master-thief.png",
+      "master_commit": "85c88c57e9164db998870a7da783d7932c173da8",
+      "master_sha256": "5fac45cb7f92e3f0de887ee7213d9d9694c34450e9326d980b3ed2e899c829ec",
+      "master_blob": "7a59b86bd37b77d4ba1593db94c9e4fe801f7c01",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 152 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A master thief, self-assured medieval fantasy rogue, fitted traveling cloak, light flexible boots, small leather pouches and gloves, relaxed standing posture and knowing expression, unarmed."
+      }
+    },
+    {
+      "title": "master vampire",
+      "page_id": 5967,
+      "media_id": 9338,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-master-vampire.png",
+      "master_commit": "85c88c57e9164db998870a7da783d7932c173da8",
+      "master_sha256": "fa7c17b3410ae540fe2bd238f8d5d81d82f6905bfd953e234d2ec081cfbb91b5",
+      "master_blob": "ad3d659e61f751e8b1eeb1dc94b37d3cbe7033f7",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 236 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A master vampire, original otherworldly aristocratic man with pale face, high-collared richly patterned robe and long sweeping cloak, quietly composed, full body."
+      }
+    },
+    {
+      "title": "master yeek",
+      "page_id": 5563,
+      "media_id": 9339,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-master-yeek.png",
+      "master_commit": "85c88c57e9164db998870a7da783d7932c173da8",
+      "master_sha256": "090d7948a5844c5c1624ec3f0ff05133f4ce0cebdcccb4d6604be481daad8fc1",
+      "master_blob": "ffae57caeddb8735696a332ccd71172c9a5df3ea",
+      "width": 1141,
+      "height": 1459,
+      "alpha": "Removed 263 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A master yeek, small otherworldly fantasy humanoid with large eyes, pointed ears and a small rounded face, plain woven wizard robe with embroidered cuffs and belt, relaxed hands, no weapons."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: master lich #6042, master mystic #6088, master quylthulg #6231, master thief #5927, master vampire #5967, master yeek #5563, then mature black dragon #6038 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: mature black dragon #6038, mature blue dragon #5995, mature gold dragon #6039, mature green dragon #6001, mature multi-hued dragon #6051, mature red dragon #6037, mature white dragon #5999; continue Monsters in current TOC order. Preserve earlier holds. Multi-Hued requires blending colors on every individual scale per approved interpretation, not single hue per scale or bands.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -18916,17 +19030,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T17:32:53.785Z",
+    "verified_at": "2026-12-25T18:02:41.079Z",
     "pages": [
-      6213,
-      6161,
-      6229,
-      5195,
-      5849,
-      6070
+      6042,
+      6088,
+      6231,
+      5927,
+      5967,
+      5563
     ],
-    "art_commit": "11b644ac3c4324cafa47b782fd62b9e844f55844",
-    "pinned_standards_commit": "7d961b1692516d3edd8339b5f80f0ac91d400c08",
+    "art_commit": "85c88c57e9164db998870a7da783d7932c173da8",
+    "pinned_standards_commit": "24ee6ed824ee11ebea643f024a5dc1fd812f7a53",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
