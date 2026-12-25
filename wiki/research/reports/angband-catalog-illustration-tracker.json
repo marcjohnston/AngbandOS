@@ -22242,10 +22242,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small giant ogre, thickset broad shoulders, rugged facial features and simple worn hide clothing, standing with hands at sides."
       }
+    },
+    {
+      "title": "ogre chieftain",
+      "page_id": 5851,
+      "media_id": 9396,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ogre-chieftain.png",
+      "master_commit": "93ec1a61330cb0094ff3f5bec6c5df80c98c8a6e",
+      "master_sha256": "9a506c5444bb11f23f2538d8c1d2f86bc4c225e5100db98bfdb66f42c8f2ceed",
+      "master_blob": "6b2e92e675ea7a8205383bbf21d7baa0674fed88",
+      "width": 1122,
+      "height": 1484,
+      "alpha": "Removed 337 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A broad imposing tribal ogre chieftain, heavy fur mantle, primitive carved ornamental belt, thick shoulders, proud upright stance with empty hands."
+      }
+    },
+    {
+      "title": "ogre shaman",
+      "page_id": 5821,
+      "media_id": 9395,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ogre-shaman.png",
+      "master_commit": "93ec1a61330cb0094ff3f5bec6c5df80c98c8a6e",
+      "master_sha256": "1fb4459868fd0422701c01057c394527a2ea3f6c7b209b7ffc9e5495a819d96e",
+      "master_blob": "2eeb378a758aabed5d69777f265f60d24df77187",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 121 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An ogre shaman with an oversized fur mantle, neutral charcoal ritual markings on face and arms, adornments of carved bone and feathers, hands at rest."
+      }
+    },
+    {
+      "title": "old forest tree",
+      "page_id": 5554,
+      "media_id": 9397,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-old-forest-tree.png",
+      "master_commit": "93ec1a61330cb0094ff3f5bec6c5df80c98c8a6e",
+      "master_sha256": "687d7caf3df20daecf477224fe34b4f1d4605673c5f4fb092fe79a497a1116e3",
+      "master_blob": "5453dbf6bb7f59f95b87c1df3f3d5dbd9e28fc94",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 1942 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A venerable forest tree with rough cracked bark, tangled gnarled roots, spreading knotted branches, a subtle ambiguous suggestion of watchful eyes formed by hollows in bark. Whole tree."
+      }
+    },
+    {
+      "title": "Old Man Willow",
+      "page_id": 5707,
+      "media_id": 9398,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-old-man-willow.png",
+      "master_commit": "93ec1a61330cb0094ff3f5bec6c5df80c98c8a6e",
+      "master_sha256": "d703eec13cf8f274ae1ad8416c9d069385890446cb096c701b1635662b3f299d",
+      "master_blob": "b30318405f0e1180838d0dc217b5e674cb3aa0db",
+      "width": 1382,
+      "height": 1204,
+      "alpha": "Removed 985 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: One massive original ancient willow with twisted trunk, drooping finely drawn willow foliage, huge sprawling roots and a subtle stern face in the wood grain, no film likeness or scenery."
+      }
+    },
+    {
+      "title": "olog",
+      "page_id": 5964,
+      "media_id": 9394,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-olog.png",
+      "master_commit": "93ec1a61330cb0094ff3f5bec6c5df80c98c8a6e",
+      "master_sha256": "c5decebe3b756775d2e63e8e2b2adf09a1c33eadac76f8df2fe2eaf79c63e1e4",
+      "master_blob": "45a7d7694d96ab9b4adcdd83cd3c9e7bf8487cac",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 376 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive intelligent fantasy troll with pronounced fine needlelike fangs, thick rough skin, high brow and powerful arms, standing upright with a thoughtful alert gaze."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: ogre chieftain #5851, ogre mage #5905, ogre shaman #5821, old forest tree #5554, Old Man Willow #5707, olog #5964; then Omarax, the Eye Tyrant #6222 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Omarax, the Eye Tyrant #6222, ooze elemental #5965, orc archer #5614, orc captain #5697, orc shaman #5513, orc tracker #5501; then Orfax, Son of Boldor #5541 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -22333,17 +22428,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T22:01:52.968Z",
+    "verified_at": "2026-12-25T22:31:00.617Z",
     "pages": [
-      6206,
-      6221,
-      6165,
-      5777,
-      5606,
-      5609
+      5851,
+      5821,
+      5554,
+      5707,
+      5964
     ],
-    "art_commit": "f47df5874ac2f0a8568d42096513d7094c2dd487",
-    "pinned_standards_commit": "5cac12af9dd4e250e25b849ab69af592915f3917",
+    "art_commit": "93ec1a61330cb0094ff3f5bec6c5df80c98c8a6e",
+    "pinned_standards_commit": "c7bc29079e1a27f13701f7b167a5e49e833a5c89",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -22373,6 +22467,11 @@
       "title": "Khîm, Son of Mîm",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T13:59:44.076Z"
+    },
+    "5905": {
+      "title": "ogre mage",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-25T22:31:00.616Z"
     },
     "6051": {
       "title": "mature multi-hued dragon",
