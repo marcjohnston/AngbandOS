@@ -20205,10 +20205,942 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mature red dragon, heavy-bodied adult four-legged winged dragon, curved horns, powerful resting stance, folded wing membranes, visible overlapping scales and full sweeping tail. Draw in sepia for later scale-specific tint."
       }
+    },
+    {
+      "title": "mature white dragon",
+      "page_id": 5999,
+      "media_id": 9354,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mature-white-dragon.png",
+      "master_commit": "a9aa6b7986c197584736c08fb08422369284ce35",
+      "master_sha256": "457300109b367abff8fd0c39c376d980b4deb78cd4c144b890077e7d295d3dff",
+      "master_blob": "8457841b8107d440eaa6085916667d937c8d0b65",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 406 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Representative visible dragon scale region with traced exclusions for membranes, horns, claws.",
+        "excluded_polygons_native": [
+          [
+            [
+              589,
+              240
+            ],
+            [
+              637,
+              216
+            ],
+            [
+              723,
+              230
+            ],
+            [
+              840,
+              264
+            ],
+            [
+              1002,
+              315
+            ],
+            [
+              1136,
+              379
+            ],
+            [
+              1229,
+              451
+            ],
+            [
+              1312,
+              528
+            ],
+            [
+              1365,
+              595
+            ],
+            [
+              1354,
+              621
+            ],
+            [
+              1373,
+              741
+            ],
+            [
+              1328,
+              699
+            ],
+            [
+              1266,
+              651
+            ],
+            [
+              1205,
+              627
+            ],
+            [
+              1149,
+              608
+            ],
+            [
+              1120,
+              621
+            ],
+            [
+              1114,
+              656
+            ],
+            [
+              1168,
+              821
+            ],
+            [
+              1120,
+              736
+            ],
+            [
+              1061,
+              637
+            ],
+            [
+              1005,
+              555
+            ],
+            [
+              923,
+              534
+            ],
+            [
+              912,
+              547
+            ],
+            [
+              845,
+              488
+            ],
+            [
+              787,
+              462
+            ],
+            [
+              741,
+              459
+            ],
+            [
+              675,
+              483
+            ],
+            [
+              600,
+              520
+            ],
+            [
+              536,
+              544
+            ],
+            [
+              571,
+              488
+            ],
+            [
+              627,
+              438
+            ],
+            [
+              659,
+              390
+            ],
+            [
+              643,
+              320
+            ],
+            [
+              600,
+              270
+            ]
+          ],
+          [
+            [
+              526,
+              310
+            ],
+            [
+              560,
+              286
+            ],
+            [
+              619,
+              304
+            ],
+            [
+              648,
+              339
+            ],
+            [
+              651,
+              379
+            ],
+            [
+              579,
+              432
+            ],
+            [
+              496,
+              446
+            ],
+            [
+              528,
+              400
+            ]
+          ],
+          [
+            [
+              192,
+              150
+            ],
+            [
+              251,
+              78
+            ],
+            [
+              326,
+              27
+            ],
+            [
+              382,
+              11
+            ],
+            [
+              355,
+              62
+            ],
+            [
+              395,
+              59
+            ],
+            [
+              472,
+              17
+            ],
+            [
+              502,
+              3
+            ],
+            [
+              504,
+              62
+            ],
+            [
+              550,
+              70
+            ],
+            [
+              587,
+              57
+            ],
+            [
+              539,
+              17
+            ],
+            [
+              589,
+              14
+            ],
+            [
+              616,
+              54
+            ],
+            [
+              608,
+              110
+            ],
+            [
+              566,
+              139
+            ],
+            [
+              507,
+              145
+            ],
+            [
+              430,
+              129
+            ],
+            [
+              358,
+              131
+            ],
+            [
+              267,
+              155
+            ]
+          ],
+          [
+            [
+              6,
+              832
+            ],
+            [
+              123,
+              797
+            ],
+            [
+              195,
+              837
+            ],
+            [
+              171,
+              909
+            ],
+            [
+              25,
+              923
+            ]
+          ],
+          [
+            [
+              134,
+              845
+            ],
+            [
+              267,
+              843
+            ],
+            [
+              288,
+              880
+            ],
+            [
+              230,
+              923
+            ],
+            [
+              134,
+              925
+            ]
+          ],
+          [
+            [
+              669,
+              760
+            ],
+            [
+              808,
+              749
+            ],
+            [
+              861,
+              792
+            ],
+            [
+              848,
+              835
+            ],
+            [
+              712,
+              843
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 117.7386–237.4722 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 565456,
+        "visible_region_pixels": 628281,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mature white dragon, original large adult quadruped dragon with a long coiled tail and folded batlike wings, elegant icy-looking pointed scales in light graphite, distinctive crown of curved horns and talons. Pale sepia base for later scale-region white tint, full body."
+      }
+    },
+    {
+      "title": "mean-looking mercenary",
+      "page_id": 5200,
+      "media_id": 9350,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mean-looking-mercenary.png",
+      "master_commit": "a9aa6b7986c197584736c08fb08422369284ce35",
+      "master_sha256": "a81df7a693860f558bf3ee521dce5b7ea58c999229348f86526712b3bb4bf7cf",
+      "master_blob": "8f95e55ec842013b12e20d845a945e802e3093f4",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 174 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original grim medieval mercenary with an old worn cuirass, patched travel cloak, rough boots and stern weathered face. Quiet standing posture, empty hands, no weapons."
+      }
+    },
+    {
+      "title": "Meássë, the Bloody",
+      "page_id": 6280,
+      "media_id": 9355,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-measse-the-bloody.png",
+      "master_commit": "a9aa6b7986c197584736c08fb08422369284ce35",
+      "master_sha256": "6a1e325184f2dd69367d6469f7c41d5a5438cd8ec016dd04158eac4c97c855a1",
+      "master_blob": "57c043029f2801f74edad1cc832ae6bfe1a699dd",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 95 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Meássë, an original adult mythological Ainu woman in dignified ceremonial armor with a small embroidered cloak, a calm compassionate yet resolute face, hands resting together, no weapons, no wounds, no blood."
+      }
+    },
+    {
+      "title": "memory moss",
+      "page_id": 5906,
+      "media_id": 9351,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-memory-moss.png",
+      "master_commit": "a9aa6b7986c197584736c08fb08422369284ce35",
+      "master_sha256": "a643555124c4054635a1f83407465a0dc5e1bb46e4628b78b1e71e44a8ede4d9",
+      "master_blob": "b89605b9ad52f73144b9b142bba5511ce45fd6e7",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 978 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original botanical study of memory moss, a small dense low mound of branching moss with tiny leaves and fine textured fronds, compact distinct silhouette with no ground or container."
+      }
+    },
+    {
+      "title": "metallic blue centipede",
+      "page_id": 5368,
+      "media_id": 9352,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-metallic-blue-centipede.png",
+      "master_commit": "a9aa6b7986c197584736c08fb08422369284ce35",
+      "master_sha256": "398096e64157140f8060a4b74ec804a012a581c9562b57857cc08734b8b7d498",
+      "master_blob": "4f4c7749ec38945846298fc72df923898dbcfc0d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 707 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Blue tint.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#DCE2E8",
+          "#C4D4E2",
+          "#AFC3D5",
+          "#91ACC2",
+          "#7899B5",
+          "#5F819D",
+          "#4C6983",
+          "#3C526B",
+          "#303F52"
+        ],
+        "scope": "Traced dorsal shell plates and body, leaving antennae and legs neutral; representative visible named material.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              224,
+              752
+            ],
+            [
+              235,
+              677
+            ],
+            [
+              302,
+              611
+            ],
+            [
+              376,
+              555
+            ],
+            [
+              459,
+              520
+            ],
+            [
+              547,
+              499
+            ],
+            [
+              667,
+              496
+            ],
+            [
+              781,
+              512
+            ],
+            [
+              867,
+              504
+            ],
+            [
+              907,
+              470
+            ],
+            [
+              923,
+              427
+            ],
+            [
+              885,
+              374
+            ],
+            [
+              837,
+              312
+            ],
+            [
+              819,
+              259
+            ],
+            [
+              829,
+              198
+            ],
+            [
+              869,
+              139
+            ],
+            [
+              923,
+              91
+            ],
+            [
+              997,
+              51
+            ],
+            [
+              1088,
+              35
+            ],
+            [
+              1184,
+              41
+            ],
+            [
+              1261,
+              51
+            ],
+            [
+              1346,
+              73
+            ],
+            [
+              1407,
+              107
+            ],
+            [
+              1450,
+              153
+            ],
+            [
+              1466,
+              200
+            ],
+            [
+              1418,
+              166
+            ],
+            [
+              1354,
+              145
+            ],
+            [
+              1269,
+              121
+            ],
+            [
+              1192,
+              110
+            ],
+            [
+              1122,
+              113
+            ],
+            [
+              1061,
+              129
+            ],
+            [
+              1005,
+              158
+            ],
+            [
+              976,
+              206
+            ],
+            [
+              973,
+              254
+            ],
+            [
+              1002,
+              296
+            ],
+            [
+              1058,
+              360
+            ],
+            [
+              1101,
+              403
+            ],
+            [
+              1112,
+              456
+            ],
+            [
+              1098,
+              510
+            ],
+            [
+              1061,
+              566
+            ],
+            [
+              997,
+              613
+            ],
+            [
+              907,
+              643
+            ],
+            [
+              811,
+              659
+            ],
+            [
+              712,
+              651
+            ],
+            [
+              621,
+              637
+            ],
+            [
+              542,
+              643
+            ],
+            [
+              462,
+              661
+            ],
+            [
+              379,
+              709
+            ],
+            [
+              331,
+              773
+            ],
+            [
+              291,
+              803
+            ],
+            [
+              254,
+              795
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 60.8344–228.4266 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 199387,
+        "visible_region_pixels": 221537,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A four-foot-long naturalistic centipede, sinuous S-shaped posture, anatomically one pair of legs per visible segment and two long antennae, overlapping smooth hard plates, restrained graphite highlights on the plates for later blue tint."
+      }
+    },
+    {
+      "title": "metallic green centipede",
+      "page_id": 5306,
+      "media_id": 9353,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-metallic-green-centipede.png",
+      "master_commit": "a9aa6b7986c197584736c08fb08422369284ce35",
+      "master_sha256": "ae05bb6d36748aeb7cf3a104eb6564c9f061d6a48a1d7b26bc9b128819b58b46",
+      "master_blob": "c037bb4ca9b3b0d423e00e1f5b4c99d639757779",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 848 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Traced dorsal shell plates and body, leaving antennae and legs neutral; representative visible named material.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              366,
+              177
+            ],
+            [
+              403,
+              187
+            ],
+            [
+              430,
+              203
+            ],
+            [
+              379,
+              216
+            ],
+            [
+              342,
+              240
+            ],
+            [
+              323,
+              288
+            ],
+            [
+              312,
+              347
+            ],
+            [
+              320,
+              408
+            ],
+            [
+              347,
+              456
+            ],
+            [
+              390,
+              515
+            ],
+            [
+              454,
+              555
+            ],
+            [
+              526,
+              584
+            ],
+            [
+              616,
+              603
+            ],
+            [
+              704,
+              603
+            ],
+            [
+              803,
+              603
+            ],
+            [
+              888,
+              587
+            ],
+            [
+              984,
+              558
+            ],
+            [
+              1056,
+              518
+            ],
+            [
+              1128,
+              470
+            ],
+            [
+              1176,
+              411
+            ],
+            [
+              1218,
+              360
+            ],
+            [
+              1232,
+              318
+            ],
+            [
+              1200,
+              280
+            ],
+            [
+              1157,
+              254
+            ],
+            [
+              1184,
+              219
+            ],
+            [
+              1240,
+              198
+            ],
+            [
+              1304,
+              208
+            ],
+            [
+              1357,
+              246
+            ],
+            [
+              1399,
+              291
+            ],
+            [
+              1429,
+              352
+            ],
+            [
+              1421,
+              411
+            ],
+            [
+              1394,
+              462
+            ],
+            [
+              1362,
+              526
+            ],
+            [
+              1325,
+              579
+            ],
+            [
+              1258,
+              627
+            ],
+            [
+              1173,
+              683
+            ],
+            [
+              1088,
+              733
+            ],
+            [
+              1002,
+              773
+            ],
+            [
+              915,
+              805
+            ],
+            [
+              824,
+              819
+            ],
+            [
+              723,
+              821
+            ],
+            [
+              632,
+              816
+            ],
+            [
+              534,
+              803
+            ],
+            [
+              443,
+              776
+            ],
+            [
+              366,
+              733
+            ],
+            [
+              302,
+              688
+            ],
+            [
+              251,
+              637
+            ],
+            [
+              198,
+              568
+            ],
+            [
+              163,
+              512
+            ],
+            [
+              131,
+              440
+            ],
+            [
+              123,
+              374
+            ],
+            [
+              139,
+              302
+            ],
+            [
+              179,
+              240
+            ],
+            [
+              246,
+              203
+            ],
+            [
+              312,
+              179
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 73.2544–226.0338 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 313526,
+        "visible_region_pixels": 348359,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A naturalistic four-foot centipede, loose U-shaped body with distinctly broad hard segmented back plates, one pair of legs per segment, long antennae and a slightly raised head, restrained graphite highlights for later scale green tint."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: mature white dragon #5999, mean-looking mercenary #5200, Meássë, the Bloody #6280, memory moss #5906, metallic blue centipede #5368, metallic green centipede #5306, then metallic red centipede #5378; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: metallic red centipede #5378, Mîm, Betrayer of Turin #5813, mind flayer #5827, minotaur #6013, Mirkwood spider #5735, mithril golem #5846, then moaning spirit #5572; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -20296,16 +21228,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T18:33:01.079Z",
+    "verified_at": "2026-12-25T19:01:28.395Z",
     "pages": [
-      6038,
-      5995,
-      6039,
-      6001,
-      6037
+      5999,
+      5200,
+      6280,
+      5906,
+      5368,
+      5306
     ],
-    "art_commit": "db85f66259b03f89ad075ea24ea6452565f1a83e",
-    "pinned_standards_commit": "5176eb40bd90e24ddde2b90b9b1674fd38d0a090",
+    "art_commit": "a9aa6b7986c197584736c08fb08422369284ce35",
+    "pinned_standards_commit": "06d70d68c9c4a45362a14d53da63894e28822377",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
