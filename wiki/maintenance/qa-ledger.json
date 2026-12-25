@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "site_id": 259721002,
   "source_export": "Page-Export-2026-Dec-21-161157(1).csv",
   "scope": "Eight TOC roots and descendants, excluding trash and genealogy shortcut",
@@ -59,7 +59,301 @@
         "pages": [
           {
             "id": 1648,
-            "modified": "2026-12-21T22:27:33"
+            "modified": "2026-12-24T20:23:30",
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "not_recorded",
+              "scope": "22 changes from the December 24 variant and AngbandOS revision; not a complete article approval",
+              "article_revision_sha256": "5aa5dff51ebbbd5cafbca475422c9c443bcd5fe9f3d4b785099559e71af4c79f",
+              "passages": [
+                {
+                  "passage_id": "1648:sangband",
+                  "heading": "1994: SAngband",
+                  "anchor": "sangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#sangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "e502168c8f95b24cc05ab5f8b7798d0acd008591adb24ca736250cc505336f3f",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:zangband",
+                  "heading": "1994: Zangband",
+                  "anchor": "zangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#zangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "44c03c3d093df693e294526545951d1bb774e509e6982a79ceafff2da18350e6",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:mangband",
+                  "heading": "March 1997: MAngband",
+                  "anchor": "mangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#mangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "99ac78a000dd780c8b3e24cc313bc997bf4bdd75165583cc20cd3898d5a97054",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:cthangband",
+                  "heading": "1998: Cthangband",
+                  "anchor": "cthangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#cthangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "8ed8bfa8a49a13b61cf548009e60c9ac380c76bff63be1551e6e25bd7dacd6cc",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:oangband",
+                  "heading": "August 1998: OAngband",
+                  "anchor": "oangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#oangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "68986add563aa315fcc265aca37ea23ccdcc55aa9432a71a9fdee7e62ed1b7ab",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:hengband",
+                  "heading": "June 2000: Hengband",
+                  "anchor": "hengband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#hengband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "6e30682d68f56ea956a847901dab0c4bf349e951c8a479b498abd34eda595978",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:unangband",
+                  "heading": "November 2000: UnAngband",
+                  "anchor": "unangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#unangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "636e109e2568109177e30bc953aeb718b9513996e884bd08c307d6e60497e106",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:eyangband",
+                  "heading": "March 2001: EyAngband",
+                  "anchor": "eyangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#eyangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "933a3cdbaf14cd3dd3f763b420fd1da1ed6714ce95d2888fd9b4430976a17906",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:tomenet",
+                  "heading": "Around 2001: TomeNET",
+                  "anchor": "tomenet",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#tomenet",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "7d8c184a1809d3bb6c279c62552fa0475311c478ac7f50aaef82acf74eaf5953",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:tome",
+                  "heading": "May 2002: ToME",
+                  "anchor": "tome",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#tome",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "553763a22bc947799e85637efefe41e80655e8484dde56432dd0593a853dfe25",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:steamband",
+                  "heading": "January 2003: Steamband",
+                  "anchor": "steamband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#steamband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "333972410294901528e3faaf767d510254893b6ff641fb3d8c21ff0a51466db2",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:nppangband",
+                  "heading": "April 2003: NPPAngband",
+                  "anchor": "nppangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#nppangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "0b436f574236aae4e1653ab59375b83edcf5b9d35810b21bd13e728d32ae6b42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:faangband",
+                  "heading": "November 2005: FAangband",
+                  "anchor": "faangband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#faangband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "37270aa64d0ab9f0772ad8b5fd5cc0f03837ae7b2019fcae4f696fc57858762b",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:chengband",
+                  "heading": "November 2010: Chengband",
+                  "anchor": "chengband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#chengband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "e3421a23de19697cd11d13f963796c1631251b29a73479bc26d8c251b685edf2",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:sil",
+                  "heading": "January 2012: Sil",
+                  "anchor": "sil",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#sil",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "504f97e5e5ed7658f180806a7fa54e3814ab782744c185efea704eee9140ddf2",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:poschengband",
+                  "heading": "January 2013: PosChengband",
+                  "anchor": "poschengband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#poschengband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "8dc32fe55345a4dd1b46b5523697d245df2e3a3b0d7c368386e81250c9da1223",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:sil-q",
+                  "heading": "October 2017: Sil-Q",
+                  "anchor": "sil-q",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#sil-q",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "921114b6aa708ffcf0e0c859026de7b927d12ead19336116767deecb11da3519",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:composband",
+                  "heading": "December 2017: ComPosband",
+                  "anchor": "composband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#composband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "dbdd67125f5b4abb4431b76de1bd6799749730679835b4f0d353387698d2004f",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:frogcomposband",
+                  "heading": "March 2018: FrogComposband",
+                  "anchor": "frogcomposband",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#frogcomposband",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "d3e55a58e7555de55296c2822770c597f5cce81df6976a81ac3ee7acbe8bdb48",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:tangaria",
+                  "heading": "October 2019: Tangaria",
+                  "anchor": "tangaria",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#tangaria",
+                  "reason": "New historical variant milestone",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "08a6b8fee7d27acd357cdc7943fdd4568b5b4a89ed670c66d23b6d75c677a08b",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:inherited-csharp-wpf",
+                  "heading": "February 2022: The Inherited C# and WPF Code",
+                  "anchor": "inherited-csharp-wpf",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#inherited-csharp-wpf",
+                  "reason": "Associate Marc Johnston with Iggy Hunter; describe object-oriented direction",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "c704c03df05e700da6a90a4f43756460230dae8ad9485bb6dfdab7eb81ca0357",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:angbandos-name-and-shared-engine",
+                  "heading": "October 2022: A Shared Engine and a Web Client",
+                  "anchor": "angbandos-name-and-shared-engine",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#angbandos-name-and-shared-engine",
+                  "reason": "Explain OS as operating system, not open source",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:23:30",
+                  "revision_sha256": "afe90f2e502cc26ddbedd68155629a9cfae6718a91bb9f1e3bf06bba829b31ab",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            }
           },
           {
             "id": 1645,
@@ -3089,5 +3383,23 @@
       "explicit_approvals": [],
       "published_reconciled_ids": []
     }
-  ]
+  ],
+  "passage_review_policy": {
+    "status_values": [
+      "pending",
+      "approved",
+      "needs_correction"
+    ],
+    "fingerprint_version": "sha256-gutenberg-passage-and-citations-v1",
+    "fingerprint": "SHA-256 of UTF-8 compact JSON.stringify([trimmed raw Gutenberg heading block plus following blocks up to the next same-or-higher level passage heading (or end of body), ordered array of exact referenced <li> records from article_references; deduplicate by first citation occurrence]). Include image blocks and captions. Do not include unrelated passages. For other layouts use an explicitly recorded stable boundary with the same fingerprint contract; missing/ambiguous boundaries block approval.",
+    "article_fingerprint": "SHA-256 of UTF-8 compact JSON.stringify([exact raw article body, exact article_references field or null]); keep WordPress modified timestamp as a separate observation.",
+    "workflow": [
+      "Store passage records under the existing article's editorial_review record; retain article-level draft status, counts, and explicit approvals. For articles without an editorial_review entry, add the entry to that section, not a second ledger.",
+      "Before every QA article change (including scheduled screenshots), read the current raw revision and ledger on dev, capture affected passage boundaries and fingerprints, and after save/readback register new/changed passages with heading, stable anchor or verified preview link, reason, current hash and modified timestamp. Include citations and media changes; do not publish private draft prose in the public ledger.",
+      "Preserve unchanged approved hashes and other article records. If a passage changes, mark pending, retain the previously approved hash and review timestamp for traceability; needs_correction remains blocking until corrected and read back. Detect deleted passages and ambiguous anchors explicitly, never silently drop approval history.",
+      "At qa, compare current fingerprints against ledger; present only pending or needs_correction passages for an existing passage review, with direct QA links and explicit scope. If the full article hash changed outside identified passage records, reconcile and register differences or block final approval; do not assume unchanged untracked content is approved.",
+      "A good response applies only to explicitly presented passage(s) at the exact re-read hash; record approved_sha256 and reviewed_at. Do not publish when approving an individual passage. After all outstanding passage records are approved, the article is eligible for final article-level approval only after remaining technical and editorial checks pass. An unapproved article still needs explicit final approval; no automatic QA publication or production promotion.",
+      "Dot and foreground assistants use the same ledger, check current dev tip and content blob SHA before writes, and reconcile concurrent edits. Draft counts continue to be derived from live WordPress status, not passage totals. No silence or assistant assessment is user approval."
+    ]
+  }
 }
