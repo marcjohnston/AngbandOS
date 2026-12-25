@@ -17074,10 +17074,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An inertia hound, strange heavy-looking deliberate canine with four legs, elongated ears, thick neck and dense overlapping fur folds suggesting a slow purposeful walking stride, anatomically coherent, no effects or other objects."
       }
+    },
+    {
+      "title": "invisible stalker",
+      "page_id": 5935,
+      "media_id": 9275,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-invisible-stalker.png",
+      "master_commit": "cdfbc3969caa510e682a8257e0ded73b56e8e003",
+      "master_sha256": "5559a68c7c3c42329b236c1b1ff2a374af43c3b63cf3a3cbfc759a591b83e561",
+      "master_blob": "6adbc98dfc43c017a18b7f82afe25fc22cd7bf96",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 7022 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching where appropriate, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An invisible stalker represented as an indistinct airy anthropomorphic phantom only barely outlined with light fine pencil contours, hollow transparent interior with selective closely spaced contour hatching, full isolated figure, no clear face or tangible material, no background distortion."
+      }
+    },
+    {
+      "title": "iron golem",
+      "page_id": 5760,
+      "media_id": 9272,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-iron-golem.png",
+      "master_commit": "cdfbc3969caa510e682a8257e0ded73b56e8e003",
+      "master_sha256": "5e9c46c7d555167c8dc5f8ff7897b405053c0dd0a0162ab8a64a72a86dceb9fc",
+      "master_blob": "209b3ffddd80af923f1d02395b94b34103221cdc",
+      "width": 1215,
+      "height": 1370,
+      "alpha": "Removed 336 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching where appropriate, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive iron golem, forged metal anthropomorphic statue with articulated broad plates, rivets and sturdy legs, four fingers per sculpted hand and heavy feet, calm empty-handed posture, aged matte metal surface."
+      }
+    },
+    {
+      "title": "ironfist priest",
+      "page_id": 5564,
+      "media_id": 9274,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ironfist-priest.png",
+      "master_commit": "cdfbc3969caa510e682a8257e0ded73b56e8e003",
+      "master_sha256": "42a3917550b74106152a53a72cfde3e4d82a30c7aba31a7d622f60a8033b14e2",
+      "master_blob": "f821eab306c1e1ab67ecde8309c2804989726621",
+      "width": 1233,
+      "height": 1351,
+      "alpha": "Removed 108 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching where appropriate, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An eastern dwarf priest with sturdy short build, long neatly braided beard and dark closely hatched layered modest clerical robes, hands clasped in chanting gesture, no weapon or other objects."
+      }
+    },
+    {
+      "title": "Itangast the Fire Drake",
+      "page_id": 6135,
+      "media_id": 9276,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-itangast-the-fire-drake.png",
+      "master_commit": "cdfbc3969caa510e682a8257e0ded73b56e8e003",
+      "master_sha256": "52acbefbda7779e91a4258dca49c379a4a129f28fc278a625e577591e5f47b5f",
+      "master_blob": "a8be879445532520ef4c6e2034b3f2e7e2c56bdd",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1161 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching where appropriate, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous named fire drake, massive ancient reptilian dragon, fine scale pattern, sturdy four-leg anatomically sound body, immense folded wings, low watchful posture, compact curls of flame-like pencil contour at nostrils."
+      }
+    },
+    {
+      "title": "jabberwock",
+      "page_id": 6201,
+      "media_id": 9273,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-jabberwock.png",
+      "master_commit": "cdfbc3969caa510e682a8257e0ded73b56e8e003",
+      "master_sha256": "657712428609f574d03aa732eb7ef55f76c3554c354f638a35c722639cddb1ee",
+      "master_blob": "2a07dbd7261a1b7c5d89973fa2c121cc2ac013ff",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 267 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching where appropriate, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A distinctive original jabberwock creature, tall reptilian torso, elongated neck, expressive large eyes, broad jaw and prominent claws, compact wings and long tail, balanced resting pose, no resemblance to existing specific illustrated designs."
+      }
+    },
+    {
+      "title": "Ji Indur Dawndeath",
+      "page_id": 6265,
+      "media_id": 9271,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ji-indur-dawndeath.png",
+      "master_commit": "cdfbc3969caa510e682a8257e0ded73b56e8e003",
+      "master_sha256": "31795af9c2befd0cb689452e9b579143c127497b2588b4fdc120cf4e9d5fb1b2",
+      "master_blob": "9edbafbc8af1936bf8954bc7b54053671aede9e7",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 246 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching where appropriate, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Ancient spectral sorcerer king in flowing ceremonial hooded robe with a small ornamental crown atop hood, dark empty face, draped sleeves and gloved hands visible, shadowed fine fabric folds, standing at rest, no weapon or film likeness."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: invisible stalker #5935, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Kavlax the Many-Headed #6043, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -17165,16 +17279,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T13:02:07.725Z",
+    "verified_at": "2026-12-25T13:33:14.329Z",
     "pages": [
-      5767,
-      5977,
-      5611,
-      5689,
-      5942,
-      5940
+      5935,
+      5760,
+      5564,
+      6135,
+      6201,
+      6265
     ],
-    "art_commit": "102bec385334c4d581b20061495dbc154ef8c5d4",
+    "art_commit": "cdfbc3969caa510e682a8257e0ded73b56e8e003",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
