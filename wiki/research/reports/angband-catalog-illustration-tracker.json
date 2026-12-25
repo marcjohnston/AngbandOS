@@ -17911,10 +17911,582 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A supernatural light hound, canine body rendered with light ivory tonal highlights and fine radiating pencil contours close to its silhouette, natural standing pose."
       }
+    },
+    {
+      "title": "Lokkak, the Ogre Chieftain",
+      "page_id": 5936,
+      "media_id": 9302,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lokkak-the-ogre-chieftain.png",
+      "master_commit": "8f75edfc94f1b21f05b7d88ced494719cbd91b35",
+      "master_sha256": "bd72f3c486986e2e82be76d85597fe5a2d4ae8641d090705f2f9962fa6f872d3",
+      "master_blob": "6a7c5cd95fde9e83833386c72155d4e0d41bd65a",
+      "width": 1185,
+      "height": 1404,
+      "alpha": "Removed 188 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Lokkak the Ogre Chieftain, a large stocky fantasy ogre with a broad nose, tusks, rugged cloak made of rough woven fabric over a plain leather tunic, distinctive necklace of carved stone beads, standing calmly."
+      }
+    },
+    {
+      "title": "lord of Carn Dûm",
+      "page_id": 6071,
+      "media_id": 9300,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lord-of-carn-dum.png",
+      "master_commit": "8f75edfc94f1b21f05b7d88ced494719cbd91b35",
+      "master_sha256": "558223872a79547ed8ed2467b5222a572ce6ed239e0bdf5e8091a8beb754fd36",
+      "master_blob": "3d0c2ec195bfd1c2a930a1c7c55c4d0ebab085e1",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 123 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A lord of Carn Dûm, mysterious priest in long richly textured dark hooded robes, dignified posture and folded hands; the darkness is rendered in the neutral sepia palette."
+      }
+    },
+    {
+      "title": "Lorgan, Chief of the Easterlings",
+      "page_id": 5975,
+      "media_id": 9299,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lorgan-chief-of-the-easterlings.png",
+      "master_commit": "8f75edfc94f1b21f05b7d88ced494719cbd91b35",
+      "master_sha256": "bc33a7ef0d04aebbad6872df0ba1bb4adf256751ab57430e1a164c6e395e75bb",
+      "master_blob": "ca74280626713693a0595252caaa9eed1b76aae7",
+      "width": 1204,
+      "height": 1382,
+      "alpha": "Removed 134 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Lorgan, Chief of the Easterlings, original adult medieval fantasy human chieftain with a broad embroidered cloak, handsome stern face and distinctive ornamental cap, quietly standing in a dignified pose."
+      }
+    },
+    {
+      "title": "lost soul",
+      "page_id": 5494,
+      "media_id": 9298,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lost-soul.png",
+      "master_commit": "8f75edfc94f1b21f05b7d88ced494719cbd91b35",
+      "master_sha256": "b9fea3ec66502bd4cbe77f546acbe73012d375cd66cf5823b2e4c3343500977d",
+      "master_blob": "ea963c15c494b8216f4ed7bca6a42c8a0e65f031",
+      "width": 1183,
+      "height": 1407,
+      "alpha": "Removed 784 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A lost soul, translucent wandering spectral human silhouette made of clearly defined finely hatched wisps, gently drifting, compact complete silhouette, original supernatural creature study."
+      }
+    },
+    {
+      "title": "Lugdush, the Uruk",
+      "page_id": 5748,
+      "media_id": 9303,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lugdush-the-uruk.png",
+      "master_commit": "8f75edfc94f1b21f05b7d88ced494719cbd91b35",
+      "master_sha256": "1f18676acacda14461c33c27dc51002ce9c2fcd07cf6271578a5765247671840",
+      "master_blob": "01d3ccd337301b00f438a3c3a3db89a830e677aa",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 3628 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Lugdush the Uruk, an adult robust fantasy orc captain with a broad flattened nose and pointed ears, simple worn reinforced leather vest and characteristic shoulder straps, quiet posture, full body."
+      }
+    },
+    {
+      "title": "Lungorthin, the Balrog of White Fire",
+      "page_id": 6281,
+      "media_id": 9301,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lungorthin-the-balrog-of-white-fire.png",
+      "master_commit": "8f75edfc94f1b21f05b7d88ced494719cbd91b35",
+      "master_sha256": "8b6ed2c72e18a8235cc2c7ffa2042315c2d5c8ce1ef70cfd9128b7bc63042372",
+      "master_blob": "d4e61eeb79fef6d0d3b93b593b0e6250aa1f6ff4",
+      "width": 1266,
+      "height": 1314,
+      "alpha": "Removed 273 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Bright external flames only, masked by traced humanoid silhouette; charcoal body and horns remain neutral.",
+        "excluded_polygons_native": [
+          [
+            [
+              387,
+              185
+            ],
+            [
+              443,
+              133
+            ],
+            [
+              512,
+              127
+            ],
+            [
+              581,
+              151
+            ],
+            [
+              643,
+              156
+            ],
+            [
+              710,
+              153
+            ],
+            [
+              782,
+              169
+            ],
+            [
+              810,
+              211
+            ],
+            [
+              815,
+              254
+            ],
+            [
+              799,
+              285
+            ],
+            [
+              768,
+              296
+            ],
+            [
+              739,
+              272
+            ],
+            [
+              710,
+              231
+            ],
+            [
+              686,
+              254
+            ],
+            [
+              679,
+              287
+            ],
+            [
+              737,
+              318
+            ],
+            [
+              790,
+              378
+            ],
+            [
+              828,
+              443
+            ],
+            [
+              846,
+              512
+            ],
+            [
+              873,
+              559
+            ],
+            [
+              902,
+              623
+            ],
+            [
+              920,
+              690
+            ],
+            [
+              937,
+              764
+            ],
+            [
+              933,
+              815
+            ],
+            [
+              893,
+              862
+            ],
+            [
+              848,
+              882
+            ],
+            [
+              842,
+              844
+            ],
+            [
+              864,
+              802
+            ],
+            [
+              871,
+              750
+            ],
+            [
+              851,
+              712
+            ],
+            [
+              813,
+              681
+            ],
+            [
+              782,
+              632
+            ],
+            [
+              764,
+              581
+            ],
+            [
+              755,
+              628
+            ],
+            [
+              757,
+              704
+            ],
+            [
+              766,
+              784
+            ],
+            [
+              782,
+              846
+            ],
+            [
+              786,
+              913
+            ],
+            [
+              779,
+              978
+            ],
+            [
+              790,
+              1035
+            ],
+            [
+              788,
+              1078
+            ],
+            [
+              815,
+              1113
+            ],
+            [
+              868,
+              1156
+            ],
+            [
+              891,
+              1196
+            ],
+            [
+              868,
+              1225
+            ],
+            [
+              802,
+              1229
+            ],
+            [
+              706,
+              1223
+            ],
+            [
+              646,
+              1214
+            ],
+            [
+              659,
+              1167
+            ],
+            [
+              684,
+              1102
+            ],
+            [
+              670,
+              1051
+            ],
+            [
+              648,
+              986
+            ],
+            [
+              632,
+              931
+            ],
+            [
+              617,
+              839
+            ],
+            [
+              603,
+              761
+            ],
+            [
+              574,
+              853
+            ],
+            [
+              543,
+              924
+            ],
+            [
+              503,
+              989
+            ],
+            [
+              481,
+              1044
+            ],
+            [
+              474,
+              1104
+            ],
+            [
+              501,
+              1169
+            ],
+            [
+              510,
+              1218
+            ],
+            [
+              481,
+              1251
+            ],
+            [
+              392,
+              1260
+            ],
+            [
+              316,
+              1240
+            ],
+            [
+              305,
+              1207
+            ],
+            [
+              338,
+              1158
+            ],
+            [
+              358,
+              1107
+            ],
+            [
+              367,
+              1049
+            ],
+            [
+              381,
+              993
+            ],
+            [
+              405,
+              940
+            ],
+            [
+              427,
+              873
+            ],
+            [
+              439,
+              804
+            ],
+            [
+              463,
+              735
+            ],
+            [
+              483,
+              661
+            ],
+            [
+              474,
+              586
+            ],
+            [
+              470,
+              512
+            ],
+            [
+              436,
+              557
+            ],
+            [
+              396,
+              608
+            ],
+            [
+              390,
+              672
+            ],
+            [
+              381,
+              728
+            ],
+            [
+              398,
+              735
+            ],
+            [
+              410,
+              779
+            ],
+            [
+              405,
+              819
+            ],
+            [
+              378,
+              846
+            ],
+            [
+              343,
+              839
+            ],
+            [
+              309,
+              799
+            ],
+            [
+              300,
+              746
+            ],
+            [
+              307,
+              686
+            ],
+            [
+              292,
+              626
+            ],
+            [
+              303,
+              554
+            ],
+            [
+              318,
+              494
+            ],
+            [
+              343,
+              432
+            ],
+            [
+              367,
+              378
+            ],
+            [
+              405,
+              341
+            ],
+            [
+              459,
+              323
+            ],
+            [
+              510,
+              325
+            ],
+            [
+              552,
+              352
+            ],
+            [
+              552,
+              314
+            ],
+            [
+              579,
+              274
+            ],
+            [
+              557,
+              238
+            ],
+            [
+              519,
+              207
+            ],
+            [
+              490,
+              216
+            ],
+            [
+              459,
+              240
+            ],
+            [
+              434,
+              278
+            ],
+            [
+              405,
+              289
+            ],
+            [
+              383,
+              265
+            ],
+            [
+              374,
+              229
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 145.5198–255.0000 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 316928,
+        "visible_region_pixels": 352143,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Lungorthin, the Balrog of White Fire: an immense original fantastical horned humanoid with richly engraved dark skin and tall tightly contoured streams of pale flame framing its whole figure. No existing movie likeness, neutral drawing with clearly separated flame regions for later subtle white tint."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: Lokkak, the Ogre Chieftain #5936; lord of Carn Dûm #6071; Lorgan, Chief of the Easterlings #5975; lost soul #5494; Lugdush, the Uruk #5748; Lungorthin, the Balrog of White Fire #6281, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: lurker #5620, Maeglin, the Traitor of Gondolin #6267, mage #5830, magic mushroom patch #5622, magma elemental #5981, Maia #5925, then Maia of Aulë #6162 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -18002,15 +18574,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T15:31:42.925Z",
+    "verified_at": "2026-12-25T16:03:48.846Z",
     "pages": [
-      5918,
-      6078,
-      6151,
-      5932,
-      5623
+      5936,
+      6071,
+      5975,
+      5494,
+      5748,
+      6281
     ],
-    "art_commit": "03bc830344d72a3c216fd9d10216ae1f3b9b2527",
+    "art_commit": "8f75edfc94f1b21f05b7d88ced494719cbd91b35",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
