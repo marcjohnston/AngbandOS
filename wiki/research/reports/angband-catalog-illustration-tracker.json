@@ -22337,10 +22337,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive intelligent fantasy troll with pronounced fine needlelike fangs, thick rough skin, high brow and powerful arms, standing upright with a thoughtful alert gaze."
       }
+    },
+    {
+      "title": "Omarax, the Eye Tyrant",
+      "page_id": 6222,
+      "media_id": 9402,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-omarax-the-eye-tyrant.png",
+      "master_commit": "8cd6d989e450d1416d742125ba119deb3afd8441",
+      "master_sha256": "4c6f0c2b07b08e9bcdff92865c3dc78b56da443f4e9ef5aae53d5690ac0b46b9",
+      "master_blob": "7e1b2aa34c4bfe7e68ca41fc1e39a81a88b1fd02",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 924 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original floating monstrous ocular creature, central large eye surrounded by a crown of organically curved smaller eyestalks and ancient wrinkled hide, stylized fantasy bestiary, no external effects."
+      }
+    },
+    {
+      "title": "ooze elemental",
+      "page_id": 5965,
+      "media_id": 9403,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ooze-elemental.png",
+      "master_commit": "8cd6d989e450d1416d742125ba119deb3afd8441",
+      "master_sha256": "098f4a3cf17fe7171cb20da79265bc0ba4891fd185cc8276fdcadbf52bc48023",
+      "master_blob": "9ce76cc6ba42f200eb335d9e9f841a8798a6086a",
+      "width": 1208,
+      "height": 1378,
+      "alpha": "Removed 312 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering shapeless ooze elemental, almost humanoid silhouette made of dripping layered gelatin folds, clearly defined edges, no floor or scenery."
+      }
+    },
+    {
+      "title": "orc archer",
+      "page_id": 5614,
+      "media_id": 9399,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-orc-archer.png",
+      "master_commit": "8cd6d989e450d1416d742125ba119deb3afd8441",
+      "master_sha256": "c5da82ab61426588a97a1c992f9479185e20d1785462442a3daa190de2107ab0",
+      "master_blob": "427039220863014537876a25fca7800e253ffbeb",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 545 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A wiry fantasy orc scout in light leather and a feathered quiver on the back, standing at rest in a natural upright pose, empty hands."
+      }
+    },
+    {
+      "title": "orc captain",
+      "page_id": 5697,
+      "media_id": 9400,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-orc-captain.png",
+      "master_commit": "8cd6d989e450d1416d742125ba119deb3afd8441",
+      "master_sha256": "8dc8c2d85387b2bec3e89abff93272f02842bb03a5f156bafec18fe50e8f2a34",
+      "master_blob": "a5ad7729f4a4fbc6bf4370b53af6a4ddb76fc00a",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 245 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An armored fantasy orc captain, layered old plate armor with intricate shoulder pieces, commanding upright posture, empty hands."
+      }
+    },
+    {
+      "title": "orc shaman",
+      "page_id": 5513,
+      "media_id": 9401,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-orc-shaman.png",
+      "master_commit": "8cd6d989e450d1416d742125ba119deb3afd8441",
+      "master_sha256": "0766c861872012e2b6990d49916dbaee2ba7934c5e9f374e18a2937e2030d5f9",
+      "master_blob": "2666bef1b44d464be0e029b920293e5c4c01c219",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 251 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A lean fantasy orc shaman with simple animal skins and carved bead necklaces, one open hand raised in a contemplative ritual gesture, no magical rays or weapon."
+      }
+    },
+    {
+      "title": "orc tracker",
+      "page_id": 5501,
+      "media_id": 9404,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-orc-tracker.png",
+      "master_commit": "8cd6d989e450d1416d742125ba119deb3afd8441",
+      "master_sha256": "60b2ec7ca80b8df8ea8b08691fcae399bc79cbfc07672150360866ba29b8677c",
+      "master_blob": "1d3ccccbcebe9598237e7e9529bd44f664d1d46e",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 251 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A short nimble fantasy orc tracker in rugged hooded leather, crouching low and sniffing the air with keen eyes."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: Omarax, the Eye Tyrant #6222, ooze elemental #5965, orc archer #5614, orc captain #5697, orc shaman #5513, orc tracker #5501; then Orfax, Son of Boldor #5541 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Orfax, Son of Boldor #5541, Ossë, Herald of Ulmo #6219, osyluth #6196, paladin #5745, panther #5550, patriarch #6015; then Pazuzu, Lord of Air #6271 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -22428,16 +22542,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T22:31:00.617Z",
+    "verified_at": "2026-12-25T23:01:45.794Z",
     "pages": [
-      5851,
-      5821,
-      5554,
-      5707,
-      5964
+      6222,
+      5965,
+      5614,
+      5697,
+      5513,
+      5501
     ],
-    "art_commit": "93ec1a61330cb0094ff3f5bec6c5df80c98c8a6e",
-    "pinned_standards_commit": "c7bc29079e1a27f13701f7b167a5e49e833a5c89",
+    "art_commit": "8cd6d989e450d1416d742125ba119deb3afd8441",
+    "pinned_standards_commit": "6e6d216043bb3ca04201349257acc3f8215a32d8",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
