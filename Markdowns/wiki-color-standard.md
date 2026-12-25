@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Master Color Standard
 
-**Version:** 2.11
+**Version:** 2.12
 **Status:** Authoritative color standard
 **Scope:** WordPress Wiki only. The separate Game Site remains strictly grayscale.
 
@@ -41,7 +41,17 @@ Use a discrete set of tint swatches and record the exception word and approved R
 
 Approved December 24, 2026. Trading cards using Master Variation #1 have their own color authority: the approved master artwork, identified in the project files as `wiki-trading-card-master-variation1.webp`. Preserve its neutral sepia and graphite tonal range and fixed design; the general Wiki ten-color whitelist and discrete-shade restriction do not apply to this card variation. The repository PNG master archival remains to be verified.
 
-Apply the named-color eligibility rule and regional coverage target above to the central item illustration only: exactly one explicit color word in the displayed item name may authorize color; a hyphenated term such as Multi-Hued counts as one word, not one hue. Target approximately 90% of the named or implied material, retaining graphite contours, hatching and neutral highlights. For Multi-Hued, mingle the hues within the named material as described above. Record the exception word, target region, tint swatches and coverage assessment. In addition to the named-color exception, every trading card may optionally use one additional accent hue, regardless of its displayed item name. Tonal variations of that hue are permitted. Restrict the accent to a selected region of the central item illustration; retain graphite contours and hatching, and record the chosen hue and region. The named-color exception and its approximately 90% regional target remain unchanged; the optional accent has no mandatory coverage target. The Amulet of ESP may use purple on its eye. All other areas retain the master-specific sepia treatment.
+Apply the named-color eligibility rule and regional coverage target above to the central item illustration only: exactly one explicit color word in the displayed item name may authorize color; a hyphenated term such as Multi-Hued counts as one word, not one hue. Target approximately 90% of the named or implied material, retaining graphite contours, hatching and neutral highlights. For Multi-Hued, mingle the hues within the named material as described above. Record the exception word, target region, tint swatches and coverage assessment. The named-color exception and its approximately 90% regional target remain unchanged.
+
+### Required single-hue illustration highlight
+
+Effective December 24, 2026, **every trading card must use one additional accent hue by default**, regardless of its displayed item name. This supersedes the former optional-accent rule. Select one meaningful focal material or feature of the central item illustration and highlight it with that hue (for example, an amulet gemstone or the purple eye of the Amulet of ESP). Tonal variations of the selected hue are permitted, but a second discretionary accent hue is not. This required accent is independent of the named-color exception; when the latter applies, its authorized hues and regional coverage remain separate.
+
+Keep the accent restrained, visible and intentional at card display size, with the underlying graphite contours, pencil hatching, shading and neutral highlights intact. Do not tint unrelated portions of the item or use the accent on the frame, masthead, scroll, parchment, plaque or text. The single-hue accent has no mandatory percentage coverage target. Record the selected hue and its RGB swatches or representative tonal range, the intended highlight region, and the visual validation result for every card.
+
+### No-color exception
+
+A fully monochromatic, master-specific sepia illustration is an exception, not a default alternative. A no-color treatment may be proposed when an accent would misrepresent the item, obscure its defining material or detail, or conflict with its established visual identity. Do not invent an incongruous color simply to meet the default requirement. Obtain explicit approval for the particular card (or an explicitly defined class-wide exception) before final acceptance; record the item's identity, rationale and approved exception in its production record. An approved no-color exception uses no discretionary accent or named-color tint; if the item name expressly identifies a color, the exception approval must also expressly waive that named-color treatment. In the absence of a recorded exception, reject an illustration with no accent. Missing or incomplete artwork is not an approved exception.
 
 Keep the frame, masthead, parchment, title scroll, class plaque and description outside the color exception. Preserve approved fixed artwork and validate the item region visually against the master. This card-specific exception does not alter the general Wiki palette, Catalog illustration requirements, TOC colors or Game Site. Existing card artwork is not automatically recolored by this policy.
 
