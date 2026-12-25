@@ -18597,10 +18597,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A luminous humanlike Maia, original ethereal fantasy being with simple flowing robes, radiant face and delicate fine light pencil contours around silhouette, dignified standing posture."
       }
+    },
+    {
+      "title": "Maia of Aulë",
+      "page_id": 6162,
+      "media_id": 9311,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia-of-aule.png",
+      "master_commit": "9aef8b5a9a4b86378dbc1aa26a784ec1d977afc5",
+      "master_sha256": "9340876f3c6f6bdf2b006b9a9240a824324be5f2300d87f451b19e8ad0383b8e",
+      "master_blob": "818f409424ed68041df6d05f8e930335f9c59387",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 130 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Aulë, original earthen spirit in a humanlike form, sturdy dignified sculptural physique, robe with angular rock-like folds and mineral slab motifs, unarmed and standing calmly."
+      }
+    },
+    {
+      "title": "Maia of Mandos",
+      "page_id": 6049,
+      "media_id": 9315,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia-of-mandos.png",
+      "master_commit": "9aef8b5a9a4b86378dbc1aa26a784ec1d977afc5",
+      "master_sha256": "ea14d823d3b1056d79c904ee681f4098de145482c7f10bab0f26b3b5361255cb",
+      "master_blob": "163001c7c83d8f27d7733688517476e278d387d0",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 121 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Mandos, unseen spectral attendant of the keeper of the dead, original hooded humanlike apparition with empty shadowed face and finely defined flowing robes, solemn calm posture."
+      }
+    },
+    {
+      "title": "Maia of Manwë",
+      "page_id": 6211,
+      "media_id": 9313,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia-of-manwe.png",
+      "master_commit": "9aef8b5a9a4b86378dbc1aa26a784ec1d977afc5",
+      "master_sha256": "9ee7a51f498cc8fbeed6d263b4749da7eaf611c03d33da17d70c7f86b4606032",
+      "master_blob": "1b3ab15b2926373f79266163c687a7f36a7106ed",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1383 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Manwë, original dignified celestial servant in humanlike shape, tall flowing wind-swept robes and a slender ornamental circlet with airy feather-like motifs, elegant standing posture."
+      }
+    },
+    {
+      "title": "Maia of Nienna",
+      "page_id": 6050,
+      "media_id": 9310,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia-of-nienna.png",
+      "master_commit": "9aef8b5a9a4b86378dbc1aa26a784ec1d977afc5",
+      "master_sha256": "a1838f92453c77cc4779c212a6c1bb534f66be7471a29ce2f55708e61ae8149b",
+      "master_blob": "35c94a80815cf62ee6cce27cb4805928391d559b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 103 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Nienna, original spectral humanlike spirit of sorrow, a veiled solemn figure with gentle hands clasped and draped robes, the veil partly translucent, full isolated silhouette."
+      }
+    },
+    {
+      "title": "Maia of Oromë",
+      "page_id": 6136,
+      "media_id": 9314,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia-of-orome.png",
+      "master_commit": "9aef8b5a9a4b86378dbc1aa26a784ec1d977afc5",
+      "master_sha256": "9408c5279650cafbf1d02175ac8314020dbd17989b2024e720b5db7378127e7d",
+      "master_blob": "d3cadbd89d218b1deb80e21002f4bde818a41c8d",
+      "width": 1137,
+      "height": 1464,
+      "alpha": "Removed 341 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Oromë, an original otherworldly hunter as a humanlike ranger with traveling cloak, quiet confident posture and fur-trimmed vest, no weapon, flowing hair and rugged boots."
+      }
+    },
+    {
+      "title": "Maia of Ulmo",
+      "page_id": 6192,
+      "media_id": 9312,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia-of-ulmo.png",
+      "master_commit": "9aef8b5a9a4b86378dbc1aa26a784ec1d977afc5",
+      "master_sha256": "3c6e20e9a5e6f66c3ec612b50c3d1f9c5d7da0b39642757477fa4f4317d51b28",
+      "master_blob": "d4279139f0b18fb7f06da3f5c107943633b005e4",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 538 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Ulmo, original water spirit with a humanlike form, mantle patterned with rippling waves and long flowing hair, lower robes flowing in water-like folds, finely defined isolated silhouette."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: Maia of Aulë #6162, Maia of Mandos #6049, Maia of Manwë #6211, Maia of Nienna #6050, Maia #6136 continuation (check actual title), then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Maia of Varda #6213, Maia of Yavanna #6161, Makar, the Warrior #6229, mangy-looking leper #5195, manticore #5849, marilith #6070, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -18688,16 +18802,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T16:35:07.223Z",
+    "verified_at": "2026-12-25T17:02:04.625Z",
     "pages": [
-      5620,
-      6267,
-      5830,
-      5622,
-      5981,
-      5925
+      6162,
+      6049,
+      6211,
+      6050,
+      6136,
+      6192
     ],
-    "art_commit": "c65409e6af829a043500eb267ee349832dc1ce80",
+    "art_commit": "9aef8b5a9a4b86378dbc1aa26a784ec1d977afc5",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
