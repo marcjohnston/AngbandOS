@@ -14934,10 +14934,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Fierce intelligent dragon that seeks domination, upright stately four-legged stance, regal angular crown-like horns, disciplined rows of armor-like scales and tightly folded wings; deliberate watchful gaze."
       }
+    },
+    {
+      "title": "great wyrm of many colours",
+      "page_id": 6272,
+      "media_id": 9226,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-wyrm-of-many-colours.png",
+      "master_commit": "dbe1b325ce196c3b56e66a64a2e49d64b1005e77",
+      "master_sha256": "96e1461d89a3285cb00780b36b22f8badf3b68478119ce762ba812af44f72c2d",
+      "master_blob": "d1ec469477c9861963f3d4b11a6a6e40d406e98a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 253 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only; many colours is not a single explicit named hue; neutral scale variation.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A gigantic great wyrm with an immense scaly body, long folded featherless wings and intricately variegated overlapping scales, differing neutral graphite hatch density giving a shimmering scale pattern, no colored pigments because color exception is not authorized for this two-word name phrase."
+      }
+    },
+    {
+      "title": "great wyrm of thunder",
+      "page_id": 6218,
+      "media_id": 9224,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-wyrm-of-thunder.png",
+      "master_commit": "dbe1b325ce196c3b56e66a64a2e49d64b1005e77",
+      "master_sha256": "c98f7b05f5f8b788a454b72b23725f41d8082839e4c1cd1a223f795af7801315",
+      "master_blob": "1cc4d3afd36d46ad12499f69ee7a49cb3ad6a620",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 927 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An immense winged dragon with thick resonant throat, broad chest, large horn crest, head raised and mouth slightly open as though roaring; sturdy four-leg anatomy, no flames or effects."
+      }
+    },
+    {
+      "title": "greater Balrog",
+      "page_id": 6279,
+      "media_id": 9225,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-greater-balrog.png",
+      "master_commit": "dbe1b325ce196c3b56e66a64a2e49d64b1005e77",
+      "master_sha256": "3d58114d64878a4276e57d1575c1a791ef2aee0be0babd7c28765a0300b2d9c4",
+      "master_blob": "13251c8a57b59ef508edace2cd0b1cb7d838c93a",
+      "width": 1096,
+      "height": 1520,
+      "alpha": "Removed 243 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Original mythic towering horned shadow spirit, formidable muscular humanoid silhouette with broad dark winglike mantle and small stylized flame-like contours along shoulders, standing at rest with empty hands, no weapon; no resemblance to film designs."
+      }
+    },
+    {
+      "title": "greater basilisk",
+      "page_id": 6065,
+      "media_id": 9227,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-greater-basilisk.png",
+      "master_commit": "dbe1b325ce196c3b56e66a64a2e49d64b1005e77",
+      "master_sha256": "aeb197f10d5bbcf54bc6ed5694af681270388cd4731014c3539a2fc11bccf089",
+      "master_blob": "7492f8d68abcd3706448da9353bb023a3a1e1ba6",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 193 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large serpentine basilisk with overall outline of a great wyrm, long low reptilian body, four sturdy short legs and a thick serpentine tail, ridged scales and angular lizard head with intense gaze, no wings."
+      }
+    },
+    {
+      "title": "greater demonic quylthulg",
+      "page_id": 6214,
+      "media_id": 9223,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-greater-demonic-quylthulg.png",
+      "master_commit": "dbe1b325ce196c3b56e66a64a2e49d64b1005e77",
+      "master_sha256": "fb453c9321b8a286268f714f943e3d15236aa7ed62065ff330000a4a25e982ee",
+      "master_blob": "b2ab64127ab20cd3a8e3e74da3667b54fd317b01",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 128 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A strange pulsing sulfurous fantasy mass, a self-contained rounded cluster of organic nodules with ridged dark surface, subtle concentric folding and small hornlike nodules. Abstract nonhuman creature, no gore, no recognizable anatomy."
+      }
+    },
+    {
+      "title": "greater draconic quylthulg",
+      "page_id": 6212,
+      "media_id": 9228,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-greater-draconic-quylthulg.png",
+      "master_commit": "dbe1b325ce196c3b56e66a64a2e49d64b1005e77",
+      "master_sha256": "4eb49bf4b7c3a0cd311179c5e53ff71c9bcb7afe057aa633c8742e5ad55020b8",
+      "master_blob": "d74d1a168c746ce0903abba18438837a8c27f6c5",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 68 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A quivering mound of densely overlapping dragonlike scales, alien ovoid mass composed of layered scales and a few scaly folds, anatomically abstract, no face or limbs, no separate creatures."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "great wyrm of many colours (6272)",
+  "next_in_order": "Next: greater rotting quylthulg #6217, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -15025,16 +15139,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T09:02:55.087Z",
+    "verified_at": "2026-12-25T09:31:45.190Z",
     "pages": [
-      6209,
-      6191,
-      6262,
-      6268,
-      6223,
-      6227
+      6272,
+      6218,
+      6279,
+      6065,
+      6214,
+      6212
     ],
-    "art_commit": "7bfbe164adb733d289a63f29bfe1f4e8419d9685",
+    "art_commit": "dbe1b325ce196c3b56e66a64a2e49d64b1005e77",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
