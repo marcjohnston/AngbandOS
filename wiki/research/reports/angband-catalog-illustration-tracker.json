@@ -16846,10 +16846,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original ancient spectral sorcerer in richly layered hooded robes, face dark beneath hood, subtle aged northern embroidery, empty hands and upright calm pose, tattered hem with tightly contained contours; no weapons or cinematic likeness."
       }
+    },
+    {
+      "title": "homunculus",
+      "page_id": 5630,
+      "media_id": 9264,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-homunculus.png",
+      "master_commit": "b64b6186ee27049953657ff5c3f9474e38f77e48",
+      "master_sha256": "3266970480f190dd7b78665d07d5436ef4f0da724e3d71f5d58f62643bfd7248",
+      "master_blob": "b937e51e9fa49153344b1749af8e8086c0b5b45f",
+      "width": 1410,
+      "height": 1181,
+      "alpha": "Removed 964 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A miniature malevolent demonic spirit, tiny imp-like nonhuman creature, rounded horned head, pointed ears, crouched slender body with small bat-like wings and tail, no weapons, non-graphic, no nudity detail."
+      }
+    },
+    {
+      "title": "horned reaper",
+      "page_id": 6215,
+      "media_id": 9263,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-horned-reaper.png",
+      "master_commit": "b64b6186ee27049953657ff5c3f9474e38f77e48",
+      "master_sha256": "40d1e1980de3f5aebb328107365cf6713a89bd6079fce9c58f5c3369bb3e0c8b",
+      "master_blob": "54e25ffb96b995ec1c4bf4deb3e8313cbdceae5d",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 339 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Huge formidable horned fantasy demon, imposing tall broad silhouette, massive curved horns, layered hide plates and long clawlike hands, calm at rest, simple modest wrap at waist, no weapon."
+      }
+    },
+    {
+      "title": "hound of Tindalos",
+      "page_id": 6204,
+      "media_id": 9259,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hound-of-tindalos.png",
+      "master_commit": "b64b6186ee27049953657ff5c3f9474e38f77e48",
+      "master_sha256": "08d5fdaaab78787ede517d95fc2e944db94d9d6ca42ebcc9957b2d594b675d43",
+      "master_blob": "820de5e57ef9da474718875b384f2483c43df54c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1037 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A strange lean supernatural hunting hound that seems to emerge from angles in time, four distinct canine legs, long narrow angular muzzle, sharply geometric joints and subtle triangular silhouette in its own fur, no graphic details, no scenery or detached shapes."
+      }
+    },
+    {
+      "title": "Huan, Wolfhound of the Valar",
+      "page_id": 6284,
+      "media_id": 9260,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-huan-wolfhound-of-the-valar.png",
+      "master_commit": "b64b6186ee27049953657ff5c3f9474e38f77e48",
+      "master_sha256": "89ca1598d5c3f0f3187c2a6f5a444c53aa17908b3c275ba29897f2cc707468d1",
+      "master_blob": "dfd5367d70cbd9e404d6142a7692ac7ba4930b56",
+      "width": 1453,
+      "height": 1146,
+      "alpha": "Removed 5626 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A magnificent enormous legendary wolfhound, realistically long-legged sturdy dog with shaggy wiry fur, folded ears, dignified alert expression, all four legs clearly placed; at peaceful rest, no collar or other accessories."
+      }
+    },
+    {
+      "title": "hummerhorn",
+      "page_id": 5695,
+      "media_id": 9262,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hummerhorn.png",
+      "master_commit": "b64b6186ee27049953657ff5c3f9474e38f77e48",
+      "master_sha256": "298c1540927e5a90ab2520a960f293b0c275f522d8dd759c90319145c0936f9d",
+      "master_blob": "b8298639b8b1f0f41fdb3436ecbe42896842f63a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1135 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous wasp in natural resting posture, anatomically six slender legs, two pairs of finely veined wings folded upright, segmented abdomen, narrow waist and small intact stinger, no attack or prey."
+      }
+    },
+    {
+      "title": "huorn",
+      "page_id": 5901,
+      "media_id": 9261,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-huorn.png",
+      "master_commit": "b64b6186ee27049953657ff5c3f9474e38f77e48",
+      "master_sha256": "ed8aab9dfafe77d6cb9000848b720e5aefe3794040dd46f85bbfcc9f7e0ab339",
+      "master_blob": "8cff1a6e1ad5e2d803c46d9e949dc593aa2392b5",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1183 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A gnarled sentient old tree more tree than person, thick deeply fissured trunk, vaguely face-like knotted bark and rootlike limbs, compact uneven leafy crown, standing still with roots gathered into self-contained silhouette, no soil or scenery."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: homunculus #5630, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Ibun, Son of Mîm #5767, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -16937,16 +17051,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T12:03:32.180Z",
+    "verified_at": "2026-12-25T12:32:04.995Z",
     "pages": [
-      6044,
-      6134,
-      5776,
-      5938,
-      5556,
-      6270
+      5630,
+      6215,
+      6204,
+      6284,
+      5695,
+      5901
     ],
-    "art_commit": "200df0070fd90a549f4598bbb5b2e752a11b67c3",
+    "art_commit": "b64b6186ee27049953657ff5c3f9474e38f77e48",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
