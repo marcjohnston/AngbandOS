@@ -21898,10 +21898,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large boar-headed fantastical demon, rounded powerful body, wide batlike wings, a few small stylized flames rendered solely in neutral graphite near the shoulders, no weapons."
       }
+    },
+    {
+      "title": "Nár, the Dwarf",
+      "page_id": 5690,
+      "media_id": 9379,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nar-the-dwarf.png",
+      "master_commit": "0f94f918092261c934759322e5bdcd49549c4b7d",
+      "master_sha256": "bf927092dc171b1c057791d852ba3b4a6aad0e45059ef1893aa32535a308bf5b",
+      "master_blob": "10b8245908a916c17259498870b90045164a4266",
+      "width": 1329,
+      "height": 1253,
+      "alpha": "Removed 218 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A short sturdy aged dwarf with long disheveled beard, patched worn travel cloak and weary sad expression, seated on his haunches, no weapons."
+      }
+    },
+    {
+      "title": "necromancer",
+      "page_id": 5778,
+      "media_id": 9377,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-necromancer.png",
+      "master_commit": "0f94f918092261c934759322e5bdcd49549c4b7d",
+      "master_sha256": "137b4f88f479e0c2bcafe1243a05bceca9ca1a4c0858e4fc9cb0a6992e8f0203",
+      "master_blob": "7216d11b32bd13dd452fbfe2795fbe42ca422ba9",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 233 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A gaunt enigmatic adult in long deeply shaded robes, angular hollow-cheeked face, hood framing head, hands folded in a solemn pose."
+      }
+    },
+    {
+      "title": "neekerbreeker",
+      "page_id": 5752,
+      "media_id": 9380,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-neekerbreeker.png",
+      "master_commit": "0f94f918092261c934759322e5bdcd49549c4b7d",
+      "master_sha256": "c486f7f685e59e5d5de13d31e482a2513d5c7d86d5ea6fe1246c056dec6a5200",
+      "master_blob": "f578ee1f800781130892670576fb23e7bbc3b757",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1968 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enlarged cricket-like insect with long fine antennae, ridged wings, segmented legs and powerful bent hind legs; natural specimen pose."
+      }
+    },
+    {
+      "title": "nether hound",
+      "page_id": 6131,
+      "media_id": 9378,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nether-hound.png",
+      "master_commit": "0f94f918092261c934759322e5bdcd49549c4b7d",
+      "master_sha256": "bdad9ef73b3a343ce9277ae27f473f0aa62a1321d51bfb39667f359edf8ea67f",
+      "master_blob": "2808d3f0274d507a8caaac33e4508cb06c08c0fb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1488 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A spectral lean wolfhound with faint ethereal wisps around the mane, long-legged and alert in profile, distinct from ordinary dog, no colored effects."
+      }
+    },
+    {
+      "title": "nether worm mass",
+      "page_id": 5559,
+      "media_id": 9381,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nether-worm-mass.png",
+      "master_commit": "0f94f918092261c934759322e5bdcd49549c4b7d",
+      "master_sha256": "c2654a8e5eb577a7f273b821b25cc6e2225b37f829e3e1cfb42871c64a15e11a",
+      "master_blob": "77b3e9f2db357ae02ba9d1f9286525bc3be7637e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 340 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact tangled cluster of long dark graphite-colored earthworm-like creatures curling around each other, natural history specimen, no gore."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: Nan, the Giant #6205, Nár, the Dwarf #5690, necromancer #5778, neekerbreeker #5752, nether hound #6131, nether worm mass #5559; then nether wraith #6145 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: nether wraith #6145, nexus hound #5817, nexus quylthulg #5904, nexus vortex #5982, night lizard #5497, night mare #6000; then nightcrawler #6206 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -21989,17 +22084,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T20:33:19.711Z",
+    "verified_at": "2026-12-25T21:02:09.557Z",
     "pages": [
-      5988,
-      5771,
-      5753,
-      5979,
-      5911,
-      6062
+      5690,
+      5778,
+      5752,
+      6131,
+      5559
     ],
-    "art_commit": "d004ece64ece6b784d1b8e54bc63ae15b114a06d",
-    "pinned_standards_commit": "9e1eb55a8ab85b9d004f156400e4f15f0e4731e5",
+    "art_commit": "0f94f918092261c934759322e5bdcd49549c4b7d",
+    "pinned_standards_commit": "8e2231250eecf712e4c2c1acac77be2d8e8765f1",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -22034,6 +22128,11 @@
       "title": "mature multi-hued dragon",
       "reason": "Built-in image generation rejected the output; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T18:33:01.079Z"
+    },
+    "6205": {
+      "title": "Nan, the Giant",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-25T21:02:09.556Z"
     }
   }
 }
