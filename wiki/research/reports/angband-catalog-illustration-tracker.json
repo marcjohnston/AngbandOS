@@ -21784,10 +21784,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Huge elephantlike creature with enormous curling tusks, broad ears and intense gaze, full body standing naturally."
       }
+    },
+    {
+      "title": "mummified chieftain",
+      "page_id": 5988,
+      "media_id": 9371,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mummified-chieftain.png",
+      "master_commit": "d004ece64ece6b784d1b8e54bc63ae15b114a06d",
+      "master_sha256": "653b03b29003739c93ed755e043ab63dde414733aab68d66c8cffc99e2e12508",
+      "master_blob": "5fe2d22563ccf7fe2cb351d3c516792812131117",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 172 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An ancient regal mummified chieftain in intact linen wrappings, fine ceremonial crown and embroidered cloak, full body upright, no wounds visible."
+      }
+    },
+    {
+      "title": "mummified human",
+      "page_id": 5771,
+      "media_id": 9368,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mummified-human.png",
+      "master_commit": "d004ece64ece6b784d1b8e54bc63ae15b114a06d",
+      "master_sha256": "4c0315c8a6e737ba27155184b1ff96645855ac1576319c3e8b2806350d68e39a",
+      "master_blob": "a364386ddf9c739945df197f97fc6575034d18e5",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 546 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A slender human-shaped ancient mummy entirely covered in mottled linen bandages, standing upright, eyes and face mostly hidden, no visible wounds."
+      }
+    },
+    {
+      "title": "mummified orc",
+      "page_id": 5753,
+      "media_id": 9369,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mummified-orc.png",
+      "master_commit": "d004ece64ece6b784d1b8e54bc63ae15b114a06d",
+      "master_sha256": "220f564e9c04028897bec2a4caef1f9f67704f49ac13234e9237ed965999c959",
+      "master_blob": "f8b43df99fbe63bfc0aad46747aaab7946ba7b8a",
+      "width": 1233,
+      "height": 1350,
+      "alpha": "Removed 731 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantasy orc mummy, green-free neutral tone, heavy brow, pointed ears and broad shoulders, fully wrapped in ancient linen, intact bandages and no visible wounds."
+      }
+    },
+    {
+      "title": "mummified troll",
+      "page_id": 5979,
+      "media_id": 9372,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mummified-troll.png",
+      "master_commit": "d004ece64ece6b784d1b8e54bc63ae15b114a06d",
+      "master_sha256": "da3b75ad42b3ca550aebd05b62635a0b71b58ae742bab530bac3912742867118",
+      "master_blob": "56e8d414b9630a88896ac841dbd48009ac5edb13",
+      "width": 1323,
+      "height": 1258,
+      "alpha": "Removed 159 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge hunched fantasy troll mummy with enormous limbs, entirely covered with tattered but intact linen wrapping, no visible wounds."
+      }
+    },
+    {
+      "title": "mystic",
+      "page_id": 5911,
+      "media_id": 9370,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mystic.png",
+      "master_commit": "d004ece64ece6b784d1b8e54bc63ae15b114a06d",
+      "master_sha256": "8240576de2db4277319858a45c6bd9e51208a56c7202c53028a7a2faf818814d",
+      "master_blob": "cf164ef634f0913020d09cd00b2956b65f4a4063",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 90 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A contemplative unarmed wandering mystic, tall slender aged person dressed in simple flowing robes, hands folded gently, neutral serene pose."
+      }
+    },
+    {
+      "title": "nalfeshnee",
+      "page_id": 6062,
+      "media_id": 9373,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nalfeshnee.png",
+      "master_commit": "d004ece64ece6b784d1b8e54bc63ae15b114a06d",
+      "master_sha256": "33f938be500766591f644c2e4668f28e85f85df053994052db2f0990568de26e",
+      "master_blob": "7816097e795cb8267b871f10cee09a0513a3a2ca",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 201 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large boar-headed fantastical demon, rounded powerful body, wide batlike wings, a few small stylized flames rendered solely in neutral graphite near the shoulders, no weapons."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: mummified chieftain #5988, mummified human #5771, mummified orc #5753, mummified troll #5979, mystic #5911, nalfeshnee #6062; then Nan, the Giant #6205 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Nan, the Giant #6205, Nár, the Dwarf #5690, necromancer #5778, neekerbreeker #5752, nether hound #6131, nether worm mass #5559; then nether wraith #6145 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -21875,17 +21989,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T20:02:31.407Z",
+    "verified_at": "2026-12-25T20:33:19.711Z",
     "pages": [
-      5572,
-      6288,
-      5984,
-      5496,
-      6057,
-      5939
+      5988,
+      5771,
+      5753,
+      5979,
+      5911,
+      6062
     ],
-    "art_commit": "5b2a7c7e60a9d8c3d4bf021698f67f846f67009c",
-    "pinned_standards_commit": "629e676c23d392aa764fa633a3373f70c1706a28",
+    "art_commit": "d004ece64ece6b784d1b8e54bc63ae15b114a06d",
+    "pinned_standards_commit": "9e1eb55a8ab85b9d004f156400e4f15f0e4731e5",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
