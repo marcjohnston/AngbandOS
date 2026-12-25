@@ -21484,10 +21484,310 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mithril golem, an original animated humanoid statue made from overlapping silverlike metallic plates, intricate engraved joints and sturdy sculptural proportions, neutral graphite highlights, entirely visible."
       }
+    },
+    {
+      "title": "moaning spirit",
+      "page_id": 5572,
+      "media_id": 9363,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-moaning-spirit.png",
+      "master_commit": "5b2a7c7e60a9d8c3d4bf021698f67f846f67009c",
+      "master_sha256": "f359163b555be2fa0799d55ccd51106d0954c0939e1fad638148e6e5f9b5678c",
+      "master_blob": "143d66e4ea35c4d4b2e4f2ae133c56dbe4c3c7f1",
+      "width": 1244,
+      "height": 1338,
+      "alpha": "Removed 1899 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A floating spectral humanoid apparition, ethereal folds, open mouth as if moaning, wispy but sharply delineated silhouette."
+      }
+    },
+    {
+      "title": "Morgoth, Lord of Darkness",
+      "page_id": 6288,
+      "media_id": 9364,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-morgoth-lord-of-darkness.png",
+      "master_commit": "5b2a7c7e60a9d8c3d4bf021698f67f846f67009c",
+      "master_sha256": "be0aab7ee7dee209bf22efc834676e2715e512c9d9c56b82868716a53f22258a",
+      "master_blob": "f6917cb3dd22ed87c471501500eecb5b056b0694",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 178 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original dark mythic giant king in ancient heavy angular armor and a tall iron crown, solemn imposing stance, original design, no film likeness. No weapon."
+      }
+    },
+    {
+      "title": "mountain troll",
+      "page_id": 5984,
+      "media_id": 9366,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mountain-troll.png",
+      "master_commit": "5b2a7c7e60a9d8c3d4bf021698f67f846f67009c",
+      "master_sha256": "8fbc1035a5a235f188bdd8cd6b08faee5e1534226a6ffbbed0ad0256c10bd33c",
+      "master_blob": "4f68c5722cf488d589bca31bd912336bd1000c30",
+      "width": 1230,
+      "height": 1353,
+      "alpha": "Removed 112 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Massive rugged mountain troll with broad shoulders, rocklike skin texture and long arms."
+      }
+    },
+    {
+      "title": "Mughash the Kobold Lord",
+      "page_id": 5496,
+      "media_id": 9362,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mughash-the-kobold-lord.png",
+      "master_commit": "5b2a7c7e60a9d8c3d4bf021698f67f846f67009c",
+      "master_sha256": "4ffdd2b1027b8c0e7f8b7ea3f3dc11026dc6442846dd77399e4615f6965cb256",
+      "master_blob": "7149a082725a225f44c251ce92e8d562f5bb475f",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 332 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Small strong kobold chieftain, reptilian canine-like features, simple worn hide tunic and rough fur, proud stance, no weapons."
+      }
+    },
+    {
+      "title": "multi-hued hound",
+      "page_id": 6057,
+      "media_id": 9367,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-multi-hued-hound.png",
+      "master_commit": "5b2a7c7e60a9d8c3d4bf021698f67f846f67009c",
+      "master_sha256": "7c88bf84e01823a78b743e30264a2039cb4f6dcb5b2e4c24538bee4cd6db8c48",
+      "master_blob": "f16f9c89f4fab671a981aaa56e20637e302e9086",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1722 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Multi-Hued tint.",
+      "color_exception": {
+        "word": "Multi-Hued",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#F0E6C9",
+          "#E8D3A8",
+          "#D7BC82",
+          "#C2A166",
+          "#AA8B51",
+          "#927342",
+          "#795C35",
+          "#624A2B",
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#DCE2E8",
+          "#C4D4E2",
+          "#AFC3D5",
+          "#91ACC2",
+          "#7899B5",
+          "#5F819D",
+          "#4C6983",
+          "#3C526B",
+          "#E3D8E3",
+          "#D0C0D2",
+          "#C2AEC5",
+          "#AA96AE",
+          "#97829C",
+          "#806B85",
+          "#695771",
+          "#54465D",
+          "#F1E1D4",
+          "#E5C9B3",
+          "#D7B39B",
+          "#C29D85",
+          "#AA876D",
+          "#94715B",
+          "#7A5A47",
+          "#65483B"
+        ],
+        "scope": "Intermingled muted hues in the fur; nose, eye and claws excluded.",
+        "excluded_polygons_native": [
+          [
+            [
+              60,
+              117
+            ],
+            [
+              109,
+              117
+            ],
+            [
+              115,
+              150
+            ],
+            [
+              94,
+              171
+            ],
+            [
+              62,
+              158
+            ]
+          ],
+          [
+            [
+              195,
+              59
+            ],
+            [
+              240,
+              57
+            ],
+            [
+              250,
+              83
+            ],
+            [
+              224,
+              96
+            ],
+            [
+              195,
+              88
+            ]
+          ],
+          [
+            [
+              258,
+              929
+            ],
+            [
+              302,
+              921
+            ],
+            [
+              325,
+              957
+            ],
+            [
+              258,
+              965
+            ]
+          ],
+          [
+            [
+              383,
+              955
+            ],
+            [
+              435,
+              934
+            ],
+            [
+              471,
+              952
+            ],
+            [
+              440,
+              996
+            ],
+            [
+              385,
+              996
+            ]
+          ],
+          [
+            [
+              914,
+              911
+            ],
+            [
+              950,
+              900
+            ],
+            [
+              979,
+              937
+            ],
+            [
+              911,
+              952
+            ]
+          ],
+          [
+            [
+              1161,
+              939
+            ],
+            [
+              1218,
+              926
+            ],
+            [
+              1247,
+              950
+            ],
+            [
+              1221,
+              981
+            ],
+            [
+              1166,
+              978
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; nearest discrete pastel swatch using source chroma and luminance; source blended hues preserved.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 549972,
+        "visible_region_pixels": 611078,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted light named-color tint confined to fur, neutral sepia and graphite elsewhere. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A naturalistic fantastical hound standing in profile, whose entire coat has subtle intermingled pastel russet, pale gold, leaf green, slate blue and violet tints mingled WITHIN each tuft with feathered boundaries, no solid blocks, no stripes, no single muddy color. Preserve fine graphite contours, neutral eyes nose and claws."
+      }
+    },
+    {
+      "title": "mûmak",
+      "page_id": 5939,
+      "media_id": 9365,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mumak.png",
+      "master_commit": "5b2a7c7e60a9d8c3d4bf021698f67f846f67009c",
+      "master_sha256": "abed4e3fdfa9f8493cc58d48b4f14bb806f424900a3b39e303ec9774c30645e0",
+      "master_blob": "5ca5c9c1bdf91265e6e8c09d5ed3cc1a6eeea77d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 168 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Huge elephantlike creature with enormous curling tusks, broad ears and intense gaze, full body standing naturally."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: moaning spirit #5572, Morgoth, Lord of Darkness #6288, mountain troll #5984, Mughash the Kobold Lord #5496, multi-hued hound #6057, mûmak #5939, then mummified chieftain #5988; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: mummified chieftain #5988, mummified human #5771, mummified orc #5753, mummified troll #5979, mystic #5911, nalfeshnee #6062; then Nan, the Giant #6205 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -21575,17 +21875,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T19:32:20.903Z",
+    "verified_at": "2026-12-25T20:02:31.407Z",
     "pages": [
-      5378,
-      5813,
-      5827,
-      6013,
-      5735,
-      5846
+      5572,
+      6288,
+      5984,
+      5496,
+      6057,
+      5939
     ],
-    "art_commit": "bbe0d16a7a33853215324fc90b3c49a38b401b5a",
-    "pinned_standards_commit": "8b6587c7f590ff2dfeffd0247044fbd0f39dbf00",
+    "art_commit": "5b2a7c7e60a9d8c3d4bf021698f67f846f67009c",
+    "pinned_standards_commit": "629e676c23d392aa764fa633a3373f70c1706a28",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
