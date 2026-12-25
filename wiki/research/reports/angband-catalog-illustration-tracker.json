@@ -18939,10 +18939,1276 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A master yeek, small otherworldly fantasy humanoid with large eyes, pointed ears and a small rounded face, plain woven wizard robe with embroidered cuffs and belt, relaxed hands, no weapons."
       }
+    },
+    {
+      "title": "mature black dragon",
+      "page_id": 6038,
+      "media_id": 9345,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mature-black-dragon.png",
+      "master_commit": "db85f66259b03f89ad075ea24ea6452565f1a83e",
+      "master_sha256": "336238bb73c185757df82d4914b943c9756081f9958ad6d91b34900732defe8a",
+      "master_blob": "8d01194cb8ce9142f2862e7bbf0b248de8afb438",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 168 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Black tint.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "scope": "Representative visible scaled dragon body, neck, head and tail; traced exclusions for wing membranes, cranial horns and claws. Neutral detail and defining lines retained.",
+        "excluded_polygons_native": [
+          [
+            [
+              51,
+              800
+            ],
+            [
+              105,
+              667
+            ],
+            [
+              211,
+              478
+            ],
+            [
+              328,
+              371
+            ],
+            [
+              451,
+              294
+            ],
+            [
+              555,
+              238
+            ],
+            [
+              712,
+              190
+            ],
+            [
+              856,
+              153
+            ],
+            [
+              896,
+              184
+            ],
+            [
+              835,
+              246
+            ],
+            [
+              885,
+              227
+            ],
+            [
+              920,
+              254
+            ],
+            [
+              877,
+              315
+            ],
+            [
+              843,
+              376
+            ],
+            [
+              891,
+              411
+            ],
+            [
+              976,
+              446
+            ],
+            [
+              853,
+              486
+            ],
+            [
+              733,
+              467
+            ],
+            [
+              677,
+              491
+            ],
+            [
+              536,
+              528
+            ],
+            [
+              427,
+              587
+            ],
+            [
+              331,
+              672
+            ],
+            [
+              224,
+              773
+            ],
+            [
+              129,
+              853
+            ]
+          ],
+          [
+            [
+              853,
+              6
+            ],
+            [
+              965,
+              3
+            ],
+            [
+              936,
+              46
+            ],
+            [
+              1045,
+              70
+            ],
+            [
+              1090,
+              73
+            ],
+            [
+              1042,
+              11
+            ],
+            [
+              1101,
+              9
+            ],
+            [
+              1184,
+              59
+            ],
+            [
+              1282,
+              171
+            ],
+            [
+              1242,
+              190
+            ],
+            [
+              1130,
+              134
+            ],
+            [
+              1061,
+              121
+            ],
+            [
+              960,
+              121
+            ],
+            [
+              880,
+              118
+            ],
+            [
+              861,
+              89
+            ]
+          ],
+          [
+            [
+              645,
+              813
+            ],
+            [
+              795,
+              789
+            ],
+            [
+              824,
+              859
+            ],
+            [
+              728,
+              877
+            ],
+            [
+              656,
+              851
+            ]
+          ],
+          [
+            [
+              1152,
+              813
+            ],
+            [
+              1266,
+              813
+            ],
+            [
+              1322,
+              856
+            ],
+            [
+              1301,
+              893
+            ],
+            [
+              1165,
+              888
+            ]
+          ],
+          [
+            [
+              1309,
+              789
+            ],
+            [
+              1453,
+              787
+            ],
+            [
+              1474,
+              853
+            ],
+            [
+              1415,
+              883
+            ],
+            [
+              1346,
+              869
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude brightest ~10% by source luminance; interval 37.9828–135.3146 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 510869,
+        "visible_region_pixels": 567632,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mature black dragon with broad four-legged muscular body and folded batlike wings, curved horns, dark scaled reptile anatomy and a long curling tail, quiet seated position, scales are densely hatched."
+      }
+    },
+    {
+      "title": "mature blue dragon",
+      "page_id": 5995,
+      "media_id": 9346,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mature-blue-dragon.png",
+      "master_commit": "db85f66259b03f89ad075ea24ea6452565f1a83e",
+      "master_sha256": "f7f81e5f51c64eab16c13d34b7770e5b269376a23242fe87b5cd53d6a267fe80",
+      "master_blob": "d80542941a4fb0adb3b51e8df27afeab3c65e35a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 870 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Blue tint.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#DCE2E8",
+          "#C4D4E2",
+          "#AFC3D5",
+          "#91ACC2",
+          "#7899B5",
+          "#5F819D",
+          "#4C6983",
+          "#3C526B",
+          "#303F52"
+        ],
+        "scope": "Representative visible scaled dragon body, neck, head and tail; traced exclusions for wing membranes, cranial horns and claws. Neutral detail and defining lines retained.",
+        "excluded_polygons_native": [
+          [
+            [
+              25,
+              763
+            ],
+            [
+              192,
+              534
+            ],
+            [
+              398,
+              400
+            ],
+            [
+              568,
+              342
+            ],
+            [
+              701,
+              299
+            ],
+            [
+              864,
+              318
+            ],
+            [
+              915,
+              347
+            ],
+            [
+              901,
+              398
+            ],
+            [
+              1010,
+              416
+            ],
+            [
+              986,
+              464
+            ],
+            [
+              915,
+              512
+            ],
+            [
+              840,
+              560
+            ],
+            [
+              723,
+              603
+            ],
+            [
+              621,
+              544
+            ],
+            [
+              542,
+              544
+            ],
+            [
+              443,
+              576
+            ],
+            [
+              352,
+              643
+            ],
+            [
+              227,
+              723
+            ],
+            [
+              97,
+              797
+            ]
+          ],
+          [
+            [
+              1010,
+              9
+            ],
+            [
+              1200,
+              -5
+            ],
+            [
+              1293,
+              51
+            ],
+            [
+              1399,
+              115
+            ],
+            [
+              1447,
+              155
+            ],
+            [
+              1378,
+              150
+            ],
+            [
+              1293,
+              113
+            ],
+            [
+              1210,
+              105
+            ],
+            [
+              1122,
+              83
+            ],
+            [
+              1056,
+              83
+            ]
+          ],
+          [
+            [
+              504,
+              827
+            ],
+            [
+              645,
+              821
+            ],
+            [
+              693,
+              885
+            ],
+            [
+              635,
+              907
+            ],
+            [
+              531,
+              896
+            ]
+          ],
+          [
+            [
+              787,
+              797
+            ],
+            [
+              915,
+              805
+            ],
+            [
+              925,
+              851
+            ],
+            [
+              829,
+              877
+            ]
+          ],
+          [
+            [
+              1024,
+              851
+            ],
+            [
+              1213,
+              861
+            ],
+            [
+              1253,
+              928
+            ],
+            [
+              1109,
+              936
+            ]
+          ],
+          [
+            [
+              1280,
+              813
+            ],
+            [
+              1455,
+              819
+            ],
+            [
+              1487,
+              885
+            ],
+            [
+              1407,
+              899
+            ],
+            [
+              1304,
+              880
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 77.8882–211.1690 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 464276,
+        "visible_region_pixels": 515822,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mature blue dragon, lean adult dragon with four legs and two neatly folded wings, distinctive tall triangular dorsal scales and pale belly plates, alert head and long curved tail. Draw in sepia for later scale-specific tint."
+      }
+    },
+    {
+      "title": "mature gold dragon",
+      "page_id": 6039,
+      "media_id": 9347,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mature-gold-dragon.png",
+      "master_commit": "db85f66259b03f89ad075ea24ea6452565f1a83e",
+      "master_sha256": "44032c0df8f1065c51344c81da733483b9ee964eb7d46a1765fd4c5ec2e69496",
+      "master_blob": "bbcfc23b69d8c6046795f902a370098c4c5ad0d5",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1514 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Gold tint.",
+      "color_exception": {
+        "word": "Gold",
+        "swatches": [
+          "#F0E6C9",
+          "#E8D3A8",
+          "#D7BC82",
+          "#C2A166",
+          "#AA8B51",
+          "#927342",
+          "#795C35",
+          "#624A2B",
+          "#4B3926"
+        ],
+        "scope": "Representative visible scaled dragon body, neck, head and tail; traced exclusions for wing membranes, cranial horns and claws. Neutral detail and defining lines retained.",
+        "excluded_polygons_native": [
+          [
+            [
+              49,
+              867
+            ],
+            [
+              99,
+              741
+            ],
+            [
+              203,
+              547
+            ],
+            [
+              336,
+              440
+            ],
+            [
+              446,
+              350
+            ],
+            [
+              542,
+              299
+            ],
+            [
+              752,
+              264
+            ],
+            [
+              835,
+              278
+            ],
+            [
+              824,
+              334
+            ],
+            [
+              923,
+              352
+            ],
+            [
+              933,
+              392
+            ],
+            [
+              864,
+              406
+            ],
+            [
+              912,
+              456
+            ],
+            [
+              941,
+              483
+            ],
+            [
+              816,
+              502
+            ],
+            [
+              728,
+              488
+            ],
+            [
+              643,
+              494
+            ],
+            [
+              558,
+              502
+            ],
+            [
+              438,
+              552
+            ],
+            [
+              323,
+              632
+            ],
+            [
+              219,
+              707
+            ],
+            [
+              129,
+              835
+            ]
+          ],
+          [
+            [
+              776,
+              -5
+            ],
+            [
+              875,
+              1
+            ],
+            [
+              925,
+              27
+            ],
+            [
+              1018,
+              3
+            ],
+            [
+              1085,
+              38
+            ],
+            [
+              1141,
+              75
+            ],
+            [
+              1221,
+              113
+            ],
+            [
+              1168,
+              121
+            ],
+            [
+              1069,
+              107
+            ],
+            [
+              984,
+              70
+            ],
+            [
+              877,
+              89
+            ],
+            [
+              800,
+              62
+            ]
+          ],
+          [
+            [
+              653,
+              768
+            ],
+            [
+              787,
+              755
+            ],
+            [
+              795,
+              816
+            ],
+            [
+              723,
+              840
+            ],
+            [
+              645,
+              819
+            ]
+          ],
+          [
+            [
+              1173,
+              768
+            ],
+            [
+              1314,
+              771
+            ],
+            [
+              1333,
+              840
+            ],
+            [
+              1250,
+              883
+            ],
+            [
+              1176,
+              848
+            ]
+          ],
+          [
+            [
+              1362,
+              763
+            ],
+            [
+              1482,
+              784
+            ],
+            [
+              1490,
+              843
+            ],
+            [
+              1437,
+              859
+            ],
+            [
+              1362,
+              827
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 81.3696–242.6832 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 533879,
+        "visible_region_pixels": 593194,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mature gold dragon, great majestic adult dragon with overlapping metallic-looking scales, elegant crest and horns, four legs, folded wings, long coiled tail, proud upright neck, subtle ink-like bright scale highlights without gloss."
+      }
+    },
+    {
+      "title": "mature green dragon",
+      "page_id": 6001,
+      "media_id": 9349,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mature-green-dragon.png",
+      "master_commit": "db85f66259b03f89ad075ea24ea6452565f1a83e",
+      "master_sha256": "46b3a4b9f2c271b7072ec702541aebc14727abc2e7a87b3ed10ae5790f0d5821",
+      "master_blob": "8ff823306edc950c40306f9cca12b6f1e222042e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 876 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Representative visible scaled dragon body, neck, head and tail; traced exclusions for wing membranes, cranial horns and claws. Neutral detail and defining lines retained.",
+        "excluded_polygons_native": [
+          [
+            [
+              611,
+              283
+            ],
+            [
+              669,
+              248
+            ],
+            [
+              891,
+              238
+            ],
+            [
+              1053,
+              280
+            ],
+            [
+              1218,
+              358
+            ],
+            [
+              1367,
+              488
+            ],
+            [
+              1466,
+              651
+            ],
+            [
+              1399,
+              603
+            ],
+            [
+              1296,
+              552
+            ],
+            [
+              1218,
+              491
+            ],
+            [
+              1109,
+              435
+            ],
+            [
+              1010,
+              432
+            ],
+            [
+              917,
+              432
+            ],
+            [
+              843,
+              472
+            ],
+            [
+              712,
+              523
+            ],
+            [
+              640,
+              494
+            ],
+            [
+              656,
+              451
+            ],
+            [
+              752,
+              379
+            ],
+            [
+              749,
+              318
+            ]
+          ],
+          [
+            [
+              147,
+              174
+            ],
+            [
+              248,
+              49
+            ],
+            [
+              355,
+              9
+            ],
+            [
+              310,
+              83
+            ],
+            [
+              387,
+              62
+            ],
+            [
+              446,
+              1
+            ],
+            [
+              454,
+              59
+            ],
+            [
+              555,
+              30
+            ],
+            [
+              611,
+              38
+            ],
+            [
+              523,
+              78
+            ],
+            [
+              446,
+              134
+            ],
+            [
+              379,
+              137
+            ],
+            [
+              278,
+              171
+            ],
+            [
+              190,
+              227
+            ]
+          ],
+          [
+            [
+              51,
+              813
+            ],
+            [
+              179,
+              784
+            ],
+            [
+              206,
+              851
+            ],
+            [
+              161,
+              893
+            ],
+            [
+              49,
+              885
+            ]
+          ],
+          [
+            [
+              214,
+              835
+            ],
+            [
+              342,
+              813
+            ],
+            [
+              379,
+              867
+            ],
+            [
+              288,
+              907
+            ],
+            [
+              208,
+              899
+            ]
+          ],
+          [
+            [
+              709,
+              755
+            ],
+            [
+              861,
+              736
+            ],
+            [
+              931,
+              787
+            ],
+            [
+              861,
+              832
+            ],
+            [
+              725,
+              827
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 69.1610–216.1502 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 591429,
+        "visible_region_pixels": 657127,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mature green dragon, sturdy adult woodland-looking dragon with four legs and tucked wings, leaf-shaped scale plates and spiny brow, long curving tail, crouching calmly. Draw in sepia for later scale-specific tint."
+      }
+    },
+    {
+      "title": "mature red dragon",
+      "page_id": 6037,
+      "media_id": 9348,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mature-red-dragon.png",
+      "master_commit": "db85f66259b03f89ad075ea24ea6452565f1a83e",
+      "master_sha256": "ba0153cb63c9fbcacc1890262b69fd100985ed2103369be3e1eaf68846bc097a",
+      "master_blob": "e07cc0ad42edb34cbdc2edfda797d235c3f7c324",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 159 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Representative visible scaled dragon body, neck, head and tail; traced exclusions for wing membranes, cranial horns and claws.",
+        "excluded_polygons_native": [
+          [
+            [
+              563,
+              195
+            ],
+            [
+              595,
+              155
+            ],
+            [
+              701,
+              155
+            ],
+            [
+              829,
+              195
+            ],
+            [
+              992,
+              243
+            ],
+            [
+              1157,
+              326
+            ],
+            [
+              1285,
+              422
+            ],
+            [
+              1375,
+              539
+            ],
+            [
+              1418,
+              656
+            ],
+            [
+              1349,
+              624
+            ],
+            [
+              1296,
+              605
+            ],
+            [
+              1224,
+              573
+            ],
+            [
+              1154,
+              534
+            ],
+            [
+              1130,
+              635
+            ],
+            [
+              1090,
+              534
+            ],
+            [
+              1042,
+              475
+            ],
+            [
+              986,
+              451
+            ],
+            [
+              915,
+              430
+            ],
+            [
+              851,
+              430
+            ],
+            [
+              787,
+              464
+            ],
+            [
+              725,
+              438
+            ],
+            [
+              656,
+              419
+            ],
+            [
+              600,
+              392
+            ],
+            [
+              627,
+              302
+            ]
+          ],
+          [
+            [
+              224,
+              78
+            ],
+            [
+              267,
+              19
+            ],
+            [
+              363,
+              3
+            ],
+            [
+              424,
+              35
+            ],
+            [
+              475,
+              49
+            ],
+            [
+              534,
+              43
+            ],
+            [
+              542,
+              9
+            ],
+            [
+              568,
+              25
+            ],
+            [
+              560,
+              62
+            ],
+            [
+              520,
+              91
+            ],
+            [
+              448,
+              94
+            ],
+            [
+              376,
+              113
+            ],
+            [
+              302,
+              134
+            ],
+            [
+              208,
+              166
+            ]
+          ],
+          [
+            [
+              11,
+              792
+            ],
+            [
+              129,
+              787
+            ],
+            [
+              198,
+              832
+            ],
+            [
+              184,
+              891
+            ],
+            [
+              97,
+              909
+            ],
+            [
+              14,
+              877
+            ]
+          ],
+          [
+            [
+              187,
+              843
+            ],
+            [
+              328,
+              821
+            ],
+            [
+              366,
+              875
+            ],
+            [
+              294,
+              907
+            ],
+            [
+              192,
+              912
+            ]
+          ],
+          [
+            [
+              640,
+              795
+            ],
+            [
+              803,
+              765
+            ],
+            [
+              851,
+              821
+            ],
+            [
+              776,
+              859
+            ],
+            [
+              653,
+              861
+            ]
+          ]
+        ],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 76.2332–213.3094 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 654649,
+        "visible_region_pixels": 727384,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mature red dragon, heavy-bodied adult four-legged winged dragon, curved horns, powerful resting stance, folded wing membranes, visible overlapping scales and full sweeping tail. Draw in sepia for later scale-specific tint."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: mature black dragon #6038, mature blue dragon #5995, mature gold dragon #6039, mature green dragon #6001, mature multi-hued dragon #6051, mature red dragon #6037, mature white dragon #5999; continue Monsters in current TOC order. Preserve earlier holds. Multi-Hued requires blending colors on every individual scale per approved interpretation, not single hue per scale or bands.",
+  "next_in_order": "Next: mature white dragon #5999, mean-looking mercenary #5200, Meássë, the Bloody #6280, memory moss #5906, metallic blue centipede #5368, metallic green centipede #5306, then metallic red centipede #5378; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -19030,17 +20296,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T18:02:41.079Z",
+    "verified_at": "2026-12-25T18:33:01.079Z",
     "pages": [
-      6042,
-      6088,
-      6231,
-      5927,
-      5967,
-      5563
+      6038,
+      5995,
+      6039,
+      6001,
+      6037
     ],
-    "art_commit": "85c88c57e9164db998870a7da783d7932c173da8",
-    "pinned_standards_commit": "24ee6ed824ee11ebea643f024a5dc1fd812f7a53",
+    "art_commit": "db85f66259b03f89ad075ea24ea6452565f1a83e",
+    "pinned_standards_commit": "5176eb40bd90e24ddde2b90b9b1674fd38d0a090",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -19070,6 +20335,11 @@
       "title": "Khîm, Son of Mîm",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T13:59:44.076Z"
+    },
+    "6051": {
+      "title": "mature multi-hued dragon",
+      "reason": "Built-in image generation rejected the output; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-25T18:33:01.079Z"
     }
   }
 }
