@@ -17657,10 +17657,169 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small adult fantasy dog-headed humanoid wearing modest simple rough woven tunic, belt, trousers and rugged boots, short pointed ears, canine muzzle and small tail, hands empty, at rest, no weapon."
       }
+    },
+    {
+      "title": "kobold archer",
+      "page_id": 5403,
+      "media_id": 9287,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-kobold-archer.png",
+      "master_commit": "c1eeb914988290c9c7cbc909d7f16bf20f48cc5b",
+      "master_sha256": "85de319941d639eadc769dd3bb609043ae05a2aa03e6000d274fb753c29908bb",
+      "master_blob": "28444f3be6d511c5840b288045db52246b4942f1",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1073 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact dog-headed fantasy humanoid archer, long narrow canine muzzle, alert ears, plain worn leather shoulder vest and archer's finger guard, standing calmly in a natural relaxed pose; no drawn or held weapon."
+      }
+    },
+    {
+      "title": "kobold shaman",
+      "page_id": 5379,
+      "media_id": 9292,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-kobold-shaman.png",
+      "master_commit": "c1eeb914988290c9c7cbc909d7f16bf20f48cc5b",
+      "master_sha256": "d36828ae2a0c531ea3a15db81c71fc18afe13dd5bb0da79829abc9763b23555e",
+      "master_blob": "73c5459972cc504cb1f7b51e15cd5bf04a1bc897",
+      "width": 1181,
+      "height": 1410,
+      "alpha": "Removed 553 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small dog-headed kobold shaman, shaggy hides, simple cords and carved wooden talisman, hands gently gesturing, thoughtful expression, full body."
+      }
+    },
+    {
+      "title": "Lagduf, the Snaga",
+      "page_id": 5500,
+      "media_id": 9289,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lagduf-the-snaga.png",
+      "master_commit": "c1eeb914988290c9c7cbc909d7f16bf20f48cc5b",
+      "master_sha256": "1c194ef8d3532a8c84ef89319b023e4d844b4214b55ea1f20c29f845552a531d",
+      "master_blob": "b267f0cc51f1d0bccb2c900e8b243414d2e82d0f",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 813 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An adult small fantasy orc captain, stocky but not huge, pointed ears and broad flat nose, battered plain leather armor with a distinctive simple captain's shoulder cloak, dignified standing portrait, no weapons."
+      }
+    },
+    {
+      "title": "large grey snake",
+      "page_id": 5406,
+      "media_id": 9290,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-large-grey-snake.png",
+      "master_commit": "c1eeb914988290c9c7cbc909d7f16bf20f48cc5b",
+      "master_sha256": "34a6f19c03e694e8be5cc72cb21e4f30fe59ca483c946b525fe49b79f05bae77",
+      "master_blob": "c1e6b51fbe1b095af8a1af0eef834c7df8fa5b64",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 675 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Grey tint.",
+      "color_exception": {
+        "word": "Grey",
+        "swatches": [
+          "#DFDFDF",
+          "#C9C9C9",
+          "#B1B1B1",
+          "#9A9A9A",
+          "#838383",
+          "#6C6C6C",
+          "#575757",
+          "#444444",
+          "#363636"
+        ],
+        "scope": "Visible snake body scales only; dark defining outlines retained.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 83.2596–209.6034 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 819760,
+        "visible_region_pixels": 910841,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A ten-foot long naturalistic grey snake, full coiled body with raised head and clearly described overlapping scales, graphite base to be toned later."
+      }
+    },
+    {
+      "title": "large kobold",
+      "page_id": 5413,
+      "media_id": 9291,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-large-kobold.png",
+      "master_commit": "c1eeb914988290c9c7cbc909d7f16bf20f48cc5b",
+      "master_sha256": "78feb02d522ffbfc94dbfae75ec3fec4a21369b79c464ce3b04e19bc35d2184f",
+      "master_blob": "b41d96cca456d026a9babf0ede9f79174bd0c00f",
+      "width": 1150,
+      "height": 1448,
+      "alpha": "Removed 302 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Human-sized bulky dog-headed kobold with broad canine muzzle and upright ears, plain rough-spun fantasy clothing, full body, relaxed standing pose; noticeably large and strong."
+      }
+    },
+    {
+      "title": "large white snake",
+      "page_id": 5293,
+      "media_id": 9288,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-large-white-snake.png",
+      "master_commit": "c1eeb914988290c9c7cbc909d7f16bf20f48cc5b",
+      "master_sha256": "a1aec4e37aad35495d4d489cba71652a3582a826dc25dda825b0b27a32085c14",
+      "master_blob": "47a867301cc62459ed2ba3f6329ce5bc2dec6095",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 223 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Visible snake body scales only; dark defining outlines retained.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 115.9002–237.9146 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 687606,
+        "visible_region_pixels": 764005,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An eight-foot-long naturalistic white snake in a loose S-shaped coil, carefully articulated scales, entire body including tail, pale scales in graphite base for later tone."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: kobold archer #5403, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: law drake #5918, lemure #5505, lesser Balrog #6078, lesser titan #6151, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -17748,16 +17907,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T14:33:32.848Z",
+    "verified_at": "2026-12-25T15:02:39.526Z",
     "pages": [
-      5781,
-      5852,
-      5756,
-      6058,
-      5517,
-      5302
+      5403,
+      5379,
+      5500,
+      5406,
+      5413,
+      5293
     ],
-    "art_commit": "36275a46b8fccb7599b885e10513b45b4b524543",
+    "art_commit": "c1eeb914988290c9c7cbc909d7f16bf20f48cc5b",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
