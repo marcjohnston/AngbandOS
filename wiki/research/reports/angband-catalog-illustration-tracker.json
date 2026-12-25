@@ -18711,10 +18711,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Ulmo, original water spirit with a humanlike form, mantle patterned with rippling waves and long flowing hair, lower robes flowing in water-like folds, finely defined isolated silhouette."
       }
+    },
+    {
+      "title": "Maia of Varda",
+      "page_id": 6213,
+      "media_id": 9318,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia-of-varda.png",
+      "master_commit": "11b644ac3c4324cafa47b782fd62b9e844f55844",
+      "master_sha256": "d547f34da55a9c35505d97ef76078232f9c1ed76e683bb4de3376f6e2e6f9388",
+      "master_blob": "6ba3ba8079e331e12e802da21eb1af158b4a12b9",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 155 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Varda, original otherworldly star attendant as a dignified humanlike figure, intricate robes embroidered with small star motifs and a fine circlet of star-shaped silverwork in neutral graphite, serene standing posture."
+      }
+    },
+    {
+      "title": "Maia of Yavanna",
+      "page_id": 6161,
+      "media_id": 9319,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia-of-yavanna.png",
+      "master_commit": "11b644ac3c4324cafa47b782fd62b9e844f55844",
+      "master_sha256": "f3fd15f54fa2e2fd65daccba337230b795d97fe9d92ef213434804d915af5f9a",
+      "master_blob": "d2bae33b6b35757729cef484508fd02fdad49090",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 239 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maia of Yavanna, original humanlike tree spirit with gracefully branching hair and leaf-shaped woven garments, bark-like folds and gently raised hands, entire figure."
+      }
+    },
+    {
+      "title": "Makar, the Warrior",
+      "page_id": 6229,
+      "media_id": 9316,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-makar-the-warrior.png",
+      "master_commit": "11b644ac3c4324cafa47b782fd62b9e844f55844",
+      "master_sha256": "6680c4f45588d0fccbd215dcc70369549efb53b20ea98be2bf71e4111366dc97",
+      "master_blob": "7be95599e96e4f6ce94d45e2d5442f552e2b5a50",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 192 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Makar the Warrior, original powerful adult mythological Ainu, broad shouldered, medieval ceremonial armor and a plain cloak, dignified composed posture without weapons."
+      }
+    },
+    {
+      "title": "mangy-looking leper",
+      "page_id": 5195,
+      "media_id": 9317,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mangy-looking-leper.png",
+      "master_commit": "11b644ac3c4324cafa47b782fd62b9e844f55844",
+      "master_sha256": "b7037a894193142dcc95120b965efd3b109265e0eff568d158726cddf0fc4271",
+      "master_blob": "a8c7dfa147654c239be9d097b99e4304f80a8b5b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1099 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A medieval townsman in worn patched clothing, weary and unwell but portrayed respectfully with ordinary human dignity, holding his cloak closed, full body, no sores or medical detail."
+      }
+    },
+    {
+      "title": "manticore",
+      "page_id": 5849,
+      "media_id": 9321,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-manticore.png",
+      "master_commit": "11b644ac3c4324cafa47b782fd62b9e844f55844",
+      "master_sha256": "0793f9694b601652e42cee8cc2b615c715e11cf8969b7b912b74aebef119c8b9",
+      "master_blob": "04ae160525de707b8055d64cf8075f0afb622236",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 313 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mythic manticore, winged lion-bodied creature with a humanlike upper torso and long spiked tail, complete fantastic anatomy, resting peacefully with folded wings."
+      }
+    },
+    {
+      "title": "marilith",
+      "page_id": 6070,
+      "media_id": 9320,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-marilith.png",
+      "master_commit": "11b644ac3c4324cafa47b782fd62b9e844f55844",
+      "master_sha256": "38bd762e1a94b0df813ffd5e082906f354cff13d9eb902646291e0e665ea1bfe",
+      "master_blob": "5c673154ceacceceefab0549c51dacf1849eb1de",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 281 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mythic marilith, original supernatural serpent-bodied creature with six symmetrically paired arms, all hands empty and at rest, modest ornate cloth and scales, complete coiled silhouette."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: Maia of Varda #6213, Maia of Yavanna #6161, Makar, the Warrior #6229, mangy-looking leper #5195, manticore #5849, marilith #6070, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: master lich #6042, master mystic #6088, master quylthulg #6231, master thief #5927, master vampire #5967, master yeek #5563, then mature black dragon #6038 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -18802,16 +18916,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T17:02:04.625Z",
+    "verified_at": "2026-12-25T17:32:53.785Z",
     "pages": [
-      6162,
-      6049,
-      6211,
-      6050,
-      6136,
-      6192
+      6213,
+      6161,
+      6229,
+      5195,
+      5849,
+      6070
     ],
-    "art_commit": "9aef8b5a9a4b86378dbc1aa26a784ec1d977afc5",
+    "art_commit": "11b644ac3c4324cafa47b782fd62b9e844f55844",
+    "pinned_standards_commit": "7d961b1692516d3edd8339b5f80f0ac91d400c08",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -18819,7 +18934,7 @@
       "70dbb36272138f10175ef21548ece0f19cd4fb48",
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     ],
-    "index_blob": "ad69ac753d9906a8da54c7e2cc7640731dd8e25a"
+    "index_blob": "bafe0efa96ebd8c70d26eddbe3c895d112aee82e"
   },
   "generation_holds": {
     "5505": {
