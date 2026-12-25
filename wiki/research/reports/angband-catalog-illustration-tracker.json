@@ -21993,10 +21993,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact tangled cluster of long dark graphite-colored earthworm-like creatures curling around each other, natural history specimen, no gore."
       }
+    },
+    {
+      "title": "nether wraith",
+      "page_id": 6145,
+      "media_id": 9387,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nether-wraith.png",
+      "master_commit": "7649e99c1e14fab6d5b398d50812fb5532f22280",
+      "master_sha256": "5efe26e36181337df1b0df0c142e44ccca6d166f3d3727662e0f13cc3210838b",
+      "master_blob": "3b663b8f5f10107914aafac5c94e023cdf367988",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1579 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An undead spectral robed spellcaster with elongated floating robes and hollow hood; fine tightly drawn wisps of shadow and skeletal hands, no wounds."
+      }
+    },
+    {
+      "title": "nexus hound",
+      "page_id": 5817,
+      "media_id": 9383,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nexus-hound.png",
+      "master_commit": "7649e99c1e14fab6d5b398d50812fb5532f22280",
+      "master_sha256": "7063ee49aef9ad774f96deaf97bf3baf5de1ea21d75e1a3454d53515d19bf1a0",
+      "master_blob": "3ef2e2c5a7dbeddfc9922676fd325af9ac276b20",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1502 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Dog-shaped nexus distortion: an alert hound whose profile is composed of overlapping displaced contour lines and delicate geometric intersections. Graphite only, no color, no background."
+      }
+    },
+    {
+      "title": "nexus quylthulg",
+      "page_id": 5904,
+      "media_id": 9385,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nexus-quylthulg.png",
+      "master_commit": "7649e99c1e14fab6d5b398d50812fb5532f22280",
+      "master_sha256": "197598f0dc5136ddb6960de882f7258fea8c129e9f7510882242ed2639c54578",
+      "master_blob": "9153e3789239800856762c30b75deae96fd79f24",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 131 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantastical mound-like creature shaped like an irregular living gelatinous blob with layered lobes and sinuous folds, no gore, no wound or organs."
+      }
+    },
+    {
+      "title": "nexus vortex",
+      "page_id": 5982,
+      "media_id": 9384,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nexus-vortex.png",
+      "master_commit": "7649e99c1e14fab6d5b398d50812fb5532f22280",
+      "master_sha256": "22bce19e361dd83eed899e6052d844dc925f33dc02e2bdfe8a5c5d5238374448",
+      "master_blob": "bb8951938a4861110ee1f891773f381122861b66",
+      "width": 1329,
+      "height": 1252,
+      "alpha": "Removed 510 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A maelstrom of potent magical energy, a floating conical spiral of sharply delineated graphite streamlines with intersecting curved arcs, a compact isolated silhouette, no scenery."
+      }
+    },
+    {
+      "title": "night lizard",
+      "page_id": 5497,
+      "media_id": 9386,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-night-lizard.png",
+      "master_commit": "7649e99c1e14fab6d5b398d50812fb5532f22280",
+      "master_sha256": "8fa164983535991de82ec34144b47acfcd52d12eac7154b65259d7a373380fff",
+      "master_blob": "57c237ef166bf8d181d18d3a8ac9dc8892ac77cf",
+      "width": 1874,
+      "height": 892,
+      "alpha": "Removed 221 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A dark stout lizard with overlapping scales and powerful jaws, relaxed profile, natural history style, shaded neutral palette."
+      }
+    },
+    {
+      "title": "night mare",
+      "page_id": 6000,
+      "media_id": 9382,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-night-mare.png",
+      "master_commit": "7649e99c1e14fab6d5b398d50812fb5532f22280",
+      "master_sha256": "3294c1db17c8ec68f2df8fc4e176834ac415c600f246d581aae9e2af9c5888bf",
+      "master_blob": "bbee6d0a0bcf3287794e6097c6c60fb353021941",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2578 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A skeletal fantasy horse standing in profile, anatomically coherent bones, pale glints in eye sockets, antique natural history study, no blood or injury."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: nether wraith #6145, nexus hound #5817, nexus quylthulg #5904, nexus vortex #5982, night lizard #5497, night mare #6000; then nightcrawler #6206 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: nightcrawler #6206, nightwalker #6221, nightwing #6165, nruling #5777, ochre jelly #5606, ogre #5609; then ogre chieftain #5851 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -22084,16 +22198,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T21:02:09.557Z",
+    "verified_at": "2026-12-25T21:30:37.699Z",
     "pages": [
-      5690,
-      5778,
-      5752,
-      6131,
-      5559
+      6145,
+      5817,
+      5904,
+      5982,
+      5497,
+      6000
     ],
-    "art_commit": "0f94f918092261c934759322e5bdcd49549c4b7d",
-    "pinned_standards_commit": "8e2231250eecf712e4c2c1acac77be2d8e8765f1",
+    "art_commit": "7649e99c1e14fab6d5b398d50812fb5532f22280",
+    "pinned_standards_commit": "36a7b925cd0238ffcecd0dfd6e2791f15936a1bc",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
