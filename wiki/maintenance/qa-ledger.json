@@ -59,12 +59,12 @@
         "pages": [
           {
             "id": 1648,
-            "modified": "2026-12-24T20:48:18",
+            "modified": "2026-12-24T20:50:34",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "not_recorded",
-              "scope": "28 tracked chronology passages from December 24 revisions, including Game Designer groundwork and author-name consistency; not a complete article approval",
-              "article_revision_sha256": "db577c235a3f8acef4ec4c5bcd80624c286df2af4227fe33bee749aaffffe923",
+              "scope": "29 tracked chronology passages from December 24 revisions, including multi-window proof of concept; not a complete article approval",
+              "article_revision_sha256": "7e518b13c249514be189e4c254e17805b1e36cb1e463bf6029c6a6bd93b70c1f",
               "passages": [
                 {
                   "passage_id": "1648:sangband",
@@ -427,6 +427,19 @@
                   "status": "pending",
                   "modified_site": "2026-12-24T20:48:18",
                   "revision_sha256": "1545911cd71dd5e56885bb148595c6deaefb1ba4b54f4b88667981fadcc11b11",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:pop-out-game-messages",
+                  "heading": "July 2023: Pop-Out Game Messages",
+                  "anchor": "pop-out-game-messages",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#pop-out-game-messages",
+                  "reason": "Explain pop-out game messages as proof of concept for simultaneous multi-window support",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:50:34",
+                  "revision_sha256": "c9f6c653426bd4af710b2a682808c5ce524601c35ebbc44d74292461201dff8b",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
