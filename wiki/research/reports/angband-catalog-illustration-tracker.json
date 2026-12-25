@@ -16960,10 +16960,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A gnarled sentient old tree more tree than person, thick deeply fissured trunk, vaguely face-like knotted bark and rootlike limbs, compact uneven leafy crown, standing still with roots gathered into self-contained silhouette, no soil or scenery."
       }
+    },
+    {
+      "title": "Ibun, Son of Mîm",
+      "page_id": 5767,
+      "media_id": 9266,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ibun-son-of-mim.png",
+      "master_commit": "102bec385334c4d581b20061495dbc154ef8c5d4",
+      "master_sha256": "3b3e2730e507c2224ddc2f568016e2f8f77d1c802e7a2dfd1b9c8497cfe34497",
+      "master_blob": "5188a0c44462b9dc9ef302def47be541e766481f",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1035 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Original adult Petty-Dwarf spellcaster, small stout bearded fantasy figure in modest travel robes with braided beard, clever mischievous expression, a small closed book held under one arm, no weapons, no recognizable movie design."
+      }
+    },
+    {
+      "title": "ice elemental",
+      "page_id": 5977,
+      "media_id": 9270,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ice-elemental.png",
+      "master_commit": "102bec385334c4d581b20061495dbc154ef8c5d4",
+      "master_sha256": "48183694a8d5678b953e4540675a8f444120feaac39801155969f6d8b19ae7e8",
+      "master_blob": "44057025938f9ff51dc53bcc4e6d1c0feecb52a5",
+      "width": 1236,
+      "height": 1346,
+      "alpha": "Removed 256 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering animate mass of glacial ice, angular crystalline slabs arranged into a single towering irregular spire with two broad ice arms, jagged facets drawn with fine graphite edges, no background ice or scenery."
+      }
+    },
+    {
+      "title": "illusionist",
+      "page_id": 5611,
+      "media_id": 9268,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-illusionist.png",
+      "master_commit": "102bec385334c4d581b20061495dbc154ef8c5d4",
+      "master_sha256": "ca66e03660f6cd6139e66decac6e43f7222c5897614cfe492041b640d6d7db34",
+      "master_blob": "d3161b19d418932e80f27903f34a266a18fe4faa",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 247 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mysterious illusionist, adult medieval spellcaster in layered modest robes, a high soft folded hood, one empty open palm raised in a subtle performer's gesture, belt and soft boots, no magic effects or props."
+      }
+    },
+    {
+      "title": "imp",
+      "page_id": 5689,
+      "media_id": 9269,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-imp.png",
+      "master_commit": "102bec385334c4d581b20061495dbc154ef8c5d4",
+      "master_sha256": "1626ab64e8b6fd18a34244e317936dc0cfe4a72e741ec7a4b120883386657101",
+      "master_blob": "1892a58bb10638b7d6cf03ffb13fb85faa1aa8bb",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 522 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A tiny squat venomous imp fantasy creature, large pointed ears and small backward horns, compact hunched scaly body, small curled tail, nonsexual nonhuman figure, compact empty clawed hands, sitting peacefully, no weapons."
+      }
+    },
+    {
+      "title": "impact hound",
+      "page_id": 5942,
+      "media_id": 9265,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-impact-hound.png",
+      "master_commit": "102bec385334c4d581b20061495dbc154ef8c5d4",
+      "master_sha256": "127228647a3216fc9cbadbbdbf37dfa6c5a960f3ebfd039e2ea25c8cc058d308",
+      "master_blob": "de39f780f9e53545770513e2ad00635e84d1dc83",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 336 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A powerful impact hound, broad deep chest and thick neck, compact muscular canine with four distinct legs firmly planted, sturdy broad head, blunt tail and short rough coat, calm at rest, no attack."
+      }
+    },
+    {
+      "title": "inertia hound",
+      "page_id": 5940,
+      "media_id": 9267,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-inertia-hound.png",
+      "master_commit": "102bec385334c4d581b20061495dbc154ef8c5d4",
+      "master_sha256": "55592a5364bc32b80779d1f2064d5a064c3001c25656bdee1a0f4075f5f5a474",
+      "master_blob": "bfc048308db2169abff0a06e239abaed181ab71e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 490 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An inertia hound, strange heavy-looking deliberate canine with four legs, elongated ears, thick neck and dense overlapping fur folds suggesting a slow purposeful walking stride, anatomically coherent, no effects or other objects."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: Ibun, Son of Mîm #5767, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: invisible stalker #5935, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -17051,16 +17165,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T12:32:04.995Z",
+    "verified_at": "2026-12-25T13:02:07.725Z",
     "pages": [
-      5630,
-      6215,
-      6204,
-      6284,
-      5695,
-      5901
+      5767,
+      5977,
+      5611,
+      5689,
+      5942,
+      5940
     ],
-    "art_commit": "b64b6186ee27049953657ff5c3f9474e38f77e48",
+    "art_commit": "102bec385334c4d581b20061495dbc154ef8c5d4",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
