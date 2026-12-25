@@ -178,6 +178,30 @@ For the approved texture, derive the detail field from the unlettered class mast
 
 **Approval evidence (not production pixel masters):** Project/Library review files `wiki-v2-trading-card-pendant-of-ingwe-crisp-title-proof.png` (SHA-256 `7abf337607b666bdeead5dc18322cf40aac891434a96c23e372d3f22650198de`) and `wiki-v2-pendant-of-ingwe-crisp-title-comparison.png` (SHA-256 `1d609198c6d63918cbb2e6a50bada19f8a3f4ad4789ed999273f9374a2a58da0`). The context proof used historical card artwork only for the typography comparison; the title was also rendered on the registered blank Amulet class master. Both tests retained zero changed pixels outside the proposed title test region. This approval establishes the title typography and rendering treatment only; it does not approve a production title mask or replace the historical card or its class master.
 
-### Description typography — pending approval
+### Approved description typeface and crisp ink rendering
 
-The description font and its exact rendering settings (including size, weight, line spacing, tracking and ink) still require a separate matching proof and approval. The uploaded `wiki-angbandos.ttf` (AngbandOS Italic, version 1.000; SHA-256 `4aabb70bf7efe964cb558804fc0347d58d9c0c5cb5f53a6355c55d135159bde9`) is available for that test, but its description treatment is not approved by the title proof. All production masks, description settings and remaining class-master prerequisites continue to be enforced by the asset inheritance gate.
+Approved December 24, 2026, from the Pendant of Ingwë description-font comparison, preserving the previously approved title pixels. The following is the mandatory description typography for Master Variation #1.
+
+| Setting | Approved value |
+| --- | --- |
+| Typeface | AngbandOS Italic, version 1.000 |
+| Project source font | `wiki-angbandos.ttf` |
+| Font SHA-256 | `4aabb70bf7efe964cb558804fc0347d58d9c0c5cb5f53a6355c55d135159bde9` |
+| Native canvas | 1070 × 1470 px |
+| Description font size | 33 px |
+| Tracking | Font-native spacing and kerning; no added tracking |
+| Baseline-to-baseline line spacing | 40 px |
+| Alignment | Center each line independently using its font glyph bounding box; proof center X=535 px |
+| Vertical placement | Approved three-line proof: first line glyph bounding-box top Y=1230 px, subsequent drawing origins 40 px apart |
+| Base ink RGB | `#3A2B1B` (58, 43, 27), within the Master Color Standard's card-specific tonal authority |
+| Stroke edge and interior | Crisp antialiasing, gently reduced weight, restrained interior grain; no texture-driven opacity erosion or feathering |
+
+Use the exact uploaded TTF without changing the font or PSD. Preserve spelling, punctuation and accented characters; no AI-generated lettering. Maintain the approved font size, spacing, weight, ink and rendering treatment. The three-line inscription fixes the reference placement, not a blanket approval of alternative line counts or overflow handling; obtain approval for any fitting or layout policy needed for different description lengths. Never silently shrink, distort or truncate descriptions.
+
+**Deterministic reference rendering:** use the title reference environment and four-times supersampling; draw the description in the 33 px TTF at 132 px. At supersampled scale, center each line's glyph bounding box at X=2140, using a shared drawing origin `y = 4920 - firstLineBBox.top` plus 160 px per subsequent line, truncating drawing coordinates to integers as in the proof. Blend the original supersampled 8-bit glyph mask 50:50 with its 3×3 minimum-filtered version (gentler stroke reduction than the title). BOX downsample and normalize coverage to `a` in [0,1]. Sharpen coverage using `a = clip((a - 0.5) * 1.30 + 0.5, 0, 1)`.
+
+Derive the `detail` and `grain` fields exactly as in the approved title procedure (same full native canvas, seed, Gaussian filters and grain standard deviation). Compute the Euclidean distance transform `d` of pixels where `a > 0.5`. For descriptions use `w = clip((d - 0.6) / 1.2, 0.10, 1.0)`, `v = (detail * 1.9 + grain * 0.70) * w - (1 - w) * 6`, and `ink = clip([58,43,27] + v * [1,0.96,0.87], 0, 255)`. Composite onto the registered unlettered class-master description parchment as `round(master * (1-a) + ink * a)`, clamp to RGB byte range, and preserve every pixel for which coverage is zero. Grain modulates ink color only. Do not resample or sharpen the card artwork itself.
+
+**Acceptance gate:** verify font SHA-256, native geometry, line spacing and centering; inspect the actual description at native resolution and display size for sharp serifs, readable small letters, correct accents, no muddied strokes and appropriate sepia tone. Match the approved comparison and require zero pixel differences outside the approved description lettering mask. Preserve the already approved title, class lettering, illustration and all fixed artwork, as well as the original font and PSD source. Stop if a required production mask or another prerequisite is missing.
+
+**Approval evidence (not production pixel masters):** Project/Library review files `wiki-v2-trading-card-pendant-of-ingwe-description-font-proof.png` (SHA-256 `7d136763380df9eb73b77308e02d8b3c54d2604693d424cbabe15cdb549e81cc`) and `wiki-v2-pendant-of-ingwe-description-font-comparison.png` (SHA-256 `ba96e26e50070904207c1fdb6bd8164df2d4552f5046c1107135d2afad483f95`). The historical-card context proof and blank Amulet class-master test each have zero differences outside the proposed description test region X=[142,920), Y=[1224,1353) on the 1070 × 1470 canvas; the approved title remains pixel-identical to its approved proof. This region is test evidence, not an approved production mask. Title and description typography are now approved for Master Variation #1; production masks, remaining class-master and archive prerequisites, and any future text-fitting policy remain subject to the asset inheritance gate.
