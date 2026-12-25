@@ -16618,10 +16618,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Exceptionally large grizzly bear, realistic heavy shaggy fur, muscular shoulder hump, four clearly coherent legs, short round ears, standing peacefully at an angle, mouth closed."
       }
+    },
+    {
+      "title": "guardian naga",
+      "page_id": 5624,
+      "media_id": 9251,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-guardian-naga.png",
+      "master_commit": "bc96738694544ea2413f8392db508c53b5b55bd1",
+      "master_sha256": "8d2005f34f4b36d5ea144d10acc28bceaf2515fd1b61737da0f97cae9a0be8fe",
+      "master_blob": "c747359e165312910fd37074489246a1f2622b4c",
+      "width": 1258,
+      "height": 1323,
+      "alpha": "Removed 70 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A dignified guardian naga, huge coiled serpent with adult woman's humanoid torso, modest fully covered long-sleeved embroidered robe top and shawl; hands clasped, watchful regal posture, long scaly tail, no weapons or sexual emphasis."
+      }
+    },
+    {
+      "title": "hairy mold",
+      "page_id": 5544,
+      "media_id": 9250,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hairy-mold.png",
+      "master_commit": "bc96738694544ea2413f8392db508c53b5b55bd1",
+      "master_sha256": "1dd74b6be705e00f2221208342b739a214bc8edee2285052a60b593e2ec2f7bc",
+      "master_blob": "1c8815fedcbd1391a631f553d84ae6282c8cfe4e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1445 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single low compact tufted mound of extraordinary hairy mold, fine hairlike branching filaments standing upright and curling around compact spore bodies. No floor, no detached hairs."
+      }
+    },
+    {
+      "title": "half-orc",
+      "page_id": 5626,
+      "media_id": 9249,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-half-orc.png",
+      "master_commit": "bc96738694544ea2413f8392db508c53b5b55bd1",
+      "master_sha256": "015b835f5d686217d319c4f018045fe92bf5d4c968ebdf643c79ba9efd0e3b16",
+      "master_blob": "f8a5b1305e2d0a0fd4a0b45c81a801ad04bdac8b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 569 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A sturdy adult half-orc fantasy traveler, a mix of humanoid and orc features, small tusks, broad brow, wearing modest rough-spun belted cloak, trousers and boots; empty hands, at rest, no weapons."
+      }
+    },
+    {
+      "title": "hand druj",
+      "page_id": 6153,
+      "media_id": 9247,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hand-druj.png",
+      "master_commit": "bc96738694544ea2413f8392db508c53b5b55bd1",
+      "master_sha256": "cb2b21a73f6086212e0e8b552d45e729ce3c44d778031dd99a81c2cb40ff6e34",
+      "master_blob": "fbc88da2798044da8a9ba331d0c257c5ec58dd02",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 264 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single supernatural ghostly floating hand, five anatomically correct fingers gently curled, sculptural wispy tapered wrist end like gathered spectral mist, no blood, no injury, no visible cut, no detached vapor; no other body parts."
+      }
+    },
+    {
+      "title": "Harowen the Black Hand",
+      "page_id": 6133,
+      "media_id": 9252,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-harowen-the-black-hand.png",
+      "master_commit": "bc96738694544ea2413f8392db508c53b5b55bd1",
+      "master_sha256": "760b81c149a84f7319a7dc6874ff723da6efed753e887fd5665abcf7d580e1a3",
+      "master_blob": "133dc51a27d7b4a5c5dc8710447142a892221511",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 119 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only; Black Hand is a sobriquet, source does not identify physical coloration.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mysterious stealthy adult thief, fully clothed in layered medieval travel clothes, hooded cloak, leather gloves and boots, small unobtrusive belt pouch, calm standing pose, empty hands, no weapons, face partly visible."
+      }
+    },
+    {
+      "title": "hasty ent",
+      "page_id": 6138,
+      "media_id": 9248,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hasty-ent.png",
+      "master_commit": "bc96738694544ea2413f8392db508c53b5b55bd1",
+      "master_sha256": "e754d3856d97f0af6ee23aa64fa9276956a3cdaf6b0c90f52df9db4e2d9d0efc",
+      "master_blob": "56f2ef981f7b391a4753f1988fe1ca1d783d19ab",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1930 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A living sentient ancient woodland tree, recognizably tree-like trunk and twig limbs with bark-textured facial features, roots forming two broad feet in a lively walking stance, compact canopy, no ground, no detached leaves."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: guardian naga #5624, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: hellhound #6044, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -16709,16 +16823,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T11:02:48.101Z",
+    "verified_at": "2026-12-25T11:32:31.623Z",
     "pages": [
-      5290,
-      6069,
-      5628,
-      5345,
-      5540,
-      5687
+      5624,
+      5544,
+      5626,
+      6153,
+      6133,
+      6138
     ],
-    "art_commit": "cd344b1f59c75575383bfc1dac17ff1ae1a3a6ea",
+    "art_commit": "bc96738694544ea2413f8392db508c53b5b55bd1",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
