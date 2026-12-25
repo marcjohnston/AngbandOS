@@ -14820,10 +14820,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Great storm wyrm, ancient winged dragon standing at rest with head raised, sweeping wings partially extended, jagged crest and tightly contained small ornamental curls of storm air around the crest and shoulders. No lightning striking anything, no background."
       }
+    },
+    {
+      "title": "great swamp wyrm",
+      "page_id": 6209,
+      "media_id": 9222,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-swamp-wyrm.png",
+      "master_commit": "7bfbe164adb733d289a63f29bfe1f4e8419d9685",
+      "master_sha256": "528d54c6f9e7fe534f874b9a7113d642cef22446e7cc42dc7aea9e7ec6dfa7ea",
+      "master_blob": "99bb983c42dded3f2f15deabd3b955b0f264def5",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 225 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A vast swamp dragon, low heavy quadrupedal body, broad webbed wings tucked, crocodilian muzzle, irregular overlapping scutes and a few compact curls of foul vapor immediately around its nostrils; all limbs anatomically coherent."
+      }
+    },
+    {
+      "title": "great water elemental",
+      "page_id": 6191,
+      "media_id": 9217,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-water-elemental.png",
+      "master_commit": "7bfbe164adb733d289a63f29bfe1f4e8419d9685",
+      "master_sha256": "c2d19376cbb444456b10cc842684046c6b29a840abe1230fd599e38cf09612ee",
+      "master_blob": "683dde5c2317a9c03741f5cae6fd0f5e0f265472",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 219 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering animate mass of water curling like a cresting wave, flowing sheets of water suggested by closely spaced pencil contours; completely self-contained silhouette, no ocean or splash outside the figure."
+      }
+    },
+    {
+      "title": "great wyrm of annihilation",
+      "page_id": 6262,
+      "media_id": 9220,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-wyrm-of-annihilation.png",
+      "master_commit": "7bfbe164adb733d289a63f29bfe1f4e8419d9685",
+      "master_sha256": "b0b7ad0de3c66538b14cb66a2408dfc598f1f56809350df5f442259138b14086",
+      "master_blob": "c119d52c009556c5a1fa23a1c7565e9324daa34d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 643 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A distorted ancient dragon with hunched elongated neck, deep shadowed angular scales and ragged-looking but anatomically coherent wings; warped silhouette conveyed by the creature's own twisting contours, no detached shadow effects."
+      }
+    },
+    {
+      "title": "great wyrm of balance",
+      "page_id": 6268,
+      "media_id": 9221,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-wyrm-of-balance.png",
+      "master_commit": "7bfbe164adb733d289a63f29bfe1f4e8419d9685",
+      "master_sha256": "600884e7cfec0292e6545ff845e6fc9bea0f17cfc49c74c7d97a1e867cf5eeca",
+      "master_blob": "2bf98ff69d621c21f84f32759d3ac0397fb23ab6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 624 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Ancient dragon that defends cosmic balance, poised symmetrical frontal study with both wings arched in calm equilibrium, elegant horns, proportioned four legs and a curved tail."
+      }
+    },
+    {
+      "title": "great wyrm of chaos",
+      "page_id": 6223,
+      "media_id": 9219,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-wyrm-of-chaos.png",
+      "master_commit": "7bfbe164adb733d289a63f29bfe1f4e8419d9685",
+      "master_sha256": "5f11798a397a7ad147131687b7001c353e792a019e3e510b4d50fa73d24b5a7e",
+      "master_blob": "c849e07212f63efc2f51da15b081caa8d2ad8f30",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 748 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Colossal dragon whose form shifts with chaos, asymmetrical horns and layered irregular spines, twisting body and folded wings, distinct but plausible anatomy; no extra limbs or detached marks."
+      }
+    },
+    {
+      "title": "great wyrm of law",
+      "page_id": 6227,
+      "media_id": 9218,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-wyrm-of-law.png",
+      "master_commit": "7bfbe164adb733d289a63f29bfe1f4e8419d9685",
+      "master_sha256": "02ab8ac8002b0b6a3f3190b7be67f494e4aacf7cb14f0f5b344482def7ff328d",
+      "master_blob": "0707776df343dc15be38fa9d5e1a65c324fb6bf3",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 768 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Fierce intelligent dragon that seeks domination, upright stately four-legged stance, regal angular crown-like horns, disciplined rows of armor-like scales and tightly folded wings; deliberate watchful gaze."
+      }
     }
   ],
-  "updated": "2026-12-24",
-  "next_in_order": "Next: great swamp wyrm #6209, then great water elemental #6191, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "updated": "2026-12-25",
+  "next_in_order": "great wyrm of many colours (6272)",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -14911,24 +15025,24 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T04:33:19.873Z",
+    "verified_at": "2026-12-25T09:02:55.087Z",
     "pages": [
-      5937,
-      3022,
-      6158,
-      6216,
-      6210,
-      6207
+      6209,
+      6191,
+      6262,
+      6268,
+      6223,
+      6227
     ],
-    "art_commit": "c8fa8f5ed737bee97649af55b1c5ec2eace74da0",
+    "art_commit": "7bfbe164adb733d289a63f29bfe1f4e8419d9685",
     "standards_blobs": [
-      "7504159642114f906dc2073e4494b97c4f122b8b",
+      "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
-      "ad0542f0e284993a13e4bc9880cf7cb3447a52b6",
+      "2f12fa1e37c35223025b5d0017af509e50098632",
       "70dbb36272138f10175ef21548ece0f19cd4fb48",
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     ],
-    "index_blob": "747aa00c13d6a29e570a86d2d937c599d5f50501"
+    "index_blob": "ad69ac753d9906a8da54c7e2cc7640731dd8e25a"
   },
   "generation_holds": {
     "5733": {
