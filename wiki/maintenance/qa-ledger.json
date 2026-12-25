@@ -59,12 +59,12 @@
         "pages": [
           {
             "id": 1648,
-            "modified": "2026-12-24T20:50:34",
+            "modified": "2026-12-25T12:41:26",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "not_recorded",
-              "scope": "29 tracked chronology passages from December 24 revisions, including multi-window proof of concept; not a complete article approval",
-              "article_revision_sha256": "7e518b13c249514be189e4c254e17805b1e36cb1e463bf6029c6a6bd93b70c1f",
+              "scope": "30 tracked chronology passages, including December 24 revisions and the Colossal Cave Adventure screenshot; not a complete article approval",
+              "article_revision_sha256": "9a97d1979a380e155d46275bc724aa0554ecb75294c2496985e100bb4013ecb2",
               "passages": [
                 {
                   "passage_id": "1648:sangband",
@@ -442,6 +442,23 @@
                   "revision_sha256": "c9f6c653426bd4af710b2a682808c5ce524601c35ebbc44d74292461201dff8b",
                   "approved_sha256": null,
                   "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:colossal-cave-adventure",
+                  "heading": "1976–1977: Colossal Cave Adventure",
+                  "anchor": "colossal-cave-adventure",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#colossal-cave-adventure",
+                  "reason": "Added authentic original-version gameplay screenshot (2009 capture), documented attribution, source link and stable heading anchor; no prose or references field changed",
+                  "change_type": "added_screenshot",
+                  "status": "pending",
+                  "modified_site": "2026-12-25T12:41:26",
+                  "revision_sha256": "afeb5cdb6a6cacb9967399b59a8c8c855d00e7fc474418d15e71f55c91e32b3d",
+                  "previous_revision_sha256": "cff40ee915aeaf82e657c5b84be56740d5833e495b69e6da5223a3b72afef24e",
+                  "previous_article_revision_sha256": "7e518b13c249514be189e4c254e17805b1e36cb1e463bf6029c6a6bd93b70c1f",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "media_id": 9322,
+                  "source_url": "https://commons.wikimedia.org/wiki/File:ADVENT_--_Will_Crowthers_original_version.png"
                 }
               ]
             }
