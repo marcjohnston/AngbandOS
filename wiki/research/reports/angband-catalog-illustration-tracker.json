@@ -17816,10 +17816,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An eight-foot-long naturalistic white snake in a loose S-shaped coil, carefully articulated scales, entire body including tail, pale scales in graphite base for later tone."
       }
+    },
+    {
+      "title": "law drake",
+      "page_id": 5918,
+      "media_id": 9295,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-law-drake.png",
+      "master_commit": "03bc830344d72a3c216fd9d10216ae1f3b9b2527",
+      "master_sha256": "dd10bc39806c146de95857dcbe7e91c7d39cc95b45088b04eaaf63b8ac95e9a7",
+      "master_blob": "7aa0d2c70c48773fd69d8306470daf9582829727",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 537 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A cunning fantasy law drake, serpentine quadruped dragon with wings tucked, long curved neck and an intelligent, slightly amused expression, entire body."
+      }
+    },
+    {
+      "title": "lesser Balrog",
+      "page_id": 6078,
+      "media_id": 9297,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lesser-balrog.png",
+      "master_commit": "03bc830344d72a3c216fd9d10216ae1f3b9b2527",
+      "master_sha256": "1ac9f200c68239f148fa704200e545f360edcf61a5cbfbeec3ef7928e239e729",
+      "master_blob": "1e0f6524bdbaf50b44b144d2734365e5e99233f6",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1096 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Original fantasy bestiary design of a lesser Balrog, a large humanoid supernatural demon framed tightly by engraved flame shapes that emerge from its silhouette; no film likeness, no weapons, full body."
+      }
+    },
+    {
+      "title": "lesser titan",
+      "page_id": 6151,
+      "media_id": 9293,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lesser-titan.png",
+      "master_commit": "03bc830344d72a3c216fd9d10216ae1f3b9b2527",
+      "master_sha256": "ce3a089d69c8067951631705da7fc057de2c0622b7c475d9b52527ad8883f305",
+      "master_blob": "649d3d8ab40b3dbf40f867ac9d9f38111f7eaf30",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2449 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A giant humanoid lesser titan with strong classical proportions, simple woven tunic and sandals, relaxed standing pose, no weapons."
+      }
+    },
+    {
+      "title": "lich",
+      "page_id": 5932,
+      "media_id": 9296,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lich.png",
+      "master_commit": "03bc830344d72a3c216fd9d10216ae1f3b9b2527",
+      "master_sha256": "a9b1edf4de3a9313a1be4723148f8b3d392828ef45cc9fdbe2f6ce2f4448a595",
+      "master_blob": "f305a2127dd5713f68bb429e500a1bf8f0416e38",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 179 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A robed skeleton lich, medieval hooded cloth and skeletal face, quiet standing pose, fully covered body and no weapon, fine detailed pencil study."
+      }
+    },
+    {
+      "title": "light hound",
+      "page_id": 5623,
+      "media_id": 9294,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-light-hound.png",
+      "master_commit": "03bc830344d72a3c216fd9d10216ae1f3b9b2527",
+      "master_sha256": "c9e3b74638164814c2b4ecafeb315e71bd20dabf887e5a6c830f4c23bb1275c4",
+      "master_blob": "517130963937024802033a959fcade9812a152a6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 850 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A supernatural light hound, canine body rendered with light ivory tonal highlights and fine radiating pencil contours close to its silhouette, natural standing pose."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: law drake #5918, lemure #5505, lesser Balrog #6078, lesser titan #6151, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Lokkak, the Ogre Chieftain #5936; lord of Carn Dûm #6071; Lorgan, Chief of the Easterlings #5975; lost soul #5494; Lugdush, the Uruk #5748; Lungorthin, the Balrog of White Fire #6281, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -17907,16 +18002,15 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T15:02:39.526Z",
+    "verified_at": "2026-12-25T15:31:42.925Z",
     "pages": [
-      5403,
-      5379,
-      5500,
-      5406,
-      5413,
-      5293
+      5918,
+      6078,
+      6151,
+      5932,
+      5623
     ],
-    "art_commit": "c1eeb914988290c9c7cbc909d7f16bf20f48cc5b",
+    "art_commit": "03bc830344d72a3c216fd9d10216ae1f3b9b2527",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -17927,6 +18021,11 @@
     "index_blob": "ad69ac753d9906a8da54c7e2cc7640731dd8e25a"
   },
   "generation_holds": {
+    "5505": {
+      "title": "lemure",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-25T15:31:42.924Z"
+    },
     "5607": {
       "title": "killer brown beetle",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
