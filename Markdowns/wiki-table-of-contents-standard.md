@@ -32,7 +32,9 @@ A unified section covering the origins and evolution of Angband and the history 
 - **The Angband Community** — community history, collaboration and preservation, plus links to currently active forums, discussion groups and other community resources. Verify links periodically and distinguish inactive historical communities from active ones.
 - **Credits** — standalone article acknowledging creators, maintainers and contributors to Angband, AngbandOS and their predecessor projects, with verified attribution.
 - **The Archivist: An Interactive 3D Illustration** — interactive wizard prototype.
-- **The Scrawny Cat: An Interactive Wiki Creature** — experimental HTML creature engine test article; last chapter.
+- **The Scrawny Cat: An Interactive Wiki Creature** — experimental HTML creature engine test article.
+- **Trading Card Flip Demo** — interactive three-dimensional trading card prototype with rotation, zoom, and pan controls.
+- **Lenticular Trading Card Flip Demo** — interactive prototype exploring angle-dependent imagery across a variable number of trading card images; supersedes separate image-count-specific lenticular demos.
 
 
 Use dated milestones and primary-source references in historical coverage. Cross-reference variant articles rather than duplicating them.
