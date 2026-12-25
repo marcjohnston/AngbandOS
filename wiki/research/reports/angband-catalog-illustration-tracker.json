@@ -16732,10 +16732,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A living sentient ancient woodland tree, recognizably tree-like trunk and twig limbs with bark-textured facial features, roots forming two broad feet in a lively walking stance, compact canopy, no ground, no detached leaves."
       }
+    },
+    {
+      "title": "hellhound",
+      "page_id": 6044,
+      "media_id": 9253,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hellhound.png",
+      "master_commit": "200df0070fd90a549f4598bbb5b2e752a11b67c3",
+      "master_sha256": "60ac779f4127ba5dc15a40354d935773ef7855c7fbb409b9cce9dcacdfcf1c53",
+      "master_blob": "412fd0b6564d17c4b5a80d961b9ea01f697ffc55",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 299 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge wolf-like hellhound with clearly four legs, shaggy neck ruff and subtle impossibly hot fur suggested by charcoal shading; small tight flame curls immediately at nostrils, relaxed pose, no scenery."
+      }
+    },
+    {
+      "title": "hezrou",
+      "page_id": 6134,
+      "media_id": 9258,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hezrou.png",
+      "master_commit": "200df0070fd90a549f4598bbb5b2e752a11b67c3",
+      "master_sha256": "0439e3c8fd2743cd01c7365d5ba63ebc68ece2cf1db7ef535d6114645741d0e3",
+      "master_blob": "4e5aa3f6e064d6c0e279b15724bb724e15b53162",
+      "width": 1438,
+      "height": 1158,
+      "alpha": "Removed 244 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A hulking squat original fantasy demon with broad toadlike features, thick scaled hide, powerful clawed hands and feet, compact thick limbs, nonviolent resting posture with mouth closed; no weapons."
+      }
+    },
+    {
+      "title": "hill giant",
+      "page_id": 5776,
+      "media_id": 9254,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hill-giant.png",
+      "master_commit": "200df0070fd90a549f4598bbb5b2e752a11b67c3",
+      "master_sha256": "73a4738f086c4e274ccfabe0d26422c919c4dc0d99494c6ae6f226597109175a",
+      "master_blob": "bcb6067b2ebe9d1587c7e690d411321266efcd71",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 291 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering muscular hill giant, original humanoid figure wearing modest rugged sleeveless tunic, belt, trousers and sturdy shoes, standing upright, empty hands; emphasize height with body proportions, not scenery."
+      }
+    },
+    {
+      "title": "hill troll",
+      "page_id": 5938,
+      "media_id": 9255,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hill-troll.png",
+      "master_commit": "200df0070fd90a549f4598bbb5b2e752a11b67c3",
+      "master_sha256": "9e565c58933bad66faa06aa97c61cdb105e29da0883015d7360ccd2073ce17bd",
+      "master_blob": "15f0c22296f145f1b83ae1fe05b97a5bb9bc383a",
+      "width": 1206,
+      "height": 1380,
+      "alpha": "Removed 522 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A hulking fantasy hill troll with closely fitted armor-like scales covering broad shoulders and limbs, worn modest loincloth and rough boots; empty hands, calm standing posture, no weapons."
+      }
+    },
+    {
+      "title": "hippogriff",
+      "page_id": 5556,
+      "media_id": 9256,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hippogriff.png",
+      "master_commit": "200df0070fd90a549f4598bbb5b2e752a11b67c3",
+      "master_sha256": "a6bc8ab4ecd640d4bfc36bf06613ec1bf3c5f630f8a894a65912a9d68b7f058e",
+      "master_blob": "1ebcccd22930617bb7161b4be7fea6f3016a2ef4",
+      "width": 1539,
+      "height": 1083,
+      "alpha": "Removed 197 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A hippogriff with eagle head, broad feather wings and front taloned legs, horse hindquarters, two equine hind legs and long flowing horse tail, anatomically coherent four limbs, standing peacefully."
+      }
+    },
+    {
+      "title": "Hoarmurath of Dir",
+      "page_id": 6270,
+      "media_id": 9257,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hoarmurath-of-dir.png",
+      "master_commit": "200df0070fd90a549f4598bbb5b2e752a11b67c3",
+      "master_sha256": "c07e8f40da66eff0cb1c4fd043f5c11e7c50a6a16746483ea7e8d525154a6225",
+      "master_blob": "926b1df6966a72290b947f5bfb68be8bc305f866",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 113 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original ancient spectral sorcerer in richly layered hooded robes, face dark beneath hood, subtle aged northern embroidery, empty hands and upright calm pose, tattered hem with tightly contained contours; no weapons or cinematic likeness."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: hellhound #6044, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: homunculus #5630, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -16823,16 +16937,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T11:32:31.623Z",
+    "verified_at": "2026-12-25T12:03:32.180Z",
     "pages": [
-      5624,
-      5544,
-      5626,
-      6153,
-      6133,
-      6138
+      6044,
+      6134,
+      5776,
+      5938,
+      5556,
+      6270
     ],
-    "art_commit": "bc96738694544ea2413f8392db508c53b5b55bd1",
+    "art_commit": "200df0070fd90a549f4598bbb5b2e752a11b67c3",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
