@@ -14611,10 +14611,105 @@
         "method": "One original ImageGen illustration per page; palette and alpha validation on final PNG.",
         "prompt": "One original Angband bestiary illustration, nonviolent and completely unarmed, no conflict, full subject cleanly isolated on genuine transparent background. Hard pencil and dark charcoal Renaissance study with crisp short strokes, tight hatching, clear silhouette and fine monochrome detail in understated sepia. No floor, matte, background, text, borders, stray marks, digital fills or diffuse smudges. Clear margins, readable at 220 pixels. Subject: Gorlim, Betrayer of Barahir. Design: a wary, solemn adult traveler in plain worn layered clothes and a hooded cloak, full figure, clean-shaven lined face partly visible, both empty hands gathering cloak folds near chest in subdued pose."
       }
+    },
+    {
+      "title": "Gothmog, the High Captain of Balrogs",
+      "page_id": 6286,
+      "media_id": 9199,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gothmog-the-high-captain-of-balrogs.png",
+      "master_commit": "76649c9a37463587f15351576887388ceb8b6065",
+      "master_sha256": "b9388330fb6ee650f6cbd072f12a7ffb377dc1d1d4821f5c0bef9eef456822a0",
+      "master_blob": "56e6f3a7117b712060d70e322f8d12774343759e",
+      "width": 1159,
+      "height": 1436,
+      "alpha": "Transparent border confirmed; at least 18px clear padding. Exact reviewed master recovered and preserved.",
+      "palette": "Approved discrete base colors only; current whitelist rechecked.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Full-size and 220/590px parchment review passed Dec 20; exact hashes rechecked before install Dec 25.",
+      "generation": {
+        "method": "Original ImageGen illustration generated Dec 20, palette-validated and reviewed; exact pending master reused.",
+        "original_filename": "exec-cbc80812-b900-4180-b3cd-ff08a562b153.png"
+      }
+    },
+    {
+      "title": "grand master mystic",
+      "page_id": 6152,
+      "media_id": 9200,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grand-master-mystic.png",
+      "master_commit": "76649c9a37463587f15351576887388ceb8b6065",
+      "master_sha256": "46494a959b2577d21b297796c19b0d3ecfe744b40f9e19465bad2be61c3994b1",
+      "master_blob": "d4cd0fda40f84cc19c3b0ffc889bcddfdff5bc1c",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Transparent border confirmed; at least 18px clear padding. Exact reviewed master recovered and preserved.",
+      "palette": "Approved discrete base colors only; current whitelist rechecked.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Full-size and 220/590px parchment review passed Dec 20; exact hashes rechecked before install Dec 25.",
+      "generation": {
+        "method": "Original ImageGen illustration generated Dec 20, palette-validated and reviewed; exact pending master reused.",
+        "original_filename": "exec-a6eb1562-5dbc-4865-a27c-3a87a875594b.png"
+      }
+    },
+    {
+      "title": "grape jelly",
+      "page_id": 5561,
+      "media_id": 9201,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grape-jelly.png",
+      "master_commit": "76649c9a37463587f15351576887388ceb8b6065",
+      "master_sha256": "8b1eb2cacaf6f2fbd0be96327c1ce88ceae224a8e99942d8cf89c01482ed7b50",
+      "master_blob": "216601d7035382bced28afbafbe263081c7f7d68",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Transparent border confirmed; at least 18px clear padding. Exact reviewed master recovered and preserved.",
+      "palette": "Approved discrete base colors only; current whitelist rechecked.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Full-size and 220/590px parchment review passed Dec 20; exact hashes rechecked before install Dec 25.",
+      "generation": {
+        "method": "Original ImageGen illustration generated Dec 20, palette-validated and reviewed; exact pending master reused.",
+        "original_filename": "exec-5daf671d-5b39-481e-9ff0-e2692511d4e3.png"
+      }
+    },
+    {
+      "title": "grave wight",
+      "page_id": 5853,
+      "media_id": 9198,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grave-wight.png",
+      "master_commit": "76649c9a37463587f15351576887388ceb8b6065",
+      "master_sha256": "f9a8f8f7f627576c231e5d5ed49c5cc2881f35d3fc86bfe55d3fb92b805f173b",
+      "master_blob": "d76c1f7c2fe9298c306b719d693edfa9c3ea5dc8",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Transparent border confirmed; at least 18px clear padding. Exact reviewed master recovered and preserved.",
+      "palette": "Approved discrete base colors only; current whitelist rechecked.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Full-size and 220/590px parchment review passed Dec 20; exact hashes rechecked before install Dec 25.",
+      "generation": {
+        "method": "Original ImageGen illustration generated Dec 20, palette-validated and reviewed; exact pending master reused.",
+        "original_filename": "exec-6f192d11-7dd2-4ce9-a3b8-08d758e8e018.png"
+      }
+    },
+    {
+      "title": "great bile wyrm",
+      "page_id": 6220,
+      "media_id": 9202,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-bile-wyrm.png",
+      "master_commit": "76649c9a37463587f15351576887388ceb8b6065",
+      "master_sha256": "9bad2f462ded2e72f6c7589e1c939590685cf11f29f67a6ac893070ccde1a222",
+      "master_blob": "18365f9b502010b228b40f1d3c9ab0ac129c0fed",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Transparent border confirmed; at least 18px clear padding. Exact reviewed master recovered and preserved.",
+      "palette": "Approved discrete base colors only; current whitelist rechecked.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Full-size and 220/590px parchment review passed Dec 20; exact hashes rechecked before install Dec 25.",
+      "generation": {
+        "method": "Original ImageGen illustration generated Dec 20, palette-validated and reviewed; exact pending master reused.",
+        "original_filename": "exec-7562628f-b7a8-4885-9062-c1374ea64689.png"
+      }
     }
   ],
-  "updated": "2026-12-20",
-  "next_in_order": "Next: Gothmog, the High Captain of Balrogs #6286, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "updated": "2026-12-24",
+  "next_in_order": "Next: gravity hound #5937 (regenerate to correct extra limb), then great crystal drake #3022, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -14702,24 +14797,23 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-20T11:32:05.652Z",
+    "verified_at": "2026-12-25T03:58:52.665Z",
     "pages": [
-      6230,
-      5562,
-      5708,
-      5815,
-      6076,
-      6041
+      6286,
+      6152,
+      5561,
+      5853,
+      6220
     ],
-    "art_commit": "0bec79f742f0bb08f094b9b71c084c5168331469",
+    "art_commit": "76649c9a37463587f15351576887388ceb8b6065",
     "standards_blobs": [
-      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
-      "0b7c7eee215ebd1a852ee739036fae8407f16c65",
-      "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1",
+      "a41b15bf224d51b575fd340cdafa2a7ac7068c7f",
+      "2a186a1dd43d91cee4f39a7f8b7f1e10f9c298a0",
+      "0a358a5caaa1f82b59d96f7d0c2ae34196bed38c",
       "70dbb36272138f10175ef21548ece0f19cd4fb48",
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     ],
-    "index_blob": "c522d4fc128cb66899096940590eecae63975886"
+    "index_blob": "747aa00c13d6a29e570a86d2d937c599d5f50501"
   },
   "generation_holds": {
     "5733": {
