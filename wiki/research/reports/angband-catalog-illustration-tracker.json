@@ -21137,10 +21137,357 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A naturalistic four-foot centipede, loose U-shaped body with distinctly broad hard segmented back plates, one pair of legs per segment, long antennae and a slightly raised head, restrained graphite highlights for later scale green tint."
       }
+    },
+    {
+      "title": "metallic red centipede",
+      "page_id": 5378,
+      "media_id": 9358,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-metallic-red-centipede.png",
+      "master_commit": "bbe0d16a7a33853215324fc90b3c49a38b401b5a",
+      "master_sha256": "3dfbfb278685a7bd4cd7d6fd7e8439950dadea8bdd22be173eb3eafdd16c45ca",
+      "master_blob": "49c5ab157c3ca3cc9fbd9508f3817bff5af21785",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 349 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Traced dorsal shell plates and body, antennae and legs excluded; representative visible named region.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              256,
+              625
+            ],
+            [
+              268,
+              550
+            ],
+            [
+              331,
+              472
+            ],
+            [
+              409,
+              382
+            ],
+            [
+              511,
+              316
+            ],
+            [
+              607,
+              265
+            ],
+            [
+              713,
+              232
+            ],
+            [
+              800,
+              219
+            ],
+            [
+              890,
+              232
+            ],
+            [
+              977,
+              265
+            ],
+            [
+              1052,
+              292
+            ],
+            [
+              1128,
+              316
+            ],
+            [
+              1182,
+              307
+            ],
+            [
+              1203,
+              277
+            ],
+            [
+              1194,
+              223
+            ],
+            [
+              1197,
+              156
+            ],
+            [
+              1236,
+              108
+            ],
+            [
+              1305,
+              72
+            ],
+            [
+              1398,
+              48
+            ],
+            [
+              1488,
+              42
+            ],
+            [
+              1573,
+              48
+            ],
+            [
+              1651,
+              66
+            ],
+            [
+              1714,
+              105
+            ],
+            [
+              1744,
+              141
+            ],
+            [
+              1696,
+              108
+            ],
+            [
+              1654,
+              93
+            ],
+            [
+              1573,
+              87
+            ],
+            [
+              1497,
+              93
+            ],
+            [
+              1431,
+              114
+            ],
+            [
+              1383,
+              141
+            ],
+            [
+              1374,
+              189
+            ],
+            [
+              1380,
+              253
+            ],
+            [
+              1374,
+              316
+            ],
+            [
+              1350,
+              367
+            ],
+            [
+              1302,
+              409
+            ],
+            [
+              1239,
+              445
+            ],
+            [
+              1164,
+              463
+            ],
+            [
+              1097,
+              451
+            ],
+            [
+              1013,
+              439
+            ],
+            [
+              938,
+              412
+            ],
+            [
+              860,
+              397
+            ],
+            [
+              791,
+              391
+            ],
+            [
+              716,
+              403
+            ],
+            [
+              655,
+              427
+            ],
+            [
+              592,
+              463
+            ],
+            [
+              532,
+              508
+            ],
+            [
+              475,
+              568
+            ],
+            [
+              430,
+              640
+            ],
+            [
+              391,
+              680
+            ],
+            [
+              343,
+              704
+            ],
+            [
+              295,
+              695
+            ],
+            [
+              268,
+              664
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 67.8252–217.1862 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 218133,
+        "visible_region_pixels": 242357,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A naturalistic four-foot-long metallic red centipede, original sinuous curved posture, articulated overlapping shell plates, one pair of legs per body segment and two antennae, graphite base only for later red shell tint."
+      }
+    },
+    {
+      "title": "Mîm, Betrayer of Turin",
+      "page_id": 5813,
+      "media_id": 9360,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mim-betrayer-of-turin.png",
+      "master_commit": "bbe0d16a7a33853215324fc90b3c49a38b401b5a",
+      "master_sha256": "9c2a10bcffa8d0fa29e542fdaacddbcdbbfbd0d58e405e4f0dabde5ceeb79192",
+      "master_blob": "efa73880d6d65d35e42fa64dec0cb4a74d810446",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 210 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Mîm, the Betrayer of Turin: original elderly fantasy Petty-Dwarf sorcerer, compact body, sweeping beard, heavy worn robes with discreet geometric embroidery, wizened stern expression, standing calmly."
+      }
+    },
+    {
+      "title": "mind flayer",
+      "page_id": 5827,
+      "media_id": 9361,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mind-flayer.png",
+      "master_commit": "bbe0d16a7a33853215324fc90b3c49a38b401b5a",
+      "master_sha256": "1af3b5ec4e68542377e99db26ee78183f5e1d854ea6aedc28edb68385400c845",
+      "master_blob": "7b0c1dbc41cc882c9dbb6b867fce7172d8d40c49",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 150 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mind flayer, original eerie alien humanoid with a squidlike face and four short hanging facial tentacles, flowing academic-looking robes, hands relaxed and visible, full body."
+      }
+    },
+    {
+      "title": "minotaur",
+      "page_id": 6013,
+      "media_id": 9357,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-minotaur.png",
+      "master_commit": "bbe0d16a7a33853215324fc90b3c49a38b401b5a",
+      "master_sha256": "cce21da20ace436c2d19865908dddd671fd50f9bdf2398b72aa653c8a6fb8ad7",
+      "master_blob": "a9043112c7e8b229af0693d1d6e1f18ef681b448",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 285 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mythical minotaur combining an adult humanoid body with the head and horns of a bull, plain wrapped cloth tunic and belt, powerful hooved legs and relaxed standing posture."
+      }
+    },
+    {
+      "title": "Mirkwood spider",
+      "page_id": 5735,
+      "media_id": 9359,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mirkwood-spider.png",
+      "master_commit": "bbe0d16a7a33853215324fc90b3c49a38b401b5a",
+      "master_sha256": "b83a91aebe27197be9ed77900a1162054e48fe39afe07a9ce6fe136bba555bbf",
+      "master_blob": "d9a1438b970b4f596251e2c567b00434a81f1669",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4769 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large Mirkwood spider, original naturalistic arachnid with eight articulated legs, slightly raised rounded abdomen, small eyes, entire spider isolated, no web, calm position."
+      }
+    },
+    {
+      "title": "mithril golem",
+      "page_id": 5846,
+      "media_id": 9356,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mithril-golem.png",
+      "master_commit": "bbe0d16a7a33853215324fc90b3c49a38b401b5a",
+      "master_sha256": "71682d753a08ef1571746ddcd78564e52a490338a952204869bf63a29bfa5192",
+      "master_blob": "42211cc1e3a9a3057d49bcd517b59a95c20c61a9",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 517 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mithril golem, an original animated humanoid statue made from overlapping silverlike metallic plates, intricate engraved joints and sturdy sculptural proportions, neutral graphite highlights, entirely visible."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: metallic red centipede #5378, Mîm, Betrayer of Turin #5813, mind flayer #5827, minotaur #6013, Mirkwood spider #5735, mithril golem #5846, then moaning spirit #5572; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: moaning spirit #5572, Morgoth, Lord of Darkness #6288, mountain troll #5984, Mughash the Kobold Lord #5496, multi-hued hound #6057, mûmak #5939, then mummified chieftain #5988; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -21228,17 +21575,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T19:01:28.395Z",
+    "verified_at": "2026-12-25T19:32:20.903Z",
     "pages": [
-      5999,
-      5200,
-      6280,
-      5906,
-      5368,
-      5306
+      5378,
+      5813,
+      5827,
+      6013,
+      5735,
+      5846
     ],
-    "art_commit": "a9aa6b7986c197584736c08fb08422369284ce35",
-    "pinned_standards_commit": "06d70d68c9c4a45362a14d53da63894e28822377",
+    "art_commit": "bbe0d16a7a33853215324fc90b3c49a38b401b5a",
+    "pinned_standards_commit": "8b6587c7f590ff2dfeffd0247044fbd0f39dbf00",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
