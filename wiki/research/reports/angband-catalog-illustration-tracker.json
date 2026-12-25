@@ -18483,10 +18483,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Lungorthin, the Balrog of White Fire: an immense original fantastical horned humanoid with richly engraved dark skin and tall tightly contoured streams of pale flame framing its whole figure. No existing movie likeness, neutral drawing with clearly separated flame regions for later subtle white tint."
       }
+    },
+    {
+      "title": "lurker",
+      "page_id": 5620,
+      "media_id": 9304,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lurker.png",
+      "master_commit": "c65409e6af829a043500eb267ee349832dc1ce80",
+      "master_sha256": "c7495e17c76ebb7e41727ef17a3789fda362283857cba34f2f68e6bbcc36e060",
+      "master_blob": "61fdff4d43be0ef3c5bfadfe03496a27486dd957",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 100 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantastical lurking dungeon floor mimic, original flattened manta-like creature with rough stone-textured irregular top and subtly visible folded body edges, at rest, entire shape with no surrounding dungeon floor."
+      }
+    },
+    {
+      "title": "Maeglin, the Traitor of Gondolin",
+      "page_id": 6267,
+      "media_id": 9305,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maeglin-the-traitor-of-gondolin.png",
+      "master_commit": "c65409e6af829a043500eb267ee349832dc1ce80",
+      "master_sha256": "8874748680f3b052df262e9c6d5b18ec6f3b920856bf6674465ad128dad2cb8f",
+      "master_blob": "fe71fe4c0cf87f291cdc4a692c40a4235ca4b110",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 90 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Maeglin, the Traitor of Gondolin, original adult male fantasy elf with fine angular features, pointed ears, dark long hair and plain finely engraved medieval armor beneath cloak, standing with folded hands; no film likeness."
+      }
+    },
+    {
+      "title": "mage",
+      "page_id": 5830,
+      "media_id": 9306,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mage.png",
+      "master_commit": "c65409e6af829a043500eb267ee349832dc1ce80",
+      "master_sha256": "3985661471fed094abdc7ca26ee9a15542e1fde96ba3aed9cb3d6aa0c0eb68e9",
+      "master_blob": "eb0c13fb4524cb377d6ff55c57ea727cfbfffd7b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 308 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A medieval fantasy mage with notably large broad-brimmed pointed hat, long layered cloth robes, gentle thoughtful expression and small scholarly leather pouch, full body standing pose."
+      }
+    },
+    {
+      "title": "magic mushroom patch",
+      "page_id": 5622,
+      "media_id": 9307,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-magic-mushroom-patch.png",
+      "master_commit": "c65409e6af829a043500eb267ee349832dc1ce80",
+      "master_sha256": "63a89f8db66bc938f9e77bfa3fc440f55d9694bef410069ea01c3f6fc585028e",
+      "master_blob": "ce1f880698eeacba3e3a5d8a2ad105f36d1abe2c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 163 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small cluster of mushrooms with varied round caps and short stems, delicate botanical engravings and a subtly luminous impression from light highlights, isolated complete cluster without soil or scene."
+      }
+    },
+    {
+      "title": "magma elemental",
+      "page_id": 5981,
+      "media_id": 9308,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-magma-elemental.png",
+      "master_commit": "c65409e6af829a043500eb267ee349832dc1ce80",
+      "master_sha256": "46c957bb4ecc8cf7a13052d9ee9c6ec0bef54b43919d96c96f5cf108cd0353e8",
+      "master_blob": "cb92d39639ad1d3bfa88ddc8d95c8b374714152e",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 391 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering magma elemental, original humanoid figure formed from fractured dark volcanic stone and pale molten channels, broad arms and legs, quiet standing pose, light conveyed through graphite value only."
+      }
+    },
+    {
+      "title": "Maia",
+      "page_id": 5925,
+      "media_id": 9309,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-maia.png",
+      "master_commit": "c65409e6af829a043500eb267ee349832dc1ce80",
+      "master_sha256": "996868e2896bbaaf0d28e389bc1902dbd2c5235542ebc322a893cfd66c0842cb",
+      "master_blob": "0c3b90c33fce3770e8bc6b3cea01d6b14c82aa72",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 536 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A luminous humanlike Maia, original ethereal fantasy being with simple flowing robes, radiant face and delicate fine light pencil contours around silhouette, dignified standing posture."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: lurker #5620, Maeglin, the Traitor of Gondolin #6267, mage #5830, magic mushroom patch #5622, magma elemental #5981, Maia #5925, then Maia of Aulë #6162 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Maia of Aulë #6162, Maia of Mandos #6049, Maia of Manwë #6211, Maia of Nienna #6050, Maia #6136 continuation (check actual title), then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -18574,16 +18688,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T16:03:48.846Z",
+    "verified_at": "2026-12-25T16:35:07.223Z",
     "pages": [
-      5936,
-      6071,
-      5975,
-      5494,
-      5748,
-      6281
+      5620,
+      6267,
+      5830,
+      5622,
+      5981,
+      5925
     ],
-    "art_commit": "8f75edfc94f1b21f05b7d88ced494719cbd91b35",
+    "art_commit": "c65409e6af829a043500eb267ee349832dc1ce80",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
