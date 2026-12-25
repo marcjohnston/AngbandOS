@@ -15534,10 +15534,571 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large pulsing jelly monster, a single smooth rounded squat dome of gelatinous organic material with softly folded ripples, dark interior contour lines, no human face, no limbs, no scenery, no gore."
       }
+    },
+    {
+      "title": "green mold",
+      "page_id": 5504,
+      "media_id": 9236,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-mold.png",
+      "master_commit": "042afbc356c7317e653b9d47581a671e19fc3cf2",
+      "master_sha256": "7fe1ad64d08adb03ac1dfd5af531fabc7790f458652550a15c2004168e99229b",
+      "master_blob": "f4b0c1f819825b2659358398e9623684fb6bbb42",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 653 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Visible named creature tissue only, background excluded and dark graphite detail retained.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 90.1782–223.6808 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 771100,
+        "visible_region_pixels": 856773,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: One small isolated colony of green mold, distinctive fan-shaped spreading patch of finely branched fuzzy filaments, knobbly spore clusters and crisp edge, not a mushroom, no floor or ground beyond the colony."
+      }
+    },
+    {
+      "title": "green naga",
+      "page_id": 5408,
+      "media_id": 9237,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-naga.png",
+      "master_commit": "042afbc356c7317e653b9d47581a671e19fc3cf2",
+      "master_sha256": "d8f946751ad6f8d9ecaca2e9900cba211567cb37b8454e6870d9fcb00cdb5638",
+      "master_blob": "2424e77ac614bd7bd9fde7e79e2f48b09f41411d",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 159 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Approximate exposed naga skin and serpent scales only; human clothing and hair neutral.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              489,
+              149
+            ],
+            [
+              510,
+              131
+            ],
+            [
+              542,
+              99
+            ],
+            [
+              567,
+              76
+            ],
+            [
+              624,
+              64
+            ],
+            [
+              647,
+              89
+            ],
+            [
+              649,
+              119
+            ],
+            [
+              640,
+              160
+            ],
+            [
+              649,
+              178
+            ],
+            [
+              640,
+              197
+            ],
+            [
+              624,
+              215
+            ],
+            [
+              592,
+              238
+            ],
+            [
+              601,
+              258
+            ],
+            [
+              615,
+              290
+            ],
+            [
+              574,
+              320
+            ],
+            [
+              542,
+              345
+            ],
+            [
+              480,
+              359
+            ],
+            [
+              487,
+              316
+            ],
+            [
+              489,
+              261
+            ],
+            [
+              501,
+              222
+            ],
+            [
+              491,
+              188
+            ]
+          ],
+          [
+            [
+              391,
+              754
+            ],
+            [
+              407,
+              741
+            ],
+            [
+              439,
+              754
+            ],
+            [
+              450,
+              777
+            ],
+            [
+              469,
+              784
+            ],
+            [
+              491,
+              770
+            ],
+            [
+              544,
+              766
+            ],
+            [
+              571,
+              779
+            ],
+            [
+              592,
+              802
+            ],
+            [
+              571,
+              834
+            ],
+            [
+              542,
+              843
+            ],
+            [
+              512,
+              857
+            ],
+            [
+              485,
+              868
+            ],
+            [
+              448,
+              866
+            ],
+            [
+              423,
+              850
+            ],
+            [
+              412,
+              821
+            ],
+            [
+              398,
+              798
+            ]
+          ],
+          [
+            [
+              274,
+              855
+            ],
+            [
+              240,
+              900
+            ],
+            [
+              185,
+              878
+            ],
+            [
+              151,
+              900
+            ],
+            [
+              112,
+              942
+            ],
+            [
+              41,
+              983
+            ],
+            [
+              0,
+              1044
+            ],
+            [
+              0,
+              1179
+            ],
+            [
+              48,
+              1245
+            ],
+            [
+              144,
+              1293
+            ],
+            [
+              348,
+              1314
+            ],
+            [
+              656,
+              1314
+            ],
+            [
+              914,
+              1312
+            ],
+            [
+              1118,
+              1275
+            ],
+            [
+              1204,
+              1161
+            ],
+            [
+              1211,
+              1022
+            ],
+            [
+              1150,
+              921
+            ],
+            [
+              974,
+              841
+            ],
+            [
+              951,
+              880
+            ],
+            [
+              1001,
+              932
+            ],
+            [
+              1042,
+              960
+            ],
+            [
+              1083,
+              1015
+            ],
+            [
+              1102,
+              1058
+            ],
+            [
+              1076,
+              1095
+            ],
+            [
+              987,
+              1095
+            ],
+            [
+              983,
+              996
+            ],
+            [
+              939,
+              930
+            ],
+            [
+              896,
+              891
+            ],
+            [
+              814,
+              868
+            ],
+            [
+              729,
+              866
+            ],
+            [
+              722,
+              841
+            ],
+            [
+              661,
+              843
+            ],
+            [
+              578,
+              852
+            ],
+            [
+              558,
+              907
+            ],
+            [
+              496,
+              891
+            ],
+            [
+              437,
+              873
+            ],
+            [
+              416,
+              862
+            ],
+            [
+              361,
+              866
+            ],
+            [
+              309,
+              857
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 79.1730–214.1100 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 429665,
+        "visible_region_pixels": 477402,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Mythic naga with a long serpent body and a woman's adult humanoid upper torso, modest fully covered simple fabric wrap top, covered shoulders, coiled lower tail and exposed scaly outer serpent skin, calm at rest, empty hands, no weapon, no sexual emphasis. Clearly separate garment and skin for scoped tint."
+      }
+    },
+    {
+      "title": "green ooze",
+      "page_id": 5366,
+      "media_id": 9239,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-ooze.png",
+      "master_commit": "042afbc356c7317e653b9d47581a671e19fc3cf2",
+      "master_sha256": "ad5793ca2f9c419e89d6f2af23337b285cc6e587e0f2c940a7f9d84ef953247d",
+      "master_blob": "efae77927459d7a8348c2f1091069c8481759517",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 474 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Visible named creature tissue only, background excluded and dark graphite detail retained.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 74.4682–227.7530 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 579072,
+        "visible_region_pixels": 643403,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A shapeless flowing low mound of sticky ooze, uneven trailing lobes and stringy drips joined to the main shape, no eyes, no limbs, no puddle detached, crisp silhouette."
+      }
+    },
+    {
+      "title": "green worm mass",
+      "page_id": 5350,
+      "media_id": 9235,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-green-worm-mass.png",
+      "master_commit": "042afbc356c7317e653b9d47581a671e19fc3cf2",
+      "master_sha256": "67c0c0db81c78c82eb419d22a095b1871051267c92a9f6518f30dd442ce51e3c",
+      "master_blob": "f3ccd12cfdadc97152abae133de83d8f38849553",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 230 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Green tint.",
+      "color_exception": {
+        "word": "Green",
+        "swatches": [
+          "#DADEC0",
+          "#C9D3AD",
+          "#BAC59A",
+          "#A3B284",
+          "#8E9F70",
+          "#77885C",
+          "#60744E",
+          "#4C5D41",
+          "#3B4833"
+        ],
+        "scope": "Visible named creature tissue only, background excluded and dark graphite detail retained.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 57.1690–224.3146 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 694628,
+        "visible_region_pixels": 771784,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small self-contained tangled mound of many thick segmented earthworm-like creatures, gently intertwined, no other objects, no gore, complete compact pile."
+      }
+    },
+    {
+      "title": "grey icky thing",
+      "page_id": 5415,
+      "media_id": 9240,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grey-icky-thing.png",
+      "master_commit": "042afbc356c7317e653b9d47581a671e19fc3cf2",
+      "master_sha256": "7e367f1577e89c6f7edc5d9a9e852ae0c56c34300e4dc735f91fc94fe47a6f07",
+      "master_blob": "b24558a25a737f7bd149bfb363ff70f7566dc47c",
+      "width": 1788,
+      "height": 933,
+      "alpha": "Removed 161 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Grey tint.",
+      "color_exception": {
+        "word": "Grey",
+        "swatches": [
+          "#DFDFDF",
+          "#C9C9C9",
+          "#B1B1B1",
+          "#9A9A9A",
+          "#838383",
+          "#6C6C6C",
+          "#575757",
+          "#444444",
+          "#363636"
+        ],
+        "scope": "Visible named creature tissue only, background excluded and dark graphite detail retained.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 84.8841–216.0980 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 819666,
+        "visible_region_pixels": 910740,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A squat unusual slimy fantasy creature, flattened body with a round slug-like head and small crest of lumpy knobs, short blunt tentacles and small dark eyes, resting on its body, compact profile; no separate slime or floor."
+      }
+    },
+    {
+      "title": "grey mold",
+      "page_id": 5287,
+      "media_id": 9238,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-grey-mold.png",
+      "master_commit": "042afbc356c7317e653b9d47581a671e19fc3cf2",
+      "master_sha256": "d1c9483c9f01451b3ac628292366638544528d5aa5c73c267ba409c0258d9030",
+      "master_blob": "35f1c8b7f13b02d6fc1b3c24266a060bcece6520",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 292 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches outside scoped Grey tint.",
+      "color_exception": {
+        "word": "Grey",
+        "swatches": [
+          "#DFDFDF",
+          "#C9C9C9",
+          "#B1B1B1",
+          "#9A9A9A",
+          "#838383",
+          "#6C6C6C",
+          "#575757",
+          "#444444",
+          "#363636"
+        ],
+        "scope": "Visible named creature tissue only, background excluded and dark graphite detail retained.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 83.5444–223.5296 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 527622,
+        "visible_region_pixels": 586236,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in this underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small gray mold colony, rounded uneven cluster of dry feathery mycelium patches and granular tiny spores, no mushrooms, no scenery or surface beneath it, silhouette compact."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: green mold #5504, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: grey mushroom patch #5290, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -15625,16 +16186,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T10:03:31.289Z",
+    "verified_at": "2026-12-25T10:32:47.559Z",
     "pages": [
-      6217,
-      6198,
-      5834,
-      5407,
-      5493,
-      5412
+      5504,
+      5408,
+      5366,
+      5350,
+      5415,
+      5287
     ],
-    "art_commit": "2f55fb128d72aea3d6beff8b06901bea8bd8bdbd",
+    "art_commit": "042afbc356c7317e653b9d47581a671e19fc3cf2",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
