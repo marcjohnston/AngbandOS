@@ -17264,10 +17264,403 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous beetle with six anatomically coherent legs, two antennae and shimmering ridged shell indicated by finely patterned alternate graphite hatch density, curved metallic-looking shell edges, no literal color, no other effects."
       }
+    },
+    {
+      "title": "killer red beetle",
+      "page_id": 5781,
+      "media_id": 9286,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-killer-red-beetle.png",
+      "master_commit": "36275a46b8fccb7599b885e10513b45b4b524543",
+      "master_sha256": "6469fa1069047d0cdf1d9550a22fa36beb70f83c51d89fdab65b9346a82aab3a",
+      "master_blob": "a1e45d8335214a1f9ae1fd6fd389eb10ac4ef1bb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3313 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Approximate visible carapace and pronotum only; head, legs, antennae and mandibles neutral.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              102,
+              294
+            ],
+            [
+              110,
+              211
+            ],
+            [
+              192,
+              126
+            ],
+            [
+              278,
+              67
+            ],
+            [
+              422,
+              35
+            ],
+            [
+              581,
+              19
+            ],
+            [
+              723,
+              38
+            ],
+            [
+              835,
+              102
+            ],
+            [
+              872,
+              171
+            ],
+            [
+              909,
+              166
+            ],
+            [
+              965,
+              182
+            ],
+            [
+              1021,
+              222
+            ],
+            [
+              1066,
+              296
+            ],
+            [
+              1117,
+              411
+            ],
+            [
+              1120,
+              446
+            ],
+            [
+              1069,
+              451
+            ],
+            [
+              1008,
+              422
+            ],
+            [
+              955,
+              440
+            ],
+            [
+              899,
+              502
+            ],
+            [
+              864,
+              542
+            ],
+            [
+              808,
+              571
+            ],
+            [
+              741,
+              547
+            ],
+            [
+              672,
+              520
+            ],
+            [
+              611,
+              467
+            ],
+            [
+              568,
+              483
+            ],
+            [
+              451,
+              512
+            ],
+            [
+              323,
+              504
+            ],
+            [
+              203,
+              456
+            ],
+            [
+              134,
+              400
+            ],
+            [
+              97,
+              347
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 69.7978–226.3896 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 341920,
+        "visible_region_pixels": 379912,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large distinct fantasy red beetle, broad oval carapace with segmented ridged pronotum, six anatomically coherent legs, two antennae and small closed mandibles; natural resting pose."
+      }
+    },
+    {
+      "title": "killer slicer beetle",
+      "page_id": 5852,
+      "media_id": 9283,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-killer-slicer-beetle.png",
+      "master_commit": "36275a46b8fccb7599b885e10513b45b4b524543",
+      "master_sha256": "b4782596eccaab21c52e8f013e70af6d845def59e3a874bc9346189bb8aad9dd",
+      "master_blob": "16bf60d9e4bebfe96e3db628599824e3912f1966",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 1139 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A unique fantasy slicer beetle, elongated narrow oval hard carapace, distinctive angular serrated mandibles closed at rest, six jointed legs and paired antennae, no attack."
+      }
+    },
+    {
+      "title": "killer stag beetle",
+      "page_id": 5756,
+      "media_id": 9285,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-killer-stag-beetle.png",
+      "master_commit": "36275a46b8fccb7599b885e10513b45b4b524543",
+      "master_sha256": "ec11bed34ad574a83be60508f4413eaf156f402c0c1341899060bd1812cd74fa",
+      "master_blob": "de80087c7e968e56bccea9e89174eeef29755b91",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 578 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous stag beetle with impressive paired antler-like mandibles and robust segmented body, six anatomically correct legs and two small clubbed antennae, standing at rest."
+      }
+    },
+    {
+      "title": "killer white beetle",
+      "page_id": 6058,
+      "media_id": 9284,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-killer-white-beetle.png",
+      "master_commit": "36275a46b8fccb7599b885e10513b45b4b524543",
+      "master_sha256": "497f14e738bd9e2a9e3df30904434c64e81b2e79e5c3b2a91bd13ecd5eece98d",
+      "master_blob": "2153ef207a33fd4c19fa2b6edeb91575fc0b671f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3174 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Approximate visible carapace and pronotum only; head, legs, antennae and mandibles neutral.",
+        "excluded_polygons_native": [],
+        "mask_polygons_native": [
+          [
+            [
+              169,
+              390
+            ],
+            [
+              184,
+              304
+            ],
+            [
+              246,
+              222
+            ],
+            [
+              336,
+              155
+            ],
+            [
+              456,
+              123
+            ],
+            [
+              571,
+              113
+            ],
+            [
+              696,
+              129
+            ],
+            [
+              827,
+              166
+            ],
+            [
+              923,
+              206
+            ],
+            [
+              970,
+              275
+            ],
+            [
+              1024,
+              280
+            ],
+            [
+              1090,
+              336
+            ],
+            [
+              1136,
+              414
+            ],
+            [
+              1125,
+              467
+            ],
+            [
+              1066,
+              475
+            ],
+            [
+              1010,
+              515
+            ],
+            [
+              978,
+              587
+            ],
+            [
+              947,
+              603
+            ],
+            [
+              843,
+              576
+            ],
+            [
+              765,
+              536
+            ],
+            [
+              728,
+              488
+            ],
+            [
+              675,
+              510
+            ],
+            [
+              584,
+              536
+            ],
+            [
+              454,
+              536
+            ],
+            [
+              334,
+              510
+            ],
+            [
+              246,
+              459
+            ],
+            [
+              187,
+              438
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha and recorded geometry; exclude darkest ~10% by source luminance; interval 147.4550–251.9238 stretched across the chosen exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 283244,
+        "visible_region_pixels": 314699,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A distinctive pale white beetle, smooth pearly oval carapace with fine graphite hatching, six anatomically plausible legs, closed mandibles, paired antennae, compact resting stance. No extra effects."
+      }
+    },
+    {
+      "title": "king cobra",
+      "page_id": 5517,
+      "media_id": 9281,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-king-cobra.png",
+      "master_commit": "36275a46b8fccb7599b885e10513b45b4b524543",
+      "master_sha256": "60280a822fa999d87706e24dca86105e9008c45e801b76d80fe247856ad350fd",
+      "master_blob": "81171363561769b7cc476ef4e50cb10761c41852",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 295 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A naturally coiled king cobra, long tapering serpentine body with raised head and expanded hood, mouth closed, anatomically accurate scale pattern, at rest."
+      }
+    },
+    {
+      "title": "kobold",
+      "page_id": 5302,
+      "media_id": 9282,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-kobold.png",
+      "master_commit": "36275a46b8fccb7599b885e10513b45b4b524543",
+      "master_sha256": "b28cbbbb228340c1aec3e97f64a469e9af5401933cf8c4df5326e235dac91d44",
+      "master_blob": "c1d311d95639f33a11e3c3b1d0c72599f6f87eba",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 340 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small adult fantasy dog-headed humanoid wearing modest simple rough woven tunic, belt, trousers and rugged boots, short pointed ears, canine muzzle and small tail, hands empty, at rest, no weapon."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: killer red beetle #5781, then continue Monsters in current TOC order. Preserve earlier holds; Khîm #5769 and killer brown beetle #5607 remain unillustrated.",
+  "next_in_order": "Next: kobold archer #5403, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -17355,14 +17748,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T13:59:44.077Z",
+    "verified_at": "2026-12-25T14:33:32.848Z",
     "pages": [
-      6043,
-      6274,
-      5812,
-      5983
+      5781,
+      5852,
+      5756,
+      6058,
+      5517,
+      5302
     ],
-    "art_commit": "731cb315b41fb88034a7b20b65359407a7e48299",
+    "art_commit": "36275a46b8fccb7599b885e10513b45b4b524543",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
