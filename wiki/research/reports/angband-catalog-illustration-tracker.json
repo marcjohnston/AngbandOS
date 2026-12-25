@@ -22107,10 +22107,145 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A skeletal fantasy horse standing in profile, anatomically coherent bones, pale glints in eye sockets, antique natural history study, no blood or injury."
       }
+    },
+    {
+      "title": "nightcrawler",
+      "page_id": 6206,
+      "media_id": 9393,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nightcrawler.png",
+      "master_commit": "f47df5874ac2f0a8568d42096513d7094c2dd487",
+      "master_sha256": "2f872738dacfc0d09df4f8fffce9ab2ddeced441ed5581126aba8eb34b7d4aed",
+      "master_blob": "effc11e1176dc95fad515cb62572212a5d4b393e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 235 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous dark segmented subterranean worm, thick curving body, rough overlapping leathery ridges, open circular mouth with tiny ring of teeth, neutral specimen pose."
+      }
+    },
+    {
+      "title": "nightwalker",
+      "page_id": 6221,
+      "media_id": 9388,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nightwalker.png",
+      "master_commit": "f47df5874ac2f0a8568d42096513d7094c2dd487",
+      "master_sha256": "7fa40e3b13cd4aa6571e373f57e76559fa5e87c833f9bdc4d44e68653d3fa4fa",
+      "master_blob": "73e6aa86ff855e26db0175da2a9e5be1fc58b903",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 241 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering mysterious dark humanoid figure with long limbs and angular shoulders, deep shadow obscuring facial features, draped ragged cloth, full figure standing upright, no weapons."
+      }
+    },
+    {
+      "title": "nightwing",
+      "page_id": 6165,
+      "media_id": 9390,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nightwing.png",
+      "master_commit": "f47df5874ac2f0a8568d42096513d7094c2dd487",
+      "master_sha256": "58d60315f6d71b010bd59081aa7003ebf157cf8745311f264c661963f11937dd",
+      "master_blob": "4096872b6deb50e364028fb91c6fc60084c9829c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1583 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A spectral undead winged creature, skeletal batlike anatomy and wispy leathery wings, intact and stylized, full silhouette at rest, no visible wounds."
+      }
+    },
+    {
+      "title": "nruling",
+      "page_id": 5777,
+      "media_id": 9389,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nruling.png",
+      "master_commit": "f47df5874ac2f0a8568d42096513d7094c2dd487",
+      "master_sha256": "6d1b06b1c379e67f9c323823d1e402ea3ba9b98e8ba7374c800588c8f0782cac",
+      "master_blob": "8c58f7942575528244369ad000065c7387c4ace3",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4054 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Three small fantastical dancing flame sprites, their forms shaped like flickering sparks with little impish faces, simple neutral graphite and sepia flames, no objects or weapons."
+      }
+    },
+    {
+      "title": "ochre jelly",
+      "page_id": 5606,
+      "media_id": 9392,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ochre-jelly.png",
+      "master_commit": "f47df5874ac2f0a8568d42096513d7094c2dd487",
+      "master_sha256": "951b643e6cfb60de718f82da1fd0332699b2525c1e73a812bba235d33b065e36",
+      "master_blob": "9324124b12b564a2af15b80b8872b68f0d1601d6",
+      "width": 1708,
+      "height": 977,
+      "alpha": "Removed 243 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Ochre tint.",
+      "color_exception": {
+        "word": "Ochre",
+        "swatches": [
+          "#F1E6CB",
+          "#E7D5AD",
+          "#DBBE8A",
+          "#C3A268",
+          "#A98950",
+          "#90713E",
+          "#75582F",
+          "#5D4628",
+          "#493720"
+        ],
+        "scope": "The entire jelly body is the named ochre material; transparent exterior excluded.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 116.1960–230.4562 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 730844,
+        "visible_region_pixels": 812043,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted sepia and graphite with a subtle ochre tint only on named jelly material. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An ochre-colored amorphous jelly creature, low rounded translucent gelatin mound with rippled lobes and a subtly highlighted muted ochre tint across the jelly material itself, detailed pencil shading."
+      }
+    },
+    {
+      "title": "ogre",
+      "page_id": 5609,
+      "media_id": 9391,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ogre.png",
+      "master_commit": "f47df5874ac2f0a8568d42096513d7094c2dd487",
+      "master_sha256": "87c98c3ebad37e9d19897492dc44f5334598d4aef260df124fba1cfb850731cf",
+      "master_blob": "deb8a0ca7b4cc0ce65443654bccc3a30532fc020",
+      "width": 1184,
+      "height": 1406,
+      "alpha": "Removed 314 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small giant ogre, thickset broad shoulders, rugged facial features and simple worn hide clothing, standing with hands at sides."
+      }
     }
   ],
   "updated": "2026-12-25",
-  "next_in_order": "Next: nightcrawler #6206, nightwalker #6221, nightwing #6165, nruling #5777, ochre jelly #5606, ogre #5609; then ogre chieftain #5851 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: ogre chieftain #5851, ogre mage #5905, ogre shaman #5821, old forest tree #5554, Old Man Willow #5707, olog #5964; then Omarax, the Eye Tyrant #6222 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -22198,17 +22333,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T21:30:37.699Z",
+    "verified_at": "2026-12-25T22:01:52.968Z",
     "pages": [
-      6145,
-      5817,
-      5904,
-      5982,
-      5497,
-      6000
+      6206,
+      6221,
+      6165,
+      5777,
+      5606,
+      5609
     ],
-    "art_commit": "7649e99c1e14fab6d5b398d50812fb5532f22280",
-    "pinned_standards_commit": "36a7b925cd0238ffcecd0dfd6e2791f15936a1bc",
+    "art_commit": "f47df5874ac2f0a8568d42096513d7094c2dd487",
+    "pinned_standards_commit": "5cac12af9dd4e250e25b849ab69af592915f3917",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
