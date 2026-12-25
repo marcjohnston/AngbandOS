@@ -448,24 +448,24 @@
           },
           {
             "id": 1645,
-            "modified": "2026-12-24T22:36:48",
+            "modified": "2026-12-24T22:39:07",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "not_recorded",
-              "scope": "New AI and MCP vision passage only; earlier article revisions remain subject to final article-level QA.",
-              "article_revision_sha256": "1e4d4adc31b8d733da8d1c5505b67111bd1a9779fc285d8f99b94e93f1e52119",
-              "standards_revision": "390115ad90c53a6039cab0e9a030e769e1b31e81",
+              "scope": "AI vision passage only, covering smarter monsters, MCP integration and the new Borg; earlier article revisions remain subject to final article-level QA.",
+              "article_revision_sha256": "ce52b20cfafb1a1173339c232ce150d70cf8008cf9ca2e49ccdde67446f00cc6",
+              "standards_revision": "04d8bf4602450563148ec25b99563519f2c51531",
               "passages": [
                 {
                   "passage_id": "1645:artificial-intelligence-and-mcp",
                   "heading": "Artificial intelligence and MCP",
                   "anchor": "artificial-intelligence-and-mcp",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1645&preview=true#artificial-intelligence-and-mcp",
-                  "reason": "Add owner-requested AI integration and MCP server vision, describing potential capabilities as future goals.",
-                  "change_type": "added_passage",
+                  "reason": "Owner clarified AI vision: smarter monsters, AI integration via MCP and a new Borg.",
+                  "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-24T22:36:48",
-                  "revision_sha256": "dd43ba1ac43b951de635e448c116599c5f1b6b7d83bcca38fe2e95a81ebbaf80",
+                  "modified_site": "2026-12-24T22:39:07",
+                  "revision_sha256": "d556584da3aa3063ca581891f4a58ee901d10e55d17d8daa6ea36d55f9995c87",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
