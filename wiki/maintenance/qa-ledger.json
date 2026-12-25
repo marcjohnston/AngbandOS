@@ -59,12 +59,12 @@
         "pages": [
           {
             "id": 1648,
-            "modified": "2026-12-24T20:23:30",
+            "modified": "2026-12-24T20:40:12",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "not_recorded",
-              "scope": "22 changes from the December 24 variant and AngbandOS revision; not a complete article approval",
-              "article_revision_sha256": "5aa5dff51ebbbd5cafbca475422c9c443bcd5fe9f3d4b785099559e71af4c79f",
+              "scope": "26 changes from the December 24 variant, AngbandOS, Angband Live, Watch Mode, Web Chat, and leaderboard revisions; not a complete article approval",
+              "article_revision_sha256": "620da07568498ae755df4a1c9ccdb9b1a90fd92bdfe906d4ec1cec50d0def1b4",
               "passages": [
                 {
                   "passage_id": "1648:sangband",
@@ -349,6 +349,58 @@
                   "status": "pending",
                   "modified_site": "2026-12-24T20:23:30",
                   "revision_sha256": "afe90f2e502cc26ddbedd68155629a9cfae6718a91bb9f1e3bf06bba829b31ab",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:angband-live",
+                  "heading": "May 2017: Gwarl Creates Angband Live",
+                  "anchor": "angband-live",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#angband-live",
+                  "reason": "Credit Gwarl and kt for Angband Live and its community influence",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:40:12",
+                  "revision_sha256": "42bf1fce3e2a659b2c77f541baea8ab7e262b2217c8336c79e4fc1e526ef2d16",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:watch-mode",
+                  "heading": "October 2022: Watch Mode",
+                  "anchor": "watch-mode",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#watch-mode",
+                  "reason": "Credit Watch Mode inspiration from Gwarl’s site",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:40:12",
+                  "revision_sha256": "00e9d13dc22ecba9247fb30485a50d138f57a2d29ecae2d30805670b1e99d8cf",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:web-chat",
+                  "heading": "October 2022: Web Chat",
+                  "anchor": "web-chat",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#web-chat",
+                  "reason": "Credit Web Chat inspiration from Gwarl’s site",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:40:12",
+                  "revision_sha256": "fa4e3477c895c64c0899075b1f26cdc6b60f769253a97ca32f272a80e226be10",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:restoring-the-leaderboard",
+                  "heading": "Future Directions: Restoring the Leaderboard",
+                  "anchor": "restoring-the-leaderboard",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#restoring-the-leaderboard",
+                  "reason": "Document proposed historical ladder recovery and shared SQL/API leaderboard",
+                  "change_type": "added_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:40:12",
+                  "revision_sha256": "77d4b4abd91c5bec93e76b2056459bdcf9d9091b56439d66d31e305cc282ce4a",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
