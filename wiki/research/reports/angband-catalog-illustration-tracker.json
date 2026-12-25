@@ -14706,10 +14706,124 @@
         "method": "Original ImageGen illustration generated Dec 20, palette-validated and reviewed; exact pending master reused.",
         "original_filename": "exec-7562628f-b7a8-4885-9062-c1374ea64689.png"
       }
+    },
+    {
+      "title": "gravity hound",
+      "page_id": 5937,
+      "media_id": 9204,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gravity-hound.png",
+      "master_commit": "c8fa8f5ed737bee97649af55b1c5ec2eace74da0",
+      "master_sha256": "97d2e42b654726d27a3f2845a6a4a6b1d11d8b06180733ff08abc10ec46b67ab",
+      "master_blob": "9d789277f982b417356065ffc22d281bc78b038e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 430 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Gravity hound, unusual canine with subtle curved fur marks suggesting distorted weight. Exactly four legs, anatomically correct canine, two forelegs and two hindlegs, all paws coherent. Side profile standing quietly with tail following a smooth curve; no duplicates or fifth leg."
+      }
+    },
+    {
+      "title": "great crystal drake",
+      "page_id": 3022,
+      "media_id": 9207,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-crystal-drake.png",
+      "master_commit": "c8fa8f5ed737bee97649af55b1c5ec2eace74da0",
+      "master_sha256": "e60b1933c58d4f764f3cfbd57cafaf198f0e4832314d579ba0b4c7d256926195",
+      "master_blob": "453bf5796a3b1beb067b16609354282d38ddbe84",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 944 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Great crystal drake, a stately immense four-legged winged dragon with complex faceted crystalline scales, cut stone textures and angular horns, folded wings, a curved tail. Resting side three-quarter view."
+      }
+    },
+    {
+      "title": "great earth elemental",
+      "page_id": 6158,
+      "media_id": 9205,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-earth-elemental.png",
+      "master_commit": "c8fa8f5ed737bee97649af55b1c5ec2eace74da0",
+      "master_sha256": "5819212f532f69c3e5b0436bb8ccc337f5d583876198bc42c8a8a3a9250de31d",
+      "master_blob": "5e4252def95c880d41fd0240458bdc17d3fc424e",
+      "width": 1208,
+      "height": 1378,
+      "alpha": "Removed 158 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Great earth elemental, massive humanoid form made of natural layered rock and earthen plates, no clothing or tools; standing calmly with two arms and two feet, rock crevices and compact mineral textures."
+      }
+    },
+    {
+      "title": "great hell wyrm",
+      "page_id": 6216,
+      "media_id": 9209,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-hell-wyrm.png",
+      "master_commit": "c8fa8f5ed737bee97649af55b1c5ec2eace74da0",
+      "master_sha256": "8bdab56e402d82b6e5b378391c49e0dd66ca6148ff11b44a229f51efc80aa1a7",
+      "master_blob": "9c30eabd1e7a762ff9690afe05c759c6793281f3",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 207 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Great hell wyrm, huge horned ancient dragon crouched in repose with wings folded back, dark rugged scales, a curled tail and small tightly confined stylized flames rising from its shoulders. No emitted fire or attacking pose."
+      }
+    },
+    {
+      "title": "great ice wyrm",
+      "page_id": 6210,
+      "media_id": 9206,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-ice-wyrm.png",
+      "master_commit": "c8fa8f5ed737bee97649af55b1c5ec2eace74da0",
+      "master_sha256": "bd498a3147a210c2343f642413cf3aa640baba1be9e5e06dffd43a91b8472588",
+      "master_blob": "4ca9427f1c0a2b13b0fb1e3587c9e97aebb0665e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 434 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Great ice wyrm, immense cold-dwelling winged dragon reclining with folded wings, icy ridges on spine, frost patterned scales and crystalline horn tips. Frost depicted in monochrome, not blue. Distinct elegant long-necked silhouette."
+      }
+    },
+    {
+      "title": "great storm wyrm",
+      "page_id": 6207,
+      "media_id": 9208,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-storm-wyrm.png",
+      "master_commit": "c8fa8f5ed737bee97649af55b1c5ec2eace74da0",
+      "master_sha256": "fcbc80f002bb57e381ca6833dfd2cae9d904cfc26c03458c42100fec2d4611ae",
+      "master_blob": "e242c500dfc39d0a2ae763401e868607137d7aad",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 673 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Great storm wyrm, ancient winged dragon standing at rest with head raised, sweeping wings partially extended, jagged crest and tightly contained small ornamental curls of storm air around the crest and shoulders. No lightning striking anything, no background."
+      }
     }
   ],
   "updated": "2026-12-24",
-  "next_in_order": "Next: gravity hound #5937 (regenerate to correct extra limb), then great crystal drake #3022, then continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: great swamp wyrm #6209, then great water elemental #6191, then continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -14797,19 +14911,20 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T03:58:52.665Z",
+    "verified_at": "2026-12-25T04:33:19.873Z",
     "pages": [
-      6286,
-      6152,
-      5561,
-      5853,
-      6220
+      5937,
+      3022,
+      6158,
+      6216,
+      6210,
+      6207
     ],
-    "art_commit": "76649c9a37463587f15351576887388ceb8b6065",
+    "art_commit": "c8fa8f5ed737bee97649af55b1c5ec2eace74da0",
     "standards_blobs": [
-      "a41b15bf224d51b575fd340cdafa2a7ac7068c7f",
-      "2a186a1dd43d91cee4f39a7f8b7f1e10f9c298a0",
-      "0a358a5caaa1f82b59d96f7d0c2ae34196bed38c",
+      "7504159642114f906dc2073e4494b97c4f122b8b",
+      "1f94ac08fc482ec6e0e897824ab7835e557de314",
+      "ad0542f0e284993a13e4bc9880cf7cb3447a52b6",
       "70dbb36272138f10175ef21548ece0f19cd4fb48",
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     ],
