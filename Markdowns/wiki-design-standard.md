@@ -148,4 +148,36 @@ In the Angband Catalog class lists, replace the hollow bullet for a verified fix
 
 ## Trading card typography — Master Variation #1
 
-The approved Pendant of Ingwë title and description are the visual typography reference. Use a traditional serif italic with moderate stroke contrast, bold title and medium-to-semibold description, centered in the existing regions with master-specific dark sepia ink. The thin, high-contrast Noto Serif Display Italic ESP treatment is rejected. Establish and approve the exact font family, font files/version, weights, pixel sizes, line spacing, tracking and ink color once per master variation before further production. Do not substitute fonts or vary these settings per card without approval; define any necessary long-title fitting policy separately. Exact font identity cannot be established from the raster reference alone and remains pending a matching proof. Preserve inherited class lettering and all fixed artwork under the [asset inheritance gate](wiki-asset-namespace-standard.md#trading-card-asset-inheritance--mandatory-production-gate).
+The original Pendant of Ingwë is the historical visual reference for title and description typography. Use a traditional serif italic with moderate stroke contrast, bold title and medium-to-semibold description, centered in their existing regions with master-specific dark sepia ink. The thin, high-contrast Noto Serif Display Italic ESP treatment is rejected. Preserve inherited class lettering and all fixed artwork under the [asset inheritance gate](wiki-asset-namespace-standard.md#trading-card-asset-inheritance--mandatory-production-gate).
+
+### Approved title typeface and crisp ink rendering
+
+Approved December 24, 2026, from the revised Pendant of Ingwë crisp-title comparison. This is the mandatory title-rendering guardrail for Master Variation #1, not a modification to the typeface or PSD glyph source.
+
+| Setting | Approved value |
+| --- | --- |
+| Typeface | AngbandOS Title, Bold Italic, version 1.000 |
+| Project source font | `wiki-angbandos-title.ttf` |
+| Font SHA-256 | `5b93419953a249323a21e7ff02134386612c9ff7c2cc24c1b9e76f5645bb4c50` |
+| Native canvas | 1070 × 1470 px |
+| Title font size | 76 px |
+| Tracking | Font-native spacing and kerning; no added tracking |
+| Alignment | Horizontally centered; proof center X=535 px, top glyph bounding-box placement Y=271 px |
+| Text lines | One line; no wrapping or additional line spacing |
+| Base ink RGB | `#44321F` (68, 50, 31), within the [Master Color Standard's card-specific tonal authority](wiki-color-standard.md#trading-cards--master-variation-1) |
+| Stroke edge | Crisp, smooth antialiasing with subtle dark contour; no texture-driven opacity erosion, feathering or blur |
+| Interior | Fine textured sepia ink derived from the approved master parchment; reduce the texture near the letter boundary |
+
+Use the exact uploaded TTF, including its accented glyphs, without editing the TTF or PSD. Do not substitute a font or change the type size, tracking, ink, edge or texture treatment per card. Do not ask an image generator to draw text. Titles that cannot fit require an approved long-title fitting policy; never silently stretch, compress, truncate or resize the lettering.
+
+**Deterministic reference rendering:** render the single-line glyph mask with the uploaded TTF at 4× native resolution (304 px). Center using the font's glyph bounding box at the approved title location, with the proof's top bounding-box position at Y=271 px. Apply a 5×5 minimum filter to the supersampled mask (slight stroke reduction), then BOX downsample to native resolution. Normalize coverage to `a` in [0,1] and sharpen using `a = clip((a - 0.5) * 1.45 + 0.5, 0, 1)`. No global sharpening or resampling of the artwork is permitted.
+
+For the approved texture, derive the detail field from the unlettered class master red channel `R`: `detail = R - GaussianFilter(R, sigma=2.0)`. Generate a deterministic standard-normal grain array over the full native canvas using NumPy default_rng seed 219, apply GaussianFilter at sigma 0.65, and scale to standard deviation 13. Compute the Euclidean distance transform `d` inside pixels where `a > 0.5`, then `w = clip((d - 0.8) / 1.8, 0.10, 1.0)`. The sepia ink variation is `v = (detail * 2.65 + grain) * w - (1 - w) * 10`; ink is `clip([68,50,31] + v * [1,0.96,0.87], 0, 255)`. Use the alpha mask only for coverage: composite against the class master as `round(master * (1-a) + ink * a)`, clamped to RGB byte range. Grain modifies ink color, not glyph opacity. Reference environment: Pillow 13.0.0 / FreeType 2.14.3, NumPy 2.3.5 and SciPy 1.17.0 (Gaussian filters use the default reflect boundary mode). Verify fidelity if the rendering environment changes.
+
+**Acceptance gate:** verify the exact font hash, native dimensions, placement and legibility at native and card display sizes. Inspect fine serifs, curves, counters and diacritics for crisp edges, visible but restrained interior grain, and no softened or mottled contours. Compare the output with the approved crisp-title proof; the previous less-crisp treatment is rejected. Require zero RGB/alpha changes outside the approved title lettering mask when assembling from a class master. Preserve the original TTF, PSD, fixed artwork and all other card layers. Stop on a missing font, mask or other prerequisite; a visually similar title is not a substitute.
+
+**Approval evidence (not production pixel masters):** Project/Library review files `wiki-v2-trading-card-pendant-of-ingwe-crisp-title-proof.png` (SHA-256 `7abf337607b666bdeead5dc18322cf40aac891434a96c23e372d3f22650198de`) and `wiki-v2-pendant-of-ingwe-crisp-title-comparison.png` (SHA-256 `1d609198c6d63918cbb2e6a50bada19f8a3f4ad4789ed999273f9374a2a58da0`). The context proof used historical card artwork only for the typography comparison; the title was also rendered on the registered blank Amulet class master. Both tests retained zero changed pixels outside the proposed title test region. This approval establishes the title typography and rendering treatment only; it does not approve a production title mask or replace the historical card or its class master.
+
+### Description typography — pending approval
+
+The description font and its exact rendering settings (including size, weight, line spacing, tracking and ink) still require a separate matching proof and approval. The uploaded `wiki-angbandos.ttf` (AngbandOS Italic, version 1.000; SHA-256 `4aabb70bf7efe964cb558804fc0347d58d9c0c5cb5f53a6355c55d135159bde9`) is available for that test, but its description treatment is not approved by the title proof. All production masks, description settings and remaining class-master prerequisites continue to be enforced by the asset inheritance gate.
