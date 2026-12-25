@@ -59,12 +59,12 @@
         "pages": [
           {
             "id": 1648,
-            "modified": "2026-12-24T20:40:12",
+            "modified": "2026-12-24T20:46:12",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "not_recorded",
-              "scope": "26 changes from the December 24 variant, AngbandOS, Angband Live, Watch Mode, Web Chat, and leaderboard revisions; not a complete article approval",
-              "article_revision_sha256": "620da07568498ae755df4a1c9ccdb9b1a90fd92bdfe906d4ec1cec50d0def1b4",
+              "scope": "27 tracked passages from December 24 variant, AngbandOS, Angband Live, Watch Mode, Web Chat, storage-driver, and leaderboard revisions; not a complete article approval",
+              "article_revision_sha256": "9670407933a6adec34e4e9f374c3fe1bdabbe33fe73d73194fa1f6aa4f233ce9",
               "passages": [
                 {
                   "passage_id": "1648:sangband",
@@ -370,11 +370,11 @@
                   "heading": "October 2022: Watch Mode",
                   "anchor": "watch-mode",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#watch-mode",
-                  "reason": "Credit Watch Mode inspiration from Gwarl’s site",
+                  "reason": "Credit Watch Mode inspiration from Gwarl’s site; Record Johnston’s game redraw for newly arriving spectators, and distinguish historical Angband.live capability",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-24T20:40:12",
-                  "revision_sha256": "00e9d13dc22ecba9247fb30485a50d138f57a2d29ecae2d30805670b1e99d8cf",
+                  "modified_site": "2026-12-24T20:46:12",
+                  "revision_sha256": "5f20bdfe45ec862dd7c2e5342193304b54bc35021f471bc345bd6449beee7f4a",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -383,11 +383,11 @@
                   "heading": "October 2022: Web Chat",
                   "anchor": "web-chat",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#web-chat",
-                  "reason": "Credit Web Chat inspiration from Gwarl’s site",
+                  "reason": "Credit Web Chat inspiration from Gwarl’s site; Remove operational chat details and retain historical community milestone and Gwarl attribution",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-24T20:40:12",
-                  "revision_sha256": "fa4e3477c895c64c0899075b1f26cdc6b60f769253a97ca32f272a80e226be10",
+                  "modified_site": "2026-12-24T20:46:12",
+                  "revision_sha256": "b56848552074bbd719207e3add6de5c43b2d0c56a08bb9a8ce645c293d7fe9dc",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -401,6 +401,19 @@
                   "status": "pending",
                   "modified_site": "2026-12-24T20:40:12",
                   "revision_sha256": "77d4b4abd91c5bec93e76b2056459bdcf9d9091b56439d66d31e305cc282ce4a",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1648:mysql-persistence-drivers",
+                  "heading": "February 2023: MySQL Persistence Drivers",
+                  "anchor": "mysql-persistence-drivers",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1648&preview=true#mysql-persistence-drivers",
+                  "reason": "Clarify that interchangeable persistent storage was and remains intended to enable Linux web hosting",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-24T20:46:12",
+                  "revision_sha256": "124be181b66bfa080577a185b5d68c22324d2ada65d399f4a2f9035a0aad1411",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
