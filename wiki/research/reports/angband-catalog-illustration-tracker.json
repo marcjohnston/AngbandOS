@@ -26326,10 +26326,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A hulking shaggy snow-dwelling troll, long pale textured fur represented by pale sepia highlights, powerful broad clawed hands hanging relaxed, no snow scene or color added."
       }
+    },
+    {
+      "title": "soldier",
+      "page_id": 5305,
+      "media_id": 9529,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-soldier.png",
+      "master_commit": "aaca3d57beddd94f22dd044adc8b53067d9d9ea2",
+      "master_sha256": "7d8d37e9024bc588622c49f92dc06de55af656e369caae1edf420a16505b21de",
+      "master_blob": "a221b473a4220adb0bb8e300f0f71a37a31340c8",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 167 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A tough inexperienced medieval foot soldier in simple worn leather and metal armor, standing at ease, empty hands."
+      }
+    },
+    {
+      "title": "soldier ant",
+      "page_id": 5300,
+      "media_id": 9532,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-soldier-ant.png",
+      "master_commit": "aaca3d57beddd94f22dd044adc8b53067d9d9ea2",
+      "master_sha256": "65bd18b02a1845cc2148a8a7b7bbb84116634cf198d15b4e14dae4a0d181e74b",
+      "master_blob": "32100c326465ba621f52e5ffc0ec3414c05d9a18",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1346 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A large naturalistic soldier ant with strong mandibles, six legs and articulated antennae, whole body in three-quarter view."
+      }
+    },
+    {
+      "title": "sorcerer",
+      "page_id": 6009,
+      "media_id": 9533,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-sorcerer.png",
+      "master_commit": "aaca3d57beddd94f22dd044adc8b53067d9d9ea2",
+      "master_sha256": "60cbf1fca9d6b83b27c545d80587cd284ce061a4f752899936830f17a15570af",
+      "master_blob": "b706fa83dee7d31238d2332b8c2fd4de5618bbbc",
+      "width": 1122,
+      "height": 1484,
+      "alpha": "Removed 345 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A mysterious robed adult sorcerer, layered pointed hood and flowing robes suggesting swift movement, standing in a poised quiet stance."
+      }
+    },
+    {
+      "title": "southron archer",
+      "page_id": 5998,
+      "media_id": 9531,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-southron-archer.png",
+      "master_commit": "aaca3d57beddd94f22dd044adc8b53067d9d9ea2",
+      "master_sha256": "ededd941b0b2f5fdf978786f592b40444dfbe6b2258761b5db2eec91dbe649d8",
+      "master_blob": "ca8595c188b3df2211b7de41bdc3d06b0ec77bd8",
+      "width": 1233,
+      "height": 1350,
+      "alpha": "Removed 672 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A fantasy desert archer from a southern realm, in layered cloth and leather with a small serpent emblem, bow slung loosely across the back, resting peacefully."
+      }
+    },
+    {
+      "title": "southron assassin",
+      "page_id": 5903,
+      "media_id": 9530,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-southron-assassin.png",
+      "master_commit": "aaca3d57beddd94f22dd044adc8b53067d9d9ea2",
+      "master_sha256": "cc765f56ff6fcf32dc06681500d772785eae3a40ba69d3bae9be0b7d3ce85061",
+      "master_blob": "9baea025ada0770c8e721a06507c1259c889466d",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 377 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A fantasy southern realm adult in lightweight layered travel cloth, fitted hood and practical boots, swift agile posture, empty hands, no weapon or combat."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: soldier; soldier ant; sorcerer; southron archer; southron assassin; spectator; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: spectre #5980, spider of Gorgoroth #6169, spirit naga #5822, spirit troll #6005, spotted jelly #5573, spotted mushroom patch #5369; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -26417,17 +26512,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T06:01:12.225Z",
+    "verified_at": "2026-12-26T06:30:24.304Z",
     "pages": [
-      5295,
-      6168,
-      5353,
-      5969,
-      5425,
-      5828
+      5305,
+      5300,
+      6009,
+      5998,
+      5903
     ],
-    "art_commit": "d7303d45145f158948ca8dd9b9692889bfcd4200",
-    "pinned_standards_commit": "f408a77c6a36b1d7d61a1af4956680b20a1dddb2",
+    "art_commit": "aaca3d57beddd94f22dd044adc8b53067d9d9ea2",
+    "pinned_standards_commit": "62fcbdeec802156a0e7d01d1502e757def1a6b24",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -26457,6 +26551,11 @@
       "title": "Khîm, Son of Mîm",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T13:59:44.076Z"
+    },
+    "5832": {
+      "title": "spectator",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T06:30:24.303Z"
     },
     "5905": {
       "title": "ogre mage",
