@@ -32237,10 +32237,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original mushroom specimen with a tall angular cap and dramatically curled, pointed rim, intricate radial gills, slightly twisted stem, botanical study, no scenery."
       }
+    },
+    {
+      "title": "Mushroom of Turbulence",
+      "page_id": 3777,
+      "media_id": 9655,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-turbulence.png",
+      "master_commit": "6969a5d72878e432d463bad82afd249205281f99",
+      "master_sha256": "5cb58328034f2e3d207ee4528bb278eab4b110d28f744982917fd5e1df51c589",
+      "master_blob": "a243673d7857c835048e35b9d4df5b171cab81a5",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 427 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original mushroom specimen with an undulating cap whose edges swirl gently into a spiral, natural irregular twisting stalk, fine radial hatching and gills, botanical study without ground."
+      }
+    },
+    {
+      "title": "Mushroom of Vigor",
+      "page_id": 3772,
+      "media_id": 9657,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-vigor.png",
+      "master_commit": "6969a5d72878e432d463bad82afd249205281f99",
+      "master_sha256": "30552631337f7c16647e269b2dac7f12ff220bccaf70befc3a4dcf6e71d76214",
+      "master_blob": "8280018cb065d3fa7f42199f269220bc1f7e4714",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 109 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original stout vigorous mushroom specimen with a robust thick stalk and broad rounded cap, subtle surface ridges, clean natural-history botanical study, no ground."
+      }
+    },
+    {
+      "title": "Nature Books",
+      "page_id": 2683,
+      "media_id": 9658,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nature-books.png",
+      "master_commit": "6969a5d72878e432d463bad82afd249205281f99",
+      "master_sha256": "3b579ae86bb7a81ea4177abc889a57b7833686d26538ad15b8a20e6bbb837363",
+      "master_blob": "0e8b129f54265dd2dfcaf470be7721d364a1c72e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 96 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original group of two old medieval nature magic books, one upright closed with embossed leaves and acorn ornament, one open with pages carrying tiny botanical ink studies but no readable words; compact composition, no ground, no decorative frame."
+      }
+    },
+    {
+      "title": "Creature Dominion",
+      "page_id": 3987,
+      "media_id": 9659,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-creature-dominion.png",
+      "master_commit": "6969a5d72878e432d463bad82afd249205281f99",
+      "master_sha256": "0281883ed8709e4a2327214803cddbb13fc1c6af7b9211b656a1ba263cb86735",
+      "master_blob": "0183fe74b693b08ae0f6a96c7336e68f8fefd087",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 56 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single closed ornate medieval druidic spellbook, angled three-quarter front view, leather binding with an embossed emblem of a stag, bird and wolf grouped as a small cover motif, metal corner fittings, no lettering; full book only."
+      }
+    },
+    {
+      "title": "Gifts of Nature",
+      "page_id": 3988,
+      "media_id": 9660,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-gifts-of-nature.png",
+      "master_commit": "6969a5d72878e432d463bad82afd249205281f99",
+      "master_sha256": "cd36a13fd9c836c6def219a78ea214a8c9038fc5dcb7dbbba8e78253150e0cc7",
+      "master_blob": "b68df0abd39de283d1be49c801895a2cdd0510b5",
+      "width": 1489,
+      "height": 1118,
+      "alpha": "Removed 75 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single closed modest town-level druidic spellbook, worn leather with a simple embossed sprig of leaves and berries, stitched spine and visible page edges, three-quarter view, no lettering; full book only."
+      }
+    },
+    {
+      "title": "Lesser Charms",
+      "page_id": 3985,
+      "media_id": 9661,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lesser-charms.png",
+      "master_commit": "6969a5d72878e432d463bad82afd249205281f99",
+      "master_sha256": "c45cd8bad19e3748d564b0082a7f81fc5a29590ace213aecb8af05bbd271455a",
+      "master_blob": "13a510f9f30d1dc85b4003af8afc6624c053f0f1",
+      "width": 1484,
+      "height": 1122,
+      "alpha": "Removed 63 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single small basic medieval nature spellbook, plain leather binding with a tiny embossed branching twig symbol, thin volume with visible page edges and a simple closure, angled three-quarter view, no lettering; full book only."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Mushroom of Turbulence; Mushroom of Vigor; reconcile Mushrooms and continue Nature Books, then next Catalog class in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Nature Craft and Wild Forces, reconcile Nature Books, then Polearms overview and first entries in current Catalog TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -32328,17 +32442,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T16:01:39.399Z",
+    "verified_at": "2026-12-26T16:36:09.163Z",
     "pages": [
-      3779,
-      3765,
-      3780,
-      3775,
-      3776,
-      3774
+      3777,
+      3772,
+      2683,
+      3987,
+      3988,
+      3985
     ],
-    "art_commit": "50b9324067a0da62aa3bea5f01a854f8a1585f15",
-    "pinned_standards_commit": "ddd573d86cf28173ba0cc11d58bb967360b285df",
+    "art_commit": "6969a5d72878e432d463bad82afd249205281f99",
+    "pinned_standards_commit": "fa31604f2feb724352407fcdd4a8c1c393f06112",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -32477,5 +32591,13 @@
     "overview_media_id": 6583,
     "other_untracked": [],
     "note": "All native detail links deduplicated; 13 generation holds confirmed blank, no remaining unattempted native detail entries."
+  },
+  "mushrooms_reconciliation": {
+    "checked_at": "2026-12-26T16:36:09.162Z",
+    "native_detail_count": 12,
+    "tracked_details": 12,
+    "overview_page_id": 2689,
+    "overview_media_id": 9633,
+    "other_untracked": []
   }
 }
