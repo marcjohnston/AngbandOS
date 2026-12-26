@@ -27067,10 +27067,86 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous incorporeal dreadlord spirit, regal shadowed hooded silhouette with layered ghostly torn robes and closely surrounding rings of warped space, no combat, original character design."
       }
+    },
+    {
+      "title": "Uglúk, the Uruk",
+      "page_id": 5754,
+      "media_id": 9572,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ugluk-the-uruk.png",
+      "master_commit": "517e1e3c742301e0b2a65cae6521b84d46a752a9",
+      "master_sha256": "ef08d6fe13116562ddc3848e5133a892a709365d5813734f971036af685632ff",
+      "master_blob": "5cb23856ef384cc191d2be71e69224c89ce8f8fd",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 455 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A tall muscular Uruk commander with prominent brow, pointed ears and small tusks, distinctive battered medieval armor with shoulder plates and a short cloak, calm commanding stance, original design independent of film costumes."
+      }
+    },
+    {
+      "title": "Uldor the Accursed",
+      "page_id": 5826,
+      "media_id": 9570,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-uldor-the-accursed.png",
+      "master_commit": "517e1e3c742301e0b2a65cae6521b84d46a752a9",
+      "master_sha256": "37943f07b6df53eaea3adfa91b2ef3ccb5568cc324b092c28329c1f3caa6ba9a",
+      "master_blob": "40126b1cc84a00bb0400e21a7016c81bc681eaf5",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 105 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An adult fantasy eastern realm nobleman with a weathered face and long braided hair, elaborate layered medieval lamellar armor and woven mantle, reserved standing posture, original design."
+      }
+    },
+    {
+      "title": "Ulfast, Son of Ulfang",
+      "page_id": 5682,
+      "media_id": 9569,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ulfast-son-of-ulfang.png",
+      "master_commit": "517e1e3c742301e0b2a65cae6521b84d46a752a9",
+      "master_sha256": "e09436a9da0b8f0a6930253b66275fb946fdc2e22429ee5e2989dc3a9416e423",
+      "master_blob": "84ca0a386f6630fe664b15a118a08a51479f0a0d",
+      "width": 1126,
+      "height": 1479,
+      "alpha": "Removed 84 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact adult fantasy eastern realm warrior with short braided hair, stocky build, modest layered lamellar armor and travel boots, arms resting at his sides, original character design."
+      }
+    },
+    {
+      "title": "Ulwarth, Son of Ulfang",
+      "page_id": 5805,
+      "media_id": 9571,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ulwarth-son-of-ulfang.png",
+      "master_commit": "517e1e3c742301e0b2a65cae6521b84d46a752a9",
+      "master_sha256": "acab6116d7a1844fad0c6805e2ff6f733ea468f775deb75c3818143846968d22",
+      "master_blob": "5e7d5c87909ed25f92fe80169ec957cc498e9d09",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 331 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A short stocky adult fantasy eastern realm noble warrior with a trimmed squared beard, swept-back hair, tailored embroidered tunic under a short armored vest and belt, calm standing pose, original design."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Ufthak of Cirith Ungol #5615, Uglúk, the Uruk #5754, Uldor the Accursed #5826, Ulfang the Black #5929, Ulfast, Son of Ulfang #5682, Ulwarth, Son of Ulfang #5805; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: umber hulk #5681, undead beholder #6064, Ungoliant, the Unlight #6228, uruk #5685, Uvatha the Horseman #6237, vampire #5818; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -27158,17 +27234,15 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T09:33:11.283Z",
+    "verified_at": "2026-12-26T10:01:10.280Z",
     "pages": [
-      5974,
-      5923,
-      6016,
-      5922,
-      5819,
-      6199
+      5754,
+      5826,
+      5682,
+      5805
     ],
-    "art_commit": "72f9a29147c54cdbbcbeaf9e25d6671834bd754f",
-    "pinned_standards_commit": "9181c8e9072cf0ec80dc1598f5109c0ef6397aaa",
+    "art_commit": "517e1e3c742301e0b2a65cae6521b84d46a752a9",
+    "pinned_standards_commit": "563d6341495a90da41328d91be3fc665be1f6723",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -27199,6 +27273,11 @@
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T13:59:44.077Z"
     },
+    "5615": {
+      "title": "Ufthak of Cirith Ungol",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T10:01:10.279Z"
+    },
     "5733": {
       "title": "Bolg, Son of Azog",
       "reason": "Built-in generation did not return a usable image; the other five targets were unaffected.",
@@ -27218,6 +27297,11 @@
       "title": "ogre mage",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T22:31:00.616Z"
+    },
+    "5929": {
+      "title": "Ulfang the Black",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T10:01:10.280Z"
     },
     "6051": {
       "title": "mature multi-hued dragon",
