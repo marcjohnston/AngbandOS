@@ -24654,10 +24654,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A short adult halfling traveler with curly hair, rounded ears, bare hairy feet, rumpled patchwork vest and travel clothing, kindly bedraggled expression, standing at ease."
       }
+    },
+    {
+      "title": "serpent of chaos",
+      "page_id": 6235,
+      "media_id": 9461,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-serpent-of-chaos.png",
+      "master_commit": "61dfdeda4693c5e9833e7855f73a3ced63a45cd4",
+      "master_sha256": "db494de57ecbd0ce3b4876bda675de73ad5d2817d1b9c7645e4898a28e26cca5",
+      "master_blob": "cf7671d2eb45d1cc851a73de8a41a514c181d7fe",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1589 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive fantastical serpent with sinuous coils that dissolve into wispy fractured graphite shapes and reform, a clear distinctive snake silhouette and head, full body, natural resting pose."
+      }
+    },
+    {
+      "title": "serpent of the brownlands",
+      "page_id": 5908,
+      "media_id": 9464,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-serpent-of-the-brownlands.png",
+      "master_commit": "61dfdeda4693c5e9833e7855f73a3ced63a45cd4",
+      "master_sha256": "5733562716c49559fedfd787877d9fe3bb81bd5210dfa5d51cd5ea855999dd01",
+      "master_blob": "4f8aee1e7c1929e0781feee1cf39d4825c93c038",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 123 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge realistic coiled fantasy serpent with alert mesmerizing eyes, thick powerful overlapping coils, ornate ridged scales, closed mouth, no color named in creature itself."
+      }
+    },
+    {
+      "title": "Serpent-Sauron",
+      "page_id": 6290,
+      "media_id": 9463,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-serpent-sauron.png",
+      "master_commit": "61dfdeda4693c5e9833e7855f73a3ced63a45cd4",
+      "master_sha256": "67343b9e9f1483483b16eb3623d0fbe9cd454188031428b4c6451d1011641e53",
+      "master_blob": "530ab05a512c36b3298571412d954d49761b5a93",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 251 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original mythical ancient sorcerer transformed into a massive serpentine creature, serpentine head with natural crown-like bone crests and fine intricate scales, majestic upright head above thick coiling body, no film imagery."
+      }
+    },
+    {
+      "title": "shade",
+      "page_id": 5928,
+      "media_id": 9459,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shade.png",
+      "master_commit": "61dfdeda4693c5e9833e7855f73a3ced63a45cd4",
+      "master_sha256": "49b300cb159e380074a72ab863cc0566dc44414d6bc803120ea3c5a8abe241dc",
+      "master_blob": "02397376ab65c247e7c96ee3b6ecd4c2f2e37055",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1112 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A solitary supernatural shade, hood-like silhouette of a vague spirit tapering into ethereal wisps, very fine stipple and hatching, no visible face, restful upright hovering pose."
+      }
+    },
+    {
+      "title": "shadow",
+      "page_id": 6086,
+      "media_id": 9462,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shadow.png",
+      "master_commit": "61dfdeda4693c5e9833e7855f73a3ced63a45cd4",
+      "master_sha256": "cf5fc7a3d2966c0652cc5c78cff1bca029782f368f82a86198488c0644cdf82a",
+      "master_blob": "7bc3db63cc3183c3c9640ee50f2c4007f563396a",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 632 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A distinctly elongated humanoid spirit of darkness, with misty ragged edges, long narrow arms and visible clawlike fingers folded downward at its sides, eerie but nonviolent still pose."
+      }
+    },
+    {
+      "title": "shadow drake",
+      "page_id": 5913,
+      "media_id": 9460,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shadow-drake.png",
+      "master_commit": "61dfdeda4693c5e9833e7855f73a3ced63a45cd4",
+      "master_sha256": "435283efcdd8b3fc49b9250df6e5633512759ddd89499c73013e94e689a703a7",
+      "master_blob": "8c89a30468c4abf3fba0fd9db1cf704a45fb1d47",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1294 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small original fantastical shadow drake with dark shaded scales and fine wing membranes, narrow alert eyes, folded wings and curling tail, faint graphite wisps of chill, resting pose; no red or other hues."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: serpent of chaos, serpent of the brownlands, Serpent-Sauron, shade, shadow, shadow drake; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Shagrat, the Orc Captain; shambling mound; shardstorm; Shelob, Spider of Darkness; shimmering mold; shimmering vortex; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -24745,17 +24859,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T03:31:12.103Z",
+    "verified_at": "2026-12-26T04:01:16.658Z",
     "pages": [
-      6140,
-      5401,
-      5189,
-      5747,
-      5190,
-      5370
+      6235,
+      5908,
+      6290,
+      5928,
+      6086,
+      5913
     ],
-    "art_commit": "8834669e50675bad7b060e0dbdcb59b541496d58",
-    "pinned_standards_commit": "8fc7616b46b6749635926e54cd481579e27f0d76",
+    "art_commit": "61dfdeda4693c5e9833e7855f73a3ced63a45cd4",
+    "pinned_standards_commit": "b9b5689b36a847ff84eae9a22985252bacc16b89",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
