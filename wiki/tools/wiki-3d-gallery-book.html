@@ -2,12 +2,13 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>3D Gallery Book Demo</title>
+<title>Art of AngbandOS</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#40372D;text-align:center;font:17px "Palatino Linotype",Palatino,serif}
-#stage{height:calc(100vh - 148px);position:relative;overflow:hidden;touch-action:pan-y;cursor:grab;perspective:1400px}
+#stage{height:var(--stage-height,360px);position:relative;overflow:auto;touch-action:pan-y;cursor:grab;perspective:1400px}
 #stage:active{cursor:grabbing}
+#stage::before{content:'';display:block;width:var(--extent,100%);height:1px}
 #book,.sheet,.face{position:absolute;transform-style:preserve-3d}
 #book{left:50%;top:50%;width:var(--w);height:var(--h);transform-origin:0 50%}
 .sheet{touch-action:none;inset:0;transform-origin:left;transition:transform .84s cubic-bezier(.38,.1,.62,.9)}
@@ -34,11 +35,12 @@ output{display:block;height:29px;font-style:italic}
 <output aria-live="polite"></output>
 <div class="row"><button id="prev">Previous</button><button id="next">Open</button><button id="closeBook">Close</button></div>
 <div class="row"><button id="minus" aria-label="Zoom out">−</button><button id="reset">Reset view</button><button id="plus" aria-label="Zoom in">+</button></div>
+<div class="row" style="flex-wrap:wrap"><span>Lock axes:</span><label><input id="lockX" type="checkbox" checked> X</label><label><input id="lockY" type="checkbox" checked> Y</label><label><input id="lockZ" type="checkbox" checked> Z</label></div>
 <script>
 'use strict';
 const el=id=>document.getElementById(id), stage=el('stage'),book=el('book');
 const leaves=5, sheets=[], motion=matchMedia('(prefers-reduced-motion: reduce)');
-let position=0,zoom=1,tilt=16,yaw=-12,locked=false;
+let position=0,zoom=1,tilt=16,yaw=-12,roll=0,locked=false;
 function texture(kind){
  const c=document.createElement('canvas');
  c.width=600;c.height=800;
@@ -104,10 +106,15 @@ for(let i=0;i<=leaves+1;i++){
  sheets.push(sheet);book.append(sheet);
 }
 function view(){
- const w=Math.min(stage.clientWidth*.43,stage.clientHeight*.60);
+ const base=Math.min(stage.clientWidth*.43,260);
+ const w=base*zoom;
+ stage.style.setProperty('--extent',Math.max(stage.clientWidth,w*2.9)+'px');
+ book.style.left=Math.max(stage.clientWidth/2,w*1.45)+'px';
+ stage.style.setProperty('--stage-height',Math.ceil(Math.max(300,w*3.4+50))+'px');
+ requestAnimationFrame(()=>parent.postMessage({type:'angbandos-book-height',height:document.body.scrollHeight+8},'*'));
  book.style.setProperty('--w',w+'px');
  book.style.setProperty('--h',w*4/3+'px');
- book.style.transform='translateY(-50%) rotateX('+tilt+'deg) rotateY('+yaw+'deg) scale3d('+[zoom,zoom,zoom]+') translateX('+(position?0:-50)+'%)';
+ book.style.transform='translateY(-50%) rotateX('+tilt+'deg) rotateY('+yaw+'deg) rotateZ('+roll+'deg) translateX('+(position?0:-50)+'%)';
 }
 function render(){
  view();
@@ -148,19 +155,21 @@ function magnify(delta){
 }
 el('minus').onclick=()=>magnify(-.2);
 el('plus').onclick=()=>magnify(.2);
-el('reset').onclick=()=>{zoom=1;tilt=16;yaw=-12;magnify(0)};
+el('reset').onclick=()=>{zoom=1;tilt=16;yaw=-12;roll=0;magnify(0)};
 let drag;
 stage.onpointerdown=e=>{
  if(locked||!e.isPrimary)return;
  stage.setPointerCapture(e.pointerId);
- drag={x:e.clientX,y:e.clientY,yaw,tilt,id:e.pointerId};
+ drag={x:e.clientX,y:e.clientY,yaw,tilt,roll,id:e.pointerId};
 };
 stage.onpointermove=e=>{
  if(drag?.id!==e.pointerId)return;
  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
  if(Math.hypot(dx,dy)<6)return;
- yaw=Math.min(55,Math.max(-55,drag.yaw+dx*.28));
- tilt=Math.min(60,Math.max(-45,drag.tilt-dy*.28));view();
+ if(!el('lockY').checked)yaw=Math.min(55,Math.max(-55,drag.yaw+dx*.28));
+ if(!el('lockX').checked)tilt=Math.min(60,Math.max(-45,drag.tilt-dy*.28));
+ if(!el('lockZ').checked)roll=Math.min(45,Math.max(-45,drag.roll+dx*.28));
+ view();
 };
 stage.onpointercancel=()=>drag=null;
 stage.onpointerup=e=>{
