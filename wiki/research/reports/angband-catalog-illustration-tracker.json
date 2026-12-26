@@ -32674,10 +32674,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A historical small medieval axe museum artifact, short wooden handle and modest curved iron head, entire object visible diagonally, no people or action."
       }
+    },
+    {
+      "title": "Trident",
+      "page_id": 4926,
+      "media_id": 9682,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-trident.png",
+      "master_commit": "8694a3009e3cef846cb5a8a81962c9c8effcfaa4",
+      "master_sha256": "35c18191ccde1d4219523b26969979de7eabae46cc02fa31b4683c9daa29bf32",
+      "master_blob": "3593d3e178e66d1870e512213ae4fdf6fbf72a4b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 631 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A historical antique trident museum artifact, three prongs on a straight long wooden shaft, entire object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Battle Axe 'Lotharang'",
+      "page_id": 4954,
+      "media_id": 9683,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-battle-axe-lotharang.png",
+      "master_commit": "8694a3009e3cef846cb5a8a81962c9c8effcfaa4",
+      "master_sha256": "dc1d7c43b2a83c1dd1b22250b04534681d4b5023a2f3464c999820f44f7a179c",
+      "master_blob": "854ee7e5eb5abc946438930b920f90fd308d22f3",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 451 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fictional medieval decorated battle axe, unique ornate crescent-shaped head engraved with a delicate interwoven botanical motif and a small round inset jewel at the collar, long wrapped haft, whole museum object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Beaked Axe of Húrin",
+      "page_id": 4950,
+      "media_id": 9684,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-beaked-axe-of-hurin.png",
+      "master_commit": "8694a3009e3cef846cb5a8a81962c9c8effcfaa4",
+      "master_sha256": "aee270302da85ff6fdc41adeb98ec52e867d7b2545d2c46db82186bd6cb9ea72",
+      "master_blob": "77a192c77bf0deaabd0702f791fd9a3515519dce",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1761 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fictional beaked axe museum artifact with etched angular flame-inspired scrollwork, broad curved blade and projecting beak, a long ornamented haft, whole object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Beaked Axe of Théoden",
+      "page_id": 4945,
+      "media_id": 9685,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-beaked-axe-of-theoden.png",
+      "master_commit": "8694a3009e3cef846cb5a8a81962c9c8effcfaa4",
+      "master_sha256": "7678e152f7b5e1992e91d3dae9b9eeefdbc0104d8f9e39a7b9e8fbd525f4baae",
+      "master_blob": "77d80b6aaaacce29e6eb68791d0fa208f1c23408",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 369 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fictional royal beaked axe museum artifact with a fine horse-head ornamental engraving on the collar, elegant sweeping blade and curved rear beak, wrapped shaft, whole object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Broad Axe 'Barukkheled'",
+      "page_id": 4949,
+      "media_id": 9686,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-broad-axe-barukkheled.png",
+      "master_commit": "8694a3009e3cef846cb5a8a81962c9c8effcfaa4",
+      "master_sha256": "efd2b026c4a47cfc749bbbaa79dac06bafca760c6f421b70f3d2903935c00c68",
+      "master_blob": "ff0e73a94155917d5f5d3637bf59cfb8bb1ebcee",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 95 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy broad axe museum artifact with a wide rounded asymmetric blade, engraved abstract faceted crystal pattern, decorative metal bands on wooden shaft, entire object visible diagonally, no people or action."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Polearms: Trident #4926, Battle Axe 'Lotharang' #4954, Battle Axe of Balli Stonehand #4951, Beaked Axe of Húrin #4950, Beaked Axe of Théoden #4945, Broad Axe 'Barukkheled' #4949; verify current TOC order, eligibility and prior holds. Do not retry Lochaber Axe or overlapping Lochaber Axe design.",
+  "next_in_order": "Next: Polearms: Glaive of Pain #4957, Great Axe of Durin #4953, Great Axe of Eönwë #4955, Halberd 'Osondir' #4946, Lance of the Eorlingas #4958, Pike 'Til-i-arc' #4948; verify current TOC order, eligibility and prior holds. Hold Lochaber Axe 'Mundwine' #4952 because its base design overlaps the rejected Lochaber Axe; do not retry held items.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -32765,17 +32860,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T18:03:29.872Z",
+    "verified_at": "2026-12-26T18:34:11.652Z",
     "pages": [
-      4941,
-      4932,
-      4936,
-      4940,
-      4925,
-      4931
+      4926,
+      4954,
+      4950,
+      4945,
+      4949
     ],
-    "art_commit": "32d178e75e940c96a8f2b650b2d5c02b2352ba18",
-    "pinned_standards_commit": "be3f5876d89ff7a2a2fb2c9e728116dfa802609d",
+    "art_commit": "8694a3009e3cef846cb5a8a81962c9c8effcfaa4",
+    "pinned_standards_commit": "a219b803e67758e57f370145c97132736b154517",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -32790,6 +32884,11 @@
       "title": "Lochaber Axe",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-26T17:31:56.130Z"
+    },
+    "4951": {
+      "title": "Battle Axe of Balli Stonehand",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T18:34:11.652Z"
     },
     "5398": {
       "title": "tamer",
