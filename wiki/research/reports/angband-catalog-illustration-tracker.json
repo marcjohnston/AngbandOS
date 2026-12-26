@@ -24768,10 +24768,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small original fantastical shadow drake with dark shaded scales and fine wing membranes, narrow alert eyes, folded wings and curling tail, faint graphite wisps of chill, resting pose; no red or other hues."
       }
+    },
+    {
+      "title": "Shagrat, the Orc Captain",
+      "page_id": 5705,
+      "media_id": 9471,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shagrat-the-orc-captain.png",
+      "master_commit": "064063123be4ebf1e22aaf409ca33f6fd1b703d6",
+      "master_sha256": "3e237b97e716dcaca03ea9bd1ce06871577a0c982965f74d1dcf8518f64cc988",
+      "master_blob": "492ec447b54642055a2cc87ed32dc3cd0d2ca4e4",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 252 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A powerful original fantasy orc captain, stern features with pointed ears, rough leather layered armor and decorative shoulder insignia, empty hands, upright at ease, no film likeness."
+      }
+    },
+    {
+      "title": "shambling mound",
+      "page_id": 5701,
+      "media_id": 9470,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shambling-mound.png",
+      "master_commit": "064063123be4ebf1e22aaf409ca33f6fd1b703d6",
+      "master_sha256": "4c2f8c18237d5d3253dc59386c5546ad71e362bb2aca709ac6a7c64a0b11252d",
+      "master_blob": "427bfd8f94912804ed86a5667a22c077013adb11",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 761 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A shambling heap of tangled decaying vegetation, wilted leaves, woven roots and hanging moss, a vaguely hunched plant creature moving gently, no scenery."
+      }
+    },
+    {
+      "title": "shardstorm",
+      "page_id": 5985,
+      "media_id": 9468,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shardstorm.png",
+      "master_commit": "064063123be4ebf1e22aaf409ca33f6fd1b703d6",
+      "master_sha256": "96b4c20e922b99a45697e4248fd66ea3cd3eb7143f27d26ce226a557b7ac0351",
+      "master_blob": "4cc8aea1b62ad6dcac71cb7cba2622ac780159e1",
+      "width": 1329,
+      "height": 1253,
+      "alpha": "Removed 871 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantastical compact vortex formed of dozens of angular sharp rock fragments swirling in a coherent upright spiral, clear contours with engraved motion lines confined to the subject, no terrain or color."
+      }
+    },
+    {
+      "title": "Shelob, Spider of Darkness",
+      "page_id": 6147,
+      "media_id": 9472,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shelob-spider-of-darkness.png",
+      "master_commit": "064063123be4ebf1e22aaf409ca33f6fd1b703d6",
+      "master_sha256": "7c18384691ca5f50895b5e644fd5736874a9fef48ad39426ec744a944a415047",
+      "master_blob": "eddf56b368796284d5a0c2193e7f0fcdacf10a2b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2036 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A giant ancient fantasy spider, eight anatomically plausible legs and large rounded abdomen, intricate fine hair and chitin textures, calm stance, no film likeness and no web background."
+      }
+    },
+    {
+      "title": "shimmering mold",
+      "page_id": 5823,
+      "media_id": 9469,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shimmering-mold.png",
+      "master_commit": "064063123be4ebf1e22aaf409ca33f6fd1b703d6",
+      "master_sha256": "b64d43235bb4af974fba8a84d79d8288ff222ec25dd16e3e9282ea5180836eb8",
+      "master_blob": "c79b0cc5dd7b97bcc3be99fbf7b46652844cf52d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1215 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A low clustered collection of luminous fantasy mold, tiny sparkling graphite rays drawn tightly around the bulging fungal growth, rendered only in sepia graphite, no soil or background."
+      }
+    },
+    {
+      "title": "shimmering vortex",
+      "page_id": 5990,
+      "media_id": 9467,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shimmering-vortex.png",
+      "master_commit": "064063123be4ebf1e22aaf409ca33f6fd1b703d6",
+      "master_sha256": "62d3dba2573aab76843f7306eb827ef60d1e1f1bfb7cf0cd6d9043c872b686f8",
+      "master_blob": "cb563032cbb9fe9308ae1d6b7bd49b4641f0d340",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2399 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An upright luminous magical vortex, column of curved tightly crosshatched ribbons that split and rejoin with subtle fine graphite streaks, clear twisting contour, neutral monochrome."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Shagrat, the Orc Captain; shambling mound; shardstorm; Shelob, Spider of Darkness; shimmering mold; shimmering vortex; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: shrieker mushroom patch; silent watcher; silver jelly; silver mouse; singing, happy drunk; skeleton etten; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -24859,17 +24973,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T04:01:16.658Z",
+    "verified_at": "2026-12-26T04:31:37.717Z",
     "pages": [
-      6235,
-      5908,
-      6290,
-      5928,
-      6086,
-      5913
+      5705,
+      5701,
+      5985,
+      6147,
+      5823,
+      5990
     ],
-    "art_commit": "61dfdeda4693c5e9833e7855f73a3ced63a45cd4",
-    "pinned_standards_commit": "b9b5689b36a847ff84eae9a22985252bacc16b89",
+    "art_commit": "064063123be4ebf1e22aaf409ca33f6fd1b703d6",
+    "pinned_standards_commit": "f28ef9d9ed4b3228c2e5e7a525a17a16015661be",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
