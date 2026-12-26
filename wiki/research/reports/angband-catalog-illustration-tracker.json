@@ -33437,7 +33437,7 @@
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Potions of Intelligence #4343, Life #4357, Neutralize Poison #4359, Nimbleness #4363, Poison #4380, Resist Cold #4372. Verify live TOC, eligible blank pages and prior holds. Potion illustration filenames use potion-of- prefix. No fixed identification flavor or color inferred from source mechanics.",
+  "next_in_order": "Next: Potion of Life #4357, Neutralize Poison #4359, Nimbleness #4363, Poison #4380, Resist Cold #4372, Resist Heat #4369. Attach computer before invoking image generation. Potion of Intelligence #4343 is on moderation hold; do not retry. Continue current TOC order; preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33546,6 +33546,11 @@
     "index_blob": "bafe0efa96ebd8c70d26eddbe3c895d112aee82e"
   },
   "generation_holds": {
+    "4343": {
+      "title": "Potion of Intelligence",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T21:59:26.550Z"
+    },
     "4933": {
       "title": "Lochaber Axe",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
@@ -33719,5 +33724,43 @@
       "resolution": "New original medicinal herb motif accepted visually and technically; installed as media 9732 and archived.",
       "resolved_at": "2026-12-26T21:05:43.944Z"
     }
+  },
+  "delivery_failures": {
+    "4357": {
+      "title": "Potion of Life",
+      "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
+      "last_checked": "2026-12-26T21:59:26.551Z"
+    },
+    "4359": {
+      "title": "Potion of Neutralize Poison",
+      "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
+      "last_checked": "2026-12-26T21:59:26.551Z"
+    },
+    "4363": {
+      "title": "Potion of Nimbleness",
+      "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
+      "last_checked": "2026-12-26T21:59:26.551Z"
+    },
+    "4372": {
+      "title": "Potion of Resist Cold",
+      "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
+      "last_checked": "2026-12-26T21:59:26.551Z"
+    },
+    "4380": {
+      "title": "Potion of Poison",
+      "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
+      "last_checked": "2026-12-26T21:59:26.551Z"
+    }
+  },
+  "last_delivery_failure": {
+    "checked_at": "2026-12-26T21:59:26.551Z",
+    "pages": [
+      4357,
+      4359,
+      4363,
+      4380,
+      4372
+    ],
+    "verified_count": 905
   }
 }
