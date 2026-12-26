@@ -26535,10 +26535,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small clustered patch of fantasy mushrooms, varying stem heights and rounded caps with mottled spots, entire cluster isolated without soil or scenery."
       }
+    },
+    {
+      "title": "squint-eyed rogue",
+      "page_id": 5196,
+      "media_id": 9543,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-squint-eyed-rogue.png",
+      "master_commit": "b892842b1c1a7fee64d4219941d26347d64c15b6",
+      "master_sha256": "9a644da8bfd9d1d269e6a1aca8ec5c3674a550a8dd685e68decb3408fa7e3ac0",
+      "master_blob": "63633ad63efaa0eae1b1d469a524dedb3e98e344",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 175 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A streetwise adult medieval rogue with narrowed eyes, slightly furtive expression, simple worn hood and belt pouches, hands resting at sides."
+      }
+    },
+    {
+      "title": "stegocentipede",
+      "page_id": 5570,
+      "media_id": 9541,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-stegocentipede.png",
+      "master_commit": "b892842b1c1a7fee64d4219941d26347d64c15b6",
+      "master_sha256": "7e3c9fb2921d2f16e972f8b7fe3579621a5c405f8d9ae32cbe894ac3da0baae9",
+      "master_blob": "63a8cf18537d3be7ad7b799854a9b8ee1ad03abb",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 265 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive fantasy centipede, long segmented body with overlapping armored plates, many paired legs, powerful jaws and pointed tail spikes, full body curled in a gentle S shape."
+      }
+    },
+    {
+      "title": "stiffbeard sorcerer",
+      "page_id": 6040,
+      "media_id": 9542,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-stiffbeard-sorcerer.png",
+      "master_commit": "b892842b1c1a7fee64d4219941d26347d64c15b6",
+      "master_sha256": "5c1ec50bf337d06bd65be296eeb61240504ce258338b44d9edd11909d104111d",
+      "master_blob": "078983266e1d86c10d4a886a8d168bc9a86523e3",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 169 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A dwarven sorcerer in dark layered robes, stiff intricately braided beard, subtle geometric monochrome face markings, holding a carved staff at rest."
+      }
+    },
+    {
+      "title": "stone giant",
+      "page_id": 5912,
+      "media_id": 9546,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-stone-giant.png",
+      "master_commit": "b892842b1c1a7fee64d4219941d26347d64c15b6",
+      "master_sha256": "0529a16e45e6a13107ba1ae9f2885b9e15010e0f64a7b0c18dac14928f787ecf",
+      "master_blob": "3983466abdd9f9e6f4ae2fade9c9a6fc27e9dbce",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 232 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An immense fantasy giant made of rugged natural boulders, humanoid form, large limbs, weathered stone textures, calm upright stance."
+      }
+    },
+    {
+      "title": "stone golem",
+      "page_id": 5706,
+      "media_id": 9544,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-stone-golem.png",
+      "master_commit": "b892842b1c1a7fee64d4219941d26347d64c15b6",
+      "master_sha256": "caa81fe0c5630248f3773414e3e5e6fc1ad0273b6210ebae4dd954fa8aa3c020",
+      "master_blob": "e8ad3c245aea41eb6ad893b0c72ad68f3d285f1c",
+      "width": 1181,
+      "height": 1409,
+      "alpha": "Removed 147 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive animated stone statue of a stocky humanoid, carved geometric facets and weathered chisel marks, stiff statue-like upright pose, empty hands."
+      }
+    },
+    {
+      "title": "stone troll",
+      "page_id": 5780,
+      "media_id": 9545,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-stone-troll.png",
+      "master_commit": "b892842b1c1a7fee64d4219941d26347d64c15b6",
+      "master_sha256": "eabbf519d9e34d09a2740ce840596016b2df8f0caf1e5732c420b9f9a3eadc50",
+      "master_blob": "22781f1682d577b0c5921e1d7ba6893aeb8ebf61",
+      "width": 1279,
+      "height": 1302,
+      "alpha": "Removed 167 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A broad heavy troll with rough dark charcoal-shaded skin, thick neck, coarse facial features, heavy arms and ragged simple clothing, resting crouch."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: squint-eyed rogue #5196, stegocentipede #5570, stiffbeard sorcerer #6040, stone giant #5912, stone golem #5706, stone troll #5780; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: stonefoot warrior #5539, storm giant #6077, storm of Unmagic #6282, tamer #5398, tengu #5547, terrified yeek #5498; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -26626,17 +26740,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T07:01:34.580Z",
+    "verified_at": "2026-12-26T07:32:05.793Z",
     "pages": [
-      5980,
-      6169,
-      5822,
-      6005,
-      5573,
-      5369
+      5196,
+      5570,
+      6040,
+      5912,
+      5706,
+      5780
     ],
-    "art_commit": "c6ce1a705c9e09a4398326a7054d86ad291a970e",
-    "pinned_standards_commit": "52618117636b2a52fca60adc4a4d01b35543a8a1",
+    "art_commit": "b892842b1c1a7fee64d4219941d26347d64c15b6",
+    "pinned_standards_commit": "214a60eb73df46a50d2eff52dd8afc3ff43fd2ec",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
