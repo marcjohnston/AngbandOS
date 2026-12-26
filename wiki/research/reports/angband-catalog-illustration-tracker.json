@@ -32560,10 +32560,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval jousting lance museum artifact with tapered wooden shaft and flared hand guard, entire object visible diagonally, no people or action."
       }
+    },
+    {
+      "title": "Lucerne Hammer",
+      "page_id": 4941,
+      "media_id": 9673,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lucerne-hammer.png",
+      "master_commit": "32d178e75e940c96a8f2b650b2d5c02b2352ba18",
+      "master_sha256": "eda66048644cf4ee27abdea1ca39cc8ca76f424e2051e8ef1b40a591383f2189",
+      "master_blob": "72cca37ff1063dcaf153cde85827b2c588acc2a1",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 99 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An historical Lucerne hammer museum artifact with characteristic hammer-shaped head on long wooden haft, whole object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Pike",
+      "page_id": 4932,
+      "media_id": 9674,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-pike.png",
+      "master_commit": "32d178e75e940c96a8f2b650b2d5c02b2352ba18",
+      "master_sha256": "9aaf2b8465060f5060065f90100f265b929d53ba6bda4cfcae72bc10338e33bd",
+      "master_blob": "a235790f42dd7a74cd87c4b533c2a5f73c8b479a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 188 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique long medieval pike museum artifact, simple narrow pointed head on a very long wooden shaft, entire object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Scythe",
+      "page_id": 4936,
+      "media_id": 9675,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scythe.png",
+      "master_commit": "32d178e75e940c96a8f2b650b2d5c02b2352ba18",
+      "master_sha256": "b47cedbd3538ce8b050d95aaff99d03490c1cf070576925d7c0772ca05c1e706",
+      "master_blob": "d6f5f6b0b1f31cdc8fd3e9a48cd95fefd0cc37c8",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 421 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique agricultural scythe museum artifact, curved blade and wooden snath with two handles, whole object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Scythe of Slicing",
+      "page_id": 4940,
+      "media_id": 9676,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scythe-of-slicing.png",
+      "master_commit": "32d178e75e940c96a8f2b650b2d5c02b2352ba18",
+      "master_sha256": "e970951135ad5c6d90e3a1af6f7bdf9bfdeb3e8f1f73b228c478aea4b190721f",
+      "master_blob": "4c6664c5e74c030e9b2c0ae67850c846b75bdf20",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 237 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy museum scythe with ornate antique long curved blade and decorated dark wooden handle, visually distinct from a plain agricultural scythe, whole object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Spear",
+      "page_id": 4925,
+      "media_id": 9677,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spear.png",
+      "master_commit": "32d178e75e940c96a8f2b650b2d5c02b2352ba18",
+      "master_sha256": "bdfc796a2f7ba5a0ad92cc1f7a3f07d5e78fbbaca0279e82869415da6a009399",
+      "master_blob": "62485d30ae2ab6657530045c7540e579c3dc720f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 691 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique medieval spear museum artifact, leaf-shaped iron head on plain wooden shaft, whole object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Throwing Axe",
+      "page_id": 4931,
+      "media_id": 9679,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-throwing-axe.png",
+      "master_commit": "32d178e75e940c96a8f2b650b2d5c02b2352ba18",
+      "master_sha256": "1e47bc310a2f057eba93cd05b20d34e0998960368da0194ddd6f95860af485cf",
+      "master_blob": "62d4063b87cf211b2caeec15b6e872a613150902",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 389 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A historical small medieval axe museum artifact, short wooden handle and modest curved iron head, entire object visible diagonally, no people or action."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Polearms: Lucerne Hammer #4941, Pike #4932, Scythe #4936, Scythe of Slicing #4940, Spear #4925, Throwing Axe #4931; verify current TOC order, eligibility and prior holds. Do not retry Lochaber Axe or overlapping Lochaber Axe design.",
+  "next_in_order": "Next: Polearms: Trident #4926, Battle Axe 'Lotharang' #4954, Battle Axe of Balli Stonehand #4951, Beaked Axe of Húrin #4950, Beaked Axe of Théoden #4945, Broad Axe 'Barukkheled' #4949; verify current TOC order, eligibility and prior holds. Do not retry Lochaber Axe or overlapping Lochaber Axe design.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -32651,16 +32765,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T17:31:56.130Z",
+    "verified_at": "2026-12-26T18:03:29.872Z",
     "pages": [
-      4930,
-      4937,
-      4938,
-      4928,
-      4935
+      4941,
+      4932,
+      4936,
+      4940,
+      4925,
+      4931
     ],
-    "art_commit": "54351112de693d86e4df500d36b56f3218c20e8d",
-    "pinned_standards_commit": "bb6bb0f5ed415fdec5dcb3c91061138dda95b11e",
+    "art_commit": "32d178e75e940c96a8f2b650b2d5c02b2352ba18",
+    "pinned_standards_commit": "be3f5876d89ff7a2a2fb2c9e728116dfa802609d",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
