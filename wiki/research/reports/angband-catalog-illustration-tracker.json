@@ -28588,10 +28588,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An immense fantastical flying reptile with broad leathery bat-like wings, long serpentine neck, angular reptilian head and long tail, perched with wings extended; full body. Original design, no rider."
       }
+    },
+    {
+      "title": "Wiruin, the Maelstrom",
+      "page_id": 6264,
+      "media_id": 9609,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wiruin-the-maelstrom.png",
+      "master_commit": "0404b91189feec4c07165f04129ef2b93f8ac24c",
+      "master_sha256": "cc4b80e8e32ea9b74a7aa3f9925b03fbd0373932f50ced2bf9078e75dd930cb0",
+      "master_blob": "5ada155bada032923c16526a7f4905b19162353e",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 501 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A supernatural icy maelstrom, a compact upright twisting whirlpool of ice crystals and swirling frozen vapor, carefully delineated spiraling hatching and crystalline fragments within silhouette, no scenery."
+      }
+    },
+    {
+      "title": "witch",
+      "page_id": 5551,
+      "media_id": 9611,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-witch.png",
+      "master_commit": "0404b91189feec4c07165f04129ef2b93f8ac24c",
+      "master_sha256": "41451ca307cd85e866503aa3208e8e305246a7e9cbcbfcf152d38f32d72682f0",
+      "master_blob": "268c4de19b1bcccc92f553eba2789d102cd0c879",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 277 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An elderly fantasy witch, in a plain dark hooded long robe, worn cloth, wise weathered face, standing with hands folded, full length, no accessories or weapons."
+      }
+    },
+    {
+      "title": "wolf",
+      "page_id": 5549,
+      "media_id": 9608,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wolf.png",
+      "master_commit": "0404b91189feec4c07165f04129ef2b93f8ac24c",
+      "master_sha256": "0ec2e88886e367dc1984e2045c4938e09ae4344545ec7ac79536f12a996811a7",
+      "master_blob": "a9977bf66ac050c987bff58eee6d483699c9d775",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 473 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single ordinary adult wild wolf with raised muzzle as if howling, natural standing profile, full body."
+      }
+    },
+    {
+      "title": "wolf chieftain",
+      "page_id": 5810,
+      "media_id": 9610,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wolf-chieftain.png",
+      "master_commit": "0404b91189feec4c07165f04129ef2b93f8ac24c",
+      "master_sha256": "fb610e4789080af6cd64ce91ef8ab5857a78a05863cf82ba5468ca06e7646625",
+      "master_blob": "cb18fef638632dd8ad282fa34aa9b9135ebb3bc6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 247 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A particularly large and powerful alpha wolf with thick shaggy mane and noble fierce expression, standing on all fours with head raised, full body."
+      }
+    },
+    {
+      "title": "Wolf-Sauron",
+      "page_id": 3020,
+      "media_id": 9613,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wolf-sauron.png",
+      "master_commit": "0404b91189feec4c07165f04129ef2b93f8ac24c",
+      "master_sha256": "ee5acf7df82139d7e3cf869438d68222b14dba3be5fd79eed7bf6936259a56d9",
+      "master_blob": "c9d8a884cd3a0d191aed57adbabe38a1b674cc1a",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 144 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge mythical supernatural wolf, formidable broad chest, thick sculptural fur and unusually intelligent imposing gaze, seated upright and looking directly forward, original quadruped design, full body."
+      }
+    },
+    {
+      "title": "wood spider",
+      "page_id": 5489,
+      "media_id": 9612,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wood-spider.png",
+      "master_commit": "0404b91189feec4c07165f04129ef2b93f8ac24c",
+      "master_sha256": "91a80f5913f5ccf660900195da7b24b05d9d60ee4e0d0f03be78a0d001dc9fc4",
+      "master_blob": "c8aa7e071680cde6b09bd7ff69b73c05bb4dc19c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4281 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A woodland spider, realistic eight articulated legs and compact abdomen, viewed from slightly above, natural resting pose with all legs visible."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Wiruin, the Maelstrom; witch; wolf; wolf chieftain; Wolf-Sauron; wood spider; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Wormtongue, Agent of Saruman; wyvern; xaren; xorn; yellow jelly; yellow mold; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -28679,17 +28793,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T13:01:51.125Z",
+    "verified_at": "2026-12-26T13:31:31.243Z",
     "pages": [
-      5296,
-      5994,
-      5352,
-      5298,
-      5989,
-      6074
+      6264,
+      5551,
+      5549,
+      5810,
+      3020,
+      5489
     ],
-    "art_commit": "dec10b388c85fd53c622c4560f109b5c353732e8",
-    "pinned_standards_commit": "0b53f0c21a5ab4a08dd35a122252c86043dc6828",
+    "art_commit": "0404b91189feec4c07165f04129ef2b93f8ac24c",
+    "pinned_standards_commit": "e0e6c8af8d799fffe2046b0e562ab54504cd06f0",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
