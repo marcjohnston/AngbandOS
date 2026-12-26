@@ -20,6 +20,11 @@ body{margin:0;color:#40372D;text-align:center;font:17px "Palatino Linotype",Pala
 .paper .face{inset:1.7% 3% 1.7% 0;background:#F6EBE0;border:1px solid #D2C7BC;box-shadow:inset 8px 0 14px -8px #595045, inset 0 0 22px #A2978C60,0 2px 3px #40372D55}
 .paper .reverse{inset:1.7% 0 1.7% 3%;box-shadow:inset -8px 0 14px -8px #595045,inset 0 0 22px #A2978C60,0 2px 3px #40372D55}
 .board .face{background:#40372D;box-shadow:inset 0 0 6px #A2978C,0 5px 8px #00000055}
+.paper .edge{position:absolute;display:block;background:linear-gradient(90deg,#806020,#d9b65b 45%,#f0d58b 65%,#98702c);backface-visibility:visible;pointer-events:none}
+.paper .edge-fore{right:3%;top:1.7%;bottom:1.7%;width:2px;transform-origin:right center;transform:rotateY(90deg)}
+.paper .edge-top,.paper .edge-bottom{left:0;right:3%;height:2px;transform-origin:center top;transform:rotateX(90deg)}
+.paper .edge-top{top:1.7%}
+.paper .edge-bottom{bottom:1.7%}
 .paper canvas{opacity:.5}
 canvas{width:100%;height:100%;border-radius:inherit;display:block}
 .row{display:flex;justify-content:center;gap:7px;align-items:center;margin:3px 0}
@@ -103,6 +108,9 @@ for(let i=0;i<=leaves+1;i++){
   canvas.getContext('2d').drawImage(source,0,0);
   face.append(canvas);sheet.append(face);
  }
+ if(sheet.classList.contains('paper'))for(const side of ['fore','top','bottom']){
+  const edge=document.createElement('span');edge.className='edge edge-'+side;sheet.append(edge);
+ }
  sheets.push(sheet);book.append(sheet);
 }
 function view(){
@@ -150,8 +158,8 @@ el('closeBook').onclick=()=>{
  },500);
 };
 function magnify(delta){
- zoom=Math.max(.6,Math.min(2,zoom+delta));
- el('minus').disabled=zoom<=.6;el('plus').disabled=zoom>=2;view();
+ zoom=Math.max(.6,Math.min(5,zoom+delta));
+ el('minus').disabled=zoom<=.6;el('plus').disabled=zoom>=5;view();
 }
 el('minus').onclick=()=>magnify(-.2);
 el('plus').onclick=()=>magnify(.2);
