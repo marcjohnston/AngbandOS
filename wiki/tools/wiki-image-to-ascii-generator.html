@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;color:#40372D;font:17px/1.25 'Palatino Linotype',Palatino,Georgia,serif;background:transparent}label{display:block;font-weight:bold;margin:0 0 4px}input,select,textarea,button{font:inherit;color:inherit}input[type=file],input[type=number],input[type=text],select,textarea{display:block;width:100%;min-width:0;background:#FDF3E8;border:1px solid #797065;border-radius:2px;padding:8px}input[type=range]{width:100%;accent-color:#797065;margin:4px 0}input[type=checkbox]{accent-color:#595045}button{background:#F2E7DC;color:#000000;border:1px solid #797065;border-radius:2px;min-height:44px;padding:7px 12px;cursor:pointer}button:hover:not(:disabled){background:#A2978C}button:disabled{color:#797065;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #40372D;outline-offset:2px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin:12px 0}.wide{grid-column:1/-1}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.hint{font-size:15px;color:#595045;margin:4px 0 8px}.drop{border:1px dashed #797065;padding:10px;background:transparent}.drop.active{background:#E9DED3}.preview{display:block;max-height:120px;max-width:100%;object-fit:contain;margin:8px auto}.check{display:flex;align-items:center;gap:7px;font-weight:normal;min-height:32px;margin:0}.check input{flex:none}fieldset{margin:12px 0;padding:8px 10px;border:1px solid #797065;min-width:0}legend{font-weight:bold;padding:0 4px}summary{cursor:pointer;font-weight:bold;min-height:32px}.output{width:100%;height:320px;min-height:160px;white-space:pre;overflow:auto;resize:vertical;font:12px/14.4px 'Courier New',monospace;letter-spacing:0;tab-size:4;background:#FDF3E8;color:#40372D;direction:ltr;text-align:left;font-variant-ligatures:none}.output.inverted{background:#40372D;color:#FDF3E8}#status{margin:8px 0;min-height:24px;overflow-wrap:anywhere}[hidden]{display:none!important}@media(max-width:420px){.grid{gap:8px}.output{height:260px}.actions button{flex:1 1 auto}label{font-size:16px}}
 </style></head><body>
-<div id="drop" class="drop"><label for="file">Choose an image</label><input id="file" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp"><p class="hint">Drop an image here or paste an image from the clipboard. Files stay in the browser (up to 20 MB and 40 megapixels).</p><p id="imageInfo" class="hint" hidden></p><img id="preview" class="preview" alt="Source image preview" hidden></div>
+<div id="drop" class="drop"><label for="file">Choose an image</label><input id="file" type="file" accept="image/*"><p class="hint">Drop an image here or paste an image from the clipboard. Files stay in the browser (up to 20 MB and 40 megapixels).</p><p id="imageInfo" class="hint" hidden></p><img id="preview" class="preview" alt="Source image preview" hidden></div>
 <fieldset><legend>Output dimensions</legend><div class="grid">
 <div class="wide"><label for="preset">Size preset</label><select id="preset"><option value="40x20">Small (40 × 20)</option><option value="80x24">Classic terminal (80 × 24)</option><option value="80x43" selected>AngbandOS (80 × 43)</option><option value="120x60">Large (120 × 60)</option><option value="200x100">High detail (200 × 100)</option><option value="custom">Custom</option></select></div>
 <div><label for="width">Width (columns)</label><input id="width" type="number" min="1" max="400" step="1" value="80" inputmode="numeric"></div>
@@ -82,13 +82,32 @@ function generate(){
  setArt(lines.join('\n'),w+' columns × '+h+' rows — '+(w*h).toLocaleString('en-US')+' characters.');
  }catch(e){setArt('','Unable to convert this image: '+e.message);}
 }
-function clearImage(){sequence++;image=null;if(imageURL)URL.revokeObjectURL(imageURL);imageURL=null;by('file').value='';by('preview').removeAttribute('src');by('preview').hidden=true;by('imageInfo').hidden=true;by('imageInfo').textContent='';by('clear').disabled=true;}
-function load(file){if(!file)return;clearImage();cancelAnimationFrame(frame);if(file.size>20*1024*1024||!(/^image\/(png|jpeg|webp|gif|bmp|x-ms-bmp)$/.test(file.type)||(!file.type&&/\.(png|jpe?g|webp|gif|bmp)$/i.test(file.name)))){setArt('','Choose a supported image under 20 MB.');return;}
- const n=sequence,url=URL.createObjectURL(file),img=new Image();imageURL=url;setArt('','Loading image…');
- img.onload=()=>{if(n!==sequence)return;if(img.naturalWidth*img.naturalHeight>40000000){clearImage();setArt('','Choose an image below 40 megapixels.');return;}image=img;by('preview').src=url;by('preview').hidden=false;by('imageInfo').textContent=(file.name||'Pasted image')+' — '+img.naturalWidth+' × '+img.naturalHeight+' pixels';by('imageInfo').hidden=false;by('clear').disabled=false;syncLock('width');syncPreset();schedule();};
- img.onerror=()=>{if(n===sequence){clearImage();setArt('','The image could not be opened.');}};img.src=url;
+function clearImage(resetPicker=true){sequence++;image=null;if(imageURL)URL.revokeObjectURL(imageURL);imageURL=null;if(resetPicker)by('file').value='';by('preview').removeAttribute('src');by('preview').hidden=true;by('imageInfo').hidden=true;by('imageInfo').textContent='';by('clear').disabled=true;}
+function load(file){
+ if(!file){status('No image file was received. Please choose an image again.');return;}
+ clearImage(false);cancelAnimationFrame(frame);
+ const n=sequence,name=file.name||'Pasted image';
+ by('imageInfo').textContent=name+' — loading…';by('imageInfo').hidden=false;by('clear').disabled=false;
+ setArt('','Loading '+name+'…');
+ function fail(message){if(n!==sequence)return;by('imageInfo').textContent=name+' — '+message;setArt('',message);by('file').value='';}
+ if(file.size>20*1024*1024){fail('Choose an image under 20 MB.');return;}
+ let fallbackUsed=false;
+ function fallback(){
+  if(n!==sequence)return;
+  if(fallbackUsed){fail('The browser could not decode this image. Try a JPEG or PNG.');return;}
+  fallbackUsed=true;
+  try{const reader=new FileReader();reader.onload=()=>{if(n===sequence)decode(reader.result);};reader.onerror=()=>fail('The selected file could not be read.');reader.onabort=()=>fail('Reading the selected file was cancelled.');reader.readAsDataURL(file);}
+  catch(e){fail('The selected file could not be read: '+e.message);}
+ }
+ function decode(url){
+  if(n!==sequence)return;
+  const img=new Image();
+  img.onload=()=>{if(n!==sequence)return;if(!img.naturalWidth||!img.naturalHeight){fallback();return;}if(img.naturalWidth*img.naturalHeight>40000000){fail('Choose an image below 40 megapixels.');return;}image=img;by('preview').src=url;by('preview').hidden=false;by('imageInfo').textContent=name+' — '+img.naturalWidth+' × '+img.naturalHeight+' pixels';by('file').value='';syncLock('width');syncPreset();schedule();};
+  img.onerror=fallback;img.src=url;
+ }
+ try{imageURL=URL.createObjectURL(file);decode(imageURL);}catch(e){fallback();}
 }
-by('file').addEventListener('change',()=>load(by('file').files[0]));
+by('file').addEventListener('change',e=>load(e.target.files?.[0]));
 by('drop').addEventListener('dragover',e=>{e.preventDefault();by('drop').classList.add('active');});
 by('drop').addEventListener('dragleave',()=>by('drop').classList.remove('active'));
 by('drop').addEventListener('drop',e=>{e.preventDefault();by('drop').classList.remove('active');load(e.dataTransfer.files[0]);});
