@@ -32351,10 +32351,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single small basic medieval nature spellbook, plain leather binding with a tiny embossed branching twig symbol, thin volume with visible page edges and a simple closure, angled three-quarter view, no lettering; full book only."
       }
+    },
+    {
+      "title": "Nature Craft",
+      "page_id": 3986,
+      "media_id": 9662,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-nature-craft.png",
+      "master_commit": "5201104c5991e244e30b402982495b360403f9c1",
+      "master_sha256": "988d67b346b17fb9ca07d456185ea58f8992550f818acf5dcf73407f531589a6",
+      "master_blob": "209be3a4618bda954d7994e2a7b15d01e9a34e0e",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 47 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate closed medieval druidic leather-bound tome, deeply embossed interwoven oak leaves and branching twig motifs in a symmetrical cover medallion, ornate corners and binding, angled three-quarter view. No lettering."
+      }
+    },
+    {
+      "title": "Wild Forces",
+      "page_id": 3989,
+      "media_id": 9663,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wild-forces.png",
+      "master_commit": "5201104c5991e244e30b402982495b360403f9c1",
+      "master_sha256": "ec0a37ebbc4b63eff76fa85386dd1a592c6a465e7fabacd67365ee7a43af2812",
+      "master_blob": "e786d93777282a8f9dacf618fa9c2a56a5c08fd4",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 111 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A lavish ancient druidic leather-bound grimoire with an incised spiral gale and lightning-cloud motif embossed on the cover, ornate reinforced corners, long clasp, angled three-quarter view, distinct book design. No lettering."
+      }
+    },
+    {
+      "title": "Polearms",
+      "page_id": 2662,
+      "media_id": 9664,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-polearms.png",
+      "master_commit": "5201104c5991e244e30b402982495b360403f9c1",
+      "master_sha256": "87932d7ba92de605a91c4b6cea0ed94cc784b153eda21c5124e620ba666534b4",
+      "master_blob": "e0cc3de58adae5c900dfc6020d4f64ff7c109ee0",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1316 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A museum catalog still life of a few antique medieval polearms, including a long spear, glaive and halberd, displayed upright on their own without stand, distinct silhouettes, no people or action."
+      }
+    },
+    {
+      "title": "Awl-Pike",
+      "page_id": 4924,
+      "media_id": 9665,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-awl-pike.png",
+      "master_commit": "5201104c5991e244e30b402982495b360403f9c1",
+      "master_sha256": "e31f7b2debbce87afc2f053368ebee395a7708cb6cfdea08a2c49df3cd146f37",
+      "master_blob": "480533fa23b8d26a8beca474f53605c1359cac02",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 343 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single antique medieval awl-pike displayed as a museum object, long straight wooden shaft with narrow pointed metal head, entire object visible diagonally, no person or action."
+      }
+    },
+    {
+      "title": "Battle Axe",
+      "page_id": 4929,
+      "media_id": 9666,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-battle-axe.png",
+      "master_commit": "5201104c5991e244e30b402982495b360403f9c1",
+      "master_sha256": "2b71bc605a6cc193a03ef27c0c397df538318374de7b24054a4f96d8c20df273",
+      "master_blob": "1f60954174965cfccf497be962aca20004e0b14c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 286 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An isolated antique medieval battle axe as a museum collection still life, broad crescent-shaped axe head and sturdy wooden shaft, entire object visible diagonally, no person or action."
+      }
+    },
+    {
+      "title": "Beaked Axe",
+      "page_id": 4927,
+      "media_id": 9667,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-beaked-axe.png",
+      "master_commit": "5201104c5991e244e30b402982495b360403f9c1",
+      "master_sha256": "950b3d46e0778f3ac47666a2003aa732148c17e96c9d9377468e2526abcfa5ea",
+      "master_blob": "bf1697d7b8391c90c5c2ed8f0b8b4f5d8378d515",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 107 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single historical medieval beaked axe museum artifact with an axe blade and characteristic projecting beak, wooden haft, entire object visible diagonally, no person or action."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Nature Craft and Wild Forces, reconcile Nature Books, then Polearms overview and first entries in current Catalog TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Polearms: Broad Axe #4930, Glaive #4937, Great Axe #4938, Halberd #4928, Lance #4935, Lochaber Axe #4933; verify current TOC order, eligibility and prior holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -32442,17 +32556,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T16:36:09.163Z",
+    "verified_at": "2026-12-26T17:02:13.308Z",
     "pages": [
-      3777,
-      3772,
-      2683,
-      3987,
-      3988,
-      3985
+      3986,
+      3989,
+      2662,
+      4924,
+      4929,
+      4927
     ],
-    "art_commit": "6969a5d72878e432d463bad82afd249205281f99",
-    "pinned_standards_commit": "fa31604f2feb724352407fcdd4a8c1c393f06112",
+    "art_commit": "5201104c5991e244e30b402982495b360403f9c1",
+    "pinned_standards_commit": "c4f9999053e76e20c9a199b279827a555616b557",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
