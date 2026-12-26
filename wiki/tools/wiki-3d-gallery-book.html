@@ -40,7 +40,7 @@ output{display:block;height:29px;font-style:italic}
 'use strict';
 const el=id=>document.getElementById(id), stage=el('stage'),book=el('book');
 const leaves=5, sheets=[], motion=matchMedia('(prefers-reduced-motion: reduce)');
-let position=0,zoom=1,tilt=16,yaw=-12,roll=0,locked=false;
+let position=0,zoom=1,tilt=0,yaw=0,roll=0,locked=false;
 function texture(kind){
  const c=document.createElement('canvas');
  c.width=600;c.height=800;
@@ -106,11 +106,11 @@ for(let i=0;i<=leaves+1;i++){
  sheets.push(sheet);book.append(sheet);
 }
 function view(){
- const base=stage.clientWidth*.47;
+ const base=stage.clientWidth*.44;
  const w=base*zoom;
- stage.style.setProperty('--extent',Math.max(stage.clientWidth,w*2.9)+'px');
- book.style.left=Math.max(stage.clientWidth/2,w*1.45)+'px';
- stage.style.setProperty('--stage-height',Math.ceil(Math.max(300,w*3.4+50))+'px');
+ stage.style.setProperty('--extent',Math.max(stage.clientWidth,w*(position?2.15:1.15))+'px');
+ book.style.left=Math.max(stage.clientWidth/2,w*(position?1.075:.575))+'px';
+ stage.style.setProperty('--stage-height',Math.ceil(Math.max(180,w*(Math.abs(roll)>1||Math.abs(tilt)>1||Math.abs(yaw)>1?2.8:1.42)+28))+'px');
  requestAnimationFrame(()=>parent.postMessage({type:'angbandos-book-height',height:document.body.scrollHeight+8},'*'));
  book.style.setProperty('--w',w+'px');
  book.style.setProperty('--h',w*4/3+'px');
@@ -155,7 +155,7 @@ function magnify(delta){
 }
 el('minus').onclick=()=>magnify(-.2);
 el('plus').onclick=()=>magnify(.2);
-el('reset').onclick=()=>{zoom=1;tilt=16;yaw=-12;roll=0;magnify(0)};
+el('reset').onclick=()=>{zoom=1;tilt=0;yaw=0;roll=0;magnify(0)};
 let drag;
 stage.onpointerdown=e=>{
  if(locked||!e.isPrimary)return;
