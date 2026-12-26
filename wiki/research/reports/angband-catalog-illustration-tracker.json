@@ -22565,10 +22565,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An elderly powerful priest in elaborate ancient ceremonial vestments, long beard and ornate cap, calmly standing with hands folded."
       }
+    },
+    {
+      "title": "Pazuzu, Lord of Air",
+      "page_id": 6271,
+      "media_id": 9414,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-pazuzu-lord-of-air.png",
+      "master_commit": "3180678808994d4ffded71a676868eb2239cfc7c",
+      "master_sha256": "d77be00b77133a5e41e32b9996d892b72ef7f669dfbadfb0dcb90a83bbb4dbbb",
+      "master_blob": "e59ffcb37abade9d7db1c7405b5e90656be0ba68",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2052 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An ancient mythic wind spirit with two pairs of feathered wings, leonine face, and ornate Assyrian-inspired crown and textured body, original fantasy representation, hovering peacefully."
+      }
+    },
+    {
+      "title": "phantom",
+      "page_id": 6008,
+      "media_id": 9411,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-phantom.png",
+      "master_commit": "3180678808994d4ffded71a676868eb2239cfc7c",
+      "master_sha256": "393eacf2f53fdc2cbeb95f82258a3dbac041cd634843fb6eb4de4e78735d7eb1",
+      "master_blob": "0c03db16e1860c1ac55a7122ceb684893d5ed312",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 677 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A spectral dark apparition with indistinct hoodless face and long trailing ribbons of mist forming the body, clear outline and fine charcoal lines, no scenery."
+      }
+    },
+    {
+      "title": "phase spider",
+      "page_id": 5757,
+      "media_id": 9413,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-phase-spider.png",
+      "master_commit": "3180678808994d4ffded71a676868eb2239cfc7c",
+      "master_sha256": "5925e0977634f7196010b121a52693b92cde90893f194236b7d13445b06097ce",
+      "master_blob": "2695a02c62b3332ff6a36332fb0776f799dd2417",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 7186 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large stylized eight-legged spider, with overlapping offset contours around its legs suggesting the creature is intermittently phasing, natural resting posture, no web or background."
+      }
+    },
+    {
+      "title": "pit fiend",
+      "page_id": 6234,
+      "media_id": 9416,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-pit-fiend.png",
+      "master_commit": "3180678808994d4ffded71a676868eb2239cfc7c",
+      "master_sha256": "97a5fef079bd9379245a44a2acbc954430fe829a4660562866c90fb5f3033fef",
+      "master_blob": "608b293e5acb3501cdc02cc88f8d4149029b15a0",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 258 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive horned winged scaled fantasy demon, muscular body and broad folded batlike wings, ancient monstrous features, seated contemplatively, no weapon."
+      }
+    },
+    {
+      "title": "pitiful-looking beggar",
+      "page_id": 5191,
+      "media_id": 9415,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-pitiful-looking-beggar.png",
+      "master_commit": "3180678808994d4ffded71a676868eb2239cfc7c",
+      "master_sha256": "92dd6d4596b686d05e5929120d7c841edc6e3b4e5fa7b425a78408bb08f29e15",
+      "master_blob": "1a8058f2b7ca2b732cbb78112c4b3da83139e9aa",
+      "width": 1252,
+      "height": 1329,
+      "alpha": "Removed 182 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An elderly town beggar in a worn patched cloak, sitting on folded legs with an empty wooden bowl, sympathetic dignified expression, no surroundings."
+      }
+    },
+    {
+      "title": "plasma hound",
+      "page_id": 6130,
+      "media_id": 9412,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-plasma-hound.png",
+      "master_commit": "3180678808994d4ffded71a676868eb2239cfc7c",
+      "master_sha256": "a182f7a98a3af23bee447907ef61e1459a09d5820bc34d499dabec584c79a072",
+      "master_blob": "37eed854e1caf7525b43f59c808981ec8663171d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 490 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A powerful athletic hound with tightly drawn crackling wisps integrated into fur and mane suggesting magical plasma energy, no colors or luminous fills, natural standing profile."
+      }
     }
   ],
-  "updated": "2026-12-25",
-  "next_in_order": "Next: Pazuzu, Lord of Air #6271, phantom #6008, phase spider #5757, pit fiend #6234, pitiful-looking beggar #5191, plasma hound #6130; then plasma vortex #5986 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "updated": "2026-12-26",
+  "next_in_order": "Next: plasma vortex #5986, poltergeist #5365, potion mimic #3021, priest #5566, pseudo-dragon #5545, pukelman #5779; then purple mushroom patch #5422 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -22656,17 +22770,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-25T23:32:23.410Z",
+    "verified_at": "2026-12-26T00:00:55.392Z",
     "pages": [
-      5541,
-      6219,
-      6196,
-      5745,
-      5550,
-      6015
+      6271,
+      6008,
+      5757,
+      6234,
+      5191,
+      6130
     ],
-    "art_commit": "ccd728b325957e4cb4915a38dcc773997804b13b",
-    "pinned_standards_commit": "03f1373d0b81feedd1a8bada3921da504ca20c1f",
+    "art_commit": "3180678808994d4ffded71a676868eb2239cfc7c",
+    "pinned_standards_commit": "fcc37fb484415992a5988fb9567b041a4ca00609",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
