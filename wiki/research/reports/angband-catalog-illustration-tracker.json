@@ -24540,10 +24540,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original ancient imposing fantasy sorcerer, full body dressed in intricately patterned ceremonial robes, tall stylized headdress and a subtle ring on one hand, solemn commanding stance, no weapons or film imagery, face obscured by dimensional shadow rather than a helmet."
       }
+    },
+    {
+      "title": "Scatha the Worm",
+      "page_id": 6140,
+      "media_id": 9454,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scatha-the-worm.png",
+      "master_commit": "8834669e50675bad7b060e0dbdcb59b541496d58",
+      "master_sha256": "b9266d200dc4c310817dda8793f6d9d7bb73bb8d39819af78e3280b65d8ad79f",
+      "master_blob": "0509ff533ccca90e0b3dabeb17b4d3881140db2b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 885 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A named ancient frost dragon in original mythic bestiary interpretation, long sinuous body, jagged crown of horn ridges, heavy scales, curled tail, two folded wings and faint delicate graphite frost wisps, restful pose, no color."
+      }
+    },
+    {
+      "title": "scout",
+      "page_id": 5401,
+      "media_id": 9453,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scout.png",
+      "master_commit": "8834669e50675bad7b060e0dbdcb59b541496d58",
+      "master_sha256": "754cb231ab871b8e8648fc7023f11729004bbe790ad0075782519691f010656c",
+      "master_blob": "7f3fc0892822c98d5bfc502056be097a62efcd45",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 209 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An alert adult fantasy scout wearing practical short travel cloak and soft boots, one hand shading eyes as though looking toward a distant trail, no weapon and no scenery."
+      }
+    },
+    {
+      "title": "scrawny cat",
+      "page_id": 5189,
+      "media_id": 9456,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scrawny-cat.png",
+      "master_commit": "8834669e50675bad7b060e0dbdcb59b541496d58",
+      "master_sha256": "a3403c41a32c7f972960f9ca82735a7590756c6a1b6f118ed22ea44ee270fa01",
+      "master_blob": "f6ac889485bb9a62e47594bae59b976aa40984d9",
+      "width": 1222,
+      "height": 1363,
+      "alpha": "Removed 271 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small scrawny domestic stray cat, lean body and slightly scruffy fur, seated with ears angled and alert stare, naturalistic pencil study, not injured."
+      }
+    },
+    {
+      "title": "scroll mimic",
+      "page_id": 5747,
+      "media_id": 9458,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-mimic.png",
+      "master_commit": "8834669e50675bad7b060e0dbdcb59b541496d58",
+      "master_sha256": "26bb64d64805285e379f4c9035eb6ce65bdd07214a6451efe5242d8ae9068d59",
+      "master_blob": "879832534d1cab53d8b76444a01aeea19674e47a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 485 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An uncanny fantasy mimic disguised as an old curled parchment scroll, small tucked legs and subtle eyes just visible inside rolled edges, no readable writing, no separate object or setting."
+      }
+    },
+    {
+      "title": "scruffy little dog",
+      "page_id": 5190,
+      "media_id": 9457,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scruffy-little-dog.png",
+      "master_commit": "8834669e50675bad7b060e0dbdcb59b541496d58",
+      "master_sha256": "9a8d9ac670e6e5265233928829807548d03046fd746d28fa564f2c485e86a6e5",
+      "master_blob": "c42f5fd3bf4fa1cff66b28a13d966d693dcdec07",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 641 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small scruffy terrier-like stray dog, thin but healthy-looking, shaggy uneven coat, wary alert expression in restful standing pose, naturalistic bestiary study."
+      }
+    },
+    {
+      "title": "scruffy looking hobbit",
+      "page_id": 5370,
+      "media_id": 9455,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scruffy-looking-hobbit.png",
+      "master_commit": "8834669e50675bad7b060e0dbdcb59b541496d58",
+      "master_sha256": "e0a4c9af46103aeba892d6c6bd26b7f8bab9a653a3006949659dd6cfd30c736b",
+      "master_blob": "de5c1c9619e0512e4ed222325f2f756b2f0a3013",
+      "width": 1158,
+      "height": 1438,
+      "alpha": "Removed 119 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A short adult halfling traveler with curly hair, rounded ears, bare hairy feet, rumpled patchwork vest and travel clothing, kindly bedraggled expression, standing at ease."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Scatha the Worm, scout, scrawny cat, scroll mimic, scruffy little dog, scruffy looking hobbit; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: serpent of chaos, serpent of the brownlands, Serpent-Sauron, shade, shadow, shadow drake; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -24631,17 +24745,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T02:59:36.884Z",
+    "verified_at": "2026-12-26T03:31:12.103Z",
     "pages": [
-      5737,
-      5344,
-      5768,
-      6163,
-      5740,
-      6287
+      6140,
+      5401,
+      5189,
+      5747,
+      5190,
+      5370
     ],
-    "art_commit": "03398505192f27b93813db6919d6abe7e2f80521",
-    "pinned_standards_commit": "7db24e2c8477321165120fdd0f672fa748176a82",
+    "art_commit": "8834669e50675bad7b060e0dbdcb59b541496d58",
+    "pinned_standards_commit": "8fc7616b46b6749635926e54cd481579e27f0d76",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
