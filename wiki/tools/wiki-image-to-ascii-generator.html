@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Image to ASCII Art Generator</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#40372D;font:17px/1.25 'Palatino Linotype',Palatino,Georgia,serif;background:transparent}label{display:block;font-weight:bold;margin:0 0 4px}input,select,textarea,button{font:inherit;color:inherit}input[type=file],input[type=number],input[type=text],select,textarea{display:block;width:100%;min-width:0;background:#FDF3E8;border:1px solid #797065;border-radius:2px;padding:8px}input[type=range]{width:100%;accent-color:#797065;margin:4px 0}input[type=checkbox]{accent-color:#595045}button{background:#F2E7DC;color:#000000;border:1px solid #797065;border-radius:2px;min-height:44px;padding:7px 12px;cursor:pointer}button:hover:not(:disabled){background:#A2978C}button:disabled{color:#797065;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #40372D;outline-offset:2px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin:12px 0}.wide{grid-column:1/-1}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.hint{font-size:15px;color:#595045;margin:4px 0 8px}.drop{border:1px dashed #797065;padding:10px;background:transparent}.drop.active{background:#E9DED3}.preview{display:block;max-height:120px;max-width:100%;object-fit:contain;margin:8px auto}.check{display:flex;align-items:center;gap:7px;font-weight:normal;min-height:32px;margin:0}.check input{flex:none}fieldset{margin:12px 0;padding:8px 10px;border:1px solid #797065;min-width:0}legend{font-weight:bold;padding:0 4px}summary{cursor:pointer;font-weight:bold;min-height:32px}.output{width:100%;height:320px;min-height:160px;white-space:pre;overflow:auto;resize:vertical;font:12px/14.4px 'Courier New',monospace;letter-spacing:0;tab-size:4;background:#FDF3E8;color:#40372D;direction:ltr;text-align:left;font-variant-ligatures:none}.output.inverted{background:#40372D;color:#FDF3E8}#status{margin:8px 0;min-height:24px;overflow-wrap:anywhere}[hidden]{display:none!important}@media(max-width:420px){.grid{gap:8px}.output{height:260px}.actions button{flex:1 1 auto}label{font-size:16px}}
+</style></head><body>
+<div id="drop" class="drop"><label for="file">Choose an image</label><input id="file" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp"><p class="hint">Drop an image here or paste an image from the clipboard. Files stay in the browser (up to 20 MB and 40 megapixels).</p><p id="imageInfo" class="hint" hidden></p><img id="preview" class="preview" alt="Source image preview" hidden></div>
+<fieldset><legend>Output dimensions</legend><div class="grid">
+<div class="wide"><label for="preset">Size preset</label><select id="preset"><option value="40x20">Small (40 × 20)</option><option value="80x24">Classic terminal (80 × 24)</option><option value="80x43" selected>AngbandOS (80 × 43)</option><option value="120x60">Large (120 × 60)</option><option value="200x100">High detail (200 × 100)</option><option value="custom">Custom</option></select></div>
+<div><label for="width">Width (columns)</label><input id="width" type="number" min="1" max="400" step="1" value="80" inputmode="numeric"></div>
+<div><label for="height">Height (rows)</label><input id="height" type="number" min="1" max="240" step="1" value="43" inputmode="numeric"></div>
+<label class="check wide"><input id="lock" type="checkbox"> Lock to image proportions</label>
+<div class="wide"><label for="fit">Image fit</label><select id="fit"><option value="fit">Fit — preserve proportions, pad with spaces</option><option value="fill">Fill — preserve proportions, crop</option><option value="stretch">Stretch — fill exact dimensions</option></select></div>
+<div><label for="horizontal">Horizontal alignment</label><select id="horizontal"><option value="0">Left</option><option value="0.5" selected>Center</option><option value="1">Right</option></select></div>
+<div><label for="vertical">Vertical alignment</label><select id="vertical"><option value="0">Top</option><option value="0.5" selected>Center</option><option value="1">Bottom</option></select></div>
+</div><p class="hint">Dimensions include blank padding. Lock adjusts the other dimension when a size is edited; presets always use their exact grid.</p></fieldset>
+<div class="grid"><div class="wide"><label for="style">Art style</label><select id="style"><option value="shaded">Detailed shading</option><option value="traditional">Traditional ASCII</option><option value="outline">Outline</option><option value="silhouette">Silhouette</option></select></div>
+<div><label for="contrast">Contrast: <output id="contrastValue">1.0</output></label><input id="contrast" type="range" min="0.5" max="3" value="1" step="0.1"></div>
+<div><label for="brightness">Brightness: <output id="brightnessValue">0</output></label><input id="brightness" type="range" min="-100" max="100" value="0" step="5"></div>
+<label class="check"><input id="invert" type="checkbox"> Invert tones</label><label class="check"><input id="white" type="checkbox"> Remove near-white background</label>
+</div>
+<details><summary>Advanced character settings</summary><div class="grid"><div class="wide"><label for="ramp">Custom characters (light to dark)</label><input id="ramp" type="text" maxlength="94" placeholder="Use style default"><p class="hint">Printable ASCII only. Blank space is always reserved for padding and transparency. Custom sets apply to shading styles.</p></div><div><label for="ratio">Character width ÷ height</label><input id="ratio" type="number" min="0.2" max="1" step="0.05" value="0.5"></div><div><label for="zoom">Preview font size</label><input id="zoom" type="range" min="8" max="20" value="12" step="1"></div><label class="check wide"><input id="dark" type="checkbox"> Dark preview and PNG background</label></div></details>
+<div class="actions"><button id="reset" type="button">Reset settings</button><button id="clear" type="button" disabled>Clear image</button></div>
+<label for="result">ASCII art</label><textarea id="result" class="output" readonly wrap="off" spellcheck="false" aria-describedby="status"></textarea>
+<div class="actions"><button id="copy" type="button" disabled>Copy</button><button id="txt" type="button" disabled>Download TXT</button><button id="png" type="button" disabled>Download PNG</button></div>
+<p id="status" role="status" aria-live="polite">Choose an image to begin.</p><noscript>Enable JavaScript to use this generator.</noscript>
+<script>
+'use strict';
+const by=id=>document.getElementById(id), clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+const presets=['40x20','80x24','80x43','120x60','200x100'];
+const defaults={shaded:' .,:;irsXA253hMHGS#9B&@',traditional:' .:-=+*#%@'};
+let image=null,imageURL=null,sequence=0,frame=0,art='',gridWidth=80,gridHeight=43;
+function canvas(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c;}
+function status(s){by('status').textContent=s;}
+function setArt(s,message){art=s;by('result').value=s;for(const id of ['copy','txt','png'])by(id).disabled=!s;status(message);}
+function dim(id,max){const n=Number(by(id).value);return Number.isInteger(n)&&n>=1&&n<=max?n:null;}
+function cellRatio(){const n=Number(by('ratio').value);return Number.isFinite(n)&&n>=.2&&n<=1?n:.5;}
+function syncPreset(){const key=by('width').value+'x'+by('height').value;by('preset').value=presets.includes(key)?key:'custom';}
+function syncLock(changed){if(!by('lock').checked||!image)return;const w=dim('width',400),h=dim('height',240),r=cellRatio(),aspect=image.naturalWidth/image.naturalHeight;if(changed==='height'&&h)by('width').value=clamp(Math.round(h*aspect/r),1,400);else if(w)by('height').value=clamp(Math.round(w*r/aspect),1,240);}
+function labels(){by('contrastValue').value=Number(by('contrast').value).toFixed(1);by('brightnessValue').value=by('brightness').value;const font=Number(by('zoom').value);const ctx=canvas(1,1).getContext('2d');ctx.font=font+'px "Courier New", monospace';by('result').style.fontSize=font+'px';by('result').style.lineHeight=(ctx.measureText('M').width/cellRatio())+'px';by('result').classList.toggle('inverted',by('dark').checked);}
+function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(generate);}
+function placement(iw,ih,w,h,ratio,mode,ax,ay){const pw=w*ratio,ph=h;let dw=pw,dh=ph;if(mode!=='stretch'){const s=mode==='fill'?Math.max(pw/iw,ph/ih):Math.min(pw/iw,ph/ih);dw=iw*s;dh=ih*s;}return {x:(pw-dw)*ax/ratio,y:(ph-dh)*ay,w:dw/ratio,h:dh};}
+function generate(){
+ labels();
+ if(!image){setArt('','Choose an image to begin.');return;}
+ const w=dim('width',400),h=dim('height',240);
+ if(!w||!h){setArt('','Enter whole-number dimensions: width 1–400, height 1–240.');return;}
+ const raw=by('ramp').value;
+ if(raw&&(!/^[ -~]+$/.test(raw)||!raw.trim())){setArt('','Custom characters must include printable ASCII other than spaces.');return;}
+ const style=by('style').value,ramp=raw?' '+raw.replace(/ /g,''):(defaults[style]||' #'),ratio=cellRatio();
+ const box=placement(image.naturalWidth,image.naturalHeight,w,h,ratio,by('fit').value,Number(by('horizontal').value),Number(by('vertical').value));
+ const ss=4,sw=w*ss,sh=h*ss,c=canvas(sw,sh),ctx=c.getContext('2d',{willReadFrequently:true});
+ try{
+ ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(image,box.x*ss,box.y*ss,box.w*ss,box.h*ss);
+ const data=ctx.getImageData(0,0,sw,sh).data,values=new Float32Array(w*h),coverage=new Float32Array(w*h);
+ const contrast=Number(by('contrast').value),brightness=Number(by('brightness').value),inv=by('invert').checked,white=by('white').checked;
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+  let sum=0,aSum=0;for(let sy=0;sy<ss;sy++)for(let sx=0;sx<ss;sx++){
+   const k=((y*ss+sy)*sw+x*ss+sx)*4;
+   let a=data[k+3]/255,l=.2126*data[k]+.7152*data[k+1]+.0722*data[k+2];
+   if(white&&l>=245)a=0;
+   l=clamp((l-127.5)*contrast+127.5+brightness,0,255);
+   sum+=(inv?l/255:1-l/255)*a;aSum+=a;
+  }
+  const i=y*w+x;values[i]=sum/(ss*ss);coverage[i]=aSum/(ss*ss);
+ }
+ const lines=[];
+ const at=(x,y)=>x<0||y<0||x>=w||y>=h?0:values[y*w+x];
+ for(let y=0;y<h;y++){let line='';for(let x=0;x<w;x++){
+  const i=y*w+x,v=values[i];let ch=' ';
+  if(coverage[i]>.005){
+   if(style==='outline'){
+    const gx=at(x+1,y-1)+2*at(x+1,y)+at(x+1,y+1)-at(x-1,y-1)-2*at(x-1,y)-at(x-1,y+1);
+    const gy=at(x-1,y+1)+2*at(x,y+1)+at(x+1,y+1)-at(x-1,y-1)-2*at(x,y-1)-at(x+1,y-1);
+    const mag=Math.hypot(gx,gy);
+    if(mag>.37){const ax=Math.abs(gx),ay=Math.abs(gy);ch=ax>2*ay?'|':ay>2*ax?'-':gx*gy>0?'/':'\\';}
+   }else if(style==='silhouette')ch=v>=.45?'#':' ';
+   else ch=ramp.charAt(clamp(Math.round(v*(ramp.length-1)),0,ramp.length-1));
+  }
+  line+=ch;
+ }lines.push(line);}
+ gridWidth=w;gridHeight=h;
+ setArt(lines.join('\n'),w+' columns × '+h+' rows — '+(w*h).toLocaleString('en-US')+' characters.');
+ }catch(e){setArt('','Unable to convert this image: '+e.message);}
+}
+function clearImage(){sequence++;image=null;if(imageURL)URL.revokeObjectURL(imageURL);imageURL=null;by('file').value='';by('preview').removeAttribute('src');by('preview').hidden=true;by('imageInfo').hidden=true;by('imageInfo').textContent='';by('clear').disabled=true;}
+function load(file){if(!file)return;clearImage();cancelAnimationFrame(frame);if(file.size>20*1024*1024||!(/^image\/(png|jpeg|webp|gif|bmp|x-ms-bmp)$/.test(file.type)||(!file.type&&/\.(png|jpe?g|webp|gif|bmp)$/i.test(file.name)))){setArt('','Choose a supported image under 20 MB.');return;}
+ const n=sequence,url=URL.createObjectURL(file),img=new Image();imageURL=url;setArt('','Loading image…');
+ img.onload=()=>{if(n!==sequence)return;if(img.naturalWidth*img.naturalHeight>40000000){clearImage();setArt('','Choose an image below 40 megapixels.');return;}image=img;by('preview').src=url;by('preview').hidden=false;by('imageInfo').textContent=(file.name||'Pasted image')+' — '+img.naturalWidth+' × '+img.naturalHeight+' pixels';by('imageInfo').hidden=false;by('clear').disabled=false;syncLock('width');syncPreset();schedule();};
+ img.onerror=()=>{if(n===sequence){clearImage();setArt('','The image could not be opened.');}};img.src=url;
+}
+by('file').addEventListener('change',()=>load(by('file').files[0]));
+by('drop').addEventListener('dragover',e=>{e.preventDefault();by('drop').classList.add('active');});
+by('drop').addEventListener('dragleave',()=>by('drop').classList.remove('active'));
+by('drop').addEventListener('drop',e=>{e.preventDefault();by('drop').classList.remove('active');load(e.dataTransfer.files[0]);});
+document.addEventListener('paste',e=>{const item=Array.from(e.clipboardData?.items||[]).find(x=>x.kind==='file'&&x.type.startsWith('image/'));if(item){e.preventDefault();load(item.getAsFile());}});
+by('preset').addEventListener('change',()=>{if(by('preset').value==='custom')return;const [w,h]=by('preset').value.split('x');by('width').value=w;by('height').value=h;by('lock').checked=false;schedule();});
+for(const id of ['width','height'])by(id).addEventListener('input',()=>{syncLock(id);syncPreset();schedule();});
+for(const id of ['lock','ratio'])by(id).addEventListener('input',()=>{syncLock('width');syncPreset();schedule();});
+for(const id of ['fit','horizontal','vertical','style','contrast','brightness','invert','white','ramp','zoom','dark'])by(id).addEventListener('input',schedule);
+by('reset').addEventListener('click',()=>{for(const [k,v] of Object.entries({width:80,height:43,preset:'80x43',fit:'fit',horizontal:'.5',vertical:'.5',style:'shaded',contrast:1,brightness:0,ramp:'',ratio:.5,zoom:12}))by(k).value=String(v);by('horizontal').value='0.5';by('vertical').value='0.5';for(const id of ['lock','invert','white','dark'])by(id).checked=false;schedule();});
+by('clear').addEventListener('click',()=>{clearImage();schedule();});
+by('copy').addEventListener('click',async()=>{if(!art)return;try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(art);status('Copied '+gridWidth+' × '+gridHeight+' ASCII art.');return;}}catch(e){}by('result').focus();by('result').select();try{if(document.execCommand('copy')){status('Copied ASCII art.');return;}}catch(e){}status('Art selected. Use the device’s Copy command.');});
+function download(blob,name){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);}
+by('txt').addEventListener('click',()=>{if(art)download(new Blob([art],{type:'text/plain;charset=utf-8'}),'ascii-art-'+gridWidth+'x'+gridHeight+'.txt');});
+by('png').addEventListener('click',()=>{if(!art)return;const probe=canvas(1,1).getContext('2d');probe.font='20px "Courier New", monospace';const base=probe.measureText('M').width,scale=Math.min(1,Math.sqrt(12000000/(gridWidth*gridHeight*base*base/cellRatio())),8190/(gridWidth*base),8190/(gridHeight*base/cellRatio())),font=Math.max(1,Math.floor(20*scale));probe.font=font+'px "Courier New", monospace';const cw=probe.measureText('M').width,ch=cw/cellRatio(),c=canvas(Math.ceil(gridWidth*cw),Math.ceil(gridHeight*ch)),ctx=c.getContext('2d'),dark=by('dark').checked;ctx.fillStyle=dark?'#40372D':'#FDF3E8';ctx.fillRect(0,0,c.width,c.height);ctx.fillStyle=dark?'#FDF3E8':'#40372D';ctx.font=font+'px "Courier New", monospace';ctx.textBaseline='middle';art.split('\n').forEach((line,y)=>ctx.fillText(line,0,(y+.5)*ch));const name='ascii-art-'+gridWidth+'x'+gridHeight+'.png';c.toBlob(blob=>{if(blob)download(blob,name);else status('PNG export failed.');},'image/png');});
+labels();generate();
+</script></body></html>
