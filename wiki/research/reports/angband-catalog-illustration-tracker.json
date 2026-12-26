@@ -33434,10 +33434,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of intellect, tall rectangular antique glass bottle with softened corners and embossed open-book medallion, cork and subtle knotwork, visible liquid, no lettering."
       }
+    },
+    {
+      "title": "Potion of Life",
+      "page_id": 4357,
+      "media_id": 9750,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-life.png",
+      "master_commit": "1e8cc2e4799506da00e758a641825996d9e3e48a",
+      "master_sha256": "bc903fb52794ee2710c696ec59723e748395c432645bf8c5e8ae43df5f96b5e8",
+      "master_blob": "b15e156475a76dbc060862a6270571cee2d1deca",
+      "width": 1122,
+      "height": 1484,
+      "alpha": "Removed 466 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate rounded medieval glass elixir flask with cork, metal filigree neck, and a deeply etched branching tree motif on the round body, precious life elixir; single vessel."
+      }
+    },
+    {
+      "title": "Potion of Neutralize Poison",
+      "page_id": 4359,
+      "media_id": 9751,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-neutralize-poison.png",
+      "master_commit": "1e8cc2e4799506da00e758a641825996d9e3e48a",
+      "master_sha256": "d8690cddeb06c3d00111f139a874626388c269e752cf3ca3de6dc85c78bca945",
+      "master_blob": "eb3bf80d60e83b1b5164699a8f5d84edd871a195",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 561 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A slender medieval glass flask with a bound cork and botanical leaf relief engraved on the front of the vessel, fictional fantasy antidote; single vessel."
+      }
+    },
+    {
+      "title": "Potion of Nimbleness",
+      "page_id": 4363,
+      "media_id": 9752,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-nimbleness.png",
+      "master_commit": "1e8cc2e4799506da00e758a641825996d9e3e48a",
+      "master_sha256": "8018e716228c9abee1a4ec1e6ef20b38703827727b824d58bc0f3a4156d453ed",
+      "master_blob": "f379893044635a6730e2bcd6263e301b2ee79b1b",
+      "width": 1172,
+      "height": 1421,
+      "alpha": "Removed 644 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A tiny compact elegant medieval glass flask with cork, tapered curved body with little engraved leaping hare medallion, suggesting nimbleness; single vessel."
+      }
+    },
+    {
+      "title": "Potion of Poison",
+      "page_id": 4380,
+      "media_id": 9753,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-poison.png",
+      "master_commit": "1e8cc2e4799506da00e758a641825996d9e3e48a",
+      "master_sha256": "922e8bdc8aa26bf2349191046be43b86fdfb5df02f27980cf45a9c46f25593c8",
+      "master_blob": "b38fe6cf3a08f8902a999d60fa095227deb5a604",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 936 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fictional fantasy potion bottle with cork, squat angular body and simple thorn-like engraving indicating danger, no actual recipe or letters. Single vessel."
+      }
+    },
+    {
+      "title": "Potion of Resist Cold",
+      "page_id": 4372,
+      "media_id": 9754,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-resist-cold.png",
+      "master_commit": "1e8cc2e4799506da00e758a641825996d9e3e48a",
+      "master_sha256": "7d4dd7bf6f63cdf34ae82b2238810bdcded0dc2bcb9281e595d20f9036fe28e5",
+      "master_blob": "7dfe1d34f0ddf536726021e16d246f45fd17fad3",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 253 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A corked medieval glass flask with an engraved delicate six-point crystalline snowflake medallion, elegant pear-shaped body; single vessel."
+      }
+    },
+    {
+      "title": "Potion of Resist Heat",
+      "page_id": 4369,
+      "media_id": 9755,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-resist-heat.png",
+      "master_commit": "1e8cc2e4799506da00e758a641825996d9e3e48a",
+      "master_sha256": "eb827a60b1f7da6f513c48ed233ce119d5fa1c4921cf316110c6c668e66f0486",
+      "master_blob": "66830ced3846e6f673cdfee21df044bff9dbfd63",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 392 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A distinctive medieval glass flask with wide foot, rounded shoulders, narrow neck and cork, an engraved flame-shaped decorative medallion on the front, fantasy heat-resistance potion; single vessel."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Potion of Life #4357, Neutralize Poison #4359, Nimbleness #4363, Poison #4380, Resist Cold #4372, Resist Heat #4369. Attach computer before invoking image generation. Potion of Intelligence #4343 is on moderation hold; do not retry. Continue current TOC order; preserve earlier holds.",
+  "next_in_order": "Next: Resist Poison #4370, Restore Life Levels #4356, Restore Mana #4360, Salt Water #4381, Sleep #4377, Slime Mold Juice #4375. Attach computer before image generation; preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33525,17 +33639,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T21:33:55.016Z",
+    "verified_at": "2026-12-26T22:33:16.999Z",
     "pages": [
-      4349,
-      4353,
-      4350,
-      4367,
-      4376,
-      4355
+      4357,
+      4359,
+      4363,
+      4380,
+      4372,
+      4369
     ],
-    "art_commit": "6aef6cd71a223f2b0f88b516fcf4c8fe3e043095",
-    "pinned_standards_commit": "6f172c750055afc8abb9fb9a701fc827c71092e7",
+    "art_commit": "1e8cc2e4799506da00e758a641825996d9e3e48a",
+    "pinned_standards_commit": "dee107d25e508a4edf82fa6556be33ea433666c5",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -33543,7 +33657,7 @@
       "70dbb36272138f10175ef21548ece0f19cd4fb48",
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     ],
-    "index_blob": "bafe0efa96ebd8c70d26eddbe3c895d112aee82e"
+    "index_blob": "93327fc92650773e51b2b2ab721e1ccf0943b505"
   },
   "generation_holds": {
     "4343": {
@@ -33729,27 +33843,32 @@
     "4357": {
       "title": "Potion of Life",
       "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
-      "last_checked": "2026-12-26T21:59:26.551Z"
+      "last_checked": "2026-12-26T21:59:26.551Z",
+      "resolution": "Generated successfully with attached computer; archived, installed and verified."
     },
     "4359": {
       "title": "Potion of Neutralize Poison",
       "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
-      "last_checked": "2026-12-26T21:59:26.551Z"
+      "last_checked": "2026-12-26T21:59:26.551Z",
+      "resolution": "Generated successfully with attached computer; archived, installed and verified."
     },
     "4363": {
       "title": "Potion of Nimbleness",
       "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
-      "last_checked": "2026-12-26T21:59:26.551Z"
+      "last_checked": "2026-12-26T21:59:26.551Z",
+      "resolution": "Generated successfully with attached computer; archived, installed and verified."
     },
     "4372": {
       "title": "Potion of Resist Cold",
       "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
-      "last_checked": "2026-12-26T21:59:26.551Z"
+      "last_checked": "2026-12-26T21:59:26.551Z",
+      "resolution": "Generated successfully with attached computer; archived, installed and verified."
     },
     "4380": {
       "title": "Potion of Poison",
       "reason": "Built-in generator returned success without materialized file path while cloud computer was detached; no accessible image file found locally or in Library. No artwork installed. Resume with computer attached before generating.",
-      "last_checked": "2026-12-26T21:59:26.551Z"
+      "last_checked": "2026-12-26T21:59:26.551Z",
+      "resolution": "Generated successfully with attached computer; archived, installed and verified."
     }
   },
   "last_delivery_failure": {
