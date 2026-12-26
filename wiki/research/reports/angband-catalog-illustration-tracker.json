@@ -22793,10 +22793,574 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A short ancient stone sentinel resembling a stout crouching humanlike carved statue, weathered moss-free rock surface, angular features and pale glinting eyes, no platform."
       }
+    },
+    {
+      "title": "purple mushroom patch",
+      "page_id": 5422,
+      "media_id": 9426,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-purple-mushroom-patch.png",
+      "master_commit": "44df59949fe64d215632535445037b42dd97dfdd",
+      "master_sha256": "ab7035ec03f180c610e06aab2774659bb005c607de637f464073e5e9a9ef814b",
+      "master_blob": "1c5aff46e6f2593bcaba54cab899ae5ffd3cabb8",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 270 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Purple tint.",
+      "color_exception": {
+        "word": "Purple",
+        "swatches": [
+          "#E7DCE8",
+          "#D6C5DD",
+          "#C4AFCD",
+          "#B19ABD",
+          "#9D85AA",
+          "#886F96",
+          "#725A80",
+          "#5B476A",
+          "#493755"
+        ],
+        "scope": "Upper cap material only; stalks and underside gills remain neutral.",
+        "mask_polygons_native": [
+          [
+            [
+              446,
+              288
+            ],
+            [
+              456,
+              214
+            ],
+            [
+              520,
+              137
+            ],
+            [
+              637,
+              59
+            ],
+            [
+              747,
+              19
+            ],
+            [
+              864,
+              6
+            ],
+            [
+              997,
+              27
+            ],
+            [
+              1104,
+              91
+            ],
+            [
+              1189,
+              187
+            ],
+            [
+              1248,
+              278
+            ],
+            [
+              1272,
+              347
+            ],
+            [
+              1258,
+              395
+            ],
+            [
+              1218,
+              411
+            ],
+            [
+              1154,
+              392
+            ],
+            [
+              1074,
+              366
+            ],
+            [
+              992,
+              331
+            ],
+            [
+              912,
+              299
+            ],
+            [
+              803,
+              286
+            ],
+            [
+              691,
+              288
+            ],
+            [
+              587,
+              291
+            ],
+            [
+              510,
+              315
+            ],
+            [
+              464,
+              336
+            ]
+          ],
+          [
+            [
+              177,
+              616
+            ],
+            [
+              182,
+              552
+            ],
+            [
+              219,
+              480
+            ],
+            [
+              283,
+              416
+            ],
+            [
+              358,
+              374
+            ],
+            [
+              443,
+              355
+            ],
+            [
+              518,
+              363
+            ],
+            [
+              581,
+              395
+            ],
+            [
+              627,
+              451
+            ],
+            [
+              651,
+              494
+            ],
+            [
+              608,
+              496
+            ],
+            [
+              547,
+              502
+            ],
+            [
+              470,
+              534
+            ],
+            [
+              382,
+              581
+            ],
+            [
+              296,
+              643
+            ],
+            [
+              227,
+              675
+            ],
+            [
+              192,
+              651
+            ]
+          ],
+          [
+            [
+              867,
+              643
+            ],
+            [
+              888,
+              589
+            ],
+            [
+              947,
+              539
+            ],
+            [
+              1010,
+              512
+            ],
+            [
+              1066,
+              504
+            ],
+            [
+              1136,
+              531
+            ],
+            [
+              1192,
+              579
+            ],
+            [
+              1226,
+              640
+            ],
+            [
+              1234,
+              688
+            ],
+            [
+              1216,
+              715
+            ],
+            [
+              1173,
+              707
+            ],
+            [
+              1114,
+              677
+            ],
+            [
+              1056,
+              651
+            ],
+            [
+              989,
+              624
+            ],
+            [
+              936,
+              621
+            ],
+            [
+              899,
+              637
+            ]
+          ],
+          [
+            [
+              499,
+              797
+            ],
+            [
+              510,
+              741
+            ],
+            [
+              555,
+              683
+            ],
+            [
+              603,
+              651
+            ],
+            [
+              667,
+              637
+            ],
+            [
+              728,
+              656
+            ],
+            [
+              781,
+              701
+            ],
+            [
+              816,
+              752
+            ],
+            [
+              827,
+              789
+            ],
+            [
+              792,
+              803
+            ],
+            [
+              757,
+              800
+            ],
+            [
+              709,
+              805
+            ],
+            [
+              645,
+              824
+            ],
+            [
+              592,
+              843
+            ],
+            [
+              550,
+              851
+            ],
+            [
+              512,
+              837
+            ]
+          ],
+          [
+            [
+              800,
+              885
+            ],
+            [
+              819,
+              840
+            ],
+            [
+              867,
+              805
+            ],
+            [
+              923,
+              800
+            ],
+            [
+              957,
+              824
+            ],
+            [
+              986,
+              861
+            ],
+            [
+              992,
+              893
+            ],
+            [
+              976,
+              923
+            ],
+            [
+              933,
+              933
+            ],
+            [
+              883,
+              925
+            ],
+            [
+              845,
+              912
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 85.9328–231.2396 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 342122,
+        "visible_region_pixels": 380129,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact group of edible-looking woodland mushrooms with rounded caps of different sizes and pale neutral stalks, no soil or ground, rendered as a natural history specimen."
+      }
+    },
+    {
+      "title": "purple worm",
+      "page_id": 5838,
+      "media_id": 9427,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-purple-worm.png",
+      "master_commit": "44df59949fe64d215632535445037b42dd97dfdd",
+      "master_sha256": "249de7c2c9863ca2c02867a8b8dba1ebb11f93b30fc5f1708f0a6246cdab7b1d",
+      "master_blob": "759c109f93954a03148dfa19f18aa3541b12b559",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 81 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Purple tint.",
+      "color_exception": {
+        "word": "Purple",
+        "swatches": [
+          "#E7DCE8",
+          "#D6C5DD",
+          "#C4AFCD",
+          "#B19ABD",
+          "#9D85AA",
+          "#886F96",
+          "#725A80",
+          "#5B476A",
+          "#493755"
+        ],
+        "scope": "Segmented outer body; teeth, mouth and transparent exterior excluded.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [
+          [
+            [
+              798,
+              213
+            ],
+            [
+              827,
+              126
+            ],
+            [
+              894,
+              67
+            ],
+            [
+              969,
+              49
+            ],
+            [
+              1040,
+              58
+            ],
+            [
+              1102,
+              113
+            ],
+            [
+              1145,
+              184
+            ],
+            [
+              1168,
+              257
+            ],
+            [
+              1163,
+              334
+            ],
+            [
+              1120,
+              426
+            ],
+            [
+              1060,
+              476
+            ],
+            [
+              976,
+              499
+            ],
+            [
+              907,
+              469
+            ],
+            [
+              848,
+              414
+            ],
+            [
+              802,
+              339
+            ],
+            [
+              779,
+              270
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 71.8251–221.3868 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 786249,
+        "visible_region_pixels": 873610,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge fantastical segmented worm coiled upright, strongly detailed ridged hide and circular jaw, no injury or gore."
+      }
+    },
+    {
+      "title": "Qlzqqlzuup, the Emperor Quylthulg",
+      "page_id": 6236,
+      "media_id": 9425,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-qlzqqlzuup-the-emperor-quylthulg.png",
+      "master_commit": "44df59949fe64d215632535445037b42dd97dfdd",
+      "master_sha256": "0e6e342b8b42c77f8c91ba1d4ec6ec1a9a7469b1e019a9ab8dc5f72f13bbaf55",
+      "master_blob": "5b293991e3500f752fb13b4aa83fda1ecb16b9d5",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 96 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous strange ancient quylthulg, mound of layered organic folds with rounded lobes and flowing ridges, larger elaborate form distinct from ordinary jelly, no eyes, no visible organs or gore."
+      }
+    },
+    {
+      "title": "Quaker, Master of Earth",
+      "page_id": 6056,
+      "media_id": 9423,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quaker-master-of-earth.png",
+      "master_commit": "44df59949fe64d215632535445037b42dd97dfdd",
+      "master_sha256": "ad3cd264214dc0d567d8eb96653d3a653084fb56f610dee68426e9d175c10440",
+      "master_blob": "c7f238cc0fc014c4754f327e636a5c904b6f00ce",
+      "width": 1246,
+      "height": 1336,
+      "alpha": "Removed 436 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original massive upright earth elemental composed of massive angular boulders and weathered rocky layers, crownlike rough head and powerful arms, no surrounding stones or scene."
+      }
+    },
+    {
+      "title": "quasit",
+      "page_id": 5684,
+      "media_id": 9428,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quasit.png",
+      "master_commit": "44df59949fe64d215632535445037b42dd97dfdd",
+      "master_sha256": "b3b9f64ca13a20f398d6cf23da5a23a8430c69941bc11518c0ab968a4f3a6cb3",
+      "master_blob": "bb9c8b4a69b173b1647e8df141318c93c43bf06e",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 547 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small wiry horned fantasy imp with pointed ears, batlike wings and curling tail, seated comfortably, no weapons."
+      }
+    },
+    {
+      "title": "quylthulg",
+      "page_id": 5742,
+      "media_id": 9424,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quylthulg.png",
+      "master_commit": "44df59949fe64d215632535445037b42dd97dfdd",
+      "master_sha256": "0f85afa4512027a07837492e93ea2d8442ae49111f00408131366f0f66837874",
+      "master_blob": "f9ac270047590ec397af61c86df9c599406014a2",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 579 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small bizarre pulsing organic mound, compact with multiple smooth lobes and folds, no limbs or eyes, no visible organs or gore."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: purple mushroom patch #5422, purple worm #5838, Qlzqqlzuup, the Emperor Quylthulg #6236, Quaker, Master of Earth #6056, quasit #5684, quylthulg #5742; then radiation eye #5375 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: radiation eye #5375, ranger #5743, ranger chieftain #6045, rattlesnake #5427, red dragon bat #5762, red jelly #5487; then red mold #3017 and continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -22884,17 +23448,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T00:31:16.052Z",
+    "verified_at": "2026-12-26T01:02:55.464Z",
     "pages": [
-      5986,
-      5365,
-      3021,
-      5566,
-      5545,
-      5779
+      5422,
+      5838,
+      6236,
+      6056,
+      5684,
+      5742
     ],
-    "art_commit": "4f15f9b3bb951bc6d011bb05eff0142072cdc763",
-    "pinned_standards_commit": "0f92be9316451caadad1554fe395b18227687aa9",
+    "art_commit": "44df59949fe64d215632535445037b42dd97dfdd",
+    "pinned_standards_commit": "0659e868d44eb9af71f883bb714ea1c370cca7f6",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
