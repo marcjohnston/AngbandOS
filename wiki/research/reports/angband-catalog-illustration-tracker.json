@@ -32997,10 +32997,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fantasy ceremonial trident museum artifact, three graceful prongs with engraved wave motifs, long wood shaft with spiral ornaments resembling sea shells, entire object diagonally, no people or action."
       }
+    },
+    {
+      "title": "Trident of Wrath",
+      "page_id": 4942,
+      "media_id": 9720,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-trident-of-wrath.png",
+      "master_commit": "0909100c8026719af16b68aa562b9bd45f16a879",
+      "master_sha256": "853fb75a134e4e6c0a79932c918ae113e1076d36e338472b4341c7e83e7f12eb",
+      "master_blob": "22807f924694e6f6c906c619e113b980373aa1c4",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 580 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fantasy trident museum artifact, three angular ornate prongs on a long wooden shaft, striking geometric decorative engraving on the collar and metal bands, entire object diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Potions",
+      "page_id": 1861,
+      "media_id": 9721,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potions.png",
+      "master_commit": "0909100c8026719af16b68aa562b9bd45f16a879",
+      "master_sha256": "08658815f24805756f8776e31b8b59fecb198a5d82fd00b6470083d151e261ab",
+      "master_blob": "7d30bb60370c193a891a90a062aa2491708e5756",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1113 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original still life of five different antique apothecary glass potion vessels with corks and modest hand-tied decorative twine, distinct bottle shapes arranged together, glass with gentle sepia liquid and clear highlights, no text or labels."
+      }
+    },
+    {
+      "title": "Potion of Augmentation",
+      "page_id": 4346,
+      "media_id": 9722,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-augmentation.png",
+      "master_commit": "0909100c8026719af16b68aa562b9bd45f16a879",
+      "master_sha256": "0e7d4f3c8045a399b5489c444a3253b712e49a9abd16e64024b5592d709ae00f",
+      "master_blob": "9138b0fb7ae51491e29b6b2797097498698b30fe",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 184 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original medieval alchemist potion bottle for augmentation, wide rounded faceted glass flask with small cork and an embossed five-point medallion implying the five abilities, visible liquid inside, no text or labels. Entire vessel upright three-quarter view."
+      }
+    },
+    {
+      "title": "Potion of Berserk Strength",
+      "page_id": 4368,
+      "media_id": 9723,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-berserk-strength.png",
+      "master_commit": "0909100c8026719af16b68aa562b9bd45f16a879",
+      "master_sha256": "1d8dd7fe4cb527c8f0debc4f75571c4ee8a5a2c1de74d73686291811651ffa52",
+      "master_blob": "9a7034cfe836c09fa12266f5c604449e1e5cb234",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 605 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion flask for berserk strength, robust squat angular glass with pronounced shoulders and a leather-wrapped neck, metal cork cap with engraved stylized lion emblem, visible liquid within, no text or labels."
+      }
+    },
+    {
+      "title": "Potion of Blindness",
+      "page_id": 4378,
+      "media_id": 9724,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-blindness.png",
+      "master_commit": "0909100c8026719af16b68aa562b9bd45f16a879",
+      "master_sha256": "650a4f9b0becba1e4abf7f9183475febdbb8fa5f0f484c461a8b90f021450144",
+      "master_blob": "ae613d095c15227e179859925a64882ae802130e",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 1795 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy apothecary bottle for blindness, small narrow-necked opaque antique glass vessel with a restrained closed-eye embossing, simple cork, no text or labels. Entire vessel upright."
+      }
+    },
+    {
+      "title": "Potion of Boldness",
+      "page_id": 4371,
+      "media_id": 9725,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-boldness.png",
+      "master_commit": "0909100c8026719af16b68aa562b9bd45f16a879",
+      "master_sha256": "416a983ef7b518c6669e214da1db71083e3efbc55c09d52836a6cd14433808d0",
+      "master_blob": "7f148d7060ddd0c87ef88240b012cc2226fdefe4",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 368 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of boldness bottle, elegant slender pear-shaped glass with cork tied with twine and decorative embossed shield medallion, liquid visible inside, no text or labels."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Trident of Wrath #4942; reconcile Polearms 35 detail entries and overview (including holds #4933, #4951, #4952); then next eligible Catalog class from live TOC. Preserve all prior holds.",
+  "next_in_order": "Next: Potions of Brawn #4358, Confusion #4374, Constitution #4345, Contemplation #4361, Cure Critical Wounds #4354, Cure Light Wounds #4352. Check live TOC, eligible blank pages and prior holds. Potion illustration filenames use potion-of- prefix. No fixed identification flavor or color inferred from source mechanics.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33088,17 +33202,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T19:35:21.797Z",
+    "verified_at": "2026-12-26T20:06:01.588Z",
     "pages": [
-      4956,
-      4939,
-      4944,
-      4943,
-      4934,
-      4947
+      4942,
+      1861,
+      4346,
+      4368,
+      4378,
+      4371
     ],
-    "art_commit": "67561ceb0c59d17536db7e7ee01e0f19b9f1e45f",
-    "pinned_standards_commit": "0a454841e0b0344ee20261b903c332600f4a0977",
+    "art_commit": "0909100c8026719af16b68aa562b9bd45f16a879",
+    "pinned_standards_commit": "e0a1d058065cc1694d836bd9a75d24b4c3dc2e72",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -33260,5 +33374,18 @@
     "overview_page_id": 2689,
     "overview_media_id": 9633,
     "other_untracked": []
+  },
+  "polearms_reconciliation": {
+    "checked": "2026-12-26T20:05:46.501Z",
+    "detail_links": 35,
+    "verified": 32,
+    "overview_id": 2662,
+    "overview_media": 9664,
+    "held_ids": [
+      4933,
+      4951,
+      4952
+    ],
+    "unverified": []
   }
 }
