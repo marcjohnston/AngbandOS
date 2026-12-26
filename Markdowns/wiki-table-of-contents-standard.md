@@ -35,6 +35,7 @@ A unified section covering the origins and evolution of Angband and the history 
 - **The Scrawny Cat: An Interactive Wiki Creature** — experimental HTML creature engine test article.
 - **Trading Card Flip Demo** — interactive three-dimensional trading card prototype with rotation, zoom, pan controls, and angle-dependent imagery across a variable number of card images; supersedes the original flip-only and separate image-count-specific lenticular demos.
 - **ASCII Art Generator** — interactive browser-based image-to-ASCII utility with exact column and row dimensions, presets, proportional fit or crop, alignment, shading controls, and TXT/PNG export. Image processing is local to the visitor’s browser.
+- **3D Gallery Book Demo** — Open a blank gallery book, turn its parchment pages and inspect the binding from different angles.
 
 
 Use dated milestones and primary-source references in historical coverage. Cross-reference variant articles rather than duplicating them.
