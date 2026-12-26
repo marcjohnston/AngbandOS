@@ -26953,10 +26953,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A hulking fantasy stone troll, rough thick skin, broad nose, rounded ears, shaggy hair, crude ragged tunic, seated with hands resting on knees, original character design."
       }
+    },
+    {
+      "title": "trapper",
+      "page_id": 5974,
+      "media_id": 9564,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-trapper.png",
+      "master_commit": "72f9a29147c54cdbbcbeaf9e25d6671834bd754f",
+      "master_sha256": "e7d02754cf3edae8d5f2470f7d6695c2ec1c9732af4fbc86c543961697d132d3",
+      "master_blob": "7ef26c3a6ae0e819cfccb6a86a2bcf0e0a42cef6",
+      "width": 1790,
+      "height": 932,
+      "alpha": "Removed 923 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An unusual fantasy dungeon lurker creature resembling a flattened living leathery floor-mat, wide irregular body with curled edges and subtle organic striations, lifted slightly on one side to show its anatomy, isolated from any floor or scene."
+      }
+    },
+    {
+      "title": "troll blackguard",
+      "page_id": 5923,
+      "media_id": 9567,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-troll-blackguard.png",
+      "master_commit": "72f9a29147c54cdbbcbeaf9e25d6671834bd754f",
+      "master_sha256": "62fed9e24722c287e778280a371b77dd404d17b844a37f139531e847687e6f8f",
+      "master_blob": "0503dea0ae0394045b2bd97122e3f49c3dc7f3fb",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 605 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A muscular troll with a craggy face and rudimentary sorcerer's leather garments, heavy brow, long arms, small arcane amulet, standing at ease, empty hands."
+      }
+    },
+    {
+      "title": "troll chieftain",
+      "page_id": 6016,
+      "media_id": 9565,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-troll-chieftain.png",
+      "master_commit": "72f9a29147c54cdbbcbeaf9e25d6671834bd754f",
+      "master_sha256": "ad80f71127795dd8fc1e992204983e4ef37ce00e9c4b3618135ef470913c568f",
+      "master_blob": "b7206f3573fbbb2ecd0a151a3c2d384c6b937e69",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 273 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A very large imposing troll tribal leader, thick craggy skin, heavy shoulders, decorated simple fur mantle and belt, stately calm upright pose."
+      }
+    },
+    {
+      "title": "troll priest",
+      "page_id": 5922,
+      "media_id": 9566,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-troll-priest.png",
+      "master_commit": "72f9a29147c54cdbbcbeaf9e25d6671834bd754f",
+      "master_sha256": "eeb8772ef95b95f6df495eeae585c830405ee710c5162b7afe394bd6e192bcb8",
+      "master_blob": "a9a7da9dbd490876f9de9332a3bc0aacb00cc708",
+      "width": 1100,
+      "height": 1514,
+      "alpha": "Removed 79 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A broad troll in layered rough clerical robes, wizened face, reading an open old book, whole figure, standing quietly."
+      }
+    },
+    {
+      "title": "troll scavenger",
+      "page_id": 5819,
+      "media_id": 9568,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-troll-scavenger.png",
+      "master_commit": "72f9a29147c54cdbbcbeaf9e25d6671834bd754f",
+      "master_sha256": "0e27aceaae4f8777599093fc4facf4ef922008690e33cf24ffbcfbb59284f5e5",
+      "master_blob": "89467c80c2b89e9a4cfd7062e6ac44a93259ba3f",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 90 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A rough powerful troll with shaggy hair, ragged hide clothing, large rough clawlike fingers, hunched quietly in a crouch, isolated."
+      }
+    },
+    {
+      "title": "Tselakus, the Dreadlord",
+      "page_id": 6199,
+      "media_id": 9563,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-tselakus-the-dreadlord.png",
+      "master_commit": "72f9a29147c54cdbbcbeaf9e25d6671834bd754f",
+      "master_sha256": "ae6d059023e42d9c5c30505aa548a23a284f9eebfd6012845d19c37d3c24ab5e",
+      "master_blob": "cd90e0ba9976526fd5102b4d6cbd77831affc2e4",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 2283 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous incorporeal dreadlord spirit, regal shadowed hooded silhouette with layered ghostly torn robes and closely surrounding rings of warped space, no combat, original character design."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: trapper #5974, troll blackguard #5923, troll chieftain #6016, troll priest #5922, troll scavenger #5819, Tselakus, the Dreadlord #6199; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Ufthak of Cirith Ungol #5615, Uglúk, the Uruk #5754, Uldor the Accursed #5826, Ulfang the Black #5929, Ulfast, Son of Ulfang #5682, Ulwarth, Son of Ulfang #5805; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -27044,16 +27158,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T08:59:46.656Z",
+    "verified_at": "2026-12-26T09:33:11.283Z",
     "pages": [
-      6277,
-      6200,
-      6132,
-      5992,
-      5856
+      5974,
+      5923,
+      6016,
+      5922,
+      5819,
+      6199
     ],
-    "art_commit": "66d8797f6a2cf0698e825b7033a519243b3ff228",
-    "pinned_standards_commit": "9d00cea8752c714217c0d14839fb4a1e240082b7",
+    "art_commit": "72f9a29147c54cdbbcbeaf9e25d6671834bd754f",
+    "pinned_standards_commit": "9181c8e9072cf0ec80dc1598f5109c0ef6397aaa",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
