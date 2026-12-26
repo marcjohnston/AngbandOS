@@ -15,6 +15,11 @@ Approved direction: 2026-12-26. Routine article editorial work uses this compact
 - Write professional, approachable, objective player-oriented prose in American English. Avoid unnecessary second person, programming jargon, vague qualifications, filler and repetition. Explain purpose, behavior and consequences; preserve necessary exceptions. Prefer “the game will” where natural.
 - Use key for physical controls, button for clickable/tappable controls, keystroke for input events; press keys and type text. Mark actual keys with `<kbd>` and map glyphs with `<code>`; describe modifier keys without assuming keyboard layout. Quote game messages exactly, flag British spelling in AngbandOS output as a defect in research records, and retain exact technical identifiers where needed.
 
+- Write excerpts as concise, complete declarative sentences defining the mechanic and its purpose; describe the subject rather than the article. Avoid second person, unnecessary qualifications and openings such as “How,” “Learn,” “Discover” or “Explains.”
+- Keep narrative evergreen: use Angband and AngbandOS without version numbers unless a historical change or version-dependent distinction requires one. Retain exact versions and commits in references and verification metadata.
+- Write with an authoritative, player-oriented voice. Describe gameplay behavior and consequences directly, including in defect tips; avoid research-process wording such as “the inspected source” and unnecessary code-level diagnostics. Preserve material uncertainty and verification limitations in appropriate supporting records.
+- Use precise established game terminology (e.g. mutation power rather than generic player power); italicize formal named game elements in prose and explain ambiguous categories where relevant.
+
 ## Research and design intelligence
 
 - Reuse existing research dossiers and verified source dependencies; perform targeted research for gaps, unclear claims and changed implementation. Use official Angband sources and pinned release data for native behavior, current AngbandOS engine/schema/client evidence for framework behavior, and appropriately labeled authoritative evidence for other variants. Distinguish design intent, configured behavior, actual implementation and runtime verification; report unresolved discrepancies.
