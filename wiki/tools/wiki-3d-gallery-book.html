@@ -6,7 +6,7 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#40372D;text-align:center;font:17px "Palatino Linotype",Palatino,serif}
-#stage{height:var(--stage-height,360px);position:relative;overflow:auto;touch-action:pan-y;cursor:grab;perspective:1400px}
+#stage{height:var(--stage-height,360px);position:relative;overflow:hidden;touch-action:pan-y;cursor:grab;perspective:1400px}
 #stage:active{cursor:grabbing}
 #stage::before{content:'';display:block;width:var(--extent,100%);height:1px}
 #book,.sheet,.face{position:absolute;transform-style:preserve-3d}
@@ -108,9 +108,9 @@ for(let i=0;i<=leaves+1;i++){
 function view(){
  const base=stage.clientWidth*.44;
  const w=base*zoom;
- stage.style.setProperty('--extent',Math.max(stage.clientWidth,w*(position?2.15:1.15))+'px');
- book.style.left=Math.max(stage.clientWidth/2,w*(position?1.075:.575))+'px';
- stage.style.setProperty('--stage-height',Math.ceil(Math.max(180,w*(Math.abs(roll)>1||Math.abs(tilt)>1||Math.abs(yaw)>1?2.8:1.42)+28))+'px');
+ stage.style.setProperty('--extent',stage.clientWidth+'px');
+ book.style.left=stage.clientWidth/2+'px';
+ stage.style.setProperty('--stage-height',Math.ceil(Math.max(180,base*1.42+28))+'px');
  requestAnimationFrame(()=>parent.postMessage({type:'angbandos-book-height',height:document.body.scrollHeight+8},'*'));
  book.style.setProperty('--w',w+'px');
  book.style.setProperty('--h',w*4/3+'px');
