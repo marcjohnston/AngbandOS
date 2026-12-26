@@ -26744,10 +26744,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A small fantasy humanoid yeek with large pointed ears, thin limbs and simple ragged tunic, hunched timidly with wide eyes and hands clasped, whole figure."
       }
+    },
+    {
+      "title": "Tevildo, Prince of Cats",
+      "page_id": 6197,
+      "media_id": 9554,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-tevildo-prince-of-cats.png",
+      "master_commit": "425c18f0eea0f7ab64e7ec2d0536d166647da823",
+      "master_sha256": "3d71ee5a6246162204e3d7ec5e4de01fe430911cedbfaa9a63d4f83ce2f9f2ba",
+      "master_blob": "d0d1725b6c8dca7f82288971a4debb1d68b71fee",
+      "width": 1163,
+      "height": 1431,
+      "alpha": "Removed 362 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A regal cunning large feline, long fur and proud upright posture, seated, penetrating eyes and elegant long tail, original fantasy bestiary depiction."
+      }
+    },
+    {
+      "title": "The Balrog of Moria",
+      "page_id": 6087,
+      "media_id": 9553,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-the-balrog-of-moria.png",
+      "master_commit": "425c18f0eea0f7ab64e7ec2d0536d166647da823",
+      "master_sha256": "b7a49c4ecd31762aa3002e0edfd24dfa980939e655a3b710934fd24b7dece826",
+      "master_blob": "2a783449f4c7fb589dfdb08eb2b99d6e75972874",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 472 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original mythic fire spirit of towering humanoid shape, shadowed muscular body, hornlike features and tightly curling flame contours, standing at rest, no film or existing character design reference."
+      }
+    },
+    {
+      "title": "The Mouth of Sauron",
+      "page_id": 6195,
+      "media_id": 9552,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-the-mouth-of-sauron.png",
+      "master_commit": "425c18f0eea0f7ab64e7ec2d0536d166647da823",
+      "master_sha256": "e5fbfe390f67fd1b19a57e4fec38fcfa76309f0540c04a8f0b63f59fc3293c06",
+      "master_blob": "78ba647a0ed0ab9b8ff9bfde08a45654adebaaeb",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 95 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original fantasy sinister envoy and spellcaster, full long layered robe and high collar, face partly hidden in shadow below an elaborate medieval helmet, composed standing posture, empty hands, no adaptation of film design."
+      }
+    },
+    {
+      "title": "The Phoenix",
+      "page_id": 6141,
+      "media_id": 9557,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-the-phoenix.png",
+      "master_commit": "425c18f0eea0f7ab64e7ec2d0536d166647da823",
+      "master_sha256": "57b506ece9669b237b52dadc02da478ba789d2d57713bc914cbc8c2d46f6599d",
+      "master_blob": "4579deb89bdb678eaa26ce0f8eb2ea4af301be22",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1311 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A radiant mythic phoenix bird with long elegantly curling feathered tail and spread wings, fine flame contours emerging close to the feathers, full silhouette."
+      }
+    },
+    {
+      "title": "The Queen Ant",
+      "page_id": 6046,
+      "media_id": 9556,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-the-queen-ant.png",
+      "master_commit": "425c18f0eea0f7ab64e7ec2d0536d166647da823",
+      "master_sha256": "28709e5b7021eb1bda2480c15a03e02f0917e796684138653fa765710cee78c1",
+      "master_blob": "19168e63a2aa554d9c59cc021d9e5777286366a1",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 331 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An immense naturalistic queen ant with expanded abdomen, six legs and antennae, distinctive queen thorax, resting, whole body clearly depicted."
+      }
+    },
+    {
+      "title": "The Tarrasque",
+      "page_id": 6276,
+      "media_id": 9555,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-the-tarrasque.png",
+      "master_commit": "425c18f0eea0f7ab64e7ec2d0536d166647da823",
+      "master_sha256": "b8c1ee41918229518f13da6d44f8cea0649de38c3988e8fb3601d24226e306ac",
+      "master_blob": "5e73f7d456e32a971bcb7bd6bff493bd32669a3b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 398 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive legendary reptile inspired by medieval Tarasque folklore, broad scaled four-legged body, protective spiked shell and long tapering tail, resting, original fantasy bestiary creature."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Tevildo, Prince of Cats #6197, The Balrog of Moria #6087, The Mouth of Sauron #6195, The Phoenix #6141, The Queen Ant #6046, The Tarrasque #6276; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: The Witch-King of Angmar #6277, Thuringwethil, the Vampire Messenger #6200, tiger #5568, time hound #6132, time vortex #5992, Tom the Stone Troll #5856; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -26835,16 +26949,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T08:02:43.073Z",
+    "verified_at": "2026-12-26T08:30:08.005Z",
     "pages": [
-      5539,
-      6077,
-      6282,
-      5547,
-      5498
+      6197,
+      6087,
+      6195,
+      6141,
+      6046,
+      6276
     ],
-    "art_commit": "2c80f511c70c11626c31079ae2491dc47e29daf2",
-    "pinned_standards_commit": "bc110c9a03a5fa3dc3169e0790354a8e8aa41b67",
+    "art_commit": "425c18f0eea0f7ab64e7ec2d0536d166647da823",
+    "pinned_standards_commit": "8f9d1313f5772ed1e5628b95a17bba1ff627280e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
