@@ -26421,10 +26421,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A fantasy southern realm adult in lightweight layered travel cloth, fitted hood and practical boots, swift agile posture, empty hands, no weapon or combat."
       }
+    },
+    {
+      "title": "spectre",
+      "page_id": 5980,
+      "media_id": 9536,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spectre.png",
+      "master_commit": "c6ce1a705c9e09a4398326a7054d86ad291a970e",
+      "master_sha256": "3d4036a91638b3698e9a9a5ba6fca54ac1c3c02a2395ac03b1eaa6f6389f974a",
+      "master_blob": "de5477a12be58c227819c849d43a490ec33e2779",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2176 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A phantasmal spirit in ragged ethereal drapery, ghostly face, tapering wisps, floating upright, expressive but not grotesque."
+      }
+    },
+    {
+      "title": "spider of Gorgoroth",
+      "page_id": 6169,
+      "media_id": 9535,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spider-of-gorgoroth.png",
+      "master_commit": "c6ce1a705c9e09a4398326a7054d86ad291a970e",
+      "master_sha256": "f2dddf2b32dcb2ca5468939753c578ea9df5f68bf3d6a82a419296628629f85e",
+      "master_blob": "4d5aee9301803f9a00a6adb94fc7611d2b4ba6a8",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1641 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A giant naturalistic fantasy spider, eight jointed legs, large oval abdomen, facing three-quarter view, no web scenery."
+      }
+    },
+    {
+      "title": "spirit naga",
+      "page_id": 5822,
+      "media_id": 9537,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spirit-naga.png",
+      "master_commit": "c6ce1a705c9e09a4398326a7054d86ad291a970e",
+      "master_sha256": "9a65bbb77030f81f8694509baf89511b858b111ca8a8d963f13275b071ad8408",
+      "master_blob": "7b910733ac87a5199d747098730c7ec8457a3b99",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 452 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A ghostly naga with the fully draped upper body of an adult woman and long coiled serpentine lower body, wearing a flowing modest robe, eerie translucent contour."
+      }
+    },
+    {
+      "title": "spirit troll",
+      "page_id": 6005,
+      "media_id": 9538,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spirit-troll.png",
+      "master_commit": "c6ce1a705c9e09a4398326a7054d86ad291a970e",
+      "master_sha256": "baa4360fa960416cae36ed78072b72260861f72e60ae0cb80d80800eacdaf68d",
+      "master_blob": "67112ae6f5589508eab82ad29303c31132ad1e93",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 696 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A ghostlike troll, broad hunched shoulders, craggy face, long arms and fading ethereal contours, simple ragged tunic, resting."
+      }
+    },
+    {
+      "title": "spotted jelly",
+      "page_id": 5573,
+      "media_id": 9539,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spotted-jelly.png",
+      "master_commit": "c6ce1a705c9e09a4398326a7054d86ad291a970e",
+      "master_sha256": "55f4866e1a2133a3a692d784582775bbb9c52a451d2b8d802effed54642b0e5b",
+      "master_blob": "a7bb7b1390df1e7a45a70a3f1bb2b0d3529d9e46",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 110 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A low amorphous fantasy translucent jelly blob with uneven dark mottled blotches visible throughout, rounded irregular lobes, isolated."
+      }
+    },
+    {
+      "title": "spotted mushroom patch",
+      "page_id": 5369,
+      "media_id": 9540,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spotted-mushroom-patch.png",
+      "master_commit": "c6ce1a705c9e09a4398326a7054d86ad291a970e",
+      "master_sha256": "91fbc43cecb426c56197809aa141a3c7703da6a374e0a6c6dd772aee7a15350d",
+      "master_blob": "ac539f4b9d0313ef14fc1817e6f9de3524f33b58",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 243 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small clustered patch of fantasy mushrooms, varying stem heights and rounded caps with mottled spots, entire cluster isolated without soil or scenery."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: spectre #5980, spider of Gorgoroth #6169, spirit naga #5822, spirit troll #6005, spotted jelly #5573, spotted mushroom patch #5369; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: squint-eyed rogue #5196, stegocentipede #5570, stiffbeard sorcerer #6040, stone giant #5912, stone golem #5706, stone troll #5780; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -26512,16 +26626,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T06:30:24.304Z",
+    "verified_at": "2026-12-26T07:01:34.580Z",
     "pages": [
-      5305,
-      5300,
-      6009,
-      5998,
-      5903
+      5980,
+      6169,
+      5822,
+      6005,
+      5573,
+      5369
     ],
-    "art_commit": "aaca3d57beddd94f22dd044adc8b53067d9d9ea2",
-    "pinned_standards_commit": "62fcbdeec802156a0e7d01d1502e757def1a6b24",
+    "art_commit": "c6ce1a705c9e09a4398326a7054d86ad291a970e",
+    "pinned_standards_commit": "52618117636b2a52fca60adc4a4d01b35543a8a1",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
