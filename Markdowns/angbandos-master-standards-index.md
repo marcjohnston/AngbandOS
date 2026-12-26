@@ -20,13 +20,16 @@ GitHub is the source of truth. Start here for each AngbandOS task. Read the appl
 | Header button artwork | Image standards above plus [Button Image Generation](wiki-button-image-generation-standard.md) |
 | Variant history or dataset | [Variant dataset and relationships](angband-flavors.md), [Encyclopedia editorial standard](wiki-angband-flavors.md), [Research](wiki-research-standards.md), and [TOC](wiki-table-of-contents-standard.md) |
 | Variant tree rendering | Image standards above plus [Variants Tree](angbandos-wiki-variants-tree-standard.md); use the verified variant dataset |
-| Wiki research and article authoring | [Research](wiki-research-standards.md), [TOC](wiki-table-of-contents-standard.md), [Publishing Architecture](wiki-content-and-publishing-architecture.md), and [Article Versioning](wiki-article-versioning.md) |
+| Routine Game Reference editorial QA and article authoring | [Game Reference](wiki-game-reference-standard.md) only; follow its scope-expansion rules. This explicit migration supersedes the full-owner article route below for routine work. |
+| Other Wiki research and article authoring | [Research](wiki-research-standards.md), [TOC](wiki-table-of-contents-standard.md), [Publishing Architecture](wiki-content-and-publishing-architecture.md), and [Article Versioning](wiki-article-versioning.md) |
 | WordPress layout, templates, nav, frames or CSS | [WordPress Rendering](wiki-wordpress-rendering-standard.md), [Visual Design](wiki-design-standard.md), [Master Color](wiki-color-standard.md), and [Asset Namespace](wiki-asset-namespace-standard.md); also use TOC or Publishing for relevant content changes |
 | Wiki animated creatures, sprite playback, HTML interaction or creature behavior | [Creature Engine](wiki-creature-engine-standard.md), applicable character design (initially [Scrawny Cat](wiki-scrawny-cat-design.md)), WordPress Rendering, Visual Design, Master Color, Asset Namespace and Illustrations as linked above; source control for repository changes |
 | MCP, Borg, structured player observations or command integration | [MCP Architecture](angbandos-mcp-architecture-standard.md), [Known Attribute](known-attribute-feature.md), and source control |
 | Framework or GamePack changes | Source control and applicable technical specification, e.g. [Known Attribute](known-attribute-feature.md); verify code/configuration rather than assuming example defaults |
 
 The [Gameplay Documentation Catalog](wiki-game-play-documentation-catalog.md) is a research/workflow reference. The [Existing Content Inventory](wiki-game-play-existing-content-inventory.md), [Legacy Cross-Reference](wiki-game-play-legacy-article-cross-reference.md), and [Vanilla Research](wiki-angband-catalog-vanilla-documentation-research.md) preserve background, not policy.
+
+Shared technical contracts remain with their existing owners. When changing a shared contract, reconcile the compact Game Reference route if affected in the same coordinated change; do not add repetitive retrieval steps to routine editorial work.
 
 ## Required execution and validation
 

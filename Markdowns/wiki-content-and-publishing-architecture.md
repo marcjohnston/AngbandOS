@@ -331,7 +331,7 @@ Use the optional reusable blocks and contextual right pane in [WordPress Renderi
 
 ## 7. Implementation and migration requirements
 
-For Getting Started with Angband, Game Reference and Angband Catalog, follow the [Wiki research standards](wiki-research-standards.md). The original Wiki articles are historical research inputs and will be replaced by newly authored articles, not migrated as finished content. Preserve valuable information through the archive and reconciliation process.
+For Getting Started with Angband and Angband Catalog, follow the [Wiki research standards](wiki-research-standards.md). For routine Game Reference editorial work, follow the [Game Reference standard](wiki-game-reference-standard.md). Shared research-corpus work remains governed by the Research standards. The original Wiki articles are historical research inputs and will be replaced by newly authored articles, not migrated as finished content. Preserve valuable information through the archive and reconciliation process.
 
 Before redesigning or migrating content:
 
