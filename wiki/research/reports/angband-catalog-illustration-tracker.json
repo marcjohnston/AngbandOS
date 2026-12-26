@@ -24229,10 +24229,207 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An uncanny small fantasy creature disguised as a discarded metal finger ring; close-up of a ring-shaped organic carapace, subtle tiny eyes and small folded legs hidden under it, no jewels or background."
       }
+    },
+    {
+      "title": "rock lizard",
+      "page_id": 5299,
+      "media_id": 9443,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rock-lizard.png",
+      "master_commit": "42de36b915ceedb32db0319cb89f017175a4934e",
+      "master_sha256": "11f372557857672e99987ed06530e480e0a4ecc44ecd9ca10f71b6af4733f8fc",
+      "master_blob": "aa9f21014ebae0f11023555a4319d845f452ae84",
+      "width": 2208,
+      "height": 760,
+      "alpha": "Removed 789 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small sturdy rock-dwelling lizard with rugged hardened pebble-like scales, natural crawling posture in side view, no rock or scenery."
+      }
+    },
+    {
+      "title": "Rogrog the Black Troll",
+      "page_id": 6048,
+      "media_id": 9444,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rogrog-the-black-troll.png",
+      "master_commit": "42de36b915ceedb32db0319cb89f017175a4934e",
+      "master_sha256": "001374ffb0e601b5e052ede5ffd5ff0e9d4604790775d4ec852d35170268b1bd",
+      "master_blob": "e2a45dfd86e526953f1a0c210c744ce3a12d443c",
+      "width": 1231,
+      "height": 1352,
+      "alpha": "Removed 545 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Black tint.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "scope": "Troll's exposed hide and scales; toenails remain neutral.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [
+          [
+            [
+              290,
+              1265
+            ],
+            [
+              325,
+              1233
+            ],
+            [
+              378,
+              1235
+            ],
+            [
+              428,
+              1242
+            ],
+            [
+              481,
+              1247
+            ],
+            [
+              533,
+              1268
+            ],
+            [
+              538,
+              1311
+            ],
+            [
+              290,
+              1316
+            ]
+          ],
+          [
+            [
+              701,
+              1245
+            ],
+            [
+              746,
+              1210
+            ],
+            [
+              804,
+              1199
+            ],
+            [
+              870,
+              1219
+            ],
+            [
+              911,
+              1247
+            ],
+            [
+              918,
+              1293
+            ],
+            [
+              703,
+              1290
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude lightest ~10% by source luminance; interval 0.0000–152.9300 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 738880,
+        "visible_region_pixels": 820971,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large original fantasy troll with dark charcoal skin, broad shoulders, coarse stony scaly hide, long arms and low brow; mouth closed, unarmed, calm standing pose. Base sepia now, with a later black-material treatment on skin only."
+      }
+    },
+    {
+      "title": "rogue",
+      "page_id": 5683,
+      "media_id": 9442,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rogue.png",
+      "master_commit": "42de36b915ceedb32db0319cb89f017175a4934e",
+      "master_sha256": "4b8182d3c97320ccb80b25ef5d8d41e3841177e6b578dca23fb189a864511f86",
+      "master_blob": "7a25ea8dccb4914649cd45258e5adb55bcdd418c",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 326 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A solitary adult fantasy rogue, quiet and watchful, wearing a narrow leather vest, hood and soft boots, a few small belt pouches, hands relaxed, no weapon."
+      }
+    },
+    {
+      "title": "rot jelly",
+      "page_id": 5419,
+      "media_id": 9445,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rot-jelly.png",
+      "master_commit": "42de36b915ceedb32db0319cb89f017175a4934e",
+      "master_sha256": "77439149cb604d46500106648db7a547bf6930681550ec7d9b9ab638609184ce",
+      "master_blob": "8f4fc92a0efade18ead93b5987ef00386c1b0db6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 363 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantasy irregular gelatinous mass with weathered wrinkled lobes and drooping textures, like an aging mushroom jelly, a couple of graphite wisps, no blood or gore."
+      }
+    },
+    {
+      "title": "rotting quylthulg",
+      "page_id": 6061,
+      "media_id": 9446,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rotting-quylthulg.png",
+      "master_commit": "42de36b915ceedb32db0319cb89f017175a4934e",
+      "master_sha256": "7cb3073aec13d2e46170a08346c3662223d941f94d29d2cd96ac4c0fd0630c86",
+      "master_blob": "e32f848f459692309b49e05d3270e5288112c912",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 242 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A bizarre fantasy mound creature with a broad irregular domed soft body, lumpy folds, drooping surface texture, subtle short tendrils and two faint odor wisps, no blood or gore."
+      }
+    },
+    {
+      "title": "ruffian",
+      "page_id": 5506,
+      "media_id": 9441,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ruffian.png",
+      "master_commit": "42de36b915ceedb32db0319cb89f017175a4934e",
+      "master_sha256": "56acbf22a8d787a06d254418c7fb32708ea248d3d39b8669f7c21b909d0f315e",
+      "master_blob": "df077dd25c436fbb02d0d04f996cee2ee9068e35",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 447 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A sturdy rough-looking adult fantasy brigand, weather-beaten tunic, broad leather belt, patched trousers and heavy boots, standing relaxed and empty-handed, no weapon."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: rock lizard, Rogrog the Black Troll, rogue, rot jelly, rotting quylthulg, ruffian; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: sabre-tooth tiger, salamander, Sangahyando of Umbar, Saruman of Many Colours, sasquatch, Sauron, the Sorcerer; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -24320,17 +24517,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T01:59:58.996Z",
+    "verified_at": "2026-12-26T02:30:53.007Z",
     "pages": [
-      3017,
-      5490,
-      5420,
-      5202,
-      6266,
-      5842
+      5299,
+      6048,
+      5683,
+      5419,
+      6061,
+      5506
     ],
-    "art_commit": "f38656ef57a9750b62cb43745a9bc438360cf01c",
-    "pinned_standards_commit": "436332b58c34116c1d68088641e81fdb4f0e7a88",
+    "art_commit": "42de36b915ceedb32db0319cb89f017175a4934e",
+    "pinned_standards_commit": "bbcf8a9ba58ef1a1d948c80f8f8471c923fe776d",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
