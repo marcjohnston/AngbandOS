@@ -33548,10 +33548,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A distinctive medieval glass flask with wide foot, rounded shoulders, narrow neck and cork, an engraved flame-shaped decorative medallion on the front, fantasy heat-resistance potion; single vessel."
       }
+    },
+    {
+      "title": "Potion of Resist Poison",
+      "page_id": 4370,
+      "media_id": 9756,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-resist-poison.png",
+      "master_commit": "e8437d5aa0abf9545289faccc6cc6e70f05c0214",
+      "master_sha256": "e97f8130a1aac32b1d17b9b6bd6667cc3716d9ce283cd6ba786c54148ffa064b",
+      "master_blob": "e6c7ff9f9b9ce22c09d05b6bbdde705467809ed6",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 354 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A tall octagonal medieval glass flask, tied cork, sculpted metal collar, etched shield with a small abstract leaf emblem on the bottle, a fictional game's protective potion."
+      }
+    },
+    {
+      "title": "Potion of Restore Life Levels",
+      "page_id": 4356,
+      "media_id": 9757,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-restore-life-levels.png",
+      "master_commit": "e8437d5aa0abf9545289faccc6cc6e70f05c0214",
+      "master_sha256": "27cc5f4c5b56c18b12fdfa2ee591e46ffdfb9ed9dd56ac22aa1c08212a2a53a3",
+      "master_blob": "a00c52e1db1368e12d03bc38e951acd2e8cda98d",
+      "width": 1261,
+      "height": 1247,
+      "alpha": "Removed 535 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A stout spherical antique glass potion flask with cork, a thin wire cradle, and engraved ascending spiral with small stars decorating the glass, representing restored experience in a fictional game."
+      }
+    },
+    {
+      "title": "Potion of Restore Mana",
+      "page_id": 4360,
+      "media_id": 9758,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-restore-mana.png",
+      "master_commit": "e8437d5aa0abf9545289faccc6cc6e70f05c0214",
+      "master_sha256": "440c473c7a4d005ebdaec528b39e0abc98fcbc7e448d34db079276a6bedae933",
+      "master_blob": "edcfc303d271c79b6aaff562b5befe5a71d45934",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 156 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A gracefully curving medieval alchemical glass flask, cork, fine etched crescent moon and stars on the teardrop-shaped front, a fantasy mana elixir."
+      }
+    },
+    {
+      "title": "Potion of Salt Water",
+      "page_id": 4381,
+      "media_id": 9759,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-salt-water.png",
+      "master_commit": "e8437d5aa0abf9545289faccc6cc6e70f05c0214",
+      "master_sha256": "ca2a2c146b4e90c1fec2f7cb9aa18018db7b7edc640dc4971b16c905c5ec9af7",
+      "master_blob": "5c4845ca276b9cb89623db0a3f159ce818b18c32",
+      "width": 1302,
+      "height": 1279,
+      "alpha": "Removed 444 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A rustic squat round medieval glass flask of salt water, cork with twine around neck, an etched motif of waves and crystalline salt on the container's outer surface."
+      }
+    },
+    {
+      "title": "Potion of Sleep",
+      "page_id": 4377,
+      "media_id": 9760,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-sleep.png",
+      "master_commit": "e8437d5aa0abf9545289faccc6cc6e70f05c0214",
+      "master_sha256": "325e3183eec5792447426e2d2a688df727daa94ee6f70b93ad884f9a6b9655f4",
+      "master_blob": "a18498702c434e08c259fb5e04fe89efb1e0ff79",
+      "width": 1262,
+      "height": 1246,
+      "alpha": "Removed 1056 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small old-world glass potion flask with a rounded flat-sided body, cork, and engraved closed eyelid with crescent ornament, representing magical sleep in a fantasy game."
+      }
+    },
+    {
+      "title": "Potion of Slime Mold Juice",
+      "page_id": 4375,
+      "media_id": 9761,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-slime-mold-juice.png",
+      "master_commit": "e8437d5aa0abf9545289faccc6cc6e70f05c0214",
+      "master_sha256": "b7db936b942d56f79eb5519949488f88c949a71bebeec67f2bd95b1e1f9410fc",
+      "master_blob": "2b83bdc97eb4713258af63af69ac8669b2ed9306",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 527 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A rustic long-necked medieval glass vial with cork and thick cloudy liquid inside, embossed branching fungal pattern, fictional slime mold juice."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Resist Poison #4370, Restore Life Levels #4356, Restore Mana #4360, Salt Water #4381, Sleep #4377, Slime Mold Juice #4375. Attach computer before image generation; preserve earlier holds.",
+  "next_in_order": "Next: Slowness #4379, Speed #4365, Strength #4344, Surprise #4382, Toughness #4362, True Seeing #4373. Attach computer before image generation; preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33639,17 +33753,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T22:33:16.999Z",
+    "verified_at": "2026-12-26T23:04:33.673Z",
     "pages": [
-      4357,
-      4359,
-      4363,
-      4380,
-      4372,
-      4369
+      4370,
+      4356,
+      4360,
+      4381,
+      4377,
+      4375
     ],
-    "art_commit": "1e8cc2e4799506da00e758a641825996d9e3e48a",
-    "pinned_standards_commit": "dee107d25e508a4edf82fa6556be33ea433666c5",
+    "art_commit": "e8437d5aa0abf9545289faccc6cc6e70f05c0214",
+    "pinned_standards_commit": "5916d91b588271d9b448b386b07922d104918cb5",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
