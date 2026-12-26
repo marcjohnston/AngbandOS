@@ -32009,10 +32009,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small mythical kobold revenant, short pointed ears and a canine-like snout, ragged medieval clothing, awkward shambling pose, fully clothed, no injuries or graphic details, full body."
       }
+    },
+    {
+      "title": "zombified orc",
+      "page_id": 5555,
+      "media_id": 9635,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-zombified-orc.png",
+      "master_commit": "c328018a5d65da7777d43723f6ead6ec4446a477",
+      "master_sha256": "b9073d0850cac5ad5d6d2e32f7ada0ec3c004f391afdf9026f9e63faa5f35962",
+      "master_blob": "6831eae7f05127abd407a2066b0284fd9c3012f6",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 355 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantasy orc revenant, stocky adult humanoid, broad jaw and pointed ears, in worn ragged medieval clothing, unnatural shambling stance, fully clothed, no wounds or graphic details, full body."
+      }
+    },
+    {
+      "title": "Mushrooms",
+      "page_id": 2689,
+      "media_id": 9633,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushrooms.png",
+      "master_commit": "c328018a5d65da7777d43723f6ead6ec4446a477",
+      "master_sha256": "a444b42c9e7ce7a947c3630e5dbda73abe3ac51e87ae1008cb90cd47391c68c5",
+      "master_blob": "7bfebd6421786cdca16f21c9135afe54a7cef8dc",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 183 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact natural-history study of a varied group of five different mushrooms with distinct caps and stems, visible gills on one overturned mushroom, arrange as one harmonious isolated cluster with no dirt or landscape. Original botanical study."
+      }
+    },
+    {
+      "title": "Mushroom of Clear Mind",
+      "page_id": 3771,
+      "media_id": 9634,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-clear-mind.png",
+      "master_commit": "c328018a5d65da7777d43723f6ead6ec4446a477",
+      "master_sha256": "26840f3dc421bfb7c74c94759832d1a8af91f8256a1d561b7e83a6066723b2e1",
+      "master_blob": "a9f014092bf315a176aecd010e7a2802f09230da",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 189 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single original mushroom specimen with a smooth conical rounded cap, clear finely etched radial gill lines visible beneath on one side, a slim curved stalk, botanical study with no ground. Distinct silhouette."
+      }
+    },
+    {
+      "title": "Mushroom of Debility",
+      "page_id": 3778,
+      "media_id": 9637,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-debility.png",
+      "master_commit": "c328018a5d65da7777d43723f6ead6ec4446a477",
+      "master_sha256": "8c3810c8a821f24b263b7025a412e9da0f6940bac132fd2b4b61cd62ebc39cca",
+      "master_blob": "33ef9d97d256a58bf33c6dc8e42ac6fcb4b30e2f",
+      "width": 1314,
+      "height": 1266,
+      "alpha": "Removed 278 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single original mushroom specimen with a slightly drooping irregular cap, a narrow ridged stalk and worn curling cap edges; natural history botanical illustration, no ground or props."
+      }
+    },
+    {
+      "title": "Mushroom of Emergency",
+      "page_id": 3773,
+      "media_id": 9636,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-emergency.png",
+      "master_commit": "c328018a5d65da7777d43723f6ead6ec4446a477",
+      "master_sha256": "46785fa98a73b09c7d20c8c5f89f0e86773946a561fc42db6454364c246bb3be",
+      "master_blob": "c9f77e6313ed385619b96da504b8630f7473a2e7",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 327 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single original mushroom specimen with a stout short stem, broad ridged cap with small irregular natural ridges and distinctive rolled cap rim, botanical illustration, no ground."
+      }
+    },
+    {
+      "title": "Mushroom of Fast Recovery",
+      "page_id": 3769,
+      "media_id": 9632,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-fast-recovery.png",
+      "master_commit": "c328018a5d65da7777d43723f6ead6ec4446a477",
+      "master_sha256": "0d8f817e0c8562b3b13613f3ed51ab31c6b090814e70ca2586f5c00e189c870e",
+      "master_blob": "14fd75fa6d6fc61f95792a40096e11be446f730c",
+      "width": 1158,
+      "height": 1438,
+      "alpha": "Removed 387 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single original mushroom specimen with a slightly bell-shaped cap and fine textured spots of differing monochrome value, slender sturdy stem with subtle taper, energetic upward silhouette, botanical illustration, no ground."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: zombified orc, then reconcile Monsters class and continue next Catalog class in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Mushroom of Purging; Second Sight; Shadows; Sprinting; Stoneskin; Terror; then Turbulence and Vigor; continue next Catalog class in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -32100,17 +32214,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T15:03:59.448Z",
+    "verified_at": "2026-12-26T15:32:20.288Z",
     "pages": [
-      5841,
-      5907,
-      5902,
-      5840,
-      5569,
-      5492
+      5555,
+      2689,
+      3771,
+      3778,
+      3773,
+      3769
     ],
-    "art_commit": "e8c63b78dfd956655adac2c30570c2b6b6505e1d",
-    "pinned_standards_commit": "6aa889128f4f3eaa2ff7fbc62013967a34eee6c0",
+    "art_commit": "c328018a5d65da7777d43723f6ead6ec4446a477",
+    "pinned_standards_commit": "a53df372d96348533bb9e31480eef475860803eb",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -32186,5 +32300,68 @@
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T21:02:09.556Z"
     }
+  },
+  "monsters_reconciliation": {
+    "checked_at": "2026-12-26T15:32:20.270Z",
+    "native_detail_count": 623,
+    "tracked_details": 610,
+    "held": [
+      {
+        "id": 5733,
+        "title": "Bolg, Son of Azog"
+      },
+      {
+        "id": 5769,
+        "title": "Khîm, Son of Mîm"
+      },
+      {
+        "id": 5607,
+        "title": "killer brown beetle"
+      },
+      {
+        "id": 5505,
+        "title": "lemure"
+      },
+      {
+        "id": 6051,
+        "title": "mature multi-hued dragon"
+      },
+      {
+        "id": 6205,
+        "title": "Nan, the Giant"
+      },
+      {
+        "id": 5905,
+        "title": "ogre mage"
+      },
+      {
+        "id": 5832,
+        "title": "spectator"
+      },
+      {
+        "id": 5398,
+        "title": "tamer"
+      },
+      {
+        "id": 5568,
+        "title": "tiger"
+      },
+      {
+        "id": 5615,
+        "title": "Ufthak of Cirith Ungol"
+      },
+      {
+        "id": 5929,
+        "title": "Ulfang the Black"
+      },
+      {
+        "id": 5749,
+        "title": "water vortex"
+      }
+    ],
+    "overview_page_id": 1890,
+    "overview_media_id": 6583,
+    "other_untracked": [],
+    "note": "All native detail links deduplicated; 13 generation holds confirmed blank, no remaining unattempted native detail entries."
   }
 }
