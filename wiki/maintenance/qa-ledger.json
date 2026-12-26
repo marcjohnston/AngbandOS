@@ -45,7 +45,7 @@
         1647,
         1649,
         5638,
-        9055
+        9639
       ],
       "legacy_published_ids": [],
       "explicit_approvals": [
@@ -56,7 +56,9 @@
         }
       ],
       "published_reconciled_ids": [
-        1644
+        1644,
+        9055,
+        9177
       ],
       "editorial_review": {
         "standard_revision": "5b829a6f553bd360fd18334aa19bb6b8f2e0963c",
@@ -465,17 +467,24 @@
                   "media_id": 9322,
                   "source_url": "https://commons.wikimedia.org/wiki/File:ADVENT_--_Will_Crowthers_original_version.png"
                 }
-              ]
+              ],
+              "navigation_only_revision": {
+                "previous_ledger_article_revision_sha256": "9a97d1979a380e155d46275bc724aa0554ecb75294c2496985e100bb4013ecb2",
+                "pre_edit_article_revision_sha256": "d1e299bbff7b22a82374466dc75dd39d350bea5a5db129c071be65c9b4e05dbf",
+                "post_edit_article_revision_sha256": "aa284cdc241c165274d0d83f85fa3c9e34e94c0316508ce8e257e7ccd07c8035",
+                "modified_site": "2026-12-26T11:00:44",
+                "reason": "Existing pre-edit article hash differs from ledger; verified exact breadcrumb-only change. Preserve prior explicit approval and passage history; reconcile pre-existing mismatch separately."
+              }
             }
           },
           {
             "id": 1645,
-            "modified": "2026-12-26T10:50:49",
+            "modified": "2026-12-26T11:00:50",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "not_recorded",
               "scope": "Review the revised passage order from established foundations through experimental visions, with AI near the end and the contiguous 3-D Wiki / VR sequence last. The street illustration now belongs to the 3-D Wiki introduction. All prose, citations, blocks and references were preserved. Existing AI passage remains pending; earlier untracked revisions and article-level ordering require final review before publication.",
-              "article_revision_sha256": "b7aa1a0547ee2887edad94e5dd8059dbc9b7c5a982f7f10b91c1609b51508188",
+              "article_revision_sha256": "4d0ef552d44f90a46acda8a03c1ea63378e8224f4767dbc1fbe7c93701b59aee",
               "standards_revision": "7cfdd57ba8df7ab1850cdb7852c78d948868a9c8",
               "passages": [
                 {
@@ -559,6 +568,70 @@
           {
             "id": 5638,
             "modified": "2026-12-21T22:27:58"
+          },
+          {
+            "id": 9639,
+            "modified": "2026-12-26T10:59:46",
+            "status": "draft",
+            "review_status": "pending",
+            "technical_validation": "Stored content matches intended block markup exactly; JavaScript parser, native canvas text rasterization, outline, image shading and inversion passed. Live browser controls and responsive visual checks not yet verified.",
+            "source_path": "wiki/demos/ascii-art-generator.html",
+            "source_commit": "bcd137847eac3699ef72344cc987b459651e4e07"
+          }
+        ],
+        "navigation_updates": [
+          {
+            "reason": "ASCII Art Generator added as final chapter; existing chapter breadcrumb denominators changed from 7 to 8. No body prose, images, links, citations, or publication status changed.",
+            "pages": [
+              {
+                "id": 1648,
+                "before": "2026-12-26T01:15:35",
+                "after": "2026-12-26T11:00:44",
+                "scope": "breadcrumb count only"
+              },
+              {
+                "id": 1645,
+                "before": "2026-12-26T10:50:49",
+                "after": "2026-12-26T11:00:50",
+                "scope": "breadcrumb count only"
+              },
+              {
+                "id": 1649,
+                "before": "2026-12-25T12:45:45",
+                "after": "2026-12-26T11:00:55",
+                "scope": "breadcrumb count only"
+              },
+              {
+                "id": 1647,
+                "before": "2026-12-25T12:45:41",
+                "after": "2026-12-26T11:01:11",
+                "scope": "breadcrumb count only"
+              },
+              {
+                "id": 5638,
+                "before": "2026-12-25T12:45:50",
+                "after": "2026-12-26T11:00:59",
+                "scope": "breadcrumb count only"
+              },
+              {
+                "id": 9055,
+                "before": "2026-12-25T12:45:36",
+                "after": "2026-12-26T11:01:06",
+                "scope": "breadcrumb count only"
+              },
+              {
+                "id": 9177,
+                "before": "2026-12-25T13:06:46",
+                "after": "2026-12-26T11:01:15",
+                "scope": "breadcrumb count only"
+              },
+              {
+                "id": 1644,
+                "before": "2026-12-25T12:45:12",
+                "after": "2026-12-26T11:01:19",
+                "scope": "TOC entry only"
+              }
+            ]
           }
         ]
       }
