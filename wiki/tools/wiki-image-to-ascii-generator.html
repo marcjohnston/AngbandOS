@@ -102,7 +102,7 @@ function load(file){
  function decode(url){
   if(n!==sequence)return;
   const img=new Image();
-  img.onload=()=>{if(n!==sequence)return;if(!img.naturalWidth||!img.naturalHeight){fallback();return;}if(img.naturalWidth*img.naturalHeight>40000000){fail('Choose an image below 40 megapixels.');return;}image=img;by('preview').src=url;by('preview').hidden=false;by('imageInfo').textContent=name+' — '+img.naturalWidth+' × '+img.naturalHeight+' pixels';by('file').value='';syncLock('width');syncPreset();schedule();};
+  img.onload=()=>{if(n!==sequence)return;if(!img.naturalWidth||!img.naturalHeight){fallback();return;}if(img.naturalWidth*img.naturalHeight>40000000){fail('Choose an image below 40 megapixels.');return;}image=img;by('preview').src=url;by('preview').hidden=false;by('imageInfo').textContent=name+' — '+img.naturalWidth+' × '+img.naturalHeight+' pixels';syncLock('width');syncPreset();schedule();};
   img.onerror=fallback;img.src=url;
  }
  try{imageURL=URL.createObjectURL(file);decode(imageURL);}catch(e){fallback();}
