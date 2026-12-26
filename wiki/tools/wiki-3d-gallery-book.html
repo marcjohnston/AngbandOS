@@ -166,9 +166,9 @@ stage.onpointermove=e=>{
  if(drag?.id!==e.pointerId)return;
  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
  if(Math.hypot(dx,dy)<6)return;
- if(!el('lockY').checked)yaw=Math.min(55,Math.max(-55,drag.yaw+dx*.28));
- if(!el('lockX').checked)tilt=Math.min(60,Math.max(-45,drag.tilt-dy*.28));
- if(!el('lockZ').checked)roll=Math.min(45,Math.max(-45,drag.roll+dx*.28));
+ if(!el('lockY').checked)yaw=drag.yaw+dx*.28;
+ if(!el('lockX').checked)tilt=drag.tilt-dy*.28;
+ if(!el('lockZ').checked)roll=drag.roll+dx*.28;
  view();
 };
 stage.onpointercancel=()=>drag=null;
