@@ -28860,10 +28860,1466 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An irregular low patch of fungal mold, miniature branching fuzzy growths and intricate spores rendered with delicate short pencil strokes contained within the organic silhouette; no floor or landscape."
       }
+    },
+    {
+      "title": "yellow mushroom patch",
+      "page_id": 5343,
+      "media_id": 9622,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-yellow-mushroom-patch.png",
+      "master_commit": "778714daf6670668bda84439e2a81837aaffc91a",
+      "master_sha256": "83c2be7db7bf2e46f4a43d66a770e34cc689985d7051497ee9076add28eb6021",
+      "master_blob": "a9198c1d16531f2be586adb0a598a4a8693ec79a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 96 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Yellow tint.",
+      "color_exception": {
+        "word": "Yellow",
+        "swatches": [
+          "#F7EFCE",
+          "#EFE2AC",
+          "#E5D38A",
+          "#D8C364",
+          "#C6AB4C",
+          "#A88D3C",
+          "#8A7134",
+          "#6E592B",
+          "#514126"
+        ],
+        "scope": "Visible mushroom cap material, excluding stems and underside gills.",
+        "mask_polygons_native": [
+          [
+            [
+              304,
+              381
+            ],
+            [
+              315,
+              248
+            ],
+            [
+              430,
+              139
+            ],
+            [
+              542,
+              78
+            ],
+            [
+              675,
+              35
+            ],
+            [
+              824,
+              22
+            ],
+            [
+              973,
+              56
+            ],
+            [
+              1085,
+              147
+            ],
+            [
+              1144,
+              235
+            ],
+            [
+              1170,
+              325
+            ],
+            [
+              1101,
+              376
+            ],
+            [
+              984,
+              317
+            ],
+            [
+              907,
+              320
+            ],
+            [
+              787,
+              376
+            ],
+            [
+              555,
+              405
+            ],
+            [
+              406,
+              435
+            ]
+          ],
+          [
+            [
+              1,
+              608
+            ],
+            [
+              25,
+              509
+            ],
+            [
+              110,
+              432
+            ],
+            [
+              248,
+              381
+            ],
+            [
+              331,
+              387
+            ],
+            [
+              456,
+              432
+            ],
+            [
+              563,
+              517
+            ],
+            [
+              619,
+              584
+            ],
+            [
+              632,
+              637
+            ],
+            [
+              550,
+              664
+            ],
+            [
+              414,
+              704
+            ],
+            [
+              254,
+              709
+            ],
+            [
+              110,
+              714
+            ],
+            [
+              3,
+              675
+            ]
+          ],
+          [
+            [
+              491,
+              733
+            ],
+            [
+              531,
+              651
+            ],
+            [
+              635,
+              589
+            ],
+            [
+              765,
+              568
+            ],
+            [
+              859,
+              589
+            ],
+            [
+              941,
+              653
+            ],
+            [
+              994,
+              712
+            ],
+            [
+              976,
+              829
+            ],
+            [
+              904,
+              872
+            ],
+            [
+              827,
+              840
+            ],
+            [
+              699,
+              797
+            ],
+            [
+              587,
+              792
+            ],
+            [
+              502,
+              773
+            ]
+          ],
+          [
+            [
+              318,
+              872
+            ],
+            [
+              344,
+              829
+            ],
+            [
+              406,
+              784
+            ],
+            [
+              483,
+              770
+            ],
+            [
+              568,
+              789
+            ],
+            [
+              613,
+              837
+            ],
+            [
+              621,
+              896
+            ],
+            [
+              534,
+              920
+            ],
+            [
+              411,
+              938
+            ],
+            [
+              334,
+              936
+            ]
+          ],
+          [
+            [
+              861,
+              568
+            ],
+            [
+              925,
+              507
+            ],
+            [
+              1002,
+              445
+            ],
+            [
+              1130,
+              397
+            ],
+            [
+              1280,
+              400
+            ],
+            [
+              1378,
+              432
+            ],
+            [
+              1458,
+              507
+            ],
+            [
+              1525,
+              613
+            ],
+            [
+              1541,
+              746
+            ],
+            [
+              1509,
+              840
+            ],
+            [
+              1455,
+              890
+            ],
+            [
+              1461,
+              776
+            ],
+            [
+              1431,
+              669
+            ],
+            [
+              1367,
+              555
+            ],
+            [
+              1274,
+              496
+            ],
+            [
+              1154,
+              469
+            ],
+            [
+              1064,
+              491
+            ],
+            [
+              957,
+              536
+            ],
+            [
+              893,
+              632
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 87.5902–226.1754 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 531930,
+        "visible_region_pixels": 591017,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A cluster of several edible-looking woodland mushrooms with broad rounded caps on short stems, mixed sizes, detailed gills visible on one turned cap, compact patch, no ground or scenery."
+      }
+    },
+    {
+      "title": "yellow worm mass",
+      "page_id": 5376,
+      "media_id": 9625,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-yellow-worm-mass.png",
+      "master_commit": "778714daf6670668bda84439e2a81837aaffc91a",
+      "master_sha256": "496739a44d3ed54cee6e125f0e609ae3a0437adda44b07cdd86a2767e9f9c41c",
+      "master_blob": "821f2331fd740054675b11b787e1d29aa950c31d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 261 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Yellow tint.",
+      "color_exception": {
+        "word": "Yellow",
+        "swatches": [
+          "#F7EFCE",
+          "#EFE2AC",
+          "#E5D38A",
+          "#D8C364",
+          "#C6AB4C",
+          "#A88D3C",
+          "#8A7134",
+          "#6E592B",
+          "#514126"
+        ],
+        "scope": "Entire isolated intertwined worm bodies, no other materials.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 60.1782–225.1192 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 752751,
+        "visible_region_pixels": 836321,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A tangled mound of many slim, long, individually distinguishable segmented worms coiled over one another, well-bounded compact silhouette, short pencil strokes and slight moist highlights."
+      }
+    },
+    {
+      "title": "yeti",
+      "page_id": 5508,
+      "media_id": 9624,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-yeti.png",
+      "master_commit": "778714daf6670668bda84439e2a81837aaffc91a",
+      "master_sha256": "e9afca086007d37741bfe980c805a85cba8c9822d589c7000e08a610fcc1f199",
+      "master_blob": "cca779f24d9a8faa729798878debe0dc110520cb",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 598 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering mythical mountain yeti, thick shaggy fur with a broad apelike face and long arms, standing in a natural full-length pose, neutral monochrome."
+      }
+    },
+    {
+      "title": "young black dragon",
+      "page_id": 5898,
+      "media_id": 9623,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-young-black-dragon.png",
+      "master_commit": "778714daf6670668bda84439e2a81837aaffc91a",
+      "master_sha256": "636c791eab0c61d0deb9c9a3411d080f6703c879d9e9c9e720345914470ce46e",
+      "master_blob": "b64d1811b42fc827bee0a2eee6430ce49e79fb02",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 580 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Black tint.",
+      "color_exception": {
+        "word": "Black",
+        "swatches": [
+          "#262626",
+          "#393939",
+          "#4C4C4C",
+          "#606060",
+          "#737373"
+        ],
+        "scope": "Scaled dragon body, head, neck, limbs and tail, excluding horns, wing membranes and claws.",
+        "mask_polygons_native": [
+          [
+            [
+              113,
+              323
+            ],
+            [
+              102,
+              275
+            ],
+            [
+              126,
+              198
+            ],
+            [
+              161,
+              142
+            ],
+            [
+              216,
+              107
+            ],
+            [
+              270,
+              128
+            ],
+            [
+              323,
+              107
+            ],
+            [
+              400,
+              96
+            ],
+            [
+              472,
+              147
+            ],
+            [
+              518,
+              208
+            ],
+            [
+              515,
+              299
+            ],
+            [
+              499,
+              381
+            ],
+            [
+              456,
+              411
+            ],
+            [
+              526,
+              403
+            ],
+            [
+              597,
+              453
+            ],
+            [
+              675,
+              475
+            ],
+            [
+              800,
+              459
+            ],
+            [
+              859,
+              499
+            ],
+            [
+              960,
+              560
+            ],
+            [
+              1000,
+              605
+            ],
+            [
+              1133,
+              643
+            ],
+            [
+              1218,
+              669
+            ],
+            [
+              1296,
+              699
+            ],
+            [
+              1352,
+              765
+            ],
+            [
+              1370,
+              858
+            ],
+            [
+              1328,
+              922
+            ],
+            [
+              1245,
+              973
+            ],
+            [
+              1096,
+              981
+            ],
+            [
+              984,
+              973
+            ],
+            [
+              869,
+              997
+            ],
+            [
+              725,
+              1021
+            ],
+            [
+              784,
+              960
+            ],
+            [
+              893,
+              922
+            ],
+            [
+              1040,
+              880
+            ],
+            [
+              1173,
+              874
+            ],
+            [
+              1232,
+              834
+            ],
+            [
+              1178,
+              802
+            ],
+            [
+              1069,
+              810
+            ],
+            [
+              965,
+              810
+            ],
+            [
+              915,
+              842
+            ],
+            [
+              880,
+              861
+            ],
+            [
+              792,
+              866
+            ],
+            [
+              779,
+              837
+            ],
+            [
+              720,
+              856
+            ],
+            [
+              723,
+              816
+            ],
+            [
+              637,
+              805
+            ],
+            [
+              571,
+              848
+            ],
+            [
+              515,
+              872
+            ],
+            [
+              507,
+              912
+            ],
+            [
+              414,
+              930
+            ],
+            [
+              384,
+              890
+            ],
+            [
+              336,
+              909
+            ],
+            [
+              350,
+              872
+            ],
+            [
+              416,
+              816
+            ],
+            [
+              456,
+              741
+            ],
+            [
+              360,
+              709
+            ],
+            [
+              336,
+              786
+            ],
+            [
+              267,
+              885
+            ],
+            [
+              195,
+              896
+            ],
+            [
+              182,
+              866
+            ],
+            [
+              102,
+              890
+            ],
+            [
+              89,
+              850
+            ],
+            [
+              174,
+              813
+            ],
+            [
+              246,
+              699
+            ],
+            [
+              264,
+              651
+            ],
+            [
+              248,
+              603
+            ],
+            [
+              227,
+              544
+            ],
+            [
+              256,
+              453
+            ],
+            [
+              286,
+              365
+            ],
+            [
+              296,
+              317
+            ],
+            [
+              208,
+              304
+            ],
+            [
+              155,
+              341
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude lightest ~10% by source luminance; interval 51.8922–192.5140 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 448147,
+        "visible_region_pixels": 497917,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A young dragon with sturdy quadrupedal body, individually defined overlapping scales on head, neck, torso, legs and tail, dark engraved crosshatching, horns, claws, and leathery wing membranes distinct from scales, perched crouched in three-quarter view, full body."
+      }
+    },
+    {
+      "title": "young blue dragon",
+      "page_id": 5843,
+      "media_id": 9620,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-young-blue-dragon.png",
+      "master_commit": "778714daf6670668bda84439e2a81837aaffc91a",
+      "master_sha256": "8419bf55d4f64703df19d04f0d242a9502a8279b9eed53af195951d9c4652006",
+      "master_blob": "604584969f76faa9200d4541e5ff11dfa5c620a7",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2154 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Blue tint.",
+      "color_exception": {
+        "word": "Blue",
+        "swatches": [
+          "#DCE2E8",
+          "#C4D4E2",
+          "#AFC3D5",
+          "#91ACC2",
+          "#7899B5",
+          "#5F819D",
+          "#4C6983",
+          "#3C526B",
+          "#303F52"
+        ],
+        "scope": "Scaled head, neck, torso, limbs and tail; exclude distinct horns, wing membranes, claws.",
+        "mask_polygons_native": [
+          [
+            [
+              27,
+              243
+            ],
+            [
+              59,
+              190
+            ],
+            [
+              134,
+              134
+            ],
+            [
+              211,
+              112
+            ],
+            [
+              294,
+              112
+            ],
+            [
+              360,
+              144
+            ],
+            [
+              384,
+              222
+            ],
+            [
+              376,
+              304
+            ],
+            [
+              352,
+              403
+            ],
+            [
+              395,
+              451
+            ],
+            [
+              459,
+              429
+            ],
+            [
+              520,
+              467
+            ],
+            [
+              576,
+              475
+            ],
+            [
+              629,
+              461
+            ],
+            [
+              683,
+              488
+            ],
+            [
+              707,
+              445
+            ],
+            [
+              768,
+              451
+            ],
+            [
+              861,
+              472
+            ],
+            [
+              973,
+              536
+            ],
+            [
+              1050,
+              608
+            ],
+            [
+              1168,
+              656
+            ],
+            [
+              1301,
+              722
+            ],
+            [
+              1423,
+              765
+            ],
+            [
+              1485,
+              802
+            ],
+            [
+              1527,
+              848
+            ],
+            [
+              1503,
+              909
+            ],
+            [
+              1442,
+              954
+            ],
+            [
+              1352,
+              968
+            ],
+            [
+              1200,
+              973
+            ],
+            [
+              1272,
+              949
+            ],
+            [
+              1373,
+              925
+            ],
+            [
+              1434,
+              882
+            ],
+            [
+              1458,
+              845
+            ],
+            [
+              1410,
+              810
+            ],
+            [
+              1293,
+              781
+            ],
+            [
+              1170,
+              765
+            ],
+            [
+              1066,
+              738
+            ],
+            [
+              957,
+              688
+            ],
+            [
+              928,
+              738
+            ],
+            [
+              955,
+              792
+            ],
+            [
+              949,
+              928
+            ],
+            [
+              888,
+              952
+            ],
+            [
+              837,
+              938
+            ],
+            [
+              835,
+              914
+            ],
+            [
+              883,
+              890
+            ],
+            [
+              885,
+              808
+            ],
+            [
+              821,
+              760
+            ],
+            [
+              765,
+              699
+            ],
+            [
+              733,
+              683
+            ],
+            [
+              744,
+              754
+            ],
+            [
+              717,
+              832
+            ],
+            [
+              691,
+              914
+            ],
+            [
+              589,
+              930
+            ],
+            [
+              552,
+              914
+            ],
+            [
+              576,
+              898
+            ],
+            [
+              637,
+              880
+            ],
+            [
+              653,
+              829
+            ],
+            [
+              667,
+              770
+            ],
+            [
+              600,
+              725
+            ],
+            [
+              587,
+              645
+            ],
+            [
+              491,
+              664
+            ],
+            [
+              462,
+              736
+            ],
+            [
+              443,
+              864
+            ],
+            [
+              422,
+              933
+            ],
+            [
+              344,
+              954
+            ],
+            [
+              294,
+              936
+            ],
+            [
+              320,
+              920
+            ],
+            [
+              355,
+              893
+            ],
+            [
+              366,
+              792
+            ],
+            [
+              360,
+              701
+            ],
+            [
+              320,
+              693
+            ],
+            [
+              299,
+              800
+            ],
+            [
+              254,
+              928
+            ],
+            [
+              169,
+              941
+            ],
+            [
+              131,
+              928
+            ],
+            [
+              174,
+              901
+            ],
+            [
+              222,
+              872
+            ],
+            [
+              243,
+              786
+            ],
+            [
+              264,
+              675
+            ],
+            [
+              211,
+              608
+            ],
+            [
+              198,
+              523
+            ],
+            [
+              195,
+              416
+            ],
+            [
+              219,
+              315
+            ],
+            [
+              227,
+              264
+            ],
+            [
+              150,
+              254
+            ],
+            [
+              78,
+              275
+            ],
+            [
+              35,
+              270
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 89.1610–228.0338 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 339900,
+        "visible_region_pixels": 377658,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A young dragon, four legs, streamlined long neck and tail, distinct overlapping scales on all body areas, leathery wings arched and partly folded with separate finely drawn membranes, horns and claws distinct, full body in profile facing left."
+      }
+    },
+    {
+      "title": "young gold dragon",
+      "page_id": 5899,
+      "media_id": 9621,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-young-gold-dragon.png",
+      "master_commit": "778714daf6670668bda84439e2a81837aaffc91a",
+      "master_sha256": "f050409bb9587065b6a6c4c81659709228ef924bc2366e058af3f85f3e770b5c",
+      "master_blob": "09cf907e1a8078d615eb4d06f05937937cc65148",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 767 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Gold tint.",
+      "color_exception": {
+        "word": "Gold",
+        "swatches": [
+          "#F0E6C9",
+          "#E8D3A8",
+          "#D7BC82",
+          "#C2A166",
+          "#AA8B51",
+          "#927342",
+          "#795C35",
+          "#624A2B",
+          "#4B3926"
+        ],
+        "scope": "Scaled head, neck, body, legs and tail; exclude horns, wing membranes and claws.",
+        "mask_polygons_native": [
+          [
+            [
+              994,
+              174
+            ],
+            [
+              1069,
+              123
+            ],
+            [
+              1141,
+              126
+            ],
+            [
+              1205,
+              107
+            ],
+            [
+              1272,
+              123
+            ],
+            [
+              1346,
+              152
+            ],
+            [
+              1434,
+              208
+            ],
+            [
+              1453,
+              278
+            ],
+            [
+              1391,
+              323
+            ],
+            [
+              1312,
+              294
+            ],
+            [
+              1234,
+              275
+            ],
+            [
+              1224,
+              357
+            ],
+            [
+              1277,
+              437
+            ],
+            [
+              1296,
+              536
+            ],
+            [
+              1317,
+              621
+            ],
+            [
+              1314,
+              714
+            ],
+            [
+              1365,
+              736
+            ],
+            [
+              1434,
+              768
+            ],
+            [
+              1458,
+              818
+            ],
+            [
+              1437,
+              853
+            ],
+            [
+              1375,
+              837
+            ],
+            [
+              1359,
+              866
+            ],
+            [
+              1306,
+              842
+            ],
+            [
+              1288,
+              888
+            ],
+            [
+              1221,
+              880
+            ],
+            [
+              1205,
+              850
+            ],
+            [
+              1149,
+              856
+            ],
+            [
+              1101,
+              840
+            ],
+            [
+              1016,
+              866
+            ],
+            [
+              904,
+              850
+            ],
+            [
+              832,
+              821
+            ],
+            [
+              792,
+              808
+            ],
+            [
+              744,
+              829
+            ],
+            [
+              696,
+              848
+            ],
+            [
+              672,
+              880
+            ],
+            [
+              624,
+              861
+            ],
+            [
+              563,
+              848
+            ],
+            [
+              496,
+              842
+            ],
+            [
+              379,
+              858
+            ],
+            [
+              406,
+              877
+            ],
+            [
+              531,
+              906
+            ],
+            [
+              648,
+              922
+            ],
+            [
+              760,
+              906
+            ],
+            [
+              819,
+              877
+            ],
+            [
+              787,
+              848
+            ],
+            [
+              848,
+              850
+            ],
+            [
+              893,
+              885
+            ],
+            [
+              859,
+              949
+            ],
+            [
+              776,
+              1000
+            ],
+            [
+              672,
+              1026
+            ],
+            [
+              419,
+              1016
+            ],
+            [
+              235,
+              989
+            ],
+            [
+              147,
+              946
+            ],
+            [
+              83,
+              885
+            ],
+            [
+              73,
+              816
+            ],
+            [
+              118,
+              738
+            ],
+            [
+              187,
+              688
+            ],
+            [
+              259,
+              643
+            ],
+            [
+              323,
+              605
+            ],
+            [
+              382,
+              576
+            ],
+            [
+              456,
+              539
+            ],
+            [
+              520,
+              509
+            ],
+            [
+              597,
+              472
+            ],
+            [
+              667,
+              477
+            ],
+            [
+              720,
+              488
+            ],
+            [
+              792,
+              512
+            ],
+            [
+              851,
+              493
+            ],
+            [
+              915,
+              472
+            ],
+            [
+              976,
+              472
+            ],
+            [
+              1042,
+              469
+            ],
+            [
+              1050,
+              413
+            ],
+            [
+              1018,
+              363
+            ],
+            [
+              984,
+              286
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 84.1690–220.1702 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 532393,
+        "visible_region_pixels": 591507,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A young noble dragon with large overlapping plate-like scales on neck, head, limbs, body and tail, curled tail, relaxed wings held above back with distinguishable leathery membranes, horns and claws distinct from scales, full body, three-quarter view facing right."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: yellow mushroom patch; yellow worm mass; yeti; young black dragon; young blue dragon; young gold dragon; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: young green dragon; young multi-hued dragon; young red dragon; young white dragon; zombified human; zombified kobold; then zombified orc and next catalog TOC class. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -28951,17 +30407,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T14:04:09.496Z",
+    "verified_at": "2026-12-26T14:34:43.871Z",
     "pages": [
-      5499,
-      5759,
-      6011,
-      5970,
-      5372,
-      5374
+      5343,
+      5376,
+      5508,
+      5898,
+      5843,
+      5899
     ],
-    "art_commit": "48194416864cbb2b569641f1e29ecf5ed1afcc6b",
-    "pinned_standards_commit": "fa61cfe91b2d29c369dbd5ea12b6768b31499bb6",
+    "art_commit": "778714daf6670668bda84439e2a81837aaffc91a",
+    "pinned_standards_commit": "6f6d38df48171371b4c86246f50b473c13734191",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
