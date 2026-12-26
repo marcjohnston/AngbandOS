@@ -28702,10 +28702,168 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A woodland spider, realistic eight articulated legs and compact abdomen, viewed from slightly above, natural resting pose with all legs visible."
       }
+    },
+    {
+      "title": "Wormtongue, Agent of Saruman",
+      "page_id": 5499,
+      "media_id": 9616,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wormtongue-agent-of-saruman.png",
+      "master_commit": "48194416864cbb2b569641f1e29ecf5ed1afcc6b",
+      "master_sha256": "5e2f386e2e4e7ecb3132bc9761ea2291661dce1da90555b59df6a2f6d53605c5",
+      "master_blob": "eb49f38ab5a1b3fa5a8918e1166e6b8db839a9be",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 150 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An adult medieval royal court adviser, gaunt face, long straight hair, narrow wary eyes, in a plain flowing court robe, hands clasped, full-length standing portrait, original character design."
+      }
+    },
+    {
+      "title": "wyvern",
+      "page_id": 5759,
+      "media_id": 9614,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wyvern.png",
+      "master_commit": "48194416864cbb2b569641f1e29ecf5ed1afcc6b",
+      "master_sha256": "77062cac877ba7f1ba50baacb134588fb4a8b85109e4fede68c0dbbb83ce0bd7",
+      "master_blob": "777aaf833553e24d0f10c3296fe0ffb7e10a94ea",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1099 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A slender two-legged winged mythical reptile, leathery wings folded and long tail ending in a pointed natural stinger, graceful resting stance, full body."
+      }
+    },
+    {
+      "title": "xaren",
+      "page_id": 6011,
+      "media_id": 9617,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-xaren.png",
+      "master_commit": "48194416864cbb2b569641f1e29ecf5ed1afcc6b",
+      "master_sha256": "077725696cf54f8145d4735accf665c6b9e5667e2c81620112113ea8310d795c",
+      "master_blob": "5aa0849adf9dadae7ddccdc7222cd57ed8884303",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 358 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original bizarre bulky elemental earth creature with four thick rocky arms, standing on sturdy short legs, rough mineral hide embedded with glinting ore facets, broad substantial body, full silhouette."
+      }
+    },
+    {
+      "title": "xorn",
+      "page_id": 5970,
+      "media_id": 9619,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-xorn.png",
+      "master_commit": "48194416864cbb2b569641f1e29ecf5ed1afcc6b",
+      "master_sha256": "16c0c4afc31744a1c96fce45d2b1dd1a4375f77320a46d4096f4e9eca744887b",
+      "master_blob": "e189226262fd50e18d251f4998e609e980844760",
+      "width": 1279,
+      "height": 1301,
+      "alpha": "Removed 256 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge four-armed earthy elemental monster, distinct four arms arranged radially on a bulky roughly cylindrical stone body, rough earthlike hide and short sturdy legs, full body, no mineral facets."
+      }
+    },
+    {
+      "title": "yellow jelly",
+      "page_id": 5372,
+      "media_id": 9618,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-yellow-jelly.png",
+      "master_commit": "48194416864cbb2b569641f1e29ecf5ed1afcc6b",
+      "master_sha256": "f8c173861a5faa0ddd677e54acd8045845f26cf92b84f3df8a1cca7ba300417a",
+      "master_blob": "212fabbf11deb0a4c559c42adab426be0c2e862e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 225 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Yellow tint.",
+      "color_exception": {
+        "word": "Yellow",
+        "swatches": [
+          "#F7EFCE",
+          "#EFE2AC",
+          "#E5D38A",
+          "#D8C364",
+          "#C6AB4C",
+          "#A88D3C",
+          "#8A7134",
+          "#6E592B",
+          "#514126"
+        ],
+        "scope": "Entire isolated yellow jelly mound; no separate materials.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 103.0102–234.0338 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 865776,
+        "visible_region_pixels": 961957,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large mound of gelatinous organic jelly, uneven scalloped surface, softly layered lobes with hatch-rendered translucent highlights, full isolated silhouette."
+      }
+    },
+    {
+      "title": "yellow mold",
+      "page_id": 5374,
+      "media_id": 9615,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-yellow-mold.png",
+      "master_commit": "48194416864cbb2b569641f1e29ecf5ed1afcc6b",
+      "master_sha256": "0de9c1b13d832dfd30a197bac849db351383f9ebb288d698c8ea53cef4d6efc2",
+      "master_blob": "02d3b3d12b7dab2174ba5564013c9a3234bb5fac",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 725 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Yellow tint.",
+      "color_exception": {
+        "word": "Yellow",
+        "swatches": [
+          "#F7EFCE",
+          "#EFE2AC",
+          "#E5D38A",
+          "#D8C364",
+          "#C6AB4C",
+          "#A88D3C",
+          "#8A7134",
+          "#6E592B",
+          "#514126"
+        ],
+        "scope": "Entire isolated yellow fungal growth, including its mycelium and fruiting structures; no separate materials.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 70.6826–236.5890 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 607223,
+        "visible_region_pixels": 674693,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An irregular low patch of fungal mold, miniature branching fuzzy growths and intricate spores rendered with delicate short pencil strokes contained within the organic silhouette; no floor or landscape."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Wormtongue, Agent of Saruman; wyvern; xaren; xorn; yellow jelly; yellow mold; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: yellow mushroom patch; yellow worm mass; yeti; young black dragon; young blue dragon; young gold dragon; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -28793,17 +28951,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T13:31:31.243Z",
+    "verified_at": "2026-12-26T14:04:09.496Z",
     "pages": [
-      6264,
-      5551,
-      5549,
-      5810,
-      3020,
-      5489
+      5499,
+      5759,
+      6011,
+      5970,
+      5372,
+      5374
     ],
-    "art_commit": "0404b91189feec4c07165f04129ef2b93f8ac24c",
-    "pinned_standards_commit": "e0e6c8af8d799fffe2046b0e562ab54504cd06f0",
+    "art_commit": "48194416864cbb2b569641f1e29ecf5ed1afcc6b",
+    "pinned_standards_commit": "fa61cfe91b2d29c369dbd5ea12b6768b31499bb6",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
