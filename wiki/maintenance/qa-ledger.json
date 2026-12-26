@@ -470,13 +470,13 @@
           },
           {
             "id": 1645,
-            "modified": "2026-12-24T23:04:56",
+            "modified": "2026-12-26T10:50:49",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "not_recorded",
-              "scope": "AI vision passage only, covering smarter monsters, MCP integration and the new Borg; earlier article revisions remain subject to final article-level QA.",
-              "article_revision_sha256": "39b8d9cddbca26d3194ac5ec530a10f97a56b41c988aefb06cbfd3428c1a5289",
-              "standards_revision": "9b788ea0be57e068b11b7fe3f2c53a943647585b",
+              "scope": "Review the revised passage order from established foundations through experimental visions, with AI near the end and the contiguous 3-D Wiki / VR sequence last. The street illustration now belongs to the 3-D Wiki introduction. All prose, citations, blocks and references were preserved. Existing AI passage remains pending; earlier untracked revisions and article-level ordering require final review before publication.",
+              "article_revision_sha256": "b7aa1a0547ee2887edad94e5dd8059dbc9b7c5a982f7f10b91c1609b51508188",
+              "standards_revision": "7cfdd57ba8df7ab1850cdb7852c78d948868a9c8",
               "passages": [
                 {
                   "passage_id": "1645:artificial-intelligence-and-mcp",
@@ -486,12 +486,66 @@
                   "reason": "Owner clarified AI vision: smarter monsters, AI integration via MCP and a new Borg. Clarify that the Borg is an autonomous AI agent interacting with AngbandOS through the planned MCP server.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-24T23:04:56",
+                  "modified_site": "2026-12-26T10:50:49",
                   "revision_sha256": "7e9b35b6bffe5716ef2a8ddc2cf695b607511eaf4597644afd88653f78fb40ce",
                   "approved_sha256": null,
                   "reviewed_at": null
+                },
+                {
+                  "passage_id": "1645:preserving-the-ascii-heritage",
+                  "heading": "Preserving the ASCII heritage",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1645&preview=true",
+                  "boundary": "Unique top-level H2 heading through next H2; no explicit anchor in saved content.",
+                  "reason": "Moved the existing 3-D street illustration out of this passage; prose unchanged.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-26T10:50:49",
+                  "revision_sha256": "d71f95a7800cb2ae8d7147b49541b2e43d3abb221804cc7693be8800fd6cdf2e",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1645:the-vision-for-the-wiki",
+                  "heading": "The vision for the Wiki",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1645&preview=true",
+                  "boundary": "Unique top-level H2 heading through next H2; no explicit anchor in saved content.",
+                  "reason": "Moved existing 3-D street illustration immediately after the 3-D Wiki introduction; prose unchanged.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-26T10:50:49",
+                  "revision_sha256": "4caa9d20a77ab534adc92bc5771cd986cbd6be68b78b334f2049d109a6e30bc0",
+                  "approved_sha256": null,
+                  "reviewed_at": null
                 }
-              ]
+              ],
+              "last_reorder": {
+                "previous_ledger_article_revision_sha256": "39b8d9cddbca26d3194ac5ec530a10f97a56b41c988aefb06cbfd3428c1a5289",
+                "pre_edit_article_revision_sha256": "0748b090d6d0decabaab42831a89a7a1b3a3d0dd0d48149e2de074d42f80fa99",
+                "ordered_headings": [
+                  "One engine, distinct game designs",
+                  "Game design for everyone",
+                  "A distinctive artistic identity",
+                  "Preserving the ASCII heritage",
+                  "Restoring the leaderboard",
+                  "Trading Cards",
+                  "Gallery Picture Book",
+                  "Expanding the game experience",
+                  "Artificial intelligence and MCP",
+                  "The vision for the Wiki",
+                  "A street of small shops",
+                  "Pull open the Angband Catalog",
+                  "One Wiki, two ways to visit",
+                  "How the street would be built",
+                  "Rendering concept: living pencil illustrations",
+                  "Start with one working drawer",
+                  "Virtual Reality Support",
+                  "Related Articles"
+                ],
+                "validation": "Exact raw readback and identical block multiset and references; signed-out draft preview returned 404. Prior ledger article hash differed from pre-edit revision; final approval requires reconciliation.",
+                "modified_site": "2026-12-26T10:50:49"
+              }
             }
           },
           {
