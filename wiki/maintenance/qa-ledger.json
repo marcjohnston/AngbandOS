@@ -43,13 +43,18 @@
       "draft_ids": [
         1645,
         1647,
-        1648,
         1649,
         5638,
         9055
       ],
       "legacy_published_ids": [],
-      "explicit_approvals": [],
+      "explicit_approvals": [
+        {
+          "id": 1648,
+          "modified_site": "2026-12-26T01:15:35",
+          "status": "publish"
+        }
+      ],
       "published_reconciled_ids": [
         1644
       ],
@@ -59,11 +64,11 @@
         "pages": [
           {
             "id": 1648,
-            "modified": "2026-12-25T12:41:26",
+            "modified": "2026-12-26T01:15:35",
             "passage_review": {
-              "status": "pending",
-              "baseline_article_approval": "not_recorded",
-              "scope": "30 tracked chronology passages, including December 24 revisions and the Colossal Cave Adventure screenshot; not a complete article approval",
+              "status": "superseded_by_full_article_approval",
+              "baseline_article_approval": "approved",
+              "scope": "30 tracked chronology passages, including December 24 revisions and the Colossal Cave Adventure screenshot; not a complete article approval; historical passage tracking superseded by owner approval of published article revision 2026-12-26T01:15:35",
               "article_revision_sha256": "9a97d1979a380e155d46275bc724aa0554ecb75294c2496985e100bb4013ecb2",
               "passages": [
                 {
