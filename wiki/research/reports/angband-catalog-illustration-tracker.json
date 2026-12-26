@@ -25332,10 +25332,1004 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A magnificent rare sky dragon with long graceful scales, large delicate folded-out wings, elegant high crest and sinuous tail, hovering in restful pose, a few wisps of wind drawn tightly near it, no color."
       }
+    },
+    {
+      "title": "small kobold",
+      "page_id": 5295,
+      "media_id": 9513,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-small-kobold.png",
+      "master_commit": "d7303d45145f158948ca8dd9b9692889bfcd4200",
+      "master_sha256": "41cf3fe3c59520d8e3b3a4b27581f731b7c893590d8f881345027aecd4e49330",
+      "master_blob": "38b6b82257143b362df354490d59c1947bafb47d",
+      "width": 1181,
+      "height": 1409,
+      "alpha": "Removed 456 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small squat canine-faced fantasy humanoid kobold with short muzzle, long ears, short legs, simple cloth tunic and belt, standing at ease, empty hands."
+      }
+    },
+    {
+      "title": "Smaug the Golden",
+      "page_id": 6168,
+      "media_id": 9516,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-smaug-the-golden.png",
+      "master_commit": "d7303d45145f158948ca8dd9b9692889bfcd4200",
+      "master_sha256": "2e395e5e515389463b63ba88c486f7ed7ac35ba165340535a58252ff72366141",
+      "master_blob": "c2b84a5e9ead1685dea632c02ec684cc42ebff79",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 230 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Golden tint.",
+      "color_exception": {
+        "word": "Golden",
+        "swatches": [
+          "#F0E6C9",
+          "#E8D3A8",
+          "#D7BC82",
+          "#C2A166",
+          "#AA8B51",
+          "#927342",
+          "#795C35",
+          "#624A2B",
+          "#4B3926"
+        ],
+        "scope": "Dragon's head, neck, torso, limb and tail scales; wing membranes, horns, dorsal spike edges and claws remain neutral.",
+        "mask_polygons_native": [
+          [
+            [
+              14,
+              826
+            ],
+            [
+              70,
+              765
+            ],
+            [
+              153,
+              643
+            ],
+            [
+              259,
+              576
+            ],
+            [
+              371,
+              555
+            ],
+            [
+              467,
+              539
+            ],
+            [
+              544,
+              541
+            ],
+            [
+              640,
+              565
+            ],
+            [
+              669,
+              552
+            ],
+            [
+              733,
+              549
+            ],
+            [
+              832,
+              512
+            ],
+            [
+              848,
+              469
+            ],
+            [
+              776,
+              411
+            ],
+            [
+              709,
+              341
+            ],
+            [
+              752,
+              283
+            ],
+            [
+              781,
+              270
+            ],
+            [
+              765,
+              328
+            ],
+            [
+              789,
+              384
+            ],
+            [
+              851,
+              413
+            ],
+            [
+              931,
+              445
+            ],
+            [
+              931,
+              379
+            ],
+            [
+              880,
+              317
+            ],
+            [
+              904,
+              256
+            ],
+            [
+              941,
+              192
+            ],
+            [
+              1010,
+              136
+            ],
+            [
+              1056,
+              126
+            ],
+            [
+              1125,
+              123
+            ],
+            [
+              1181,
+              118
+            ],
+            [
+              1250,
+              139
+            ],
+            [
+              1296,
+              150
+            ],
+            [
+              1320,
+              174
+            ],
+            [
+              1344,
+              208
+            ],
+            [
+              1320,
+              251
+            ],
+            [
+              1288,
+              262
+            ],
+            [
+              1240,
+              243
+            ],
+            [
+              1192,
+              278
+            ],
+            [
+              1210,
+              336
+            ],
+            [
+              1245,
+              387
+            ],
+            [
+              1280,
+              461
+            ],
+            [
+              1312,
+              539
+            ],
+            [
+              1346,
+              624
+            ],
+            [
+              1344,
+              699
+            ],
+            [
+              1378,
+              725
+            ],
+            [
+              1445,
+              749
+            ],
+            [
+              1493,
+              768
+            ],
+            [
+              1509,
+              810
+            ],
+            [
+              1471,
+              829
+            ],
+            [
+              1429,
+              826
+            ],
+            [
+              1367,
+              840
+            ],
+            [
+              1320,
+              848
+            ],
+            [
+              1293,
+              864
+            ],
+            [
+              1237,
+              840
+            ],
+            [
+              1208,
+              821
+            ],
+            [
+              1162,
+              816
+            ],
+            [
+              1098,
+              816
+            ],
+            [
+              1045,
+              826
+            ],
+            [
+              1002,
+              837
+            ],
+            [
+              915,
+              856
+            ],
+            [
+              845,
+              853
+            ],
+            [
+              800,
+              837
+            ],
+            [
+              736,
+              808
+            ],
+            [
+              715,
+              789
+            ],
+            [
+              664,
+              778
+            ],
+            [
+              616,
+              792
+            ],
+            [
+              581,
+              816
+            ],
+            [
+              629,
+              834
+            ],
+            [
+              720,
+              848
+            ],
+            [
+              797,
+              866
+            ],
+            [
+              856,
+              850
+            ],
+            [
+              936,
+              840
+            ],
+            [
+              1026,
+              861
+            ],
+            [
+              1077,
+              890
+            ],
+            [
+              1088,
+              928
+            ],
+            [
+              1061,
+              954
+            ],
+            [
+              1000,
+              989
+            ],
+            [
+              888,
+              1010
+            ],
+            [
+              651,
+              1021
+            ],
+            [
+              424,
+              1016
+            ],
+            [
+              267,
+              1008
+            ],
+            [
+              163,
+              984
+            ],
+            [
+              75,
+              944
+            ],
+            [
+              22,
+              888
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [
+          [
+            [
+              118,
+              717
+            ],
+            [
+              179,
+              707
+            ],
+            [
+              203,
+              765
+            ],
+            [
+              251,
+              802
+            ],
+            [
+              288,
+              816
+            ],
+            [
+              246,
+              840
+            ],
+            [
+              211,
+              837
+            ],
+            [
+              161,
+              805
+            ]
+          ],
+          [
+            [
+              248,
+              792
+            ],
+            [
+              331,
+              776
+            ],
+            [
+              376,
+              800
+            ],
+            [
+              331,
+              832
+            ],
+            [
+              272,
+              850
+            ]
+          ],
+          [
+            [
+              363,
+              832
+            ],
+            [
+              440,
+              800
+            ],
+            [
+              480,
+              810
+            ],
+            [
+              454,
+              845
+            ],
+            [
+              390,
+              877
+            ]
+          ],
+          [
+            [
+              464,
+              829
+            ],
+            [
+              534,
+              800
+            ],
+            [
+              584,
+              824
+            ],
+            [
+              560,
+              861
+            ],
+            [
+              512,
+              877
+            ]
+          ],
+          [
+            [
+              573,
+              834
+            ],
+            [
+              640,
+              818
+            ],
+            [
+              656,
+              853
+            ],
+            [
+              621,
+              882
+            ],
+            [
+              576,
+              888
+            ]
+          ],
+          [
+            [
+              675,
+              853
+            ],
+            [
+              747,
+              837
+            ],
+            [
+              763,
+              874
+            ],
+            [
+              715,
+              906
+            ]
+          ],
+          [
+            [
+              776,
+              872
+            ],
+            [
+              848,
+              856
+            ],
+            [
+              861,
+              893
+            ],
+            [
+              805,
+              922
+            ]
+          ],
+          [
+            [
+              885,
+              890
+            ],
+            [
+              955,
+              864
+            ],
+            [
+              970,
+              898
+            ],
+            [
+              915,
+              933
+            ]
+          ],
+          [
+            [
+              965,
+              904
+            ],
+            [
+              1029,
+              866
+            ],
+            [
+              1053,
+              890
+            ],
+            [
+              1021,
+              925
+            ]
+          ],
+          [
+            [
+              936,
+              206
+            ],
+            [
+              970,
+              142
+            ],
+            [
+              1026,
+              107
+            ],
+            [
+              1069,
+              115
+            ],
+            [
+              1045,
+              155
+            ]
+          ],
+          [
+            [
+              1050,
+              112
+            ],
+            [
+              1117,
+              51
+            ],
+            [
+              1162,
+              86
+            ],
+            [
+              1194,
+              134
+            ],
+            [
+              1144,
+              128
+            ]
+          ],
+          [
+            [
+              1154,
+              123
+            ],
+            [
+              1205,
+              72
+            ],
+            [
+              1253,
+              99
+            ],
+            [
+              1253,
+              144
+            ]
+          ],
+          [
+            [
+              1234,
+              842
+            ],
+            [
+              1256,
+              818
+            ],
+            [
+              1282,
+              832
+            ],
+            [
+              1296,
+              882
+            ],
+            [
+              1242,
+              896
+            ]
+          ],
+          [
+            [
+              1301,
+              842
+            ],
+            [
+              1330,
+              818
+            ],
+            [
+              1365,
+              826
+            ],
+            [
+              1383,
+              880
+            ],
+            [
+              1333,
+              890
+            ]
+          ],
+          [
+            [
+              1383,
+              826
+            ],
+            [
+              1413,
+              797
+            ],
+            [
+              1445,
+              808
+            ],
+            [
+              1450,
+              866
+            ],
+            [
+              1394,
+              877
+            ]
+          ],
+          [
+            [
+              1447,
+              826
+            ],
+            [
+              1474,
+              794
+            ],
+            [
+              1522,
+              802
+            ],
+            [
+              1527,
+              874
+            ],
+            [
+              1474,
+              885
+            ]
+          ],
+          [
+            [
+              648,
+              813
+            ],
+            [
+              688,
+              784
+            ],
+            [
+              717,
+              794
+            ],
+            [
+              739,
+              858
+            ],
+            [
+              685,
+              858
+            ]
+          ],
+          [
+            [
+              731,
+              821
+            ],
+            [
+              760,
+              789
+            ],
+            [
+              789,
+              813
+            ],
+            [
+              805,
+              866
+            ],
+            [
+              747,
+              861
+            ]
+          ],
+          [
+            [
+              3,
+              904
+            ],
+            [
+              22,
+              789
+            ],
+            [
+              65,
+              725
+            ],
+            [
+              129,
+              645
+            ],
+            [
+              216,
+              597
+            ],
+            [
+              283,
+              549
+            ],
+            [
+              390,
+              499
+            ],
+            [
+              496,
+              477
+            ],
+            [
+              496,
+              536
+            ],
+            [
+              416,
+              560
+            ],
+            [
+              358,
+              597
+            ],
+            [
+              326,
+              656
+            ],
+            [
+              270,
+              651
+            ],
+            [
+              227,
+              675
+            ],
+            [
+              184,
+              677
+            ],
+            [
+              134,
+              712
+            ],
+            [
+              81,
+              773
+            ],
+            [
+              41,
+              850
+            ]
+          ],
+          [
+            [
+              723,
+              363
+            ],
+            [
+              765,
+              270
+            ],
+            [
+              803,
+              267
+            ],
+            [
+              816,
+              312
+            ],
+            [
+              784,
+              365
+            ],
+            [
+              787,
+              403
+            ],
+            [
+              755,
+              408
+            ]
+          ],
+          [
+            [
+              581,
+              493
+            ],
+            [
+              709,
+              456
+            ],
+            [
+              795,
+              488
+            ],
+            [
+              837,
+              525
+            ],
+            [
+              821,
+              557
+            ],
+            [
+              717,
+              565
+            ],
+            [
+              667,
+              536
+            ],
+            [
+              589,
+              539
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 73.9564–216.7490 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 534958,
+        "visible_region_pixels": 594366,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original majestic ancient fire dragon, enormous folded wings, heavily overlapping scales, distinctive broad angular horned head, heavy curled tail and regal resting stance, no film likeness; neutral base for later gold scales only."
+      }
+    },
+    {
+      "title": "Sméagol",
+      "page_id": 5353,
+      "media_id": 9515,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-smeagol.png",
+      "master_commit": "d7303d45145f158948ca8dd9b9692889bfcd4200",
+      "master_sha256": "d718612ed50eee78d286f7ca0f8e229a61ac5fd62073b5dc47b7aa3703237514",
+      "master_blob": "f8a0660e0b05d1c0ca25d2efcb773b752ab6c481",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 510 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original fantasy illustration of a small adult furtive cave-dwelling humanoid, large watchful eyes, lanky limbs and sparse hair, wearing a modest ragged tunic, crouched thoughtfully, no likeness to an actor or film adaptation."
+      }
+    },
+    {
+      "title": "smoke elemental",
+      "page_id": 5969,
+      "media_id": 9514,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-smoke-elemental.png",
+      "master_commit": "d7303d45145f158948ca8dd9b9692889bfcd4200",
+      "master_sha256": "095bf289ddb89023a4d82b6aa2fbe1eba7a117e86f4d5afef92f9aedc06726b9",
+      "master_blob": "e59cfcede218d17f1a4dc35c6dd9544cbada6050",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2309 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A tall dark magical elemental composed wholly of curling smoke ribbons formed into a roughly humanoid shape, fine tightly defined graphite wisps and subtly crackling heat, isolated clear silhouette."
+      }
+    },
+    {
+      "title": "snaga",
+      "page_id": 5425,
+      "media_id": 9511,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-snaga.png",
+      "master_commit": "d7303d45145f158948ca8dd9b9692889bfcd4200",
+      "master_sha256": "344a4e2385ce9a2c36a1b3ae618f993293e80f03cd4b99f76fc4a04d37c4c438",
+      "master_blob": "13664ae4814a2e8ddd2360d2ce094d78d99022ef",
+      "width": 1122,
+      "height": 1484,
+      "alpha": "Removed 394 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small lean adult goblin-like orc, pointed ears, short tusks, worn simple cloth tunic, patched trousers and empty hands, restful standing pose."
+      }
+    },
+    {
+      "title": "snow troll",
+      "page_id": 5828,
+      "media_id": 9512,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-snow-troll.png",
+      "master_commit": "d7303d45145f158948ca8dd9b9692889bfcd4200",
+      "master_sha256": "e57ae012f819096b42c9fa86a717c0974eb0ce53a9ff2ea887b8fa7f51bff04b",
+      "master_blob": "dbcf6da5553adc289fb0d4c03acc4adb977eb44d",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 465 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A hulking shaggy snow-dwelling troll, long pale textured fur represented by pale sepia highlights, powerful broad clawed hands hanging relaxed, no snow scene or color added."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: small kobold; Smaug the Golden; Sméagol; smoke elemental; snaga; snow troll; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: soldier; soldier ant; sorcerer; southron archer; southron assassin; spectator; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -25423,17 +26417,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T05:29:40.362Z",
+    "verified_at": "2026-12-26T06:01:12.225Z",
     "pages": [
-      5567,
-      5414,
-      5502,
-      5847,
-      6224,
-      6263
+      5295,
+      6168,
+      5353,
+      5969,
+      5425,
+      5828
     ],
-    "art_commit": "0e4860f2d4dd0eca2a9f19d4a0e92b48599b78bc",
-    "pinned_standards_commit": "428a9f4d56dff09fc60965ecb08b35530fd27166",
+    "art_commit": "d7303d45145f158948ca8dd9b9692889bfcd4200",
+    "pinned_standards_commit": "f408a77c6a36b1d7d61a1af4956680b20a1dddb2",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
