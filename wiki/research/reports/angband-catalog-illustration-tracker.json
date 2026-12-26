@@ -33662,10 +33662,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A rustic long-necked medieval glass vial with cork and thick cloudy liquid inside, embossed branching fungal pattern, fictional slime mold juice."
       }
+    },
+    {
+      "title": "Potion of Slowness",
+      "page_id": 4379,
+      "media_id": 9762,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-slowness.png",
+      "master_commit": "db1f9fba6be565694f5858e683ab9dc71f30516b",
+      "master_sha256": "59469ddf3e40463bcf0ad58073e8d3127f50c992f7f211a66d8287d0782f7e9e",
+      "master_blob": "7cb82c72c533f2858f60cc8967babc6103286201",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 284 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A short broad ancient glass flask with a cork and finely etched snail motif on the front, suggesting slowness. Single fantasy potion bottle."
+      }
+    },
+    {
+      "title": "Potion of Speed",
+      "page_id": 4365,
+      "media_id": 9763,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-speed.png",
+      "master_commit": "db1f9fba6be565694f5858e683ab9dc71f30516b",
+      "master_sha256": "e79ce38cb35a068aed2339321ec1e1a7d8945fb01e95123d5b4fbdb299be8d32",
+      "master_blob": "1b8894e08fe698e83c3ac60e277f50504534ec08",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 515 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A slender tall medieval glass bottle with cork and finely engraved stylized swift bird with outstretched wings, suggesting haste. Single fantasy potion bottle."
+      }
+    },
+    {
+      "title": "Potion of Strength",
+      "page_id": 4344,
+      "media_id": 9764,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-strength.png",
+      "master_commit": "db1f9fba6be565694f5858e683ab9dc71f30516b",
+      "master_sha256": "f3dca011f1296a1aec76a6b3b6b917a91b4ba2c2b16860550f6e38d050309401",
+      "master_blob": "6636821c5129f6e0c5d280db4d286c99fa3f8144",
+      "width": 1122,
+      "height": 1484,
+      "alpha": "Removed 329 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A heavy broad-shouldered rectangular medieval glass flask with cork, carved oak-leaf motif and fine relief of a flexed arm on its decorative metal medallion. Single fantasy strength potion bottle."
+      }
+    },
+    {
+      "title": "Potion of Surprise",
+      "page_id": 4382,
+      "media_id": 9765,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-surprise.png",
+      "master_commit": "db1f9fba6be565694f5858e683ab9dc71f30516b",
+      "master_sha256": "fec738efa74f4e24b309385e163df00ffa72a9372f4e77b6f2740828792d3bee",
+      "master_blob": "d0c7c8dc27eb0d48928b2e48efe4651b1869ceea",
+      "width": 1100,
+      "height": 1514,
+      "alpha": "Removed 1125 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An unusual medieval glass flask with an asymmetrical wavy silhouette, cork, and delicate carved spiral patterns and starburst emblem, suggesting unpredictability. Single fantasy potion bottle."
+      }
+    },
+    {
+      "title": "Potion of Toughness",
+      "page_id": 4362,
+      "media_id": 9767,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-toughness.png",
+      "master_commit": "db1f9fba6be565694f5858e683ab9dc71f30516b",
+      "master_sha256": "40ddd3c3f32b148442cf30a8fc3281473450bc71a185b618b110d5fe05981c2d",
+      "master_blob": "8a6c18eda69f98515b54119ab41a34eff9787663",
+      "width": 1250,
+      "height": 1331,
+      "alpha": "Removed 457 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A thick faceted squat medieval alchemical flask with cork and carved tortoise shell medallion, suggesting resilience. Single fantasy potion bottle."
+      }
+    },
+    {
+      "title": "Potion of True Seeing",
+      "page_id": 4373,
+      "media_id": 9768,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-true-seeing.png",
+      "master_commit": "db1f9fba6be565694f5858e683ab9dc71f30516b",
+      "master_sha256": "76650797f932e7bcbbfc8e065e86eb8abb0bf87b7518b3b6de71e68cf0aebaa1",
+      "master_blob": "565322e9098a17a31646959638380c25753b0c3a",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 567 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A tall elegant medieval glass flask with cork, finely etched wide-open eye inside radiant engraved geometric ornament, suggesting magical sight. Single fantasy potion bottle."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Slowness #4379, Speed #4365, Strength #4344, Surprise #4382, Toughness #4362, True Seeing #4373. Attach computer before image generation; preserve earlier holds.",
+  "next_in_order": "Next: Potion of Wisdom #4347, reconcile Potions #1861, then check actual TOC for Quests #1772 and Races #1805. Attach computer before image generation; preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33753,17 +33867,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T23:04:33.673Z",
+    "verified_at": "2026-12-26T23:33:07.852Z",
     "pages": [
-      4370,
-      4356,
-      4360,
-      4381,
-      4377,
-      4375
+      4379,
+      4365,
+      4344,
+      4382,
+      4362,
+      4373
     ],
-    "art_commit": "e8437d5aa0abf9545289faccc6cc6e70f05c0214",
-    "pinned_standards_commit": "5916d91b588271d9b448b386b07922d104918cb5",
+    "art_commit": "db1f9fba6be565694f5858e683ab9dc71f30516b",
+    "pinned_standards_commit": "855a9ef35cd159d05674964035076a2b48ab2b8e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
