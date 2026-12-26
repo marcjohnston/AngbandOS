@@ -27623,10 +27623,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A powerful sleek fantasy hound with fine closely spaced wave contours along its body conveying vibration, strong defined anatomy and short fur, standing at rest, no scenery."
       }
+    },
+    {
+      "title": "village idiot",
+      "page_id": 5194,
+      "media_id": 9585,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-village-idiot.png",
+      "master_commit": "bcf0320814c10ddf52584037ed4edd39b874d4f2",
+      "master_sha256": "0bdf8ece2c5b90183239135795f3ef91dd600d282e0414f929cf95072569af0d",
+      "master_blob": "8ce9da11975ca0ae3a876e2034b2db710c15343e",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 144 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A humble adult medieval townsperson in a worn patched tunic, loose trousers and shoes, unkempt hair, distracted expression, quietly standing with hands relaxed, respectful character study."
+      }
+    },
+    {
+      "title": "vrock",
+      "page_id": 6014,
+      "media_id": 9586,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vrock.png",
+      "master_commit": "bcf0320814c10ddf52584037ed4edd39b874d4f2",
+      "master_sha256": "ffdeb062a33924a0cbfd1825486310bddd43e02bddfe221b7f3b0686b7306ce0",
+      "master_blob": "f4049f3447e9f3ad5b4d0bfaee60cb559afbee5e",
+      "width": 1165,
+      "height": 1429,
+      "alpha": "Removed 269 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original long-necked mythic avian demon resembling a large vulture-like humanoid with hooked beak, feathered wings, long arms and clawed feet, standing at rest."
+      }
+    },
+    {
+      "title": "Waldern, King of Water",
+      "page_id": 6054,
+      "media_id": 9587,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-waldern-king-of-water.png",
+      "master_commit": "bcf0320814c10ddf52584037ed4edd39b874d4f2",
+      "master_sha256": "cd73422acf1beaf6523fae3e8eae685168fcfe817341a50286341402fcf36a77",
+      "master_blob": "bec7e0c9f0b0814d1ab59f7342a4c65b2043ce10",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 653 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A regal towering water elemental with humanoid upper torso, crownlike wave crests and lower body formed of curling waves of water, intricate close pencil contours, original fantasy spirit."
+      }
+    },
+    {
+      "title": "warg",
+      "page_id": 5618,
+      "media_id": 9590,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-warg.png",
+      "master_commit": "bcf0320814c10ddf52584037ed4edd39b874d4f2",
+      "master_sha256": "ff1d6904759208a103e2dd26fb04ec5adcd8333bb4813d99a72a98dbc38c36b5",
+      "master_blob": "2d44a3a2c5790d7e631ad377550e1409b1842466",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1748 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large powerful wolf-like fantasy warg with thick shaggy coat, intelligent alert eyes, large paws and long bushy tail, standing in three-quarter profile."
+      }
+    },
+    {
+      "title": "warrior",
+      "page_id": 5571,
+      "media_id": 9589,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-warrior.png",
+      "master_commit": "bcf0320814c10ddf52584037ed4edd39b874d4f2",
+      "master_sha256": "fb7294162b88296ca0cf87fcca6d57fa1bf2e99dce87d309134877932523fe80",
+      "master_blob": "bafd3217a2609e4a6d6c54523f43eedfc45e4c70",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 145 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An experienced medieval warrior wearing practical fitted mail armor, sturdy boots, bracers, belted travel cloak, calm confident upright stance with empty hands."
+      }
+    },
+    {
+      "title": "water elemental",
+      "page_id": 5926,
+      "media_id": 9588,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-water-elemental.png",
+      "master_commit": "bcf0320814c10ddf52584037ed4edd39b874d4f2",
+      "master_sha256": "ad122f3e13768f82e74a8d522ccf5ec3ccf528d28c1ddb2e220708927b75ef81",
+      "master_blob": "8e09993b8df34fa752122b83f9c42f76ea0936cb",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 406 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering animated pillar of turbulent water, roughly humanoid shoulders and arms emerging from a surging rounded spiral of waves, clear flowing hatch lines and finely delineated foam edges."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: village idiot #5194, vrock #6014, Waldern, King of Water #6054, warg #5618, warrior #5571, water elemental #5926; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: water hound #5738, water spirit #5693, water vortex #5749, werebear #5773, wererat #5617, werewolf #5739; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -27714,17 +27828,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T11:02:59.854Z",
+    "verified_at": "2026-12-26T11:33:06.426Z",
     "pages": [
-      5772,
-      6072,
-      6289,
-      6053,
-      6285,
-      5814
+      5194,
+      6014,
+      6054,
+      5618,
+      5571,
+      5926
     ],
-    "art_commit": "5e213e7199bd98f414b6284cc7dc6ffae6c51d21",
-    "pinned_standards_commit": "ddb1eca841c2d58a4b7da16cfaaed80cdf585e3e",
+    "art_commit": "bcf0320814c10ddf52584037ed4edd39b874d4f2",
+    "pinned_standards_commit": "cc6c6f442a71d4369465533a89523a62f63c05a0",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
