@@ -141,7 +141,7 @@ Use the [canonical TOC](wiki-table-of-contents-standard.md) for section order an
 
 ## Editorial language and pre-QA review (approved 2026-12-21)
 
-**Chronology attribution (approved 2026-12-25):** In The Chronology of Angband, introduce Marc Johnston by his full name and community handle, Iggy Hunter. Use Iggy for subsequent narrative references. Preserve full handles in formal credits, author attribution, quotations and citations.
+**Chronology attribution (approved 2026-12-25):** In The Chronology of Angband, introduce Marc Johnston by his full name and community handle, Iggy Hunter. Use Iggy for subsequent narrative references. Preserve full handles in formal credits, author attribution, quotations and citations. Across the Angband Story, treat that introduction as section-wide: subsequent articles use Iggy without repeating the introduction (approved 2026-12-26).
 
 Write professional, approachable, direct documentation. Explain purpose before action and expected result; establish context before details. Remove conversational filler, forced analogies, arbitrary restrictions and redundant qualifications, but retain exceptions necessary for accuracy. Use precise, consistent game terminology and American English. Use “press the [key] key” with keyboard markup for key instructions. Provide maximum useful subject-specific information rather than superficial descriptions; organize it logically without needless repetition. Check grammar, spelling, punctuation, factual accuracy and source scope.
 
