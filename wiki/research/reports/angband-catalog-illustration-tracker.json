@@ -27143,10 +27143,376 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A short stocky adult fantasy eastern realm noble warrior with a trimmed squared beard, swept-back hair, tailored embroidered tunic under a short armored vest and belt, calm standing pose, original design."
       }
+    },
+    {
+      "title": "umber hulk",
+      "page_id": 5681,
+      "media_id": 9578,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-umber-hulk.png",
+      "master_commit": "56e15edc79d8364f8f3a5077f42fd392d41ef53b",
+      "master_sha256": "e598d118bacf0fe5999906e16c6596f73d0f39c76b7b0d2b3208aa6520cf1d79",
+      "master_blob": "4d83d13df77c8b36060b6dc6f44186abaed2e5fe",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1701 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Umber tint.",
+      "color_exception": {
+        "word": "Umber",
+        "swatches": [
+          "#E8D9C3",
+          "#DAC7AB",
+          "#C6AE87",
+          "#AD9069",
+          "#93764E",
+          "#795E3D",
+          "#634A31",
+          "#513D29",
+          "#403021"
+        ],
+        "scope": "Chitinous body armor only; eyes, jaws, antennae and pointed claw tips remain base sepia.",
+        "mask_polygons_native": [
+          [
+            [
+              113,
+              92
+            ],
+            [
+              1066,
+              92
+            ],
+            [
+              1066,
+              1303
+            ],
+            [
+              113,
+              1303
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [
+          [
+            [
+              481,
+              92
+            ],
+            [
+              574,
+              101
+            ],
+            [
+              590,
+              183
+            ],
+            [
+              670,
+              224
+            ],
+            [
+              739,
+              190
+            ],
+            [
+              771,
+              119
+            ],
+            [
+              830,
+              176
+            ],
+            [
+              805,
+              252
+            ],
+            [
+              874,
+              322
+            ],
+            [
+              865,
+              409
+            ],
+            [
+              787,
+              455
+            ],
+            [
+              716,
+              405
+            ],
+            [
+              746,
+              336
+            ],
+            [
+              700,
+              277
+            ],
+            [
+              641,
+              281
+            ],
+            [
+              606,
+              357
+            ],
+            [
+              657,
+              414
+            ],
+            [
+              647,
+              453
+            ],
+            [
+              568,
+              421
+            ],
+            [
+              531,
+              361
+            ],
+            [
+              540,
+              274
+            ],
+            [
+              588,
+              229
+            ],
+            [
+              556,
+              201
+            ],
+            [
+              485,
+              165
+            ]
+          ],
+          [
+            [
+              159,
+              825
+            ],
+            [
+              264,
+              795
+            ],
+            [
+              312,
+              834
+            ],
+            [
+              302,
+              939
+            ],
+            [
+              227,
+              964
+            ],
+            [
+              159,
+              928
+            ]
+          ],
+          [
+            [
+              878,
+              818
+            ],
+            [
+              1018,
+              825
+            ],
+            [
+              1008,
+              946
+            ],
+            [
+              894,
+              983
+            ],
+            [
+              865,
+              923
+            ]
+          ],
+          [
+            [
+              170,
+              1202
+            ],
+            [
+              273,
+              1204
+            ],
+            [
+              323,
+              1186
+            ],
+            [
+              392,
+              1209
+            ],
+            [
+              458,
+              1245
+            ],
+            [
+              458,
+              1307
+            ],
+            [
+              170,
+              1307
+            ]
+          ],
+          [
+            [
+              593,
+              1191
+            ],
+            [
+              659,
+              1202
+            ],
+            [
+              734,
+              1188
+            ],
+            [
+              805,
+              1181
+            ],
+            [
+              897,
+              1195
+            ],
+            [
+              967,
+              1241
+            ],
+            [
+              967,
+              1305
+            ],
+            [
+              595,
+              1305
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 50.5352–213.0427 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 559611,
+        "visible_region_pixels": 621774,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive bipedal insect-like subterranean creature with thick chitinous armor plates, prominent outward curving mandibles and four glowering eyes, two heavy forelimbs, large feet, whole body at rest; distinguish chitin, eyes and jaw edges with detailed hatching."
+      }
+    },
+    {
+      "title": "undead beholder",
+      "page_id": 6064,
+      "media_id": 9573,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-undead-beholder.png",
+      "master_commit": "56e15edc79d8364f8f3a5077f42fd392d41ef53b",
+      "master_sha256": "8c25dc9970d1d922471122d4256416745f99bb5642837ffff611da12328e2883",
+      "master_blob": "a6b09bb768cc4a08575b8be438a8abd209b1e25a",
+      "width": 1407,
+      "height": 1183,
+      "alpha": "Removed 1255 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original floating spectral eye-monster, rounded body with a huge central eye and numerous small eyes on branching stalks, aged wrinkled surface and delicate ghostlike contours, no gore."
+      }
+    },
+    {
+      "title": "Ungoliant, the Unlight",
+      "page_id": 6228,
+      "media_id": 9574,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ungoliant-the-unlight.png",
+      "master_commit": "56e15edc79d8364f8f3a5077f42fd392d41ef53b",
+      "master_sha256": "1572e1bd2a7a5e840fe1456a8a88a807544dabfe6c27002355df296d9ad7edfe",
+      "master_blob": "cc6c8432e9245e5be94ee8231f5a4fcd40e6d9e7",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 412 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A vast mythic spider-shaped spirit, eight long legs, immense rounded abdomen and ominous shadowed texture, blacklike charcoal contrasts, no environmental scene, original design."
+      }
+    },
+    {
+      "title": "uruk",
+      "page_id": 5685,
+      "media_id": 9577,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-uruk.png",
+      "master_commit": "56e15edc79d8364f8f3a5077f42fd392d41ef53b",
+      "master_sha256": "c76828f58a38be66690707cf7b08c8b91a5401bd1683a0d4dd56006c3f036f46",
+      "master_blob": "a3b1f727f2ecf2cfff25748c396e284090d0e8b0",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 671 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A strong human-height fantasy orc with pointed ears, broad face and small tusks, practical layered leather and mail armor, standing at ease empty-handed."
+      }
+    },
+    {
+      "title": "Uvatha the Horseman",
+      "page_id": 6237,
+      "media_id": 9575,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-uvatha-the-horseman.png",
+      "master_commit": "56e15edc79d8364f8f3a5077f42fd392d41ef53b",
+      "master_sha256": "1672cde636fd9ed11dcaa357b89cfd85cdaa8c099e1a4f3f73f0922540a22040",
+      "master_blob": "5b5a2728966db8d613a1a9ab65b1977e2a7e8e54",
+      "width": 1261,
+      "height": 1320,
+      "alpha": "Removed 683 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original fantasy ringwraith horseman, robed shadowy rider on a stately horse, layered medieval saddle and tack, horse standing calmly in three-quarter profile, rider holding reins, no reference to film designs."
+      }
+    },
+    {
+      "title": "vampire",
+      "page_id": 5818,
+      "media_id": 9576,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vampire.png",
+      "master_commit": "56e15edc79d8364f8f3a5077f42fd392d41ef53b",
+      "master_sha256": "c713ac3b10a461af7ffb8db39d0f6a37d4696235d08a052ef9b0512172bf87a0",
+      "master_blob": "2524dcc58e35f7847ab9a21a9f9de829c071e038",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 164 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A dignified adult fantasy vampire with a pale face, subtly visible pointed front teeth, layered medieval tailored clothes and cloak, sophisticated posture, hands at sides, whole figure."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: umber hulk #5681, undead beholder #6064, Ungoliant, the Unlight #6228, uruk #5685, Uvatha the Horseman #6237, vampire #5818; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: vampire bat #5772, vampire lord #6072, Vampire-Sauron #6289, Vargo, Tyrant of Fire #6053, Vecna, the Emperor Lich #6285, vibration hound #5814; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -27234,15 +27600,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T10:01:10.280Z",
+    "verified_at": "2026-12-26T10:31:42.764Z",
     "pages": [
-      5754,
-      5826,
-      5682,
-      5805
+      5681,
+      6064,
+      6228,
+      5685,
+      6237,
+      5818
     ],
-    "art_commit": "517e1e3c742301e0b2a65cae6521b84d46a752a9",
-    "pinned_standards_commit": "563d6341495a90da41328d91be3fc665be1f6723",
+    "art_commit": "56e15edc79d8364f8f3a5077f42fd392d41ef53b",
+    "pinned_standards_commit": "ecb0f0443cd5d7233d6b1653312db67e742cf57b",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
