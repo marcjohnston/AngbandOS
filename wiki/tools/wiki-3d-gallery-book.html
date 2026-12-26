@@ -106,7 +106,7 @@ for(let i=0;i<=leaves+1;i++){
  sheets.push(sheet);book.append(sheet);
 }
 function view(){
- const base=Math.min(stage.clientWidth*.43,260);
+ const base=stage.clientWidth*.47;
  const w=base*zoom;
  stage.style.setProperty('--extent',Math.max(stage.clientWidth,w*2.9)+'px');
  book.style.left=Math.max(stage.clientWidth/2,w*1.45)+'px';
