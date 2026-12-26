@@ -27832,10 +27832,555 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge naturalistic wolf with unusual thoughtful human-like intelligence in the eyes, muscular silhouette, shaggy fur, standing in profile with head turned toward the viewer."
       }
+    },
+    {
+      "title": "werewolf of Sauron",
+      "page_id": 6167,
+      "media_id": 9596,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-werewolf-of-sauron.png",
+      "master_commit": "5f6f8d80b3bce82261128441eb2ee8248154fb8c",
+      "master_sha256": "75d8b5b4fa0286d7a1150a60ed0b2f8353d356bdc5bea62706aef0fd2e95d344",
+      "master_blob": "84d9e1769982c0a828e362c81f40b3cf91fedf44",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 991 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge supernatural wolf-like dark lord's servant, strong quadrupedal canine, alert solitary posture, full body."
+      }
+    },
+    {
+      "title": "wereworm",
+      "page_id": 5934,
+      "media_id": 9598,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wereworm.png",
+      "master_commit": "5f6f8d80b3bce82261128441eb2ee8248154fb8c",
+      "master_sha256": "0373a31416a6258fda79fd27574ee14e405f654c48099e582fde69ea6c2309a7",
+      "master_blob": "f926b80058ed8c699e217e68ec2c14f945665357",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 772 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An enormous segmented earthworm-like magical creature, tightly coiled with mouth closed, subtly wet surface, full body."
+      }
+    },
+    {
+      "title": "white harpy",
+      "page_id": 5346,
+      "media_id": 9597,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-white-harpy.png",
+      "master_commit": "5f6f8d80b3bce82261128441eb2ee8248154fb8c",
+      "master_sha256": "ee5872f8383d970add95fffa4b55cf7d7335f7eb77831010644dfa5894e50fe1",
+      "master_blob": "fac0d9931a10393a6e3db61f95ff3616e82f0b60",
+      "width": 1256,
+      "height": 1325,
+      "alpha": "Removed 358 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Feathered wings, torso and tail; exclude human face, hair, neck and bare feet.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [
+          [
+            [
+              460,
+              -18
+            ],
+            [
+              897,
+              -18
+            ],
+            [
+              911,
+              225
+            ],
+            [
+              855,
+              368
+            ],
+            [
+              873,
+              404
+            ],
+            [
+              821,
+              382
+            ],
+            [
+              783,
+              341
+            ],
+            [
+              720,
+              328
+            ],
+            [
+              646,
+              409
+            ],
+            [
+              491,
+              433
+            ],
+            [
+              453,
+              251
+            ]
+          ],
+          [
+            [
+              516,
+              970
+            ],
+            [
+              558,
+              995
+            ],
+            [
+              572,
+              1049
+            ],
+            [
+              581,
+              1118
+            ],
+            [
+              644,
+              1152
+            ],
+            [
+              704,
+              1204
+            ],
+            [
+              704,
+              1307
+            ],
+            [
+              406,
+              1307
+            ],
+            [
+              412,
+              1172
+            ],
+            [
+              507,
+              1125
+            ]
+          ],
+          [
+            [
+              659,
+              1008
+            ],
+            [
+              698,
+              988
+            ],
+            [
+              734,
+              1064
+            ],
+            [
+              756,
+              1112
+            ],
+            [
+              900,
+              1134
+            ],
+            [
+              931,
+              1226
+            ],
+            [
+              886,
+              1228
+            ],
+            [
+              799,
+              1188
+            ],
+            [
+              698,
+              1201
+            ],
+            [
+              621,
+              1166
+            ],
+            [
+              639,
+              1107
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 77.8200–225.2424 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 770755,
+        "visible_region_pixels": 856362,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large mythological bird, eagle-like feathered body and wings with the adult female human face and head of a harpy, perched with wings partly spread, full body. Feathers separately defined."
+      }
+    },
+    {
+      "title": "white icky thing",
+      "page_id": 5291,
+      "media_id": 9599,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-white-icky-thing.png",
+      "master_commit": "5f6f8d80b3bce82261128441eb2ee8248154fb8c",
+      "master_sha256": "e29ca2b3211d97c76fc8eea6de38db70acabd39f6182cace4c2c691e2cfdb419",
+      "master_blob": "5579eac14f24f2253d6056aef55e757e5e27b56b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 94 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Slimy body, excluding both distinct eyes.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [
+          [
+            [
+              848,
+              501
+            ],
+            [
+              880,
+              483
+            ],
+            [
+              912,
+              488
+            ],
+            [
+              933,
+              520
+            ],
+            [
+              923,
+              555
+            ],
+            [
+              899,
+              584
+            ],
+            [
+              853,
+              573
+            ],
+            [
+              835,
+              544
+            ]
+          ],
+          [
+            [
+              1074,
+              464
+            ],
+            [
+              1101,
+              451
+            ],
+            [
+              1133,
+              467
+            ],
+            [
+              1146,
+              504
+            ],
+            [
+              1128,
+              536
+            ],
+            [
+              1088,
+              547
+            ],
+            [
+              1064,
+              515
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 94.3054–217.8894 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90.02,
+        "tint_pixels": 570653,
+        "visible_region_pixels": 633948,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A tiny strange amorphous slimy dungeon creature, compact rounded shape with short irregular lobes and subtle wet pencil highlights, full body."
+      }
+    },
+    {
+      "title": "white jelly",
+      "page_id": 5341,
+      "media_id": 9601,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-white-jelly.png",
+      "master_commit": "5f6f8d80b3bce82261128441eb2ee8248154fb8c",
+      "master_sha256": "aa73e69584d64ba65f9232cb9511f02b4503cb1608bde71c6c63e62896b61026",
+      "master_blob": "642bc6d6df9b4f7940c51e20a218e9d46809c8bb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 130 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Entire isolated mound of white organic jelly; no other materials present.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 106.6034–224.2556 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 656693,
+        "visible_region_pixels": 729573,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large round mound of soft gelatinous organic material, undulating layered contours, translucent-looking highlights achieved with pencil hatching, low silhouette, full body."
+      }
+    },
+    {
+      "title": "white wolf",
+      "page_id": 5560,
+      "media_id": 9600,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-white-wolf.png",
+      "master_commit": "5f6f8d80b3bce82261128441eb2ee8248154fb8c",
+      "master_sha256": "0ccd4b95b624ade6de1c92a8f6af136e8ae9f69632fd4097fe8dfd5105ddd074",
+      "master_blob": "27f0b1da830e683dfe5ef3fe21b8e6f7a82d8e8b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 5413 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Winter fur, excluding eye, nose, mouth and claw tips.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [
+          [
+            [
+              1312,
+              168
+            ],
+            [
+              1346,
+              163
+            ],
+            [
+              1362,
+              176
+            ],
+            [
+              1349,
+              200
+            ],
+            [
+              1314,
+              200
+            ]
+          ],
+          [
+            [
+              1426,
+              246
+            ],
+            [
+              1469,
+              238
+            ],
+            [
+              1487,
+              262
+            ],
+            [
+              1471,
+              291
+            ],
+            [
+              1431,
+              294
+            ]
+          ],
+          [
+            [
+              1322,
+              294
+            ],
+            [
+              1434,
+              288
+            ],
+            [
+              1439,
+              310
+            ],
+            [
+              1383,
+              325
+            ],
+            [
+              1322,
+              310
+            ]
+          ],
+          [
+            [
+              246,
+              962
+            ],
+            [
+              320,
+              960
+            ],
+            [
+              336,
+              1010
+            ],
+            [
+              232,
+              1010
+            ]
+          ],
+          [
+            [
+              515,
+              936
+            ],
+            [
+              597,
+              938
+            ],
+            [
+              603,
+              989
+            ],
+            [
+              518,
+              986
+            ]
+          ],
+          [
+            [
+              981,
+              952
+            ],
+            [
+              1074,
+              954
+            ],
+            [
+              1088,
+              1008
+            ],
+            [
+              976,
+              1008
+            ]
+          ],
+          [
+            [
+              1085,
+              925
+            ],
+            [
+              1173,
+              925
+            ],
+            [
+              1181,
+              981
+            ],
+            [
+              1088,
+              981
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 95.3828–227.3960 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 660206,
+        "visible_region_pixels": 733544,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A muscular northern wolf, thick frosty winter fur, natural standing pose in profile, individual hairs defined, full body."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: werewolf of Sauron #6167, wereworm #5934, white harpy #5346, white icky thing #5291, white jelly #5341, white wolf #5560; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: white worm mass, white wraith, wild cat, wild dog, will o' the wisp, winged horror; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -27923,16 +28468,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T12:00:05.042Z",
+    "verified_at": "2026-12-26T12:32:59.994Z",
     "pages": [
-      5738,
-      5693,
-      5773,
-      5617,
-      5739
+      6167,
+      5934,
+      5346,
+      5291,
+      5341,
+      5560
     ],
-    "art_commit": "2e64e6cd03b6ac892e7cf92248adfe5fba4b2855",
-    "pinned_standards_commit": "4bc607eb75ed02c5cf63af553e24ff0554067db9",
+    "art_commit": "5f6f8d80b3bce82261128441eb2ee8248154fb8c",
+    "pinned_standards_commit": "314956aac1bb6af27c11f17ad4bcaf7ece5d9965",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
