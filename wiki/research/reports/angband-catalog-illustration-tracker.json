@@ -24882,10 +24882,346 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An upright luminous magical vortex, column of curved tightly crosshatched ribbons that split and rejoin with subtle fine graphite streaks, clear twisting contour, neutral monochrome."
       }
+    },
+    {
+      "title": "shrieker mushroom patch",
+      "page_id": 5303,
+      "media_id": 9487,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shrieker-mushroom-patch.png",
+      "master_commit": "9a62f3ba4a9b90662cd9808cff8161df04df2428",
+      "master_sha256": "5c453cea015bc53c57eab5dba1431f82f5bb87dd52013288f09126c27c784391",
+      "master_blob": "1378cbf49457fb5844711ec94ddc2ba60fd4cb37",
+      "width": 1419,
+      "height": 1173,
+      "alpha": "Removed 438 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A close-up cluster of fantasy shrieker mushrooms, medium broad caps and tightly grouped stems with expressive radial gills, some subtle graphite vibration marks near the cap edges, no soil or background."
+      }
+    },
+    {
+      "title": "silent watcher",
+      "page_id": 5941,
+      "media_id": 9483,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-silent-watcher.png",
+      "master_commit": "9a62f3ba4a9b90662cd9808cff8161df04df2428",
+      "master_sha256": "269f3b3f5405a476cfa827f4e28ce9331c844f1c98f08ed30f8b01e7b4e1390f",
+      "master_blob": "b1fbb812cd2c9b9317605800e64655ec6d84e38c",
+      "width": 1255,
+      "height": 1326,
+      "alpha": "Removed 166 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original uncanny carved stone guardian figure bearing exactly three vulture faces, three bird heads oriented forward, left and right, prominent eyes in shadowed sockets and eroded stone texture, freestanding sculpture without base or setting."
+      }
+    },
+    {
+      "title": "silver jelly",
+      "page_id": 5371,
+      "media_id": 9485,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-silver-jelly.png",
+      "master_commit": "9a62f3ba4a9b90662cd9808cff8161df04df2428",
+      "master_sha256": "619353d44a01994f9fb5b33c41ce7dc9d6b796077ae03d2cc8c3b63dd7b9a38a",
+      "master_blob": "34335f581b3103bf4daec405e8f969b266a38e85",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 128 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Nine exact approved sepia swatches outside scoped Silver tint.",
+      "color_exception": {
+        "word": "Silver",
+        "swatches": [
+          "#F2F3F4",
+          "#E0E3E5",
+          "#CDD1D5",
+          "#B8BEC3",
+          "#A3AAAF",
+          "#8D969D",
+          "#778188",
+          "#616B73",
+          "#4C565D"
+        ],
+        "scope": "Entire isolated jelly mound; background transparent.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 108.1048–236.3358 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 754292,
+        "visible_region_pixels": 838087,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A silver jelly fantasy organism, a single low domed gelatinous mound with rounded overlapping lobes and reflective tonal highlights, detailed stipple and graphite texture, neutral base for later silver tint."
+      }
+    },
+    {
+      "title": "silver mouse",
+      "page_id": 5410,
+      "media_id": 9486,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-silver-mouse.png",
+      "master_commit": "9a62f3ba4a9b90662cd9808cff8161df04df2428",
+      "master_sha256": "6708fd434a410296cf6abd950e102ad05b92ae3ae3b275cd19f494df0371749b",
+      "master_blob": "80868be5bed1c236e77bd531c3ce3412847b6563",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1874 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Silver tint.",
+      "color_exception": {
+        "word": "Silver",
+        "swatches": [
+          "#F2F3F4",
+          "#E0E3E5",
+          "#CDD1D5",
+          "#B8BEC3",
+          "#A3AAAF",
+          "#8D969D",
+          "#778188",
+          "#616B73",
+          "#4C565D"
+        ],
+        "scope": "Mouse's fur only; eyes, ears, teeth, paws and tail remain neutral.",
+        "mask_polygons_native": [
+          [
+            [
+              243,
+              776
+            ],
+            [
+              230,
+              653
+            ],
+            [
+              240,
+              472
+            ],
+            [
+              318,
+              336
+            ],
+            [
+              419,
+              262
+            ],
+            [
+              534,
+              219
+            ],
+            [
+              648,
+              208
+            ],
+            [
+              725,
+              232
+            ],
+            [
+              776,
+              272
+            ],
+            [
+              843,
+              256
+            ],
+            [
+              867,
+              192
+            ],
+            [
+              872,
+              128
+            ],
+            [
+              968,
+              123
+            ],
+            [
+              1008,
+              160
+            ],
+            [
+              1106,
+              200
+            ],
+            [
+              1136,
+              240
+            ],
+            [
+              1181,
+              299
+            ],
+            [
+              1192,
+              344
+            ],
+            [
+              1176,
+              395
+            ],
+            [
+              1138,
+              429
+            ],
+            [
+              1064,
+              467
+            ],
+            [
+              1029,
+              536
+            ],
+            [
+              1005,
+              645
+            ],
+            [
+              965,
+              704
+            ],
+            [
+              907,
+              701
+            ],
+            [
+              875,
+              664
+            ],
+            [
+              859,
+              717
+            ],
+            [
+              907,
+              768
+            ],
+            [
+              941,
+              797
+            ],
+            [
+              883,
+              810
+            ],
+            [
+              797,
+              818
+            ],
+            [
+              720,
+              834
+            ],
+            [
+              600,
+              877
+            ],
+            [
+              480,
+              885
+            ],
+            [
+              392,
+              874
+            ],
+            [
+              323,
+              853
+            ],
+            [
+              270,
+              824
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [
+          [
+            [
+              963,
+              254
+            ],
+            [
+              994,
+              238
+            ],
+            [
+              1034,
+              248
+            ],
+            [
+              1053,
+              275
+            ],
+            [
+              1026,
+              310
+            ],
+            [
+              970,
+              312
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 90.2424–221.6146 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 441783,
+        "visible_region_pixels": 490836,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large realistic mouse, prominent incisors, long thin tail and thick softly reflective fur, natural seated pose with forepaws tucked, neutral base for a later silver fur treatment."
+      }
+    },
+    {
+      "title": "singing, happy drunk",
+      "page_id": 5198,
+      "media_id": 9482,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-singing-happy-drunk.png",
+      "master_commit": "9a62f3ba4a9b90662cd9808cff8161df04df2428",
+      "master_sha256": "8c9ad5e429a1708c180b321940d284509b2c805c92f9f315f869eb5cb3910b08",
+      "master_blob": "50c141278557afadaebc55df5c29a82faceb84ac",
+      "width": 1184,
+      "height": 1406,
+      "alpha": "Removed 130 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A cheerful adult medieval townsman singing merrily, slightly rumpled clothing, mouth open in song, one hand casually lifted, no mug or drink, no background."
+      }
+    },
+    {
+      "title": "skeleton etten",
+      "page_id": 5915,
+      "media_id": 9484,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-skeleton-etten.png",
+      "master_commit": "9a62f3ba4a9b90662cd9808cff8161df04df2428",
+      "master_sha256": "396bbefe7dbaae03ae0a45d5739e2a0c52e52e7782ada7ee50b19434f737eb0f",
+      "master_blob": "1ba76361ea6787ab72a6e5dac61bd1a7320b6f09",
+      "width": 1266,
+      "height": 1314,
+      "alpha": "Removed 469 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original fantasy museum-style anatomical illustration of a large two-headed troll skeleton, with two skulls attached to a broad single ribcage and long heavy bones, standing still, no blood or flesh, neutral fantasy anatomy."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: shrieker mushroom patch; silent watcher; silver jelly; silver mouse; singing, happy drunk; skeleton etten; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: skeleton human; skeleton kobold; skeleton orc; skeleton troll; skull druj; sky dragon; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -24973,17 +25309,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T04:31:37.717Z",
+    "verified_at": "2026-12-26T05:02:13.553Z",
     "pages": [
-      5705,
-      5701,
-      5985,
-      6147,
-      5823,
-      5990
+      5303,
+      5941,
+      5371,
+      5410,
+      5198,
+      5915
     ],
-    "art_commit": "064063123be4ebf1e22aaf409ca33f6fd1b703d6",
-    "pinned_standards_commit": "f28ef9d9ed4b3228c2e5e7a525a17a16015661be",
+    "art_commit": "9a62f3ba4a9b90662cd9808cff8161df04df2428",
+    "pinned_standards_commit": "1eff2c62899b3329c8cf89f49a89696a52fdbd99",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
