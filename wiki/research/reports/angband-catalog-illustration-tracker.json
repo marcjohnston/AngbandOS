@@ -32465,10 +32465,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single historical medieval beaked axe museum artifact with an axe blade and characteristic projecting beak, wooden haft, entire object visible diagonally, no person or action."
       }
+    },
+    {
+      "title": "Broad Axe",
+      "page_id": 4930,
+      "media_id": 9668,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-broad-axe.png",
+      "master_commit": "54351112de693d86e4df500d36b56f3218c20e8d",
+      "master_sha256": "577a9c706c1863f3e0435667962ba73a2bcff200e9b91234ba64587da1bc7942",
+      "master_blob": "071af31183d70be5e7064c74cd30e528e707995c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1054 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single historical broad axe museum object with a wide asymmetric iron blade and a wooden handle, entire object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Glaive",
+      "page_id": 4937,
+      "media_id": 9669,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-glaive.png",
+      "master_commit": "54351112de693d86e4df500d36b56f3218c20e8d",
+      "master_sha256": "9eab94ba67ac4ce64eb1b839fb2f01799ddb515e97e1a7dcd593eb82d82bdc5f",
+      "master_blob": "fe8541423d0b4e69f14ac99bd97841ab7380bbf8",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 252 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique medieval glaive museum artifact, long wooden shaft and subtly curved single-edged blade, whole object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Great Axe",
+      "page_id": 4938,
+      "media_id": 9670,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-great-axe.png",
+      "master_commit": "54351112de693d86e4df500d36b56f3218c20e8d",
+      "master_sha256": "bec2051f38adeb0e9f88c623cdaebb05185f3860bf1cc7c0b2cda032da46733c",
+      "master_blob": "f7f42049ef36bde34a5f885d53a35426f24ff7cb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 101 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A large medieval great axe museum artifact, substantial broad iron head and lengthy wooden haft, entire object visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Halberd",
+      "page_id": 4928,
+      "media_id": 9671,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-halberd.png",
+      "master_commit": "54351112de693d86e4df500d36b56f3218c20e8d",
+      "master_sha256": "87be2a2cef04ee2e81c54cb4cd6c955fa28cb36b983d52d1ef8e41a634539869",
+      "master_blob": "6bd05c6385e36d0031801b0187eb99e95c27f6ba",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 444 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval halberd museum object, tall wooden shaft with characteristic axe head, top point and rear hook, entire artifact visible diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Lance",
+      "page_id": 4935,
+      "media_id": 9672,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-lance.png",
+      "master_commit": "54351112de693d86e4df500d36b56f3218c20e8d",
+      "master_sha256": "cd14e7e67d0df5fc29b6a2f33245d2e5c6b750a6865043ee4f35af9e472bf22a",
+      "master_blob": "e19fdb3f6872f658038fd6ff07887ceccea7892a",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 251 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval jousting lance museum artifact with tapered wooden shaft and flared hand guard, entire object visible diagonally, no people or action."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Polearms: Broad Axe #4930, Glaive #4937, Great Axe #4938, Halberd #4928, Lance #4935, Lochaber Axe #4933; verify current TOC order, eligibility and prior holds.",
+  "next_in_order": "Next: Polearms: Lucerne Hammer #4941, Pike #4932, Scythe #4936, Scythe of Slicing #4940, Spear #4925, Throwing Axe #4931; verify current TOC order, eligibility and prior holds. Do not retry Lochaber Axe or overlapping Lochaber Axe design.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -32556,17 +32651,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T17:02:13.308Z",
+    "verified_at": "2026-12-26T17:31:56.130Z",
     "pages": [
-      3986,
-      3989,
-      2662,
-      4924,
-      4929,
-      4927
+      4930,
+      4937,
+      4938,
+      4928,
+      4935
     ],
-    "art_commit": "5201104c5991e244e30b402982495b360403f9c1",
-    "pinned_standards_commit": "c4f9999053e76e20c9a199b279827a555616b557",
+    "art_commit": "54351112de693d86e4df500d36b56f3218c20e8d",
+    "pinned_standards_commit": "bb6bb0f5ed415fdec5dcb3c91061138dda95b11e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -32577,6 +32671,11 @@
     "index_blob": "bafe0efa96ebd8c70d26eddbe3c895d112aee82e"
   },
   "generation_holds": {
+    "4933": {
+      "title": "Lochaber Axe",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T17:31:56.130Z"
+    },
     "5398": {
       "title": "tamer",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
