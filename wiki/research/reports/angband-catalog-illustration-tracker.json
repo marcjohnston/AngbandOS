@@ -27509,10 +27509,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A dignified adult fantasy vampire with a pale face, subtly visible pointed front teeth, layered medieval tailored clothes and cloak, sophisticated posture, hands at sides, whole figure."
       }
+    },
+    {
+      "title": "vampire bat",
+      "page_id": 5772,
+      "media_id": 9581,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vampire-bat.png",
+      "master_commit": "5e213e7199bd98f414b6284cc7dc6ffae6c51d21",
+      "master_sha256": "0b58274b9b6900122c3a63ed676e4ed5baeee22b165e76c70e14a75f75df49e6",
+      "master_blob": "514dbfa2915398b366f6d43b77e501a305f736ca",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 492 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A naturalistic vampire bat with short snout, small prominent front teeth and broad spread membranous wings, in a hovering pose, no prey or blood."
+      }
+    },
+    {
+      "title": "vampire lord",
+      "page_id": 6072,
+      "media_id": 9582,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vampire-lord.png",
+      "master_commit": "5e213e7199bd98f414b6284cc7dc6ffae6c51d21",
+      "master_sha256": "046379df4f6c392a6af3bf9655efbbbf30bbe427198cb53b64ec2e687aa47e42",
+      "master_blob": "b84ba6ad5b5472dc8745b281094cc29908a9d518",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 229 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A regal mature fantasy vampire lord with elegant elaborate cape, high collar, pale face and swept-back hair, subtle wind-swept drapery close to body, composed stance."
+      }
+    },
+    {
+      "title": "Vampire-Sauron",
+      "page_id": 6289,
+      "media_id": 9583,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vampire-sauron.png",
+      "master_commit": "5e213e7199bd98f414b6284cc7dc6ffae6c51d21",
+      "master_sha256": "23beef954711c468b5b5f885046f3e36488270d2232567f70dab37675c1b12d2",
+      "master_blob": "f6fb1afc8ecc9cfee5e62455961bfdae59f9b766",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 369 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An immense original mythic dark vampire in a monstrous batlike form, long leathery wings, formidable angular face and dignified powerful silhouette, standing at rest, no gore, no film character reference."
+      }
+    },
+    {
+      "title": "Vargo, Tyrant of Fire",
+      "page_id": 6053,
+      "media_id": 9584,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vargo-tyrant-of-fire.png",
+      "master_commit": "5e213e7199bd98f414b6284cc7dc6ffae6c51d21",
+      "master_sha256": "331a88fc08eb4425a27cdc5e0bf22eb7abaaf89d89b94675801944e0f2092775",
+      "master_blob": "a52646e8a58bb5ed576caf3515ade99a69f455f7",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 439 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering regal fire elemental, humanoid torso and head sculpted from upward curling tongues of flame, arms and lower body made of densely entwined charcoal flame contours, isolated."
+      }
+    },
+    {
+      "title": "Vecna, the Emperor Lich",
+      "page_id": 6285,
+      "media_id": 9580,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vecna-the-emperor-lich.png",
+      "master_commit": "5e213e7199bd98f414b6284cc7dc6ffae6c51d21",
+      "master_sha256": "00ba64778c50bf6db118ac65ed0628146ce45cd819c92ac9e32ea2aefbfbca53",
+      "master_blob": "d6e1643a8b9515d53157e6d9143311d0f614d6fe",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 342 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original ancient undead emperor sorcerer, skeletal face with subtle aged bone detail, richly ornamented long ceremonial robe and antique crown, holding a closed ancient tome, standing quietly, no gore or adaptation of existing game art."
+      }
+    },
+    {
+      "title": "vibration hound",
+      "page_id": 5814,
+      "media_id": 9579,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vibration-hound.png",
+      "master_commit": "5e213e7199bd98f414b6284cc7dc6ffae6c51d21",
+      "master_sha256": "708f01e2b4a49ded64121cf5dbc287c604865bff6936ebdf6ab716ee3ac03ddb",
+      "master_blob": "50e4d8563d776097b995b826bdc08d3bfd9ca174",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 234 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A powerful sleek fantasy hound with fine closely spaced wave contours along its body conveying vibration, strong defined anatomy and short fur, standing at rest, no scenery."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: vampire bat #5772, vampire lord #6072, Vampire-Sauron #6289, Vargo, Tyrant of Fire #6053, Vecna, the Emperor Lich #6285, vibration hound #5814; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: village idiot #5194, vrock #6014, Waldern, King of Water #6054, warg #5618, warrior #5571, water elemental #5926; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -27600,17 +27714,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T10:31:42.764Z",
+    "verified_at": "2026-12-26T11:02:59.854Z",
     "pages": [
-      5681,
-      6064,
-      6228,
-      5685,
-      6237,
-      5818
+      5772,
+      6072,
+      6289,
+      6053,
+      6285,
+      5814
     ],
-    "art_commit": "56e15edc79d8364f8f3a5077f42fd392d41ef53b",
-    "pinned_standards_commit": "ecb0f0443cd5d7233d6b1653312db67e742cf57b",
+    "art_commit": "5e213e7199bd98f414b6284cc7dc6ffae6c51d21",
+    "pinned_standards_commit": "ddb1eca841c2d58a4b7da16cfaaed80cdf585e3e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
