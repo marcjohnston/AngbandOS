@@ -24426,10 +24426,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A sturdy rough-looking adult fantasy brigand, weather-beaten tunic, broad leather belt, patched trousers and heavy boots, standing relaxed and empty-handed, no weapon."
       }
+    },
+    {
+      "title": "sabre-tooth tiger",
+      "page_id": 5737,
+      "media_id": 9448,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-sabre-tooth-tiger.png",
+      "master_commit": "03398505192f27b93813db6919d6abe7e2f80521",
+      "master_sha256": "830aa85c723f51fee204376aa074b070c613e7dc458185b542a50509f3883a87",
+      "master_blob": "6f0abcf054c58c6338a89506a1c1bda0c2900150",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 559 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A prehistoric sabre-tooth tiger, accurately observed large stocky cat with elongated upper canines, paws resting naturally and closed relaxed mouth, three-quarter standing view."
+      }
+    },
+    {
+      "title": "salamander",
+      "page_id": 5344,
+      "media_id": 9449,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-salamander.png",
+      "master_commit": "03398505192f27b93813db6919d6abe7e2f80521",
+      "master_sha256": "451bb86729098e177fb0b0958665d11fa9eb6720ec2a5446438bc1c501614568",
+      "master_blob": "416c19a689b894509db3809e02d7a1c24cec8330",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 285 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small salamander in a natural crawling posture with irregular dark and light markings on the skin represented exclusively in sepia graphite tones; no color."
+      }
+    },
+    {
+      "title": "Sangahyando of Umbar",
+      "page_id": 5768,
+      "media_id": 9447,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-sangahyando-of-umbar.png",
+      "master_commit": "03398505192f27b93813db6919d6abe7e2f80521",
+      "master_sha256": "a49192ea4358689bc635ae88463dcb9b47282e537a21dd0ef19214ed3eba1424",
+      "master_blob": "871db6237e2cef9f964f33e34efc64472a66b3d6",
+      "width": 1121,
+      "height": 1485,
+      "alpha": "Removed 112 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original adult nobleman from a mythic southern maritime kingdom, solemn commanding expression, distinctively high-collared ornate embroidered garment with geometric braid, standing at ease, empty hands, no weapon, not based on actors or film adaptations."
+      }
+    },
+    {
+      "title": "Saruman of Many Colours",
+      "page_id": 6163,
+      "media_id": 9450,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-saruman-of-many-colours.png",
+      "master_commit": "03398505192f27b93813db6919d6abe7e2f80521",
+      "master_sha256": "325ce9eb8575809036bfda8c412b2b7584ec43fb5e83887dba8f5fedce2f0a8d",
+      "master_blob": "c5d97ba074ec980e7c80b9e94108edc87e3f2935",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 178 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original elderly fantasy wizard scholar, long beard, richly layered mantle of fine varied woven patterns and tonal shifts in graphite only, dignified standing pose with hands clasped, no film likeness and no hues."
+      }
+    },
+    {
+      "title": "sasquatch",
+      "page_id": 5740,
+      "media_id": 9452,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-sasquatch.png",
+      "master_commit": "03398505192f27b93813db6919d6abe7e2f80521",
+      "master_sha256": "d7f7baba048abaa2c669f594a9f175ac8636ec28485e91221b2d41e9786b05bf",
+      "master_blob": "2d9f0129886d5b674832ed64d0106551179dc0c7",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 488 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A tall broad-shouldered shaggy sasquatch from folklore, dense long fur, broad feet and relaxed standing pose, naturalistic beast study."
+      }
+    },
+    {
+      "title": "Sauron, the Sorcerer",
+      "page_id": 6287,
+      "media_id": 9451,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-sauron-the-sorcerer.png",
+      "master_commit": "03398505192f27b93813db6919d6abe7e2f80521",
+      "master_sha256": "97dd602bd74e9c981910cdc1e73d9ccaa47e50a61ada97238a8720f42703c96c",
+      "master_blob": "1af264ffe9702f6fb0fdf390d0ec69b040db2c15",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1033 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original ancient imposing fantasy sorcerer, full body dressed in intricately patterned ceremonial robes, tall stylized headdress and a subtle ring on one hand, solemn commanding stance, no weapons or film imagery, face obscured by dimensional shadow rather than a helmet."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: sabre-tooth tiger, salamander, Sangahyando of Umbar, Saruman of Many Colours, sasquatch, Sauron, the Sorcerer; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Scatha the Worm, scout, scrawny cat, scroll mimic, scruffy little dog, scruffy looking hobbit; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -24517,17 +24631,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T02:30:53.007Z",
+    "verified_at": "2026-12-26T02:59:36.884Z",
     "pages": [
-      5299,
-      6048,
-      5683,
-      5419,
-      6061,
-      5506
+      5737,
+      5344,
+      5768,
+      6163,
+      5740,
+      6287
     ],
-    "art_commit": "42de36b915ceedb32db0319cb89f017175a4934e",
-    "pinned_standards_commit": "bbcf8a9ba58ef1a1d948c80f8f8471c923fe776d",
+    "art_commit": "03398505192f27b93813db6919d6abe7e2f80521",
+    "pinned_standards_commit": "7db24e2c8477321165120fdd0f672fa748176a82",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
