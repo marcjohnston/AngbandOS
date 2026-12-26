@@ -26858,10 +26858,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A massive legendary reptile inspired by medieval Tarasque folklore, broad scaled four-legged body, protective spiked shell and long tapering tail, resting, original fantasy bestiary creature."
       }
+    },
+    {
+      "title": "The Witch-King of Angmar",
+      "page_id": 6277,
+      "media_id": 9558,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-the-witch-king-of-angmar.png",
+      "master_commit": "66d8797f6a2cf0698e825b7033a519243b3ff228",
+      "master_sha256": "8a991b0b59d2fd8901f6162252a27fdcc23d2957689a45fb9b89934ddd0c8a72",
+      "master_blob": "a6ff5b85581f15dded93a62a1e305483745bd635",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 133 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original wraith king inspired by medieval funerary effigies, elaborate narrow crown over shadowed hood, flowing layered dark robes, stately standing posture, empty hands, independent of any film interpretation."
+      }
+    },
+    {
+      "title": "Thuringwethil, the Vampire Messenger",
+      "page_id": 6200,
+      "media_id": 9562,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-thuringwethil-the-vampire-messenger.png",
+      "master_commit": "66d8797f6a2cf0698e825b7033a519243b3ff228",
+      "master_sha256": "425c558b73ec988f86883e818d4040252784fcef865524640d3032b24c8b2361",
+      "master_blob": "fd709b646476de11e9c38ce265cfa8a2450ae1c6",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 273 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mythic bat-winged vampire messenger in full modest layered medieval travelling robes, mature feminine features, broad membranous wings and a sealed scroll in hand, composed standing pose, entirely original character design."
+      }
+    },
+    {
+      "title": "time hound",
+      "page_id": 6132,
+      "media_id": 9560,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-time-hound.png",
+      "master_commit": "66d8797f6a2cf0698e825b7033a519243b3ff228",
+      "master_sha256": "912db66dc1d4020187a05312df29ae0cfa31f37003502d7036e784e9d3ba80e4",
+      "master_blob": "3b654fb9941d02aa5fd3dca3b01db8ce5c37d870",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2877 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An uncanny spectral canine with elegant long limbs and short fur, delicate concentric distorted ripples closely following its silhouette to suggest temporal distortion, calm standing pose."
+      }
+    },
+    {
+      "title": "time vortex",
+      "page_id": 5992,
+      "media_id": 9561,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-time-vortex.png",
+      "master_commit": "66d8797f6a2cf0698e825b7033a519243b3ff228",
+      "master_sha256": "98108eb07234ffaa386bc107936dfb93e68bf4cbecc71cce7120cb9910ab0603",
+      "master_blob": "176e4fa60cf3956a86d63430a0128fba45aa2792",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2523 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An abstract suspended spiral of warped time, fine ribbonlike twisting curves and subtly fragmented concentric rings, transparent negative space, isolated distinct supernatural vortex."
+      }
+    },
+    {
+      "title": "Tom the Stone Troll",
+      "page_id": 5856,
+      "media_id": 9559,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-tom-the-stone-troll.png",
+      "master_commit": "66d8797f6a2cf0698e825b7033a519243b3ff228",
+      "master_sha256": "3d2e08f85d9eb6bc08e94079c0ee5d5737ac8c0d36d9afa9242a4cb7df688b69",
+      "master_blob": "4a2bc18e16d92ef7d25f734d9cb001785cf1e75e",
+      "width": 1266,
+      "height": 1314,
+      "alpha": "Removed 56 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A hulking fantasy stone troll, rough thick skin, broad nose, rounded ears, shaggy hair, crude ragged tunic, seated with hands resting on knees, original character design."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: The Witch-King of Angmar #6277, Thuringwethil, the Vampire Messenger #6200, tiger #5568, time hound #6132, time vortex #5992, Tom the Stone Troll #5856; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: trapper #5974, troll blackguard #5923, troll chieftain #6016, troll priest #5922, troll scavenger #5819, Tselakus, the Dreadlord #6199; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -26949,17 +27044,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T08:30:08.005Z",
+    "verified_at": "2026-12-26T08:59:46.656Z",
     "pages": [
-      6197,
-      6087,
-      6195,
-      6141,
-      6046,
-      6276
+      6277,
+      6200,
+      6132,
+      5992,
+      5856
     ],
-    "art_commit": "425c18f0eea0f7ab64e7ec2d0536d166647da823",
-    "pinned_standards_commit": "8f9d1313f5772ed1e5628b95a17bba1ff627280e",
+    "art_commit": "66d8797f6a2cf0698e825b7033a519243b3ff228",
+    "pinned_standards_commit": "9d00cea8752c714217c0d14839fb4a1e240082b7",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -26979,6 +27073,11 @@
       "title": "lemure",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T15:31:42.924Z"
+    },
+    "5568": {
+      "title": "tiger",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T08:59:46.656Z"
     },
     "5607": {
       "title": "killer brown beetle",
