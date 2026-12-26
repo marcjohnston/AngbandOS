@@ -28377,10 +28377,221 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A muscular northern wolf, thick frosty winter fur, natural standing pose in profile, individual hairs defined, full body."
       }
+    },
+    {
+      "title": "white worm mass",
+      "page_id": 5296,
+      "media_id": 9606,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-white-worm-mass.png",
+      "master_commit": "dec10b388c85fd53c622c4560f109b5c353732e8",
+      "master_sha256": "be8e4b5df74588e09c61431b51c37f1c091c959e221946f33e70d6e59af36890",
+      "master_blob": "8e94177ea4a819b433186fa4d7568323707e1535",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 391 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Entire isolated white worm mass, all worm bodies; no separate materials.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 54.6756–219.7530 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90.01,
+        "tint_pixels": 578966,
+        "visible_region_pixels": 643252,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact mound of many fine segmented worms tangled together, clearly distinguishable intertwined individuals, subtle moist surface rendered by fine hatching, isolated full silhouette."
+      }
+    },
+    {
+      "title": "white wraith",
+      "page_id": 5994,
+      "media_id": 9607,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-white-wraith.png",
+      "master_commit": "dec10b388c85fd53c622c4560f109b5c353732e8",
+      "master_sha256": "9da83f97fb25b060d742ad9cb7b9fa3a630a501ea82ad9e13bff91aefd2d3a4a",
+      "master_blob": "80359c465a73e68aaeee99a812cfdc72a42d4f7b",
+      "width": 1242,
+      "height": 1341,
+      "alpha": "Removed 1457 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped White tint.",
+      "color_exception": {
+        "word": "White",
+        "swatches": [
+          "#F6F6F4",
+          "#E9E9E6",
+          "#DADAD7",
+          "#CACAC7",
+          "#B7B8B5",
+          "#A2A4A1",
+          "#8E918E",
+          "#797C78",
+          "#666A66",
+          "#555955"
+        ],
+        "scope": "Fog forming apparition; exclude dark hood cavity.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [
+          [
+            [
+              514,
+              218
+            ],
+            [
+              551,
+              155
+            ],
+            [
+              605,
+              121
+            ],
+            [
+              658,
+              109
+            ],
+            [
+              689,
+              137
+            ],
+            [
+              692,
+              171
+            ],
+            [
+              673,
+              205
+            ],
+            [
+              710,
+              241
+            ],
+            [
+              678,
+              268
+            ],
+            [
+              626,
+              293
+            ],
+            [
+              589,
+              316
+            ],
+            [
+              562,
+              282
+            ]
+          ]
+        ],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 136.1032–255.0000 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 773569,
+        "visible_region_pixels": 859521,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A tangible apparition made of dense white fog, the outline of a hooded ghost materializing from its own curling mist; no scenery or detached marks, clear bounded silhouette, mist rendered as fine pencil contours and hatching rather than blur."
+      }
+    },
+    {
+      "title": "wild cat",
+      "page_id": 5352,
+      "media_id": 9603,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wild-cat.png",
+      "master_commit": "dec10b388c85fd53c622c4560f109b5c353732e8",
+      "master_sha256": "9839c4c539b184c8620cb40ef956625b50cba144f65ede7ba05003bffb047f59",
+      "master_blob": "d6f465280dfad3a79ce5faa964bffd4831e07a10",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 356 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large wild cat, compact feline body with raised whiskers and alert ears, mouth slightly open, natural pose with all four paws visible, full body."
+      }
+    },
+    {
+      "title": "wild dog",
+      "page_id": 5298,
+      "media_id": 9604,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wild-dog.png",
+      "master_commit": "dec10b388c85fd53c622c4560f109b5c353732e8",
+      "master_sha256": "f0096367183cc7b7fc0a947b4478e1c29440d299ad99ec87e5e2eaa0d357ab35",
+      "master_blob": "be82373010927582f45e5f062d56f3e99ffa4c8e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 808 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A lean feral dog, alert ears and scruffy short coat, standing in an individual natural posture, full body."
+      }
+    },
+    {
+      "title": "will o' the wisp",
+      "page_id": 5989,
+      "media_id": 9602,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-will-o-the-wisp.png",
+      "master_commit": "dec10b388c85fd53c622c4560f109b5c353732e8",
+      "master_sha256": "a1b02714af457962284a1825c8400889d60125fbc66b9a74ca8a9ae4906a9c78",
+      "master_blob": "2ffc96c6225328ff2f39887e4bcdcaa1ae3ab62e",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 751 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small mysterious floating light spirit, a condensed organic flame-like luminous core floating freely, fine etched curling contours and discrete surrounding wisps joined to the core, no scenery or diffuse glow."
+      }
+    },
+    {
+      "title": "winged horror",
+      "page_id": 6074,
+      "media_id": 9605,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-winged-horror.png",
+      "master_commit": "dec10b388c85fd53c622c4560f109b5c353732e8",
+      "master_sha256": "9ac84564a1a32eacf2be404d603a864c5ad6472884eb7506a1b54458511f7ae4",
+      "master_blob": "eed5708064d69394861560740b40c1aa779e2a86",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1673 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An immense fantastical flying reptile with broad leathery bat-like wings, long serpentine neck, angular reptilian head and long tail, perched with wings extended; full body. Original design, no rider."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: white worm mass, white wraith, wild cat, wild dog, will o' the wisp, winged horror; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Wiruin, the Maelstrom; witch; wolf; wolf chieftain; Wolf-Sauron; wood spider; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -28468,17 +28679,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T12:32:59.994Z",
+    "verified_at": "2026-12-26T13:01:51.125Z",
     "pages": [
-      6167,
-      5934,
-      5346,
-      5291,
-      5341,
-      5560
+      5296,
+      5994,
+      5352,
+      5298,
+      5989,
+      6074
     ],
-    "art_commit": "5f6f8d80b3bce82261128441eb2ee8248154fb8c",
-    "pinned_standards_commit": "314956aac1bb6af27c11f17ad4bcaf7ece5d9965",
+    "art_commit": "dec10b388c85fd53c622c4560f109b5c353732e8",
+    "pinned_standards_commit": "0b53f0c21a5ab4a08dd35a122252c86043dc6828",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
