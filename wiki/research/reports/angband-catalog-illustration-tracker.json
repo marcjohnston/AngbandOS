@@ -26649,10 +26649,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A broad heavy troll with rough dark charcoal-shaded skin, thick neck, coarse facial features, heavy arms and ragged simple clothing, resting crouch."
       }
+    },
+    {
+      "title": "stonefoot warrior",
+      "page_id": 5539,
+      "media_id": 9551,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-stonefoot-warrior.png",
+      "master_commit": "2c80f511c70c11626c31079ae2491dc47e29daf2",
+      "master_sha256": "ce711f073a4b33363f315f758edbd6106c2f638dab45a69488cfdef6cd63afcf",
+      "master_blob": "d997f543f1f1d1c9475a863664057fead93c41e9",
+      "width": 1182,
+      "height": 1409,
+      "alpha": "Removed 498 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: An eastern fantasy dwarf warrior wearing a shirt of iron-ring armor, sturdy boots and a richly braided beard, small axe hanging peacefully from belt, resting stance."
+      }
+    },
+    {
+      "title": "storm giant",
+      "page_id": 6077,
+      "media_id": 9550,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-storm-giant.png",
+      "master_commit": "2c80f511c70c11626c31079ae2491dc47e29daf2",
+      "master_sha256": "dc89187fc37583c9e668d6ff8df3df03572098b42e033d6f41deb5e13b9ec7c5",
+      "master_blob": "30ec06bc9a2a8eb4a7a05e3045277d0a89e804f5",
+      "width": 1181,
+      "height": 1410,
+      "alpha": "Removed 407 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: An immense muscular mythic storm giant in simple draped clothing, windswept hair and beard, thin pencil lightning arcs wrapped closely around the silhouette, calm stance."
+      }
+    },
+    {
+      "title": "storm of Unmagic",
+      "page_id": 6282,
+      "media_id": 9549,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-storm-of-unmagic.png",
+      "master_commit": "2c80f511c70c11626c31079ae2491dc47e29daf2",
+      "master_sha256": "0fa53daec59c6ee951288e87a5b9a5a2e555c244554032a5bdd1610421b84b2a",
+      "master_blob": "db681b417d579481e7cff87580e5ea0a6a8fdfeb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1714 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A chaotic supernatural whirlpool of twisting streams of energy, coiled spiralling bands and broken geometric fragments swept inward, entirely isolated, not a landscape."
+      }
+    },
+    {
+      "title": "tengu",
+      "page_id": 5547,
+      "media_id": 9548,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-tengu.png",
+      "master_commit": "2c80f511c70c11626c31079ae2491dc47e29daf2",
+      "master_sha256": "48f8f7f4067b9b8d4c1c7014995731f37a8a638974690c9b8a51d80915939719",
+      "master_blob": "c4b98a4b8897f93230fa4966d11ea1312d58eb93",
+      "width": 1255,
+      "height": 1326,
+      "alpha": "Removed 1606 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A mythic tengu inspired by traditional Japanese folklore, avian humanoid with a long beak, feathered wings, layered modest robes and sandals, lightly poised as if about to take flight."
+      }
+    },
+    {
+      "title": "terrified yeek",
+      "page_id": 5498,
+      "media_id": 9547,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-terrified-yeek.png",
+      "master_commit": "2c80f511c70c11626c31079ae2491dc47e29daf2",
+      "master_sha256": "4a73e0e774c0d7cf2cafb915c25d9089783efe10ba281fe2c65cc9bea4c24d0d",
+      "master_blob": "de9cc90a9036783a88d612967c6788626280c69e",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 505 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, no fight. Clear margins, readable at 220px. Subject: A small fantasy humanoid yeek with large pointed ears, thin limbs and simple ragged tunic, hunched timidly with wide eyes and hands clasped, whole figure."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: stonefoot warrior #5539, storm giant #6077, storm of Unmagic #6282, tamer #5398, tengu #5547, terrified yeek #5498; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Tevildo, Prince of Cats #6197, The Balrog of Moria #6087, The Mouth of Sauron #6195, The Phoenix #6141, The Queen Ant #6046, The Tarrasque #6276; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -26740,17 +26835,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T07:32:05.793Z",
+    "verified_at": "2026-12-26T08:02:43.073Z",
     "pages": [
-      5196,
-      5570,
-      6040,
-      5912,
-      5706,
-      5780
+      5539,
+      6077,
+      6282,
+      5547,
+      5498
     ],
-    "art_commit": "b892842b1c1a7fee64d4219941d26347d64c15b6",
-    "pinned_standards_commit": "214a60eb73df46a50d2eff52dd8afc3ff43fd2ec",
+    "art_commit": "2c80f511c70c11626c31079ae2491dc47e29daf2",
+    "pinned_standards_commit": "bc110c9a03a5fa3dc3169e0790354a8e8aa41b67",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -26761,6 +26855,11 @@
     "index_blob": "bafe0efa96ebd8c70d26eddbe3c895d112aee82e"
   },
   "generation_holds": {
+    "5398": {
+      "title": "tamer",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T08:02:43.073Z"
+    },
     "5505": {
       "title": "lemure",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
