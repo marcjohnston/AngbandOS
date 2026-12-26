@@ -25218,10 +25218,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original fantasy museum-style anatomical illustration of a large two-headed troll skeleton, with two skulls attached to a broad single ribcage and long heavy bones, standing still, no blood or flesh, neutral fantasy anatomy."
       }
+    },
+    {
+      "title": "skeleton human",
+      "page_id": 5567,
+      "media_id": 9494,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-skeleton-human.png",
+      "master_commit": "0e4860f2d4dd0eca2a9f19d4a0e92b48599b78bc",
+      "master_sha256": "a0fb1e28b1b991f40cb8dd63ec8f4aa43c24d717e72fcd1632a9748e6d9da2af",
+      "master_blob": "b367e6a83c49acce5b3456380a3759a7e1bf8e76",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1328 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A museum-style anatomical pencil study of a complete adult human skeleton standing naturally upright at a slight angle, articulated bones accurately drawn, no props or labels, no blood or flesh."
+      }
+    },
+    {
+      "title": "skeleton kobold",
+      "page_id": 5414,
+      "media_id": 9498,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-skeleton-kobold.png",
+      "master_commit": "0e4860f2d4dd0eca2a9f19d4a0e92b48599b78bc",
+      "master_sha256": "2ba7f2797ab9c02638b75ad76214346436b1013308c6f632cbc8dde99f7b7619",
+      "master_blob": "91cd6a8b679534aa8a0517067fb788a89f9ff6e9",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2125 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantasy anatomical pencil study of the complete skeleton of a small kobold, compact slightly hunched frame, long narrow snout skull, pointed jaws, short limbs, clawlike bone digits, no blood or flesh."
+      }
+    },
+    {
+      "title": "skeleton orc",
+      "page_id": 5502,
+      "media_id": 9499,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-skeleton-orc.png",
+      "master_commit": "0e4860f2d4dd0eca2a9f19d4a0e92b48599b78bc",
+      "master_sha256": "9b7f10297fd8b83f8a6f19d89f842b26f22cc13df2e2742eace469c706c2535d",
+      "master_blob": "830c81b5f81228a30152a49ac6f10394cdbd7f01",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 986 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantasy anatomical pencil study of a complete orc skeleton, muscular broad-shouldered bony frame, distinctively heavy jaw and upward lower tusks, slightly bowed knees, standing naturally, no blood or flesh."
+      }
+    },
+    {
+      "title": "skeleton troll",
+      "page_id": 5847,
+      "media_id": 9495,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-skeleton-troll.png",
+      "master_commit": "0e4860f2d4dd0eca2a9f19d4a0e92b48599b78bc",
+      "master_sha256": "958259bb58d0fb821181932c67fbc8c7ccca7ab8a219ed569c2e7ec801baae26",
+      "master_blob": "ec3c9641d6fbe636fcd59a1aec7962a76dfc2124",
+      "width": 1145,
+      "height": 1455,
+      "alpha": "Removed 1270 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantasy anatomical study of a giant troll skeleton, massively thick bones, wide ribcage, long heavy arms, large rugged low-brow skull and massive feet, natural still stance, no blood or flesh."
+      }
+    },
+    {
+      "title": "skull druj",
+      "page_id": 6224,
+      "media_id": 9496,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-skull-druj.png",
+      "master_commit": "0e4860f2d4dd0eca2a9f19d4a0e92b48599b78bc",
+      "master_sha256": "80ca460bf0536c0cf02dcc68acb3fee1522dfd864db346325b82598ab51d2b8f",
+      "master_blob": "aa21cd5848efc827e7c6a1a6d6d431a23954b7c5",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 3638 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single floating fantasy magically animated skull, fine etched archaic patterns on the cranium and restrained faint graphite concentric glow wisps around it, no blood or flesh, no scene."
+      }
+    },
+    {
+      "title": "sky dragon",
+      "page_id": 6263,
+      "media_id": 9497,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-sky-dragon.png",
+      "master_commit": "0e4860f2d4dd0eca2a9f19d4a0e92b48599b78bc",
+      "master_sha256": "1af17423bcee04468dd1b6894dcfe05e22c8150fcf762efa2e0c62affdbfe24a",
+      "master_blob": "4016b0a664943e793ee32c7e5f156f0318350a2f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4959 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A magnificent rare sky dragon with long graceful scales, large delicate folded-out wings, elegant high crest and sinuous tail, hovering in restful pose, a few wisps of wind drawn tightly near it, no color."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: skeleton human; skeleton kobold; skeleton orc; skeleton troll; skull druj; sky dragon; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: small kobold; Smaug the Golden; Sméagol; smoke elemental; snaga; snow troll; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -25309,17 +25423,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T05:02:13.553Z",
+    "verified_at": "2026-12-26T05:29:40.362Z",
     "pages": [
-      5303,
-      5941,
-      5371,
-      5410,
-      5198,
-      5915
+      5567,
+      5414,
+      5502,
+      5847,
+      6224,
+      6263
     ],
-    "art_commit": "9a62f3ba4a9b90662cd9808cff8161df04df2428",
-    "pinned_standards_commit": "1eff2c62899b3329c8cf89f49a89696a52fdbd99",
+    "art_commit": "0e4860f2d4dd0eca2a9f19d4a0e92b48599b78bc",
+    "pinned_standards_commit": "428a9f4d56dff09fc60965ecb08b35530fd27166",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
