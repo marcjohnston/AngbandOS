@@ -23357,10 +23357,371 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A small bizarre pulsing organic mound, compact with multiple smooth lobes and folds, no limbs or eyes, no visible organs or gore."
       }
+    },
+    {
+      "title": "radiation eye",
+      "page_id": 5375,
+      "media_id": 9431,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-radiation-eye.png",
+      "master_commit": "d02c6610709fc6a6a81a23564da813cbf8d189d8",
+      "master_sha256": "eb60346581b1a703fc02332d25b565ba903aa82270c1f7dcc5afcb1786774d4a",
+      "master_blob": "136af87d7084d3fc16254d54ad902581d10f93c5",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 101 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single floating fantastical spherical eye, iris and pupil with fine graphite concentric etched energy ripples and small contained lightning-like wisps, no gore."
+      }
+    },
+    {
+      "title": "ranger",
+      "page_id": 5743,
+      "media_id": 9432,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ranger.png",
+      "master_commit": "d02c6610709fc6a6a81a23564da813cbf8d189d8",
+      "master_sha256": "917fa3b336f9e3a5ab4cb42b312f5aceb3e5de3daf6cc70a8dbfb957ae598d7e",
+      "master_blob": "9554cdfdcc51503bf829129a153d0c6f7c60cd4e",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 175 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A solitary adult woodland ranger in travel-worn hooded cloak and practical boots, natural standing pose, observing the wild, empty hands, no weapon or background."
+      }
+    },
+    {
+      "title": "ranger chieftain",
+      "page_id": 6045,
+      "media_id": 9430,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ranger-chieftain.png",
+      "master_commit": "d02c6610709fc6a6a81a23564da813cbf8d189d8",
+      "master_sha256": "1b5cc7e00f446be1b1516f9cba4f14c20689b09997fc1b52000026bc6323112a",
+      "master_blob": "feb1801c27299bc8bf9c2a649976293f6dcaeacf",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 92 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An experienced adult ranger chieftain in layered leaf-textured camouflage cloak and a distinctive embroidered shoulder mantle, dignified standing pose, empty hands, no weapon or background."
+      }
+    },
+    {
+      "title": "rattlesnake",
+      "page_id": 5427,
+      "media_id": 9429,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rattlesnake.png",
+      "master_commit": "d02c6610709fc6a6a81a23564da813cbf8d189d8",
+      "master_sha256": "aeec00c1a85748a4b4b629d4ba7d4d408b1b7964b10ed3cd685a1db94d6cf060",
+      "master_blob": "85074b56e6bb457c39a482f1a30299d37da42435",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 750 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: Accurately observed coiled rattlesnake with distinctive segmented rattle raised, fine scales, natural resting pose."
+      }
+    },
+    {
+      "title": "red dragon bat",
+      "page_id": 5762,
+      "media_id": 9433,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-red-dragon-bat.png",
+      "master_commit": "d02c6610709fc6a6a81a23564da813cbf8d189d8",
+      "master_sha256": "9dd5e065d67e5407e61c72c3e4c945dd859b6269fd7c2eef1f41683ba338b2d9",
+      "master_blob": "7d8dd29ab68aad89b7970a216d76bc6aec9a48eb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 255 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Dragon-bat head, fur and scaled torso and tail; wing membranes, claws and energy wisps remain neutral.",
+        "mask_polygons_native": [
+          [
+            [
+              693,
+              3
+            ],
+            [
+              795,
+              40
+            ],
+            [
+              888,
+              168
+            ],
+            [
+              928,
+              115
+            ],
+            [
+              949,
+              16
+            ],
+            [
+              984,
+              86
+            ],
+            [
+              986,
+              190
+            ],
+            [
+              1018,
+              240
+            ],
+            [
+              997,
+              278
+            ],
+            [
+              901,
+              315
+            ],
+            [
+              888,
+              371
+            ],
+            [
+              872,
+              397
+            ],
+            [
+              851,
+              485
+            ],
+            [
+              805,
+              552
+            ],
+            [
+              795,
+              611
+            ],
+            [
+              755,
+              651
+            ],
+            [
+              715,
+              683
+            ],
+            [
+              696,
+              712
+            ],
+            [
+              664,
+              714
+            ],
+            [
+              648,
+              683
+            ],
+            [
+              651,
+              651
+            ],
+            [
+              608,
+              659
+            ],
+            [
+              584,
+              691
+            ],
+            [
+              558,
+              680
+            ],
+            [
+              544,
+              643
+            ],
+            [
+              499,
+              672
+            ],
+            [
+              478,
+              733
+            ],
+            [
+              478,
+              802
+            ],
+            [
+              510,
+              866
+            ],
+            [
+              592,
+              920
+            ],
+            [
+              659,
+              952
+            ],
+            [
+              680,
+              1010
+            ],
+            [
+              611,
+              968
+            ],
+            [
+              542,
+              933
+            ],
+            [
+              480,
+              885
+            ],
+            [
+              438,
+              821
+            ],
+            [
+              422,
+              770
+            ],
+            [
+              419,
+              722
+            ],
+            [
+              435,
+              669
+            ],
+            [
+              462,
+              621
+            ],
+            [
+              491,
+              557
+            ],
+            [
+              502,
+              491
+            ],
+            [
+              539,
+              440
+            ],
+            [
+              584,
+              405
+            ],
+            [
+              648,
+              363
+            ],
+            [
+              656,
+              310
+            ],
+            [
+              688,
+              259
+            ],
+            [
+              736,
+              240
+            ],
+            [
+              720,
+              198
+            ],
+            [
+              723,
+              118
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 75.3948–214.4630 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 171095,
+        "visible_region_pixels": 190103,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A fantasy dragon bat, bat wings folded partly open, pointed ears, tiny sharp-edged tail and faint contained heat wisps drawn in graphite, no actual colored flames, natural hovering fantasy creature, neutral base to tint later."
+      }
+    },
+    {
+      "title": "red jelly",
+      "page_id": 5487,
+      "media_id": 9434,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-red-jelly.png",
+      "master_commit": "d02c6610709fc6a6a81a23564da813cbf8d189d8",
+      "master_sha256": "84f4a78a83d72195449ca9a3826d20e2d80333c4813ea9d6051a1b5a73c21c30",
+      "master_blob": "b75f83760cec746f011009b1c1d003cc1d3cd6b6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 363 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Entire isolated red jelly mass; background transparent.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 131.3724–229.8934 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 749612,
+        "visible_region_pixels": 832876,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single broad rounded fantasy jelly organism, softly lobed fleshy translucent-looking mass with gentle ridged contours and stipple texture, no face, no gore, neutral sepia base to tint later."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: radiation eye #5375, ranger #5743, ranger chieftain #6045, rattlesnake #5427, red dragon bat #5762, red jelly #5487; then red mold #3017 and continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: red mold, red naga, red worm mass, red-hatted elf, Ren the Unclean, ring mimic; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -23448,17 +23809,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T01:02:55.464Z",
+    "verified_at": "2026-12-26T01:31:50.219Z",
     "pages": [
-      5422,
-      5838,
-      6236,
-      6056,
-      5684,
-      5742
+      5375,
+      5743,
+      6045,
+      5427,
+      5762,
+      5487
     ],
-    "art_commit": "44df59949fe64d215632535445037b42dd97dfdd",
-    "pinned_standards_commit": "0659e868d44eb9af71f883bb714ea1c370cca7f6",
+    "art_commit": "d02c6610709fc6a6a81a23564da813cbf8d189d8",
+    "pinned_standards_commit": "a2960916fee9b62e2a3d4f578e957476daafa872",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
