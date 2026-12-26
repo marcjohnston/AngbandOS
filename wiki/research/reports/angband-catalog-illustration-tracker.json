@@ -32123,10 +32123,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single original mushroom specimen with a slightly bell-shaped cap and fine textured spots of differing monochrome value, slender sturdy stem with subtle taper, energetic upward silhouette, botanical illustration, no ground."
       }
+    },
+    {
+      "title": "Mushroom of Purging",
+      "page_id": 3779,
+      "media_id": 9651,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-purging.png",
+      "master_commit": "50b9324067a0da62aa3bea5f01a854f8a1585f15",
+      "master_sha256": "8d33d27a7bc1adbf515be1710e07f6503eb4bae3ccd403eacb3d4d03675f6d9a",
+      "master_blob": "fd6a6a2b1e874be5bbc490f988c37e9649544bea",
+      "width": 1266,
+      "height": 1314,
+      "alpha": "Removed 192 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original single botanical mushroom specimen with a flared funnel-shaped cap, fine radiating ridges and thick curving stalk, natural history study, no ground or props."
+      }
+    },
+    {
+      "title": "Mushroom of Second Sight",
+      "page_id": 3765,
+      "media_id": 9645,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-second-sight.png",
+      "master_commit": "50b9324067a0da62aa3bea5f01a854f8a1585f15",
+      "master_sha256": "f2c1114485eaedbd7b3075fcebcd2f8cc8e322e1e06652484e9b3322baeef1b2",
+      "master_blob": "92b06d3974e147dbe7720aa4f35953708d8ad519",
+      "width": 1255,
+      "height": 1326,
+      "alpha": "Removed 440 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original single mushroom with a broad saucer-like cap and raised central rounded knob, intricate radial gills partially visible, slender upright stalk, botanical study."
+      }
+    },
+    {
+      "title": "Mushroom of Shadows",
+      "page_id": 3780,
+      "media_id": 9643,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-shadows.png",
+      "master_commit": "50b9324067a0da62aa3bea5f01a854f8a1585f15",
+      "master_sha256": "c06d47eaa8f239ba8f3e9e4553dee4153c847430e00af3aeef3509764930ca17",
+      "master_blob": "9a8bef6d09497ac5e198f5e16fb511abe196fb3f",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 334 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original single mushroom with a deep charcoal-toned bell cap and fluted lower rim, fine hatch texture, sturdy bent stem, botanical study. Neutral sepia only."
+      }
+    },
+    {
+      "title": "Mushroom of Sprinting",
+      "page_id": 3775,
+      "media_id": 9641,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-sprinting.png",
+      "master_commit": "50b9324067a0da62aa3bea5f01a854f8a1585f15",
+      "master_sha256": "2245af480bc6692e3bc836fbe2d60ee0089bf658abd44ba9875b6ddcfb073b9c",
+      "master_blob": "377ea7addc5eb5f9e3e97b8d359b8a905e1fd456",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 293 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original mushroom specimen with a tall tapered stalk and small pointed oval cap, delicately etched gills, slightly tilted form, natural history study without ground."
+      }
+    },
+    {
+      "title": "Mushroom of Stoneskin",
+      "page_id": 3776,
+      "media_id": 9649,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-stoneskin.png",
+      "master_commit": "50b9324067a0da62aa3bea5f01a854f8a1585f15",
+      "master_sha256": "0cd518728ed5b2e322548df51d4acbc456178361ca56059d27050e403974a22f",
+      "master_blob": "42d4835f72430b94eb016c8c20331bf132c0155a",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 190 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original mushroom specimen with an irregular thick cap and a rough cracked texture resembling weathered stone, stocky stem, detailed botanical study without ground."
+      }
+    },
+    {
+      "title": "Mushroom of Terror",
+      "page_id": 3774,
+      "media_id": 9647,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mushroom-of-terror.png",
+      "master_commit": "50b9324067a0da62aa3bea5f01a854f8a1585f15",
+      "master_sha256": "0360cf520441f678ff41725f87ddab8f2e80475ebf5b305a6c6598e67822219d",
+      "master_blob": "f1f687ece8b23afa7b7bfde3e32ea9a6015de161",
+      "width": 1163,
+      "height": 1432,
+      "alpha": "Removed 1167 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original mushroom specimen with a tall angular cap and dramatically curled, pointed rim, intricate radial gills, slightly twisted stem, botanical study, no scenery."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Mushroom of Purging; Second Sight; Shadows; Sprinting; Stoneskin; Terror; then Turbulence and Vigor; continue next Catalog class in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: Mushroom of Turbulence; Mushroom of Vigor; reconcile Mushrooms and continue Nature Books, then next Catalog class in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -32214,17 +32328,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T15:32:20.288Z",
+    "verified_at": "2026-12-26T16:01:39.399Z",
     "pages": [
-      5555,
-      2689,
-      3771,
-      3778,
-      3773,
-      3769
+      3779,
+      3765,
+      3780,
+      3775,
+      3776,
+      3774
     ],
-    "art_commit": "c328018a5d65da7777d43723f6ead6ec4446a477",
-    "pinned_standards_commit": "a53df372d96348533bb9e31480eef475860803eb",
+    "art_commit": "50b9324067a0da62aa3bea5f01a854f8a1585f15",
+    "pinned_standards_commit": "ddd573d86cf28173ba0cc11d58bb967360b285df",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
