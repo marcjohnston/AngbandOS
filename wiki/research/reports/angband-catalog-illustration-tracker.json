@@ -27737,10 +27737,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A towering animated pillar of turbulent water, roughly humanoid shoulders and arms emerging from a surging rounded spiral of waves, clear flowing hatch lines and finely delineated foam edges."
       }
+    },
+    {
+      "title": "water hound",
+      "page_id": 5738,
+      "media_id": 9593,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-water-hound.png",
+      "master_commit": "2e64e6cd03b6ac892e7cf92248adfe5fba4b2855",
+      "master_sha256": "7b10611ceeea4bcb4766e0ca2406574a008d0868de8ad96e3413f9fd3553f0a2",
+      "master_blob": "903c0182f3b46b403644b66938f89e0fb2499dcd",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 287 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A mystical aquatic hound, canine silhouette and sleek wet fur clumped along its neck, tiny water droplets close to its feet, natural standing posture, no scenery."
+      }
+    },
+    {
+      "title": "water spirit",
+      "page_id": 5693,
+      "media_id": 9592,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-water-spirit.png",
+      "master_commit": "2e64e6cd03b6ac892e7cf92248adfe5fba4b2855",
+      "master_sha256": "676b9537afd0617ad122fa442262a6fc9752b0e696188f44fa85045b65913ddd",
+      "master_blob": "4b1fa523b91bd7f0af0d3af9bbb1c69d63c7842a",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 619 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact supernatural spirit formed entirely of living water swirling into a rounded whirlpool, crisp etched wave contours and foam, no landscape or surroundings."
+      }
+    },
+    {
+      "title": "werebear",
+      "page_id": 5773,
+      "media_id": 9594,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-werebear.png",
+      "master_commit": "2e64e6cd03b6ac892e7cf92248adfe5fba4b2855",
+      "master_sha256": "4c18eedcb48bce78d066694288249b71e0aec320cd4956295c9b7a5b92df45b8",
+      "master_blob": "3b7d92badbcb25db7bf52468969a37ef1841444c",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 208 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A broad powerful fantasy shapeshifter with bear-like head, furry bipedal body and intelligent expression, heavy paws, simple cloth sash, calm upright pose."
+      }
+    },
+    {
+      "title": "wererat",
+      "page_id": 5617,
+      "media_id": 9591,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wererat.png",
+      "master_commit": "2e64e6cd03b6ac892e7cf92248adfe5fba4b2855",
+      "master_sha256": "c552be368c26f52831754371f3f1d1b1dbb4aad7efebd76506c6597ed53a9d4b",
+      "master_blob": "2c4ae4c0c025ab9fed20f882e61227c3286a4711",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 855 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A large fantasy rat-like shapeshifter, long whiskers and alert eyes, coarse fur, upright posture and tattered modest tunic, long tail, no gore."
+      }
+    },
+    {
+      "title": "werewolf",
+      "page_id": 5739,
+      "media_id": 9595,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-werewolf.png",
+      "master_commit": "2e64e6cd03b6ac892e7cf92248adfe5fba4b2855",
+      "master_sha256": "30591160c78aeecabf864255849e7debea622254469bfb691ac0c5da7275fac6",
+      "master_blob": "fbfaa994a6b3370226acec8131733391544336a0",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 645 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A huge naturalistic wolf with unusual thoughtful human-like intelligence in the eyes, muscular silhouette, shaggy fur, standing in profile with head turned toward the viewer."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: water hound #5738, water spirit #5693, water vortex #5749, werebear #5773, wererat #5617, werewolf #5739; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: werewolf of Sauron #6167, wereworm #5934, white harpy #5346, white icky thing #5291, white jelly #5341, white wolf #5560; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -27828,17 +27923,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T11:33:06.426Z",
+    "verified_at": "2026-12-26T12:00:05.042Z",
     "pages": [
-      5194,
-      6014,
-      6054,
-      5618,
-      5571,
-      5926
+      5738,
+      5693,
+      5773,
+      5617,
+      5739
     ],
-    "art_commit": "bcf0320814c10ddf52584037ed4edd39b874d4f2",
-    "pinned_standards_commit": "cc6c6f442a71d4369465533a89523a62f63c05a0",
+    "art_commit": "2e64e6cd03b6ac892e7cf92248adfe5fba4b2855",
+    "pinned_standards_commit": "4bc607eb75ed02c5cf63af553e24ff0554067db9",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -27878,6 +27972,11 @@
       "title": "Bolg, Son of Azog",
       "reason": "Built-in generation did not return a usable image; the other five targets were unaffected.",
       "last_checked": "2026-12-19T22:30:11.855Z"
+    },
+    "5749": {
+      "title": "water vortex",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-26T12:00:05.042Z"
     },
     "5769": {
       "title": "Khîm, Son of Mîm",
