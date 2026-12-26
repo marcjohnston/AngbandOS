@@ -33111,10 +33111,105 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of boldness bottle, elegant slender pear-shaped glass with cork tied with twine and decorative embossed shield medallion, liquid visible inside, no text or labels."
       }
+    },
+    {
+      "title": "Potion of Brawn",
+      "page_id": 4358,
+      "media_id": 9727,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-brawn.png",
+      "master_commit": "37cf919b2e5bc8191c0218916fc2a5ff0f051a4b",
+      "master_sha256": "9353b19a86d6d67ce435031356d842161264540797c0f8ccb8a437316f8ad000",
+      "master_blob": "e7493153ddf077e90448f9ceb61071a4f61641b8",
+      "width": 1230,
+      "height": 1278,
+      "alpha": "Removed 228 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of brawn, squat round-bellied glass vessel, a simple carved fist emblem on a leather band around the middle, cork stopper, visible liquid and subdued clear highlights, no lettering. Upright three-quarter view."
+      }
+    },
+    {
+      "title": "Potion of Confusion",
+      "page_id": 4374,
+      "media_id": 9728,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-confusion.png",
+      "master_commit": "37cf919b2e5bc8191c0218916fc2a5ff0f051a4b",
+      "master_sha256": "9197c09073bf76374da1ebacc35450ecf7c0470ed296eb9aa0fd463ffd3fb89b",
+      "master_blob": "b9b6d60f696c91e0e988d7911992e42ac6451675",
+      "width": 1103,
+      "height": 1426,
+      "alpha": "Removed 738 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of confusion, asymmetrical bulbous glass vessel with an elegant swirled relief in the glass, a crooked slender neck and cork, liquid visible inside, no lettering."
+      }
+    },
+    {
+      "title": "Potion of Constitution",
+      "page_id": 4345,
+      "media_id": 9729,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-constitution.png",
+      "master_commit": "37cf919b2e5bc8191c0218916fc2a5ff0f051a4b",
+      "master_sha256": "e61cad91b407de1281ece05a38535956ca95c59905780c82008e574e7623be3c",
+      "master_blob": "f8abca86871ef3c427a9da89dea602d64f21ee20",
+      "width": 1103,
+      "height": 1510,
+      "alpha": "Removed 433 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original medieval apothecary glass potion vessel for constitution, sturdy hexagonal bottle with thick base and a small stylized oak leaf and acorn embossing, wax-sealed cork, visible liquid, no lettering."
+      }
+    },
+    {
+      "title": "Potion of Contemplation",
+      "page_id": 4361,
+      "media_id": 9730,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-contemplation.png",
+      "master_commit": "37cf919b2e5bc8191c0218916fc2a5ff0f051a4b",
+      "master_sha256": "ebd56809099446095f17b0e071cdf3dc69c09921ce92df3630bc834ffe08e93c",
+      "master_blob": "11b5c606ae6300a3724a002b91b9c369d8e427e6",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 744 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of contemplation, tall teardrop glass on a round foot, narrow cork-topped neck tied with thin ribbon and tiny medallion depicting a crescent surrounding an open eye, visible liquid, no lettering."
+      }
+    },
+    {
+      "title": "Potion of Cure Light Wounds",
+      "page_id": 4352,
+      "media_id": 9731,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-cure-light-wounds.png",
+      "master_commit": "37cf919b2e5bc8191c0218916fc2a5ff0f051a4b",
+      "master_sha256": "3d0414856355821c31594e63e71074a66b52c2128864688134ab0f99edb94766",
+      "master_blob": "d355e20adab73fd93b9dddb15bc2cd27edeb55ce",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 358 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original simple medieval glass potion vial for light wounds, small cylindrical glass flask with rounded shoulders, plain cork and a subtle embossed single leaf on the front, visible liquid, no lettering."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Potions of Brawn #4358, Confusion #4374, Constitution #4345, Contemplation #4361, Cure Critical Wounds #4354, Cure Light Wounds #4352. Check live TOC, eligible blank pages and prior holds. Potion illustration filenames use potion-of- prefix. No fixed identification flavor or color inferred from source mechanics.",
+  "next_in_order": "Next: Cure Critical Wounds #4354 (quality revision with medieval botanical motif, avoid modern adhesive bandage), Cure Serious Wounds #4351, Dexterity #4348, Dragon Breath #4383, Enlightenment #4364, *Enlightenment* #4366. Check live TOC, eligible blank pages and prior holds. Potion illustration filenames use potion-of- prefix; use distinct names for starred potions. No fixed identification flavor or color inferred from source mechanics.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33202,17 +33297,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T20:06:01.588Z",
+    "verified_at": "2026-12-26T20:33:52.151Z",
     "pages": [
-      4942,
-      1861,
-      4346,
-      4368,
-      4378,
-      4371
+      4358,
+      4374,
+      4345,
+      4361,
+      4352
     ],
-    "art_commit": "0909100c8026719af16b68aa562b9bd45f16a879",
-    "pinned_standards_commit": "e0a1d058065cc1694d836bd9a75d24b4c3dc2e72",
+    "art_commit": "37cf919b2e5bc8191c0218916fc2a5ff0f051a4b",
+    "pinned_standards_commit": "c4c9b9391b57abab2ba198a869c7deb341d5addf",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -33387,5 +33481,12 @@
       4952
     ],
     "unverified": []
+  },
+  "quality_review": {
+    "4354": {
+      "title": "Potion of Cure Critical Wounds",
+      "reason": "First artwork passed technical validation but depicted modern adhesive bandages; rejected on medieval fantasy visual standard before archival or installation. Next run use original ornate bottle with medieval botanical or cloth-wrap ornament instead. This is a visual-quality revision, not a moderation hold.",
+      "checked": "2026-12-26T20:33:52.151Z"
+    }
   }
 }
