@@ -33320,10 +33320,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original elaborate fantasy potion of greater enlightenment, ornate cut-glass flask with a radiating eight-point star medallion and fine engraved constellation motif, filigree neck clasp and stopper, visible liquid, no lettering."
       }
+    },
+    {
+      "title": "Potion of Experience",
+      "page_id": 4349,
+      "media_id": 9742,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-experience.png",
+      "master_commit": "6aef6cd71a223f2b0f88b516fcf4c8fe3e043095",
+      "master_sha256": "dedf23d0c0803cd6caf4ca3eb988bb1d8808a9dd2410515e0cc735d10b486175",
+      "master_blob": "04445b13222157732659464ba839c0f676c03801",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1316 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of experience, tall antique glass flask shaped like a subtle hourglass with a small embossed scroll motif, cork and decorated narrow waist, visible liquid within, no lettering."
+      }
+    },
+    {
+      "title": "Potion of Healing",
+      "page_id": 4353,
+      "media_id": 9743,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-healing.png",
+      "master_commit": "6aef6cd71a223f2b0f88b516fcf4c8fe3e043095",
+      "master_sha256": "9c0f01a80468c4b606706b7bdead9ae910d2c7c9c34124e80274c1738ecf5ac2",
+      "master_blob": "f29cee830d8e0b2fc59a0b285a9223316f46ed3d",
+      "width": 1198,
+      "height": 1389,
+      "alpha": "Removed 471 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original medieval healing potion in a round glass flask with a sculpted wreath of medicinal leaves encircling the body and a thick cork stopper; visible liquid, no lettering or modern medical symbols."
+      }
+    },
+    {
+      "title": "Potion of *Healing*",
+      "page_id": 4350,
+      "media_id": 9744,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-star-healing.png",
+      "master_commit": "6aef6cd71a223f2b0f88b516fcf4c8fe3e043095",
+      "master_sha256": "aea17c988cd69732b390d2befb3fe69d725e20b6e37dd868958be027e2d45ed5",
+      "master_blob": "05102f4a46ac3f2de80a6b9c25ab33d4297f6f4a",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 300 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original ornate fantasy potion of greater healing, lavish octagonal cut-glass flask, decorated metal collar and a central blossom-and-star medallion with distinct botanical ornament, elaborate stopper, visible liquid, no lettering or modern medical symbols."
+      }
+    },
+    {
+      "title": "Potion of Heroism",
+      "page_id": 4367,
+      "media_id": 9745,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-heroism.png",
+      "master_commit": "6aef6cd71a223f2b0f88b516fcf4c8fe3e043095",
+      "master_sha256": "db03810e7a9ab6d7a376890e69dcebd22ce6cc5a7f1fc118ad6ac623036c25dc",
+      "master_blob": "8177c8626d99c6bec86477b7bed5a3b770395c97",
+      "width": 1122,
+      "height": 1484,
+      "alpha": "Removed 179 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of heroism, upright robust glass flask with embossed heraldic griffin medallion and woven cord at the neck, cork, visible liquid, no lettering."
+      }
+    },
+    {
+      "title": "Potion of Infravision",
+      "page_id": 4376,
+      "media_id": 9746,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-infravision.png",
+      "master_commit": "6aef6cd71a223f2b0f88b516fcf4c8fe3e043095",
+      "master_sha256": "14491f18a272475ba5827efa568eb370b878fc485ed18d9e0e6554c65adaa8b3",
+      "master_blob": "44f8f9535308980ea8693fe47bda04bcb50703aa",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 641 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of infravision, slender dark translucent glass vessel with embossed owl relief, small round cork and raised decorative collar, liquid visible, no lettering."
+      }
+    },
+    {
+      "title": "Potion of Intellect",
+      "page_id": 4355,
+      "media_id": 9747,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-intellect.png",
+      "master_commit": "6aef6cd71a223f2b0f88b516fcf4c8fe3e043095",
+      "master_sha256": "5161c44a90edd2d42e80888148f2007a4c33996d9204b2245517b3f58763fd73",
+      "master_blob": "0c065b42b8602b90c1de0277006ced802c600218",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 866 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single original fantasy potion of intellect, tall rectangular antique glass bottle with softened corners and embossed open-book medallion, cork and subtle knotwork, visible liquid, no lettering."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Potions of Experience #4349, Healing #4353, *Healing* #4350, Heroism #4367, Infravision #4376, Intellect #4355. Check live TOC, eligible blank pages and prior holds. Potion illustration filenames use potion-of- prefix; use star-healing for starred version. No fixed identification flavor or color inferred from source mechanics.",
+  "next_in_order": "Next: Potions of Intelligence #4343, Life #4357, Neutralize Poison #4359, Nimbleness #4363, Poison #4380, Resist Cold #4372. Verify live TOC, eligible blank pages and prior holds. Potion illustration filenames use potion-of- prefix. No fixed identification flavor or color inferred from source mechanics.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33411,17 +33525,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T21:05:43.945Z",
+    "verified_at": "2026-12-26T21:33:55.016Z",
     "pages": [
-      4354,
-      4351,
-      4348,
-      4383,
-      4364,
-      4366
+      4349,
+      4353,
+      4350,
+      4367,
+      4376,
+      4355
     ],
-    "art_commit": "e7a86224dbf1008459db2ec4959a8e93476cae19",
-    "pinned_standards_commit": "6c71eebc4e99f1db768fa1c984049bfad9134a3b",
+    "art_commit": "6aef6cd71a223f2b0f88b516fcf4c8fe3e043095",
+    "pinned_standards_commit": "6f172c750055afc8abb9fb9a701fc827c71092e7",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
