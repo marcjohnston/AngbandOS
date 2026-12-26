@@ -32883,10 +32883,124 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fantasy pike museum artifact, very long shaft with an elongated diamond-shaped head decorated with understated star engraving and fine ornamental collar, whole object diagonally, no people or action."
       }
+    },
+    {
+      "title": "Scythe 'Avavir'",
+      "page_id": 4956,
+      "media_id": 9707,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scythe-avavir.png",
+      "master_commit": "67561ceb0c59d17536db7e7ee01e0f19b9f1e45f",
+      "master_sha256": "f8ff02662450e404f73e9da8e7bfd87d7276d5a8654be38b4e41fb8f4d576617",
+      "master_blob": "f5b8490329864c19ff6db4761963cdefac847153",
+      "width": 1277,
+      "height": 1304,
+      "alpha": "Removed 486 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fictional ornate scythe museum artifact with long graceful crescent blade and decorative spiral knotwork in its collar, wooden shaft curving slightly, entire object diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Spear 'Aiglos'",
+      "page_id": 4939,
+      "media_id": 9710,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spear-aiglos.png",
+      "master_commit": "67561ceb0c59d17536db7e7ee01e0f19b9f1e45f",
+      "master_sha256": "719df0e031621998d10517f3104540942d1a2a8063c7b4491a3910761c7cdffd",
+      "master_blob": "108716c76c83cb821f180595e6068c3c4783799f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 7018 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fantasy ceremonial spear museum artifact with elegant slender leaf-shaped head engraved with six-pointed snowflake motifs, refined long fluted wooden shaft, entire object diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Spear 'Nimloth'",
+      "page_id": 4944,
+      "media_id": 9711,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spear-nimloth.png",
+      "master_commit": "67561ceb0c59d17536db7e7ee01e0f19b9f1e45f",
+      "master_sha256": "f09ce3788e7c2be53a550b41034c74900c72cf58bd5ff29038937219f99343f0",
+      "master_blob": "0f41b46d710094acd4049695145b9674eaa52cf1",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 332 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fictional spear museum artifact with leaf-shaped tip engraved with blossoming bough motif, narrow carved wooden shaft and ornate bindings, whole object diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Spear of Melkor",
+      "page_id": 4943,
+      "media_id": 9712,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spear-of-melkor.png",
+      "master_commit": "67561ceb0c59d17536db7e7ee01e0f19b9f1e45f",
+      "master_sha256": "cc7a900eab96e39ec2fb4c3c904e42a5f8e06b9d84b80a996c23740623f988f3",
+      "master_blob": "80120d3b86c5211a6cc1240501ec02d11f514d53",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 547 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fantasy ceremonial spear museum artifact with dark gothic engraving on angular spearhead and austere dark carved shaft, distinct silhouette, entire object diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Spear of Oromë",
+      "page_id": 4934,
+      "media_id": 9714,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spear-of-orome.png",
+      "master_commit": "67561ceb0c59d17536db7e7ee01e0f19b9f1e45f",
+      "master_sha256": "551b66f3abbb6c5575004c824f2128b10e87c7d320c21f62a39ba8eb171a722f",
+      "master_blob": "3c6c0ced8e04ec69d323438407be422f5bb7ca06",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 136 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fantasy antique spear museum object with symmetrical leaf head and etched forest branch motif, curved decorative metal collar and long wooden shaft, entire object diagonally, no people or action."
+      }
+    },
+    {
+      "title": "Trident of Ulmo",
+      "page_id": 4947,
+      "media_id": 9715,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-trident-of-ulmo.png",
+      "master_commit": "67561ceb0c59d17536db7e7ee01e0f19b9f1e45f",
+      "master_sha256": "3d6ccfd24c61c7827585843a736d909471f3d68a27c9a8ef674618076a445483",
+      "master_blob": "e94ce8e8660dda3e364492c367f7e29aa8852a33",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 270 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Original fantasy ceremonial trident museum artifact, three graceful prongs with engraved wave motifs, long wood shaft with spiral ornaments resembling sea shells, entire object diagonally, no people or action."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: Polearms: Scythe 'Avavir' #4956, Spear 'Aiglos' #4939, Spear 'Nimloth' #4944, Spear of Melkor #4943, Spear of Oromë #4934, Trident of Ulmo #4947; verify current TOC order, eligibility and prior holds.",
+  "next_in_order": "Next: Trident of Wrath #4942; reconcile Polearms 35 detail entries and overview (including holds #4933, #4951, #4952); then next eligible Catalog class from live TOC. Preserve all prior holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -32974,17 +33088,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T19:02:34.210Z",
+    "verified_at": "2026-12-26T19:35:21.797Z",
     "pages": [
-      4957,
-      4953,
-      4955,
-      4946,
-      4958,
-      4948
+      4956,
+      4939,
+      4944,
+      4943,
+      4934,
+      4947
     ],
-    "art_commit": "40b08a9a98715dd17ab82139b8b8d2a7fff6918d",
-    "pinned_standards_commit": "2eca0bd8b10ba028eb294a494fa6bd1de270f619",
+    "art_commit": "67561ceb0c59d17536db7e7ee01e0f19b9f1e45f",
+    "pinned_standards_commit": "0a454841e0b0344ee20261b903c332600f4a0977",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
