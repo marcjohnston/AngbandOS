@@ -23718,10 +23718,521 @@
         "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
         "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A single broad rounded fantasy jelly organism, softly lobed fleshy translucent-looking mass with gentle ridged contours and stipple texture, no face, no gore, neutral sepia base to tint later."
       }
+    },
+    {
+      "title": "red mold",
+      "page_id": 3017,
+      "media_id": 9436,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-red-mold.png",
+      "master_commit": "f38656ef57a9750b62cb43745a9bc438360cf01c",
+      "master_sha256": "76d70958d4f26b245c0429fee635362d11cbe3cc9048c0aa0ad9bf32c3b4ba09",
+      "master_blob": "4bc723d764f658de6d99c20adc0020bf728bf1ac",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1529 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Clustered mold growth only; rising heat wisps remain neutral.",
+        "mask_polygons_native": [
+          [
+            [
+              49,
+              762
+            ],
+            [
+              102,
+              629
+            ],
+            [
+              208,
+              531
+            ],
+            [
+              256,
+              445
+            ],
+            [
+              368,
+              381
+            ],
+            [
+              480,
+              419
+            ],
+            [
+              486,
+              347
+            ],
+            [
+              544,
+              288
+            ],
+            [
+              624,
+              272
+            ],
+            [
+              707,
+              312
+            ],
+            [
+              747,
+              299
+            ],
+            [
+              821,
+              278
+            ],
+            [
+              901,
+              283
+            ],
+            [
+              957,
+              355
+            ],
+            [
+              968,
+              419
+            ],
+            [
+              1021,
+              381
+            ],
+            [
+              1069,
+              403
+            ],
+            [
+              1160,
+              397
+            ],
+            [
+              1256,
+              435
+            ],
+            [
+              1328,
+              504
+            ],
+            [
+              1330,
+              581
+            ],
+            [
+              1285,
+              624
+            ],
+            [
+              1381,
+              624
+            ],
+            [
+              1447,
+              667
+            ],
+            [
+              1477,
+              746
+            ],
+            [
+              1450,
+              821
+            ],
+            [
+              1234,
+              904
+            ],
+            [
+              515,
+              928
+            ],
+            [
+              75,
+              858
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 73.0338–225.6688 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 519404,
+        "visible_region_pixels": 577087,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A low dense mound of fantasy mold growth, clustered fungal lobes with a few tiny contained drawn heat-like wisps; no stone ground, neutral base for a later light red tint."
+      }
+    },
+    {
+      "title": "red naga",
+      "page_id": 5490,
+      "media_id": 9438,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-red-naga.png",
+      "master_commit": "f38656ef57a9750b62cb43745a9bc438360cf01c",
+      "master_sha256": "6a11cbe00ff39e28070523bdf3005f9aa46a0c751e5ee76e6fea2ee11eb04d8c",
+      "master_blob": "b02e8ec4537ca3ca847c2e928ee1ca0f6b3a01f4",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 362 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Serpentine scaled lower body only; woman's skin, hair and tunic remain neutral.",
+        "mask_polygons_native": [
+          [
+            [
+              -4,
+              862
+            ],
+            [
+              99,
+              839
+            ],
+            [
+              234,
+              871
+            ],
+            [
+              264,
+              841
+            ],
+            [
+              305,
+              830
+            ],
+            [
+              362,
+              855
+            ],
+            [
+              401,
+              882
+            ],
+            [
+              446,
+              896
+            ],
+            [
+              478,
+              864
+            ],
+            [
+              513,
+              852
+            ],
+            [
+              565,
+              882
+            ],
+            [
+              629,
+              910
+            ],
+            [
+              659,
+              946
+            ],
+            [
+              702,
+              907
+            ],
+            [
+              725,
+              821
+            ],
+            [
+              755,
+              786
+            ],
+            [
+              876,
+              759
+            ],
+            [
+              1038,
+              791
+            ],
+            [
+              1162,
+              882
+            ],
+            [
+              1210,
+              1051
+            ],
+            [
+              1187,
+              1181
+            ],
+            [
+              1091,
+              1250
+            ],
+            [
+              725,
+              1266
+            ],
+            [
+              501,
+              1312
+            ],
+            [
+              145,
+              1309
+            ],
+            [
+              17,
+              1225
+            ],
+            [
+              -11,
+              1083
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 68.8200–211.0338 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 377119,
+        "visible_region_pixels": 419013,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A dignified mythological naga, a fully clothed adult woman's head and torso in modest woven tunic above the large coiling scaly lower body of a serpent. Serpentine body prominent, no weapon, neutral base for a later red tint only on scales."
+      }
+    },
+    {
+      "title": "red worm mass",
+      "page_id": 5420,
+      "media_id": 9440,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-red-worm-mass.png",
+      "master_commit": "f38656ef57a9750b62cb43745a9bc438360cf01c",
+      "master_sha256": "7b596ab05042e405b839e6f2e616b9062932efa50d828a1b7eded105be5a9198",
+      "master_blob": "6fd06623752aca4325426d4759cde3cf2f0aefd6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 313 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Entire isolated worm mass; no unrelated material.",
+        "mask_polygons_native": "Full isolated subject mask (every pixel with alpha > 0).",
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 65.8200–226.6796 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 754038,
+        "visible_region_pixels": 837814,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: A compact naturalist study of a large tangled cluster of long smooth earthworm-like fantasy worms, entire mass isolated, no gore, neutral base for a later red tint."
+      }
+    },
+    {
+      "title": "red-hatted elf",
+      "page_id": 5202,
+      "media_id": 9435,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-red-hatted-elf.png",
+      "master_commit": "f38656ef57a9750b62cb43745a9bc438360cf01c",
+      "master_sha256": "eaaec8f1f43684d4ea73cb613aaeda172ceca0dcadb34397c4582cbd1d645af8",
+      "master_blob": "eeef0e0b8d84435a1ab0d6de5ed184ad34ef29b0",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 309 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Red tint.",
+      "color_exception": {
+        "word": "Red",
+        "swatches": [
+          "#EAD4CE",
+          "#DBBDB3",
+          "#CFA79B",
+          "#BA8F83",
+          "#A8796F",
+          "#936559",
+          "#7C5149",
+          "#653E38",
+          "#503331"
+        ],
+        "scope": "Hat fabric including folded cap and band only; skin, hair, ears and clothing remain neutral.",
+        "mask_polygons_native": [
+          [
+            [
+              264,
+              179
+            ],
+            [
+              283,
+              102
+            ],
+            [
+              323,
+              43
+            ],
+            [
+              373,
+              14
+            ],
+            [
+              440,
+              -5
+            ],
+            [
+              501,
+              19
+            ],
+            [
+              544,
+              59
+            ],
+            [
+              573,
+              97
+            ],
+            [
+              528,
+              99
+            ],
+            [
+              493,
+              105
+            ],
+            [
+              469,
+              118
+            ],
+            [
+              443,
+              134
+            ],
+            [
+              429,
+              158
+            ],
+            [
+              365,
+              169
+            ],
+            [
+              333,
+              200
+            ],
+            [
+              320,
+              238
+            ],
+            [
+              328,
+              267
+            ],
+            [
+              288,
+              278
+            ],
+            [
+              272,
+              243
+            ]
+          ]
+        ],
+        "excluded_polygons_native": [],
+        "source_classifier": "Nonzero alpha; exclude darkest ~10% by source luminance; interval 78.1112–219.2510 stretched across exact tint swatches.",
+        "sample_coverage_pct": 90,
+        "tint_pixels": 30486,
+        "visible_region_pixels": 33874,
+        "alpha_denominator": "Nonzero source pixels in named region after isolated-fleck removal, before padding."
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An adult fantasy elf with pointed ears, merry expression and distinctive large festive cap with folded point, travel tunic and boots, standing with arms relaxed, no drink, neutral base for a later red cap only."
+      }
+    },
+    {
+      "title": "Ren the Unclean",
+      "page_id": 6266,
+      "media_id": 9439,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ren-the-unclean.png",
+      "master_commit": "f38656ef57a9750b62cb43745a9bc438360cf01c",
+      "master_sha256": "40119d34092c2fb196fb584b0199daeeecc73a5efb97ab40d365ea46ec51ed11",
+      "master_blob": "7dee9c749032025d2d0a46ffeec1188ecb2a916c",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 348 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An original ancient supernatural sorcerer-king, tall dignified shadow-faced wraith in elaborate weathered mantle, robes, narrow stylized crown, empty hands, not based on any film adaptation."
+      }
+    },
+    {
+      "title": "ring mimic",
+      "page_id": 5842,
+      "media_id": 9437,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-mimic.png",
+      "master_commit": "f38656ef57a9750b62cb43745a9bc438360cf01c",
+      "master_sha256": "62e7585f9f8cacb31125250261dd3ff11e8bf728849577980259a511f25c013e",
+      "master_blob": "5e4f7f9b3cc754722aea1fe4346c6d17fcbf631f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1288 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband bestiary illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Nonviolent natural resting pose, unarmed, no fight. Clear margins, readable at 220px. Subject: An uncanny small fantasy creature disguised as a discarded metal finger ring; close-up of a ring-shaped organic carapace, subtle tiny eyes and small folded legs hidden under it, no jewels or background."
+      }
     }
   ],
   "updated": "2026-12-26",
-  "next_in_order": "Next: red mold, red naga, red worm mass, red-hatted elf, Ren the Unclean, ring mimic; continue Monsters in current TOC order. Preserve earlier holds.",
+  "next_in_order": "Next: rock lizard, Rogrog the Black Troll, rogue, rot jelly, rotting quylthulg, ruffian; continue Monsters in current TOC order. Preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -23809,17 +24320,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T01:31:50.219Z",
+    "verified_at": "2026-12-26T01:59:58.996Z",
     "pages": [
-      5375,
-      5743,
-      6045,
-      5427,
-      5762,
-      5487
+      3017,
+      5490,
+      5420,
+      5202,
+      6266,
+      5842
     ],
-    "art_commit": "d02c6610709fc6a6a81a23564da813cbf8d189d8",
-    "pinned_standards_commit": "a2960916fee9b62e2a3d4f578e957476daafa872",
+    "art_commit": "f38656ef57a9750b62cb43745a9bc438360cf01c",
+    "pinned_standards_commit": "436332b58c34116c1d68088641e81fdb4f0e7a88",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
