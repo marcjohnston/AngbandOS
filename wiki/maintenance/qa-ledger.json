@@ -673,7 +673,6 @@
         1941,
         1942,
         1949,
-        1950,
         1951,
         1952,
         1962,
@@ -716,7 +715,13 @@
         4062
       ],
       "legacy_published_ids": [],
-      "explicit_approvals": [],
+      "explicit_approvals": [
+        {
+          "id": 1950,
+          "modified_site": "2026-12-26T20:15:47",
+          "status": "publish"
+        }
+      ],
       "published_reconciled_ids": []
     },
     {
