@@ -36702,10 +36702,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A delicate medieval priest's ceremonial chalice with a radiant sun engraved on its bowl, two decorative leaves surrounding its stem and finely etched base, symbolizing divine blessing. No scenery."
       }
+    },
+    {
+      "title": "Bloodlust (Blackguard)",
+      "page_id": 5246,
+      "media_id": 9941,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-deadly-powers-bloodlust.png",
+      "master_commit": "abc162c1607a0863fe61581abf21a5d0dd473bde",
+      "master_sha256": "6687eefaa2e53903b7e920f2dc2e854333cca66be105cdbda52bacc871169c87",
+      "master_blob": "791a6196edcf564517f23c4fe7c6a612ed19e510",
+      "width": 1328,
+      "height": 1253,
+      "alpha": "Removed 2347 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Symbolic medieval fantasy allegory of fierce determination and endurance, a stylized clenched gauntlet holding a heart-shaped stone with a surrounding spiral of energy. No injury, blood, weapon, or fight. Compact emblem."
+      }
+    },
+    {
+      "title": "Brand Ammunition (Ranger)",
+      "page_id": 5229,
+      "media_id": 9942,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-ranger-nature-craft-brand-ammunition.png",
+      "master_commit": "abc162c1607a0863fe61581abf21a5d0dd473bde",
+      "master_sha256": "a0a7e54936ef099cbf490321f57e4dd71490590c27c33e6d28a1e93ae23adb89",
+      "master_blob": "da6583439c0e966d096e4e8053caeb6dc02e53f4",
+      "width": 1246,
+      "height": 1263,
+      "alpha": "Removed 4705 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Fantasy ranger enchantment, a bundle of three small stylized medieval arrow-shaped charms tied with a woven cord, surrounded by tiny abstract flame, snowflake and leaf motifs symbolizing the spell's elemental enchantments. Decorative still life, not a functional weapon diagram."
+      }
+    },
+    {
+      "title": "Call Light (Paladin)",
+      "page_id": 5210,
+      "media_id": 9943,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-novices-handbook-call-light.png",
+      "master_commit": "abc162c1607a0863fe61581abf21a5d0dd473bde",
+      "master_sha256": "ce6a5da229226494c09bd77771ba9a1cc3fbac68d92b60cef2a4900dba0e6ad8",
+      "master_blob": "0391b7aae4b578a0931115b92b2bf7a4d379be50",
+      "width": 1228,
+      "height": 1356,
+      "alpha": "Removed 21051 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval paladin's engraved shield-shaped devotional emblem floating within a compact, delicate halo of radiant sunlight, symbolizing illumination. No fighter or fight."
+      }
+    },
+    {
+      "title": "Call Light (Priest)",
+      "page_id": 5119,
+      "media_id": 9944,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-novices-handbook-call-light.png",
+      "master_commit": "abc162c1607a0863fe61581abf21a5d0dd473bde",
+      "master_sha256": "5d4778db1a8a2d45d9ac119a7eed20c40b062f8384d411fa2f8f19ee106a7399",
+      "master_blob": "e8240c829e04170b577ff69d919f083506c17257",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 6377 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's small open devotional book with delicate rising rays of light forming a fan like a sunburst above it, compact symbolic still life."
+      }
+    },
+    {
+      "title": "Clairvoyance (Paladin)",
+      "page_id": 5215,
+      "media_id": 9945,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-healing-and-sanctuary-clairvoyance.png",
+      "master_commit": "abc162c1607a0863fe61581abf21a5d0dd473bde",
+      "master_sha256": "6cbef4be8937841647765cea00943f1a61f7a0d140b1b3fc9b123fe46116f965",
+      "master_blob": "cbd15d3a98b9fcc353c8c269d1bf5e85f32485c6",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 720 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique parchment dungeon map unrolling beneath an elegant sun-shaped brass compass, its miniature maze and treasure-chest glyphs revealed by a halo. Compact illustration with no words."
+      }
+    },
+    {
+      "title": "Clairvoyance (Priest)",
+      "page_id": 5137,
+      "media_id": 9946,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-healing-and-sanctuary-clairvoyance.png",
+      "master_commit": "abc162c1607a0863fe61581abf21a5d0dd473bde",
+      "master_sha256": "88980153c953f73beb0302b714edb985c49a388209fb70afa2c17d21c4510cce",
+      "master_blob": "71e1d118f9fda09532cf92583ffbd79f6b8222fe",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1512 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's crystal orb atop a carved devotional stand, within the orb a tiny stylized plan of a dungeon's corridors and treasure icons illuminated. A metaphor for seeing a level, not a literal spell component."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Bloodlust (Blackguard) #5246, Brand Ammunition (Ranger) #5229, Call Light (Paladin) #5210, Call Light (Priest) #5119, Clairvoyance (Paladin) #5215, Clairvoyance (Priest) #5137, Command (Necromancer) #5105, Confuse Monster (Druid) #5020, Cover Tracks (Ranger) #5227, Create Arrows (Ranger) #5226, Create Darkness (Necromancer) #5083, Crush (Necromancer) #5088. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Command (Necromancer) #5105, Confuse Monster (Druid) #5020, Cover Tracks (Ranger) #5227, Create Arrows (Ranger) #5226, Create Darkness (Necromancer) #5083, Crush (Necromancer) #5088, Cure Poison (Druid) #5022, Curse (Necromancer) #5106, Dark Spear (Necromancer) #5095, Decoy (Ranger) #5230, Demon Bane (Paladin) #5220, Demon Bane (Priest) #5142. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -36793,17 +36907,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T13:02:20.526Z",
+    "verified_at": "2026-12-27T13:33:57.060Z",
     "pages": [
-      5086,
-      5030,
-      5032,
-      5237,
-      5205,
-      5122
+      5246,
+      5229,
+      5210,
+      5119,
+      5215,
+      5137
     ],
-    "art_commit": "fd1775ca15382adbfc933af633da01a0c983b187",
-    "pinned_standards_commit": "6bb28dd9e7aa9f597210877faa85412f207cb330",
+    "art_commit": "abc162c1607a0863fe61581abf21a5d0dd473bde",
+    "pinned_standards_commit": "ada39a31515320fcf54cfc43ec974cfb68422ea6",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
