@@ -37709,10 +37709,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A paladin's pair of armored hands gently cradling a radiant heart-shaped gemstone within a devotional sunburst, a symbol of magical healing and renewal. No injury or medical procedure."
       }
+    },
+    {
+      "title": "Healing (Priest)",
+      "page_id": 5136,
+      "media_id": 9998,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-healing-and-sanctuary-healing.png",
+      "master_commit": "d906d2f727edead61fdba2ca4d93b8c84bf9faf1",
+      "master_sha256": "8a7d123261f0e6a253338b5723ba5db434404247378c2aa983a8beb837a1c864",
+      "master_blob": "576dfe76d4987b31751306fba9811bff018eae66",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 6900 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's two softly cupped hands holding a glowing lily-shaped devotional emblem, surrounded by a delicate halo and tiny stars, symbolic magical healing and renewal. No injury or medical procedure."
+      }
+    },
+    {
+      "title": "Herbal Curing (Druid)",
+      "page_id": 5038,
+      "media_id": 9999,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-nature-craft-herbal-curing.png",
+      "master_commit": "d906d2f727edead61fdba2ca4d93b8c84bf9faf1",
+      "master_sha256": "9f2f7317a5a56cb2983233fddcce1ac559defe82f94c35c567bd7d44ca62fa6b",
+      "master_blob": "6eeb2b309004680d63770749089b72ead8be1b99",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3652 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate shallow wooden bowl featuring a decorative arrangement of fictional broad leaves, tiny imagined blossoms and a sprig of oak, surrounded by a fantasy magical renewal halo. Symbolic of Druid nature magic, not a real medicinal preparation or recipe."
+      }
+    },
+    {
+      "title": "Herbal Curing (Ranger)",
+      "page_id": 5223,
+      "media_id": 10000,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-ranger-lesser-charms-herbal-curing.png",
+      "master_commit": "d906d2f727edead61fdba2ca4d93b8c84bf9faf1",
+      "master_sha256": "056552903e48e3bc38e41baca6cc91e3436c900819d6e98cee247ce361417342",
+      "master_blob": "2acb0dc444ac1249b8e7387dc0afb95728d558ed",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 3279 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A ranger's small leather herb pouch tied with woven cord and decorated with an embroidered leaf emblem, a few imaginary botanical leaves and magical sparkles beside it. Symbolic fantasy still life, not a real medicinal preparation."
+      }
+    },
+    {
+      "title": "Heroism (Paladin)",
+      "page_id": 5209,
+      "media_id": 10001,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-novices-handbook-heroism.png",
+      "master_commit": "d906d2f727edead61fdba2ca4d93b8c84bf9faf1",
+      "master_sha256": "24e5f1af7d76a93b1110f1e1cae2475c688d31f3a1846bf799977a494661a0bb",
+      "master_blob": "8d1d50e4d43160db1f21845de8de4aaee1dc0bef",
+      "width": 1086,
+      "height": 1448,
+      "alpha": "Removed 174 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An upright medieval heraldic shield bearing a proud lion motif with a radiant sun crest and laurel leaves, symbolizing courage and valor. Decorative isolated object."
+      }
+    },
+    {
+      "title": "Heroism (Priest)",
+      "page_id": 5124,
+      "media_id": 10002,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-novices-handbook-heroism.png",
+      "master_commit": "d906d2f727edead61fdba2ca4d93b8c84bf9faf1",
+      "master_sha256": "cf32674f1dd326f939eef9787a08fb9bd99a4774a06e5d10bc7b61c13f56bbc0",
+      "master_blob": "b66ca3e1d2dfb0ac3a1b1a3d7c792e765d17ad8e",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 874 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's engraved round devotional medallion bearing a rising sun and laurel crown with a central noble lion's face, symbolizing courage and renewed strength. Isolated heraldic art."
+      }
+    },
+    {
+      "title": "Hit and Run (Rogue)",
+      "page_id": 5172,
+      "media_id": 10003,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-arcane-control-hit-and-run.png",
+      "master_commit": "d906d2f727edead61fdba2ca4d93b8c84bf9faf1",
+      "master_sha256": "b4c9d639c60dedc6740b6acd51e776af2b1ae603f43610146c14955444459ef5",
+      "master_blob": "46ed10f761bb6e279ddd54809964af8230b9b43b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4931 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic fantasy rogue's hooded cloak vanishing into a swirling portal of magical starlight near a tiny closed treasure chest icon, pure fictional spell allegory, no real-world theft or evasion techniques, no fight."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Healing (Priest) #5136, Herbal Curing (Druid) #5038, Herbal Curing (Ranger) #5223, Heroism (Paladin) #5209, Heroism (Priest) #5124, Hit and Run (Rogue) #5172, Holy Word (Priest) #5146, Howl of the Damned (Blackguard) #5240, Ice Storm (Druid) #5040, Identify Rune (Mage) #5008, Leap into Battle (Blackguard) #5238, Light of Manwë (Priest) #5144. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Holy Word (Priest) #5146, Howl of the Damned (Blackguard) #5240, Ice Storm (Druid) #5040, Identify Rune (Mage) #5008, Leap into Battle (Blackguard) #5238, Light of Manwë (Priest) #5144, Light Room (Mage) #5000, Lightning Strike (Druid) #5026, Magic Missile (Mage) #4999, Maim Foe (Blackguard) #5241, Mana Bolt (Mage) #5051, Mana Channel (Mage) #5048. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -37800,17 +37914,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T17:35:56.596Z",
+    "verified_at": "2026-12-27T18:07:29.361Z",
     "pages": [
-      5143,
-      5239,
-      5097,
-      5033,
-      5231,
-      5214
+      5136,
+      5038,
+      5223,
+      5209,
+      5124,
+      5172
     ],
-    "art_commit": "2fb2a25ad8e1e8bcd1ba99121c56e0cfc2a7fa8e",
-    "pinned_standards_commit": "526142239104feb0de4634bcb089cd5edbe510d7",
+    "art_commit": "d906d2f727edead61fdba2ca4d93b8c84bf9faf1",
+    "pinned_standards_commit": "bbb1ddfe230fd8832c574ac005384dcf9a984051",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
