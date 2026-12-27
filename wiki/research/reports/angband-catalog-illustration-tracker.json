@@ -35904,10 +35904,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A finely curled scroll depicting a magnifying glass over a small pile of coins and faceted gemstones in a hand-drawn emblem, no hue or lettering."
       }
+    },
+    {
+      "title": "Scroll of Word of Recall",
+      "page_id": 4462,
+      "media_id": 9899,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-word-of-recall.png",
+      "master_commit": "3c624ec5452acb7fc82ab2c12c9965ba16e62dcf",
+      "master_sha256": "17c2e4c7fbf43511a3fa5b4dd1e801d8932c78c36d28a54b3a66529baf7c220b",
+      "master_blob": "ab4658f8dbace22de4cec0231c83368957f4cc7a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 263 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique partially unfurled parchment scroll bearing a finely drawn small medieval town gate and a deep dungeon stair entrance joined by a curved cyclical arrow, symbolizing magical recall. All decorative marks within parchment."
+      }
+    },
+    {
+      "title": "Shadow Books",
+      "page_id": 2681,
+      "media_id": 9900,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-shadow-books.png",
+      "master_commit": "3c624ec5452acb7fc82ab2c12c9965ba16e62dcf",
+      "master_sha256": "3b65fe5c33d49a2c673cc76fcf3452250642ebbaed47e28c3d4f5f0b0d93f2e4",
+      "master_blob": "2ad669215e49c50ca93713367e0bcf2e73d46b59",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 199 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small grouped collection of five distinctive medieval shadow magic tomes, worn leather covers, engraved abstract moon and star emblems, clasp bindings, overlapping upright and horizontal volumes, no lettering."
+      }
+    },
+    {
+      "title": "Corruption of Spirit",
+      "page_id": 3996,
+      "media_id": 9901,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-corruption-of-spirit.png",
+      "master_commit": "3c624ec5452acb7fc82ab2c12c9965ba16e62dcf",
+      "master_sha256": "8def24b27a28b76d76b93391435219fccf601f8ebe1d29c4d89277948f888da7",
+      "master_blob": "bc9e7e345fb24e97d5cd71809b628ab2c589afeb",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 306 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A singular ancient heavy leather-bound book with embossed caustically twisting tendril patterns spiraling toward a small extinguished candle emblem, brass clasps, carefully rendered vellum page edges. No text."
+      }
+    },
+    {
+      "title": "Dark Rituals",
+      "page_id": 3997,
+      "media_id": 9902,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dark-rituals.png",
+      "master_commit": "3c624ec5452acb7fc82ab2c12c9965ba16e62dcf",
+      "master_sha256": "6bc8ef5cfba3326327af10965158d0a3883f191bebaa3256f95f9cb53cf74335",
+      "master_blob": "230c848ff54cccde37ad8a610ee2b31e52dac110",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 263 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One weathered medieval ritual book, half open with abstract concentric circles and geometric patterns on exposed pages, worn leather and plain clasp, no recognizable writing."
+      }
+    },
+    {
+      "title": "Deadly Powers",
+      "page_id": 3998,
+      "media_id": 9903,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-deadly-powers.png",
+      "master_commit": "3c624ec5452acb7fc82ab2c12c9965ba16e62dcf",
+      "master_sha256": "938d2d33f5aeceda462aa55e56b7c013c74840d372bd7a8e45bfa9226caae584",
+      "master_blob": "d0acada98d0fa4d5314af4049fca77a69481046c",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 88 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One closed ancient substantial shadow-magic tome with deeply carved angular ornamental cover, layered engraved sunburst and a dark faceted central stone, reinforced corners, no lettering."
+      }
+    },
+    {
+      "title": "Fear and Torment",
+      "page_id": 3999,
+      "media_id": 9904,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fear-and-torment.png",
+      "master_commit": "3c624ec5452acb7fc82ab2c12c9965ba16e62dcf",
+      "master_sha256": "83ff1a0a4e6eda37d72154b3ef72b8643921482bdc854cbd739da3a2651d4417",
+      "master_blob": "ebda471c900e2f9b7fdadd77b3824d780860e4b4",
+      "width": 1266,
+      "height": 1314,
+      "alpha": "Removed 142 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One antique worn leather book with an embossed ornate maze-like eye emblem and angular vine motifs on the cover, tarnished clasps, strong contrast and defined page edges. No lettering."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next: final Scroll of Word of Recall #4462, reconcile all 39 scroll details and overview #1865, then Shadow Books #2681 and child articles in live TOC order. Preserve all previous holds. Scroll detail asset names use scroll-of- prefix. Attach computer before generation.",
+  "next_in_order": "Next: final Shadow Book Into the Shadows #3995, reconcile five details and overview #2681; then Shields #2672 in live TOC order. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -35995,17 +36109,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T09:35:21.280Z",
+    "verified_at": "2026-12-27T10:06:21.995Z",
     "pages": [
-      4454,
-      4450,
-      4442,
-      4441,
-      4474,
-      4446
+      4462,
+      2681,
+      3996,
+      3997,
+      3998,
+      3999
     ],
-    "art_commit": "0a575b017b4fe1d5a9bf92ec146facb668b6f1a8",
-    "pinned_standards_commit": "166c34c8e952934bf1ec93197f625d82e39610f7",
+    "art_commit": "3c624ec5452acb7fc82ab2c12c9965ba16e62dcf",
+    "pinned_standards_commit": "6fd03feeaddd2de7b6a1c5c620912952c97d6fb3",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -36362,5 +36476,17 @@
     ],
     "unaccounted": [],
     "toc_links_verified": 25
+  },
+  "category_reconciliation": {
+    "1865": {
+      "title": "Scrolls",
+      "checked_at": "2026-12-27T10:06:21.994Z",
+      "details": 39,
+      "verified": 39,
+      "overview_media": 9860,
+      "holds": [],
+      "mismatches": [],
+      "linked": 39
+    }
   }
 }
