@@ -36588,10 +36588,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique round wizard's medallion engraved with several repeating abstract geometric glyph shapes that gradually disappear into concentric rings; original shapes not actual writing, distinct design with carved rim, symbolizing a fantasy creature banishment spell."
       }
+    },
+    {
+      "title": "Bat Form (Necromancer)",
+      "page_id": 5086,
+      "media_id": 9935,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-into-the-shadows-bat-form.png",
+      "master_commit": "fd1775ca15382adbfc933af633da01a0c983b187",
+      "master_sha256": "533ceb5d00a9c9e475717e8ef3f74760cd0cdb2e9d5ec2b042209cefb82d6569",
+      "master_blob": "b82815145d3482e7194e2d9ae1bb24af6216cfe6",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 8890 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single bat with extended wings in peaceful natural gliding posture, with an ornamental crescent-shaped arc behind its wings made of delicate engraved stone, suggesting a magical transformation. Clear anatomical detail."
+      }
+    },
+    {
+      "title": "Bear Form (Druid)",
+      "page_id": 5030,
+      "media_id": 9936,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-creature-dominion-bear-form.png",
+      "master_commit": "fd1775ca15382adbfc933af633da01a0c983b187",
+      "master_sha256": "69db6e5ba9ac485fe526310772298cc79b89d10a998d810876c25827a0cbaa19",
+      "master_blob": "b328b2f3ea409648f397f0ecb48bf14e49a74de2",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1945 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A powerfully built bear standing on four legs calmly, in a natural relaxed pose, with a tiny decorative interlaced leaf circle behind its silhouette, representing a druid's transformation. No fight or person."
+      }
+    },
+    {
+      "title": "Become Pukel-man (Druid)",
+      "page_id": 5032,
+      "media_id": 9937,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-creature-dominion-become-pukel-man.png",
+      "master_commit": "fd1775ca15382adbfc933af633da01a0c983b187",
+      "master_sha256": "18ec4c7eb80fd38372af16e52dc2b8feede76286ec7d643d8c8e03cc8a3b9735",
+      "master_blob": "096110e8048b51f35b0aaf8a762128bdc75a487b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1136 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single ancient weathered fantasy stone statue of a sturdy stocky humanoid with folded arms standing on a small rough stone base, chiselled face, cracked stone, moss depicted through pencil texture only. Entire statue visible, original design."
+      }
+    },
+    {
+      "title": "Berserk Strength (Blackguard)",
+      "page_id": 5237,
+      "media_id": 9938,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-into-the-shadows-berserk-strength.png",
+      "master_commit": "fd1775ca15382adbfc933af633da01a0c983b187",
+      "master_sha256": "2b811efd01f64af748fbb6630e95d73afa1706279ca17fdc049ba9d932fec0cd",
+      "master_blob": "80a4185827f1132ca12fa978b900061a15ab8496",
+      "width": 1410,
+      "height": 1181,
+      "alpha": "Removed 761 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic fantasy strength study: a heavy ornate metal gauntlet resting on a stone plinth, clenched but unoccupied, intricately engraved angular rays on the plinth suggesting supernatural resolve. No violence."
+      }
+    },
+    {
+      "title": "Bless (Paladin)",
+      "page_id": 5205,
+      "media_id": 9939,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-novices-handbook-bless.png",
+      "master_commit": "fd1775ca15382adbfc933af633da01a0c983b187",
+      "master_sha256": "1ce50d57054f42bb7b18a30aeb62ba5deec70fb43b4992ac2364f9c587b1c268",
+      "master_blob": "2e5a9fb7e6291b14ce80914373ab1e66dffc1d82",
+      "width": 1084,
+      "height": 1451,
+      "alpha": "Removed 562 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval paladin's ornate shield-shaped devotional pendant with a radiant sunburst surrounded by interlaced decorative rays, suspended from a short chain, symbolizing a blessing of armor and accuracy."
+      }
+    },
+    {
+      "title": "Bless (Priest)",
+      "page_id": 5122,
+      "media_id": 9940,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-novices-handbook-bless.png",
+      "master_commit": "fd1775ca15382adbfc933af633da01a0c983b187",
+      "master_sha256": "80ffe2006861e430e30cfaa817055e26b852692272d900a30d8569fce0cdc629",
+      "master_blob": "073a4cf1c292e0b80bf9a3b96ce7666b937c24b9",
+      "width": 1096,
+      "height": 1436,
+      "alpha": "Removed 491 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A delicate medieval priest's ceremonial chalice with a radiant sun engraved on its bowl, two decorative leaves surrounding its stem and finely etched base, symbolizing divine blessing. No scenery."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Bat Form (Necromancer) #5086, Bear Form (Druid) #5030, Become Pukel-man (Druid) #5032, Berserk Strength (Blackguard) #5237, Bless (Paladin) #5205, Bless (Priest) #5122, Bloodlust (Blackguard) #5246, Brand Ammunition (Ranger) #5229, Call Light (Paladin) #5210, Call Light (Priest) #5119, Clairvoyance (Paladin) #5215, Clairvoyance (Priest) #5137. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Bloodlust (Blackguard) #5246, Brand Ammunition (Ranger) #5229, Call Light (Paladin) #5210, Call Light (Priest) #5119, Clairvoyance (Paladin) #5215, Clairvoyance (Priest) #5137, Command (Necromancer) #5105, Confuse Monster (Druid) #5020, Cover Tracks (Ranger) #5227, Create Arrows (Ranger) #5226, Create Darkness (Necromancer) #5083, Crush (Necromancer) #5088. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -36679,17 +36793,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T12:35:38.422Z",
+    "verified_at": "2026-12-27T13:02:20.526Z",
     "pages": [
-      1891,
-      5009,
-      5096,
-      5145,
-      5098,
-      5069
+      5086,
+      5030,
+      5032,
+      5237,
+      5205,
+      5122
     ],
-    "art_commit": "52c92365f8c84f18f892b010f0dff2c9849c7725",
-    "pinned_standards_commit": "d672c746afbe7304e08b66fc2c976ff303fe6732",
+    "art_commit": "fd1775ca15382adbfc933af633da01a0c983b187",
+    "pinned_standards_commit": "6bb28dd9e7aa9f597210877faa85412f207cb330",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
