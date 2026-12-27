@@ -38393,10 +38393,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A carved fantasy medallion featuring two facing stylized mythical creature head silhouettes, joined by an arc of tiny stars; below, miniature dungeon corridor shapes etched into the ornament. Symbolic supernatural awareness, no real people or mind-reading technology."
       }
+    },
+    {
+      "title": "Recharging (Mage)",
+      "page_id": 5004,
+      "media_id": 10034,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-attacks-and-knowledge-recharging.png",
+      "master_commit": "e6fe6311cad6e054a8748b85bc56b0a3c5cb2292",
+      "master_sha256": "4142dc51e16e36539b22faba914c48801b5d693bef133961d3f831ed94a947bc",
+      "master_blob": "0e8c5cfb311297b629e0e660db04dd14cdf785d1",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 11758 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate fantasy wand and a glowing crystal on a small arcane stand, joined by a flowing ribbon of starry magic, symbolizing recharging magical energy. Isolated magical still life, no real electrical equipment."
+      }
+    },
+    {
+      "title": "Recharging (Rogue)",
+      "page_id": 5165,
+      "media_id": 10035,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-first-spells-recharging.png",
+      "master_commit": "e6fe6311cad6e054a8748b85bc56b0a3c5cb2292",
+      "master_sha256": "4273e637a8297e3eabf41285260a83a63a93b8339ca5bafd0e2338049355ee1e",
+      "master_blob": "9b43ead6617f86e039fbdaf3b8dc5d057c16b288",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1970 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A carved wooden fantasy staff topped by a small gem, with a compact magical spiral of energy entering the gem, symbolic restoration of stored magic. Isolated still life."
+      }
+    },
+    {
+      "title": "Relentless Taunting (Blackguard)",
+      "page_id": 5243,
+      "media_id": 10036,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-fear-and-torment-relentless-taunting.png",
+      "master_commit": "e6fe6311cad6e054a8748b85bc56b0a3c5cb2292",
+      "master_sha256": "d8941973f2be534795cdee0670ed4626b7b3481b4fec9543388489e35c31f503",
+      "master_blob": "593454c2b2f9a3efded294ad84a93b501622bbd6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3695 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval heraldic theatrical mask with raised eyebrow and exaggerated mischievous grin, surrounded by curling ornamental sound-wave ribbons. Symbolic fantasy taunt, no real person or fight."
+      }
+    },
+    {
+      "title": "Remove Curse (Paladin)",
+      "page_id": 5208,
+      "media_id": 10037,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-healing-and-sanctuary-remove-curse.png",
+      "master_commit": "e6fe6311cad6e054a8748b85bc56b0a3c5cb2292",
+      "master_sha256": "ae2a590705bcad8c56afb9ca74b87a781c51a4851d7877c42240f8f43437f783",
+      "master_blob": "6a2072196d9ad20ba538969d74bb87d6e3b9c532",
+      "width": 1182,
+      "height": 1408,
+      "alpha": "Removed 2960 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy heraldic shield with a small shadowy spiral motif dissolving into radiant stars under a sun-shaped devotional emblem. Symbolic magical purification, no people or combat."
+      }
+    },
+    {
+      "title": "Remove Curse (Priest)",
+      "page_id": 5134,
+      "media_id": 10038,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-cleansing-power-remove-curse.png",
+      "master_commit": "e6fe6311cad6e054a8748b85bc56b0a3c5cb2292",
+      "master_sha256": "fb3299e37d725e57ae06db28f77f491569ea0192aaf8f5f1d1cecc56b34d844e",
+      "master_blob": "5816bb245ee7704fee1a52c16066e0f70a77e54e",
+      "width": 1266,
+      "height": 1314,
+      "alpha": "Removed 4965 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate ring on a small carved devotional pedestal, with delicate ribbons of shadow lifting away into glimmering starlight. Symbolic fantasy removal of a magical affliction, no ritual instructions."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Recharging (Mage) #5004, Recharging (Rogue) #5165, Relentless Taunting (Blackguard) #5243, Remembrance (Priest) #5129, Remove Curse (Paladin) #5208, Remove Curse (Priest) #5134, Remove Hunger (Druid) #5016, Remove Hunger (Ranger) #5221, Resist Poison (Druid) #5024, Resist Poison (Ranger) #5224, Resistance (Mage) #5047, Restoration (Priest) #5138. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Remove Hunger (Druid) #5016, Remove Hunger (Ranger) #5221, Resist Poison (Druid) #5024, Resist Poison (Ranger) #5224, Resistance (Mage) #5047, Restoration (Priest) #5138, Reveal Monsters (Mage) #5011, Reveal Monsters (Rogue) #5168, Revitalize (Druid) #5035, Rift (Druid) #5034, River of Lightning (Druid) #5039, Seek Battle (Blackguard) #5234. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -38484,17 +38579,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T20:36:23.277Z",
+    "verified_at": "2026-12-27T21:04:33.489Z",
     "pages": [
-      5104,
-      5211,
-      5133,
-      5245,
-      5036,
-      5084
+      5004,
+      5165,
+      5243,
+      5208,
+      5134
     ],
-    "art_commit": "63b88e3c5a0f3782c6ec01d1d6704bcb2e8e2bcd",
-    "pinned_standards_commit": "21e002bbfcb302c4e1f623d61e1e6df78211d26e",
+    "art_commit": "e6fe6311cad6e054a8748b85bc56b0a3c5cb2292",
+    "pinned_standards_commit": "268ee296f16de84bcfc9dcf06ad977190932792b",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -38559,6 +38653,11 @@
       "title": "Curse (Necromancer)",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-27T14:35:29.783Z"
+    },
+    "5129": {
+      "title": "Remembrance (Priest)",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-27T21:04:33.483Z"
     },
     "5398": {
       "title": "tamer",
