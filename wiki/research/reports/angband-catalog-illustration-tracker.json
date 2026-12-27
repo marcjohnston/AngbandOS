@@ -38830,10 +38830,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A hooded medieval fantasy traveler emerging through a narrow arch of shadow, with a faint duplicate silhouette disappearing in a smaller distant stone arch, symbolic of teleportation via shadows, no violence or injuries."
       }
+    },
+    {
+      "title": "Shatter Stone (Blackguard)",
+      "page_id": 5235,
+      "media_id": 10058,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-into-the-shadows-shatter-stone.png",
+      "master_commit": "ee2cbea672e74c2e4b948d57d7cd68d4672fd6b9",
+      "master_sha256": "2d14f6e7b12be2c84c392d1fdb6c6423e90227778af613395cd2e2c51cd92d34",
+      "master_blob": "1d6bf481dfdf409548b6b3f99bab337b232d9cf6",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1089 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact medieval dungeon wall segment with three stone blocks magically separating into floating fragments around a narrow opening, a fantasy spell allegory of removing stone barriers, no people or weapons."
+      }
+    },
+    {
+      "title": "Shock Wave (Mage)",
+      "page_id": 5070,
+      "media_id": 10059,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-wizards-tome-of-power-shock-wave.png",
+      "master_commit": "ee2cbea672e74c2e4b948d57d7cd68d4672fd6b9",
+      "master_sha256": "68a8f89e0128396dac8d744559ec2ea80bd3ad0223c29570b3c01011495d8095",
+      "master_blob": "b0d8cc7ff5c9c8fbd538b9efcfc478ad0f34bd70",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1137 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate suspended medieval bell surrounded by concentric sphere-like ripples engraved in delicate pencil, symbolizing a magical sphere of sound spreading in the air, no people."
+      }
+    },
+    {
+      "title": "Single Combat (Paladin)",
+      "page_id": 5217,
+      "media_id": 10060,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-battle-blessings-single-combat.png",
+      "master_commit": "ee2cbea672e74c2e4b948d57d7cd68d4672fd6b9",
+      "master_sha256": "2f90148319c7447fadf14632a6797758842a5834a56a0189794cd85d54d8d8de",
+      "master_blob": "c3069ea4c7e1fcf324631baf0c2805544d8e5890",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 496 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An isometric miniature of a circular medieval stone arena with two empty entrances, a faint symbolic human knight token and a fantastical creature token facing inward on opposite sides of the floor, no violence or action; a symbolic illustration of an isolated arena."
+      }
+    },
+    {
+      "title": "Slow Monster (Druid)",
+      "page_id": 5018,
+      "media_id": 10061,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-lesser-charms-slow-monster.png",
+      "master_commit": "ee2cbea672e74c2e4b948d57d7cd68d4672fd6b9",
+      "master_sha256": "807a84ef863f4239e83d8680259eef82dd3b5033656112c91bd3ad435c899042",
+      "master_blob": "969918463dc0ec28ded93480b2eaa455477d772c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 705 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A sleepy looking fantastical reptile walking slowly beside a leaf-entwined hourglass, symbolic of magically slowed creatures, relaxed nonviolent natural pose."
+      }
+    },
+    {
+      "title": "Smite Evil (Paladin)",
+      "page_id": 5216,
+      "media_id": 10062,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-battle-blessings-smite-evil.png",
+      "master_commit": "ee2cbea672e74c2e4b948d57d7cd68d4672fd6b9",
+      "master_sha256": "ae75026a275107b926379f5bf7d1f8886f246bec4f4efc45b3f79e228535f99a",
+      "master_blob": "9f02990c4391f713d0ec9d26d74b82a21831b559",
+      "width": 1265,
+      "height": 1316,
+      "alpha": "Removed 809 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate devotional sunburst emblem with an embossed knight's shield and little leaf motifs, a symbolic medieval heraldic representation of a paladin's temporary divine combat blessing, no action, no people."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Shatter Stone (Blackguard) #5235, Shock Wave (Mage) #5070, Single Combat (Paladin) #5217, Sleep Evil (Necromancer) #5089, Slow Monster (Druid) #5018, Smite Evil (Paladin) #5216, Smite Evil (Priest) #5139, Spear of Light (Priest) #5127, Spear of Oromë (Priest) #5147, Stinking Cloud (Druid) #5019, Storm of Darkness (Necromancer) #5102, Tap Magical Energy (Mage) #5046. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Sleep Evil (Necromancer) #5089, Smite Evil (Priest) #5139, Spear of Light (Priest) #5127, Spear of Oromë (Priest) #5147, Stinking Cloud (Druid) #5019, Storm of Darkness (Necromancer) #5102, Tap Magical Energy (Mage) #5046, Tap Unlife (Necromancer) #5085, Teleport Level (Mage) #5050, Teleport Level (Rogue) #5169, Teleport Other (Mage) #5014, Teleport Other (Rogue) #5170. Sleep Evil requires a letter-free visual revision (quality rejection only). Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -38921,17 +39016,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T22:33:53.492Z",
+    "verified_at": "2026-12-27T23:02:22.090Z",
     "pages": [
-      5082,
-      5212,
-      5125,
-      5025,
-      5228,
-      5087
+      5235,
+      5070,
+      5217,
+      5018,
+      5216
     ],
-    "art_commit": "7e86ceb1ef33b198f43fcf171a7f5b2b9ee1f202",
-    "pinned_standards_commit": "e695dbb957fb5ee0ee4ee54960d2e7a2e731de56",
+    "art_commit": "ee2cbea672e74c2e4b948d57d7cd68d4672fd6b9",
+    "pinned_standards_commit": "168fb40e061f75545c865662ec8cd9b9c3bf8c20",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -39173,6 +39267,11 @@
       "next": "None.",
       "resolved": "2026-12-27T05:32:52.312Z",
       "result": "Fresh original passed both visual proofs with clean transparency; archived and installed media 9846."
+    },
+    "5089": {
+      "title": "Sleep Evil (Necromancer)",
+      "reason": "Generated image contains Z lettering outside the subject; rejected in visual inspection. No master archived or featured media assigned. New distinct letter-free draft in next batch.",
+      "checked": "2026-12-27T23:02:22.082Z"
     }
   },
   "delivery_failures": {
