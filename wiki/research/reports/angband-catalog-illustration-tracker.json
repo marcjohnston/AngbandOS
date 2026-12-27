@@ -33776,10 +33776,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A tall elegant medieval glass flask with cork, finely etched wide-open eye inside radiant engraved geometric ornament, suggesting magical sight. Single fantasy potion bottle."
       }
+    },
+    {
+      "title": "Potion of Wisdom",
+      "page_id": 4347,
+      "media_id": 9770,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-potion-of-wisdom.png",
+      "master_commit": "27b747807a0bd80d210accfd0bfd93cf28be6dde",
+      "master_sha256": "c88d937a94e1a994878d0c527a214910dfe36bc229d588489d86c4692bce6abe",
+      "master_blob": "2afc726a1cd9cb81146e698804c3c09db386f916",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 376 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A dignified ancient glass flask with rounded tall body, cork, and ornate engraved owl perched on a small branch medallion, representing wisdom. Single fantasy potion bottle."
+      }
+    },
+    {
+      "title": "Morgoth",
+      "page_id": 6354,
+      "media_id": 9771,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quest-morgoth.png",
+      "master_commit": "27b747807a0bd80d210accfd0bfd93cf28be6dde",
+      "master_sha256": "05049c98d16758e48fe2f83f3bea259f2175f5082f38e0f00b11037c3bcb7101",
+      "master_blob": "76804850a6a8583892afa3e896c46d49001386bd",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 631 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic original medieval fantasy dungeon quest emblem: a pair of heavy ancient stone steps leading out of a deep cavern doorway, above which is a tiny engraved three-pronged broken crown motif. No figures, no combat, no lettering. Compact architectural study with defined silhouette."
+      }
+    },
+    {
+      "title": "Sauron",
+      "page_id": 6357,
+      "media_id": 9772,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quest-sauron.png",
+      "master_commit": "27b747807a0bd80d210accfd0bfd93cf28be6dde",
+      "master_sha256": "51c6fb52dd3f62cce7c858c7253c2d3d2012f7f6f08b9dd7b988d26f97001ab4",
+      "master_blob": "ad9c7e8ead7a2c4dec7277323d37a27ea422d2a2",
+      "width": 1320,
+      "height": 1261,
+      "alpha": "Removed 516 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic original fantasy dungeon quest emblem: a carved heavy stone arch with a flight of stairs leading to an ominous dark threshold, a small circular sunburst medallion centered above the arch. No figures, weapons, lettering or combat. Entire architectural miniature isolated."
+      }
+    },
+    {
+      "title": "Races",
+      "page_id": 1805,
+      "media_id": 9773,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-races.png",
+      "master_commit": "27b747807a0bd80d210accfd0bfd93cf28be6dde",
+      "master_sha256": "80251ad1c64283dc2acc8b66a2352949bd1cf4ecf8b9aab55fb601121fd4ffba",
+      "master_blob": "4c14dfd3f6a320fa08984f9a61a1470361fc792e",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 570 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact Renaissance-style group study of four original adult medieval fantasy adventurers of varied peoples and stature: tall human, slender pointed-ear elf, stout bearded dwarf, and a shorter adult halfling, full figures standing naturally next to one another, in simple travel clothes and cloaks. All fully clothed, relaxed, unarmed. Entire group isolated, no background."
+      }
+    },
+    {
+      "title": "Dunadan",
+      "page_id": 6344,
+      "media_id": 9774,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-dunadan.png",
+      "master_commit": "27b747807a0bd80d210accfd0bfd93cf28be6dde",
+      "master_sha256": "e170b93db6fe351467b90902b56ebce78b9a0bdc39352bdea6573df7491d15cd",
+      "master_blob": "b7d0c95fe4211c21ee4e4cf4dc7522ce12afaf9b",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 478 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult human-like tall medieval fantasy traveler with long dark uncolored hair, weathered cloak, simple tunic and sturdy boots, tall robust build, quietly standing in dignified neutral pose, full-body character study, unarmed, no combat."
+      }
     }
   ],
-  "updated": "2026-12-26",
-  "next_in_order": "Next: Potion of Wisdom #4347, reconcile Potions #1861, then check actual TOC for Quests #1772 and Races #1805. Attach computer before image generation; preserve earlier holds.",
+  "updated": "2026-12-27",
+  "next_in_order": "Next: Quests overview #1772 visual quality revision (no creature illustrations), then Races Dwarf #6343, Elf #6336, Gnome #6342, Half-Elf #6338, Half-Orc #6346. Attach computer before image generation; preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33867,17 +33962,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-26T23:33:07.852Z",
+    "verified_at": "2026-12-27T00:04:42.563Z",
     "pages": [
-      4379,
-      4365,
-      4344,
-      4382,
-      4362,
-      4373
+      4347,
+      6354,
+      6357,
+      1805,
+      6344
     ],
-    "art_commit": "db1f9fba6be565694f5858e683ab9dc71f30516b",
-    "pinned_standards_commit": "855a9ef35cd159d05674964035076a2b48ab2b8e",
+    "art_commit": "27b747807a0bd80d210accfd0bfd93cf28be6dde",
+    "pinned_standards_commit": "6f47fa9f53b84e6da20b3ec1d5bb818b6141e3a3",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -34059,6 +34153,11 @@
     "unverified": []
   },
   "quality_review": {
+    "1772": {
+      "title": "Quests",
+      "reason": "The generated ledger included a dragon medallion, incorrectly suggesting a separate dragon quest. Visual quality rejected, not moderation; no archive or upload. Revise with two blank entries and no creatures.",
+      "last_checked": "2026-12-27T00:04:42.563Z"
+    },
     "4354": {
       "title": "Potion of Cure Critical Wounds",
       "reason": "First artwork passed technical validation but depicted modern adhesive bandages; rejected on medieval fantasy visual standard before archival or installation. Next run use original ornate bottle with medieval botanical or cloth-wrap ornament instead. This is a visual-quality revision, not a moderation hold.",
@@ -34109,5 +34208,18 @@
       4372
     ],
     "verified_count": 905
+  },
+  "potions_reconciliation": {
+    "checked_at": "2026-12-27T00:04:42.563Z",
+    "overview": {
+      "page_id": 1861,
+      "media_id": 9721
+    },
+    "details": 41,
+    "verified": 40,
+    "holds": [
+      4343
+    ],
+    "mismatches": []
   }
 }
