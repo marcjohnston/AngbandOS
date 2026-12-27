@@ -38051,10 +38051,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval hourglass with delicate streams of magic flowing through its waist instead of sand, framed by an arcane crescent and tiny stars, symbolizing faster spellcasting. Compact isolated still life."
       }
+    },
+    {
+      "title": "Mana Storm (Mage)",
+      "page_id": 5066,
+      "media_id": 10016,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-wizards-tome-of-power-mana-storm.png",
+      "master_commit": "6f4ea66a26e7b03e9b38092c98398b0831144994",
+      "master_sha256": "6b2eb178a814839edabe91feaff130c0dd59ae2b68783129034c680b634aa39e",
+      "master_blob": "8c5ffc37e0e131c1b7221ee83abddba67bd14acc",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 909 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact spherical vortex of arcane energy, composed of tightly woven spiraling ribbons of light around a brilliant star-shaped core and a few small celestial glyphs. Original symbolic fantasy spell emblem, no real-world technology or equipment."
+      }
+    },
+    {
+      "title": "Mass Banishment (Mage)",
+      "page_id": 5067,
+      "media_id": 10017,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-wizards-tome-of-power-mass-banishment.png",
+      "master_commit": "6f4ea66a26e7b03e9b38092c98398b0831144994",
+      "master_sha256": "2574d3f82374f8e7c928938e8fb01b95344c01eb59234f63fe8663b5812bece3",
+      "master_blob": "7afbb8910dbdc500dd337f089e06d4cfb55db797",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 21470 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate circular fantasy portal drawn as an antique engraved emblem; several miniature mythical creature silhouettes dissolve into stars around its rim, representing magical banishment. No real people, injuries or battle."
+      }
+    },
+    {
+      "title": "Mass Sleep (Druid)",
+      "page_id": 5028,
+      "media_id": 10018,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-creature-dominion-mass-sleep.png",
+      "master_commit": "6f4ea66a26e7b03e9b38092c98398b0831144994",
+      "master_sha256": "5558f3295e91109bac4a04b6ec8f1c2bf5b653a19bbd602abf6a119da8e2360c",
+      "master_blob": "7503a605d737bd4635fa075aca9b0e9645781c95",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 1428 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Three peaceful woodland creatures, a rabbit, a fox and an owl, curled or perched asleep together beneath an elegant crescent moon-shaped oak-leaf ornament. Compact isolated magical nature vignette, no scenery or text."
+      }
+    },
+    {
+      "title": "Meteor Swarm (Druid)",
+      "page_id": 5037,
+      "media_id": 10019,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-wild-forces-meteor-swarm.png",
+      "master_commit": "6f4ea66a26e7b03e9b38092c98398b0831144994",
+      "master_sha256": "8ae002e994a8533e21ebffb64a0950a5a55ca070c9e370cc8561754378c9567a",
+      "master_blob": "564e3804837561e83d9902c829ba1e9f32433ab4",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 23842 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A decorative astronomical fantasia of four small natural meteors with trailing ribbons of light, grouped in an elegant sweeping diagonal cluster and surrounded by tiny oak-leaf motifs. No impact or targets, no structures or people."
+      }
+    },
+    {
+      "title": "Minor Healing (Paladin)",
+      "page_id": 5207,
+      "media_id": 10020,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-novices-handbook-minor-healing.png",
+      "master_commit": "6f4ea66a26e7b03e9b38092c98398b0831144994",
+      "master_sha256": "19849c93d3a73cdcdcedf0f0138590ed5ecd4f9b40f3b6c8674deaf8ef24cb9d",
+      "master_blob": "13b0a0112c1f392bf781a5e5086d2f255b30c623",
+      "width": 1269,
+      "height": 1240,
+      "alpha": "Removed 1077 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small radiant heart-shaped gemstone embedded in a finely carved shield emblem with two simple laurel sprigs, symbolizing the paladin's restorative prayer. Decorative isolated still life, no injury."
+      }
+    },
+    {
+      "title": "Minor Healing (Priest)",
+      "page_id": 5123,
+      "media_id": 10021,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-novices-handbook-minor-healing.png",
+      "master_commit": "6f4ea66a26e7b03e9b38092c98398b0831144994",
+      "master_sha256": "f657920f18a91811c4e2c3487c8dda5fb7620123a3ca41d0067f506029046701",
+      "master_blob": "6a3953deab03bbf1684f6509f32a0c0b17077260",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 7298 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small open devotional book with a single luminous lily blossom and thin rays above it, symbolizing the Priest's Minor Healing prayer. No words, injury or medical procedure."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Mana Storm (Mage) #5066, Mass Banishment (Mage) #5067, Mass Sleep (Druid) #5028, Meteor Swarm (Druid) #5037, Minor Healing (Paladin) #5207, Minor Healing (Priest) #5123, Nether Bolt (Necromancer) #5081, Object Detection (Rogue) #5167, Orb of Draining (Priest) #5121, Phase Door (Mage) #5002, Phase Door (Rogue) #5166, Portal (Priest) #5130. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Nether Bolt (Necromancer) #5081, Object Detection (Rogue) #5167, Orb of Draining (Priest) #5121, Phase Door (Mage) #5002, Phase Door (Rogue) #5166, Portal (Priest) #5130, Power Sacrifice (Necromancer) #5104, Protection from Evil (Paladin) #5211, Protection from Evil (Priest) #5133, Quake (Blackguard) #5245, Rapid Regeneration (Druid) #5036, Read Minds (Necromancer) #5084. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -38142,17 +38256,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T19:03:06.199Z",
+    "verified_at": "2026-12-27T19:36:09.636Z",
     "pages": [
-      5000,
-      5026,
-      4999,
-      5241,
-      5051,
-      5048
+      5066,
+      5067,
+      5028,
+      5037,
+      5207,
+      5123
     ],
-    "art_commit": "fde88a100c5aaa0bf7c9497ad563e16f0f0dbf76",
-    "pinned_standards_commit": "43ca48eb90a9f703bcb2a550a2912fb34ce6f0cd",
+    "art_commit": "6f4ea66a26e7b03e9b38092c98398b0831144994",
+    "pinned_standards_commit": "16f295087c5b1b7ebbda79d53d54bec75a686688",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
