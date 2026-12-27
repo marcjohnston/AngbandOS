@@ -36816,10 +36816,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's crystal orb atop a carved devotional stand, within the orb a tiny stylized plan of a dungeon's corridors and treasure icons illuminated. A metaphor for seeing a level, not a literal spell component."
       }
+    },
+    {
+      "title": "Command (Necromancer)",
+      "page_id": 5105,
+      "media_id": 9947,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-corruption-of-spirit-command.png",
+      "master_commit": "81581780c66320f6412c8a8803271110bf928296",
+      "master_sha256": "077c92a017e334f6806175bd08116c2031049c25671f8a8c13af6c9ab3ba1790",
+      "master_blob": "8fd7456e358e52403478ce9debd0a87a3f6a84cc",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 3361 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Symbolic fantasy allegory of the Necromancer spell Command: ornate miniature marionette of a mythical gargoyle with delicate strings suspended beneath a carved mystical hand-shaped emblem. Nonviolent, no real person, no fight; a compact medieval decorative vignette."
+      }
+    },
+    {
+      "title": "Confuse Monster (Druid)",
+      "page_id": 5020,
+      "media_id": 9948,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-lesser-charms-confuse-monster.png",
+      "master_commit": "81581780c66320f6412c8a8803271110bf928296",
+      "master_sha256": "0001374d9606f3a23c6514db5074c5537b8498fc1cdbf0aa1cbad11594a957ba",
+      "master_blob": "3460252ccd8ddd910aea9cd4c59c4c278295c73b",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 3568 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Fantasy druid's confusion spell represented by a small peaceful woodland badger with head cocked in puzzlement, surrounded by a stylized spiral of intertwined leaves and tiny stars. Nonviolent natural pose, unarmed, no fight."
+      }
+    },
+    {
+      "title": "Cover Tracks (Ranger)",
+      "page_id": 5227,
+      "media_id": 9949,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-ranger-nature-craft-cover-tracks.png",
+      "master_commit": "81581780c66320f6412c8a8803271110bf928296",
+      "master_sha256": "fca023d323f4766e03a85d84162c96f6a4e96850243c964d67a46b8bc6922b52",
+      "master_blob": "2239555b6109e88296128413eb1aabd634fb82d8",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 1764 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Ranger spell Cover Tracks: small medieval leather boot stepping along a short strip of stones, a swirl of woodland leaves representing a scent trail vanishing behind it. Isolated symbolic vignette; no landscape background."
+      }
+    },
+    {
+      "title": "Create Arrows (Ranger)",
+      "page_id": 5226,
+      "media_id": 9950,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-ranger-nature-craft-create-arrows.png",
+      "master_commit": "81581780c66320f6412c8a8803271110bf928296",
+      "master_sha256": "5fa9bec4e4207a253c7a3b3d76559c1232d1ed00e91fbd7ceb353c6b294ba01a",
+      "master_blob": "340c8fbd54d38f28e92e1581ae0b4fc139541a56",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 2509 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A magical fantasy carved wooden staff paired with three tiny decorative arrow-shaped emblems appearing from a swirl of leaves and sparkles, symbolizing the spell's magical transformation. No assembly diagram, no functional instructions, no fight."
+      }
+    },
+    {
+      "title": "Create Darkness (Necromancer)",
+      "page_id": 5083,
+      "media_id": 9951,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-into-the-shadows-create-darkness.png",
+      "master_commit": "81581780c66320f6412c8a8803271110bf928296",
+      "master_sha256": "071479a78456310705e8090968441dfdb5ecea7f04347c7640a1929e78e228ed",
+      "master_blob": "4df8b501d4bc340c823cb1e89ddbb7f0a7bfc8fc",
+      "width": 1286,
+      "height": 1223,
+      "alpha": "Removed 590 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval stone arch with an extinguished lantern in front, dramatic tight hatched shadow confined inside the archway, small curling wisps symbolizing a room's light going out. Single compact isolated motif."
+      }
+    },
+    {
+      "title": "Crush (Necromancer)",
+      "page_id": 5088,
+      "media_id": 9952,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-dark-rituals-crush.png",
+      "master_commit": "81581780c66320f6412c8a8803271110bf928296",
+      "master_sha256": "9c7852171ddfe3c88a53c9c808555ce99aa3f8d2fd20abd034d40543a66785a5",
+      "master_blob": "db798538c1c245982333a518910636afe47222c7",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 6433 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic ancient stone talisman cracking into three pieces under a concentric ring of magical pressure, with a smaller mirrored ring suggesting recoil. No people, creatures, injuries or weapons; compact decorative fantasy emblem."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Command (Necromancer) #5105, Confuse Monster (Druid) #5020, Cover Tracks (Ranger) #5227, Create Arrows (Ranger) #5226, Create Darkness (Necromancer) #5083, Crush (Necromancer) #5088, Cure Poison (Druid) #5022, Curse (Necromancer) #5106, Dark Spear (Necromancer) #5095, Decoy (Ranger) #5230, Demon Bane (Paladin) #5220, Demon Bane (Priest) #5142. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Cure Poison (Druid) #5022, Curse (Necromancer) #5106, Dark Spear (Necromancer) #5095, Decoy (Ranger) #5230, Demon Bane (Paladin) #5220, Demon Bane (Priest) #5142, Detect Evil (Paladin) #5206, Detect Evil (Priest) #5120, Detect Life (Druid) #5017, Detect Life (Ranger) #5222, Detect Monsters (Mage) #5003, Detect Monsters (Rogue) #5163. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -36907,17 +37021,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T13:33:57.060Z",
+    "verified_at": "2026-12-27T14:04:55.308Z",
     "pages": [
-      5246,
-      5229,
-      5210,
-      5119,
-      5215,
-      5137
+      5105,
+      5020,
+      5227,
+      5226,
+      5083,
+      5088
     ],
-    "art_commit": "abc162c1607a0863fe61581abf21a5d0dd473bde",
-    "pinned_standards_commit": "ada39a31515320fcf54cfc43ec974cfb68422ea6",
+    "art_commit": "81581780c66320f6412c8a8803271110bf928296",
+    "pinned_standards_commit": "e983785f4422e55778966399fca438b9a6c328bf",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
