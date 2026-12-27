@@ -35562,10 +35562,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single richly ornamented medieval prayer scroll partly unrolled, central miniature of folded hands in a graceful arched medallion surrounded by fine radiating stars and manuscript filigree, whole scroll visible, no readable text."
       }
+    },
+    {
+      "title": "Scroll of Identify Rune",
+      "page_id": 4445,
+      "media_id": 9881,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-identify-rune.png",
+      "master_commit": "3d5e2b0ce6077dd3647cd7226f12fd12c44c9745",
+      "master_sha256": "2e4ddf59a7ca16b41bcb37afc69e18de7cdb48d9d1fdeb92505a3288cc15b041",
+      "master_blob": "ea5e939855bf95d0046afa7c90f2c33ebb1671e2",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 509 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single partially unfurled medieval parchment scroll bearing an unidentified carved rune-like abstract geometric emblem beneath a small finely crafted magnifying lens. No decipherable lettering."
+      }
+    },
+    {
+      "title": "Scroll of Light",
+      "page_id": 4463,
+      "media_id": 9882,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-light.png",
+      "master_commit": "3d5e2b0ce6077dd3647cd7226f12fd12c44c9745",
+      "master_sha256": "44418d1b63322eafc879841e74fb1a845007529aba013093a71f6acdd0fb0c08",
+      "master_blob": "0a0ec8c5100df2dacdbe70735e582d8dfa1ca63a",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2919 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single gracefully open antique scroll with a small hand-drawn radiant lantern emblem etched on its parchment face; decorative rays entirely within the scroll's surface."
+      }
+    },
+    {
+      "title": "Scroll of Magic Mapping",
+      "page_id": 4444,
+      "media_id": 9883,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-magic-mapping.png",
+      "master_commit": "3d5e2b0ce6077dd3647cd7226f12fd12c44c9745",
+      "master_sha256": "59bad26d00cd7d5d83ec35fea2e8c5b3b16a93fbc68fe74780afdc0e09b46bec",
+      "master_blob": "69b701d011caeb5efc2e4917c9543f9aa159e359",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 504 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One diagonally unrolled medieval map scroll, its inner parchment showing a hand-drawn winding plan of interconnected underground chambers and passages, no words."
+      }
+    },
+    {
+      "title": "Scroll of Mass Banishment",
+      "page_id": 4461,
+      "media_id": 9884,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-mass-banishment.png",
+      "master_commit": "3d5e2b0ce6077dd3647cd7226f12fd12c44c9745",
+      "master_sha256": "b4cdf6f7c4bd393a7d02d4dffae02df0763d975b361854c0d4d05a5263ac949b",
+      "master_blob": "e5a1c5b6179d65e4595c48d610890079b592737a",
+      "width": 1191,
+      "height": 1320,
+      "alpha": "Removed 298 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single medieval parchment scroll unfurled upright, bearing a finely drawn emblem of several radiating paths departing distinct stone archways, symbolizing magical mass banishment; no letters."
+      }
+    },
+    {
+      "title": "Scroll of Monster Confusion",
+      "page_id": 4471,
+      "media_id": 9885,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-monster-confusion.png",
+      "master_commit": "3d5e2b0ce6077dd3647cd7226f12fd12c44c9745",
+      "master_sha256": "72683358d7736d4daea10acb8447e859fe70a2c4bb8c9c6dc702f616a891452b",
+      "master_blob": "fff69a023087eaacd2fed8e5b16217162c394b71",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1136 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique scroll with uneven curled corners, intricate hand-drawn central tangled maze-knot emblem symbolizing confusion, all marks within illustrated paper, no lettering."
+      }
+    },
+    {
+      "title": "Scroll of Phase Door",
+      "page_id": 4440,
+      "media_id": 9886,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-phase-door.png",
+      "master_commit": "3d5e2b0ce6077dd3647cd7226f12fd12c44c9745",
+      "master_sha256": "18932d2d30ade49cd30eed38f408506d59b0bbecf0431ff0756f099a61b2b1f7",
+      "master_blob": "cfebad65ebc339379df665176598d2b3ff05fc1f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 662 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One loosely rolled ancient parchment scroll with two small engraved offset stone archway emblems joined by a delicate curved path on the parchment itself, symbolizing magical short-distance travel; no text."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Scrolls: Identify Rune #4445, Light #4463, Magic Mapping #4444, Mass Banishment #4461, Monster Confusion #4471, Phase Door #4440. Preserve all previous holds. Detail asset names use scroll-of- prefix with star- for starred kinds. Attach computer before generation.",
+  "next_in_order": "Next Scrolls: Protection from Evil #4470, Recharging #4464, Remove Curse #4455, *Remove Curse* #4453, Remove Hunger #4460, Rune of Protection #4472. Preserve all previous holds. Detail asset names use scroll-of- prefix with star- for starred kinds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -35653,17 +35767,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T08:02:36.816Z",
+    "verified_at": "2026-12-27T08:31:47.407Z",
     "pages": [
-      4452,
-      4449,
-      4448,
-      4443,
-      4468,
-      4469
+      4445,
+      4463,
+      4444,
+      4461,
+      4471,
+      4440
     ],
-    "art_commit": "823fcdcb40ef1f01edf9eec2a13140644a76388e",
-    "pinned_standards_commit": "dffca70e5aa66646750bb5dae85b90e949c6d6fb",
+    "art_commit": "3d5e2b0ce6077dd3647cd7226f12fd12c44c9745",
+    "pinned_standards_commit": "75675cfafe81db47ea25f3978fb1fe45e06f8d95",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
