@@ -38165,10 +38165,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small open devotional book with a single luminous lily blossom and thin rays above it, symbolizing the Priest's Minor Healing prayer. No words, injury or medical procedure."
       }
+    },
+    {
+      "title": "Nether Bolt (Necromancer)",
+      "page_id": 5081,
+      "media_id": 10022,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-into-the-shadows-nether-bolt.png",
+      "master_commit": "fb9945b0fdbf736a451f4fe1c641a29da414d892",
+      "master_sha256": "03aa6a3f06ad867cc879a56c099b15d6428300bdd9a5e2175dcf9534d4b90c04",
+      "master_blob": "6a6249e3ca41a23d8a4c0987d109d46321ad2d08",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1723 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original abstract fantasy emblem of a small dark swirling tear-shaped comet of shadow magic with luminous geometric star accents and thin trailing wisps. No physical weapon, no target or people."
+      }
+    },
+    {
+      "title": "Object Detection (Rogue)",
+      "page_id": 5167,
+      "media_id": 10023,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-first-spells-object-detection.png",
+      "master_commit": "fb9945b0fdbf736a451f4fe1c641a29da414d892",
+      "master_sha256": "d91b2eee7f24104fe2249f57af492d5679675184ee8f97d04b50f635ed155565",
+      "master_blob": "b7df765dc5307b464444c371a004398829317af3",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1715 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate magnifying lens over a compact miniature dungeon map with three clear motifs: a mineral vein, a few loose coins and a small ring. A symbolic fantasy still life, no real locations or text."
+      }
+    },
+    {
+      "title": "Orb of Draining (Priest)",
+      "page_id": 5121,
+      "media_id": 10024,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-cleansing-power-orb-of-draining.png",
+      "master_commit": "fb9945b0fdbf736a451f4fe1c641a29da414d892",
+      "master_sha256": "b5068fd4b6d3717ef08b364f7da310c00bae20713a2d28767d5e33dac3fff9d6",
+      "master_blob": "b76c0d9b52846b8efd7ec7226cd739f5a11a8053",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 2461 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A radiant devotional sphere framed by curved rays and tiny ornate celestial symbols, with a central cross-shaped gleam, a symbolic fantasy holy orb. No figures, injury or combat."
+      }
+    },
+    {
+      "title": "Phase Door (Mage)",
+      "page_id": 5002,
+      "media_id": 10025,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-first-spells-phase-door.png",
+      "master_commit": "fb9945b0fdbf736a451f4fe1c641a29da414d892",
+      "master_sha256": "2492bbb426507aa423861bd63fdedfd396411b608a118d8bbfa6aa37249397bf",
+      "master_blob": "503c77ea4cb0dee912a12a8ffaeaa2f4b0844223",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 44744 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A pair of tiny ornate stone archways linked by a short arc of starlight, a small pointed wizard hat motif hovering in the space between, suggesting magical short-distance teleportation. Isolated vignette."
+      }
+    },
+    {
+      "title": "Phase Door (Rogue)",
+      "page_id": 5166,
+      "media_id": 10026,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-first-spells-phase-door.png",
+      "master_commit": "fb9945b0fdbf736a451f4fe1c641a29da414d892",
+      "master_sha256": "2400ee9c1fef9e02f83a1b06ccd374b0b5402f5be5221e083879d642c2b97118",
+      "master_blob": "e8fa1b475bf086dfb4458effd14c95bd24c01eaa",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 8288 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A cloak clasp and two small dungeon floor tiles connected by a swirling arc of magical energy, a symbolic fantasy teleportation emblem. No people or fight."
+      }
+    },
+    {
+      "title": "Portal (Priest)",
+      "page_id": 5130,
+      "media_id": 10027,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-healing-and-sanctuary-portal.png",
+      "master_commit": "fb9945b0fdbf736a451f4fe1c641a29da414d892",
+      "master_sha256": "4c420e35a0bd5f69344adca37a85ebd8a7c2288a33bab6ffbf69b9c54f169d37",
+      "master_blob": "ee96e93150dcac840bf79479d0a912b1a5836d39",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1117 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An elegant medieval stone portal arch with carved lily motifs and a luminous celestial vortex in the opening; a small devotional star at the crown. Compact isolated fantasy illustration."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Nether Bolt (Necromancer) #5081, Object Detection (Rogue) #5167, Orb of Draining (Priest) #5121, Phase Door (Mage) #5002, Phase Door (Rogue) #5166, Portal (Priest) #5130, Power Sacrifice (Necromancer) #5104, Protection from Evil (Paladin) #5211, Protection from Evil (Priest) #5133, Quake (Blackguard) #5245, Rapid Regeneration (Druid) #5036, Read Minds (Necromancer) #5084. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Power Sacrifice (Necromancer) #5104, Protection from Evil (Paladin) #5211, Protection from Evil (Priest) #5133, Quake (Blackguard) #5245, Rapid Regeneration (Druid) #5036, Read Minds (Necromancer) #5084, Recharging (Mage) #5004, Recharging (Rogue) #5165, Relentless Taunting (Blackguard) #5243, Remembrance (Priest) #5129, Remove Curse (Paladin) #5208, Remove Curse (Priest) #5134. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -38256,17 +38370,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T19:36:09.636Z",
+    "verified_at": "2026-12-27T20:04:36.718Z",
     "pages": [
-      5066,
-      5067,
-      5028,
-      5037,
-      5207,
-      5123
+      5081,
+      5167,
+      5121,
+      5002,
+      5166,
+      5130
     ],
-    "art_commit": "6f4ea66a26e7b03e9b38092c98398b0831144994",
-    "pinned_standards_commit": "16f295087c5b1b7ebbda79d53d54bec75a686688",
+    "art_commit": "fb9945b0fdbf736a451f4fe1c641a29da414d892",
+    "pinned_standards_commit": "ccbaae41896859cfa73b08d7441ca484990bb2b6",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
