@@ -11,7 +11,7 @@ Approved direction: 2026-12-26. Routine article editorial work uses this compact
 
 ## Editorial quality
 
-- Open with a clear definition and significance; introduce terminology before details. Use logical subject-specific headings, substantive explanations and useful, clearly illustrative examples. Do not force a fixed outline or paraphrase good text merely to change it.
+- Open with the mechanic’s purpose, significance and gameplay implications without repeating or paraphrasing the excerpt; introduce terminology before details. Use logical subject-specific headings, substantive explanations and useful, clearly illustrative examples. Do not force a fixed outline or paraphrase good text merely to change it.
 - Write professional, approachable, objective player-oriented prose in American English. Avoid unnecessary second person, programming jargon, vague qualifications, filler and repetition. Explain purpose, behavior and consequences; preserve necessary exceptions. Prefer “the game will” where natural.
 - Use key for physical controls, button for clickable/tappable controls, keystroke for input events; press keys and type text. Mark actual keys with `<kbd>` and map glyphs with `<code>`; describe modifier keys without assuming keyboard layout. Quote game messages exactly, flag British spelling in AngbandOS output as a defect in research records, and retain exact technical identifiers where needed.
 
