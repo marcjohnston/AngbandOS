@@ -38602,10 +38602,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's devotional sun-like emblem composed of five luminous facets or petals returning to a central polished gemstone, representing renewal of five fictional character attributes. Compact symbolic still life, no lettering."
       }
+    },
+    {
+      "title": "Reveal Monsters (Mage)",
+      "page_id": 5011,
+      "media_id": 10046,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-attacks-and-knowledge-reveal-monsters.png",
+      "master_commit": "f05d4e5a6df0b6e9af5c10a42378ca7908961d84",
+      "master_sha256": "ba43f96b7614b55fc7da1d46b78f63fc11243e1881301458963ca2d0f36d6dc9",
+      "master_blob": "a8bbec408fb5a45120a379d46a5b1e9d4190ad15",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 3571 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate medieval mage's scrying lens floating above an open ancient spellbook, the lens revealing the silhouettes of a small fantastical goblin and a translucent wisp beside each other, symbolic of sensing visible and invisible creatures. Compact isolated composition."
+      }
+    },
+    {
+      "title": "Reveal Monsters (Rogue)",
+      "page_id": 5168,
+      "media_id": 10047,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-first-spells-reveal-monsters.png",
+      "master_commit": "f05d4e5a6df0b6e9af5c10a42378ca7908961d84",
+      "master_sha256": "d2726e509712a6ef141a3d25410d4ecdccbcca21ca54ed5824fb0d3c41163cb1",
+      "master_blob": "f3b039039715e946b8f9872c321cb9aba8364f04",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2025 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A hooded fantasy scout crouches beside a small stone arch, holding a little enchanted oculus whose reflection reveals a faint ghostly creature and a squat creature beyond the arch; an allegory of awareness rather than combat. Nonviolent scene, isolated vignette."
+      }
+    },
+    {
+      "title": "Revitalize (Druid)",
+      "page_id": 5035,
+      "media_id": 10048,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-nature-craft-revitalize.png",
+      "master_commit": "f05d4e5a6df0b6e9af5c10a42378ca7908961d84",
+      "master_sha256": "31588c0e31368b317645941fd30587eb5cfc98ec5d4e3b418ab983860650b5c9",
+      "master_blob": "03eae92612524a0c15289aa02d3d8fec854cade1",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 6429 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A druid's carved wooden staff entwined with a revitalized sprouting vine and six small ornate leaf medallions in a graceful circular arrangement, allegory of restored abilities and experience, no letters."
+      }
+    },
+    {
+      "title": "Rift (Druid)",
+      "page_id": 5034,
+      "media_id": 10049,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-wild-forces-rift.png",
+      "master_commit": "f05d4e5a6df0b6e9af5c10a42378ca7908961d84",
+      "master_sha256": "1786c4acc115e0d8039ee74eb26b676531d7ddf3a1916a0c961d89b21de723b1",
+      "master_blob": "4b1c55eeee89447f6759b9ec7d14ebd5dfd34c23",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 7217 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract medieval natural philosopher's engraving of gravity: a small stone orb with concentric curved gravity lines and a fantastical narrow rift of displaced floating pebbles, a symbolic magical force, no weapon or person."
+      }
+    },
+    {
+      "title": "River of Lightning (Druid)",
+      "page_id": 5039,
+      "media_id": 10050,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-wild-forces-river-of-lightning.png",
+      "master_commit": "f05d4e5a6df0b6e9af5c10a42378ca7908961d84",
+      "master_sha256": "3af84650456ecd65746e638528d846a5d2f759f5bec2854be900723cbde994a9",
+      "master_blob": "5aaba2070bbb1ef7ec483bfb5c54d32b03d4ebca",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1334 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic fantasy illustration of a fan of branching luminous plasma filaments spilling from a small rune-carved stone, like a stream of branching charged light, monochrome pencil highlights, no weapons or people."
+      }
+    },
+    {
+      "title": "Seek Battle (Blackguard)",
+      "page_id": 5234,
+      "media_id": 10051,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-into-the-shadows-seek-battle.png",
+      "master_commit": "f05d4e5a6df0b6e9af5c10a42378ca7908961d84",
+      "master_sha256": "b1a8606e663efca142eab207a86fc4cae64758aab4cac687056565ddca36d016",
+      "master_blob": "233cd6878fb2a7da4659f1c21036cc188a85e059",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1628 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A blackguard's ornate medieval divination token with an etched eye above a small maze and a faint silhouette of a timid fantasy creature, symbolizing detecting susceptible monsters, no combat or weapons."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Reveal Monsters (Mage) #5011, Reveal Monsters (Rogue) #5168, Revitalize (Druid) #5035, Rift (Druid) #5034, River of Lightning (Druid) #5039, Seek Battle (Blackguard) #5234, Sense Invisible (Necromancer) #5082, Sense Invisible (Paladin) #5212, Sense Invisible (Priest) #5125, Sense Surroundings (Druid) #5025, Sense Surroundings (Ranger) #5228, Shadow Shift (Necromancer) #5087. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Sense Invisible (Necromancer) #5082, Sense Invisible (Paladin) #5212, Sense Invisible (Priest) #5125, Sense Surroundings (Druid) #5025, Sense Surroundings (Ranger) #5228, Shadow Shift (Necromancer) #5087, Shatter Stone (Blackguard) #5235, Shock Wave (Mage) #5070, Single Combat (Paladin) #5217, Sleep Evil (Necromancer) #5089, Slow Monster (Druid) #5018, Smite Evil (Paladin) #5216. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -38693,17 +38807,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T21:35:35.008Z",
+    "verified_at": "2026-12-27T22:04:45.811Z",
     "pages": [
-      5016,
-      5221,
-      5024,
-      5224,
-      5047,
-      5138
+      5011,
+      5168,
+      5035,
+      5034,
+      5039,
+      5234
     ],
-    "art_commit": "12059f1a19e1cedaeefde0c374e287278d013261",
-    "pinned_standards_commit": "f63a0a4609e0a43fa1d7026418d4a799459bd8f7",
+    "art_commit": "f05d4e5a6df0b6e9af5c10a42378ca7908961d84",
+    "pinned_standards_commit": "5d54c9aaa6c8b88df2ee89756233a0f89dd00519",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
