@@ -38279,10 +38279,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An elegant medieval stone portal arch with carved lily motifs and a luminous celestial vortex in the opening; a small devotional star at the crown. Compact isolated fantasy illustration."
       }
+    },
+    {
+      "title": "Power Sacrifice (Necromancer)",
+      "page_id": 5104,
+      "media_id": 10028,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-corruption-of-spirit-power-sacrifice.png",
+      "master_commit": "63b88e3c5a0f3782c6ec01d1d6704bcb2e8e2bcd",
+      "master_sha256": "f786825454901aafdc320fa005dc435ad9c4b1a5484502ba1b9edfa3dff3c52b",
+      "master_blob": "93e79eea18e6a18890404afe97def2525457ed96",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2119 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An allegorical medieval fantasy balance scale, with an empty tarnished stone cup on one side and a radiant arcane crystal on the other, joined by a small curling magical ribbon. Symbolic exchange of magical resources, absolutely no person, bodily harm, blood, wounds or ritual instructions."
+      }
+    },
+    {
+      "title": "Protection from Evil (Paladin)",
+      "page_id": 5211,
+      "media_id": 10029,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-healing-and-sanctuary-protection-from-evil.png",
+      "master_commit": "63b88e3c5a0f3782c6ec01d1d6704bcb2e8e2bcd",
+      "master_sha256": "94ff71776a3a48227d646e310712bf952ef5521a2d54dc8648a36f7c83034498",
+      "master_blob": "b8d33e9e9b2f6b18a60fb06f2fda46578bf7e30e",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 18846 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A paladin's ornate kite shield bearing a luminous star, surrounded by a circular halo of protective magic with tiny shadowy gargoyle motifs outside the halo. Heraldic fantasy symbolism; no figures or fight."
+      }
+    },
+    {
+      "title": "Protection from Evil (Priest)",
+      "page_id": 5133,
+      "media_id": 10030,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-cleansing-power-protection-from-evil.png",
+      "master_commit": "63b88e3c5a0f3782c6ec01d1d6704bcb2e8e2bcd",
+      "master_sha256": "7723c9693ef0a8b8a111edb259f35a6ae7af312b70ae636522a0dfa1742892dd",
+      "master_blob": "a53d23e282ad29272f81edca2e9bfa4f620d9544",
+      "width": 1323,
+      "height": 1258,
+      "alpha": "Removed 5206 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's devotional sanctuary emblem: a small carved arch framing a candle-like magical star, surrounded by a radiant circular ward and little shadow silhouettes beyond its edge. Compact symbolic fantasy art, no fight."
+      }
+    },
+    {
+      "title": "Quake (Blackguard)",
+      "page_id": 5245,
+      "media_id": 10031,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-deadly-powers-quake.png",
+      "master_commit": "63b88e3c5a0f3782c6ec01d1d6704bcb2e8e2bcd",
+      "master_sha256": "76f6a0f620023e905bbdbff1f9835aaa8644c3fe2f0e82a3c377f0b1d3c96dfb",
+      "master_blob": "366b605e8c8205517f493584683392d45355b92a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2071 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small isolated piece of rocky dungeon terrain with uneven broken flagstones, a dark fissure and stylized wavelike vibration lines. A symbolic geological earthquake vignette; no people, structures collapsing or injury."
+      }
+    },
+    {
+      "title": "Rapid Regeneration (Druid)",
+      "page_id": 5036,
+      "media_id": 10032,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-nature-craft-rapid-regeneration.png",
+      "master_commit": "63b88e3c5a0f3782c6ec01d1d6704bcb2e8e2bcd",
+      "master_sha256": "ea691d3138ab086689f7158c82fd71f0317b39574d0833f53ed7a82ba16c5bea",
+      "master_blob": "b2792f22060f30908c4746ed048a453547f5a355",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 9719 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A botanical emblem of an oak branch with fresh leaves and unfolding buds growing around a small radiant crystal, encircled by a gentle spiral of magical light, symbolizing accelerated renewal. Compact symbolic fantasy still life."
+      }
+    },
+    {
+      "title": "Read Minds (Necromancer)",
+      "page_id": 5084,
+      "media_id": 10033,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-into-the-shadows-read-minds.png",
+      "master_commit": "63b88e3c5a0f3782c6ec01d1d6704bcb2e8e2bcd",
+      "master_sha256": "c44ea0ebaa942ec88628e6e3b2cc8a5b3736622b9bc4453f3da3648647bc64eb",
+      "master_blob": "0467e887546fa8352161c4844f6873643b349dfc",
+      "width": 1299,
+      "height": 1281,
+      "alpha": "Removed 1542 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A carved fantasy medallion featuring two facing stylized mythical creature head silhouettes, joined by an arc of tiny stars; below, miniature dungeon corridor shapes etched into the ornament. Symbolic supernatural awareness, no real people or mind-reading technology."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Power Sacrifice (Necromancer) #5104, Protection from Evil (Paladin) #5211, Protection from Evil (Priest) #5133, Quake (Blackguard) #5245, Rapid Regeneration (Druid) #5036, Read Minds (Necromancer) #5084, Recharging (Mage) #5004, Recharging (Rogue) #5165, Relentless Taunting (Blackguard) #5243, Remembrance (Priest) #5129, Remove Curse (Paladin) #5208, Remove Curse (Priest) #5134. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Recharging (Mage) #5004, Recharging (Rogue) #5165, Relentless Taunting (Blackguard) #5243, Remembrance (Priest) #5129, Remove Curse (Paladin) #5208, Remove Curse (Priest) #5134, Remove Hunger (Druid) #5016, Remove Hunger (Ranger) #5221, Resist Poison (Druid) #5024, Resist Poison (Ranger) #5224, Resistance (Mage) #5047, Restoration (Priest) #5138. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -38370,17 +38484,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T20:04:36.718Z",
+    "verified_at": "2026-12-27T20:36:23.277Z",
     "pages": [
-      5081,
-      5167,
-      5121,
-      5002,
-      5166,
-      5130
+      5104,
+      5211,
+      5133,
+      5245,
+      5036,
+      5084
     ],
-    "art_commit": "fb9945b0fdbf736a451f4fe1c641a29da414d892",
-    "pinned_standards_commit": "ccbaae41896859cfa73b08d7441ca484990bb2b6",
+    "art_commit": "63b88e3c5a0f3782c6ec01d1d6704bcb2e8e2bcd",
+    "pinned_standards_commit": "21e002bbfcb302c4e1f623d61e1e6df78211d26e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
