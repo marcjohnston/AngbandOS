@@ -33985,10 +33985,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy half-orc adventurer with an adult-looking broad human-like body, squat strong build, slightly pointed ears, pronounced heavy brow and modest lower tusks, plain medieval travel clothing, relaxed neutral pose, fully clothed, unarmed, full body."
       }
+    },
+    {
+      "title": "Half-Troll",
+      "page_id": 6345,
+      "media_id": 9784,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-half-troll.png",
+      "master_commit": "71c252c4e9f0367c6c690596a6652de267410dfa",
+      "master_sha256": "22e933017aa7f2d0e0c254bce35cfda157ba842daaf007513365e535a6a1e74f",
+      "master_blob": "e726c13c7334892e335eb8a4234b11c8286962ea",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 8241 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult fantasy half-troll adventurer, extremely tall broad powerful build, rugged features, blunt nose and heavy brow, large hands, plain coarse medieval cloak and tunic with trousers and boots, relaxed neutral stance, fully clothed, unarmed, full body."
+      }
+    },
+    {
+      "title": "High-Elf",
+      "page_id": 6347,
+      "media_id": 9788,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-high-elf.png",
+      "master_commit": "71c252c4e9f0367c6c690596a6652de267410dfa",
+      "master_sha256": "02e104f29cbca40fc80cb51a27192b7a43646440ab2745b25046150ac853c3ac",
+      "master_blob": "423d81baefa98eecc4e12949cfdde9a1cc9bacd1",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 271 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult fantasy high elf, tall proud figure with elegant pointed ears, finely sculpted features and flowing hair, richly embroidered high-collared medieval cloak with delicate brooch, plain trousers and elegant boots, fully clothed, unarmed, standing serenely, full body."
+      }
+    },
+    {
+      "title": "Hobbit",
+      "page_id": 6341,
+      "media_id": 9789,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-hobbit.png",
+      "master_commit": "71c252c4e9f0367c6c690596a6652de267410dfa",
+      "master_sha256": "d343a6daf46caf93ae52878d12c863c81810f317282079fe3511d741d268a7ff",
+      "master_blob": "9ea682041769852a088a58224e7c2c2dc4477361",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 618 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult fantasy halfling adventurer, very short approximately three feet tall with distinctly adult facial proportions, curly hair, bare feet, practical medieval waistcoat, breeches and cloak, cheerful natural standing pose, fully clothed, unarmed, full body, not based on any existing film character."
+      }
+    },
+    {
+      "title": "Human",
+      "page_id": 6339,
+      "media_id": 9790,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-human.png",
+      "master_commit": "71c252c4e9f0367c6c690596a6652de267410dfa",
+      "master_sha256": "e1a5e9c36c7a49cbc43be9f4b85543ee3b48a0f5c8c01cb67f2de07e4ed64284",
+      "master_blob": "c65043cea13e0487c2cf5caeab1b3339d4f04b75",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 375 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult human medieval fantasy adventurer, average height and build, short hair, simple linen tunic, practical belt and satchel, cloak, trousers and sturdy boots, relaxed neutral standing pose, fully clothed, unarmed, full body."
+      }
+    },
+    {
+      "title": "Kobold",
+      "page_id": 6351,
+      "media_id": 9791,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-kobold.png",
+      "master_commit": "71c252c4e9f0367c6c690596a6652de267410dfa",
+      "master_sha256": "7775706365d0ab98a9bb111f5b35e1f5e63752abf559434055bb6dc8c75e886c",
+      "master_blob": "4b6f54d2369f512787758ab2be07320d4c4a4345",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 477 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy kobold adventurer, small bipedal humanoid with canine-like muzzle and pointed ears, pragmatic leather travel tunic, belt pouch, trousers and short cloak, unarmed, fully clothed, neutral standing pose, full body."
+      }
+    },
+    {
+      "title": "Rings",
+      "page_id": 1875,
+      "media_id": 9792,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rings.png",
+      "master_commit": "71c252c4e9f0367c6c690596a6652de267410dfa",
+      "master_sha256": "4d600491947d75d7a488e9c3b994c2c103ae05a0d13c03e457fff5083e344147",
+      "master_blob": "acf0445e548dfc0292a2253bd3294db5452945f2",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 5300 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A unified jewelry study of three distinct medieval fantasy rings: one simple engraved band, one set with a faceted gem, and one finely ornamented signet ring, arranged together at a slight angle. No inscriptions, no text, no colors. Compact isolated grouping."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next: Races Half-Troll #6345, High-Elf #6347, Hobbit #6341, Human #6339, Kobold #6351, then reconcile Races and check Rings #1875. Attach computer before image generation; preserve earlier holds.",
+  "next_in_order": "Next Rings #1875: Accuracy #2909, Acid #2910, Bodykeeping #2900, Constitution #2897, Damage #2908, Dexterity #2896. Attach computer before image generation; preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -34076,17 +34190,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T00:31:40.910Z",
+    "verified_at": "2026-12-27T01:04:16.712Z",
     "pages": [
-      1772,
-      6343,
-      6336,
-      6342,
-      6338,
-      6346
+      6345,
+      6347,
+      6341,
+      6339,
+      6351,
+      1875
     ],
-    "art_commit": "5e32ca3dea628a86b78acec238a8aea2864164a1",
-    "pinned_standards_commit": "fd9fd722c45c56922d70ed7bdbdbb9bb284d5697",
+    "art_commit": "71c252c4e9f0367c6c690596a6652de267410dfa",
+    "pinned_standards_commit": "32d15540dfead53c346d6925c8a6320443b2f0b3",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -34346,6 +34460,17 @@
     },
     "details": 2,
     "verified": 2,
+    "holds": [],
+    "mismatches": []
+  },
+  "races_reconciliation": {
+    "checked_at": "2026-12-27T01:04:16.712Z",
+    "overview": {
+      "page_id": 1805,
+      "media_id": 9773
+    },
+    "details": 11,
+    "verified": 11,
     "holds": [],
     "mismatches": []
   }
