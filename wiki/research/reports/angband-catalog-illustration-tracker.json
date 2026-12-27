@@ -34498,10 +34498,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a tiny engraved hourglass framed by elegantly curled vine ornament on a rounded rectangular bezel."
       }
+    },
+    {
+      "title": "Ring of Speed",
+      "page_id": 2898,
+      "media_id": 9825,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-speed.png",
+      "master_commit": "6e9b5218cf883a8bc0d713f1099a4c50823a62ed",
+      "master_sha256": "f977ac15534aa195e8201164a5911232ababaf3555fff2a488894bd5bab63f79",
+      "master_blob": "50c8b5d02f18c6c8bcb49a31ef3e55deaa45dd80",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 915 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a small pointed oval bezel bearing an engraved wing motif and sweeping feather-like shoulder engravings."
+      }
+    },
+    {
+      "title": "Ring of Strength",
+      "page_id": 2895,
+      "media_id": 9826,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-strength.png",
+      "master_commit": "6e9b5218cf883a8bc0d713f1099a4c50823a62ed",
+      "master_sha256": "9438d69cff38186f89b0facf13f30a95d78c791bfac8a1d14df5e1fb5bca2ec9",
+      "master_blob": "d28beed3d928e1fed69921c6c1ab2bf69f353403",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 248 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view, imposing broad signet with relief of a sturdy standing oak on its shield-shaped bezel, heavy finely hatched band."
+      }
+    },
+    {
+      "title": "Ring of Teleportation",
+      "page_id": 2914,
+      "media_id": 9827,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-teleportation.png",
+      "master_commit": "6e9b5218cf883a8bc0d713f1099a4c50823a62ed",
+      "master_sha256": "56eeab2e4914925e786f849d7f1ca2a0f36e2b4c34c7ef91b748772928986afa",
+      "master_blob": "dde0885e553e332c484e5db37f043f5b60173ae5",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 7951 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a raised octagonal stone setting encircled by spiraling scrollwork and orbit-like incisions."
+      }
+    },
+    {
+      "title": "Ring of the Dog",
+      "page_id": 2917,
+      "media_id": 9828,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-the-dog.png",
+      "master_commit": "6e9b5218cf883a8bc0d713f1099a4c50823a62ed",
+      "master_sha256": "b74527c50d7f632646c9894924c23ad4eb46428c6e88ce6532d51a94227d94f4",
+      "master_blob": "898d68ef0ff8025d78f9e29e0eb2a48772ac5bec",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 3287 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a small sculpted hound head in profile, noble relaxed expression, carved into a raised oval cameo setting."
+      }
+    },
+    {
+      "title": "Ring of the Mouse",
+      "page_id": 2916,
+      "media_id": 9829,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-the-mouse.png",
+      "master_commit": "6e9b5218cf883a8bc0d713f1099a4c50823a62ed",
+      "master_sha256": "2ccd1e7549db449ecb490b57fa3b8b3e0e1e4ba136b64855884d95ee497ba850",
+      "master_blob": "8cf7776598ad9b588c0822c0f30ad619d391aa72",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 4852 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a small delicately engraved mouse in natural resting pose with curled tail on its round cameo bezel; thin elegant ornamental band."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Rings: Soulkeeping #2904, Speed #2898, Strength #2895, Teleportation #2914, Dog #2917, Mouse #2916; then six fixed artifacts. Attach computer before image generation; preserve earlier holds; no retry for Ring of Resist Poison #2901.",
+  "next_in_order": "Next Rings fixed artifacts: Band of Tulkas #2927, Ring of Adamant ‘Nenya’ #2928, Ring of Barahir #2923, Ring of Fire ‘Narya’ #2925, Ring of Firmament ‘Vilya’ #2924, Ring of Power ‘The One Ring’ #2926. Reconcile Rings after batch; then Rods #1864. Attach computer before generation; preserve earlier holds; no retry for Ring of Soulkeeping #2904.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -34589,16 +34684,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T03:01:10.976Z",
+    "verified_at": "2026-12-27T03:32:45.123Z",
     "pages": [
-      2902,
-      2893,
-      2920,
-      2906,
-      2919
+      2898,
+      2895,
+      2914,
+      2917,
+      2916
     ],
-    "art_commit": "a90307a35dff614c81957b97fb77ff405067dfdc",
-    "pinned_standards_commit": "411f2d8c2e5ef3a16644230cedde9ac72f9f81cf",
+    "art_commit": "6e9b5218cf883a8bc0d713f1099a4c50823a62ed",
+    "pinned_standards_commit": "3ac45649d8ed107c41812ee854acb75f3b63c6d8",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -34618,6 +34713,11 @@
       "title": "Ring of Light",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-27T02:33:13.570Z"
+    },
+    "2904": {
+      "title": "Ring of Soulkeeping",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-27T03:32:45.123Z"
     },
     "2909": {
       "title": "Ring of Accuracy",
