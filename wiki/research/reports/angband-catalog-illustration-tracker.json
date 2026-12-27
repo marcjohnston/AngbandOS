@@ -34593,10 +34593,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a small delicately engraved mouse in natural resting pose with curled tail on its round cameo bezel; thin elegant ornamental band."
       }
+    },
+    {
+      "title": "Band of Tulkas",
+      "page_id": 2927,
+      "media_id": 9830,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-band-of-tulkas.png",
+      "master_commit": "be3b704cc396efc0d40f6b92653d8a24a5b3c864",
+      "master_sha256": "94b7e91051d615c2b1fcd730ceecd7431aeff030dc69e92cdbef8bea628f9699",
+      "master_blob": "62bfebe4fdccc40ca4edd484192d2a5d4926c9b2",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 365 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. No recreation of existing film or commercial jewelry designs. Subject: A complete imposing ancient fantasy finger band in three-quarter view, wide and sturdy with an embossed threefold knot and wing flourish relief, deeply engraved borders, no gemstone."
+      }
+    },
+    {
+      "title": "Ring of Adamant ‘Nenya’",
+      "page_id": 2928,
+      "media_id": 9831,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-adamant-nenya.png",
+      "master_commit": "be3b704cc396efc0d40f6b92653d8a24a5b3c864",
+      "master_sha256": "0cd5f858f6709c9178c482d6d2ebe429e5e2386b652aa6ac4647e6917cc8da80",
+      "master_blob": "ac41a53e8e63880203a82ce96621ff3ad5263137",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2919 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. No recreation of existing film or commercial jewelry designs. Subject: A complete delicate ancient fantasy ring in three-quarter view, fine luminous-looking metal rendered through pale pencil tones, a single magnificent clear oval faceted stone held in a graceful asymmetric floral bezel. Original jewelry design."
+      }
+    },
+    {
+      "title": "Ring of Barahir",
+      "page_id": 2923,
+      "media_id": 9832,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-barahir.png",
+      "master_commit": "be3b704cc396efc0d40f6b92653d8a24a5b3c864",
+      "master_sha256": "7a3e030f145b6ae8d43801f030b74f785ccebfa24f100628ec1ae3555d793cb1",
+      "master_blob": "999e6dd26c5216d7e2df42e1256ac9e66bddbddc",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4365 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. No recreation of existing film or commercial jewelry designs. Subject: A complete ancient fantasy ring in three-quarter view, two finely engraved serpents intertwined below a little crown of flowers with small faceted stones inset as their eyes; original organic jewelry design."
+      }
+    },
+    {
+      "title": "Ring of Fire ‘Narya’",
+      "page_id": 2925,
+      "media_id": 9833,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-fire-narya.png",
+      "master_commit": "be3b704cc396efc0d40f6b92653d8a24a5b3c864",
+      "master_sha256": "8b3565e5e2ca9f27f37e2776577e6530ec4fcdd46543890ed578a9f09b74c351",
+      "master_blob": "56f087e3fef5d09568c0fb812f71b283ba9d52e5",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1122 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. No recreation of existing film or commercial jewelry designs. Subject: A complete ancient fantasy finger ring in three-quarter view, elegant narrow band, a single upright flame-shaped faceted gem framed by metalwork resembling curling flames. Original jewelry design, no hue."
+      }
+    },
+    {
+      "title": "Ring of Firmament ‘Vilya’",
+      "page_id": 2924,
+      "media_id": 9834,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-firmament-vilya.png",
+      "master_commit": "be3b704cc396efc0d40f6b92653d8a24a5b3c864",
+      "master_sha256": "4f4ffcbda022d7fbaea03e740e73220d8414b8c838141a140986cbfadf9137d9",
+      "master_blob": "6a42fc53a2661e7a2cc47b2d9a31cff8ec77535a",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 519 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. No recreation of existing film or commercial jewelry designs. Subject: A complete ancient fantasy finger ring in three-quarter view, an expansive star-faceted gem in a finely worked celestial bezel with small incised stars along its band. Original jewelry design, no hue."
+      }
+    },
+    {
+      "title": "Ring of Power ‘The One Ring’",
+      "page_id": 2926,
+      "media_id": 9835,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-power-the-one-ring.png",
+      "master_commit": "be3b704cc396efc0d40f6b92653d8a24a5b3c864",
+      "master_sha256": "a7a9f71a30d6616ebf3d5f1103160d2da3f80d466acda23b1966002201cb2a1b",
+      "master_blob": "9dc6d5afe43f58c8850df9da9b809ec4b0baace6",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 6220 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. No recreation of existing film or commercial jewelry designs. Subject: A complete ancient fantasy finger ring in three-quarter view, visually heavy plain broad rounded band, a subtle original relief of abstract angular incisions on the inner rim, no readable writing, no gem. Original design; no film prop recreation, all sepia."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Rings fixed artifacts: Band of Tulkas #2927, Ring of Adamant ‘Nenya’ #2928, Ring of Barahir #2923, Ring of Fire ‘Narya’ #2925, Ring of Firmament ‘Vilya’ #2924, Ring of Power ‘The One Ring’ #2926. Reconcile Rings after batch; then Rods #1864. Attach computer before generation; preserve earlier holds; no retry for Ring of Soulkeeping #2904.",
+  "next_in_order": "Rings reconciled (36 details, 32 verified plus 4 generation holds, overview verified). Next Rods #1864: read live TOC, overview first if missing, then alphabetized details. Preserve previous holds. Attach computer before any generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -34684,16 +34798,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T03:32:45.123Z",
+    "verified_at": "2026-12-27T04:03:32.706Z",
     "pages": [
-      2898,
-      2895,
-      2914,
-      2917,
-      2916
+      2927,
+      2928,
+      2923,
+      2925,
+      2924,
+      2926
     ],
-    "art_commit": "6e9b5218cf883a8bc0d713f1099a4c50823a62ed",
-    "pinned_standards_commit": "3ac45649d8ed107c41812ee854acb75f3b63c6d8",
+    "art_commit": "be3b704cc396efc0d40f6b92653d8a24a5b3c864",
+    "pinned_standards_commit": "b19c753915254c1e33e202f2169f662c71c05f41",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -34986,5 +35101,32 @@
     "verified": 11,
     "holds": [],
     "mismatches": []
+  },
+  "rings_reconciliation": {
+    "verified_at": "2026-12-27T04:03:32.706Z",
+    "overview_page_id": 1875,
+    "overview_media_id": 9792,
+    "detail_pages": 36,
+    "verified_detail_pages": 32,
+    "generation_holds": [
+      {
+        "id": 2909,
+        "title": "Ring of Accuracy"
+      },
+      {
+        "id": 2904,
+        "title": "Ring of Soulkeeping"
+      },
+      {
+        "id": 2903,
+        "title": "Ring of Light"
+      },
+      {
+        "id": 2901,
+        "title": "Ring of Resist Poison"
+      }
+    ],
+    "unaccounted": [],
+    "toc_links_verified": 36
   }
 }
