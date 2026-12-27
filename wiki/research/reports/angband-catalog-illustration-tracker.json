@@ -36246,10 +36246,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One oval leather-covered chieftain's shield with strongly contrasting hand-painted geometric ornamental motifs rendered in neutral sepia values, distinctive stitched perimeter, no person."
       }
+    },
+    {
+      "title": "Mithril Shield of Gil-galad",
+      "page_id": 3591,
+      "media_id": 9917,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-mithril-shield-of-gil-galad.png",
+      "master_commit": "5e4e60f54e8067d98912995af74a8edb04476283",
+      "master_sha256": "8dc94ec113ed6e74b51af1028b174d198f78cd8125c5c6de3951cc50e63ed32b",
+      "master_blob": "e2928d060c4dba4e8048da8c79de9510d24984c8",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1182 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One elegant luminous mithril fantasy shield, long tapering silhouette and finely engraved original radiant star with branching rays, bright metal rendered through pale sepia pencil shading, delicate filigree around the edge. Entire shield visible, no person."
+      }
+    },
+    {
+      "title": "Small Metal Shield of Thorin",
+      "page_id": 3587,
+      "media_id": 9918,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-small-metal-shield-of-thorin.png",
+      "master_commit": "5e4e60f54e8067d98912995af74a8edb04476283",
+      "master_sha256": "9dc6ccf34cef07cf3e36b9a83d52df6b54af0f5307fe720128f9f44da9a18eed",
+      "master_blob": "5ad7dd59ccdb6d40e1a3630625543bf35586e93f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Removed 324 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One small round wooden shield with a robust metal rim and central disk, exquisitely crafted dwarf-style geometric angular engravings and mountain peak ornament around the disk, no person."
+      }
+    },
+    {
+      "title": "Wicker Shield of Elros",
+      "page_id": 3582,
+      "media_id": 9919,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wicker-shield-of-elros.png",
+      "master_commit": "5e4e60f54e8067d98912995af74a8edb04476283",
+      "master_sha256": "cc7ea47ff136ae42966f5273b1ad967e86af7a0346700157a1b10ac3e7d68714",
+      "master_blob": "bf4b3b62fc64277cc265c8d636edbc1b61ba90d8",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 383 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One large finely woven round wicker shield in a wooden frame with decorative interlaced braid, an elaborate woven star pattern and subtle stylized wave motif formed in the wicker. No person."
+      }
+    },
+    {
+      "title": "Soft Armor",
+      "page_id": 2680,
+      "media_id": 9920,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-soft-armor.png",
+      "master_commit": "5e4e60f54e8067d98912995af74a8edb04476283",
+      "master_sha256": "5842d6445470180c2c99ca9ce49fb1c8a895fe19ff3fb578d6aeeb1909eca491",
+      "master_blob": "42aba26555196b4cec1e9cb9fb4246383d2645b8",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 172 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small collection of medieval soft and leather armor garments, a folded simple robe, a leather cuirass with shoulder plates, and an overlapping leather scale tunic arranged together, no mannequin heads or limbs, clearly distinct materials."
+      }
+    },
+    {
+      "title": "Hard Leather Armour",
+      "page_id": 3267,
+      "media_id": 9921,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-hard-leather-armour.png",
+      "master_commit": "5e4e60f54e8067d98912995af74a8edb04476283",
+      "master_sha256": "11518025bd3c05b5cb6b20c9c91055f1c879b050be1fd3439523dd1efd6b7273",
+      "master_blob": "b18a5aa3df8f9461180b4f562dabadef79fdeda5",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 415 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single medieval boiled leather cuirass with separate reinforced molded leather shoulder plates and laced side seams, displayed as an unoccupied garment without any body, authentic finely rendered leather."
+      }
+    },
+    {
+      "title": "Leather Scale Mail",
+      "page_id": 3268,
+      "media_id": 9922,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-leather-scale-mail.png",
+      "master_commit": "5e4e60f54e8067d98912995af74a8edb04476283",
+      "master_sha256": "1422a698a1cced1d2e576bbe2bff7511627a5a0d7cf238975e45d6d72201cf2a",
+      "master_blob": "fd7cbc2c1f723bff3a071b7d26afc25015c98cd7",
+      "width": 1100,
+      "height": 1514,
+      "alpha": "Removed 216 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One unoccupied medieval leather scale mail garment, hardened overlapping leather scales forming a short-sleeved tunic and protective skirt, distinct layered material and stitched seams, no person."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Shields: Mithril Shield of Gil-galad #3591, Small Metal Shield of Thorin #3587, Wicker Shield of Elros #3582; reconcile 13 details and overview #2672, then Soft Armor #2680 in live TOC order. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Soft Armor: Robe #3264, Soft Leather Armour #3265, Studded Leather Armour #3266, Hard Leather Armour of Himring #3270, Leather Scale Mail Thalkettoth #3271, Soft Leather Armour Hithlomir #3269. Then reconcile all 8 plus overview #2680 and continue Spells #1891. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -36337,17 +36451,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T11:03:56.167Z",
+    "verified_at": "2026-12-27T11:33:13.806Z",
     "pages": [
-      3580,
-      3581,
-      3590,
-      3589,
-      3588,
-      3592
+      3591,
+      3587,
+      3582,
+      2680,
+      3267,
+      3268
     ],
-    "art_commit": "017b9d46a95329defa473a5baa50313f176fe03f",
-    "pinned_standards_commit": "4d8ee0a5ea2185006f43a0b65ff415fd95e40bc0",
+    "art_commit": "5e4e60f54e8067d98912995af74a8edb04476283",
+    "pinned_standards_commit": "0fe053278b88ea52354e4206dc7f71a187d2803d",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -36715,6 +36829,16 @@
       "holds": [],
       "mismatches": [],
       "linked": 39
+    },
+    "2672": {
+      "title": "Shields",
+      "checked_at": "2026-12-27T11:33:13.805Z",
+      "details": 13,
+      "verified": 13,
+      "overview_media": 9906,
+      "holds": [],
+      "mismatches": [],
+      "linked": 13
     },
     "2681": {
       "title": "Shadow Books",
