@@ -38925,10 +38925,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate devotional sunburst emblem with an embossed knight's shield and little leaf motifs, a symbolic medieval heraldic representation of a paladin's temporary divine combat blessing, no action, no people."
       }
+    },
+    {
+      "title": "Sleep Evil (Necromancer)",
+      "page_id": 5089,
+      "media_id": 10063,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-dark-rituals-sleep-evil.png",
+      "master_commit": "35c205d6d37b5e4d1702d5312925e22e562a1109",
+      "master_sha256": "5b65d95fc194b1f1b640b3996697d2d71a97c666b303f601cb29e16b6c883ad9",
+      "master_blob": "3d5342b40cddb2d31badaf2f17879ccc5ac1881d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 483 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small fantastical horned animal sleeping naturally curled up on a sheltered rock with a little crescent moon carved into a stone above. Closed eyes and calm posture alone communicate sleep. Absolutely no letters, words, Z marks, speech bubbles, runes or glyphs."
+      }
+    },
+    {
+      "title": "Smite Evil (Priest)",
+      "page_id": 5139,
+      "media_id": 10064,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-battle-blessings-smite-evil.png",
+      "master_commit": "35c205d6d37b5e4d1702d5312925e22e562a1109",
+      "master_sha256": "5d6d5481718dee87ca5758454d6bf65d5ec0066af56b0fe5276ab7b28ffd4ce0",
+      "master_blob": "e5f4eba89a22a7e8cb438695c45e89dee3df10ea",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 2062 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate medieval prayer book open on a small carved lectern, above it a stylized radiant halo and a simple shield-shaped emblem, a metaphor of a priest's temporary divine blessing. No lettering."
+      }
+    },
+    {
+      "title": "Spear of Light (Priest)",
+      "page_id": 5127,
+      "media_id": 10065,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-cleansing-power-spear-of-light.png",
+      "master_commit": "35c205d6d37b5e4d1702d5312925e22e562a1109",
+      "master_sha256": "3527ebec384e3df338110883b0f2154e627b4ed99c31a1b818b80de9d1f0c468",
+      "master_blob": "5fead27ab2f413c6965d463a860b2389a6a47fec",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 667 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact isometric medieval stone dungeon corridor with one slender straight ray of luminous light extending from its archway and illuminating a line of floor tiles, a symbolic depiction of magical light, no physical spear, no combat."
+      }
+    },
+    {
+      "title": "Spear of Oromë (Priest)",
+      "page_id": 5147,
+      "media_id": 10066,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-wrath-of-the-valar-spear-of-orome.png",
+      "master_commit": "35c205d6d37b5e4d1702d5312925e22e562a1109",
+      "master_sha256": "108b39a007fb000e1c828921c13d59c07be2965dde8769d62e1083bb56b3f486",
+      "master_blob": "39bc8a83db723174f22779ec7aed85aaad3894f9",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 3925 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract Renaissance study of divine radiance: an elongated brilliant shaft of light surrounded by carved leaves and delicate starburst filaments emanates from a stylized ornate sun medallion, a magical beam rather than a physical item. No people or combat."
+      }
+    },
+    {
+      "title": "Stinking Cloud (Druid)",
+      "page_id": 5019,
+      "media_id": 10067,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-lesser-charms-stinking-cloud.png",
+      "master_commit": "35c205d6d37b5e4d1702d5312925e22e562a1109",
+      "master_sha256": "e604f43286dc8247b88a1c0c4957625bb95ebe302903798ec41f3ec34490af94",
+      "master_blob": "bcfd86f1e41cd96f3511db914c8f75e9e1684d1f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1457 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A whimsical fantasy botanical engraving of curling vapor drifting from a cluster of foul-smelling swamp mushrooms, an allegory of a localized magical cloud, no chemicals, no apparatus, no harm, no people or creatures."
+      }
+    },
+    {
+      "title": "Storm of Darkness (Necromancer)",
+      "page_id": 5102,
+      "media_id": 10068,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-deadly-powers-storm-of-darkness.png",
+      "master_commit": "35c205d6d37b5e4d1702d5312925e22e562a1109",
+      "master_sha256": "5fd5904b412e58d74fedea51de5c44cf59c704c3df342c1babc0ac80ce0f0327",
+      "master_blob": "8b89af0591b8feede04fb21841cafc002bf7b4ae",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 3360 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A mysterious compact swirling spherical storm formed by overlapping charcoal wisps and shadowy filaments above a tiny carved stone pedestal, an allegory of magical darkness, no people or weapons."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Sleep Evil (Necromancer) #5089, Smite Evil (Priest) #5139, Spear of Light (Priest) #5127, Spear of Oromë (Priest) #5147, Stinking Cloud (Druid) #5019, Storm of Darkness (Necromancer) #5102, Tap Magical Energy (Mage) #5046, Tap Unlife (Necromancer) #5085, Teleport Level (Mage) #5050, Teleport Level (Rogue) #5169, Teleport Other (Mage) #5014, Teleport Other (Rogue) #5170. Sleep Evil requires a letter-free visual revision (quality rejection only). Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Tap Magical Energy (Mage) #5046, Tap Unlife (Necromancer) #5085, Teleport Level (Mage) #5050, Teleport Level (Rogue) #5169, Teleport Other (Mage) #5014, Teleport Other (Rogue) #5170, Teleport Self (Mage) #5012, Teleport Self (Rogue) #5171, Thrust Away (Mage) #5065, Trance (Druid) #5027, Treasure Detection (Mage) #5007, Tremor (Druid) #5029. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -39016,16 +39130,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T23:02:22.090Z",
+    "verified_at": "2026-12-27T23:33:30.892Z",
     "pages": [
-      5235,
-      5070,
-      5217,
-      5018,
-      5216
+      5089,
+      5139,
+      5127,
+      5147,
+      5019,
+      5102
     ],
-    "art_commit": "ee2cbea672e74c2e4b948d57d7cd68d4672fd6b9",
-    "pinned_standards_commit": "168fb40e061f75545c865662ec8cd9b9c3bf8c20",
+    "art_commit": "35c205d6d37b5e4d1702d5312925e22e562a1109",
+    "pinned_standards_commit": "426a6d360cfef55b6b5ad5645ba9060ca09271ca",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -39271,7 +39386,9 @@
     "5089": {
       "title": "Sleep Evil (Necromancer)",
       "reason": "Generated image contains Z lettering outside the subject; rejected in visual inspection. No master archived or featured media assigned. New distinct letter-free draft in next batch.",
-      "checked": "2026-12-27T23:02:22.082Z"
+      "checked": "2026-12-27T23:02:22.082Z",
+      "resolved": "2026-12-27T23:33:30.886Z",
+      "resolution": "Letter-free new illustration inspected and verified; featured media #10063."
     }
   },
   "delivery_failures": {
