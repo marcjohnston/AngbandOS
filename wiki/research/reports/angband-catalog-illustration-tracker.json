@@ -37367,10 +37367,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract short branching arc of magical lightning, flowing between two floating carved mystical stone motifs, all graphite hatch lines and delicate sparks. Symbolic fantasy spell only; no equipment or real-world electrical diagram."
       }
+    },
+    {
+      "title": "Enchant Armour (Paladin)",
+      "page_id": 5218,
+      "media_id": 9980,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-battle-blessings-enchant-armour.png",
+      "master_commit": "b64ecfa934e3683b9f9951501d2b13174099339e",
+      "master_sha256": "92a9a0fbaaa918d84444930a0820f4b77264ec6e81266f9c9923a856e3cd0f01",
+      "master_blob": "2d65c6b37be679a3ffb308869ff51ba1f21965d3",
+      "width": 1252,
+      "height": 1329,
+      "alpha": "Removed 286 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval fantasy breastplate with ornate embossed sun motif and a delicate spiral of blessing sparks, representing magically enhanced defense. Isolated still life."
+      }
+    },
+    {
+      "title": "Enchant Armour (Priest)",
+      "page_id": 5140,
+      "media_id": 9981,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-battle-blessings-enchant-armour.png",
+      "master_commit": "b64ecfa934e3683b9f9951501d2b13174099339e",
+      "master_sha256": "b70b11ebc0b962e47cd3fe83102cd263606ae1f89d2ff1d02845844f85c8460c",
+      "master_blob": "aa239aa9b30aea80596d2fe90f9a40f12cbcd37c",
+      "width": 1177,
+      "height": 1415,
+      "alpha": "Removed 251 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A simple medieval chainmail hauberk with a decorative devotional emblem and a halo of fine radiating light, representing the Priest's armor blessing. Isolated object, no wearer."
+      }
+    },
+    {
+      "title": "Enchant Weapon (Paladin)",
+      "page_id": 5219,
+      "media_id": 9982,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-battle-blessings-enchant-weapon.png",
+      "master_commit": "b64ecfa934e3683b9f9951501d2b13174099339e",
+      "master_sha256": "05541f994d08acd43a1c7e4d42f18f147df2fdcdfc5a9e4c9355272393325248",
+      "master_blob": "7acfd3d83216c66bae51461d61385739c09a3769",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2037 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornamental medieval fantasy heraldic sword emblem surrounded by luminous engraved stars and a small devotional sun motif, representing a paladin's blessing. Decorative illustration, not realistic functional specifications, no fight or user."
+      }
+    },
+    {
+      "title": "Enchant Weapon (Priest)",
+      "page_id": 5141,
+      "media_id": 9983,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-battle-blessings-enchant-weapon.png",
+      "master_commit": "b64ecfa934e3683b9f9951501d2b13174099339e",
+      "master_sha256": "ba2a52f69dd5c0843b55aa19e14702e816c1157e345c567ec05536ab0947aa7f",
+      "master_blob": "099020a6bcdbc1db7fba96f614949d04c4fffdd8",
+      "width": 1297,
+      "height": 1283,
+      "alpha": "Removed 334 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A carved stylized medieval fantasy mace depicted as a devotional relief inside a circular starburst medallion, symbolizing a priest's enchantment. Abstract decorative heraldry, no functional diagram or fight."
+      }
+    },
+    {
+      "title": "Explosion (Mage)",
+      "page_id": 5068,
+      "media_id": 9984,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-wizards-tome-of-power-explosion.png",
+      "master_commit": "b64ecfa934e3683b9f9951501d2b13174099339e",
+      "master_sha256": "9e9f940ec30d89dae6324227115b059607174dacb35988391e33079c193cbe2e",
+      "master_blob": "495cf552f07ea9039383639c7610d4e43da95118",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2506 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract compact spherical burst of magical energy represented by radiating irregular graphite shards and concentric waves, like an antique elemental emblem. Pure fantasy, not a depiction of real-world explosives or devices, no people or damage to structures."
+      }
+    },
+    {
+      "title": "Find Traps, Doors & Stairs (Mage)",
+      "page_id": 5001,
+      "media_id": 9985,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-first-spells-find-traps-doors-stairs.png",
+      "master_commit": "b64ecfa934e3683b9f9951501d2b13174099339e",
+      "master_sha256": "dea3a404b111808d6451c5a9a3aac1f8b4945d2e46cbb676f66de24bdd177498",
+      "master_blob": "af9331f061e4b61be9235c108f07616af3bfa958",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1198 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An arcane scholar's rolled parchment dungeon chart with stylized miniature symbols for a closed door, a stairway, and a hazard glyph, framed by a carved magical eye-shaped magnifying lens. Compact original fantasy symbolic still life, no text or real-world trap details."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Enchant Armour (Paladin) #5218, Enchant Armour (Priest) #5140, Enchant Weapon (Paladin) #5219, Enchant Weapon (Priest) #5141, Explosion (Mage) #5068, Find Traps, Doors &amp; Stairs (Mage) #5001, Fire Ball (Mage) #5006, Forceful Blow (Blackguard) #5247, Fox Form (Druid) #5015, Frighten (Necromancer) #5092, Frost Bolt (Mage) #5010, Fume of Mordor (Necromancer) #5100. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Fire Ball (Mage) #5006, Forceful Blow (Blackguard) #5247, Fox Form (Druid) #5015, Frighten (Necromancer) #5092, Frost Bolt (Mage) #5010, Fume of Mordor (Necromancer) #5100, Glyph of Warding (Priest) #5143, Grim Purpose (Blackguard) #5239, Grond's Blow (Necromancer) #5097, Haste Self (Druid) #5033, Haste Self (Ranger) #5231, Healing (Paladin) #5214. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -37458,17 +37572,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T16:06:56.900Z",
+    "verified_at": "2026-12-27T16:38:14.210Z",
     "pages": [
-      5094,
-      5126,
-      5052,
-      5031,
-      5023,
-      5005
+      5218,
+      5140,
+      5219,
+      5141,
+      5068,
+      5001
     ],
-    "art_commit": "4f5534833f9cebbeadbdfc7b37f9ff263978e841",
-    "pinned_standards_commit": "92de19bd6cd63b82b2bf617241678a03fe869497",
+    "art_commit": "b64ecfa934e3683b9f9951501d2b13174099339e",
+    "pinned_standards_commit": "2da829eb7dd207ba3f8d4e99e19c7f3cf9698d53",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
