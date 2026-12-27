@@ -34403,10 +34403,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single ornamental fantasy ring with an unusual asymmetrical angular gemstone held in sloping carved ridges, three-quarter view showing entire band. No color."
       }
+    },
+    {
+      "title": "Ring of Resist Fire and Cold",
+      "page_id": 2902,
+      "media_id": 9817,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-resist-fire-and-cold.png",
+      "master_commit": "a90307a35dff614c81957b97fb77ff405067dfdc",
+      "master_sha256": "73706384972e5b55f3f11b627b5748d467c823119dbb7e859c73ff963e5f25fd",
+      "master_blob": "7780aabcb5353e1e774eab1d30de557a5a8b79f7",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 623 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view, with an oval inset and paired decorative engraved motifs of curling flame and crystalline frost on opposite shoulders. Neutral sepia throughout."
+      }
+    },
+    {
+      "title": "Ring of Searching",
+      "page_id": 2893,
+      "media_id": 9818,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-searching.png",
+      "master_commit": "a90307a35dff614c81957b97fb77ff405067dfdc",
+      "master_sha256": "956057a2368fffddeef14f44e021afb10bd776b759c048da6469e557c60368c0",
+      "master_blob": "e316fae22d25211e0f66cc5ebd8e78ea06eaf32f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1446 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view, with a small engraved compass rose inside its raised round bezel and minute directional incisions on the shoulders."
+      }
+    },
+    {
+      "title": "Ring of See Invisible",
+      "page_id": 2920,
+      "media_id": 9820,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-see-invisible.png",
+      "master_commit": "a90307a35dff614c81957b97fb77ff405067dfdc",
+      "master_sha256": "a953baed62e8ca9ae33088210836119c7aa0dfb6594f048abd5a5d7c448701ac",
+      "master_blob": "f23874344686a403cc3b651b4a0b4098a1a62998",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 487 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a raised stylized eye motif framed in delicate engraved rays, engraved band, neutral sepia only."
+      }
+    },
+    {
+      "title": "Ring of Slaying",
+      "page_id": 2906,
+      "media_id": 9821,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-slaying.png",
+      "master_commit": "a90307a35dff614c81957b97fb77ff405067dfdc",
+      "master_sha256": "8469c40d725c31764fefa5ed0aeddd0edb464fa414bd23b3caadab9e7e4f048f",
+      "master_blob": "315726887135b4c0742da0b7a7da172d2bd8a13e",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 1553 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a faceted lozenge-shaped bezel and angular geometric knotwork engraving on shoulders, no weapon shapes."
+      }
+    },
+    {
+      "title": "Ring of Slow Digestion",
+      "page_id": 2919,
+      "media_id": 9822,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-slow-digestion.png",
+      "master_commit": "a90307a35dff614c81957b97fb77ff405067dfdc",
+      "master_sha256": "f57146a168dc2548a17f74bd29099991a01ea819de6d1960495d2f4974f60371",
+      "master_blob": "e67a837bfa377e6dd90a4c6a1b9d2b001d1e8e87",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1327 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A complete medieval finger ring in three-quarter view with a tiny engraved hourglass framed by elegantly curled vine ornament on a rounded rectangular bezel."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Rings: Resist Fire and Cold #2902, Resist Poison #2901, Searching #2893, See Invisible #2920, Slaying #2906, Slow Digestion #2919. Attach computer before image generation; preserve earlier holds; no retry for Ring of Light #2903.",
+  "next_in_order": "Next Rings: Soulkeeping #2904, Speed #2898, Strength #2895, Teleportation #2914, Dog #2917, Mouse #2916; then six fixed artifacts. Attach computer before image generation; preserve earlier holds; no retry for Ring of Resist Poison #2901.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -34494,16 +34589,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T02:33:13.570Z",
+    "verified_at": "2026-12-27T03:01:10.976Z",
     "pages": [
-      2894,
-      2907,
-      2913,
-      2911,
-      2912
+      2902,
+      2893,
+      2920,
+      2906,
+      2919
     ],
-    "art_commit": "bb2e292b49c4d27d7a3ed15f45d1d61fd831b0fa",
-    "pinned_standards_commit": "4c88bd2613702fcd2c5be34ad8d685e558cfa534",
+    "art_commit": "a90307a35dff614c81957b97fb77ff405067dfdc",
+    "pinned_standards_commit": "411f2d8c2e5ef3a16644230cedde9ac72f9f81cf",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -34514,6 +34609,11 @@
     "index_blob": "93327fc92650773e51b2b2ab721e1ccf0943b505"
   },
   "generation_holds": {
+    "2901": {
+      "title": "Ring of Resist Poison",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-27T03:01:10.976Z"
+    },
     "2903": {
       "title": "Ring of Light",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
