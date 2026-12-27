@@ -37139,10 +37139,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic rogue's narrow dungeon spyglass laid beside a small rolled stone corridor map on which a few mythical creature icons appear. Single compact isolated fantasy still life, not a map of a real place, no words."
       }
+    },
+    {
+      "title": "Detect Stairs (Rogue)",
+      "page_id": 5164,
+      "media_id": 9966,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-first-spells-detect-stairs.png",
+      "master_commit": "66aa5d5e5b1d4b52f2f26e4ae73f3d4637295f3c",
+      "master_sha256": "a28609091c41c8464e793d3568e7450df7098bde86508ee7407e9d06076c461a",
+      "master_blob": "27f92f4daa88f1e79e368279fae615823e34f164",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 465 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small antique dungeon map on a rolled parchment, featuring two prominent stairway symbols going upward and downward, with an ornate magnifying lens over one stairway. Symbolic isolated medieval fantasy vignette, no words."
+      }
+    },
+    {
+      "title": "Detection (Mage)",
+      "page_id": 5053,
+      "media_id": 9967,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-arcane-control-detection.png",
+      "master_commit": "66aa5d5e5b1d4b52f2f26e4ae73f3d4637295f3c",
+      "master_sha256": "459d827c6e30d0d7febc0f01960ad78755ce3620b1efb88f5812ac558f9eae38",
+      "master_blob": "38af0e543d8b0733a62a3e5965e75310568d4e18",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 1290 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An open circular scrying astrolabe revealing an illustrative miniature dungeon plan inside its decorative ring, showing tiny door, stair, chest, ore crystal, and mythical creature glyphs. No text, compact fantasy emblem, symbolic rather than literal artifact."
+      }
+    },
+    {
+      "title": "Dimension Door (Mage)",
+      "page_id": 5049,
+      "media_id": 9969,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-arcane-control-dimension-door.png",
+      "master_commit": "66aa5d5e5b1d4b52f2f26e4ae73f3d4637295f3c",
+      "master_sha256": "4c07a786b46f4d9dcca36232d6ca8475818ba976ccd8f313565749b7e2f0e977",
+      "master_blob": "25f29af7371efc28f1b0da39204ed3c573518329",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 5226 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Two miniature freestanding medieval stone doorways at contrasting angles connected by a delicate curved ribbon of magical energy, one doorway holds a starry swirl of graphite. Symbolic dimensional passage, isolated compact composition."
+      }
+    },
+    {
+      "title": "Disable Traps, Destroy Doors (Mage)",
+      "page_id": 5013,
+      "media_id": 9970,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-magical-defences-disable-traps-destroy-doors.png",
+      "master_commit": "66aa5d5e5b1d4b52f2f26e4ae73f3d4637295f3c",
+      "master_sha256": "5ac489cdf89f2378a1c86cc47b0affbee7cd8af234fd9af1f5732d9a3564d4dd",
+      "master_blob": "8da8f8f30d268b1bb4c4987782fd9f1486a9354f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4424 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An old wooden dungeon doorway fading into magical sparks beside a small broken ornamental floor glyph, representing magical removal of dungeon doors and traps. No functional mechanism or instructions, fantasy only."
+      }
+    },
+    {
+      "title": "Disenchant (Necromancer)",
+      "page_id": 5091,
+      "media_id": 9971,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-dark-rituals-disenchant.png",
+      "master_commit": "66aa5d5e5b1d4b52f2f26e4ae73f3d4637295f3c",
+      "master_sha256": "bd49a330caca4cab6551fabfbc29694ea7dec2f1f1bb40ae79998558b8a38490",
+      "master_blob": "74d3dca827a1dce550acf44beb56df0fcf5e4187",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 669 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A carved magical crystal surrounded by a delicate starburst of dissipating energy and a tapering ribbon of shadow, symbolizing the loss of a magical enchantment. Pure fantasy still life, no figures or injury."
+      }
+    },
+    {
+      "title": "Dispel Evil (Priest)",
+      "page_id": 5128,
+      "media_id": 9972,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-cleansing-power-dispel-evil.png",
+      "master_commit": "66aa5d5e5b1d4b52f2f26e4ae73f3d4637295f3c",
+      "master_sha256": "799ea252034538af643c26eddbaf7dafadf430a321f09b836b840d4bc746fe60",
+      "master_blob": "28627e312d2376977f02e411f8a27c8dfe06c2e0",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1002 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A radiating medieval devotional sun emblem whose rays cause tiny shadowy gargoyle silhouettes to dissolve into stippled graphite at its perimeter. Symbolic fantasy allegory, no real people, fighting or injury."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Detect Stairs (Rogue) #5164, Detection (Mage) #5053, Dimension Door (Mage) #5049, Disable Traps, Destroy Doors (Mage) #5013, Disenchant (Necromancer) #5091, Dispel Evil (Priest) #5128, Dispel Life (Necromancer) #5094, Dispel Undead (Priest) #5126, Door Creation (Mage) #5052, Eagle's Flight (Druid) #5031, Earth Rising (Druid) #5023, Electric Arc (Mage) #5005. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Dispel Life (Necromancer) #5094, Dispel Undead (Priest) #5126, Door Creation (Mage) #5052, Eagle's Flight (Druid) #5031, Earth Rising (Druid) #5023, Electric Arc (Mage) #5005, Enchant Armour (Paladin) #5218, Enchant Armour (Priest) #5140, Enchant Weapon (Paladin) #5219, Enchant Weapon (Priest) #5141, Explosion (Mage) #5068, Find Traps, Doors &amp; Stairs (Mage) #5001. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -37230,17 +37344,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T15:05:25.760Z",
+    "verified_at": "2026-12-27T15:36:10.795Z",
     "pages": [
-      5206,
-      5120,
-      5017,
-      5222,
-      5003,
-      5163
+      5164,
+      5053,
+      5049,
+      5013,
+      5091,
+      5128
     ],
-    "art_commit": "0b2aa79ce59895427f7144437d0aff0e95a298ac",
-    "pinned_standards_commit": "8d585c83fd202c21b0f54e8887cc3b894b8ec369",
+    "art_commit": "66aa5d5e5b1d4b52f2f26e4ae73f3d4637295f3c",
+    "pinned_standards_commit": "5f0ed2a97b7416f446d6d76cf740ccc875198c0b",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
