@@ -35106,10 +35106,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with an ornamental sculpted spiral snail shell finial and gently curved incisions on shaft, entire rod visible diagonally."
       }
+    },
+    {
+      "title": "Rod of Speed",
+      "page_id": 4782,
+      "media_id": 9857,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rod-of-speed.png",
+      "master_commit": "86eb04a5cea68c3845655b02379e5dc7272d7163",
+      "master_sha256": "a931a119c68ebc8706daa2a274f1613994c5b9169a9db93df777546141aee786",
+      "master_blob": "86d24c0fb439c4862740fe34c10172160688a849",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1039 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with an elegant wing-shaped ornamental finial and finely engraved feather motifs along the shaft; whole rod visible diagonally."
+      }
+    },
+    {
+      "title": "Rod of Teleport Other",
+      "page_id": 4779,
+      "media_id": 9858,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rod-of-teleport-other.png",
+      "master_commit": "86eb04a5cea68c3845655b02379e5dc7272d7163",
+      "master_sha256": "13c685b96894a1f51395b20ba44718ff70be7a99e07d93a251113b0b0db52dd6",
+      "master_blob": "89878adf75a302702a8db4edfc1c4e2313f03131",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 804 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with two linked circles sculpted in its finial and spiraling geometric engraving on shaft; whole rod visible diagonally."
+      }
+    },
+    {
+      "title": "Rod of Treasure Location",
+      "page_id": 4760,
+      "media_id": 9859,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rod-of-treasure-location.png",
+      "master_commit": "86eb04a5cea68c3845655b02379e5dc7272d7163",
+      "master_sha256": "9df3364303e0212ba5f5b9abf8bb4b4b21262cd8e4972a5740dc58b5d6133a36",
+      "master_blob": "4327447d4780797d23273c3a46ab1c9e9080f1b0",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1288 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with a tiny decorative treasure chest carved in raised relief at the tip and a shaft with faceted lozenge motifs; whole rod visible diagonally."
+      }
+    },
+    {
+      "title": "Scrolls",
+      "page_id": 1865,
+      "media_id": 9860,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scrolls.png",
+      "master_commit": "86eb04a5cea68c3845655b02379e5dc7272d7163",
+      "master_sha256": "ef387ada9cd39c719ce2582798bd73da23612cc0ebbd3b9c17354795d92770c2",
+      "master_blob": "6406ecff62eaff3996e9f89324af43f49400b7d9",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 312 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact group study of three distinct medieval parchment scrolls, one bound by a ribbon, one rolled around wooden rollers, and one partially unrolled with tiny abstract pen marks and decorative border; all isolated as one compact grouping, no readable letters."
+      }
+    },
+    {
+      "title": "Scroll of Acquirement",
+      "page_id": 4456,
+      "media_id": 9861,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-acquirement.png",
+      "master_commit": "86eb04a5cea68c3845655b02379e5dc7272d7163",
+      "master_sha256": "a0b5669130bb05a4d1aeb98a8cd554996edd11f28fa0a655fc054355a8e5d143",
+      "master_blob": "f937674a438c4de41180e623ea3436a28d225573",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 287 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single medieval parchment scroll partly unrolled in perspective with curling outer edges, one simple hand-drawn decorative chest-shaped emblem in the center as an allegory of acquisition, tiny abstract pen strokes, no readable text; whole scroll visible."
+      }
+    },
+    {
+      "title": "Scroll of *Acquirement*",
+      "page_id": 4457,
+      "media_id": 9862,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-star-acquirement.png",
+      "master_commit": "86eb04a5cea68c3845655b02379e5dc7272d7163",
+      "master_sha256": "3ec2bef96d9e3bfc305497b118b3c35195c21163034c875f852c269e931ca9c0",
+      "master_blob": "68ee5ea0ef17d5cea4686630afb03a433388212a",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 495 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single ornate medieval parchment scroll partly unrolled with finely curled edges and elaborate manuscript ornamentation framing three small jewel-like hand-drawn geometric medallions, abstract pen marks, no readable text; whole scroll visible."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Rods: Speed #4782, Teleport Other #4779, Treasure Location #4760, then reconcile Rods; use remaining batch slots for Scrolls #1865 overview and first alphabetized details after checking live TOC. Preserve holds including Acid Balls #4771 and Restoration #4778; do not retry. Detail asset names use rod-of- or scroll-of- prefix. Attach computer before generation.",
+  "next_in_order": "Rods reconciled. Next Scrolls: Aggravate Monster #4475, Banishment #4459, Blessing #4465, Curse Armour #4477, Curse Weapon #4478, Darkness #4476. Preserve all previous holds. Detail asset names use scroll-of- prefix with star- for starred kinds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -35197,16 +35311,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T06:02:15.468Z",
+    "verified_at": "2026-12-27T06:33:54.860Z",
     "pages": [
-      4764,
-      4777,
-      4763,
-      4783,
-      4773
+      4782,
+      4779,
+      4760,
+      1865,
+      4456,
+      4457
     ],
-    "art_commit": "7a33f0dd2d8c68327635a09ee0695d3d3e0122dd",
-    "pinned_standards_commit": "c6c570802d25710671fdec89f9256eafa16e9d46",
+    "art_commit": "86eb04a5cea68c3845655b02379e5dc7272d7163",
+    "pinned_standards_commit": "75782770e801fc779273a95011a3078494ae76e4",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -35544,5 +35659,24 @@
     ],
     "unaccounted": [],
     "toc_links_verified": 36
+  },
+  "rods_reconciliation": {
+    "verified_at": "2026-12-27T06:33:54.860Z",
+    "overview_page_id": 1864,
+    "overview_media_id": 9836,
+    "detail_pages": 25,
+    "verified_detail_pages": 23,
+    "generation_holds": [
+      {
+        "id": 4771,
+        "title": "Rod of Acid Balls"
+      },
+      {
+        "id": 4778,
+        "title": "Rod of Restoration"
+      }
+    ],
+    "unaccounted": [],
+    "toc_links_verified": 25
   }
 }
