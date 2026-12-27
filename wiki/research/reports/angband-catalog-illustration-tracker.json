@@ -36474,10 +36474,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One elegant pliable leather cuirass with a subtle embossed twisting pathway amid closely woven leaflike motifs, supple layered leather with a low-profile clasp and carefully detailed seams, no wearer."
       }
+    },
+    {
+      "title": "Spells",
+      "page_id": 1891,
+      "media_id": 9929,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spells.png",
+      "master_commit": "52c92365f8c84f18f892b010f0dff2c9849c7725",
+      "master_sha256": "98ee3bf54edf01c62b2ae2049fec7f64112306f9e175ac6211e15fa2fbb310b6",
+      "master_blob": "2decefddab850346d081f014a24d66e91c4a8009",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 542 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A scholarly collection of magical implements, four ornate different medieval spellbooks arranged with one open volume, a crystal orb and a small curved wizard's staff, symbolic geometric diagrams confined to the open book. No words."
+      }
+    },
+    {
+      "title": "Acid Spray (Mage)",
+      "page_id": 5009,
+      "media_id": 9930,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-attacks-and-knowledge-acid-spray.png",
+      "master_commit": "52c92365f8c84f18f892b010f0dff2c9849c7725",
+      "master_sha256": "81b521c3091d8e055a4a8c54094062bded74335627fc6359ef115bbfd7c87b66",
+      "master_blob": "15810c11a74a76021116ccf87d01cedba8e80d7b",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 424 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An imaginary medieval alchemical spell study: a spread of droplets and curling wisps fanning across a small, slightly inclined rectangular stone tablet with an ornate border. The diagram symbolizes a cone of magical acid. No people, real chemicals or damage."
+      }
+    },
+    {
+      "title": "Annihilate (Necromancer)",
+      "page_id": 5096,
+      "media_id": 9931,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-deadly-powers-annihilate.png",
+      "master_commit": "52c92365f8c84f18f892b010f0dff2c9849c7725",
+      "master_sha256": "a3c702606d34e51b332dcc128ceef971e3a64f09b102d4841362b8396c8ca26b",
+      "master_blob": "e685ffff6cd86a40cbcec1ad0ccda6e36841221c",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Removed 945 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract medieval fantasy allegory for life-draining magic: a small ornate hourglass whose sand appears to flow into a narrow twisting spiral at its center, detailed etched metal and glass, isolated object, no victim or violence."
+      }
+    },
+    {
+      "title": "Banish Evil (Priest)",
+      "page_id": 5145,
+      "media_id": 9932,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-wrath-of-the-valar-banish-evil.png",
+      "master_commit": "52c92365f8c84f18f892b010f0dff2c9849c7725",
+      "master_sha256": "a89680c439fef6dd6c0646d3b71083cbfec1d5333d76ae200e8c09d97111ce9e",
+      "master_blob": "d29380daf50eab1ee16bec1f156c3dc1b570d8cb",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 463 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic medieval divine magic study, a small ornate radiant sun-shaped talisman above two stone archway motifs linked by delicate curved paths on a single engraved stone disk, symbolizing magically sending creatures away. No people."
+      }
+    },
+    {
+      "title": "Banish Spirits (Necromancer)",
+      "page_id": 5098,
+      "media_id": 9933,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-deadly-powers-banish-spirits.png",
+      "master_commit": "52c92365f8c84f18f892b010f0dff2c9849c7725",
+      "master_sha256": "9b1c96c2c8a8c059c7238930a6182f301c4695186d8fb97a4a5b33ca36df9298",
+      "master_blob": "5902aa0fd16a1d8f9a837872194311fa7c7ac9df",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 625 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single finely carved circular stone talisman bearing two tiny ethereal cloud silhouettes drifting outward from a crescent and arched doorway emblem, an allegory for teleporting spirits. No people or violence."
+      }
+    },
+    {
+      "title": "Banishment (Mage)",
+      "page_id": 5069,
+      "media_id": 9934,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-wizards-tome-of-power-banishment.png",
+      "master_commit": "52c92365f8c84f18f892b010f0dff2c9849c7725",
+      "master_sha256": "ade1c032630fe2b635b71a51fc34ea72d766321598508e4df507f80f1950d8cb",
+      "master_blob": "cabc61c9b994fc03aafb03915de705cfd78de2ee",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 148 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An antique round wizard's medallion engraved with several repeating abstract geometric glyph shapes that gradually disappear into concentric rings; original shapes not actual writing, distinct design with carved rim, symbolizing a fantasy creature banishment spell."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells #1891 and its children in live TOC order. Verify appropriate distinct spell illustrations; no color exception based on mechanics or glyph. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Bat Form (Necromancer) #5086, Bear Form (Druid) #5030, Become Pukel-man (Druid) #5032, Berserk Strength (Blackguard) #5237, Bless (Paladin) #5205, Bless (Priest) #5122, Bloodlust (Blackguard) #5246, Brand Ammunition (Ranger) #5229, Call Light (Paladin) #5210, Call Light (Priest) #5119, Clairvoyance (Paladin) #5215, Clairvoyance (Priest) #5137. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -36565,17 +36679,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T12:05:08.745Z",
+    "verified_at": "2026-12-27T12:35:38.422Z",
     "pages": [
-      3264,
-      3265,
-      3266,
-      3270,
-      3271,
-      3269
+      1891,
+      5009,
+      5096,
+      5145,
+      5098,
+      5069
     ],
-    "art_commit": "78f9a9b0fbe06e7c3c585e7e190151ac15e45340",
-    "pinned_standards_commit": "eb0ef9e6e0d96c760fc0de7551f0b4ea481b751c",
+    "art_commit": "52c92365f8c84f18f892b010f0dff2c9849c7725",
+    "pinned_standards_commit": "d672c746afbe7304e08b66fc2c976ff303fe6732",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
