@@ -34308,10 +34308,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single medieval fantasy ring with six-point crystalline snowflake design on a clear faceted stone bezel and delicate engraved shoulders, three-quarter view of entire band. No color."
       }
+    },
+    {
+      "title": "Ring of Intelligence",
+      "page_id": 2894,
+      "media_id": 9810,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-intelligence.png",
+      "master_commit": "bb2e292b49c4d27d7a3ed15f45d1d61fd831b0fa",
+      "master_sha256": "cc6b02bb4dd1262996975f3b00fbaddb415a3f9700c98e7b11061b61f10145cb",
+      "master_blob": "36206041472b01d06d60b22a8cf08ab6f5f144cc",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 705 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single medieval fantasy signet ring with a tiny open book relief and finely engraved geometric border, three-quarter view showing the entire band. No color, no writing."
+      }
+    },
+    {
+      "title": "Ring of Lightning",
+      "page_id": 2907,
+      "media_id": 9811,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-lightning.png",
+      "master_commit": "bb2e292b49c4d27d7a3ed15f45d1d61fd831b0fa",
+      "master_sha256": "11ece4cd76da8fea6c3bea7583a4541c4922c79a1722b3557774daa82d8400a0",
+      "master_blob": "6e60b29d32e3a3faaaa6e4d41ec48008df587e8f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1389 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single medieval fantasy ring with an angular facet-cut gem and zigzag decorative motif engraved along its shoulders, three-quarter view showing the entire band. No color, no electrical effects."
+      }
+    },
+    {
+      "title": "Ring of Open Wounds",
+      "page_id": 2913,
+      "media_id": 9812,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-open-wounds.png",
+      "master_commit": "bb2e292b49c4d27d7a3ed15f45d1d61fd831b0fa",
+      "master_sha256": "468a9bdc465a666d358edd450414bfefeaadf095a48f12307ed29e60634e4bdf",
+      "master_blob": "ee81afc0c21c190f07c0d7717248dc69e278c710",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 653 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single antique fantasy ring with a rugged oval stone bearing an abstract fissure pattern and asymmetrical carved ridges around the band, three-quarter view showing entire band; jewelry only, no bodily imagery or injury, no color."
+      }
+    },
+    {
+      "title": "Ring of Protection",
+      "page_id": 2911,
+      "media_id": 9813,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-protection.png",
+      "master_commit": "bb2e292b49c4d27d7a3ed15f45d1d61fd831b0fa",
+      "master_sha256": "d81e33cbc7c67ee370f51300517e5139291b6c59ccbd285396ba1844fad1adfa",
+      "master_blob": "fd47e8f0a8aa8b83395b888cb01def33ce1a3959",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 182 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single broad medieval fantasy signet ring with a raised ornamental shield-shaped bezel and decorative interlocking knot pattern, three-quarter view showing entire band. No color."
+      }
+    },
+    {
+      "title": "Ring of Reckless Attacks",
+      "page_id": 2912,
+      "media_id": 9814,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ring-of-reckless-attacks.png",
+      "master_commit": "bb2e292b49c4d27d7a3ed15f45d1d61fd831b0fa",
+      "master_sha256": "6d5dcfca27aa85255a5f96388450304772af7a6b824ae09ecca9846c0d4a0249",
+      "master_blob": "0e68c19d1fdeb9b43979e60a966ff4eacb1f332b",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 2301 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single ornamental fantasy ring with an unusual asymmetrical angular gemstone held in sloping carved ridges, three-quarter view showing entire band. No color."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Rings: Intelligence #2894, Light #2903, Lightning #2907, Open Wounds #2913, Protection #2911, Reckless Attacks #2912. Attach computer before image generation; preserve earlier holds.",
+  "next_in_order": "Next Rings: Resist Fire and Cold #2902, Resist Poison #2901, Searching #2893, See Invisible #2920, Slaying #2906, Slow Digestion #2919. Attach computer before image generation; preserve earlier holds; no retry for Ring of Light #2903.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -34399,17 +34494,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T02:01:54.768Z",
+    "verified_at": "2026-12-27T02:33:13.570Z",
     "pages": [
-      2918,
-      2915,
-      2922,
-      2899,
-      2921,
-      2905
+      2894,
+      2907,
+      2913,
+      2911,
+      2912
     ],
-    "art_commit": "11d26111cd4a6af19f3c5da450415a202786396f",
-    "pinned_standards_commit": "d551e116f46c0228d8bc57ba92f746fcc326e16c",
+    "art_commit": "bb2e292b49c4d27d7a3ed15f45d1d61fd831b0fa",
+    "pinned_standards_commit": "4c88bd2613702fcd2c5be34ad8d685e558cfa534",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -34420,6 +34514,11 @@
     "index_blob": "93327fc92650773e51b2b2ab721e1ccf0943b505"
   },
   "generation_holds": {
+    "2903": {
+      "title": "Ring of Light",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-27T02:33:13.570Z"
+    },
     "2909": {
       "title": "Ring of Accuracy",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
