@@ -33871,10 +33871,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult human-like tall medieval fantasy traveler with long dark uncolored hair, weathered cloak, simple tunic and sturdy boots, tall robust build, quietly standing in dignified neutral pose, full-body character study, unarmed, no combat."
       }
+    },
+    {
+      "title": "Quests",
+      "page_id": 1772,
+      "media_id": 9775,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-quests.png",
+      "master_commit": "5e32ca3dea628a86b78acec238a8aea2864164a1",
+      "master_sha256": "7d18e72f22f490ed688500b21bdd9ee7833984027a5ad2e7d603dcb3286eb22c",
+      "master_blob": "dba353dc66eee61ba5988cbbe0eb563cbcae7865",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 3013 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact medieval adventurer's open quest ledger with exactly two completely blank ruled entries, a rolled parchment and compass beside it; plain pages with simple geometric corner flourishes only, no creatures, no characters, no portraits, no monsters, no letters or numbers. Illustrates a quest log generically."
+      }
+    },
+    {
+      "title": "Dwarf",
+      "page_id": 6343,
+      "media_id": 9776,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-dwarf.png",
+      "master_commit": "5e32ca3dea628a86b78acec238a8aea2864164a1",
+      "master_sha256": "6712db56f70bacfc80f97a5f42f078433dbf76444e99b00ae4dde879148a6355",
+      "master_blob": "a4ae7a6a6e1c1cbce0432ab3fd78c3417988982a",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1093 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult fantasy dwarf, approximately four feet tall, broad and sturdy with a full intricately braided beard, thick belted tunic and heavy walking boots, sturdy cloak, relaxed natural standing pose, fully clothed, unarmed, full-body character study."
+      }
+    },
+    {
+      "title": "Elf",
+      "page_id": 6336,
+      "media_id": 9777,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-elf.png",
+      "master_commit": "5e32ca3dea628a86b78acec238a8aea2864164a1",
+      "master_sha256": "89bee7d6a87d5a92a208b0d9eaf3bb4818b47b9a1a2f0fecc4b63906ef0470db",
+      "master_blob": "922171ca40ee31e5cd477ac1c781aee1531f4093",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 787 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult fantasy elf, tall slender lithe figure with long pointed ears, refined facial features and long flowing hair, simple embroidered medieval travel tunic and cloak, fully clothed, relaxed natural standing pose, unarmed, full-body character study."
+      }
+    },
+    {
+      "title": "Gnome",
+      "page_id": 6342,
+      "media_id": 9778,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-gnome.png",
+      "master_commit": "5e32ca3dea628a86b78acec238a8aea2864164a1",
+      "master_sha256": "0ff70fd3c7945438b8afc984458df5ccd36fe7d1531310c4ed97255a4e2ba778",
+      "master_blob": "0752337829099c7b11c094bb7e8c3d836482cd79",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1745 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult fantasy gnome, short approximately three feet four inches tall, compact build, mature face, small rounded nose and short neat beard, practical medieval artisan's tunic and little belt pouch, fully clothed, unarmed, full-body character study in neutral standing pose."
+      }
+    },
+    {
+      "title": "Half-Elf",
+      "page_id": 6338,
+      "media_id": 9779,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-half-elf.png",
+      "master_commit": "5e32ca3dea628a86b78acec238a8aea2864164a1",
+      "master_sha256": "eb1defacb07f7aa23ca2eab94249aa2db321b003a906bd7b624e772511f8c7c6",
+      "master_blob": "42c6732481ee7c59b4413f6b70f323f265f85bc4",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 228 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original adult fantasy half-elf, human-like slender figure with subtly pointed ears, shoulder-length hair and practical medieval tunic and flowing hooded cloak, a neutral friendly expression, fully clothed, unarmed, full-body standing study."
+      }
+    },
+    {
+      "title": "Half-Orc",
+      "page_id": 6346,
+      "media_id": 9780,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-race-half-orc.png",
+      "master_commit": "5e32ca3dea628a86b78acec238a8aea2864164a1",
+      "master_sha256": "e90b5d3605b11c5e75ee5b9d4cde8250733596ea3806739ce96463c2dc9acd73",
+      "master_blob": "b7b8d209417808812e525929f463b858c5b984fa",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 774 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy half-orc adventurer with an adult-looking broad human-like body, squat strong build, slightly pointed ears, pronounced heavy brow and modest lower tusks, plain medieval travel clothing, relaxed neutral pose, fully clothed, unarmed, full body."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next: Quests overview #1772 visual quality revision (no creature illustrations), then Races Dwarf #6343, Elf #6336, Gnome #6342, Half-Elf #6338, Half-Orc #6346. Attach computer before image generation; preserve earlier holds.",
+  "next_in_order": "Next: Races Half-Troll #6345, High-Elf #6347, Hobbit #6341, Human #6339, Kobold #6351, then reconcile Races and check Rings #1875. Attach computer before image generation; preserve earlier holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -33962,16 +34076,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T00:04:42.563Z",
+    "verified_at": "2026-12-27T00:31:40.910Z",
     "pages": [
-      4347,
-      6354,
-      6357,
-      1805,
-      6344
+      1772,
+      6343,
+      6336,
+      6342,
+      6338,
+      6346
     ],
-    "art_commit": "27b747807a0bd80d210accfd0bfd93cf28be6dde",
-    "pinned_standards_commit": "6f47fa9f53b84e6da20b3ec1d5bb818b6141e3a3",
+    "art_commit": "5e32ca3dea628a86b78acec238a8aea2864164a1",
+    "pinned_standards_commit": "fd9fd722c45c56922d70ed7bdbdbb9bb284d5697",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -34156,7 +34271,8 @@
     "1772": {
       "title": "Quests",
       "reason": "The generated ledger included a dragon medallion, incorrectly suggesting a separate dragon quest. Visual quality rejected, not moderation; no archive or upload. Revise with two blank entries and no creatures.",
-      "last_checked": "2026-12-27T00:04:42.563Z"
+      "last_checked": "2026-12-27T00:04:42.563Z",
+      "resolution": "Revised original ledger illustration has exactly two plain blank entries, no creatures or implied alternative quest. Archived, installed, verified."
     },
     "4354": {
       "title": "Potion of Cure Critical Wounds",
@@ -34220,6 +34336,17 @@
     "holds": [
       4343
     ],
+    "mismatches": []
+  },
+  "quests_reconciliation": {
+    "checked_at": "2026-12-27T00:31:40.909Z",
+    "overview": {
+      "page_id": 1772,
+      "media_id": 9775
+    },
+    "details": 2,
+    "verified": 2,
+    "holds": [],
     "mismatches": []
   }
 }
