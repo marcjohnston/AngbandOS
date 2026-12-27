@@ -37481,10 +37481,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An arcane scholar's rolled parchment dungeon chart with stylized miniature symbols for a closed door, a stairway, and a hazard glyph, framed by a carved magical eye-shaped magnifying lens. Compact original fantasy symbolic still life, no text or real-world trap details."
       }
+    },
+    {
+      "title": "Fire Ball (Mage)",
+      "page_id": 5006,
+      "media_id": 9986,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-first-spells-fire-ball.png",
+      "master_commit": "00c0799ce96a24b8af6fd201424038b9f25e144f",
+      "master_sha256": "d13d86b1a9ee49d0074afff17f6d3d52d42ad8061557eb9df11cb0718debe27f",
+      "master_blob": "2f562446cbfaa1bdce586a8a0eeeee4b6d5f2069",
+      "width": 1298,
+      "height": 1282,
+      "alpha": "Removed 1491 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An isolated spherical orb of swirling magical flames, carefully drawn with graphite contours and short hatch marks. An original elemental fantasy spell emblem, no people, equipment or surroundings."
+      }
+    },
+    {
+      "title": "Forceful Blow (Blackguard)",
+      "page_id": 5247,
+      "media_id": 9987,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-deadly-powers-forceful-blow.png",
+      "master_commit": "00c0799ce96a24b8af6fd201424038b9f25e144f",
+      "master_sha256": "7d717a830ad15faca32e160ac459e06703869cfadafaaba78833ef33fdadb55a",
+      "master_blob": "e9ff1438d0c42312adc1666e833041bae287b51b",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 452 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract heraldic medallion with a closed armored gauntlet motif and expanding concentric wave patterns, representing forceful magical energy. No depicted impact, injuries or fight."
+      }
+    },
+    {
+      "title": "Fox Form (Druid)",
+      "page_id": 5015,
+      "media_id": 9988,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-lesser-charms-fox-form.png",
+      "master_commit": "00c0799ce96a24b8af6fd201424038b9f25e144f",
+      "master_sha256": "d78586ea4068400b102ec1975d15fcac0d8b7d5234be7f17b611c7f629e9d053",
+      "master_blob": "0bfa3b5b2664b73b368e0e9d4806858c8ed32b8b",
+      "width": 1209,
+      "height": 1377,
+      "alpha": "Removed 1293 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An alert fox seated peacefully with its tail wrapped around its feet, a tiny ornamental spiral of oak leaves beneath it, symbolic of Druid shapeshifting. Natural pose, no prey or fight."
+      }
+    },
+    {
+      "title": "Frighten (Necromancer)",
+      "page_id": 5092,
+      "media_id": 9989,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-fear-and-torment-frighten.png",
+      "master_commit": "00c0799ce96a24b8af6fd201424038b9f25e144f",
+      "master_sha256": "f224d7950967fa90119155f5eea46301d51d9b65399877815eee2b6a366d38e8",
+      "master_blob": "414b9c8b0e077b4dedf55357c27f573961cd5ab1",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 1212 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy theatrical gargoyle mask surrounded by a tightly hatched swirling ribbon of shadow and small abstract stars, symbolizing magical fear. Decorative emblem, no violence, no real person."
+      }
+    },
+    {
+      "title": "Frost Bolt (Mage)",
+      "page_id": 5010,
+      "media_id": 9990,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-attacks-and-knowledge-frost-bolt.png",
+      "master_commit": "00c0799ce96a24b8af6fd201424038b9f25e144f",
+      "master_sha256": "946475f652064b52b75f92b54928d27e26dc8f408ab8f86719ae9717bfef36a4",
+      "master_blob": "66f88bee7af6b7416244191015426f9bd2918785",
+      "width": 2208,
+      "height": 760,
+      "alpha": "Removed 21890 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A tapering crystalline ribbon of frost magic with a central intricately drawn snowflake motif and fine glinting ice crystals along its length. Abstract elemental spell, no physical weapon, no target."
+      }
+    },
+    {
+      "title": "Fume of Mordor (Necromancer)",
+      "page_id": 5100,
+      "media_id": 9991,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-deadly-powers-fume-of-mordor.png",
+      "master_commit": "00c0799ce96a24b8af6fd201424038b9f25e144f",
+      "master_sha256": "3adfb74f37a99ce49a2e1604e07560bde145b4181b21a1093b2e37b7291b49dc",
+      "master_blob": "62cbf94088001cf1f36f5e40cb251d417550f3fe",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 685 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A tiny stylized dungeon plan contained inside an ornate open scroll, contrasting dark hatched corridors and small scattered treasure-chest glyphs, surrounded by faint curling mist confined to the scroll silhouette. Symbolic mapping through magical darkness."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Fire Ball (Mage) #5006, Forceful Blow (Blackguard) #5247, Fox Form (Druid) #5015, Frighten (Necromancer) #5092, Frost Bolt (Mage) #5010, Fume of Mordor (Necromancer) #5100, Glyph of Warding (Priest) #5143, Grim Purpose (Blackguard) #5239, Grond's Blow (Necromancer) #5097, Haste Self (Druid) #5033, Haste Self (Ranger) #5231, Healing (Paladin) #5214. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Glyph of Warding (Priest) #5143, Grim Purpose (Blackguard) #5239, Grond's Blow (Necromancer) #5097, Haste Self (Druid) #5033, Haste Self (Ranger) #5231, Healing (Paladin) #5214, Healing (Priest) #5136, Herbal Curing (Druid) #5038, Herbal Curing (Ranger) #5223, Heroism (Paladin) #5209, Heroism (Priest) #5124, Hit and Run (Rogue) #5172. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -37572,17 +37686,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T16:38:14.210Z",
+    "verified_at": "2026-12-27T17:04:27.230Z",
     "pages": [
-      5218,
-      5140,
-      5219,
-      5141,
-      5068,
-      5001
+      5006,
+      5247,
+      5015,
+      5092,
+      5010,
+      5100
     ],
-    "art_commit": "b64ecfa934e3683b9f9951501d2b13174099339e",
-    "pinned_standards_commit": "2da829eb7dd207ba3f8d4e99e19c7f3cf9698d53",
+    "art_commit": "00c0799ce96a24b8af6fd201424038b9f25e144f",
+    "pinned_standards_commit": "cd2fbb8802f9a507a5d7fdc8f11113863e05dde7",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
