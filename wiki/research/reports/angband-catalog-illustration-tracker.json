@@ -36930,10 +36930,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic ancient stone talisman cracking into three pieces under a concentric ring of magical pressure, with a smaller mirrored ring suggesting recoil. No people, creatures, injuries or weapons; compact decorative fantasy emblem."
       }
+    },
+    {
+      "title": "Demon Bane (Paladin)",
+      "page_id": 5220,
+      "media_id": 9954,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-battle-blessings-demon-bane.png",
+      "master_commit": "4ea1998bbd787dffb5452248129b406293295261",
+      "master_sha256": "eb2f2217ce94048c28876c671e60597b1de507330ef16de74f5187f5f940cc6f",
+      "master_blob": "d343951e3b399419b940bc66286024acd10ab019",
+      "width": 1297,
+      "height": 1283,
+      "alpha": "Removed 529 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A carved medieval sunburst shield emblem with a tiny horned gargoyle silhouette retreating within its decorative heraldic motif, symbolic of Paladin's blessing against demons. No fight or injury."
+      }
+    },
+    {
+      "title": "Demon Bane (Priest)",
+      "page_id": 5142,
+      "media_id": 9955,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-battle-blessings-demon-bane.png",
+      "master_commit": "4ea1998bbd787dffb5452248129b406293295261",
+      "master_sha256": "0353bc29507e29536e971c94552be57d46b557b7c0ae13c0f0f2ec5fd5e3cb71",
+      "master_blob": "c568334bbbbbbed9c662efa280de8f8e513b5bf4",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 273 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's elegant devotional seal with a radiant star and a small horned mythical creature motif enclosed in a border of luminous rays, symbolizing a blessing against demons. No fighting or injuries."
+      }
+    },
+    {
+      "title": "Cure Poison (Druid)",
+      "page_id": 5022,
+      "media_id": 9953,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-gifts-of-nature-cure-poison.png",
+      "master_commit": "4ea1998bbd787dffb5452248129b406293295261",
+      "master_sha256": "293425e371fc9739dd07c6721f6f4e54f43e1f37aaa5d3852da137536ececbc0",
+      "master_blob": "eff9920075b2f3605779a16c4ef342dedf050e20",
+      "width": 1122,
+      "height": 1484,
+      "alpha": "Removed 1323 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic woodland druid's leaf-shaped amulet with a stylized vanishing serpent motif and delicate glimmers representing removal of a magical affliction. Pure fantasy allegory, no medicinal recipe or ingredients."
+      }
+    },
+    {
+      "title": "Dark Spear (Necromancer)",
+      "page_id": 5095,
+      "media_id": 9956,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-fear-and-torment-dark-spear.png",
+      "master_commit": "4ea1998bbd787dffb5452248129b406293295261",
+      "master_sha256": "c8c4b28f8e1c74c1b24f6525cac6b7dcea7d35e51bacdbd4f27bedb50f7749b3",
+      "master_blob": "76a27c757016ff0afd12af6f5e80185466a816e6",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Removed 6707 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract slender lance-shaped streak of shadow drawn from closely hatched wisps of graphite, tapering into a magical point and trailing swirling lines. Pure fantasy magic, not a physical implement or weapon diagram."
+      }
+    },
+    {
+      "title": "Decoy (Ranger)",
+      "page_id": 5230,
+      "media_id": 9957,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-ranger-nature-craft-decoy.png",
+      "master_commit": "4ea1998bbd787dffb5452248129b406293295261",
+      "master_sha256": "15efd10824d803d8632c34f6a9579331aca268fc45ee8833ddfb3f8ad3faadec",
+      "master_blob": "57f1c0e7b9588d4a61c3f96717b8891fa2397b6c",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 2614 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy hooded ranger's illusory duplicate, the empty hood and cloak formed of curling leaves and delicate wisps of wind, in a peaceful standing pose. No weapons, no fight, no other figures."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Cure Poison (Druid) #5022, Curse (Necromancer) #5106, Dark Spear (Necromancer) #5095, Decoy (Ranger) #5230, Demon Bane (Paladin) #5220, Demon Bane (Priest) #5142, Detect Evil (Paladin) #5206, Detect Evil (Priest) #5120, Detect Life (Druid) #5017, Detect Life (Ranger) #5222, Detect Monsters (Mage) #5003, Detect Monsters (Rogue) #5163. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Detect Evil (Paladin) #5206, Detect Evil (Priest) #5120, Detect Life (Druid) #5017, Detect Life (Ranger) #5222, Detect Monsters (Mage) #5003, Detect Monsters (Rogue) #5163, Detect Stairs (Rogue) #5164, Detection (Mage) #5053, Dimension Door (Mage) #5049, Disable Traps, Destroy Doors (Mage) #5013, Disenchant (Necromancer) #5091, Dispel Evil (Priest) #5128. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -37021,17 +37116,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T14:04:55.308Z",
+    "verified_at": "2026-12-27T14:35:29.791Z",
     "pages": [
-      5105,
-      5020,
-      5227,
-      5226,
-      5083,
-      5088
+      5220,
+      5142,
+      5022,
+      5095,
+      5230
     ],
-    "art_commit": "81581780c66320f6412c8a8803271110bf928296",
-    "pinned_standards_commit": "e983785f4422e55778966399fca438b9a6c328bf",
+    "art_commit": "4ea1998bbd787dffb5452248129b406293295261",
+    "pinned_standards_commit": "51f8c24a0307807f488fab38a2e8d805bc687c94",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -37091,6 +37185,11 @@
       "title": "Lochaber Axe 'Mundwine'",
       "reason": "Related base design overlaps previously rejected Lochaber Axe #4933; no generation attempted. No master or featured media assigned; continue independent entries.",
       "last_checked": "2026-12-26T19:02:34.210Z"
+    },
+    "5106": {
+      "title": "Curse (Necromancer)",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-27T14:35:29.783Z"
     },
     "5398": {
       "title": "tamer",
