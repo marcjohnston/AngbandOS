@@ -37025,10 +37025,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy hooded ranger's illusory duplicate, the empty hood and cloak formed of curling leaves and delicate wisps of wind, in a peaceful standing pose. No weapons, no fight, no other figures."
       }
+    },
+    {
+      "title": "Detect Evil (Paladin)",
+      "page_id": 5206,
+      "media_id": 9958,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-novices-handbook-detect-evil.png",
+      "master_commit": "0b2aa79ce59895427f7144437d0aff0e95a298ac",
+      "master_sha256": "7f82260d5fa3360fc8846453013e2309be4de7d2bb3109c2b6fc3f74b525ac23",
+      "master_blob": "245b6ae0f82f49d4c21717f5bdeaef2db85bb4a5",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 4072 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic medieval fantasy paladin's ornate round heraldic badge bearing a radiant eye above small shadowy gargoyle and goblin motifs, expressing detection rather than combat. No fight, compact heraldic design."
+      }
+    },
+    {
+      "title": "Detect Evil (Priest)",
+      "page_id": 5120,
+      "media_id": 9959,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-novices-handbook-detect-evil.png",
+      "master_commit": "0b2aa79ce59895427f7144437d0aff0e95a298ac",
+      "master_sha256": "b84a5282e674c98f4c326f56c75709a32ce6d6cfff1a3fdc4f0b1887cdf52f12",
+      "master_blob": "f2cc765dc6346f51abf80c6d019d5d103c787ac8",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 7090 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest's standing devotional lantern with a carved star emblem illuminating stylized mythical creature silhouettes in a small halo; symbolic detection of evil creatures, no fight or injury. Compact isolated vignette."
+      }
+    },
+    {
+      "title": "Detect Life (Druid)",
+      "page_id": 5017,
+      "media_id": 9960,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-lesser-charms-detect-life.png",
+      "master_commit": "0b2aa79ce59895427f7144437d0aff0e95a298ac",
+      "master_sha256": "903a623c50dbbdc7046f331ebee9baf100a7db9646a482378ab077de6cbba077",
+      "master_blob": "22c1816caa7a1f8e10c3714c77c1b075a8422bf3",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 424 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic Druid's oak-leaf medallion with a stylized central eye and tiny engraved woodland rabbit, owl and deer motifs within the leaf veins, representing perception of living creatures. Peaceful nature scene confined inside medallion."
+      }
+    },
+    {
+      "title": "Detect Life (Ranger)",
+      "page_id": 5222,
+      "media_id": 9961,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-ranger-lesser-charms-detect-life.png",
+      "master_commit": "0b2aa79ce59895427f7144437d0aff0e95a298ac",
+      "master_sha256": "8c9f2f341107af97a5c221e4f966a36d2c57c102eca989d97b4565eeae6515b0",
+      "master_blob": "fafebe68193cff7a9ffd69e7bc7b2ff0cf305b1f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 190 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A ranger's ornate woodland compass rose with tiny natural animal tracks and a deer motif on the compass face, representing sensing nearby life. Compact isolated symbolic still life."
+      }
+    },
+    {
+      "title": "Detect Monsters (Mage)",
+      "page_id": 5003,
+      "media_id": 9962,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-first-spells-detect-monsters.png",
+      "master_commit": "0b2aa79ce59895427f7144437d0aff0e95a298ac",
+      "master_sha256": "50d341deea954d6ce7d6e7a9cf1bed32e305fc7232934d8c0a7867e313d11419",
+      "master_blob": "45196d8ca4f06a60a97578067b8b6c18d2fb7f44",
+      "width": 1267,
+      "height": 1313,
+      "alpha": "Removed 2497 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy mage's crystal scrying sphere on a carved arcane stand, within it three small visible mythical creature silhouettes (a goblin, a lizard and a bat). Representing magical detection. No fight, no injuries."
+      }
+    },
+    {
+      "title": "Detect Monsters (Rogue)",
+      "page_id": 5163,
+      "media_id": 9963,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-first-spells-detect-monsters.png",
+      "master_commit": "0b2aa79ce59895427f7144437d0aff0e95a298ac",
+      "master_sha256": "c665323621cf32497da26438d984b674efbe65fc13da13f3ef41637377044df9",
+      "master_blob": "c9655db936e69845d9111a4f21d18337806296d6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3017 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic rogue's narrow dungeon spyglass laid beside a small rolled stone corridor map on which a few mythical creature icons appear. Single compact isolated fantasy still life, not a map of a real place, no words."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Detect Evil (Paladin) #5206, Detect Evil (Priest) #5120, Detect Life (Druid) #5017, Detect Life (Ranger) #5222, Detect Monsters (Mage) #5003, Detect Monsters (Rogue) #5163, Detect Stairs (Rogue) #5164, Detection (Mage) #5053, Dimension Door (Mage) #5049, Disable Traps, Destroy Doors (Mage) #5013, Disenchant (Necromancer) #5091, Dispel Evil (Priest) #5128. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Detect Stairs (Rogue) #5164, Detection (Mage) #5053, Dimension Door (Mage) #5049, Disable Traps, Destroy Doors (Mage) #5013, Disenchant (Necromancer) #5091, Dispel Evil (Priest) #5128, Dispel Life (Necromancer) #5094, Dispel Undead (Priest) #5126, Door Creation (Mage) #5052, Eagle's Flight (Druid) #5031, Earth Rising (Druid) #5023, Electric Arc (Mage) #5005. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -37116,16 +37230,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T14:35:29.791Z",
+    "verified_at": "2026-12-27T15:05:25.760Z",
     "pages": [
-      5220,
-      5142,
-      5022,
-      5095,
-      5230
+      5206,
+      5120,
+      5017,
+      5222,
+      5003,
+      5163
     ],
-    "art_commit": "4ea1998bbd787dffb5452248129b406293295261",
-    "pinned_standards_commit": "51f8c24a0307807f488fab38a2e8d805bc687c94",
+    "art_commit": "0b2aa79ce59895427f7144437d0aff0e95a298ac",
+    "pinned_standards_commit": "8d585c83fd202c21b0f54e8887cc3b894b8ec369",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
