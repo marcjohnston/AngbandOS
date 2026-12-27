@@ -35448,10 +35448,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single partly unrolled medieval parchment scroll with a hand-drawn heraldic breastplate and four small star-shaped flourishes on the page, elegant simple vine frame, whole scroll visible, no readable text."
       }
+    },
+    {
+      "title": "Scroll of *Enchant Armour*",
+      "page_id": 4452,
+      "media_id": 9875,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-star-enchant-armour.png",
+      "master_commit": "823fcdcb40ef1f01edf9eec2a13140644a76388e",
+      "master_sha256": "2259b0cb92af442765adbd4332b40732bfc44176219bc717907f878f969944b8",
+      "master_blob": "25da42f8cc463586a071d3fceccfa502b1e7e55d",
+      "width": 1266,
+      "height": 1314,
+      "alpha": "Removed 622 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single ornate medieval parchment scroll partly unrolled, central radiant heraldic suit of plate and shield drawn on its paper, six intricate ornamental stars and elaborate Gothic foliage manuscript framing, whole scroll visible, no readable text."
+      }
+    },
+    {
+      "title": "Scroll of *Enchant Weapon*",
+      "page_id": 4449,
+      "media_id": 9876,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-star-enchant-weapon.png",
+      "master_commit": "823fcdcb40ef1f01edf9eec2a13140644a76388e",
+      "master_sha256": "ab8fb4e766358786a06e9f8009c6096b852a6333eb436eae5af366ac6d90d022",
+      "master_blob": "bc852279fd1084badeca7b76e13929b4c428ae80",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 407 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single ornate medieval parchment scroll partly unrolled, central heraldic miniature of two crossed sheathed ceremonial swords and ornate star motifs, an elaborate manuscript frame, whole scroll visible, no readable text."
+      }
+    },
+    {
+      "title": "Scroll of Enchant Weapon To-Dam",
+      "page_id": 4448,
+      "media_id": 9877,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-enchant-weapon-to-dam.png",
+      "master_commit": "823fcdcb40ef1f01edf9eec2a13140644a76388e",
+      "master_sha256": "2bc270a575c6c855332ae8fa08a9659cb583c6b3e5166dd0574297bf8f94b18f",
+      "master_blob": "7fceaea87f8938dd382272d483cd4c16604844ac",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 318 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single medieval parchment scroll partly unrolled, inked heraldic emblem of a ceremonial sword resting on an anvil with decorative rays around it, fine manuscript framing, whole scroll visible, no readable text."
+      }
+    },
+    {
+      "title": "Scroll of Enchant Weapon To-Hit",
+      "page_id": 4443,
+      "media_id": 9878,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-enchant-weapon-to-hit.png",
+      "master_commit": "823fcdcb40ef1f01edf9eec2a13140644a76388e",
+      "master_sha256": "2485ba01ccf1925a7f3c469e20ea404dc0a59c3f7c1940e22680bd811d045c7e",
+      "master_blob": "51189e2365074662c17b014123dae911bcbd6ad7",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 228 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single medieval parchment scroll partly unrolled bearing an inked emblem of a small concentric ornamental target disk with a heraldic sheathed sword motif beside it, whole scroll visible, no readable text."
+      }
+    },
+    {
+      "title": "Scroll of Holy Chant",
+      "page_id": 4468,
+      "media_id": 9879,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-holy-chant.png",
+      "master_commit": "823fcdcb40ef1f01edf9eec2a13140644a76388e",
+      "master_sha256": "d16ef647cf2da45a56bac4c35e813016b802b7e0cb85c97874dfd0fa43aa3f46",
+      "master_blob": "13bcbf208ae57aa3158562e637d50502ee7353cd",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1317 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single partly unrolled medieval parchment scroll showing three flowing musical staff-like abstract lines with decorative medieval neumes and small foliate flourishes around a central liturgical bell emblem, no recognizable musical composition or readable text, whole scroll visible."
+      }
+    },
+    {
+      "title": "Scroll of Holy Prayer",
+      "page_id": 4469,
+      "media_id": 9880,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-scroll-of-holy-prayer.png",
+      "master_commit": "823fcdcb40ef1f01edf9eec2a13140644a76388e",
+      "master_sha256": "87753005b298ed4f3644241afb23059e046060c8267afa98c5a0ad1582d3f9ab",
+      "master_blob": "8a8d0555cac4f03f5b0353b6f17b79b69fc9be63",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 299 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A single richly ornamented medieval prayer scroll partly unrolled, central miniature of folded hands in a graceful arched medallion surrounded by fine radiating stars and manuscript filigree, whole scroll visible, no readable text."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Scrolls: *Enchant Armour* #4452, *Enchant Weapon* #4449, Enchant Weapon To-Dam #4448, Enchant Weapon To-Hit #4443, Holy Chant #4468, Holy Prayer #4469. Preserve all previous holds. Detail asset names use scroll-of- prefix with star- for starred kinds. Attach computer before generation.",
+  "next_in_order": "Next Scrolls: Identify Rune #4445, Light #4463, Magic Mapping #4444, Mass Banishment #4461, Monster Confusion #4471, Phase Door #4440. Preserve all previous holds. Detail asset names use scroll-of- prefix with star- for starred kinds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -35539,17 +35653,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T07:33:50.738Z",
+    "verified_at": "2026-12-27T08:02:36.816Z",
     "pages": [
-      4467,
-      4473,
-      4447,
-      4458,
-      4466,
-      4451
+      4452,
+      4449,
+      4448,
+      4443,
+      4468,
+      4469
     ],
-    "art_commit": "279887259e958799080473421b9af53fd79ebe2f",
-    "pinned_standards_commit": "288e57e80b0d68863c33ac773c60ee4b66e281f9",
+    "art_commit": "823fcdcb40ef1f01edf9eec2a13140644a76388e",
+    "pinned_standards_commit": "dffca70e5aa66646750bb5dae85b90e949c6d6fb",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
