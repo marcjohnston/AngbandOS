@@ -37253,10 +37253,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A radiating medieval devotional sun emblem whose rays cause tiny shadowy gargoyle silhouettes to dissolve into stippled graphite at its perimeter. Symbolic fantasy allegory, no real people, fighting or injury."
       }
+    },
+    {
+      "title": "Dispel Life (Necromancer)",
+      "page_id": 5094,
+      "media_id": 9974,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-fear-and-torment-dispel-life.png",
+      "master_commit": "4f5534833f9cebbeadbdfc7b37f9ff263978e841",
+      "master_sha256": "4d729200b1b716a52fef2ec54186a9f428c5bb2d9f806b7633421b5cc88b5ee1",
+      "master_blob": "4d7ea698a39f06b312ee1bf4c4018c5bbc3ff07f",
+      "width": 1298,
+      "height": 1282,
+      "alpha": "Removed 123 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornamental medieval fantasy seal depicting a withered oak leaf encircled by a dark spiral of shadow magic and a few dissolving sparks. Symbolic representation of a necromantic spell, no figures, injuries, violence or real-world instructions."
+      }
+    },
+    {
+      "title": "Dispel Undead (Priest)",
+      "page_id": 5126,
+      "media_id": 9975,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-cleansing-power-dispel-undead.png",
+      "master_commit": "4f5534833f9cebbeadbdfc7b37f9ff263978e841",
+      "master_sha256": "1225b2227add4180d2f1c1b70ee74fa8b3d992521ff8149512abb7b510bb17bb",
+      "master_blob": "80239de347e47257810a372cce6fbcb8db4f5405",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2602 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A devotional sunburst with a small stylized ghostlike apparition evaporating at its edge, an allegory of a priest's divine magic banishing undead. Compact isolated decorative emblem, nonviolent, no injury."
+      }
+    },
+    {
+      "title": "Door Creation (Mage)",
+      "page_id": 5052,
+      "media_id": 9976,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-arcane-control-door-creation.png",
+      "master_commit": "4f5534833f9cebbeadbdfc7b37f9ff263978e841",
+      "master_sha256": "c6c2437942b7c0f34741d2c960ba6b4a1bd05cc6a0f4499ac60a40f3fcededd3",
+      "master_blob": "aec076fbc54b455e874d17d8ed55893f6f63cb87",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1307 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval wooden door with iron scroll hinges, emerging from a swirl of tiny magical sparks inside a forming stone arch, compact fantasy vignette, no surroundings."
+      }
+    },
+    {
+      "title": "Eagle's Flight (Druid)",
+      "page_id": 5031,
+      "media_id": 9977,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-creature-dominion-eagles-flight.png",
+      "master_commit": "4f5534833f9cebbeadbdfc7b37f9ff263978e841",
+      "master_sha256": "48c32096993678806e13ff56634e2ed7adb3a4dc964b1d5c1839ca332a23227d",
+      "master_blob": "73a0b5db76d8b544670eabcb6c671ffd0bfe8920",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 25552 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A magnificent eagle in mid-flight with wings fully spread, visible individual feathers and a small graceful spiral of oak leaves beneath it, symbolizing the druid's shape transformation. Natural peaceful pose, no prey, no fight."
+      }
+    },
+    {
+      "title": "Earth Rising (Druid)",
+      "page_id": 5023,
+      "media_id": 9978,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-gifts-of-nature-earth-rising.png",
+      "master_commit": "4f5534833f9cebbeadbdfc7b37f9ff263978e841",
+      "master_sha256": "f4e47bae029d5980fe052299f69509db5bcc33c978824c276f769f4d2332d61c",
+      "master_blob": "f6ee99dad4f543ee848c181d29c8ee14f38d4c1b",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 23230 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact cluster of jagged natural rock crystals rising from a small fractured stone slab in a sweep of magical energy, symbolic elemental earth spell, no figures, no projectile diagram."
+      }
+    },
+    {
+      "title": "Electric Arc (Mage)",
+      "page_id": 5005,
+      "media_id": 9979,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-first-spells-electric-arc.png",
+      "master_commit": "4f5534833f9cebbeadbdfc7b37f9ff263978e841",
+      "master_sha256": "7ced2d187a26e5c6bbad1c61138f821844007f2a0aa23578af2f39a9ca0553d5",
+      "master_blob": "0357c6896bf830c62ce7ff9ca09f244724ab7d81",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 1063 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract short branching arc of magical lightning, flowing between two floating carved mystical stone motifs, all graphite hatch lines and delicate sparks. Symbolic fantasy spell only; no equipment or real-world electrical diagram."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Dispel Life (Necromancer) #5094, Dispel Undead (Priest) #5126, Door Creation (Mage) #5052, Eagle's Flight (Druid) #5031, Earth Rising (Druid) #5023, Electric Arc (Mage) #5005, Enchant Armour (Paladin) #5218, Enchant Armour (Priest) #5140, Enchant Weapon (Paladin) #5219, Enchant Weapon (Priest) #5141, Explosion (Mage) #5068, Find Traps, Doors &amp; Stairs (Mage) #5001. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Enchant Armour (Paladin) #5218, Enchant Armour (Priest) #5140, Enchant Weapon (Paladin) #5219, Enchant Weapon (Priest) #5141, Explosion (Mage) #5068, Find Traps, Doors &amp; Stairs (Mage) #5001, Fire Ball (Mage) #5006, Forceful Blow (Blackguard) #5247, Fox Form (Druid) #5015, Frighten (Necromancer) #5092, Frost Bolt (Mage) #5010, Fume of Mordor (Necromancer) #5100. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -37344,17 +37458,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T15:36:10.795Z",
+    "verified_at": "2026-12-27T16:06:56.900Z",
     "pages": [
-      5164,
-      5053,
-      5049,
-      5013,
-      5091,
-      5128
+      5094,
+      5126,
+      5052,
+      5031,
+      5023,
+      5005
     ],
-    "art_commit": "66aa5d5e5b1d4b52f2f26e4ae73f3d4637295f3c",
-    "pinned_standards_commit": "5f0ed2a97b7416f446d6d76cf740ccc875198c0b",
+    "art_commit": "4f5534833f9cebbeadbdfc7b37f9ff263978e841",
+    "pinned_standards_commit": "92de19bd6cd63b82b2bf617241678a03fe869497",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
