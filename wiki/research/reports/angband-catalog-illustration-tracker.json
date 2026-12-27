@@ -37823,10 +37823,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic fantasy rogue's hooded cloak vanishing into a swirling portal of magical starlight near a tiny closed treasure chest icon, pure fictional spell allegory, no real-world theft or evasion techniques, no fight."
       }
+    },
+    {
+      "title": "Holy Word (Priest)",
+      "page_id": 5146,
+      "media_id": 10004,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-wrath-of-the-valar-holy-word.png",
+      "master_commit": "7a45dde68e8a4d2a52b24675a8e29dcda0ea7907",
+      "master_sha256": "d9f96506f1bc957f6386b25d6539768694a6b396ec76793e37d6b0a00477a973",
+      "master_blob": "8aea2b2f6963fc928930073f5bfd192b9dbd2c18",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 2372 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An open medieval devotional volume with a luminous ornamental star rising from its pages, surrounded by an elegant halo of concentric rays and small lily motifs. Symbolic of divine prayer and restoration; no readable words."
+      }
+    },
+    {
+      "title": "Howl of the Damned (Blackguard)",
+      "page_id": 5240,
+      "media_id": 10005,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-fear-and-torment-howl-of-the-damned.png",
+      "master_commit": "7a45dde68e8a4d2a52b24675a8e29dcda0ea7907",
+      "master_sha256": "5c0ecde6d4f78d6b65c318148ad98778e71ace6aee939044ad429dca3ab6bbcd",
+      "master_blob": "8d3af0e5fbaae4e1686171ee8133097cfae8e8d9",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 6399 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A carved theatrical wolf-like mythical mask with open mouth, encircled by three stylized rippling sound-wave ribbons and diamond ornaments. A symbolic fantasy emblem of a magical howl, no real people or fight."
+      }
+    },
+    {
+      "title": "Ice Storm (Druid)",
+      "page_id": 5040,
+      "media_id": 10006,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-wild-forces-ice-storm.png",
+      "master_commit": "7a45dde68e8a4d2a52b24675a8e29dcda0ea7907",
+      "master_sha256": "03fd933f929044120e9e035f9c14438142bbc37a9820beb99d5619c08f8add7b",
+      "master_blob": "3d6d5707de809b3e4bb62f3af49c572a5a7f5aa7",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 2221 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact spiral of crystalline snowflakes and delicate angular ice crystals, an ornamental fantasy elemental storm emblem, no scenery or people."
+      }
+    },
+    {
+      "title": "Identify Rune (Mage)",
+      "page_id": 5008,
+      "media_id": 10007,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-attacks-and-knowledge-identify-rune.png",
+      "master_commit": "7a45dde68e8a4d2a52b24675a8e29dcda0ea7907",
+      "master_sha256": "93877007cfc6586b38b2afeee79b009196d420de59b8e5a7be5eb95b81fd7dff",
+      "master_blob": "b0ce2bf080142355f378ccb1ac1216ebe40d0b14",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 2007 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ancient carved stone tablet bearing a single original abstract geometric rune, examined through an ornate round magnifying lens, other marks faint and indistinct. Compact symbolic still life, no readable letters."
+      }
+    },
+    {
+      "title": "Leap into Battle (Blackguard)",
+      "page_id": 5238,
+      "media_id": 10008,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-into-the-shadows-leap-into-battle.png",
+      "master_commit": "7a45dde68e8a4d2a52b24675a8e29dcda0ea7907",
+      "master_sha256": "1e624da5c18fd152814328e6a862a9d5db963d9b796cec86c9cbad1d8362d2df",
+      "master_blob": "930073432b2211f87b76fc1a519b2b84d5b9a5ec",
+      "width": 1341,
+      "height": 1242,
+      "alpha": "Removed 22620 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A stylized medieval armored boot hovering above four small stone tiles with delicate curving magical motion ribbons, a symbolic fantasy emblem of a sudden magical leap. No depicted fight, target or real-world technique."
+      }
+    },
+    {
+      "title": "Light of Manwë (Priest)",
+      "page_id": 5144,
+      "media_id": 10009,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-wrath-of-the-valar-light-of-manwe.png",
+      "master_commit": "7a45dde68e8a4d2a52b24675a8e29dcda0ea7907",
+      "master_sha256": "6018884511e2e245022794ea4029fe66e0b8d09760c9fa5f2e0f4f16d9527415",
+      "master_blob": "a4e52a87479ef19114676629f1e835099ca86291",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 3521 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A majestic radiant celestial sphere with concentric rings of fine rays and elegant eagle-wing-like ornaments, symbolizing a powerful divine light spell. Original design, no depicted copyrighted character, no figures or fight."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Holy Word (Priest) #5146, Howl of the Damned (Blackguard) #5240, Ice Storm (Druid) #5040, Identify Rune (Mage) #5008, Leap into Battle (Blackguard) #5238, Light of Manwë (Priest) #5144, Light Room (Mage) #5000, Lightning Strike (Druid) #5026, Magic Missile (Mage) #4999, Maim Foe (Blackguard) #5241, Mana Bolt (Mage) #5051, Mana Channel (Mage) #5048. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Light Room (Mage) #5000, Lightning Strike (Druid) #5026, Magic Missile (Mage) #4999, Maim Foe (Blackguard) #5241, Mana Bolt (Mage) #5051, Mana Channel (Mage) #5048, Mana Storm (Mage) #5066, Mass Banishment (Mage) #5067, Mass Sleep (Druid) #5028, Meteor Swarm (Druid) #5037, Minor Healing (Paladin) #5207, Minor Healing (Priest) #5123. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -37914,17 +38028,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T18:07:29.361Z",
+    "verified_at": "2026-12-27T18:35:45.681Z",
     "pages": [
-      5136,
-      5038,
-      5223,
-      5209,
-      5124,
-      5172
+      5146,
+      5240,
+      5040,
+      5008,
+      5238,
+      5144
     ],
-    "art_commit": "d906d2f727edead61fdba2ca4d93b8c84bf9faf1",
-    "pinned_standards_commit": "bbb1ddfe230fd8832c574ac005384dcf9a984051",
+    "art_commit": "7a45dde68e8a4d2a52b24675a8e29dcda0ea7907",
+    "pinned_standards_commit": "e149adc5789b1c62c5335ddf6e0d676f85075755",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
