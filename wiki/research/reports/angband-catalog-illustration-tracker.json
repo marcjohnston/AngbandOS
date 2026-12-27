@@ -34802,10 +34802,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with an ornate compass-like medallion finial and fine directional motifs along the shaft, entire rod visible, laid diagonally."
       }
+    },
+    {
+      "title": "Rod of Disable Traps",
+      "page_id": 4781,
+      "media_id": 9841,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rod-of-disable-traps.png",
+      "master_commit": "19c8d85166dd6efc2b77ff74efe3e1deee21d97d",
+      "master_sha256": "25c16cbcd6e558ff1a9e7f86a88820e45ae027853abcf660257d5d093ff478b2",
+      "master_blob": "3ed2a9007b546db6d2f7ee3d5af22fa092ec1eec",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 175 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with a decorative open padlock relief in a round disc finial and intricate engraved loops around its shaft, entire rod visible, angled."
+      }
+    },
+    {
+      "title": "Rod of Fire Balls",
+      "page_id": 4768,
+      "media_id": 9842,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rod-of-fire-balls.png",
+      "master_commit": "19c8d85166dd6efc2b77ff74efe3e1deee21d97d",
+      "master_sha256": "6d42b7e3d36e726d2fe48776cea33570546471f99b4dc51b627d321a08840351",
+      "master_blob": "5d1ebaab44534c3ed606376881d380f05a62d3d2",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Removed 442 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with a rounded orb-shaped cap encircled by graceful flame-shaped metalwork, engraved shaft, entire rod visible, angled, no emitted effects."
+      }
+    },
+    {
+      "title": "Rod of Fire Bolts",
+      "page_id": 4762,
+      "media_id": 9843,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rod-of-fire-bolts.png",
+      "master_commit": "19c8d85166dd6efc2b77ff74efe3e1deee21d97d",
+      "master_sha256": "09f3b3c6d89fb67df647f12c0fedfa3f467dd644c1088a1ed0981ace19f86917",
+      "master_blob": "bb5647b332849eec476276ddf5c9fad702db513c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1039 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with a tapered faceted ornamental finial shaped like a curling flame, braided engraving on shaft, entire rod visible, angled."
+      }
+    },
+    {
+      "title": "Rod of Frost Bolts",
+      "page_id": 4765,
+      "media_id": 9844,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rod-of-frost-bolts.png",
+      "master_commit": "19c8d85166dd6efc2b77ff74efe3e1deee21d97d",
+      "master_sha256": "81db080e2cab5bed28626fa4d73e79a057047327538df8334261f4a399b53785",
+      "master_blob": "174dfd27d90c84f981df5b17c9c5fc236d7fa151",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 488 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with an elongated polygonal crystal-shaped finial and frost-like branching engravings on the shaft, entire rod visible, angled."
+      }
+    },
+    {
+      "title": "Rod of Healing",
+      "page_id": 4775,
+      "media_id": 9845,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rod-of-healing.png",
+      "master_commit": "19c8d85166dd6efc2b77ff74efe3e1deee21d97d",
+      "master_sha256": "5369d9f14bc4cf6916ff1546a223cc79f02eb5af9ac3fc39098507571f9aa9b4",
+      "master_blob": "d3fa19eeff61d7f063685793032cbbcb3286a238",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 441 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper, matte, scenery, text, borders, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Single slender handheld cylindrical medieval fantasy metal rod with an elegant double spiral top containing a small oval inset stone, intertwined heart and leaf engraved motifs on shaft, entire rod visible, angled."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Rods: Disable Traps #4781, Drain Life #4780, Fire Balls #4768, Fire Bolts #4762, Frost Bolts #4765, Healing #4775. Preserve prior holds including Acid Balls #4771; do not retry. Detail asset names use rod-of- prefix. Attach computer before generation.",
+  "next_in_order": "Next Rods: Drain Life #4780 (visual-quality revision), Hold Monster #4774, Illumination #4785, Light #4784, Lightning Balls #4770, Lightning Bolts #4769. Preserve prior holds including Acid Balls #4771; do not retry. Detail asset names use rod-of- prefix. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -34893,16 +34988,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T04:30:32.379Z",
+    "verified_at": "2026-12-27T05:02:20.653Z",
     "pages": [
-      1864,
-      4766,
-      4767,
-      4772,
-      4761
+      4781,
+      4768,
+      4762,
+      4765,
+      4775
     ],
-    "art_commit": "9b0861df00bacc1c206a1c7cce9f3bb1a764d3b4",
-    "pinned_standards_commit": "867ec4765683944b920f4092cd4bd993564f06aa",
+    "art_commit": "19c8d85166dd6efc2b77ff74efe3e1deee21d97d",
+    "pinned_standards_commit": "599a9bb03828e7c984964bfd9144e3198369fa76",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -35121,6 +35216,12 @@
       "checked": "2026-12-26T20:33:52.151Z",
       "resolution": "New original medicinal herb motif accepted visually and technically; installed as media 9732 and archived.",
       "resolved_at": "2026-12-26T21:05:43.944Z"
+    },
+    "4780": {
+      "title": "Rod of Drain Life",
+      "reason": "The 590px parchment proof showed a visible rectangular pale area behind the finial. No upload or archive. Visual quality issue only, not moderation.",
+      "checked": "2026-12-27T05:02:20.653Z",
+      "next": "Generate a fresh original illustration in a later batch and require clean transparent proof."
     }
   },
   "delivery_failures": {
