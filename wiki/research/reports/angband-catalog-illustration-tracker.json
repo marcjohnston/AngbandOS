@@ -37937,10 +37937,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A majestic radiant celestial sphere with concentric rings of fine rays and elegant eagle-wing-like ornaments, symbolizing a powerful divine light spell. Original design, no depicted copyrighted character, no figures or fight."
       }
+    },
+    {
+      "title": "Light Room (Mage)",
+      "page_id": 5000,
+      "media_id": 10010,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-first-spells-light-room.png",
+      "master_commit": "fde88a100c5aaa0bf7c9497ad563e16f0f0dbf76",
+      "master_sha256": "e4d0c0a6d879bb49cc1c721bc0d53f025b444cd3a911867f81c5efb1f3a00752",
+      "master_blob": "b70b062d558b3d52bdb965129c6f5d909299ee2c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 161 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A miniature medieval dungeon room shown in a cutaway stone-wall vignette with a radiant magical star floating at the center and fine light rays reaching the corners. Isolated compact composition, no background scenery or text."
+      }
+    },
+    {
+      "title": "Lightning Strike (Druid)",
+      "page_id": 5026,
+      "media_id": 10011,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-gifts-of-nature-lightning-strike.png",
+      "master_commit": "fde88a100c5aaa0bf7c9497ad563e16f0f0dbf76",
+      "master_sha256": "8a48f2f39f2c9f1cfef6fa8e2090863c60dfb483dc8cbc591988906da720de96",
+      "master_blob": "6e9827a173d2d32ba8da9defc29c9d483632f8be",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 4190 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A stylized miniature storm cloud above an engraved oak-leaf motif, with a single lightning-shaped stream of magical light and concentric thunder ripples around the leaf. Original decorative elemental fantasy emblem, no real-world electrical equipment, people or injury."
+      }
+    },
+    {
+      "title": "Magic Missile (Mage)",
+      "page_id": 4999,
+      "media_id": 10012,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-first-spells-magic-missile.png",
+      "master_commit": "fde88a100c5aaa0bf7c9497ad563e16f0f0dbf76",
+      "master_sha256": "287a24baa8ce344f95c5fbfee56951f3f9d2e911d307464947c903a21ce7331e",
+      "master_blob": "8f0f39aad912adf7da4dc7e2b676eb0152425c39",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Removed 773 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small comet-like streak of arcane starlight with a radiant diamond-shaped head and two flowing ribbons of energy, purely abstract fantasy magic, no physical weapon, target or technology."
+      }
+    },
+    {
+      "title": "Maim Foe (Blackguard)",
+      "page_id": 5241,
+      "media_id": 10013,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-fear-and-torment-maim-foe.png",
+      "master_commit": "fde88a100c5aaa0bf7c9497ad563e16f0f0dbf76",
+      "master_sha256": "ec84e6e93a83ebd62aa042f73d1f442ef82a386650f5cea97efd4232d76cef17",
+      "master_blob": "2deb1fe90119b77ec628f2ca668e3c162c285479",
+      "width": 1348,
+      "height": 1235,
+      "alpha": "Removed 14520 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract medieval fantasy emblem with an ornamental cracked shield surrounded by small circling stars and magical energy ripples, symbolizing a temporary stunning spell. No people, creatures, wounds, impact or fight."
+      }
+    },
+    {
+      "title": "Mana Bolt (Mage)",
+      "page_id": 5051,
+      "media_id": 10014,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-arcane-control-mana-bolt.png",
+      "master_commit": "fde88a100c5aaa0bf7c9497ad563e16f0f0dbf76",
+      "master_sha256": "9bb38af72f6ca0b61549ba545d23f5de84a4f98801b3a5210766b90ad8dcb6ca",
+      "master_blob": "cd57fb56b1cd6f74d59a6e05eee6d2e9dffc10c5",
+      "width": 1139,
+      "height": 1381,
+      "alpha": "Removed 4970 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A faceted magical crystal suspended in a dynamic narrow ribbon of arcane energy and tiny engraved star motifs, a decorative fantasy representation of concentrated mana. No physical weapon or target."
+      }
+    },
+    {
+      "title": "Mana Channel (Mage)",
+      "page_id": 5048,
+      "media_id": 10015,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-magical-defences-mana-channel.png",
+      "master_commit": "fde88a100c5aaa0bf7c9497ad563e16f0f0dbf76",
+      "master_sha256": "806638e56eb15ec53ed1b16b74de4b503085e4eaaf93edc49f3ccddf995cec6e",
+      "master_blob": "a4fc9112c7c8024613d8d6e885521b129097263f",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 638 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval hourglass with delicate streams of magic flowing through its waist instead of sand, framed by an arcane crescent and tiny stars, symbolizing faster spellcasting. Compact isolated still life."
+      }
     }
   ],
   "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Light Room (Mage) #5000, Lightning Strike (Druid) #5026, Magic Missile (Mage) #4999, Maim Foe (Blackguard) #5241, Mana Bolt (Mage) #5051, Mana Channel (Mage) #5048, Mana Storm (Mage) #5066, Mass Banishment (Mage) #5067, Mass Sleep (Druid) #5028, Meteor Swarm (Druid) #5037, Minor Healing (Paladin) #5207, Minor Healing (Priest) #5123. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Mana Storm (Mage) #5066, Mass Banishment (Mage) #5067, Mass Sleep (Druid) #5028, Meteor Swarm (Druid) #5037, Minor Healing (Paladin) #5207, Minor Healing (Priest) #5123, Nether Bolt (Necromancer) #5081, Object Detection (Rogue) #5167, Orb of Draining (Priest) #5121, Phase Door (Mage) #5002, Phase Door (Rogue) #5166, Portal (Priest) #5130. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -38028,17 +38142,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T18:35:45.681Z",
+    "verified_at": "2026-12-27T19:03:06.199Z",
     "pages": [
-      5146,
-      5240,
-      5040,
-      5008,
-      5238,
-      5144
+      5000,
+      5026,
+      4999,
+      5241,
+      5051,
+      5048
     ],
-    "art_commit": "7a45dde68e8a4d2a52b24675a8e29dcda0ea7907",
-    "pinned_standards_commit": "e149adc5789b1c62c5335ddf6e0d676f85075755",
+    "art_commit": "fde88a100c5aaa0bf7c9497ad563e16f0f0dbf76",
+    "pinned_standards_commit": "43ca48eb90a9f703bcb2a550a2912fb34ce6f0cd",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
