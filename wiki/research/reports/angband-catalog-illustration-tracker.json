@@ -40046,10 +40046,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An isolated three-quarter view medieval fantasy alchemist storefront: a small timber-framed shop with a stone archway, pitched wooden roof, hanging sign shaped like a potion flask (no text), shelves of stoppered glass vials and neatly rolled parchment visible through a wooden display window. No surroundings, no ground beyond a small threshold, no lettering."
       }
+    },
+    {
+      "title": "Armory",
+      "page_id": 6348,
+      "media_id": 10159,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-armory.png",
+      "master_commit": "0a5a2de6e754cb46e9e868715461de2126c5b498",
+      "master_sha256": "5ca36e7b63fb9e80f892f7331c80d1588b811e2c84a796d7f94cadcfbb638bf4",
+      "master_blob": "8ba7817c50d61bdcdfd1b27f6164a999619c66da",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 271 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Isolated architectural vignette, three-quarter view of a sturdy medieval armory storefront with slate shingled gable roof, squared stone base, timber framing, shield-shaped hanging emblem without writing, a helm and neatly displayed armor, shield and gloves within the open shop window. Small threshold only."
+      }
+    },
+    {
+      "title": "Black Market",
+      "page_id": 6355,
+      "media_id": 10161,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-black-market.png",
+      "master_commit": "0a5a2de6e754cb46e9e868715461de2126c5b498",
+      "master_sha256": "09001caeec6ebc747b80c05bb62e4314a900d65df6514d3688525fe75b42261f",
+      "master_blob": "dc0724d66327c16307dfc36edb434447a72af551",
+      "width": 1373,
+      "height": 1212,
+      "alpha": "Removed 537 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Isolated architectural vignette, three-quarter view of a mysterious narrow medieval trading shop with steep tiled roof, deeply recessed arch doorway, closed shutters, tucked-away window showing a few eclectic antique treasures, plain hanging lantern and a small blank carved sign. No people, no darkness beyond the building, no writing. Black Market is the name of the trading institution, not a color descriptor, render neutral sepia as all the others."
+      }
+    },
+    {
+      "title": "Bookseller",
+      "page_id": 6350,
+      "media_id": 10162,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bookseller.png",
+      "master_commit": "0a5a2de6e754cb46e9e868715461de2126c5b498",
+      "master_sha256": "e9a60bd40820c33528ac897c7ebbf28abcbfcc7ca6e02c2c59b0ea9387be847b",
+      "master_blob": "b9827d8e41652b3790d61e8f033bb9463c821196",
+      "width": 1462,
+      "height": 1139,
+      "alpha": "Removed 1223 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Isolated three-quarter view of a cozy medieval bookseller's timber-and-stone storefront, tall mullioned window displaying a variety of bound books, carved open-book sign with blank pages, fanciful small gable and shingled roof, a neat threshold only. No lettering."
+      }
+    },
+    {
+      "title": "General Store",
+      "page_id": 6349,
+      "media_id": 10163,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-general-store.png",
+      "master_commit": "0a5a2de6e754cb46e9e868715461de2126c5b498",
+      "master_sha256": "3da495b88c9362d7a49da3004a62267ddd7bb40c41678df3e742dcc059571f8b",
+      "master_blob": "4a6cd66fe4fda71003f9380dda6757ef0978a8cf",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 168 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Isolated three-quarter view of a medieval general store with inviting open sales window beneath a projecting tiled canopy, shelves of sacks, bundled provisions, wooden torches, oil flasks and simple supplies, sturdy timber and stone construction. Small threshold only, no lettering."
+      }
+    },
+    {
+      "title": "Home",
+      "page_id": 6358,
+      "media_id": 10164,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-home.png",
+      "master_commit": "0a5a2de6e754cb46e9e868715461de2126c5b498",
+      "master_sha256": "6c5b3786506b46ef530eff990000d0d34884b7790d5505d55a2ea9c66b936557",
+      "master_blob": "ffaa3a141db83dad1f29d9c42f03232472629418",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 377 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Isolated three-quarter view of a cozy modest medieval adventurer's stone-and-timber cottage with wooden arched door, sloping shingle roof and chimney, a visible storage chest next to a small shuttered window, private home not a shop, no sign, small threshold only."
+      }
+    },
+    {
+      "title": "Magic Shop",
+      "page_id": 6356,
+      "media_id": 10165,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-magic-shop.png",
+      "master_commit": "0a5a2de6e754cb46e9e868715461de2126c5b498",
+      "master_sha256": "70b5913749637f770944af5addaf09328c9e6609b3b0cb2fdbfeafd53a4b2cad",
+      "master_blob": "de992233d69fabca67888e9e491938f4af1e71b9",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 675 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Isolated three-quarter view medieval fantasy magic shop, tall narrow stone-and-timber storefront with curving ornate gabled roof, carved crescent-moon sign with no words, display window showing a few rings on stands and carved wooden wands and staffs, ornamental woodwork and small threshold only."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Stores #1804: Armory #6348, Black Market #6355, Bookseller #6350, General Store #6349, Home #6358, Magic Shop #6356, Weapon Smiths #6352. Overview and Alchemy Shop installed. Continue in live alphabetical Stores A–Z order; then reconcile and proceed to Swords. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Stores #1804: Weapon Smiths #6352. Complete and reconcile Stores; then Swords #2663 in live alphabetical regular/fixed artifact order. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -40137,17 +40251,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T04:04:28.242Z",
+    "verified_at": "2026-12-28T04:33:13.314Z",
     "pages": [
-      4820,
-      4797,
-      4816,
-      4817,
-      1804,
-      6353
+      6348,
+      6355,
+      6350,
+      6349,
+      6358,
+      6356
     ],
-    "art_commit": "c411402755c7c98ca1b728ac973020962bc1f37d",
-    "pinned_standards_commit": "c944f31f6d41c9aad58c47345f0332e4f3ca4f25",
+    "art_commit": "0a5a2de6e754cb46e9e868715461de2126c5b498",
+    "pinned_standards_commit": "f0c1aee7a147626d1ebe2b52e8e5358bfa3270f9",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
