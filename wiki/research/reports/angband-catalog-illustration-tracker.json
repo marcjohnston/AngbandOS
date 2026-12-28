@@ -42897,10 +42897,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Compact square dungeon vault with dense angular partitions creating a twisting route around a central spine, small terminal chambers at the corners, narrow surrounding corridor, high oblique masonry cutaway."
       }
+    },
+    {
+      "title": "Volcanic Area - DRL",
+      "page_id": 6481,
+      "media_id": 10347,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-volcanic-area-drl.png",
+      "master_commit": "d0796053ac58a4ee300c3be33ab6226a6524015f",
+      "master_sha256": "cbdc32925ea0769614eee469648dc19749ef1b2c0923b7d10e736ba9eacbe7ed",
+      "master_blob": "923ca0b6711a81509e00cf0a664aaafa2e2515fd",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 189 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A compact natural volcanic cavern with irregular broken rock surfaces, small branching streams of molten material shown by pale graphite highlights only, several craggy basalt outcrops, no color. Oblique geology study."
+      }
+    },
+    {
+      "title": "V-vault",
+      "page_id": 6430,
+      "media_id": 10348,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-v-vault.png",
+      "master_commit": "d0796053ac58a4ee300c3be33ab6226a6524015f",
+      "master_sha256": "8110eae0af03c5a661d39aededf19fb97e770b2089bbe79503b6d28a590dc32c",
+      "master_blob": "f2418c29c8bcf6072411cf56a8180c259d77d535",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 482 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Wide rectangular subterranean vault with enormous symmetrical V-shaped diagonal walls pointing inward toward central compact treasure chambers, small triangular cells at corners, ancient stone architectural cutaway."
+      }
+    },
+    {
+      "title": "Water-Troll Swamp",
+      "page_id": 6483,
+      "media_id": 10353,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-water-troll-swamp.png",
+      "master_commit": "d0796053ac58a4ee300c3be33ab6226a6524015f",
+      "master_sha256": "62ed5679418ecabaec5f8cd531465d92e8bd6ca9a9d373281402b2c8a5eb9ae5",
+      "master_blob": "da90f5988d5e2f34e03ca715d50e9f3bf97cc04d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 601 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A rocky subterranean marsh with still shallow pools, reed clusters, sparse gnarled trees, muddy stepping banks, a small stone-walled chamber in the far corner. Original environment only, no creatures or color."
+      }
+    },
+    {
+      "title": "Wild Area - DRL",
+      "page_id": 6482,
+      "media_id": 10355,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-wild-area-drl.png",
+      "master_commit": "d0796053ac58a4ee300c3be33ab6226a6524015f",
+      "master_sha256": "7502695e8e2d95b356547132702001219b3b8000acaf5e36d5ecfeb9bb8f5887",
+      "master_blob": "7593180214fa59d013274f464123a7d0bb8102fd",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 424 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A small wild cavern landscape with rough floor, scattered stones, marsh-grass tufts and shallow irregular pools, natural rocky edges, empty and uninhabited."
+      }
+    },
+    {
+      "title": "Workaround",
+      "page_id": 6404,
+      "media_id": 10356,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-workaround.png",
+      "master_commit": "d0796053ac58a4ee300c3be33ab6226a6524015f",
+      "master_sha256": "6abb42173d3e569a2268bfc1a7b4cb9ac722c9fa25d0de8a6c3b37fba3ad4b10",
+      "master_blob": "e648d8188eb0f8e12f6f1c5ab72f91f7ae5c38b5",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 587 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A compact symmetrical square dungeon vault, central circular chamber and surrounding narrow corridor divided by several small rectangular stone partitions, opposing doors and small flanking alcoves; high oblique architectural cutaway."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults #4191 overview and 89 of 96 details verified. Next in TOC order: Twisted Cube #6433, Volcanic Area - DRL #6481, V-vault #6430, Water-Troll Swamp #6483, Wild Area - DRL #6482, Workaround #6404. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview and 94 of 96 details verified; Twisted Cube #6433 on generation hold. Next in TOC order: X^2 #6393. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Reconcile Vaults after last entry, then Wands #1860. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -42988,17 +43083,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T16:07:06.984Z",
+    "verified_at": "2026-12-28T16:35:34.239Z",
     "pages": [
-      6494,
-      6440,
-      6466,
-      6489,
-      6468,
-      6389
+      6481,
+      6430,
+      6483,
+      6482,
+      6404
     ],
-    "art_commit": "6c38d830b37f185108512c558c501dc9897855ff",
-    "pinned_standards_commit": "b4d0a4d8e5d50114461333626acd14a6ae6480eb",
+    "art_commit": "d0796053ac58a4ee300c3be33ab6226a6524015f",
+    "pinned_standards_commit": "acf3a7c8627eb7711375e3256c6c3e8272ec23cc",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -43153,6 +43247,11 @@
       "title": "Nan, the Giant",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-25T21:02:09.556Z"
+    },
+    "6433": {
+      "title": "Twisted Cube",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-28T16:35:34.233Z"
     }
   },
   "monsters_reconciliation": {
