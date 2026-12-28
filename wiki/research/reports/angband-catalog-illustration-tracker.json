@@ -39039,10 +39039,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A mysterious compact swirling spherical storm formed by overlapping charcoal wisps and shadowy filaments above a tiny carved stone pedestal, an allegory of magical darkness, no people or weapons."
       }
+    },
+    {
+      "title": "Tap Magical Energy (Mage)",
+      "page_id": 5046,
+      "media_id": 10069,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-magical-defences-tap-magical-energy.png",
+      "master_commit": "d881ced7dea025a4ed95386b7daf548f3e84fe8d",
+      "master_sha256": "9143fada6265d9eec7927259fd63e7e4e5acd0baf7e662faa777339f0112c09d",
+      "master_blob": "365d0323561fe2d0d2423353c0507ce4ea472dff",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 3511 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval mage studying a crystal-tipped wooden staff, a faint stylized ribbon of magical energy flowing from the staff into an open hand, symbolic of replenishing mana from charged magical devices, no combat."
+      }
+    },
+    {
+      "title": "Tap Unlife (Necromancer)",
+      "page_id": 5085,
+      "media_id": 10070,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-dark-rituals-tap-unlife.png",
+      "master_commit": "d881ced7dea025a4ed95386b7daf548f3e84fe8d",
+      "master_sha256": "121f471189780763de9f03fec9171f82c1688eb5059e52684246378305665f33",
+      "master_blob": "4d4872d39c8d2ab90a22e2b3ecb38e8421771e66",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Removed 2483 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A symbolic fantasy engraving of an empty chalice with a faint ghostly wisp drifting toward it and becoming a glowing orb inside, allegory of drawing supernatural energy to replenish mana, no violence, no people, no injuries."
+      }
+    },
+    {
+      "title": "Teleport Level (Mage)",
+      "page_id": 5050,
+      "media_id": 10071,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-arcane-control-teleport-level.png",
+      "master_commit": "d881ced7dea025a4ed95386b7daf548f3e84fe8d",
+      "master_sha256": "aeb6928310dfd7bbb7bc13722e2f15998761d827c2dd33410652ff6f4e7fea81",
+      "master_blob": "55d876f09cca43142018263f6cd2646dcdab5e53",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 832 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Two miniature stacked stone dungeon floor plans with a central magical portal linking the upper and lower stone levels and a small robed mage figurine appearing in one, symbolic of magically changing dungeon levels."
+      }
+    },
+    {
+      "title": "Teleport Level (Rogue)",
+      "page_id": 5169,
+      "media_id": 10072,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-arcane-control-teleport-level.png",
+      "master_commit": "d881ced7dea025a4ed95386b7daf548f3e84fe8d",
+      "master_sha256": "0f263f6716abeaa85148571f1c0bac8bba7680542b3fdb0ce8f1655291c29278",
+      "master_blob": "2e9b750153d55761c8b3b212f54ab090882bb283",
+      "width": 1290,
+      "height": 1290,
+      "alpha": "Removed 1084 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate medieval carved medallion depicting two distinct underground chambers one above the other, each with a doorway; a hooded rogue silhouette is reappearing in one chamber, symbolic of skipping to an adjacent dungeon level, no action."
+      }
+    },
+    {
+      "title": "Teleport Other (Mage)",
+      "page_id": 5014,
+      "media_id": 10073,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-magical-defences-teleport-other.png",
+      "master_commit": "d881ced7dea025a4ed95386b7daf548f3e84fe8d",
+      "master_sha256": "6f1a643b6a557d789e6096520f86dd24805a26074e334b95a87bf96dcd09addb",
+      "master_blob": "8a06092d43301b4f9172e7f9460261dabca8b410",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 16426 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An unarmed mage standing beside a stone arch, a small fantastical creature peacefully seated within an ethereal circular portal on the other side, symbolic of magical relocation of another creature, no action or injury."
+      }
     }
   ],
-  "updated": "2026-12-27",
-  "next_in_order": "Next Spells: Tap Magical Energy (Mage) #5046, Tap Unlife (Necromancer) #5085, Teleport Level (Mage) #5050, Teleport Level (Rogue) #5169, Teleport Other (Mage) #5014, Teleport Other (Rogue) #5170, Teleport Self (Mage) #5012, Teleport Self (Rogue) #5171, Thrust Away (Mage) #5065, Trance (Druid) #5027, Treasure Detection (Mage) #5007, Tremor (Druid) #5029. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "updated": "2026-12-28",
+  "next_in_order": "Next Spells: Teleport Self (Mage) #5012, Teleport Self (Rogue) #5171, Thrust Away (Mage) #5065, Trance (Druid) #5027, Treasure Detection (Mage) #5007, Tremor (Druid) #5029, Turn Stone to Mud (Druid) #5021, Turn Stone to Mud (Ranger) #5225, Unholy Reprieve (Blackguard) #5248, Unleash Chaos (Necromancer) #5099, Vampire Form (Necromancer) #5101, Vampire Strike (Necromancer) #5090. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -39130,17 +39225,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-27T23:33:30.892Z",
+    "verified_at": "2026-12-28T00:03:04.117Z",
     "pages": [
-      5089,
-      5139,
-      5127,
-      5147,
-      5019,
-      5102
+      5046,
+      5085,
+      5050,
+      5169,
+      5014
     ],
-    "art_commit": "35c205d6d37b5e4d1702d5312925e22e562a1109",
-    "pinned_standards_commit": "426a6d360cfef55b6b5ad5645ba9060ca09271ca",
+    "art_commit": "d881ced7dea025a4ed95386b7daf548f3e84fe8d",
+    "pinned_standards_commit": "cb32b2de3f9bd691ea90ad9c56a4917e7f5c7b99",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -39210,6 +39304,11 @@
       "title": "Remembrance (Priest)",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-27T21:04:33.483Z"
+    },
+    "5170": {
+      "title": "Teleport Other (Rogue)",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-28T00:03:04.112Z"
     },
     "5398": {
       "title": "tamer",
