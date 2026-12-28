@@ -39134,10 +39134,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An unarmed mage standing beside a stone arch, a small fantastical creature peacefully seated within an ethereal circular portal on the other side, symbolic of magical relocation of another creature, no action or injury."
       }
+    },
+    {
+      "title": "Teleport Self (Mage)",
+      "page_id": 5012,
+      "media_id": 10074,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-magical-defences-teleport-self.png",
+      "master_commit": "302e5a326e1477cac6bfb00edf4714ce46aed231",
+      "master_sha256": "e5d4a58d4d87879d94fa6b1d3d25594a6864ab11d3b63f080c7e564c0bd4ce59",
+      "master_blob": "b51fe2d0f581de5270e1ecdbc59697056711e256",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 6952 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A miniature robed mage stepping from a circular glowing magical portal on a small set of stone floor tiles, a second smaller distant portal on the same plane with faint silhouette of the mage, a magical movement allegory."
+      }
+    },
+    {
+      "title": "Teleport Self (Rogue)",
+      "page_id": 5171,
+      "media_id": 10075,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-rogue-arcane-control-teleport-self.png",
+      "master_commit": "302e5a326e1477cac6bfb00edf4714ce46aed231",
+      "master_sha256": "be42edd52e0e160b95ce9af1bcfc3aa8e7b310c92b57119315f320e389978274",
+      "master_blob": "38e3a754f43b3f1096dc2eb10896fba9ee760308",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 522 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval hooded traveler standing in a stone doorway, a delicate spiral of magic carries their silhouette toward a far arch along a small stylized dungeon plan, allegory of teleporting oneself, no combat."
+      }
+    },
+    {
+      "title": "Thrust Away (Mage)",
+      "page_id": 5065,
+      "media_id": 10076,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-arcane-control-thrust-away.png",
+      "master_commit": "302e5a326e1477cac6bfb00edf4714ce46aed231",
+      "master_sha256": "587b66ef4b537ce1566aff83438552d62d1971eefc7a84898651c0da66fc6fa2",
+      "master_blob": "4a9864b1a939813817866244d918be1ceb670d49",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 15101 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An abstract Renaissance engraving of a short concentrated series of parallel curved force ripples moving a few small floating pebbles, symbolizing magic force, no weapon or creatures."
+      }
+    },
+    {
+      "title": "Trance (Druid)",
+      "page_id": 5027,
+      "media_id": 10077,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-creature-dominion-trance.png",
+      "master_commit": "302e5a326e1477cac6bfb00edf4714ce46aed231",
+      "master_sha256": "043c83c745e280c114acb99e4baae4e6b3d0370db4eb73aa4b142615bf9b2a25",
+      "master_blob": "4e5b96550322063dc08a4c77b4b712dac1e072a5",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 955 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A leaf-crowned druid peacefully meditating in a woodland clearing vignette with a resting fox and an owl perched on a nearby branch, symbolizing temporary magical stillness, not sleep, no letters."
+      }
+    },
+    {
+      "title": "Treasure Detection (Mage)",
+      "page_id": 5007,
+      "media_id": 10079,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-mage-attacks-and-knowledge-treasure-detection.png",
+      "master_commit": "302e5a326e1477cac6bfb00edf4714ce46aed231",
+      "master_sha256": "b4fbb230f28858f17f702335db2e828be7eb639f0e45c272ab420bd08374bd6f",
+      "master_blob": "215a15413b951a77f613efd2adb98710907a26bd",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1802 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A medieval scrying lens held over a tiny pile of coins, gemstone and mineral-bearing rock, a soft symbolic ray from the lens reveals hidden finds; no colors other than sepia, symbolic of sensing treasure."
+      }
+    },
+    {
+      "title": "Tremor (Druid)",
+      "page_id": 5029,
+      "media_id": 10080,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-nature-craft-tremor.png",
+      "master_commit": "302e5a326e1477cac6bfb00edf4714ce46aed231",
+      "master_sha256": "f45ac9138e1b719364c418ad627c3af16b66755b0dcea2a79ed3513f5b560b44",
+      "master_blob": "e330f4fae426e62fe363efdbaf10f2e2eeaa6264",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 500 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An isometric compact square of dungeon flagstones with a few unevenly lifted and cracked stones and concentric subtle vibration lines; allegory of a localized magical earthquake without people, injury or buildings in distress."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Spells: Teleport Self (Mage) #5012, Teleport Self (Rogue) #5171, Thrust Away (Mage) #5065, Trance (Druid) #5027, Treasure Detection (Mage) #5007, Tremor (Druid) #5029, Turn Stone to Mud (Druid) #5021, Turn Stone to Mud (Ranger) #5225, Unholy Reprieve (Blackguard) #5248, Unleash Chaos (Necromancer) #5099, Vampire Form (Necromancer) #5101, Vampire Strike (Necromancer) #5090. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Turn Stone to Mud (Druid) #5021, Turn Stone to Mud (Ranger) #5225, Unholy Reprieve (Blackguard) #5248, Unleash Chaos (Necromancer) #5099, Vampire Form (Necromancer) #5101, Vampire Strike (Necromancer) #5090, Venom (Blackguard) #5242, Volcanic Eruption (Druid) #5041, Warg Form (Necromancer) #5093, Werewolf Form (Blackguard) #5244, Whirlwind Attack (Blackguard) #5236, Word of Destruction (Priest) #5148. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -39225,16 +39339,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T00:03:04.117Z",
+    "verified_at": "2026-12-28T00:33:22.856Z",
     "pages": [
-      5046,
-      5085,
-      5050,
-      5169,
-      5014
+      5012,
+      5171,
+      5065,
+      5027,
+      5007,
+      5029
     ],
-    "art_commit": "d881ced7dea025a4ed95386b7daf548f3e84fe8d",
-    "pinned_standards_commit": "cb32b2de3f9bd691ea90ad9c56a4917e7f5c7b99",
+    "art_commit": "302e5a326e1477cac6bfb00edf4714ce46aed231",
+    "pinned_standards_commit": "53da035572b9fc59a4d1b961287b8012a56f466e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
