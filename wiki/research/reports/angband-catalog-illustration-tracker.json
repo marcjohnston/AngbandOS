@@ -39590,10 +39590,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length fantastical wooden magical staff, an intricate spiraling finial with interlaced curved channels symbolizing confusion, weathered carved shaft and simple leather grip, diagonal composition, no letters or other objects."
       }
+    },
+    {
+      "title": "Staff of Cure Light Wounds",
+      "page_id": 4809,
+      "media_id": 10126,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staff-of-cure-light-wounds.png",
+      "master_commit": "e8e3f68ea80591c1ff8eb38ed7e908249e916e70",
+      "master_sha256": "be581013d17ebbc850304218a5f41e2d00362b9496a24ff9b9589a464c0803c1",
+      "master_blob": "1729a55fb5428f93e6bdd6be885904b2039fd062",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 150 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length medieval magical wooden staff with a simple rounded finial of two carved leaves encircling a tiny smooth stone, suggesting gentle healing, clean diagonal arrangement, no other objects or medical imagery."
+      }
+    },
+    {
+      "title": "Staff of Curing",
+      "page_id": 4806,
+      "media_id": 10127,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staff-of-curing.png",
+      "master_commit": "e8e3f68ea80591c1ff8eb38ed7e908249e916e70",
+      "master_sha256": "c90c565d0fd319cb8853c5bcc014e47249084445e288456acbe10ed26f0d8597",
+      "master_blob": "0bfdb24e765530fe3db5af95442110a1f51cb11e",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 90 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length medieval fantasy wooden staff, ornate polished oval finial carved with an unfurling flower and several leaf motifs to symbolize curing ailments, carefully etched wood grain and a wrapped grip, diagonal composition."
+      }
+    },
+    {
+      "title": "Staff of Darkness",
+      "page_id": 4798,
+      "media_id": 10128,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staff-of-darkness.png",
+      "master_commit": "e8e3f68ea80591c1ff8eb38ed7e908249e916e70",
+      "master_sha256": "3e4f2aa64857359c7c1fe0c1d72e4fcbb88f70ac7a52851987a8a3388aec2acc",
+      "master_blob": "b49b392a3a6ce7ea30ee4e5a41ff7b963e3cfca0",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 398 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length medieval magical wooden staff with a carved crescent-shaped head cradling a smoky dark stone, fine twisting wood grain and plain leather wrap, symbolic of room-darkening magic, diagonal composition."
+      }
+    },
+    {
+      "title": "Staff of *Destruction*",
+      "page_id": 4803,
+      "media_id": 10129,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staff-of-destruction.png",
+      "master_commit": "e8e3f68ea80591c1ff8eb38ed7e908249e916e70",
+      "master_sha256": "7a2a21e9729a831ef4971d2c4acfe099053c7fb313850ec5d04a52d6f124ac6b",
+      "master_blob": "f69263343e57eb00f7e9d2391955f94882d4a76c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 4076 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length fantasy carved wooden staff with a faceted fractured-stone finial and a radial geometric motif, representing a magical terrain-altering effect, richly shaded carved shaft, diagonal composition, no people or action."
+      }
+    },
+    {
+      "title": "Staff of Detect Evil",
+      "page_id": 4805,
+      "media_id": 10130,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staff-of-detect-evil.png",
+      "master_commit": "e8e3f68ea80591c1ff8eb38ed7e908249e916e70",
+      "master_sha256": "10fb781e43f01dead10b70176fba532f0a0f4f8bf1dffc090ba7950dab9446b6",
+      "master_blob": "6024ef3776d56e9ff878faadebd651a8eca18f70",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 680 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length medieval magical staff with a carved almond-shaped eye finial framed by delicate symmetrical thorn leaf ornament, symbolic of detecting evil creatures, uncolored wooden shaft, diagonal composition."
+      }
+    },
+    {
+      "title": "Staff of Detect Invisible",
+      "page_id": 4808,
+      "media_id": 10131,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staff-of-detect-invisible.png",
+      "master_commit": "e8e3f68ea80591c1ff8eb38ed7e908249e916e70",
+      "master_sha256": "df536ed1fe1f5d5e846cb53ee31799b34d91a899c0d538dab37f12fa04a7a2de",
+      "master_blob": "7f0c79f37d7a0e18dd445c486bae02bc7921e6df",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 2463 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length fantasy staff topped by an ornate oval openwork frame containing an engraved eye and a translucent crystal-like inner form, symbolizing detecting invisible creatures, distinct curved branch shaft with wrapped grip, diagonal composition."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Staffs #1863: Staff of Cure Light Wounds #4809, Staff of Curing #4806, Staff of Darkness #4798, Staff of *Destruction* #4803, Staff of Detect Evil #4805, Staff of Detect Invisible #4808, Staff of Dispel Evil #4811, Staff of Earthquakes #4801, Staff of Haste Monsters #4799, Staff of Healing #4807, Staff of Holiness #4814, Staff of Light #4815. Overview and first two details installed. Continue in live alphabetized Staff kinds list; detail filenames use staff-of- plus existing slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Staffs #1863: Staff of Dispel Evil #4811, Staff of Earthquakes #4801, Staff of Haste Monsters #4799, Staff of Healing #4807, Staff of Holiness #4814, Staff of Light #4815, Staff of Mapping #4812, Staff of Power #4813, Staff of Remove Curse #4818, Staff of Sleep Monsters #4800, Staff of Slow Monsters #4802, Staff of Speed #4819. Overview installed. Continue in live alphabetized Staff kinds list; detail filenames use staff-of- plus existing slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -39681,17 +39795,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T02:05:24.746Z",
+    "verified_at": "2026-12-28T02:31:59.411Z",
     "pages": [
-      5213,
-      5135,
-      5103,
-      1863,
-      4810,
-      4804
+      4809,
+      4806,
+      4798,
+      4803,
+      4805,
+      4808
     ],
-    "art_commit": "a584f3ec4f156d5a4e9d27f7404f5ed2f1df194b",
-    "pinned_standards_commit": "bada536ec8a7658ba2f39ee089f76a5bf725009b",
+    "art_commit": "e8e3f68ea80591c1ff8eb38ed7e908249e916e70",
+    "pinned_standards_commit": "499ccc21d7906625e6fe3db3254e1c73830a9a2e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
