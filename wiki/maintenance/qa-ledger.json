@@ -734,7 +734,153 @@
           "status": "publish"
         }
       ],
-      "published_reconciled_ids": []
+      "published_reconciled_ids": [],
+      "editorial_review": {
+        "standard_revision": "97307131b163cd34e8b5fc80e3fb21e192e2ff72",
+        "status": "Published articles reopened for requested reproof; revised passages pending owner approval",
+        "pages": [
+          {
+            "id": 1867,
+            "modified": "2026-12-27T21:41:16",
+            "source_verification": {
+              "SourceCommitSha": null,
+              "VerifiedCommitSha": "c092730a1282fe4bae97c78111b14753f849074d",
+              "GeneratedDate": null,
+              "VerifiedDate": "2026-12-27",
+              "SourceFiles": [
+                "AngbandOS.Core/Scripts/GameCommandScripts/RunScript.cs",
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core.Interface.Configuration/TileGameConfiguration.cs"
+              ],
+              "SourceSymbols": [
+                "RunScript.ExecuteGameCommandScript",
+                "Game.StartRun",
+                "Game.NavigateNextStep",
+                "Game.SeeWall",
+                "Game.SeeNothing",
+                "Game.RunOneStep",
+                "Game.MovePlayer",
+                "Game.Disturb",
+                "TileGameConfiguration.RunPast"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "approved",
+              "scope": "Requested reproof of published Running article; existing publication and historical approval retained.",
+              "article_revision_sha256": "896d89a377c9b36430fb675cebced044829d34626e9cd74b4f0536e7810f1e6a",
+              "baseline_article_sha256": "acf72a963f50f152341d72537d4a15a19f38e7d785b48e84e1d87890b9203a73",
+              "passages": [
+                {
+                  "passage_id": "1867:running-in-angband",
+                  "heading": "Running in Angband",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+                  "reason": "Separate Angband baseline into callout",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-27T21:41:16",
+                  "revision_sha256": "33b36511b554219bc349b28b2e5338cfdaa92599288be0d5ce01e37a47d9f9af",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1867:movement-and-time",
+                  "heading": "Movement and time",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+                  "reason": "Separate energy, movement cost and start restrictions",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-27T21:41:16",
+                  "revision_sha256": "65c3128beab0a4f986b5d98d9bd02183612028b7c9ad58103388da2c17ddbd8c",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1867:following-corridors-and-disturbances",
+                  "heading": "Following corridors and disturbances",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+                  "reason": "Clarify continuation checks and first step distinction",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-27T21:41:16",
+                  "revision_sha256": "9676625f732387a792d860ee84427cb981493eb68d710f7592a846ca89a8a3f3",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1867:disturbing-the-player",
+                  "heading": "Disturbing the player",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+                  "reason": "Describe framework disturbance behavior",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-27T21:41:16",
+                  "revision_sha256": "a6e84a59cda4f2d4a9677f1c1d45572fab535ccc9fd812101291cb656934cb26",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1867:trap-detection-boundaries",
+                  "heading": "Trap detection boundaries",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+                  "reason": "Distinguish surveyed area and energy exception",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-27T21:41:16",
+                  "revision_sha256": "db522fb30579edd4eb001cb035fc9e6fae36e1aeaa23ac03f3b3fdcfda841f49",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1867:run-length",
+                  "heading": "Run length",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+                  "reason": "Record default, confirmed off-by-one defect and design opportunities in separate callouts",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-27T21:41:16",
+                  "revision_sha256": "91a2c615c3230addc5bd91cb31f9ec3c0ffbefa47a53931938ed7de015ba0e5f",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1867:sources",
+                  "heading": "Sources",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+                  "reason": "Record development source re-verification and technical sources",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-27T21:41:16",
+                  "revision_sha256": "d2bbefcb7a34d9088660ad16782dd4da071cf3033c39bf490e1014e3d75a61cb",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1867:related-articles",
+                  "heading": "Related Articles",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+                  "reason": "Add verified Movement cross-reference",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-27T21:41:16",
+                  "revision_sha256": "9332a429111d56a942941d46447e1082adf80ccd4fb9b433500daee677d38011",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "root": 1675,
