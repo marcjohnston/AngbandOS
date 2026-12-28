@@ -216,8 +216,8 @@
     {
       "root": 1644,
       "draft_ids": [
-        1645,
         1647,
+        10450,
         5638,
         9639
       ],
@@ -756,7 +756,11 @@
           },
           {
             "id": 1647,
-            "modified": "2026-12-21T22:27:53"
+            "modified": "2026-12-28T15:40:55",
+            "status": "draft",
+            "review_status": "pending_overhaul",
+            "article_revision_sha256": "c846526b47cb5909344c8b319b4b9614353c3ddb9997b5e8b2930233a9a856fc",
+            "current_body_and_footer_sha256": "1d64f6a51a4cc531e831f3ee0cd2630059917e7996cafa675ec9c2c1dabeadb8"
           },
           {
             "id": 5638,
@@ -770,6 +774,17 @@
             "technical_validation": "Stored content matches intended block markup exactly; JavaScript parser, native canvas text rasterization, outline, image shading and inversion passed. Live browser controls and responsive visual checks not yet verified.",
             "source_path": "wiki/demos/ascii-art-generator.html",
             "source_commit": "bcd137847eac3699ef72344cc987b459651e4e07"
+          },
+          {
+            "id": 10450,
+            "modified": "2026-12-28T15:44:29",
+            "status": "draft",
+            "review_status": "auto_proof_completed_owner_review_pending",
+            "article_revision_sha256": "eeaf009738a6614666f54bbdba4e1dbbbf3b330f48047a378b9ad7de65664a26",
+            "current_body_and_footer_sha256": "0c96265c0bba1c17221f80936bee17ceec08c3a39ee9e10d5f8c32b173d100ca",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10450&preview=true",
+            "scope": "Migrated five inspiration topics, preserved historical screenshot and attributions, separated and renumbered references; American English, section-wide Iggy attribution, semantic headings and shared footer.",
+            "validation": "Exact raw article and ACF reference readback; rendered desktop TOC, references, breadcrumb and Previous/Next verified before final introductory sentence refinement. Mobile shared TOC source verified; interactive narrow viewport still unverified. No fresh external-source availability audit; no owner approval."
           }
         ],
         "navigation_updates": [
@@ -823,6 +838,86 @@
                 "before": "2026-12-25T12:45:12",
                 "after": "2026-12-26T11:01:19",
                 "scope": "TOC entry only"
+              }
+            ]
+          },
+          {
+            "reason": "Split Credits into Credits and Design Inspirations; shared TOC and section index insertion; corrected ten chapter breadcrumbs. Existing approved editorial content outside the two drafts preserved.",
+            "shared_toc_content_hash": "189a05a64534",
+            "rendered_desktop_verified": true,
+            "mobile_shared_source_verified": true,
+            "mobile_interactive_verified": false,
+            "pages": [
+              {
+                "id": 1648,
+                "before": "2026-12-28T13:42:42",
+                "after": "2026-12-28T15:41:50",
+                "scope": "breadcrumb count and chapter number only",
+                "content_hash": "0e1a218bc181"
+              },
+              {
+                "id": 1645,
+                "before": "2026-12-28T13:43:49",
+                "after": "2026-12-28T15:41:34",
+                "scope": "breadcrumb count and chapter number only",
+                "content_hash": "c90c29502df1"
+              },
+              {
+                "id": 1649,
+                "before": "2026-12-28T14:19:41",
+                "after": "2026-12-28T15:41:19",
+                "scope": "breadcrumb count and chapter number only",
+                "content_hash": "927bf99dd160"
+              },
+              {
+                "id": 5638,
+                "before": "2026-12-26T11:00:59",
+                "after": "2026-12-28T15:41:55",
+                "scope": "breadcrumb count and chapter number only",
+                "content_hash": "a4a570c7e04e"
+              },
+              {
+                "id": 9055,
+                "before": "2026-12-26T11:01:06",
+                "after": "2026-12-28T15:41:24",
+                "scope": "breadcrumb count and chapter number only",
+                "content_hash": "a397edaf379b"
+              },
+              {
+                "id": 9177,
+                "before": "2026-12-26T14:26:47",
+                "after": "2026-12-28T15:41:44",
+                "scope": "breadcrumb count and chapter number only",
+                "content_hash": "974b7b8e744d"
+              },
+              {
+                "id": 9639,
+                "before": "2026-12-28T13:43:36",
+                "after": "2026-12-28T15:41:29",
+                "scope": "breadcrumb count and chapter number only",
+                "content_hash": "f66d5bdb4c05"
+              },
+              {
+                "id": 9688,
+                "before": "2026-12-28T09:09:33",
+                "after": "2026-12-28T15:41:39",
+                "scope": "breadcrumb count and chapter number only",
+                "content_hash": "278df648a5ce"
+              },
+              {
+                "id": 1644,
+                "after": "2026-12-28T15:40:50",
+                "scope": "TOC insertion only"
+              },
+              {
+                "id": 1647,
+                "after": "2026-12-28T15:40:55",
+                "scope": "content split and reference renumbering"
+              },
+              {
+                "id": 10450,
+                "after": "2026-12-28T15:44:29",
+                "scope": "new draft, auto-proof"
               }
             ]
           }
