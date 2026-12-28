@@ -41,7 +41,8 @@ add_shortcode('angbandos_article_navigation', function () {
             $target = get_post($id);
             if (!$target || $target->post_type !== 'page') return '';
             if ($target->post_status === 'publish' && !$target->post_password) $url = get_permalink($id);
-            elseif ($target->post_status === 'draft' && current_user_can('edit_post', $id)) $url = get_preview_post_link($id);
+            // QA navigation shows every planned TOC neighbor; WordPress still controls preview access.
+            elseif (in_array($target->post_status, ['draft', 'pending', 'future'], true) && !$target->post_password && (untrailingslashit((string) wp_parse_url(home_url(), PHP_URL_PATH)) === '/wiki-qa' || current_user_can('edit_post', $id))) $url = get_preview_post_link($id);
             else return '';
             $label = $direction === 'Previous' ? '← Previous article' : 'Next article →';
             return '<a class="aw-' . esc_attr(strtolower($direction)) . '" href="' . esc_url($url) . '"><span class="aw-nav-direction">' . esc_html($label) . '</span><span class="aw-nav-title">' . esc_html($ordered[$id]) . '</span></a>';
