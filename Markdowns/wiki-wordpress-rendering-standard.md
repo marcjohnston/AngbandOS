@@ -148,7 +148,7 @@ body.page-id-689 #aw .wpcf7 .wpcf7-response-output {margin:0;overflow-wrap:anywh
 
 ## Text tip formatting
 
-Approved 2026-12-21. Supersedes the decorative lantern tip treatment. Use unframed text, normal body font size and color, a bold title prefixed `Tip - `, and a single line break before the advice in the same paragraph. Left-align title and advice. Use 24px left and right margins, 1em external vertical margins, line-height 1.15, and zero internal paragraph margins. Scope these settings to tips only; do not alter ordinary article spacing. No decorative frames or screenshots are required. Reference implementation: Survival and Strategy, WordPress QA page 1564, modified 2026-12-21 15:13:58 (site time).
+Approved 2026-12-21. Supersedes the decorative lantern tip treatment. Use unframed text, 16px italic text in the normal body color, a bold italic title prefixed `Tip - `, `AngbandOS - `, `Defect - ` or `Design Opportunity - `, and a single line break before the advice in the same paragraph. Left-align title and advice. Use 24px left and right margins, 1em external vertical margins, line-height 1.15, and zero internal paragraph margins. Scope these settings to tips only; do not alter ordinary article spacing. No decorative frames or screenshots are required. Reference implementation: Survival and Strategy, WordPress QA page 1564, modified 2026-12-21 15:13:58 (site time).
 
 ## Shared article typography spacing
 
