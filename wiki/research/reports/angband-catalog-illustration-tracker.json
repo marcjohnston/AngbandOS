@@ -43676,10 +43676,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Single full-body adult character with feet and entire figure visible, isolated on genuine transparent background, no paper outside the subject, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Artistic fantasy interpretation of character class, not a prescribed race, appearance or equipment loadout. Subject: An adult fantasy necromancer scholar in layered hooded medieval robes with dark graphite shading, holding a closed antique tome with subtle bone-shaped ornamental clasps, a lantern hanging from the belt. Quiet standing pose, no violence, no supernatural effects or other figures."
       }
+    },
+    {
+      "title": "Paladin",
+      "page_id": 6332,
+      "media_id": 10439,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-class-paladin.png",
+      "master_commit": "f39719e5324026752c13f840d92e612f0d176f51",
+      "master_sha256": "f71375314ae93971cced942c8a7fadb49735a7cd8ef88eb6575721319225a1c3",
+      "master_blob": "2ea569a563983efe5e3cac11767ea43ae3387b7c",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 741 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic class interpretation, not a prescribed race, appearance or equipment loadout.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Single full-body adult character with feet and entire figure visible, isolated on genuine transparent background, no paper outside the subject, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Artistic fantasy interpretation of character class, not a prescribed race, appearance or equipment loadout. Subject: Noble female paladin in elaborately engraved medieval armor and a long cloak, one hand resting on a shield planted beside her, calm resolute face, at ease."
+      }
+    },
+    {
+      "title": "Priest",
+      "page_id": 6331,
+      "media_id": 10440,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-class-priest.png",
+      "master_commit": "f39719e5324026752c13f840d92e612f0d176f51",
+      "master_sha256": "4d526c58443ebda77dc305b379d0af648944bbf1fef2dc1155fed0cfc6fd33c9",
+      "master_blob": "33e9d6c60851ea2d8c8a74250147e32da6dba146",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 647 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic class interpretation, not a prescribed race, appearance or equipment loadout.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Single full-body adult character with feet and entire figure visible, isolated on genuine transparent background, no paper outside the subject, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Artistic fantasy interpretation of character class, not a prescribed race, appearance or equipment loadout. Subject: An elderly male priest wearing layered medieval fantasy devotional robes and a simple embroidered stole, holding a small closed devotional tome in both hands, contemplative gentle expression."
+      }
+    },
+    {
+      "title": "Ranger",
+      "page_id": 6340,
+      "media_id": 10441,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-class-ranger.png",
+      "master_commit": "f39719e5324026752c13f840d92e612f0d176f51",
+      "master_sha256": "b507ae790396cee168f34b6ac5c92ae047dec90708ab02f492df3cdbc3961280",
+      "master_blob": "296011416cb3d90bc8926cb053ff3c7f2299357a",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 737 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic class interpretation, not a prescribed race, appearance or equipment loadout.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Single full-body adult character with feet and entire figure visible, isolated on genuine transparent background, no paper outside the subject, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Artistic fantasy interpretation of character class, not a prescribed race, appearance or equipment loadout. Subject: A female woodland ranger with weathered traveling cloak, tall boots, leather tunic, practical satchel and an unstrung longbow slung safely over her back, standing in a relaxed alert posture."
+      }
+    },
+    {
+      "title": "Rogue",
+      "page_id": 6335,
+      "media_id": 10442,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-class-rogue.png",
+      "master_commit": "f39719e5324026752c13f840d92e612f0d176f51",
+      "master_sha256": "9db271babe57b413a79a4a66495ebf63ad72d3ef29f5b16795d1f5d9c1aeca5e",
+      "master_blob": "f004172c5740afc38a773e0fad9424ca89da0cf9",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 1618 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic class interpretation, not a prescribed race, appearance or equipment loadout.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Single full-body adult character with feet and entire figure visible, isolated on genuine transparent background, no paper outside the subject, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Artistic fantasy interpretation of character class, not a prescribed race, appearance or equipment loadout. Subject: A slender adult male rogue with close-fitting leather coat, hood pushed back, soft boots and a small belt satchel, relaxed clever expression and a slightly crooked stance, hands empty."
+      }
+    },
+    {
+      "title": "Warrior",
+      "page_id": 6330,
+      "media_id": 10443,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-class-warrior.png",
+      "master_commit": "f39719e5324026752c13f840d92e612f0d176f51",
+      "master_sha256": "5afe3aee537e6f20896fbdff5f24b47d5ed8d1984159399b012c17dff425c00b",
+      "master_blob": "4b905215bd0e28885719eac234cda1bd25ef6d16",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 991 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic class interpretation, not a prescribed race, appearance or equipment loadout.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Single full-body adult character with feet and entire figure visible, isolated on genuine transparent background, no paper outside the subject, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Artistic fantasy interpretation of character class, not a prescribed race, appearance or equipment loadout. Subject: A robust middle-aged warrior with sturdy medieval chainmail, quilted undergarment and a round shield carried at rest, short cropped hair and beard, standing confidently."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Wands fully reconciled (30/30). Full live scope audit: 1490 category/detail pages; 1435 newly tracked illustrations, 7 existing approved pilots, 43 generation holds, 5 eligible remaining. Character Classes #1774: Paladin #6332, Priest #6331, Ranger #6340, Rogue #6335, Warrior #6330. Finish remaining classes in live TOC order, reconcile, then recheck full scope and stop if no eligible misses. Existing art and holds preserved. Attach before generation.",
+  "next_in_order": "Complete: all eligible Catalog category/detail pages illustrated and verified. 1440 tracked + 7 approved pilots = 1447 of 1490. 43 documented generation holds; no remaining eligible entries. Recurring build can stop.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -43767,15 +43862,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T19:35:03.378Z",
+    "verified_at": "2026-12-28T20:05:03.742Z",
     "pages": [
-      6337,
-      6333,
-      6329,
-      6334
+      6332,
+      6331,
+      6340,
+      6335,
+      6330
     ],
-    "art_commit": "a799e8cc5088c9342aa008c0cf93a1112ddb2aea",
-    "pinned_standards_commit": "a06bac5adb5c0b866a74d4902955cd856c641b90",
+    "art_commit": "f39719e5324026752c13f840d92e612f0d176f51",
+    "pinned_standards_commit": "c07da589e8349bd54abb80cfa58e76a3c897227f",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -44176,6 +44272,16 @@
     "toc_links_verified": 25
   },
   "category_reconciliation": {
+    "1774": {
+      "title": "Character Classes",
+      "checked_at": "2026-12-28T20:04:53.077Z",
+      "overview_media": 5158,
+      "details": 9,
+      "verified": 9,
+      "holds": [],
+      "mismatches": [],
+      "all_detail_links_verified": true
+    },
     "1804": {
       "title": "Stores",
       "checked_at": "2026-12-28T05:03:37.102Z",
@@ -44319,46 +44425,85 @@
     }
   },
   "whole_catalog_audit": {
-    "checked_at": "2026-12-28T19:35:03.378Z",
-    "scope": "43 linked Catalog categories and 1,447 current draft/published immediate detail children, excluding 7 unlinked retired parent drafts and the shared TOC illustration.",
-    "total": 1490,
-    "tracked_verified": 1435,
-    "preexisting_verified_assignments": 7,
-    "preexisting_assets_present_in_dev_tree": true,
+    "checked_at": "2026-12-28T20:04:54.643Z",
+    "scope": 1490,
+    "linked_categories": 43,
+    "detail_pages": 1447,
+    "tracked": 1440,
     "held": 43,
-    "eligible_missing": [
+    "missing": [],
+    "mismatch": [],
+    "preexisting": [
       {
-        "id": 6332,
-        "title": "Paladin"
+        "id": 2827,
+        "status": "draft",
+        "parent": 1773,
+        "featured_media": 3323,
+        "title": "Wooden Torch"
       },
       {
-        "id": 6331,
-        "title": "Priest"
+        "id": 2828,
+        "status": "draft",
+        "parent": 1773,
+        "featured_media": 3331,
+        "title": "Lantern"
       },
       {
-        "id": 6340,
-        "title": "Ranger"
+        "id": 2829,
+        "status": "draft",
+        "parent": 1773,
+        "featured_media": 3324,
+        "title": "Phial of Galadriel"
       },
       {
-        "id": 6335,
-        "title": "Rogue"
+        "id": 2830,
+        "status": "draft",
+        "parent": 1773,
+        "featured_media": 3329,
+        "title": "Star of Elendil"
       },
       {
-        "id": 6330,
-        "title": "Warrior"
+        "id": 2831,
+        "status": "draft",
+        "parent": 1773,
+        "featured_media": 3327,
+        "title": "Arkenstone of Thráin"
+      },
+      {
+        "id": 3304,
+        "status": "draft",
+        "parent": 2679,
+        "featured_media": 3308,
+        "title": "Blue Dragon Scale Mail"
+      },
+      {
+        "id": 3305,
+        "status": "draft",
+        "parent": 2679,
+        "featured_media": 3309,
+        "title": "Multi-Hued Dragon Scale Mail"
       }
     ],
-    "media_mismatches": [],
-    "tracker_outside_scope": [],
-    "excluded_retired_parent_ids": [
-      1802,
-      1876,
-      1877,
-      1878,
-      1879,
-      1888,
-      1889
-    ],
-    "note": "Live enumeration found nine Character Classes detail pages omitted from earlier pass; four have now been installed. All current ledger media IDs match live WordPress, and assigned preexisting pilot PNG masters exist on dev. No approved art changed."
+    "outsiders": [],
+    "holds_outside_scope": [],
+    "classes": {
+      "title": "Character Classes",
+      "checked_at": "2026-12-28T20:04:53.077Z",
+      "overview_media": 5158,
+      "details": 9,
+      "verified": 9,
+      "holds": [],
+      "mismatches": [],
+      "all_detail_links_verified": true
+    },
+    "master_tree": {
+      "head": "f39719e5324026752c13f840d92e612f0d176f51",
+      "truncated": false,
+      "paths_verified": 1440,
+      "exact_blob_verified": 1440,
+      "missing": [],
+      "mismatched": [],
+      "missingPilots": []
+    }
   }
 }
