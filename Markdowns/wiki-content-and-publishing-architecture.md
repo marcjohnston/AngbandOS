@@ -312,8 +312,8 @@ The implementation may change the existing theme, menus, page templates, plugins
 1. Show the breadcrumb trail and article title. Open with a short introduction explaining what the reader will be able to do.
 2. Optionally set the scene with a featured pencil illustration.
 3. Let the author choose headings, length and sequence. Interleave prose, examples, screenshots and illustrations as often as useful. A first adventure might move from creating a character to exploring town and entering the dungeon.
-4. Close with **What's Next**. Explain how the reader can use what they learned and link to the next lesson. In the last lesson, point to a useful follow-up elsewhere in the Wiki.
-5. Generate **Previous** and **Next** links from the approved reading order. Omit unavailable directions at either end.
+4. Close with **What's Next**. Explain how the reader can use what they learned; the shared article navigation supplies the next lesson link. In the last lesson, point to a useful follow-up elsewhere in the Wiki.
+5. Generate **Previous** and **Next** links from the approved reading order using the shared template part, including the section TOC as the first article. See [WordPress Rendering](wiki-wordpress-rendering-standard.md#technical-sources-spacing) for boundary, placement and presentation rules.
 
 Write directly to the reader in a friendly, encouraging voice. Assume no prior Angband experience. Introduce terminology when the player first needs it and teach through practical examples.
 

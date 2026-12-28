@@ -28,12 +28,13 @@ add_shortcode('angbandos_article_navigation', function () {
         $ordered = [];
         foreach ($links as $link) {
             $id = $resolve($link->getAttribute('href'));
-            if (!$id || $id === $root || isset($ordered[$id])) continue;
+            if (!$id || isset($ordered[$id])) continue;
+            if ($id !== $root && !in_array($root, get_post_ancestors($id), true)) continue;
             $label = trim($link->getAttribute('aria-label') ?: $link->textContent);
             $ordered[$id] = $label;
         }
         $ids = array_keys($ordered);
-        $position = $current === $root ? -1 : array_search($current, $ids, true);
+        $position = array_search($current, $ids, true);
         if ($position === false) return '';
         $render = function ($id, $direction) use ($ordered) {
             if (!$id) return '';
@@ -47,7 +48,7 @@ add_shortcode('angbandos_article_navigation', function () {
         };
         $neighbor = function ($step) use ($ids, $position, $root) {
             for ($i = $position + $step; isset($ids[$i]); $i += $step) {
-                if (in_array($root, get_post_ancestors($ids[$i]), true)) return $ids[$i];
+                return $ids[$i];
             }
             return 0;
         };
