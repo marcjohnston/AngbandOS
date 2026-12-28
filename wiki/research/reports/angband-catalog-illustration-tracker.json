@@ -40901,10 +40901,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy short sword called Dagmor in the Angband catalog, short straight blade, detailed oak-leaf and acorn relief around crossguard and small woodland-inspired decorative hilt, textured wrapped grip, isolated museum object, no resemblance to existing adaptation artwork."
       }
+    },
+    {
+      "title": "Short Sword ‘Sting’",
+      "page_id": 4842,
+      "media_id": 10216,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-short-sword-sting.png",
+      "master_commit": "1441a15a0dd2e9c6f78cad7e87cad2a5e4dbd289",
+      "master_sha256": "c9ac098bc9a1bef7f76d88e532b6c2433f7295cb717fee62870b6d4338a528d2",
+      "master_blob": "253a913bb8b5c8591f72e33f5dacf839251696da",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 8526 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Distinct original fantasy short sword, small leaf-shaped blade, restrained hand-etched ornament, practical crossguard and short grip, displayed diagonally as an antique museum object; no resemblance to known film props."
+      }
+    },
+    {
+      "title": "Zweihander ‘Gurthang’",
+      "page_id": 4857,
+      "media_id": 10217,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-zweihander-gurthang.png",
+      "master_commit": "1441a15a0dd2e9c6f78cad7e87cad2a5e4dbd289",
+      "master_sha256": "3a9d96d946a3fc6dd02a7a10ff3d7624c076b84ee8d12c8dae58ff5b38361f1f",
+      "master_blob": "f6b5b9ae293812a67d340d9fe22508ae65ae01b2",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 636 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Distinct original fantasy two-handed greatsword with long tapering blade, understated angular crossguard, antique workmanship and extended leather grip, displayed diagonally as a museum object; not a film prop."
+      }
+    },
+    {
+      "title": "Zweihander ‘Mormegil’",
+      "page_id": 4861,
+      "media_id": 10218,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-zweihander-mormegil.png",
+      "master_commit": "1441a15a0dd2e9c6f78cad7e87cad2a5e4dbd289",
+      "master_sha256": "a7268b72cc89169d864071d49d3c108c3d2b12ce32da83f4ec73e54cbfcd4820",
+      "master_blob": "0026780902ae18dabfc3ad79a7a15d8736042d12",
+      "width": 1227,
+      "height": 1356,
+      "alpha": "Removed 1194 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Distinct original fantasy two-handed greatsword with gently twisted sculptural blade profile, long grip, sculpted guard and aged surface, displayed diagonally as an antique museum object."
+      }
+    },
+    {
+      "title": "Zweihander ‘Zarcuthra’",
+      "page_id": 4859,
+      "media_id": 10219,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-zweihander-zarcuthra.png",
+      "master_commit": "1441a15a0dd2e9c6f78cad7e87cad2a5e4dbd289",
+      "master_sha256": "667a4b186e8452898254eff77dcd4931cf414c1b68bebcacf7c3d54e93f11228",
+      "master_blob": "1099781becabb9ea584e452a7af3d2309e5b913c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 609 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Distinct original fantasy two-handed greatsword with broad long blade, hand-engraved abstract geometric marks along its fuller (no legible text), elaborate metal crossguard and grip, displayed diagonally as a museum object."
+      }
+    },
+    {
+      "title": "Towns",
+      "page_id": 4189,
+      "media_id": 10220,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-towns.png",
+      "master_commit": "1441a15a0dd2e9c6f78cad7e87cad2a5e4dbd289",
+      "master_sha256": "c7b6bd69cb6aa3791c959a79feac75a0f80e6459470c196a32db1600b469352e",
+      "master_blob": "c6374c1d7e47d211749c92d9b8aa58e1515209ae",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 833 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Compact isometric architectural study of a medieval fantasy settlement with several shop buildings, a house, and a small square. Illustrative not a game map; cluster of buildings isolated as a single vignette."
+      }
+    },
+    {
+      "title": "Town",
+      "page_id": 4193,
+      "media_id": 10221,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-town.png",
+      "master_commit": "1441a15a0dd2e9c6f78cad7e87cad2a5e4dbd289",
+      "master_sha256": "6d1baef173d39b615ca95f18a04080391fe4bcb1fae004d6af1d5f8e6b300b03",
+      "master_blob": "7eaaac149906142d50fc3e87061fb76cc37afae2",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 931 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Medieval fantasy surface town, intimate eye-level architectural vignette of a few modest timber-and-stone shops around a lane and visible stone steps descending to dungeon entrance. No people, no lettering, not a literal game map."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Swords #2663: Short Sword ‘Sting’ #4842, Zweihander ‘Gurthang’ #4857, Zweihander ‘Mormegil’ #4861, Zweihander ‘Zarcuthra’ #4859. Overview, 14 ordinary swords and 23 fixed artifacts installed; three generation holds (Angrist, Rilia, Haradekket). Finish and reconcile Swords, then Towns #4189. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview followed by 96 linked detail articles, in live TOC order: ...and let slip the dogs of war #6474, Baba Yaga's Rookery -ES- #6471, Bubbles #6427, Butterfly #6418, Camouflaged #6394. Use exact source-aligned layouts; artistic concepts only if clearly not literal maps. Swords reconciled 41/44 (3 generation holds), Towns complete 1/1. Attach computer before generation. Preserve prior holds.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -40992,16 +41106,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T08:03:26.430Z",
+    "verified_at": "2026-12-28T08:34:56.633Z",
     "pages": [
-      4839,
-      4841,
-      4838,
-      4840,
-      4845
+      4842,
+      4857,
+      4861,
+      4859,
+      4189,
+      4193
     ],
-    "art_commit": "c3f8f7b022bf908e51f28999e4e9709d75ef8979",
-    "pinned_standards_commit": "8246ce6302ff502bed9f0c948a9b67e07dfec643",
+    "art_commit": "1441a15a0dd2e9c6f78cad7e87cad2a5e4dbd289",
+    "pinned_standards_commit": "2a451ccfd4421fcd41156d681a420ff7561c0a9e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -41450,6 +41565,29 @@
       "mismatches": [],
       "all_detail_links_verified": true
     },
+    "2663": {
+      "title": "Swords",
+      "checked_at": "2026-12-28T08:34:56.633Z",
+      "overview_media": 10170,
+      "details": 44,
+      "verified": 41,
+      "holds": [
+        {
+          "id": 4844,
+          "title": "Scimitar ‘Haradekket’"
+        },
+        {
+          "id": 4834,
+          "title": "Dagger of Rilia"
+        },
+        {
+          "id": 4832,
+          "title": "Dagger ‘Angrist’"
+        }
+      ],
+      "mismatches": [],
+      "all_detail_links_verified": true
+    },
     "2672": {
       "title": "Shields",
       "checked_at": "2026-12-27T11:33:13.805Z",
@@ -41479,6 +41617,16 @@
       "holds": [],
       "mismatches": [],
       "linked": 5
+    },
+    "4189": {
+      "title": "Towns",
+      "checked_at": "2026-12-28T08:34:56.633Z",
+      "overview_media": 10220,
+      "details": 1,
+      "verified": 1,
+      "holds": [],
+      "mismatches": [],
+      "all_detail_links_verified": true
     }
   }
 }
