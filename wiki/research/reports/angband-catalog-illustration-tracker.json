@@ -40274,10 +40274,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length traditional maritime cutlass, broad relatively short slightly curved single-edged blade and rounded guard, simple wrapped hilt, diagonal museum-object display."
       }
+    },
+    {
+      "title": "Dagger",
+      "page_id": 2969,
+      "media_id": 10183,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dagger.png",
+      "master_commit": "0bb0ac47145b27d9be6200cc8d5f0d81987ba8c3",
+      "master_sha256": "6095e35950811acfa066edf1f0d85ad5ddc60c3316e03f9e76ebb9d50ec9eab8",
+      "master_blob": "a172283b2cb4edd042a7d49068eafcb29743bf0d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1522 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One short straight medieval dagger with double-edged blade, simple small crossguard, textured grip and rounded pommel, full length isolated diagonal museum artifact."
+      }
+    },
+    {
+      "title": "Executioner's Sword",
+      "page_id": 2981,
+      "media_id": 10184,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-executioners-sword.png",
+      "master_commit": "0bb0ac47145b27d9be6200cc8d5f0d81987ba8c3",
+      "master_sha256": "b98edc75a9978814c6d3d163158951227a26d538c93097203776335c3dfa54f5",
+      "master_blob": "814fd7ac3ded2fb4c11bdbc758e89c29b03fb9ac",
+      "width": 2208,
+      "height": 760,
+      "alpha": "Removed 1070 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One very large curved medieval fantasy ceremonial executioner's sword, broad gently curved blade and long wrapped grip, ornate substantial pommel and crossguard. Historical museum object, alone, no people or scene."
+      }
+    },
+    {
+      "title": "Katana",
+      "page_id": 2978,
+      "media_id": 10185,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-katana.png",
+      "master_commit": "0bb0ac47145b27d9be6200cc8d5f0d81987ba8c3",
+      "master_sha256": "0a8dcd915818b3884154c6bba02a749990ec335bec7ac6d30a309da42c87daa3",
+      "master_blob": "0886123366a949d17dd90e32d39b4cd253310b0a",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 306 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One traditional Japanese katana, gently curved single-edged blade, chisel-like point, circular tsuba and long diamond-wrapped hilt, full-length isolated diagonal museum artifact."
+      }
+    },
+    {
+      "title": "Long Sword",
+      "page_id": 2977,
+      "media_id": 10186,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-long-sword.png",
+      "master_commit": "0bb0ac47145b27d9be6200cc8d5f0d81987ba8c3",
+      "master_sha256": "4741bfa224df679a9452ba30a1a14e70edd284094a7c28b9065080fb0af501e0",
+      "master_blob": "8bfed96872dc603ba2723dc3c59e93fd2484b1ba",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 994 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One traditional European medieval longsword, straight double edge, plain cross-shaped guard, tapered blade and oval pommel on a leather-wrapped grip, diagonal museum object."
+      }
+    },
+    {
+      "title": "Main Gauche",
+      "page_id": 2970,
+      "media_id": 10187,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-main-gauche.png",
+      "master_commit": "0bb0ac47145b27d9be6200cc8d5f0d81987ba8c3",
+      "master_sha256": "bb98ef912e6ae621d71a4b826f7291ec2360d6c605aee9cc172d7905813ecc0d",
+      "master_blob": "e353ddfce3951873393285ca9bb9efb8bebb38bb",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 562 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One Renaissance main gauche parrying dagger, short slender blade, large protective side ring and swept ornate crossguard, diagonal museum still life."
+      }
+    },
+    {
+      "title": "Rapier",
+      "page_id": 2974,
+      "media_id": 10188,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rapier.png",
+      "master_commit": "0bb0ac47145b27d9be6200cc8d5f0d81987ba8c3",
+      "master_sha256": "3ad75e010bb517335a8d3675a06c1dcff6ae437c111fea188ae38c36fdb92861",
+      "master_blob": "2f3001f8baa51e6a6e1ac4d089b2d3c68ef7bdeb",
+      "width": 1774,
+      "height": 887,
+      "alpha": "Removed 1071 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One Renaissance rapier, long thin straight blade with ornate swept-basket hilt and wire-wrapped grip, slender pointed silhouette, full-length diagonal museum still life."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Swords #2663: Dagger #2969, Executioner's Sword #2981, Katana #2978, Long Sword #2977, Main Gauche #2970, Rapier #2974, Scimitar #2972, Short Sword #2973, Tulwar #2975, Zweihander #2979, Bastard Sword ‘Calris’ #4853, Bastard Sword of Éowyn #4856. Overview and first four ordinary swords installed. Continue live regular/fixed artifact groups in alphabetical order. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Swords #2663: Scimitar #2972, Short Sword #2973, Tulwar #2975, Zweihander #2979, Bastard Sword ‘Calris’ #4853, Bastard Sword of Éowyn #4856, Blade of Chaos ‘Doomcaller’ #4858, Broad Sword ‘Aeglin’ #4852, Broad Sword ‘Aranrúth’ #4850, Broad Sword ‘Glamdring’ #4849, Broad Sword ‘Orcrist’ #4854, Cutlass ‘Gondricam’ #4846. Overview and 10 ordinary swords installed. Continue live regular/fixed artifact groups in alphabetical order. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -40365,17 +40479,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T05:03:37.104Z",
+    "verified_at": "2026-12-28T05:31:43.577Z",
     "pages": [
-      6352,
-      2663,
-      2982,
-      2980,
-      2976,
-      2971
+      2969,
+      2981,
+      2978,
+      2977,
+      2970,
+      2974
     ],
-    "art_commit": "88d1605957617926bc5d9832a0677e22ad35a217",
-    "pinned_standards_commit": "36c73dc351ff098c94941e93564ab767ff7f568e",
+    "art_commit": "0bb0ac47145b27d9be6200cc8d5f0d81987ba8c3",
+    "pinned_standards_commit": "413e765a0123f224c774bce31a833362486b04ee",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
