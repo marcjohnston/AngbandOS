@@ -42783,10 +42783,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A rectangular rocky cavern enclosing a long still lake, narrow shore with jagged rock niches, centered small stone island and gentle reflected highlights on the still water, north and south passages. Original fantasy cavern vignette."
       }
+    },
+    {
+      "title": "The Plains of Air",
+      "page_id": 6494,
+      "media_id": 10335,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-the-plains-of-air.png",
+      "master_commit": "6c38d830b37f185108512c558c501dc9897855ff",
+      "master_sha256": "d13a76969ac00f2958819ed1a509348c982a3a255fa70758b04def5eeb777417",
+      "master_blob": "9570a013f36dc25b13a9a5b3833baf4f081d7c6b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 124 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Wide irregular open cavern floor, scattered low rock outcrops and individual stone pillars, several light delicate wisps of wind curling around the rocky formations, airy empty expanse, natural stone edges. Oblique miniature landscape."
+      }
+    },
+    {
+      "title": "The Reward is Worth It",
+      "page_id": 6440,
+      "media_id": 10336,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-the-reward-is-worth-it.png",
+      "master_commit": "6c38d830b37f185108512c558c501dc9897855ff",
+      "master_sha256": "fdb0dd38464555e659679c5f534883d7575de6c72d771012a0c83ffe4f6f38c5",
+      "master_blob": "7e4ed734197992228b734f97a8ca8e1da9f8ad95",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 306 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Wide rectangular subterranean vault with mirrored zigzag stepped partitions slanting toward a central passage, increasingly elaborate treasure rooms at distant left and right corners, small ornate treasure chests; high-angle architectural cutaway."
+      }
+    },
+    {
+      "title": "Tower",
+      "page_id": 6466,
+      "media_id": 10337,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-tower.png",
+      "master_commit": "6c38d830b37f185108512c558c501dc9897855ff",
+      "master_sha256": "da4878b55f8fb496e831002dea7e2f5581239da5fcc34a035c24f350aec51b70",
+      "master_blob": "2e27dc7b8291601b0931672ba71971f98f1d5319",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 321 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A compact ancient tower, stone architectural cutaway showing rooms connected by stairs and doors, one broad hall on the left and a narrow cluster of little rooms on the right, a single arched entrance; low oblique view of masonry."
+      }
+    },
+    {
+      "title": "Town",
+      "page_id": 6489,
+      "media_id": 10338,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-town.png",
+      "master_commit": "6c38d830b37f185108512c558c501dc9897855ff",
+      "master_sha256": "d811d92d17e0571193bc0918a34fc63785b4a1f56ff155d2e0eb9f4581f9a566",
+      "master_blob": "0e487758bd5296d83c2f0bd42f7bb453daddebeb",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 116 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A small rectangular underground town with separated little medieval stone shops and houses, narrow streets and open market square, a large rectangular hall near the center, stone enclosure; no people, no signage. Distinct from a normal surface village."
+      }
+    },
+    {
+      "title": "Treasure trove",
+      "page_id": 6468,
+      "media_id": 10339,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-treasure-trove.png",
+      "master_commit": "6c38d830b37f185108512c558c501dc9897855ff",
+      "master_sha256": "fe67bca1bc51ceee075b23b4a84594d85a007c263bb6a82be7d523c628057a8a",
+      "master_blob": "7585554ca93160b03f0fbbabded4dd8da3850d4b",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 342 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Tiny square treasure vault, compact stone grid of nine cubicles with several separate little chests, small arched openings and thick outer wall, cutaway with view of the chests."
+      }
+    },
+    {
+      "title": "Turnabout",
+      "page_id": 6389,
+      "media_id": 10340,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-turnabout.png",
+      "master_commit": "6c38d830b37f185108512c558c501dc9897855ff",
+      "master_sha256": "f1089fd3fb59c324e5ef3d9c737b6aa5a869ba1aa07d0b741968011b8e819f4c",
+      "master_blob": "42d8435562703ae309b6806244e8228b0fcaa519",
+      "width": 1314,
+      "height": 1266,
+      "alpha": "Removed 177 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Compact square dungeon vault with dense angular partitions creating a twisting route around a central spine, small terminal chambers at the corners, narrow surrounding corridor, high oblique masonry cutaway."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults #4191 overview and 83 of 96 details verified. Next in TOC order: The Plains of Air #6494, The Reward is Worth It #6440, Tower #6466, Town #6489, Treasure trove #6468, Turnabout #6389. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview and 89 of 96 details verified. Next in TOC order: Twisted Cube #6433, Volcanic Area - DRL #6481, V-vault #6430, Water-Troll Swamp #6483, Wild Area - DRL #6482, Workaround #6404. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -42874,17 +42988,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T15:36:46.569Z",
+    "verified_at": "2026-12-28T16:07:06.984Z",
     "pages": [
-      6439,
-      6417,
-      6498,
-      6487,
-      6419,
-      6493
+      6494,
+      6440,
+      6466,
+      6489,
+      6468,
+      6389
     ],
-    "art_commit": "0ced5e74df2ed77ea739e0ccb694c6888f06d0c0",
-    "pinned_standards_commit": "28707f7ab2e632aa7d24dfc0fe9ed1a4b3501fb8",
+    "art_commit": "6c38d830b37f185108512c558c501dc9897855ff",
+    "pinned_standards_commit": "b4d0a4d8e5d50114461333626acd14a6ae6480eb",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
