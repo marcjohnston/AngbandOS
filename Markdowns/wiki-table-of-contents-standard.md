@@ -31,6 +31,7 @@ A unified section covering the origins and evolution of Angband and the history 
 - **AngbandOS, the Wiki and the Vision** — project purpose, design philosophy, configurability, future direction, interactive 3-D Wiki, VR, gallery picture book and trading cards.
 - **The Angband Community** — community history, collaboration and preservation, plus links to currently active forums, discussion groups and other community resources. Verify links periodically and distinguish inactive historical communities from active ones.
 - **Credits** — standalone article acknowledging creators, maintainers and contributors to Angband, AngbandOS and their predecessor projects, with verified attribution.
+- **Design Inspirations** — the games, films, and early computing experiences that inspired AngbandOS and its Wiki.
 - **The Archivist: An Interactive 3D Illustration** — interactive wizard prototype.
 - **The Scrawny Cat: An Interactive Wiki Creature** — experimental HTML creature engine test article.
 - **The Angband Trading Card Series** — interactive three-dimensional trading card prototype with rotation, zoom, pan controls, and angle-dependent imagery across a variable number of card images; supersedes the original flip-only and separate image-count-specific lenticular demos.
