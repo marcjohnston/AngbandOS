@@ -11,6 +11,8 @@ Approved direction: 2026-12-26. Routine article editorial work uses this compact
 
 ## Editorial quality
 
+- Distinguish abilities from ability scores: Strength, Intelligence, Wisdom, Charisma, Constitution and Dexterity are examples of abilities; an ability score is the numerical value of an ability. Use ability for definitions, names and selection of formula inputs, and ability score for numerical values.
+
 - Open with the mechanic’s purpose, significance and gameplay implications without repeating or paraphrasing the excerpt; introduce terminology before details. Use logical subject-specific headings, substantive explanations and useful, clearly illustrative examples. Do not force a fixed outline or paraphrase good text merely to change it.
 - Write professional, approachable, objective player-oriented prose in American English. Avoid unnecessary second person, programming jargon, vague qualifications, filler and repetition. Explain purpose, behavior and consequences; preserve necessary exceptions. Prefer “the game will” where natural.
 - Use key for physical controls, button for clickable/tappable controls, keystroke for input events; press keys and type text. Mark actual keys with `<kbd>` and map glyphs with `<code>`; describe modifier keys without assuming keyboard layout. Quote game messages exactly, flag British spelling in AngbandOS output as a defect in research records, and retain exact technical identifiers where needed.
@@ -30,7 +32,7 @@ Approved direction: 2026-12-26. Routine article editorial work uses this compact
 - Reserve Tip for practical gameplay advice. Use AngbandOS callouts for current framework-specific formulas, energy costs, thresholds, terrain classifications and other implementation details where appropriate; keep the main narrative focused on mechanics and Angband examples. Place callouts near the relevant discussion. All four callout types share the existing visual format.
 - Reuse the approved unframed tip format: bold title prefixed `Tip - `, `AngbandOS - `, `Defect - ` or `Design Opportunity - `, single line break before advice within the same paragraph; left-aligned, 16px italic text in the normal body color, with bold italic titles, 24px side margins, 1em external vertical margins, 1.15 line-height, zero internal paragraph margins. Reuse the approved `angbandos-text-tip` HTML aside from QA page 1564 rather than approximating its styling with ordinary paragraph blocks. Verify rendered title-to-advice spacing and callout typography. Apply the shared rendering standard to all four callout types. Scope styling to the tip only; [Rendering](wiki-wordpress-rendering-standard.md#text-tip-formatting) owns the shared format.
 
-- Treat named ability scores (such as Angband's Strength, Intelligence and Dexterity) as illustrative game concepts rather than universal framework requirements. Describe current verified formula inputs accurately; assess additional configurability of ability definitions, names, number, selection of formula inputs, weighting and expressions. Do not imply these options already exist without verification.
+- Treat named abilities (such as Angband's Strength, Intelligence and Dexterity) as illustrative game concepts rather than universal framework requirements. Describe current verified formula inputs accurately; assess additional configurability of ability definitions, names, number, selection of formula inputs, weighting and expressions. Do not imply these options already exist without verification.
 
 ## References, related articles and preservation
 
