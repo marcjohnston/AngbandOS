@@ -42327,10 +42327,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Conceptual architectural vignette of a rough underground orc settlement, winding passages between makeshift stone and timber dwellings, rough market stalls, small enclosed rooms, abandoned barrels and sacks. No figures, no combat."
       }
+    },
+    {
+      "title": "Orc-hold",
+      "page_id": 6461,
+      "media_id": 10282,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-orc-hold.png",
+      "master_commit": "81dedc185d5b1a1f76a41898fd2dd75b8c48d4ef",
+      "master_sha256": "4399ea413ac5c763c29b859bfca5cab0015a892e30cf778ecf541b5bbb5a5814",
+      "master_blob": "2c4fb5feb1647de1593ec840736158003f29c83f",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 193 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Compact fortified orc dungeon stronghold, rectangular battlemented stone keep with a central barracks and small supply alcoves at both ends, deep encircling ditch, doors and tiny wooden crates; empty architectural scene."
+      }
+    },
+    {
+      "title": "Pac-Man",
+      "page_id": 6414,
+      "media_id": 10283,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-pac-man.png",
+      "master_commit": "81dedc185d5b1a1f76a41898fd2dd75b8c48d4ef",
+      "master_sha256": "113624404daa3d9b31787c00384dd03ac186b8687edb6af842b385157f9fe80f",
+      "master_blob": "e35e3319f071668bf3ed176aa2047734b4dd2be9",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 111 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A medieval underground labyrinth of closely packed rectangular stone walls and twisting narrow passages, two lateral entrances and a small square central chamber. Original fantasy dungeon architecture with no named video game characters, symbols, branding, or logos."
+      }
+    },
+    {
+      "title": "Pigeonholed",
+      "page_id": 6406,
+      "media_id": 10284,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-pigeonholed.png",
+      "master_commit": "81dedc185d5b1a1f76a41898fd2dd75b8c48d4ef",
+      "master_sha256": "47b4e5238c043d0d1f71fc490af04a4a6a6ca4a828847988d33de235730a2d33",
+      "master_blob": "b067c4bc600252605e6e616868db22ee7904e59b",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 662 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A symmetrical rectangular underground treasure vault with two rows of three small stone cubicles set around a broad central corridor; the cubicles have narrow doorways and tiny chests, outer surrounding walkway."
+      }
+    },
+    {
+      "title": "Planet X",
+      "page_id": 6390,
+      "media_id": 10285,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-planet-x.png",
+      "master_commit": "81dedc185d5b1a1f76a41898fd2dd75b8c48d4ef",
+      "master_sha256": "628b9a33ba0de9475097f0852e87eab6e28df16ac781a99751ba024470d2780a",
+      "master_blob": "dc0ea4182caadba15ee2b2c33ed16d49e4375e0c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 262 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Ancient square stone dungeon vault, thick perimeter walls and striking diagonal stepped interior partitions forming opposing inward-pointing wedges, central cross-shaped stone chamber and several modest treasure alcoves. No astronomy imagery."
+      }
+    },
+    {
+      "title": "Rock-Hard",
+      "page_id": 6397,
+      "media_id": 10286,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-rock-hard.png",
+      "master_commit": "81dedc185d5b1a1f76a41898fd2dd75b8c48d4ef",
+      "master_sha256": "bba25f29ea0ecdc41c1e6c81f42c7738f4bfa741024b64ed3d327a5895459678",
+      "master_blob": "c851db57f935748cddd57f6efda10c3ca4620b0e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 108 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Subterranean fortress hewn from hard bedrock, dense rectangular stone walls and zigzag tapering nested partitions, small chambers carved at the deepest point and along either end. A blocky solid rocky cutaway."
+      }
+    },
+    {
+      "title": "Rooms",
+      "page_id": 6399,
+      "media_id": 10287,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-rooms.png",
+      "master_commit": "81dedc185d5b1a1f76a41898fd2dd75b8c48d4ef",
+      "master_sha256": "8aaf5986fef3dcfaaf0dae052e0802765198894dd70f0d03e3c7c6833dc39740",
+      "master_blob": "aa5c7243ea4bccb81d4f2c6f8c786ec2b3a41bc1",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 729 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: An angular rectangular dungeon complex with six distinct compact stone rooms, symmetrical top and bottom rows of three chambers, narrow doors, a strong central separating wall and a slim outside corridor; small chests and stone furnishings."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults #4191 overview and 59 of 96 details verified. Next in TOC order: Orc-hold #6461, Pac-Man #6414, Pigeonholed #6406, Planet X #6390, Rock-Hard #6397, Rooms #6399. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview and 65 of 96 details verified. Next in TOC order: Round #6385, Roundabout Two #6425, Roundabouts One #6421, Script 'L' #6469, Skull #6407, Small Labyrinth - DRL #6497. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -42418,17 +42532,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T13:37:09.009Z",
+    "verified_at": "2026-12-28T14:07:03.617Z",
     "pages": [
-      6488,
-      6491,
-      6386,
-      6387,
-      6434,
-      6484
+      6461,
+      6414,
+      6406,
+      6390,
+      6397,
+      6399
     ],
-    "art_commit": "0fc56d6dc572dc853cc612130a1d1dc45f0005a7",
-    "pinned_standards_commit": "43374cb4075e61d1d4845ef8c279c89868c97bdf",
+    "art_commit": "81dedc185d5b1a1f76a41898fd2dd75b8c48d4ef",
+    "pinned_standards_commit": "4cec315fdeb7465124a1fc1d0cac6b8fa63df5f9",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
