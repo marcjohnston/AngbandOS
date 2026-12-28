@@ -179,6 +179,8 @@ Approved 2026-12-21. Underline ordinary inline text hyperlinks in Wiki article c
 
 ## Shared article references
 
+Approved compact reference spacing 2026-12-28: zero grid row gap, zero vertical list-item margins and padding, zero paragraph vertical margins and 1.15 line-height for list items and nested paragraphs. Preserve numbering, font size and horizontal spacing.
+
 Approved 2026-12-22 for Wiki QA. The [Research Standards](wiki-research-standards.md#references-and-bibliography) own citation eligibility, attribution, registry and bibliography requirements; this section owns presentation and WordPress storage.
 
 - Use **Wiki Article References** (`wiki-article-references`) in Titled Article immediately after post content, before breadcrumb and metadata parts. The part owns the References H2 and list presentation. Keep technical Sources and Related Articles separate.
@@ -199,8 +201,9 @@ add_filter('acf/shortcode/allow_in_block_themes_outside_content', '__return_true
 - Approved density: a fixed three-column CSS grid above 700px; one column at 700px or below. Use native ordered-list items in row-major reading order (left to right, then the next row); when at least three entries exist, the first row occupies all three columns irrespective of entry length. Do not use CSS multicolumn balancing. Preserve ordinary article typography, existing Palatino numerals, underlined links, hover and focus behavior, continuous numbering and intact list entries. Do not introduce lining-numeral overrides. Current scoped QA CSS:
 
 ```css
-#aw .aw-article-references ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;align-items:start;column-gap:2em;padding-inline-start:1.5em;margin-block-start:0!important}
-#aw .aw-article-references li{display:list-item;min-width:0;break-inside:avoid;overflow-wrap:anywhere;margin-block-start:0!important}
+#aw .aw-article-references ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;align-items:start;column-gap:2em;row-gap:0!important;padding-inline-start:1.5em;margin-block-start:0!important}
+#aw .aw-article-references li{display:list-item;min-width:0;break-inside:avoid;overflow-wrap:anywhere;margin-block:0!important;padding-block:0!important;line-height:1.15!important}
+#aw .aw-article-references li p{margin-block:0!important;line-height:1.15!important}
 @media(max-width:700px){#aw .aw-article-references ol{grid-template-columns:minmax(0,1fr)}}
 ```
 
