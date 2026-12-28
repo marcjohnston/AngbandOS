@@ -752,7 +752,7 @@
       ],
       "published_reconciled_ids": [],
       "editorial_review": {
-        "standard_revision": "cea9a2bb372a2214d6ab61b342264cd9d2db37bb",
+        "standard_revision": "1149ce253c634e4c369149a7597d3829c762206e",
         "status": "Published articles reopened for requested reproof; revised passages pending owner approval",
         "pages": [
           {
@@ -908,7 +908,7 @@
           },
           {
             "id": 2431,
-            "modified": "2026-12-28T09:53:09",
+            "modified": "2026-12-28T09:59:06",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
@@ -930,27 +930,28 @@
                 {
                   "passage_id": "2431:references",
                   "heading": "References",
-                  "anchor": null,
+                  "anchor": "references",
                   "approved_sha256": null,
                   "reviewed_at": null,
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true#references",
+                  "reason": "Migrate four unchanged numbered citations from body blocks to shared responsive References component.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:38",
-                  "revision_sha256": "18fd0963cab7d18249085191728542c58271130295a3ba565b590c798430c8e3",
-                  "baseline_sha256": "0dcd5845a5138bbf9952913c6f472ed64def2e6ebbde895ec8abb51a307b6704"
+                  "modified_site": "2026-12-28T09:59:06",
+                  "revision_sha256": "1eb05855b3110f40af3985270f27b4db27d8d4db5bcb15910bc0d7d3968e3665",
+                  "baseline_sha256": "18fd0963cab7d18249085191728542c58271130295a3ba565b590c798430c8e3",
+                  "boundary": "Shared wiki-article-references template part bound to article_references; fingerprint uses stable boundary literal template-part:wiki-article-references:article_references and ordered exact li records."
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "8fcb9207f028b1166634be0ae1816e3e420af04d5d7ffe0c10dd0a4c846f110e",
+              "article_revision_sha256": "fa0ecd758d34da24516bff0903b4772b8c798c65b08218833039be71ba29c9d4",
               "baseline_article_sha256": "1d90c42d816b947cfbee7ec15f5db8b4349b872442ff1e7e21914dbca5161b72",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "8fcb9207f028b1166634be0ae1816e3e420af04d5d7ffe0c10dd0a4c846f110e",
-                "modified_site": "2026-12-28T09:53:09",
+                "article_revision_sha256": "fa0ecd758d34da24516bff0903b4772b8c798c65b08218833039be71ba29c9d4",
+                "modified_site": "2026-12-28T09:59:06",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
-                "note": "References are numbered body blocks pending migration to article_references; draft remains unapproved."
+                "note": "References migrated to shared ACF field; all four list entries verified exactly and original body list removed. Shared template three columns verified on Movement desktop; Ego Items signed-out preview unavailable, authenticated visual check pending."
               }
             },
             "footer_source_evidence": {
