@@ -43106,10 +43106,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted subject, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One carved wooden fantasy wand with a forked symmetrical finial holding two small matching rounded cabochons, fine intertwining carved branches, thin shaft and grip, no spell effects or glow. Isolated object study."
       }
+    },
+    {
+      "title": "Wand of Cold Balls",
+      "page_id": 4580,
+      "media_id": 10390,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wand-of-cold-balls.png",
+      "master_commit": "ebd3b0fb92532de4cb8e4a056e3aafd0ee1b85c5",
+      "master_sha256": "b1538f0d0ca4feea2f87d31b805a03ff775d5b4b2875db3968cbdd49858568b2",
+      "master_blob": "ee0cd3957317b9006cfc3de6f9af9881dc084e7b",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Removed 4559 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Imaginative wand appearance, not a canonical material assignment; shared unidentified appearance flavors retained in article.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One slender antique fantasy wand with an orb-shaped faceted stone held by delicate snowflake-like engraved metal prongs, smooth tapering carved shaft, no frost effects or glow."
+      }
+    },
+    {
+      "title": "Wand of Confuse Monster",
+      "page_id": 4589,
+      "media_id": 10391,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wand-of-confuse-monster.png",
+      "master_commit": "ebd3b0fb92532de4cb8e4a056e3aafd0ee1b85c5",
+      "master_sha256": "d33825cc445c3bdd30332c98de4ffcf61e7ea0c2209f9b35a0b8cead5202dc7c",
+      "master_blob": "cae01b6043b6fd46ba44cb94146b2a533a655933",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Removed 405 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Imaginative wand appearance, not a canonical material assignment; shared unidentified appearance flavors retained in article.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One thin carved wooden wand with irregular intertwined spiral carving and an asymmetric spiral finial, small contrasting engraved metal collars, no lettering or magic effects."
+      }
+    },
+    {
+      "title": "Wand of Darkness",
+      "page_id": 4593,
+      "media_id": 10392,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wand-of-darkness.png",
+      "master_commit": "ebd3b0fb92532de4cb8e4a056e3aafd0ee1b85c5",
+      "master_sha256": "03f185401364be51e538c0794d388a8f7a23d8a6ba1a1f11d24969d04badea91",
+      "master_blob": "f4d226f1f6a0abc247a2353afe4137fac9126029",
+      "width": 2048,
+      "height": 768,
+      "alpha": "Removed 446 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Imaginative wand appearance, not a canonical material assignment; shared unidentified appearance flavors retained in article.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One antique fantasy wand with matte opaque dark stone teardrop finial, densely engraved slender metal shaft and subtle geometric decoration. No emitted magical effects."
+      }
+    },
+    {
+      "title": "Wand of Disable Traps",
+      "page_id": 4595,
+      "media_id": 10393,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wand-of-disable-traps.png",
+      "master_commit": "ebd3b0fb92532de4cb8e4a056e3aafd0ee1b85c5",
+      "master_sha256": "ca5928985ca6171498e2d4841a2b770e070686979c60387973fd7201049caf1d",
+      "master_blob": "7b38f01b5c880b67af0b3665e2a04307085f0215",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Removed 7935 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Imaginative wand appearance, not a canonical material assignment; shared unidentified appearance flavors retained in article.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One slender carved fantasy wand, ornate key-shaped sculpted end with delicate curved metal filigree, subtle small notched engraving, long plain tapering shaft. No actual lock, no mechanism or effects."
+      }
+    },
+    {
+      "title": "Wand of Dragon's Breath",
+      "page_id": 4601,
+      "media_id": 10394,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wand-of-dragons-breath.png",
+      "master_commit": "ebd3b0fb92532de4cb8e4a056e3aafd0ee1b85c5",
+      "master_sha256": "9b4111bfd6fa8cf4ad8db58cfc9052eb923b81c41623774d7cbde3d6324f0113",
+      "master_blob": "33015b497f792b30fc2015b0c0928d41bbb53a2b",
+      "width": 2208,
+      "height": 760,
+      "alpha": "Removed 715 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Imaginative wand appearance, not a canonical material assignment; shared unidentified appearance flavors retained in article.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One antique magical wand with a miniature sculpted dragon head finial, arcing horns and scale motifs on a thin carved wooden shaft, intricate engraving. No flames, no glowing breath, no creature scene."
+      }
+    },
+    {
+      "title": "Wand of Dragon's Flame",
+      "page_id": 4597,
+      "media_id": 10395,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wand-of-dragons-flame.png",
+      "master_commit": "ebd3b0fb92532de4cb8e4a056e3aafd0ee1b85c5",
+      "master_sha256": "cc8e53725766bafbdcc6492da73f7b703bf9d3e9520c5d05f55e1075d87c92fc",
+      "master_blob": "8a1b12be4d809831fe501c2e3a393ed251f4953f",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 2921 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Imaginative wand appearance, not a canonical material assignment; shared unidentified appearance flavors retained in article.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One slender fantasy wand with a small sculpted dragon's head holding a flame-shaped unlit stone ornament, finely incised rising flame and scale motifs on the tapering shaft; entirely solid object, no magical effects."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults reconciled (95/96, Twisted Cube #6433 held). Wands #1860 overview and 4 of 30 details verified. Next in TOC order: Wand of Cold Balls #4580, Wand of Confuse Monster #4589, Wand of Darkness #4593, Wand of Disable Traps #4595, Wand of Dragon's Breath #4601, Wand of Dragon's Flame #4597. Illustrate distinct fantasy wands; appearance is imaginative, not canonical fixed material (unidentified flavors are shared). Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults reconciled (95/96, Twisted Cube #6433 held). Wands #1860 overview and 10 of 30 details verified. Next in TOC order: Wand of Dragon's Frost #4600, Wand of Drain Life #4602, Wand of Fire Balls #4584, Wand of Fire Bolts #4583, Wand of Frost Bolts #4578, Wand of Haste Monster #4604. Illustrate distinct fantasy wands; appearance is imaginative, not canonical fixed material (unidentified flavors are shared). Continue in live TOC order. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -43197,17 +43311,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T17:04:53.849Z",
+    "verified_at": "2026-12-28T17:31:58.457Z",
     "pages": [
-      6393,
-      1860,
-      4586,
-      4581,
-      4605,
-      4598
+      4580,
+      4589,
+      4593,
+      4595,
+      4601,
+      4597
     ],
-    "art_commit": "340d1fd0dbdc119af7371cc6c01d06786b94c189",
-    "pinned_standards_commit": "93f448f5e78739f704f77cc2da7d0e5f7c3eff38",
+    "art_commit": "ebd3b0fb92532de4cb8e4a056e3aafd0ee1b85c5",
+    "pinned_standards_commit": "6208e02172a4e2ac33db50cef8df005cbed30112",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
