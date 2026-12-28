@@ -41471,10 +41471,296 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Architectural top-oblique cutaway of a rectangular stone dungeon hall with central irregular solid masonry formation shaped like the silhouette of an eagle in flight, open winding space around it. No actual eagle, no map grid."
       }
+    },
+    {
+      "title": "False Wall",
+      "page_id": 6422,
+      "media_id": 10246,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-false-wall.png",
+      "master_commit": "40b5794d50844207d51af3279c27114c9cc7071a",
+      "master_sha256": "22b5b9020cd9bb3b0af23c3c97f4bde88734f32dff8ba0438161149f279b6764",
+      "master_blob": "b81061a652aebe8819db9e975b57444fcf24f1b3",
+      "width": 1788,
+      "height": 933,
+      "alpha": "Removed 67 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A wide rectangular dungeon cutaway with rows of long enclosed stone halls on either side of a central widening passage, one sliding stone panel reveals a secret arch. No literal grid."
+      }
+    },
+    {
+      "title": "Fire Festival",
+      "page_id": 6485,
+      "media_id": 10247,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-fire-festival.png",
+      "master_commit": "40b5794d50844207d51af3279c27114c9cc7071a",
+      "master_sha256": "98ef334cfad0b5fa838752601a5bc9cac238a650d148b3c880400d250bfe5461",
+      "master_blob": "a863a528b95b44c87932d07e1a185fa341397fee",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 282 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Architectural cutaway of an irregular volcanic underground cavern with flowing lava channels threading between rough rock platforms, a central stone dais, and shadowy natural arches. Lava rendered only in charcoal and sepia monochrome, no flames outside silhouette, no people."
+      }
+    },
+    {
+      "title": "Funnel",
+      "page_id": 6403,
+      "media_id": 10248,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-funnel.png",
+      "master_commit": "40b5794d50844207d51af3279c27114c9cc7071a",
+      "master_sha256": "790ce859151bdbfe39bdd8d60243ad3648b16d44d4eeeae3b8bc65b430d6e35b",
+      "master_blob": "1098487385912b038d3083ed7d04508e32988bfa",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 832 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Isometric cutaway of a near-square underground vault with winding nested square spiral corridors that gradually funnel inward to a square central chamber. Stone arches and empty passageways."
+      }
+    },
+    {
+      "title": "Golden Flower",
+      "page_id": 6499,
+      "media_id": 10249,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-golden-flower.png",
+      "master_commit": "40b5794d50844207d51af3279c27114c9cc7071a",
+      "master_sha256": "978944c671f66983532b9a205f6ab276a3857f8bcc088fca9d29f22d2a98e7ef",
+      "master_blob": "e98d79d1ca98e4085df1294fb3c42384038ba0ff",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 305 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Nine exact approved sepia swatches outside scoped Golden tint.",
+      "color_exception": {
+        "word": "Golden",
+        "scope": "Flower-shaped central ornament only",
+        "total_pixels": 5675,
+        "tinted_pixels": 5108,
+        "coverage_percent": 90.00881057268722,
+        "polygon": [
+          [
+            729,
+            492
+          ],
+          [
+            732,
+            486
+          ],
+          [
+            741,
+            481
+          ],
+          [
+            755,
+            480
+          ],
+          [
+            764,
+            482
+          ],
+          [
+            765,
+            477
+          ],
+          [
+            769,
+            467
+          ],
+          [
+            776,
+            463
+          ],
+          [
+            784,
+            461
+          ],
+          [
+            793,
+            465
+          ],
+          [
+            800,
+            471
+          ],
+          [
+            802,
+            480
+          ],
+          [
+            800,
+            488
+          ],
+          [
+            808,
+            482
+          ],
+          [
+            819,
+            480
+          ],
+          [
+            831,
+            482
+          ],
+          [
+            838,
+            487
+          ],
+          [
+            834,
+            497
+          ],
+          [
+            829,
+            502
+          ],
+          [
+            826,
+            506
+          ],
+          [
+            829,
+            511
+          ],
+          [
+            824,
+            514
+          ],
+          [
+            827,
+            523
+          ],
+          [
+            825,
+            534
+          ],
+          [
+            812,
+            535
+          ],
+          [
+            798,
+            532
+          ],
+          [
+            788,
+            538
+          ],
+          [
+            783,
+            544
+          ],
+          [
+            777,
+            540
+          ],
+          [
+            769,
+            532
+          ],
+          [
+            759,
+            536
+          ],
+          [
+            748,
+            537
+          ],
+          [
+            741,
+            532
+          ],
+          [
+            741,
+            523
+          ],
+          [
+            744,
+            514
+          ],
+          [
+            738,
+            510
+          ],
+          [
+            737,
+            505
+          ],
+          [
+            732,
+            500
+          ]
+        ],
+        "palette": [
+          "F0E6C9",
+          "E8D3A8",
+          "D7BC82",
+          "C2A166",
+          "AA8B51",
+          "927342",
+          "795C35",
+          "624A2B",
+          "4B3926"
+        ]
+      },
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Top-oblique architectural study of a round underground stone vault resembling a flower, with radial petal-shaped masonry chambers, a compact central circular treasury containing a distinct small flower-shaped gold ornament with petals set on a stone plinth. Neutral throughout initially, including the ornament; no actual vegetation, lettering or map grid."
+      }
+    },
+    {
+      "title": "Graveyard - DRL",
+      "page_id": 6472,
+      "media_id": 10250,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-graveyard-drl.png",
+      "master_commit": "40b5794d50844207d51af3279c27114c9cc7071a",
+      "master_sha256": "a94616b9c56cebfea00cbeefad86a1e5dc1cbb1c9506dc769322c190aa6336e8",
+      "master_blob": "ff55de470728c90fdff1d3c41ea5c2fbd9719fec",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 119 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: An isolated architectural cutaway vignette of a crumbling subterranean graveyard with scattered stone sarcophagi, rough rubble and small walled mausoleums, no corpses, no characters."
+      }
+    },
+    {
+      "title": "Greater Altar - DRL",
+      "page_id": 6479,
+      "media_id": 10251,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-greater-altar-drl.png",
+      "master_commit": "40b5794d50844207d51af3279c27114c9cc7071a",
+      "master_sha256": "4472afb904536ac22eceb3e56cb8164072134a4c4f274fc75684ee81df78a1ef",
+      "master_blob": "2f78cc3bccd37a7c3541df1dc6461b0b1ff34cd2",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 247 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Symmetric oval underground vault vignette with four rough stone outer pillars and a raised circular central stone altar, small narrow lava channels around the altar in monochrome charcoal, no figures."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults #4191 overview and 23 of 96 details verified. Next in TOC order: False Wall #6422, Fire Festival #6485, Funnel #6403, Golden Flower  #6499, Graveyard - DRL #6472, Greater Altar - DRL #6479. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview and 29 of 96 details verified. Next in TOC order: Greater Forge - DRL #6477, Hallway #6410, Haunted Bat Cave -ES- #6486, Hellpit #6437, High Temple of the Underworld #6500, Hourglass #6428. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -41562,17 +41848,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T10:36:52.602Z",
+    "verified_at": "2026-12-28T11:07:20.703Z",
     "pages": [
-      6412,
-      6411,
-      6420,
-      6464,
-      6496,
-      6475
+      6422,
+      6485,
+      6403,
+      6499,
+      6472,
+      6479
     ],
-    "art_commit": "a6860790b29d6e863173b0206307ef1512a49820",
-    "pinned_standards_commit": "048e4537b4fb0f071a158253982e8158b574522e",
+    "art_commit": "40b5794d50844207d51af3279c27114c9cc7071a",
+    "pinned_standards_commit": "defafb97a1b18ce9c973b733332c87afa9833e56",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
