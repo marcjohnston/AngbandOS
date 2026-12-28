@@ -40692,10 +40692,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy dagger with a sharply tapered faceted crystalline blade resembling a long icicle, ornate small snowflake-like guard carved in metal, wrapped grip, no snow or haze beyond the object, diagonal isolated artifact."
       }
+    },
+    {
+      "title": "Executioner's Sword ‘Crisdurian’",
+      "page_id": 4860,
+      "media_id": 10205,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-executioners-sword-crisdurian.png",
+      "master_commit": "a752209c719a89913c0478ff0ba09f8071b13975",
+      "master_sha256": "22e00bbda092cc37bd6935dc0272a66475c75fa55a28b13cce98766ceba677db",
+      "master_blob": "335534dbfc2702e3e8cc075cad99e59719c8c3a0",
+      "width": 2208,
+      "height": 760,
+      "alpha": "Removed 3668 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy oversized curved ceremonial sword, Crisdurian, elaborate decorative knotwork engraved on broad blade and hilt, giant-scale proportions, broad ornate guard, substantial long wrapped grip, inert museum artifact."
+      }
+    },
+    {
+      "title": "Long Sword ‘Anguirel’",
+      "page_id": 4847,
+      "media_id": 10206,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-long-sword-anguirel.png",
+      "master_commit": "a752209c719a89913c0478ff0ba09f8071b13975",
+      "master_sha256": "8409fea1c220f369471d6bdc2287cb0b80c4427d127ce1ebf254425d63e6da86",
+      "master_blob": "3f81455d6ac7eb1b30e65a66996938120520fbe5",
+      "width": 724,
+      "height": 2172,
+      "alpha": "Removed 1091 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy longsword named Anguirel, forged of meteoric iron in the game lore, darkly shaded metal in the approved neutral sepia palette, meteor-inspired interlaced engraving, unusual sweeping crescent guard and faceted textured pommel. No glow or color."
+      }
+    },
+    {
+      "title": "Long Sword ‘Elvagil’",
+      "page_id": 4851,
+      "media_id": 10207,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-long-sword-elvagil.png",
+      "master_commit": "a752209c719a89913c0478ff0ba09f8071b13975",
+      "master_sha256": "fa9f86341a01a259a3038b49fa30486a13bf45f25fe0612f88681998ea09609e",
+      "master_blob": "53e85c7a5aaec4961870ea02be10fe46a1d359d0",
+      "width": 724,
+      "height": 2172,
+      "alpha": "Removed 1031 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An independently designed fantasy longsword for Elvagil, delicate sweeping sculptural guard shaped like two stylized lyre curves with vine relief, slender straight blade, detailed leaf-patterned grip and rounded pommel. No existing prop resemblance."
+      }
+    },
+    {
+      "title": "Long Sword ‘Ringil’",
+      "page_id": 4843,
+      "media_id": 10208,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-long-sword-ringil.png",
+      "master_commit": "a752209c719a89913c0478ff0ba09f8071b13975",
+      "master_sha256": "0af9c814bf2091bab5b568bdf89908712f04ee538a3f57afba1d3906947b86a3",
+      "master_blob": "2e14d02440e8205cb40143aaced0740054dafca9",
+      "width": 760,
+      "height": 2208,
+      "alpha": "Removed 795 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy longsword for Ringil, a bright faceted straight blade with crystalline ice-inspired geometric inlays, elegantly ornate guard, snowflake-like relief in pommel and delicate wrapped grip. No actual glow or color, independent design, isolated museum artifact."
+      }
+    },
+    {
+      "title": "Katana ‘Aglarang’",
+      "page_id": 4855,
+      "media_id": 10209,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-katana-aglarang.png",
+      "master_commit": "a752209c719a89913c0478ff0ba09f8071b13975",
+      "master_sha256": "b11310148367ab61e2e700ad57e6209c992102788b05d714c33fd0a1ef3b71f5",
+      "master_blob": "ebe82926ca58d5353f389fdd121bcf8c4ff9b482",
+      "width": 2208,
+      "height": 760,
+      "alpha": "Removed 4456 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy katana named Aglarang, delicately curved single-edged blade with restrained ornamental engravings near the base, elaborate floral circular tsuba, carefully woven diamond pattern on long grip, full-length museum study."
+      }
+    },
+    {
+      "title": "Long Sword ‘Andúril’",
+      "page_id": 4848,
+      "media_id": 10210,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-long-sword-anduril.png",
+      "master_commit": "a752209c719a89913c0478ff0ba09f8071b13975",
+      "master_sha256": "531680121f30e9d6103240c3f6ee12227d70a9e34e58a4ca44aae5c909be8bd5",
+      "master_blob": "59512353ad07dcdd569fa3dcc8afeecc6a961d0a",
+      "width": 760,
+      "height": 2208,
+      "alpha": "Removed 409 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An independently invented fantasy longsword for the Angband catalog entry Anduril, not based on existing artwork or movie props. Broad straight taper, flame-inspired carved inlay, seven small decorative star motifs on the guard, elaborate sun-like pommel, woven grip. Entire inert sword visible."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Swords #2663: Executioner's Sword ‘Crisdurian’ #4860, Katana ‘Aglarang’ #4855, Long Sword ‘Andúril’ #4848, Long Sword ‘Anguirel’ #4847, Long Sword ‘Elvagil’ #4851, Long Sword ‘Ringil’ #4843, Main Gauche of Azaghâl #4839, Main Gauche of Maedhros #4841, Rapier ‘Careth Asdriag’ #4838, Rapier ‘Forasgil’ #4840, Scimitar ‘Haradekket’ #4844, Short Sword ‘Dagmor’ #4845. Overview, all 14 ordinary swords, and 12 fixed artifacts installed; two fixed daggers on generation hold (Angrist and Rilia). Continue live fixed artifact group alphabetically. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Swords #2663: Main Gauche of Azaghâl #4839, Main Gauche of Maedhros #4841, Rapier ‘Careth Asdriag’ #4838, Rapier ‘Forasgil’ #4840, Scimitar ‘Haradekket’ #4844, Short Sword ‘Dagmor’ #4845, Short Sword ‘Sting’ #4842, Zweihander ‘Gurthang’ #4857, Zweihander ‘Mormegil’ #4861, Zweihander ‘Zarcuthra’ #4859. Overview, all 14 ordinary swords, and 18 fixed artifacts installed; two fixed daggers on generation hold (Angrist and Rilia). Continue live fixed artifact group alphabetically. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -40783,15 +40897,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T07:01:19.330Z",
+    "verified_at": "2026-12-28T07:33:19.820Z",
     "pages": [
-      4837,
-      4835,
-      4833,
-      4836
+      4860,
+      4847,
+      4851,
+      4843,
+      4855,
+      4848
     ],
-    "art_commit": "efac6221421181649b3e56af6e3a6bb275cabac1",
-    "pinned_standards_commit": "19b32a3456c55ecb81c03a22537a45a50e36be6a",
+    "art_commit": "a752209c719a89913c0478ff0ba09f8071b13975",
+    "pinned_standards_commit": "d41dc98436fed17cd9bec182900a13a75967f8b9",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
