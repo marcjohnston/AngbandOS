@@ -150,7 +150,7 @@ body.page-id-689 #aw .wpcf7 .wpcf7-response-output {margin:0;overflow-wrap:anywh
 
 <a id="text-tip-formatting"></a>
 
-Approved 2026-12-21. Supersedes the decorative lantern tip treatment. Use unframed text, 16px italic text in the normal body color, a bold italic title prefixed `Tip - `, `AngbandOS - `, `Defect - ` or `Design Opportunity - `, and a single line break before the advice in the same paragraph. Left-align title and advice. Use 24px left and right margins, 1em external vertical margins, line-height 1.15, and zero internal paragraph margins. Scope these settings to callouts only; do not alter ordinary article spacing. No decorative frames or screenshots are required. Reference implementation: Survival and Strategy, WordPress QA page 1564, modified 2026-12-21 15:13:58 (site time).
+Approved 2026-12-27. Use `angbandos-text-tip` asides with 8% black background overlay, no border, 8px vertical and 12px horizontal padding, 24px side margins and 1em external vertical margins. Text is left-aligned, 16px italic in normal body color, line-height 1.15, zero paragraph margins. AngbandOS and Design Opportunity use their approved rounded-square sepia @OS and hammer PNG icons respectively, 24 × 24px inline, vertical-align -4px, 8px right margin, accessible alt text, no visible title or line break; text wraps naturally across the full paragraph width. Tip and Defect retain textual labels until their icons are approved. Scope styling to callouts only. Reference: QA Digging and Mining page 1988; hammer media ID 10113, site icon ID 9182. Centralized CSS remains to be installed.
 
 ## Shared article typography spacing
 
