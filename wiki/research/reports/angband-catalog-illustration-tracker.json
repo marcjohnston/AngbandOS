@@ -42669,10 +42669,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A precisely bilateral oval stone underground vault with four mirrored wedge-shaped chambers and intersecting cross corridors, central north-south and east-west axes, symmetrical entrances, stepped rounded outer boundary."
       }
+    },
+    {
+      "title": "Target Practice",
+      "page_id": 6439,
+      "media_id": 10329,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-target-practice.png",
+      "master_commit": "0ced5e74df2ed77ea739e0ccb694c6888f06d0c0",
+      "master_sha256": "d10ed9fa57e43de58df6eb261c80a5c9fd96a39cb35875c2862d65348dac4ec8",
+      "master_blob": "b70785864573a7f9e408e78b264bca428cdb1297",
+      "width": 2068,
+      "height": 810,
+      "alpha": "Removed 361 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Wide elongated rectangular dungeon vault with outer parallel corridors, a central broad chamber, compact concentric stone cells at the far left, and a row of narrow chambers to the right. Architectural cutaway, no people, no weapons."
+      }
+    },
+    {
+      "title": "The Bank From Hell",
+      "page_id": 6417,
+      "media_id": 10330,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-the-bank-from-hell.png",
+      "master_commit": "0ced5e74df2ed77ea739e0ccb694c6888f06d0c0",
+      "master_sha256": "ee99a3c5b59a61616df2e1a7ea14662a53a7d8e4a45291bc85c9db312dd6c496",
+      "master_blob": "ace6ee1588a53213878c0e63268b434a7b653c0b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 99 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Square underground treasure bank with rows of small deposit cells, central corridor, multiple reinforced stone doors, deep inner treasury with small chests, architectural cutaway, no modern devices."
+      }
+    },
+    {
+      "title": "The Cracks of Doom - DRL",
+      "page_id": 6498,
+      "media_id": 10331,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-the-cracks-of-doom-drl.png",
+      "master_commit": "0ced5e74df2ed77ea739e0ccb694c6888f06d0c0",
+      "master_sha256": "0f42388e3a75898ffcf77e83ba38ff01ae9372bdb64621e3de06659261badc85",
+      "master_blob": "10b5bb571ca594f3755b983ae431b679c663ec24",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 125 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Original fantasy natural cavern with a long diagonal volcanic fissure traversing irregular rocky ground, smaller rocky outcrops and isolated stone platforms. Sepia graphite drawing of geology, no characters, no recognizable film setting, no color."
+      }
+    },
+    {
+      "title": "The Hall of Eyes -ES-",
+      "page_id": 6487,
+      "media_id": 10332,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-the-hall-of-eyes-es.png",
+      "master_commit": "0ced5e74df2ed77ea739e0ccb694c6888f06d0c0",
+      "master_sha256": "656b6dfd3de576bae4ead6a645a86185292de8dfd3d9e83379964cfc65393893",
+      "master_blob": "a6d9d8540b10ec294bb5e75a14fd7a693081295d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 109 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Narrow ancient vaulted hall with a pointed entrance, repeated eye-shaped carved stone niches on the side walls, a central aisle of old pedestals and a small shrine at the far end. Empty architectural vignette."
+      }
+    },
+    {
+      "title": "The I in the Storm",
+      "page_id": 6419,
+      "media_id": 10333,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-the-i-in-the-storm.png",
+      "master_commit": "0ced5e74df2ed77ea739e0ccb694c6888f06d0c0",
+      "master_sha256": "85d58c12c6962be4d0d9d3900381cdcb62a47df034ed49f69aec93126233c119",
+      "master_blob": "5ed3d00f45a2d6cfd38a3d1a3941c311190fe367",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1652 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Broad rectangular subterranean vault with an hourglass-shaped central passage, symmetrical diagonal stepped walls, a central open chamber and small corner alcoves. Stone architectural cutaway, no weather depiction."
+      }
+    },
+    {
+      "title": "The Mirrormere",
+      "page_id": 6493,
+      "media_id": 10334,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-the-mirrormere.png",
+      "master_commit": "0ced5e74df2ed77ea739e0ccb694c6888f06d0c0",
+      "master_sha256": "785c3307a3e0262c7adf2d608d4f8abd0bc4fe247af34b1d9b7ba0273693f7f4",
+      "master_blob": "02b001b933f1f37f730ff802ed96ed5cb920ca0f",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 523 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: A rectangular rocky cavern enclosing a long still lake, narrow shore with jagged rock niches, centered small stone island and gentle reflected highlights on the still water, north and south passages. Original fantasy cavern vignette."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults #4191 overview and 77 of 96 details verified. Next in TOC order: Target Practice #6439, The Bank From Hell #6417, The Cracks of Doom - DRL #6498, The Hall of Eyes -ES- #6487, The I in the Storm #6419, The Mirrormere #6493. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview and 83 of 96 details verified. Next in TOC order: The Plains of Air #6494, The Reward is Worth It #6440, Tower #6466, Town #6489, Treasure trove #6468, Turnabout #6389. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -42760,17 +42874,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T15:06:53.959Z",
+    "verified_at": "2026-12-28T15:36:46.569Z",
     "pages": [
-      6402,
-      6435,
-      6388,
-      6391,
-      6463,
-      6429
+      6439,
+      6417,
+      6498,
+      6487,
+      6419,
+      6493
     ],
-    "art_commit": "f09b0adcd62c9e56e0b40db76a51fa76c8612fc9",
-    "pinned_standards_commit": "1825ff06b0eef9239394bc5693e0178b7593960f",
+    "art_commit": "0ced5e74df2ed77ea739e0ccb694c6888f06d0c0",
+    "pinned_standards_commit": "28707f7ab2e632aa7d24dfc0fe9ed1a4b3501fb8",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
