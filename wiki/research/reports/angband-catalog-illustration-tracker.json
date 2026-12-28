@@ -39476,10 +39476,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A miniature circular section of a fantasy stone dungeon floor with an abstract luminous starburst at its center and the surrounding tiles dissolving into fragments, retaining a small intact staircase at its edge, purely symbolic divine magic, no people or violence."
       }
+    },
+    {
+      "title": "Word of Recall (Paladin)",
+      "page_id": 5213,
+      "media_id": 10117,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-paladin-healing-and-sanctuary-word-of-recall.png",
+      "master_commit": "a584f3ec4f156d5a4e9d27f7404f5ed2f1df194b",
+      "master_sha256": "33cd2d8cf3b391cf1b48a0c8533931c8560692a350b927a0c5daab7ea2c48be0",
+      "master_blob": "691cb23e518f6a15007770939cdf5a69c238c4bd",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 1082 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An armored paladin with a prayer book standing peacefully on stone dungeon tiles, beside an ornate small hourglass and a magical doorway showing a distant medieval town gate; symbolic of delayed recall between dungeon and town."
+      }
+    },
+    {
+      "title": "Word of Recall (Priest)",
+      "page_id": 5135,
+      "media_id": 10118,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-healing-and-sanctuary-word-of-recall.png",
+      "master_commit": "a584f3ec4f156d5a4e9d27f7404f5ed2f1df194b",
+      "master_sha256": "a7e9317b78552af2226a52cef2208a0a4d82587faaca535bcb3affb1eceaaed0",
+      "master_blob": "cf39ead18465da58572415905f4e46c1d3b4f656",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 8424 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A priest holding an open devotional book beside an ornate carved archway; a compact symbolic paired vignette of a dungeon stair and a village tower connected by a curved luminous ribbon and small hourglass, representing delayed recall."
+      }
+    },
+    {
+      "title": "Zone of Unmagic (Necromancer)",
+      "page_id": 5103,
+      "media_id": 10119,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-corruption-of-spirit-zone-of-unmagic.png",
+      "master_commit": "a584f3ec4f156d5a4e9d27f7404f5ed2f1df194b",
+      "master_sha256": "9a9da66a72cf020a493a05b21786efd02ad839a2f0fd803e989f32de151f9bf9",
+      "master_blob": "b909609c1c4bdf6bf2c00686478dbabe6173e5f1",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 10253 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate circle of stone tiles arranged around a faded crystal and a dim halo of broken magical filaments, symbolic of a local disenchantment zone, no people or violence."
+      }
+    },
+    {
+      "title": "Staffs",
+      "page_id": 1863,
+      "media_id": 10120,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staffs.png",
+      "master_commit": "a584f3ec4f156d5a4e9d27f7404f5ed2f1df194b",
+      "master_sha256": "095461d60b5b99d1da751945685dc5dd5752bc7afe1a4eca90b3633729919715",
+      "master_blob": "5f02c38320b459ab1603be324adfddf4dc7872b0",
+      "width": 1219,
+      "height": 1290,
+      "alpha": "Removed 12631 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A small collection of three full-length medieval magical wooden staffs of different designs, one gnarled natural wooden crook, one with a carved geometric finial and one wrapped with a simple leather grip, arranged diagonally in a compact crossed arrangement, no text, no background."
+      }
+    },
+    {
+      "title": "Staff of Banishment",
+      "page_id": 4810,
+      "media_id": 10121,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staff-of-banishment.png",
+      "master_commit": "a584f3ec4f156d5a4e9d27f7404f5ed2f1df194b",
+      "master_sha256": "c7d35b3900aec8157a47ae5e7e59c01eed4cfa64eae08ecf65e95717a61b0dd5",
+      "master_blob": "2a397596579ca974d37cd0740b4d8aa142f41fd6",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 195 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length medieval fantasy wooden magical staff, ornate dark sepia grain, carved circular head with a tiny portal motif consisting of concentric rings, leather grip, subtle hand-carved details, diagonal composition, no letters, no other objects. Symbolic artistic design; no specific material claimed beyond wood."
+      }
+    },
+    {
+      "title": "Staff of Confuse Monsters",
+      "page_id": 4804,
+      "media_id": 10122,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-staff-of-confuse-monsters.png",
+      "master_commit": "a584f3ec4f156d5a4e9d27f7404f5ed2f1df194b",
+      "master_sha256": "aa7c1209f1ef5bdf3d15664f14a2c2656e07223749bcec35184d02c761b72516",
+      "master_blob": "ec12a7220999103184de84bbd080c21fb09eb7b1",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 292 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length fantastical wooden magical staff, an intricate spiraling finial with interlaced curved channels symbolizing confusion, weathered carved shaft and simple leather grip, diagonal composition, no letters or other objects."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Spells: Word of Recall (Paladin) #5213, Word of Recall (Priest) #5135, Zone of Unmagic (Necromancer) #5103. Then reconcile the complete 163 spell index and proceed to Staffs #1863 using live TOC order, up to six per run. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Staffs #1863: Staff of Cure Light Wounds #4809, Staff of Curing #4806, Staff of Darkness #4798, Staff of *Destruction* #4803, Staff of Detect Evil #4805, Staff of Detect Invisible #4808, Staff of Dispel Evil #4811, Staff of Earthquakes #4801, Staff of Haste Monsters #4799, Staff of Healing #4807, Staff of Holiness #4814, Staff of Light #4815. Overview and first two details installed. Continue in live alphabetized Staff kinds list; detail filenames use staff-of- plus existing slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -39567,17 +39681,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T01:33:41.346Z",
+    "verified_at": "2026-12-28T02:05:24.746Z",
     "pages": [
-      5242,
-      5041,
-      5093,
-      5244,
-      5236,
-      5148
+      5213,
+      5135,
+      5103,
+      1863,
+      4810,
+      4804
     ],
-    "art_commit": "2cbbc2d6c277c124c01638cef0aa58e39ea77bdb",
-    "pinned_standards_commit": "8af7901a9bfa8c4cf815857dce9eab1a06592670",
+    "art_commit": "a584f3ec4f156d5a4e9d27f7404f5ed2f1df194b",
+    "pinned_standards_commit": "bada536ec8a7658ba2f39ee089f76a5bf725009b",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -39967,6 +40081,29 @@
       "holds": [],
       "mismatches": [],
       "linked": 39
+    },
+    "1891": {
+      "title": "Spells",
+      "checked_at": "2026-12-28T02:05:24.745Z",
+      "overview_media": 9929,
+      "details": 163,
+      "verified": 160,
+      "holds": [
+        {
+          "id": 5170,
+          "title": "Teleport Other (Rogue)"
+        },
+        {
+          "id": 5129,
+          "title": "Remembrance (Priest)"
+        },
+        {
+          "id": 5106,
+          "title": "Curse (Necromancer)"
+        }
+      ],
+      "mismatches": [],
+      "all_detail_links_verified": true
     },
     "2672": {
       "title": "Shields",
