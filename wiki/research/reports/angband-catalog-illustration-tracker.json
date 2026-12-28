@@ -40806,10 +40806,105 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An independently invented fantasy longsword for the Angband catalog entry Anduril, not based on existing artwork or movie props. Broad straight taper, flame-inspired carved inlay, seven small decorative star motifs on the guard, elaborate sun-like pommel, woven grip. Entire inert sword visible."
       }
+    },
+    {
+      "title": "Main Gauche of Azaghâl",
+      "page_id": 4839,
+      "media_id": 10211,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-main-gauche-of-azaghal.png",
+      "master_commit": "c3f8f7b022bf908e51f28999e4e9709d75ef8979",
+      "master_sha256": "101661267316cfb05187367b2333820ab0cde0241368033de949ab5e99c7964d",
+      "master_blob": "d0e847112ab9f6f11b576a38c4b4133b144cdfd0",
+      "width": 760,
+      "height": 2208,
+      "alpha": "Removed 1223 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original medieval fantasy main gauche, compact blade with broad ornamental protective guard and sculptural dragon motif in relief, angular dwarf-inspired geometric engravings, round ring guard, full-length museum still life, independently invented design."
+      }
+    },
+    {
+      "title": "Main Gauche of Maedhros",
+      "page_id": 4841,
+      "media_id": 10212,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-main-gauche-of-maedhros.png",
+      "master_commit": "c3f8f7b022bf908e51f28999e4e9709d75ef8979",
+      "master_sha256": "258a3128dc16d81ec38ff9b74b50d762431cc995d09cd9911313ec45a1814bc8",
+      "master_blob": "7bfbf77d87bb402d4b27c9036927b26723f4198e",
+      "width": 1235,
+      "height": 1348,
+      "alpha": "Removed 3330 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original medieval fantasy main gauche with broad swept protective ring and finely carved leaf and star ornaments, short straight blade, braided grip and beautiful polished faceted pommel. Inert museum exhibit, independently invented design."
+      }
+    },
+    {
+      "title": "Rapier ‘Careth Asdriag’",
+      "page_id": 4838,
+      "media_id": 10213,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rapier-careth-asdriag.png",
+      "master_commit": "c3f8f7b022bf908e51f28999e4e9709d75ef8979",
+      "master_sha256": "375c3ad7a3329c6dc9fbe71a1085264c896011bbdc24d303709e388c05cc1d75",
+      "master_blob": "3732df9da541b9a067c3bc50f8e0e943e87e7294",
+      "width": 757,
+      "height": 2216,
+      "alpha": "Removed 30741 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy rapier, wide openwork protective basket hilt with intricately interlaced geometric and animal motifs, slender long straight blade, textured grip and pointed oval pommel, elegant heirloom museum object."
+      }
+    },
+    {
+      "title": "Rapier ‘Forasgil’",
+      "page_id": 4840,
+      "media_id": 10214,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-rapier-forasgil.png",
+      "master_commit": "c3f8f7b022bf908e51f28999e4e9709d75ef8979",
+      "master_sha256": "bc6a5e19f22c9d5c0ccfa494460397c4f3c2d5c326c3ff30d016c9a9a4a69291",
+      "master_blob": "367d50e7f4ac8fcb1aa315637825b6f6baec9982",
+      "width": 2208,
+      "height": 760,
+      "alpha": "Removed 12644 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy rapier with needle-like long thin blade and finely rendered frost-like geometric engraving, ornate delicate swept guard and crystalline pommel, no actual ice or glow outside the object, isolated collectible museum artifact."
+      }
+    },
+    {
+      "title": "Short Sword ‘Dagmor’",
+      "page_id": 4845,
+      "media_id": 10215,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-short-sword-dagmor.png",
+      "master_commit": "c3f8f7b022bf908e51f28999e4e9709d75ef8979",
+      "master_sha256": "cd5fd166fafe2f444220e5257602ad44e9d18a585f59467299dcfda5b5fcdd63",
+      "master_blob": "76a7e2818bd2744b27a9ccde083d4047d62cb9aa",
+      "width": 724,
+      "height": 2172,
+      "alpha": "Removed 317 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy short sword called Dagmor in the Angband catalog, short straight blade, detailed oak-leaf and acorn relief around crossguard and small woodland-inspired decorative hilt, textured wrapped grip, isolated museum object, no resemblance to existing adaptation artwork."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Swords #2663: Main Gauche of Azaghâl #4839, Main Gauche of Maedhros #4841, Rapier ‘Careth Asdriag’ #4838, Rapier ‘Forasgil’ #4840, Scimitar ‘Haradekket’ #4844, Short Sword ‘Dagmor’ #4845, Short Sword ‘Sting’ #4842, Zweihander ‘Gurthang’ #4857, Zweihander ‘Mormegil’ #4861, Zweihander ‘Zarcuthra’ #4859. Overview, all 14 ordinary swords, and 18 fixed artifacts installed; two fixed daggers on generation hold (Angrist and Rilia). Continue live fixed artifact group alphabetically. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Swords #2663: Short Sword ‘Sting’ #4842, Zweihander ‘Gurthang’ #4857, Zweihander ‘Mormegil’ #4861, Zweihander ‘Zarcuthra’ #4859. Overview, 14 ordinary swords and 23 fixed artifacts installed; three generation holds (Angrist, Rilia, Haradekket). Finish and reconcile Swords, then Towns #4189. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -40897,17 +40992,16 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T07:33:19.820Z",
+    "verified_at": "2026-12-28T08:03:26.430Z",
     "pages": [
-      4860,
-      4847,
-      4851,
-      4843,
-      4855,
-      4848
+      4839,
+      4841,
+      4838,
+      4840,
+      4845
     ],
-    "art_commit": "a752209c719a89913c0478ff0ba09f8071b13975",
-    "pinned_standards_commit": "d41dc98436fed17cd9bec182900a13a75967f8b9",
+    "art_commit": "c3f8f7b022bf908e51f28999e4e9709d75ef8979",
+    "pinned_standards_commit": "8246ce6302ff502bed9f0c948a9b67e07dfec643",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -40962,6 +41056,11 @@
       "title": "Dagger of Rilia",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-28T07:01:19.328Z"
+    },
+    "4844": {
+      "title": "Scimitar ‘Haradekket’",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-28T08:03:26.427Z"
     },
     "4933": {
       "title": "Lochaber Axe",
