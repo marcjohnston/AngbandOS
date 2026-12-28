@@ -218,7 +218,6 @@
       "draft_ids": [
         1645,
         1647,
-        1649,
         5638,
         9639
       ],
@@ -241,6 +240,11 @@
             "template_content_hash": "9a7ab6c5a56b",
             "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter2/"
           }
+        },
+        {
+          "id": 1649,
+          "modified_site": "2026-12-28T14:19:41",
+          "status": "publish"
         }
       ],
       "published_reconciled_ids": [
