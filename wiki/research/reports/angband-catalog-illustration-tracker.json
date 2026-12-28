@@ -40502,10 +40502,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy hand-and-a-half sword inspired by the Angband catalog item Sword of Eowyn, independently designed, not resembling any film prop. Straight broad blade, sculpted running horse motif on a gently curved guard, woven grip, detailed oval pommel with subtle horse motif; inert museum object."
       }
+    },
+    {
+      "title": "Blade of Chaos ‘Doomcaller’",
+      "page_id": 4858,
+      "media_id": 10195,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blade-of-chaos-doomcaller.png",
+      "master_commit": "964f094e178b50d7d634a388652851661cd8ec3a",
+      "master_sha256": "635f4fed509d43ac59c78a7fcd2fa1256a66216d81c9ed788b079b8d273431c2",
+      "master_blob": "a607d58fb64102e6d184fac36e57b2080bc8f659",
+      "width": 2073,
+      "height": 808,
+      "alpha": "Removed 11167 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy Blade of Chaos named Doomcaller, broad asymmetrical dramatic blade with ornate intertwining relief motifs, heavy sculptural hilt with a geometric gemstone, entirely independent design, inert museum object."
+      }
+    },
+    {
+      "title": "Broad Sword ‘Aeglin’",
+      "page_id": 4852,
+      "media_id": 10196,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-broad-sword-aeglin.png",
+      "master_commit": "964f094e178b50d7d634a388652851661cd8ec3a",
+      "master_sha256": "2af469527eff45e8f89d1d45a7b29f9badf42860b4079c875344b9ebf0a521e4",
+      "master_blob": "362731009713e1603f7308bf8e3c642f5f1d47cf",
+      "width": 762,
+      "height": 2203,
+      "alpha": "Removed 4787 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy broad sword named Aeglin, a sturdy broad blade with intricate angular lightning-like engravings in its ornate guard, decorative elliptical pommel and wrapped grip, no actual sparks outside silhouette, neutral pencil study."
+      }
+    },
+    {
+      "title": "Broad Sword ‘Aranrúth’",
+      "page_id": 4850,
+      "media_id": 10197,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-broad-sword-aranruth.png",
+      "master_commit": "964f094e178b50d7d634a388652851661cd8ec3a",
+      "master_sha256": "304179bcdedfa22502d8494e25c415cf7ba50420f11395a623ba9848cd4c4a66",
+      "master_blob": "ed4935651a05d2c6e50b18d944b5e87adef9f5cf",
+      "width": 760,
+      "height": 2208,
+      "alpha": "Removed 461 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy broad sword named Aranruth, refined regal blade with delicate contrasting metal inlays and elegant geometric vine filigree, stately crossguard and faceted pommel, independent design."
+      }
+    },
+    {
+      "title": "Broad Sword ‘Glamdring’",
+      "page_id": 4849,
+      "media_id": 10198,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-broad-sword-glamdring.png",
+      "master_commit": "964f094e178b50d7d634a388652851661cd8ec3a",
+      "master_sha256": "3e8f3edae8172d14572e58277294d0c359258b6930f6f3d71531cfa9cbc5846f",
+      "master_blob": "6a93585fcaf6042c16f17b0e972bb66608be6dfe",
+      "width": 760,
+      "height": 2208,
+      "alpha": "Removed 382 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy broad sword named Glamdring from the Angband catalog, an independently conceived design not based on any existing prop or illustration. Broad polished blade, elaborate sunburst and flowing vegetal engravings at the base, gently arched guard, braided grip and petal-shaped pommel."
+      }
+    },
+    {
+      "title": "Broad Sword ‘Orcrist’",
+      "page_id": 4854,
+      "media_id": 10199,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-broad-sword-orcrist.png",
+      "master_commit": "964f094e178b50d7d634a388652851661cd8ec3a",
+      "master_sha256": "aeeed75d109424b1ede062083e4e5dc42a3206855957d3c84ce174ce6a7fbe92",
+      "master_blob": "0cad52f7047e562f5aaa2ea1177cf8fa5323a895",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 364 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy broad sword named Orcrist from the Angband catalog, independently conceived, not based on any existing prop or illustration. Broad single-edged blade, finely engraved angular wave motifs along the spine, an ornate guard with leaf-shaped ends, dark wrapped grip and crescent-shaped pommel."
+      }
+    },
+    {
+      "title": "Cutlass ‘Gondricam’",
+      "page_id": 4846,
+      "media_id": 10200,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cutlass-gondricam.png",
+      "master_commit": "964f094e178b50d7d634a388652851661cd8ec3a",
+      "master_sha256": "317cf781af895ff40977ac69df62d9a85ea038eb0ca89d18547517448e693982",
+      "master_blob": "a9361c2f7c5e2c40d4cc53791df2c621d4b8e6ef",
+      "width": 2208,
+      "height": 760,
+      "alpha": "Removed 4918 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy cutlass named Gondricam, richly decorated gently curved chopping blade, curved protective basket guard with seashell and wave-inspired relief, sturdy grip, compact pommel, isolated museum object."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Swords #2663: Blade of Chaos ‘Doomcaller’ #4858, Broad Sword ‘Aeglin’ #4852, Broad Sword ‘Aranrúth’ #4850, Broad Sword ‘Glamdring’ #4849, Broad Sword ‘Orcrist’ #4854, Cutlass ‘Gondricam’ #4846, Dagger ‘Angrist’ #4832, Dagger ‘Belangil’ #4837, Dagger ‘Dethanc’ #4835, Dagger ‘Narthanc’ #4833, Dagger ‘Nimthanc’ #4836, Dagger of Rilia #4834. Overview, all 14 ordinary swords and first 2 fixed artifacts installed. Continue live fixed artifact group alphabetically. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Swords #2663: Dagger ‘Angrist’ #4832, Dagger ‘Belangil’ #4837, Dagger ‘Dethanc’ #4835, Dagger ‘Narthanc’ #4833, Dagger ‘Nimthanc’ #4836, Dagger of Rilia #4834, Executioner's Sword ‘Crisdurian’ #4860, Katana ‘Aglarang’ #4855, Long Sword ‘Andúril’ #4848, Long Sword ‘Anguirel’ #4847, Long Sword ‘Elvagil’ #4851, Long Sword ‘Ringil’ #4843. Overview, all 14 ordinary swords and first 8 fixed artifacts installed. Continue live fixed artifact group alphabetically. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -40593,17 +40707,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T06:02:31.300Z",
+    "verified_at": "2026-12-28T06:33:09.349Z",
     "pages": [
-      2972,
-      2973,
-      2975,
-      2979,
-      4853,
-      4856
+      4858,
+      4852,
+      4850,
+      4849,
+      4854,
+      4846
     ],
-    "art_commit": "d2c384cb21c9df4047fd70ccaf9fd116b44520d2",
-    "pinned_standards_commit": "cf87caedb7b2f8e1a4b3ffb86b1df2fc37b2d3b9",
+    "art_commit": "964f094e178b50d7d634a388652851661cd8ec3a",
+    "pinned_standards_commit": "9127b16dd30394b43f35a9795bc1a95e0160a52b",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
