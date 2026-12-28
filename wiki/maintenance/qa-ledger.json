@@ -1053,7 +1053,6 @@
         2060,
         2429,
         2430,
-        2431,
         2726,
         4062
       ],
@@ -1202,6 +1201,11 @@
             "template_content_hash": "9a7ab6c5a56b",
             "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/"
           }
+        },
+        {
+          "id": 2431,
+          "modified_site": "2026-12-28T14:02:40",
+          "status": "publish"
         }
       ],
       "published_reconciled_ids": [],
@@ -1737,7 +1741,7 @@
       "footer_compliance_reproof": {
         "date": "2026-12-28",
         "scope": "Presentation-only compliance reproof of user-designated approved scope; preserve earlier editorial approvals; no new approval or publication. Ego Items included for pending reproof.",
-        "status": "approved_published_scope_drafts_pending",
+        "status": "approved",
         "template_content_hash": "a482c6ddef3c",
         "navigation_part_content_hash": "4d380d7ea842",
         "rendered_desktop_verified": true,
@@ -1755,7 +1759,12 @@
               "article_related_articles",
               "article_sources"
             ],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Explicit article approval and publication",
+              "modified_site": "2026-12-28T14:02:40"
+            }
           },
           {
             "id": 1952,
