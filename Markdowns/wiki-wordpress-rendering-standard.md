@@ -196,12 +196,12 @@ add_filter('acf/shortcode/allow_in_block_themes_outside_content', '__return_true
 ```
 
 - Run the snippet on the site front end. Native shortcode access is site-wide, not a field-specific allowlist. QA and production each had one registered administrator when checked on 2026-12-22; anonymous forum submission and shortcode processing were not audited. Reassess before enabling untrusted authoring, registration or shortcode-capable submissions and before production deployment. Do not assume production has QA settings.
-- Approved density: three columns above 700px; one column at 700px or below. Preserve ordinary article typography, existing Palatino numerals, underlined links, hover and focus behavior, continuous numbering and intact list entries across column breaks. Do not introduce lining-numeral overrides. Current scoped QA CSS:
+- Approved density: a fixed three-column CSS grid above 700px; one column at 700px or below. Use native ordered-list items in row-major reading order (left to right, then the next row); when at least three entries exist, the first row occupies all three columns irrespective of entry length. Do not use CSS multicolumn balancing. Preserve ordinary article typography, existing Palatino numerals, underlined links, hover and focus behavior, continuous numbering and intact list entries. Do not introduce lining-numeral overrides. Current scoped QA CSS:
 
 ```css
-#aw .aw-article-references ol{column-count:3;column-gap:2em; padding-inline-start:1.5em}
-#aw .aw-article-references li{break-inside:avoid;overflow-wrap:anywhere;margin-block-start:0!important}
-@media(max-width:700px){#aw .aw-article-references ol{column-count:1}}
+#aw .aw-article-references ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;align-items:start;column-gap:2em;padding-inline-start:1.5em;margin-block-start:0!important}
+#aw .aw-article-references li{display:list-item;min-width:0;break-inside:avoid;overflow-wrap:anywhere;margin-block-start:0!important}
+@media(max-width:700px){#aw .aw-article-references ol{grid-template-columns:minmax(0,1fr)}}
 ```
 
 - Migration: copy the current eligible References list into the field, read back and compare HTML, order, links and anchor IDs; verify rendering before removing the original heading/list. Avoid duplicate anchor IDs in the final article. Preserve unrelated content, publication state and concurrent editorial work. Check populated and empty fields, desktop and mobile layout, numbering, citation navigation and link styling. Do not publish drafts merely to test them.
