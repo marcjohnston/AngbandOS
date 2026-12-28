@@ -41985,10 +41985,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Architectural cutaway of a square stone vault with interlocking angular wall sections, two opposed side chambers, narrow center passage and third horizontal room across the rear; no literal map grid."
       }
+    },
+    {
+      "title": "Interstices",
+      "page_id": 6436,
+      "media_id": 10264,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-interstices.png",
+      "master_commit": "3f59e52c7c4b5cd60bf5e1f82d279ad26b182256",
+      "master_sha256": "d50f571cf04f25a13a4ce8f527274b6638f59a825cc016eed7605bda1a66084f",
+      "master_blob": "4be4d8e8ff45e162fac8152bf1922ffcabb6a790",
+      "width": 1788,
+      "height": 933,
+      "alpha": "Removed 409 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Broad symmetrical vault architectural study, tapered ends, dense overlapping angled walls with narrow interstitial corridors and a central crossway separating mirrored groups of tiny chambers. Top-oblique cutaway."
+      }
+    },
+    {
+      "title": "Jigsaw",
+      "page_id": 6432,
+      "media_id": 10265,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-jigsaw.png",
+      "master_commit": "3f59e52c7c4b5cd60bf5e1f82d279ad26b182256",
+      "master_sha256": "97d0ddf240d33e67afe4e0d1182587ff7dc8eeefcc6984c455312f0cd2837178",
+      "master_blob": "c368b2b3843199d269ec44f0175b63ec31f87f2c",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 356 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Rectangular archaeological vault cutaway of many irregular angular stone compartments fitting together like puzzle pieces, variably sized rooms and short zigzag passages. No actual puzzle grid."
+      }
+    },
+    {
+      "title": "Keep - DRL",
+      "page_id": 6478,
+      "media_id": 10266,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-keep-drl.png",
+      "master_commit": "3f59e52c7c4b5cd60bf5e1f82d279ad26b182256",
+      "master_sha256": "4ec68b6b88ad96aeb298e1d0a5b15de9e5fe74008b5b3756bd6d4d8697ea3624",
+      "master_blob": "87cc5584291f9b7a0a3c09f018e8ba59d1839610",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 165 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Architectural vignette of a small fortified stone keep deep underground, broad rectangular outer enclosure, squat corner towers, narrow central hall and paired chambers on both sides, rough cutaway. No people or lettering."
+      }
+    },
+    {
+      "title": "Lair",
+      "page_id": 6408,
+      "media_id": 10267,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-lair.png",
+      "master_commit": "3f59e52c7c4b5cd60bf5e1f82d279ad26b182256",
+      "master_sha256": "deee218e2d2fd417f679b79c5885b6e417ba42aeaa170565805eb8e4a891ace8",
+      "master_blob": "c0bd900e57936c6af95f731445a8f30056df43dc",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 173 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Compact oval subterranean stone lair cutaway, concentric rough walls, short straight central passage connecting small enclosed chambers, a small central treasure mound, no creatures."
+      }
+    },
+    {
+      "title": "Large",
+      "page_id": 6416,
+      "media_id": 10268,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-large.png",
+      "master_commit": "3f59e52c7c4b5cd60bf5e1f82d279ad26b182256",
+      "master_sha256": "f449da2edca0cd143a4995b3086dfec1e2aa2adfa673e5a85b94f7e947519717",
+      "master_blob": "f05f14ea04e309772b8eaabe0b8e925d0bf2a4fc",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 178 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Broad oblique cutaway of rectangular underground stone vault, two rows of repeated small cells along long outer walls, clustered square rooms at both ends and a fortified symmetrical central treasury ring. Differentiated from other vaults."
+      }
+    },
+    {
+      "title": "Large Mine - DRL",
+      "page_id": 6495,
+      "media_id": 10269,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-large-mine-drl.png",
+      "master_commit": "3f59e52c7c4b5cd60bf5e1f82d279ad26b182256",
+      "master_sha256": "43100e96209bfdc1e267ab5488fa7400cfa77bb716470b70add1b61ba6939c19",
+      "master_blob": "5175a248aa1a96ed90bb8f61d139e35eb3603746",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 130 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Expansive subterranean mine cavern vignette with three winding irregular parallel passages, natural jagged cave walls, abundant veins of quartz and dark ore, a few wooden support posts, abandoned miner's cart in a small tunnel. No figures."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults #4191 overview and 41 of 96 details verified. Next in TOC order: Interstices #6436, Jigsaw #6432, Keep - DRL #6478, Lair #6408, Large #6416, Large Mine - DRL #6495. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview and 47 of 96 details verified. Next in TOC order: Mage's Workshop - DRL #6480, Maltese cross #6473, Maze #6462, Mazer #6431, Miniature Cell #6396, Mirrored Quartet #6424. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -42076,17 +42190,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T12:05:26.890Z",
+    "verified_at": "2026-12-28T12:34:05.016Z",
     "pages": [
-      6415,
-      6490,
-      6426,
-      6476,
-      6409,
-      6398
+      6436,
+      6432,
+      6478,
+      6408,
+      6416,
+      6495
     ],
-    "art_commit": "1ce4ccd3e0660ec2c17866a688aa810003a606e1",
-    "pinned_standards_commit": "f6df8c09b15eb00edeaed2b4e12cea1701dcfae8",
+    "art_commit": "3f59e52c7c4b5cd60bf5e1f82d279ad26b182256",
+    "pinned_standards_commit": "b5f2f7f7b92079ce298f01f693a621d913f1d70f",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
