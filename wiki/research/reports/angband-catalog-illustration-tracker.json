@@ -43562,10 +43562,48 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One slim fantasy magic wand with an eight-point star-shaped solid metal ornamental finial, tiny central polished stone and engraved tapered shaft, no emitted effects."
       }
+    },
+    {
+      "title": "Wand of Teleport Other",
+      "page_id": 4594,
+      "media_id": 10430,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wand-of-teleport-other.png",
+      "master_commit": "c24167472e1b49b264920eb320e758e200db7fd9",
+      "master_sha256": "d3c3b0ded439fc5f294063ab184d71bbb413a6de88cd1ea9b8c7697d16f0a69d",
+      "master_blob": "2fd49d49bd17d816cb638a62ea4669b57f5dbd96",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Removed 733 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Imaginative wand appearance, not a canonical material assignment; shared unidentified appearance flavors retained in article.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One slender antique fantasy wand with a graceful open ring-shaped finial containing an offset small faceted stone, carved spiral shaft and a small engraved collar, no magical effects or characters."
+      }
+    },
+    {
+      "title": "Wand of Wonder",
+      "page_id": 4599,
+      "media_id": 10431,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wand-of-wonder.png",
+      "master_commit": "c24167472e1b49b264920eb320e758e200db7fd9",
+      "master_sha256": "49600643304819579b56389a126043b9f64a5b6827a8a322955b716a47385d8e",
+      "master_blob": "1edbce1b6079137d1ec3b7a2687816ee8cd07620",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Removed 10565 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Imaginative wand appearance, not a canonical material assignment; shared unidentified appearance flavors retained in article.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire single wand isolated on genuine transparent background, no paper outside the object, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. No labels. Wand appearance is an imaginative rendition rather than a canonical material assignment. Subject: One elaborate slender fantasy magic wand with an ornate asymmetrical cluster of three small faceted stones held by intertwining metal filigree, finely incised tapered shaft and fanciful spiral ornament. No glow, no effects."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults reconciled (95/96, Twisted Cube #6433 held). Wands #1860 overview and 28 of 30 details verified. Next in TOC order: Wand of Teleport Other #4594, Wand of Wonder #4599. Illustrate distinct fantasy wands; appearance is imaginative, not canonical fixed material (unidentified flavors are shared). Reconcile Wands, then audit entire live Catalog scope and record holds. Attach computer before generation.",
+  "next_in_order": "Wands #1860 reconciled (30/30 plus overview). Audit entire live Catalog scope against tracker and documented holds, then resolve eligible missing entries before stopping.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -43653,17 +43691,13 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T19:03:27.668Z",
+    "verified_at": "2026-12-28T19:27:39.839Z",
     "pages": [
-      4596,
-      4591,
-      4585,
-      4582,
-      4592,
-      4590
+      4594,
+      4599
     ],
-    "art_commit": "777539c9ed4bec7b4ed26847559f5a488ce7b1de",
-    "pinned_standards_commit": "3ca084ed6186411a9079eb4786cb29c668e540a3",
+    "art_commit": "c24167472e1b49b264920eb320e758e200db7fd9",
+    "pinned_standards_commit": "a06bac5adb5c0b866a74d4902955cd856c641b90",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -44070,6 +44104,16 @@
       "overview_media": 10156,
       "details": 8,
       "verified": 8,
+      "holds": [],
+      "mismatches": [],
+      "all_detail_links_verified": true
+    },
+    "1860": {
+      "title": "Wands",
+      "checked_at": "2026-12-28T19:27:39.837Z",
+      "overview_media": 10360,
+      "details": 30,
+      "verified": 30,
       "holds": [],
       "mismatches": [],
       "all_detail_links_verified": true
