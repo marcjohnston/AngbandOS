@@ -41757,10 +41757,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Symmetric oval underground vault vignette with four rough stone outer pillars and a raised circular central stone altar, small narrow lava channels around the altar in monochrome charcoal, no figures."
       }
+    },
+    {
+      "title": "Greater Forge - DRL",
+      "page_id": 6477,
+      "media_id": 10252,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-greater-forge-drl.png",
+      "master_commit": "f18fc7ea578a092cf1122cbbfcdc41352bd34a13",
+      "master_sha256": "6b49541822f5c57850f938fc18a053b0bd357f89711394ea1d4779ddb6da9aaf",
+      "master_blob": "01359d3992ac500359f4f1fc3cdc4e53a566a222",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 387 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Architectural cutaway of symmetrical subterranean medieval forge complex, volcanic lava channels along both edges, central anvil on a stone platform, and small paired forging workshops with bellows and armor stands along sides. Monochrome only."
+      }
+    },
+    {
+      "title": "Hallway",
+      "page_id": 6410,
+      "media_id": 10253,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-hallway.png",
+      "master_commit": "f18fc7ea578a092cf1122cbbfcdc41352bd34a13",
+      "master_sha256": "c300efe44ce09d318c07502da6184b63ea3f73315bbd047ed0853fb787634753",
+      "master_blob": "d9ba13a2bd46fb87af72d70534449a59ba83eee4",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 267 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Long narrow rectangular underground corridor with rows of very small closed stone chambers on both sides, repeated arches, narrow outer perimeter walkway. Isometric cutaway, no literal grid."
+      }
+    },
+    {
+      "title": "Haunted Bat Cave -ES-",
+      "page_id": 6486,
+      "media_id": 10254,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-haunted-bat-cave-es.png",
+      "master_commit": "f18fc7ea578a092cf1122cbbfcdc41352bd34a13",
+      "master_sha256": "22011d36c9c43d0cb1f0ae25b2e4f83ff56af2376ebc90541b0b23d2d52b130a",
+      "master_blob": "f5436d09b0679bc6eefb4adad14fee807c2304e2",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 245 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Irregular dark cave vignette with numerous small bats hanging from stalactites, rough passages winding toward a small ruined stone alcove, a few pale spectral shapes in the far recesses. Nonviolent resting scene, no corpses."
+      }
+    },
+    {
+      "title": "Hellpit",
+      "page_id": 6437,
+      "media_id": 10255,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-hellpit.png",
+      "master_commit": "f18fc7ea578a092cf1122cbbfcdc41352bd34a13",
+      "master_sha256": "77b5bec174e70cbbd06d35c83424c75bdee619bda93f2f8be0240c28fc1a018c",
+      "master_blob": "6b8683373210bbac732434e7a8d6ea4c2d10d4ff",
+      "width": 1810,
+      "height": 923,
+      "alpha": "Removed 445 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Wide rectangular stone vault architectural cutaway of a great underground cavern divided into three elongated zones, rough stone pillars at one end, rows of long halls in middle, several enclosed treasure rooms at far end. No figures, no cruelty."
+      }
+    },
+    {
+      "title": "High Temple of the Underworld",
+      "page_id": 6500,
+      "media_id": 10256,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-high-temple-of-the-underworld.png",
+      "master_commit": "f18fc7ea578a092cf1122cbbfcdc41352bd34a13",
+      "master_sha256": "ee66de209ec9eee996acd5461cb8a8f29e82840fa25800809d42f328274f750c",
+      "master_blob": "b3c6d29b6f4d4e2f129fb5bd050471ecb123dc30",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 236 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Grand underground temple architectural study showing a huge rectangular hall with repeated pillars and tall pointed arches, smaller sealed chapels and crypts around the sides and a small enclosed treasury. No figures, no bodies."
+      }
+    },
+    {
+      "title": "Hourglass",
+      "page_id": 6428,
+      "media_id": 10257,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-hourglass.png",
+      "master_commit": "f18fc7ea578a092cf1122cbbfcdc41352bd34a13",
+      "master_sha256": "829a659741bd2d3b43684598f3b4fa326f6c5e95942a6f1c3a70947c66a30548",
+      "master_blob": "abdf2be9491203ce4c1ed28c0b2a3803807ff076",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 357 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Distinct top-oblique architectural study of two large mirrored fan-shaped labyrinth chambers narrowing to a central crossing, reminiscent of hourglass shape, surrounded by clear perimeter. Masonry alcoves and arched passages."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults #4191 overview and 29 of 96 details verified. Next in TOC order: Greater Forge - DRL #6477, Hallway #6410, Haunted Bat Cave -ES- #6486, Hellpit #6437, High Temple of the Underworld #6500, Hourglass #6428. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview and 35 of 96 details verified. Next in TOC order: Huge #6415, Huge castle #6490, Huge - Modified #6426, Human Town - DRL #6476, Infinity #6409, Interlock #6398. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -41848,17 +41962,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T11:07:20.703Z",
+    "verified_at": "2026-12-28T11:33:52.932Z",
     "pages": [
-      6422,
-      6485,
-      6403,
-      6499,
-      6472,
-      6479
+      6477,
+      6410,
+      6486,
+      6437,
+      6500,
+      6428
     ],
-    "art_commit": "40b5794d50844207d51af3279c27114c9cc7071a",
-    "pinned_standards_commit": "defafb97a1b18ce9c973b733332c87afa9833e56",
+    "art_commit": "f18fc7ea578a092cf1122cbbfcdc41352bd34a13",
+    "pinned_standards_commit": "ed5e9b248a59bffb05d3be2d4ab7b76984b8ccc1",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
