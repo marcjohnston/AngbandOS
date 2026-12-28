@@ -7,8 +7,7 @@ add_shortcode('angbandos_article_navigation', function () {
     $post = get_post($current);
     if (!$post || strpos($post->post_content, 'angbandos-chapter-nav') !== false) return '';
     $ancestors = get_post_ancestors($current);
-    if (!$ancestors) return '';
-    $root = end($ancestors);
+    $root = $ancestors ? end($ancestors) : $current;
     $toc = get_block_template(get_stylesheet() . '//wiki-shared-toc', 'wp_template_part');
     if (!$toc || empty($toc->content)) return '';
     $dom = new DOMDocument();
@@ -34,7 +33,7 @@ add_shortcode('angbandos_article_navigation', function () {
             $ordered[$id] = $label;
         }
         $ids = array_keys($ordered);
-        $position = array_search($current, $ids, true);
+        $position = $current === $root ? -1 : array_search($current, $ids, true);
         if ($position === false) return '';
         $render = function ($id, $direction) use ($ordered) {
             if (!$id) return '';
@@ -43,7 +42,8 @@ add_shortcode('angbandos_article_navigation', function () {
             if ($target->post_status === 'publish' && !$target->post_password) $url = get_permalink($id);
             elseif ($target->post_status === 'draft' && current_user_can('edit_post', $id)) $url = get_preview_post_link($id);
             else return '';
-            return '<span class="aw-' . esc_attr(strtolower($direction)) . '">' . esc_html($direction) . ': <a href="' . esc_url($url) . '">' . esc_html($ordered[$id]) . '</a></span>';
+            $label = $direction === 'Previous' ? '← Previous article' : 'Next article →';
+            return '<a class="aw-' . esc_attr(strtolower($direction)) . '" href="' . esc_url($url) . '"><span class="aw-nav-direction">' . esc_html($label) . '</span><span class="aw-nav-title">' . esc_html($ordered[$id]) . '</span></a>';
         };
         $neighbor = function ($step) use ($ids, $position, $root) {
             for ($i = $position + $step; isset($ids[$i]); $i += $step) {
