@@ -911,7 +911,7 @@
           },
           {
             "id": 2431,
-            "modified": "2026-12-28T09:59:06",
+            "modified": "2026-12-28T10:28:17",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
@@ -944,15 +944,29 @@
                   "revision_sha256": "1eb05855b3110f40af3985270f27b4db27d8d4db5bcb15910bc0d7d3968e3665",
                   "baseline_sha256": "18fd0963cab7d18249085191728542c58271130295a3ba565b590c798430c8e3",
                   "boundary": "Shared wiki-article-references template part bound to article_references; fingerprint uses stable boundary literal template-part:wiki-article-references:article_references and ordered exact li records."
+                },
+                {
+                  "passage_id": "2431:how-it-differs-from-an-artifact",
+                  "heading": "How it differs from an artifact",
+                  "anchor": null,
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
+                  "reason": "Remove unnecessary GamePack qualifier from predefined identity.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-28T10:28:17",
+                  "revision_sha256": "647d5ad811f4e368105adce716abaac7cb1b0a6b4bff0833c19f63303ea72cb2",
+                  "baseline_sha256": "e5519790df4d73f3e45c2a9c79a6392a3b7b04e1498d65863afd58bf4e6f621b"
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "fa0ecd758d34da24516bff0903b4772b8c798c65b08218833039be71ba29c9d4",
+              "article_revision_sha256": "16aeddf7c692d28919df036d66615a02675d252507048414ecb0681c99f8e77f",
               "baseline_article_sha256": "1d90c42d816b947cfbee7ec15f5db8b4349b872442ff1e7e21914dbca5161b72",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "fa0ecd758d34da24516bff0903b4772b8c798c65b08218833039be71ba29c9d4",
-                "modified_site": "2026-12-28T09:59:06",
+                "article_revision_sha256": "16aeddf7c692d28919df036d66615a02675d252507048414ecb0681c99f8e77f",
+                "modified_site": "2026-12-28T10:28:17",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
                 "note": "Work in progress; Marc excluded Ego Items from the 2026-12-28 batch reapproval. Shared grid update pending draft reproof."
               }
