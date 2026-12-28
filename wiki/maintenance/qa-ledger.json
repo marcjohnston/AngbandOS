@@ -16,22 +16,74 @@
         {
           "id": 1563,
           "modified_site": "2026-12-21T12:23:17",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-22T16:31:27",
+            "modified_site": "2026-12-28T12:22:40",
+            "status": "publish",
+            "baseline_body_refs_sha256": "387e97760290e42b5d94e305fe6078d042bbb6e11d857723b2a7b4e265c6489a",
+            "current_body_refs_sha256": "38821060613c180d502f3c97660180d33c61369dc014ac3cc5d9f712ac6d0e15",
+            "current_body_and_footer_sha256": "fcba2a316a69487e124bd6e51e0fc88cc3d4ae025d25865e683973dc197b3e99",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter4/"
+          }
         },
         {
           "id": 1564,
           "modified_site": "2026-12-21T15:13:58",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-22T16:31:39",
+            "modified_site": "2026-12-28T12:22:43",
+            "status": "publish",
+            "baseline_body_refs_sha256": "4864cfb866d271a3cd4eb8e03a4531e433c372143fdab72ca1c1bbf081641eb3",
+            "current_body_refs_sha256": "8085ce1c47bac4538590f0b59e8b4c52f82b8c3d7743a4de693d6096491b9dc5",
+            "current_body_and_footer_sha256": "7c3364474f4e1352a1e85c4c4b1daad3c582c8170de1d1cc538fddb08a8046fc",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter5/"
+          }
         },
         {
           "id": 1593,
           "modified_site": "2026-12-21T15:19:55",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-22T16:27:38",
+            "modified_site": "2026-12-28T12:22:50",
+            "status": "publish",
+            "baseline_body_refs_sha256": "c313861753f5fce171a228bc6d77ce776e98b4491a9db9184511ef90e43cc8f2",
+            "current_body_refs_sha256": "af9262f05a21f60e61510c9d46efc04073de08b7b68965bd18c28936bea9e2a7",
+            "current_body_and_footer_sha256": "7d5abf96cd65769b111075804a988af31b8030de7981ee4833ee274d70948eb0",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter3/"
+          }
         },
         {
           "id": 1561,
           "modified_site": "2026-12-21T15:37:13",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-22T16:31:59",
+            "modified_site": "2026-12-28T12:22:46",
+            "status": "publish",
+            "baseline_body_refs_sha256": "675c6eb1da85e6a3f0f7cacc1487c084c4b4c20e6cb4b8b072d37a1721681891",
+            "current_body_refs_sha256": "0370003f302ec231a5e2bd8b4158eac924e450c4915001aaf7090a29ce3b613f",
+            "current_body_and_footer_sha256": "befaacc238b21af69b84cc6e80731186a4d8fa0b4e7edb9faaa149109de3738c",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter6/"
+          }
         }
       ],
       "published_reconciled_ids": [
@@ -52,7 +104,20 @@
         {
           "id": 1648,
           "modified_site": "2026-12-26T01:15:35",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T11:34:26",
+            "modified_site": "2026-12-28T12:21:24",
+            "status": "publish",
+            "baseline_body_refs_sha256": "cab814aeb3684afd77177300045eab2ed7b8cf41956ef15559344887b2121b1c",
+            "current_body_refs_sha256": "6f7a1d3f5b790d4191911ca0be881cc115ef5a05901eed6296073c59adf99c75",
+            "current_body_and_footer_sha256": "ec056f93cade7b4beccd8d7845d9c179c14e761c366e65595bb909d2a6a0bb2f",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter2/"
+          }
         }
       ],
       "published_reconciled_ids": [
@@ -66,7 +131,7 @@
         "pages": [
           {
             "id": 1648,
-            "modified": "2026-12-26T01:15:35",
+            "modified": "2026-12-28T12:21:24",
             "passage_review": {
               "status": "superseded_by_full_article_approval",
               "baseline_article_approval": "approved",
@@ -475,7 +540,8 @@
                 "modified_site": "2026-12-26T11:00:44",
                 "reason": "Existing pre-edit article hash differs from ledger; verified exact breadcrumb-only change. Preserve prior explicit approval and passage history; reconcile pre-existing mismatch separately."
               }
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           },
           {
             "id": 1645,
@@ -712,42 +778,146 @@
         {
           "id": 1952,
           "modified_site": "2026-12-27T23:58:48",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T09:53:15",
+            "modified_site": "2026-12-28T12:21:17",
+            "status": "publish",
+            "baseline_body_refs_sha256": "dfdeecc27974760554c0eb53f1ccdfd13c7ee8283f6bafcf899f08f39ef28fa9",
+            "current_body_refs_sha256": "a80ba95a8ad846375d81a88399d2e3c316f446a22da03296038c7f33ca663a22",
+            "current_body_and_footer_sha256": "54e3cd23f28f028c88b01175796bbb15e9ebeb32ce35680f6020b2b7ea8eb175",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/scent/"
+          }
         },
         {
           "id": 1867,
           "modified_site": "2026-12-28T00:02:14",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T09:53:26",
+            "modified_site": "2026-12-28T12:21:11",
+            "status": "publish",
+            "baseline_body_refs_sha256": "d4409f1578aae40c97d86e388423ed6f6cd4ec4aa49dbee9265bca902a6d34cd",
+            "current_body_refs_sha256": "96eb4346d93d36ff4c7f024e29e142fac62ef4e93e749b49763e0886b8d3f9e5",
+            "current_body_and_footer_sha256": "ca1fc41950bb5d340a540fd6007ba9bba79ce16dedfcfeef0ac9f47bb1d3623d",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/"
+          }
         },
         {
           "id": 1868,
           "modified_site": "2026-12-28T00:03:58",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T09:53:21",
+            "modified_site": "2026-12-28T12:20:07",
+            "status": "publish",
+            "baseline_body_refs_sha256": "85ecc0d7330280dc9cdcaaef865b0afa24d6dde6506999bc85564e4cdbc4d034",
+            "current_body_refs_sha256": "33218c30cad18f271f784c839890b30090453726135c8405e0adc60e7b2c3968",
+            "current_body_and_footer_sha256": "61238f6f78b61d9d52e258bdbbc4243202aafe947b2737ccafdb271214c349dd",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/movement/"
+          }
         },
         {
           "id": 1950,
           "modified_site": "2026-12-28T00:05:01",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T09:53:04",
+            "modified_site": "2026-12-28T12:21:15",
+            "status": "publish",
+            "baseline_body_refs_sha256": "0e0c59aaff2a67a9de1da534b4a83832e6ffbdeb48656412ea7d47e061dce7a6",
+            "current_body_refs_sha256": "88439396b6b70d41aae6cbc763b75fbbe1c893e32f7ad2d172e1548d69b973c3",
+            "current_body_and_footer_sha256": "53225578a21c4b28543681516f0756e54aa3bc456b7892a2109e658521182f04",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/line-of-sight/"
+          }
         },
         {
           "id": 1990,
           "modified_site": "2026-12-28T00:06:02",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T09:52:59",
+            "modified_site": "2026-12-28T12:21:15",
+            "status": "publish",
+            "baseline_body_refs_sha256": "a0f1669051112d0a5a0112ef48dff81cd39e42794775b24f1a8f2fd1063fb1a1",
+            "current_body_refs_sha256": "b8eaaf93ecc186f5b5a3f38d12a61bd11e5ebd3793552c3f589c993da0acf63f",
+            "current_body_and_footer_sha256": "21ccd0a1a82936f982808a12b488eb811c0a01552aed696d023cdf8792a38a5b",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/"
+          }
         },
         {
           "id": 1988,
           "modified_site": "2026-12-28T00:06:45",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T09:52:54",
+            "modified_site": "2026-12-28T12:21:17",
+            "status": "publish",
+            "baseline_body_refs_sha256": "05a99a5762528e2ebc103033c19444f5093ec8830c8a4656f4ba1143840947e1",
+            "current_body_refs_sha256": "8c019a0474bd718e16e5e6bfcb4e1f056041b6214b45ccd3ae7b05ea082c50b2",
+            "current_body_and_footer_sha256": "cb64b2a3aec99f41142c78775b8824ed4836a669c383be87cb7053058abe89a6",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/"
+          }
         },
         {
           "id": 1811,
           "modified_site": "2026-12-28T00:08:07",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T09:52:44",
+            "modified_site": "2026-12-28T12:21:18",
+            "status": "publish",
+            "baseline_body_refs_sha256": "f6bbbabfef15c0575291a010686f7546935ed5a31418229ad3dac00d64a5b986",
+            "current_body_refs_sha256": "b170a01e2bbcaeccb1ca9f8c34581fe120c487caf3fc29dc5022e7282ca787c3",
+            "current_body_and_footer_sha256": "c6b58c6c8617b9cbff623c0185ed02d30def77ec308e3358ca8d4ac3e67debca",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/hunger-and-food/"
+          }
         },
         {
           "id": 1893,
           "modified_site": "2026-12-28T00:10:12",
-          "status": "publish"
+          "status": "publish",
+          "footer_template_migration": {
+            "date": "2026-12-28",
+            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+            "previous_observed_modified": "2026-12-28T09:52:49",
+            "modified_site": "2026-12-28T12:21:21",
+            "status": "publish",
+            "baseline_body_refs_sha256": "656e5d090c08b7ff6e1617ba11ff0746e7e32f93444f28874713914c54263633",
+            "current_body_refs_sha256": "da464acb8027a488d58c8314582cd227e743ae387e248de4e09bf77f2ca1e25b",
+            "current_body_and_footer_sha256": "17f58284ce59e1f56319b8c7881e77cce2c563a7ee7606ecb37ea7bd3b72e95e",
+            "rendered_desktop_verified": true,
+            "template_content_hash": "9a7ab6c5a56b",
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/"
+          }
         }
       ],
       "published_reconciled_ids": [],
@@ -757,7 +927,7 @@
         "pages": [
           {
             "id": 1867,
-            "modified": "2026-12-28T09:53:26",
+            "modified": "2026-12-28T12:21:11",
             "source_verification": {
               "SourceCommitSha": null,
               "VerifiedCommitSha": "c092730a1282fe4bae97c78111b14753f849074d",
@@ -907,7 +1077,8 @@
             "footer_source_evidence": {
               "previous_display": "<p>Source evidence: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/411f2d8c2e5ef3a16644230cedde9ac72f9f81cf\">411f2d8c</a>. Development source reverified against <a href=\"https://github.com/marcjohnston/AngbandOS/commit/c092730a1282fe4bae97c78111b14753f849074d\">c092730</a>. Deployment and live gameplay not tested.</p>",
               "verification_not_advanced": true
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           },
           {
             "id": 2431,
@@ -978,7 +1149,7 @@
           },
           {
             "id": 1952,
-            "modified": "2026-12-28T09:53:15",
+            "modified": "2026-12-28T12:21:17",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1014,11 +1185,12 @@
             "footer_source_evidence": {
               "previous_display": "<p>Source checkpoint for linked mechanics: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/16f40ecd42c45b4df6f82925fbb1f4e6de9a59b7\">16f40ed</a>. Full dependency and live gameplay verification remain outstanding.</p>",
               "verification_not_advanced": true
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           },
           {
             "id": 1893,
-            "modified": "2026-12-28T09:52:49",
+            "modified": "2026-12-28T12:21:21",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1054,11 +1226,12 @@
             "footer_source_evidence": {
               "previous_display": "<p>Source and verified revision: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/2648ea7511b066893ed4ff0a238f29bb95b701e2\">2648ea7</a>.</p>",
               "verification_not_advanced": true
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           },
           {
             "id": 1811,
-            "modified": "2026-12-28T09:52:44",
+            "modified": "2026-12-28T12:21:18",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1094,11 +1267,12 @@
             "footer_source_evidence": {
               "previous_display": "<p>Source checkpoint for the linked mechanics: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/83a85fe410447ffaa4df5f6e9c0b6acdd113562d\">83a85fe</a>. Full dependency and live gameplay verification remain outstanding.</p>",
               "verification_not_advanced": true
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           },
           {
             "id": 1990,
-            "modified": "2026-12-28T09:52:59",
+            "modified": "2026-12-28T12:21:15",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1148,11 +1322,12 @@
             "footer_source_evidence": {
               "previous_display": "<p>Verification checkpoint for linked calculations and message behavior: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/215109c3014452dd17683faf5063d4ce8fed13fc\">215109c3</a>. Full source dependency and live gameplay verification remain outstanding.</p>",
               "verification_not_advanced": true
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           },
           {
             "id": 1988,
-            "modified": "2026-12-28T09:52:54",
+            "modified": "2026-12-28T12:21:17",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1188,11 +1363,12 @@
             "footer_source_evidence": {
               "previous_display": "<p>Source and verification: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/766bdf7d33f82c8303855775b0cb9adc5ace2ea6\">766bdf7d</a>. AngbandOS development source; live gameplay and deployment not tested.</p>",
               "verification_not_advanced": true
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           },
           {
             "id": 1868,
-            "modified": "2026-12-28T09:53:21",
+            "modified": "2026-12-28T12:20:07",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1228,11 +1404,12 @@
             "footer_source_evidence": {
               "previous_display": "<p>Development source inspected: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/411f2d8c2e5ef3a16644230cedde9ac72f9f81cf\">411f2d8c</a>. Deployment and live gameplay not tested.</p>",
               "verification_not_advanced": true
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           },
           {
             "id": 1950,
-            "modified": "2026-12-28T09:53:04",
+            "modified": "2026-12-28T12:21:15",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1268,7 +1445,8 @@
             "footer_source_evidence": {
               "previous_display": "<p>Source and verification: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ff62fc3378ae019e156bef6a639c916eca8f9c7f\">ff62fc33</a>. AngbandOS development source; deployment and live gameplay not tested.</p>",
               "verification_not_advanced": true
-            }
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
           }
         ]
       }
@@ -4215,7 +4393,9 @@
       "Preserve unchanged approved hashes and other article records. If a passage changes, mark pending, retain the previously approved hash and review timestamp for traceability; needs_correction remains blocking until corrected and read back. Detect deleted passages and ambiguous anchors explicitly, never silently drop approval history.",
       "At qa, compare current fingerprints against ledger; present only pending or needs_correction passages for an existing passage review, with direct QA links and explicit scope. If the full article hash changed outside identified passage records, reconcile and register differences or block final approval; do not assume unchanged untracked content is approved.",
       "A good response applies only to explicitly presented passage(s) at the exact re-read hash; record approved_sha256 and reviewed_at. Do not publish when approving an individual passage. After all outstanding passage records are approved, the article is eligible for final article-level approval only after remaining technical and editorial checks pass. An unapproved article still needs explicit final approval; no automatic QA publication or production promotion.",
-      "Dot and foreground assistants use the same ledger, check current dev tip and content blob SHA before writes, and reconcile concurrent edits. Draft counts continue to be derived from live WordPress status, not passage totals. No silence or assistant assessment is user approval."
-    ]
+      "Dot and foreground assistants use the same ledger, check current dev tip and content blob SHA before writes, and reconcile concurrent edits. Draft counts continue to be derived from live WordPress status, not passage totals. No silence or assistant assessment is user approval.",
+      "For footer migration on previously approved articles, retain historical owner approval and passage hashes; record actual readback modified timestamp and migration hashes with verified template hash. New source/related text or materially changed links require reproof; unchanged content moved into template fields is a presentation migration."
+    ],
+    "article_footer_fingerprint": "SHA-256 of UTF-8 compact JSON.stringify([exact raw article body, exact article_references field or null, exact article_sources field or null, exact article_related_articles field or null]). Record as current_body_and_footer_sha256 for shared-footer migration; retain legacy body+references hashes and owner approvals separately. For subsequent proof use this full fingerprint with the existing passage fingerprint contract; compare all field changes separately. Template-only migration is not a new editorial approval and does not advance source verification."
   }
 }
