@@ -752,12 +752,12 @@
       ],
       "published_reconciled_ids": [],
       "editorial_review": {
-        "standard_revision": "ea2fdd626d64376847eb6fb5bde328c2e627420f",
+        "standard_revision": "cea9a2bb372a2214d6ab61b342264cd9d2db37bb",
         "status": "Published articles reopened for requested reproof; revised passages pending owner approval",
         "pages": [
           {
             "id": 1867,
-            "modified": "2026-12-28T09:41:15",
+            "modified": "2026-12-28T09:53:26",
             "source_verification": {
               "SourceCommitSha": null,
               "VerifiedCommitSha": "c092730a1282fe4bae97c78111b14753f849074d",
@@ -785,7 +785,7 @@
               "status": "pending",
               "baseline_article_approval": "approved",
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "bfeeba1b185a19586be64293038e0fe02ce3027b22d68d93a5f698e2e98ced75",
+              "article_revision_sha256": "d4409f1578aae40c97d86e388423ed6f6cd4ec4aa49dbee9265bca902a6d34cd",
               "baseline_article_sha256": "fcf5d80d3c2e988a6b6afaa577763968d144ab89511a47260218471518988230",
               "passages": [
                 {
@@ -871,14 +871,14 @@
                   "heading": "Sources",
                   "anchor": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:15",
-                  "revision_sha256": "292315314f827c4b3953dd5010260d17d5a6d5d8a60e84fb4d083416e80300b7",
+                  "modified_site": "2026-12-28T09:53:26",
+                  "revision_sha256": "d4a67a6ac1bd2eda3879f4f8b0e2d6bfd7fb5c70c80cb281dd87dd6b193a4f79",
                   "approved_sha256": null,
                   "reviewed_at": null,
-                  "baseline_sha256": "d2bbefcb7a34d9088660ad16782dd4da071cf3033c39bf490e1014e3d75a61cb"
+                  "baseline_sha256": "292315314f827c4b3953dd5010260d17d5a6d5d8a60e84fb4d083416e80300b7"
                 },
                 {
                   "passage_id": "1867:related-articles",
@@ -896,8 +896,8 @@
               ],
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "bfeeba1b185a19586be64293038e0fe02ce3027b22d68d93a5f698e2e98ced75",
-                "modified_site": "2026-12-28T09:41:15",
+                "article_revision_sha256": "d4409f1578aae40c97d86e388423ed6f6cd4ec4aa49dbee9265bca902a6d34cd",
+                "modified_site": "2026-12-28T09:53:26",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/"
               }
             },
@@ -908,7 +908,7 @@
           },
           {
             "id": 2431,
-            "modified": "2026-12-28T09:41:38",
+            "modified": "2026-12-28T09:53:09",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
@@ -920,12 +920,12 @@
                   "approved_sha256": null,
                   "reviewed_at": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:38",
-                  "revision_sha256": "23683ed9b0dc3903a0b8a2b1f2c9da5a2451c1ee8b7b5ba6dc552502a6acc735",
-                  "baseline_sha256": "fa8a7d0859c3992ebf2860c98c687f1da6d3a246252915eb2f7705122804ccaf"
+                  "modified_site": "2026-12-28T09:53:09",
+                  "revision_sha256": "81e06b4ab9be5ffbcd5838e4c987395cf6492b8a4e702d25b79b9f7f38171499",
+                  "baseline_sha256": "23683ed9b0dc3903a0b8a2b1f2c9da5a2451c1ee8b7b5ba6dc552502a6acc735"
                 },
                 {
                   "passage_id": "2431:references",
@@ -943,12 +943,12 @@
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "b636b143b2499b47f758aa8f6345d4891cdfceeff423d0b1ccb13ac76fbe7b6a",
+              "article_revision_sha256": "8fcb9207f028b1166634be0ae1816e3e420af04d5d7ffe0c10dd0a4c846f110e",
               "baseline_article_sha256": "1d90c42d816b947cfbee7ec15f5db8b4349b872442ff1e7e21914dbca5161b72",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "b636b143b2499b47f758aa8f6345d4891cdfceeff423d0b1ccb13ac76fbe7b6a",
-                "modified_site": "2026-12-28T09:41:38",
+                "article_revision_sha256": "8fcb9207f028b1166634be0ae1816e3e420af04d5d7ffe0c10dd0a4c846f110e",
+                "modified_site": "2026-12-28T09:53:09",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
                 "note": "References are numbered body blocks pending migration to article_references; draft remains unapproved."
               }
@@ -960,7 +960,7 @@
           },
           {
             "id": 1952,
-            "modified": "2026-12-28T09:41:35",
+            "modified": "2026-12-28T09:53:15",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
@@ -972,21 +972,21 @@
                   "approved_sha256": null,
                   "reviewed_at": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/scent/",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:35",
-                  "revision_sha256": "ec1cf046a4ed4ffa620993332ca7a9249d3a12576310f2d126e354e7270c9fc7",
-                  "baseline_sha256": "c9b73b1f70c7a1f58fcea36b3b54e220266395aeb5a21e266e438df748a068bc"
+                  "modified_site": "2026-12-28T09:53:15",
+                  "revision_sha256": "34656a62c6c8f0f707e9bb247163227bb134f04196cb96189fb812682c91b572",
+                  "baseline_sha256": "ec1cf046a4ed4ffa620993332ca7a9249d3a12576310f2d126e354e7270c9fc7"
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "1f2f0866983112a3fa932209d4a5757d36af595c51a99968a669ab1d2d72e0e2",
+              "article_revision_sha256": "dfdeecc27974760554c0eb53f1ccdfd13c7ee8283f6bafcf899f08f39ef28fa9",
               "baseline_article_sha256": "2ad2ec85d8f7dfd2ab938471ae0be550ade087d88425e5e251a428e1998577a6",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "1f2f0866983112a3fa932209d4a5757d36af595c51a99968a669ab1d2d72e0e2",
-                "modified_site": "2026-12-28T09:41:35",
+                "article_revision_sha256": "dfdeecc27974760554c0eb53f1ccdfd13c7ee8283f6bafcf899f08f39ef28fa9",
+                "modified_site": "2026-12-28T09:53:15",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/scent/"
               }
             },
@@ -997,7 +997,7 @@
           },
           {
             "id": 1893,
-            "modified": "2026-12-28T09:41:19",
+            "modified": "2026-12-28T09:52:49",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
@@ -1009,21 +1009,21 @@
                   "approved_sha256": null,
                   "reviewed_at": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:19",
-                  "revision_sha256": "87d417d31fd48e50473affc7837a1888e797760c0cf4da7c214ba3f6401ebac3",
-                  "baseline_sha256": "d40301a7f8e9fce0e201fafeb68dfb5a7354e6a4cff9c363dd6f0681dbe8caaa"
+                  "modified_site": "2026-12-28T09:52:49",
+                  "revision_sha256": "201ac21a44b6536bef382815bd2f58e95844cfaa81f86a41b324ae788e55c18c",
+                  "baseline_sha256": "87d417d31fd48e50473affc7837a1888e797760c0cf4da7c214ba3f6401ebac3"
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "f3205fb6b7990fde89a0b9f433cc4e36020089788ac9bb3b722597d104a225f0",
+              "article_revision_sha256": "656e5d090c08b7ff6e1617ba11ff0746e7e32f93444f28874713914c54263633",
               "baseline_article_sha256": "805dbce0f364be7ebe6d178e8e512088e8d49d38a2cf818bc47ba452a00f337f",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "f3205fb6b7990fde89a0b9f433cc4e36020089788ac9bb3b722597d104a225f0",
-                "modified_site": "2026-12-28T09:41:19",
+                "article_revision_sha256": "656e5d090c08b7ff6e1617ba11ff0746e7e32f93444f28874713914c54263633",
+                "modified_site": "2026-12-28T09:52:49",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/"
               }
             },
@@ -1034,7 +1034,7 @@
           },
           {
             "id": 1811,
-            "modified": "2026-12-28T09:41:30",
+            "modified": "2026-12-28T09:52:44",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
@@ -1046,21 +1046,21 @@
                   "approved_sha256": null,
                   "reviewed_at": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/hunger-and-food/",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:30",
-                  "revision_sha256": "652c4a4265f6834e42db60b5b584e323312f1059c8c73ac4b45bc0c748b3cf41",
-                  "baseline_sha256": "c8526d813ffbb589f2eebb7985b2a817530fda6de55130ec59d3c046495fa89b"
+                  "modified_site": "2026-12-28T09:52:44",
+                  "revision_sha256": "640d9b3e863e43e1b2754cc1bd44e15228ef3eabd462d168f1aa459022e36605",
+                  "baseline_sha256": "652c4a4265f6834e42db60b5b584e323312f1059c8c73ac4b45bc0c748b3cf41"
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "3f6ec0553c3643e0ca80094083aa434524cf6d474e478ac62d4a2af663e54e3a",
+              "article_revision_sha256": "f6bbbabfef15c0575291a010686f7546935ed5a31418229ad3dac00d64a5b986",
               "baseline_article_sha256": "e3faf67e6729322fac6ea926ae1f1bcbe2b8b857d5023b7b1044d58e9836a399",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "3f6ec0553c3643e0ca80094083aa434524cf6d474e478ac62d4a2af663e54e3a",
-                "modified_site": "2026-12-28T09:41:30",
+                "article_revision_sha256": "f6bbbabfef15c0575291a010686f7546935ed5a31418229ad3dac00d64a5b986",
+                "modified_site": "2026-12-28T09:52:44",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/hunger-and-food/"
               }
             },
@@ -1071,7 +1071,7 @@
           },
           {
             "id": 1990,
-            "modified": "2026-12-28T09:41:15",
+            "modified": "2026-12-28T09:52:59",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
@@ -1083,12 +1083,12 @@
                   "approved_sha256": null,
                   "reviewed_at": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:15",
-                  "revision_sha256": "ca865b94b80948c783bed1938ec59a5f58d4756a14a6710b334bf012c5f00264",
-                  "baseline_sha256": "4475d626888a7eb05710ed8b56d65e6224c9cc1617fd7dafab826e57de340e02"
+                  "modified_site": "2026-12-28T09:52:59",
+                  "revision_sha256": "9eef477f7a811ea9f2176c39fa7b2453bd03f63281a5d832d0fdd2b12c4e5410",
+                  "baseline_sha256": "ca865b94b80948c783bed1938ec59a5f58d4756a14a6710b334bf012c5f00264"
                 },
                 {
                   "passage_id": "1990:related-articles",
@@ -1106,12 +1106,12 @@
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "53979f75b67ba13e93b0cf801fc4c7db5515b6f5fa36fe4b2acef250d5e92766",
+              "article_revision_sha256": "a0f1669051112d0a5a0112ef48dff81cd39e42794775b24f1a8f2fd1063fb1a1",
               "baseline_article_sha256": "546b1fd1f264f673a054f1e30af308361f3c7603b73df360ebceafead9e60463",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "53979f75b67ba13e93b0cf801fc4c7db5515b6f5fa36fe4b2acef250d5e92766",
-                "modified_site": "2026-12-28T09:41:15",
+                "article_revision_sha256": "a0f1669051112d0a5a0112ef48dff81cd39e42794775b24f1a8f2fd1063fb1a1",
+                "modified_site": "2026-12-28T09:52:59",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/"
               }
             },
@@ -1122,7 +1122,7 @@
           },
           {
             "id": 1988,
-            "modified": "2026-12-28T09:41:10",
+            "modified": "2026-12-28T09:52:54",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
@@ -1134,21 +1134,21 @@
                   "approved_sha256": null,
                   "reviewed_at": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:10",
-                  "revision_sha256": "ec24ccbfddeecb6aef8665e712df1f78c4389aac9abafc05f18367833759e7fb",
-                  "baseline_sha256": "656a4e5ea17d705f8ec7494dc1416bf81d5c4f38d963ef9cc80b5b75fca4c7df"
+                  "modified_site": "2026-12-28T09:52:54",
+                  "revision_sha256": "b8caa35b8465e7d72f1c834fbbf82bf8dff3390e278a5f6f900f9fd8822c522f",
+                  "baseline_sha256": "ec24ccbfddeecb6aef8665e712df1f78c4389aac9abafc05f18367833759e7fb"
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "4434be000a572e87d69824fde12ddc4fcfd06b34b22d1e56a6bcfa25d180e7d8",
+              "article_revision_sha256": "05a99a5762528e2ebc103033c19444f5093ec8830c8a4656f4ba1143840947e1",
               "baseline_article_sha256": "6c09165c31269cf6bfb500f80ae025c9286171cc754daab5bfd55508993aff58",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "4434be000a572e87d69824fde12ddc4fcfd06b34b22d1e56a6bcfa25d180e7d8",
-                "modified_site": "2026-12-28T09:41:10",
+                "article_revision_sha256": "05a99a5762528e2ebc103033c19444f5093ec8830c8a4656f4ba1143840947e1",
+                "modified_site": "2026-12-28T09:52:54",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/"
               }
             },
@@ -1159,7 +1159,7 @@
           },
           {
             "id": 1868,
-            "modified": "2026-12-28T09:41:11",
+            "modified": "2026-12-28T09:53:21",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
@@ -1171,21 +1171,21 @@
                   "approved_sha256": null,
                   "reviewed_at": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/movement/",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:11",
-                  "revision_sha256": "c001310f1dc11f9713c0a70b407ac50fe93b27eec013dccf28f921327e5fa78c",
-                  "baseline_sha256": "d7273aacd13a3a7736cf64abf1b936d273492c3554557a99111305a38e863e34"
+                  "modified_site": "2026-12-28T09:53:21",
+                  "revision_sha256": "5e97f3c2fc9e61744f8cd3854f545923461577e017d2f932d0e198c6ce63534b",
+                  "baseline_sha256": "c001310f1dc11f9713c0a70b407ac50fe93b27eec013dccf28f921327e5fa78c"
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "6ef45f50259d7e34081e584d7689459f624981ff1204c2ee2e7e5bbdf2e188e4",
+              "article_revision_sha256": "85ecc0d7330280dc9cdcaaef865b0afa24d6dde6506999bc85564e4cdbc4d034",
               "baseline_article_sha256": "125bf388c189e88d71e91e2671a0cb3cd73582857689062216956c45bbc132ef",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "6ef45f50259d7e34081e584d7689459f624981ff1204c2ee2e7e5bbdf2e188e4",
-                "modified_site": "2026-12-28T09:41:11",
+                "article_revision_sha256": "85ecc0d7330280dc9cdcaaef865b0afa24d6dde6506999bc85564e4cdbc4d034",
+                "modified_site": "2026-12-28T09:53:21",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/movement/"
               }
             },
@@ -1196,7 +1196,7 @@
           },
           {
             "id": 1950,
-            "modified": "2026-12-28T09:41:24",
+            "modified": "2026-12-28T09:53:04",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
@@ -1208,21 +1208,21 @@
                   "approved_sha256": null,
                   "reviewed_at": null,
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/line-of-sight/",
-                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable.",
+                  "reason": "Standardize footer order, compact source links, linked commit evidence, dot-separated related articles or numbered references as applicable. Entire source evidence sentence is underlined and linked to the commit.",
                   "change_type": "revised_passage",
                   "status": "pending",
-                  "modified_site": "2026-12-28T09:41:24",
-                  "revision_sha256": "f1ffe216b2160a4b71205c69825b701d544ed47a36e18d44c1d5fc6a24a9e93b",
-                  "baseline_sha256": "2f5ea9c401254e1bb472841821992ebaededa839f4d2e08f6c9a8d9465863c6c"
+                  "modified_site": "2026-12-28T09:53:04",
+                  "revision_sha256": "e8c69105abadbd65da8a97248bfdfcf3e034386790b0e3a3adae2aa76d1477a9",
+                  "baseline_sha256": "f1ffe216b2160a4b71205c69825b701d544ed47a36e18d44c1d5fc6a24a9e93b"
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "60131f43325c465ac0105a3d7d599473b82a5c2f4f601d847782e3ad4a53a428",
+              "article_revision_sha256": "0e0c59aaff2a67a9de1da534b4a83832e6ffbdeb48656412ea7d47e061dce7a6",
               "baseline_article_sha256": "e0650be832329b916cc971097923bb59e7e6bd923a352533a036a9d303cd877b",
               "footer_reproof": {
                 "status": "pending",
-                "article_revision_sha256": "60131f43325c465ac0105a3d7d599473b82a5c2f4f601d847782e3ad4a53a428",
-                "modified_site": "2026-12-28T09:41:24",
+                "article_revision_sha256": "0e0c59aaff2a67a9de1da534b4a83832e6ffbdeb48656412ea7d47e061dce7a6",
+                "modified_site": "2026-12-28T09:53:04",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/line-of-sight/"
               }
             },
