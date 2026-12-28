@@ -40160,10 +40160,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Isolated three-quarter view medieval fantasy magic shop, tall narrow stone-and-timber storefront with curving ornate gabled roof, carved crescent-moon sign with no words, display window showing a few rings on stands and carved wooden wands and staffs, ornamental woodwork and small threshold only."
       }
+    },
+    {
+      "title": "Weapon Smiths",
+      "page_id": 6352,
+      "media_id": 10169,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-weapon-smiths.png",
+      "master_commit": "88d1605957617926bc5d9832a0677e22ad35a217",
+      "master_sha256": "0657adeb8d4836aa6810131f97a1e48f47358c917dc0c4188f52f65c7679ab9d",
+      "master_blob": "2db4b62a5f3396f6b14384c430f149b3ba4a8ee9",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1819 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: Isolated three-quarter view medieval smith's shop with a broad stone chimney, timbered gable, a sheltered display of traditional fantasy swords, spears and axes in a rack, small anvil sign with no text, solid stone foundations, small threshold only."
+      }
+    },
+    {
+      "title": "Swords",
+      "page_id": 2663,
+      "media_id": 10170,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-swords.png",
+      "master_commit": "88d1605957617926bc5d9832a0677e22ad35a217",
+      "master_sha256": "60d3f6d05ea6627ad978be7ff52321041cdb851aaeba25a518abf12d1ccbf21c",
+      "master_blob": "fd251d7b4e27baa2d97b7106dcf26d92577d2320",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Removed 7181 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An arranged museum-style study of three different traditional fantasy swords, one curved broad blade, one straight longsword, one short sword, all full-length, neatly arranged diagonally in a visually coherent cluster; entirely isolated objects, no display stand."
+      }
+    },
+    {
+      "title": "Bastard Sword",
+      "page_id": 2982,
+      "media_id": 10171,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-bastard-sword.png",
+      "master_commit": "88d1605957617926bc5d9832a0677e22ad35a217",
+      "master_sha256": "af05762f704576d28f15bbf79cd1c8af9217f7851cae9245118e199825049147",
+      "master_blob": "c93c5acc25658ae1d5f2e5454b7b3a2eaee77bf5",
+      "width": 1281,
+      "height": 1299,
+      "alpha": "Removed 587 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length traditional medieval hand-and-a-half sword, broad straight double-edged blade, long wrapped grip and restrained crossguard, diagonal display, museum-style still life."
+      }
+    },
+    {
+      "title": "Blade of Chaos",
+      "page_id": 2980,
+      "media_id": 10172,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-blade-of-chaos.png",
+      "master_commit": "88d1605957617926bc5d9832a0677e22ad35a217",
+      "master_sha256": "86145619e5462acf1494a87d3dc291db36bb414382df135cdfdb3515626f0747",
+      "master_blob": "3bdb9a9c85bac448816ba80f2df5c718e4d44d65",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1083 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One fanciful full-length fantasy Blade of Chaos, distinctive asymmetric flowing decorative outline and imaginative twisted ornamental crossguard, detailed ancient workmanship, diagonal display as an inert fantasy museum artifact. No glow or color."
+      }
+    },
+    {
+      "title": "Broad Sword",
+      "page_id": 2976,
+      "media_id": 10174,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-broad-sword.png",
+      "master_commit": "88d1605957617926bc5d9832a0677e22ad35a217",
+      "master_sha256": "2fc07fd7eeec681a2a8f4fb4bda7336ff0236b9f0800919e242b3d40e3ae9d6c",
+      "master_blob": "15410d79ff0ceb4088a9665885df0676b86ae712",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 901 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length medieval heavy single-edged broad sword, sturdy leather-wrapped grip and simple substantial crossguard, diagonal museum-object display."
+      }
+    },
+    {
+      "title": "Cutlass",
+      "page_id": 2971,
+      "media_id": 10175,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cutlass.png",
+      "master_commit": "88d1605957617926bc5d9832a0677e22ad35a217",
+      "master_sha256": "2fc6fac1a77c0cb3760ce8918fbd8a034bfc97a69c7bd1f7b96351b78b82662d",
+      "master_blob": "608df8fa19318cc9c43f0e088b6a351dd0d730f3",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 481 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: One full-length traditional maritime cutlass, broad relatively short slightly curved single-edged blade and rounded guard, simple wrapped hilt, diagonal museum-object display."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Stores #1804: Weapon Smiths #6352. Complete and reconcile Stores; then Swords #2663 in live alphabetical regular/fixed artifact order. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Swords #2663: Dagger #2969, Executioner's Sword #2981, Katana #2978, Long Sword #2977, Main Gauche #2970, Rapier #2974, Scimitar #2972, Short Sword #2973, Tulwar #2975, Zweihander #2979, Bastard Sword ‘Calris’ #4853, Bastard Sword of Éowyn #4856. Overview and first four ordinary swords installed. Continue live regular/fixed artifact groups in alphabetical order. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -40251,17 +40365,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T04:33:13.314Z",
+    "verified_at": "2026-12-28T05:03:37.104Z",
     "pages": [
-      6348,
-      6355,
-      6350,
-      6349,
-      6358,
-      6356
+      6352,
+      2663,
+      2982,
+      2980,
+      2976,
+      2971
     ],
-    "art_commit": "0a5a2de6e754cb46e9e868715461de2126c5b498",
-    "pinned_standards_commit": "f0c1aee7a147626d1ebe2b52e8e5358bfa3270f9",
+    "art_commit": "88d1605957617926bc5d9832a0677e22ad35a217",
+    "pinned_standards_commit": "36c73dc351ff098c94941e93564ab767ff7f568e",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -40642,6 +40756,16 @@
     "toc_links_verified": 25
   },
   "category_reconciliation": {
+    "1804": {
+      "title": "Stores",
+      "checked_at": "2026-12-28T05:03:37.102Z",
+      "overview_media": 10156,
+      "details": 8,
+      "verified": 8,
+      "holds": [],
+      "mismatches": [],
+      "all_detail_links_verified": true
+    },
     "1863": {
       "title": "Staffs",
       "checked_at": "2026-12-28T04:04:28.242Z",
