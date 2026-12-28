@@ -710,11 +710,6 @@
       "legacy_published_ids": [],
       "explicit_approvals": [
         {
-          "id": 1893,
-          "modified_site": "2026-12-27T23:37:04",
-          "status": "publish"
-        },
-        {
           "id": 1952,
           "modified_site": "2026-12-27T23:58:48",
           "status": "publish"
@@ -747,6 +742,11 @@
         {
           "id": 1811,
           "modified_site": "2026-12-28T00:08:07",
+          "status": "publish"
+        },
+        {
+          "id": 1893,
+          "modified_site": "2026-12-28T00:10:12",
           "status": "publish"
         }
       ],
