@@ -42213,10 +42213,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Broad rectangular symmetrical underground vault, four mirrored tapered labyrinth sections around a central narrow dividing hall, angular sloping partition walls and a small central treasury. Top-oblique cutaway."
       }
+    },
+    {
+      "title": "Mirrored script \"B\"s",
+      "page_id": 6488,
+      "media_id": 10276,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-mirrored-script-b-s.png",
+      "master_commit": "0fc56d6dc572dc853cc612130a1d1dc45f0005a7",
+      "master_sha256": "4886aa8ff4da7fe3755ea45827dbcbd3216308b6ef33fa203d6a7e0f0c902ccd",
+      "master_blob": "c721ef5a3acbfa3b0e4370049357dbd80e8e586b",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1979 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Architectural cutaway of a symmetrical underground vault shaped like two mirrored pairs of curved lobes, each side consisting of rounded double-loop stone walls, linked by a narrow vertical central stone corridor. No literal letters."
+      }
+    },
+    {
+      "title": "Mortuary temple of Set",
+      "page_id": 6491,
+      "media_id": 10277,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-mortuary-temple-of-set.png",
+      "master_commit": "0fc56d6dc572dc853cc612130a1d1dc45f0005a7",
+      "master_sha256": "1c73ae19cc4eb5cb872d5b334cbf7ad66b4d8fe36ff3696a71f57b77198f97fc",
+      "master_blob": "6ba03a32216d439b6accd1d5453fc0eca1127f77",
+      "width": 1788,
+      "height": 933,
+      "alpha": "Removed 165 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Architectural cutaway of a rectangular ancient Egyptian-inspired mortuary temple deep underground, rows of small stone crypt chambers, narrow corridors and a central shrine with restrained reliefs and tall columns. No bodies or characters, no text."
+      }
+    },
+    {
+      "title": "Octagon1",
+      "page_id": 6386,
+      "media_id": 10278,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-octagon1.png",
+      "master_commit": "0fc56d6dc572dc853cc612130a1d1dc45f0005a7",
+      "master_sha256": "b1a58ae3462dd63daa9f1d6a202d58b41ce86847791f4841dce0b7d099245ee9",
+      "master_blob": "9554c8dd49b075c77d65a086c9cc5692b10bfaa7",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 1536 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Isometric architectural cutaway of a compact chamfered rectangular octagonal stone enclosure, a broad perimeter corridor, a central fortified square chamber and short side rooms on four sides. Rough stone."
+      }
+    },
+    {
+      "title": "Octagon2",
+      "page_id": 6387,
+      "media_id": 10279,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-octagon2.png",
+      "master_commit": "0fc56d6dc572dc853cc612130a1d1dc45f0005a7",
+      "master_sha256": "26ecbc9d23ae1bc0e699ce3c0ef9952a09d80421339befa8ccb8da1f73c27875",
+      "master_blob": "d79b3e1107c5355e2a8e09acff10e3a92a59fa8e",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 442 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Distinct isometric cutaway of a short wide octagonal enclosure with three closely packed rectangular central chambers and small paired side rooms, angular walls and a surrounding narrow walkway."
+      }
+    },
+    {
+      "title": "Orb",
+      "page_id": 6434,
+      "media_id": 10280,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-orb.png",
+      "master_commit": "0fc56d6dc572dc853cc612130a1d1dc45f0005a7",
+      "master_sha256": "f30a789fa8ca79f26edfc4e8c60924b7e489ea2a7090397cf82ee59cfa840b64",
+      "master_blob": "c980ade1fdbd91f7a0581765a7f18b194fc4eb1f",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 564 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Round subterranean vaulted structure cutaway, circular outer wall, dense symmetrical radial labyrinth segments, a narrow cross-axis through central circular treasury. Stone masonry, no lettering."
+      }
+    },
+    {
+      "title": "Orc Town -ES-",
+      "page_id": 6484,
+      "media_id": 10281,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-vault-orc-town-es.png",
+      "master_commit": "0fc56d6dc572dc853cc612130a1d1dc45f0005a7",
+      "master_sha256": "f7ffc4b0519995c2009cd58b92d57cb0b787f6795dddc77d6723bd25f3ccfb48",
+      "master_blob": "4dc16ac4e56df69f35c6d2f1fe023bda942b24cc",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 539 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment. Artistic interpretations of source layouts, not literal maps; exact ASCII layouts remain in the articles.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog featured illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire vignette isolated on genuine transparent background, no paper outside the depicted scene, matte, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues. Clear margins, readable at 220px. This is an evocative artistic architectural concept, not a literal game layout; no map grid, no labels. Subject: Conceptual architectural vignette of a rough underground orc settlement, winding passages between makeshift stone and timber dwellings, rough market stalls, small enclosed rooms, abandoned barrels and sacks. No figures, no combat."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Vaults #4191 overview and 53 of 96 details verified. Next in TOC order: Mirrored script \"B\"s #6488, Mortuary temple of Set #6491, Octagon1 #6386, Octagon2 #6387, Orb #6434, Orc Town -ES- #6484. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
+  "next_in_order": "Vaults #4191 overview and 59 of 96 details verified. Next in TOC order: Orc-hold #6461, Pac-Man #6414, Pigeonholed #6406, Planet X #6390, Rock-Hard #6397, Rooms #6399. Featured art is an artistic vignette inspired by source layout, never a literal map (the exact ASCII layout remains in page); use alt text explicitly indicating artistic interpretation. Continue in live TOC order. Preserve holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -42304,17 +42418,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T13:06:07.248Z",
+    "verified_at": "2026-12-28T13:37:09.009Z",
     "pages": [
-      6480,
-      6473,
-      6462,
-      6431,
-      6396,
-      6424
+      6488,
+      6491,
+      6386,
+      6387,
+      6434,
+      6484
     ],
-    "art_commit": "c20e5575856e67ffb3f2aefb23001fcce0762e39",
-    "pinned_standards_commit": "506dbf8fec2a06f90c190f403c131fbe3ea9d2ae",
+    "art_commit": "0fc56d6dc572dc853cc612130a1d1dc45f0005a7",
+    "pinned_standards_commit": "43374cb4075e61d1d4845ef8c279c89868c97bdf",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
