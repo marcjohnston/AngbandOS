@@ -40616,10 +40616,86 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An original fantasy cutlass named Gondricam, richly decorated gently curved chopping blade, curved protective basket guard with seashell and wave-inspired relief, sturdy grip, compact pommel, isolated museum object."
       }
+    },
+    {
+      "title": "Dagger ‘Belangil’",
+      "page_id": 4837,
+      "media_id": 10201,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dagger-belangil.png",
+      "master_commit": "efac6221421181649b3e56af6e3a6bb275cabac1",
+      "master_sha256": "667b32a4a4593e677c554dd1a10ea4f3a073a269182b15271281c197d2a554fa",
+      "master_blob": "e4d7691af68e7210c9ed3f79b40ff83813e29b7f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Removed 610 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy dagger with a blade etched in delicate frost-like geometrical patterns and a naturally shaped elk-antler hilt with fine carvings, icy crystalline pattern restricted to the solid surface, no glow or particles, diagonal isolated artifact."
+      }
+    },
+    {
+      "title": "Dagger ‘Dethanc’",
+      "page_id": 4835,
+      "media_id": 10202,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dagger-dethanc.png",
+      "master_commit": "efac6221421181649b3e56af6e3a6bb275cabac1",
+      "master_sha256": "432d51456bc675552ffe9752c83c182c816146be9831c96cfcdfd595823b6cf7",
+      "master_blob": "b155f22480fd390a529509eafa70af6768203132",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 502 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornamental fantasy dagger with bold angular lightning-inspired engravings arranged along the solid blade and a distinctive jagged metallic guard, faceted oval pommel, no sparks or glow outside its silhouette, diagonal isolated museum artifact."
+      }
+    },
+    {
+      "title": "Dagger ‘Narthanc’",
+      "page_id": 4833,
+      "media_id": 10203,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dagger-narthanc.png",
+      "master_commit": "efac6221421181649b3e56af6e3a6bb275cabac1",
+      "master_sha256": "e5636300bc9e01999a20b6dd0212cd9e3777555eb829d0e9ebb4bc1d869fbd7b",
+      "master_blob": "e4895af79790cf6675cfadd152cccd7ac7317a47",
+      "width": 760,
+      "height": 2208,
+      "alpha": "Removed 3826 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy dagger with an imaginative flame-shaped solid metal blade, sinuous flame-like etched lines on the blade, fire-inspired abstract decorative guard and ornate cylindrical grip, no actual fire or glow, full-length isolated artifact."
+      }
+    },
+    {
+      "title": "Dagger ‘Nimthanc’",
+      "page_id": 4836,
+      "media_id": 10204,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dagger-nimthanc.png",
+      "master_commit": "efac6221421181649b3e56af6e3a6bb275cabac1",
+      "master_sha256": "280ecc8c0c7b6cbaed8e64cdda52b9ef2ba77852c1a0e4a0d8fd587ef714b6cc",
+      "master_blob": "0089991903d4a57681b2500a3e3514ea06681396",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 13353 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A fantasy dagger with a sharply tapered faceted crystalline blade resembling a long icicle, ornate small snowflake-like guard carved in metal, wrapped grip, no snow or haze beyond the object, diagonal isolated artifact."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Swords #2663: Dagger ‘Angrist’ #4832, Dagger ‘Belangil’ #4837, Dagger ‘Dethanc’ #4835, Dagger ‘Narthanc’ #4833, Dagger ‘Nimthanc’ #4836, Dagger of Rilia #4834, Executioner's Sword ‘Crisdurian’ #4860, Katana ‘Aglarang’ #4855, Long Sword ‘Andúril’ #4848, Long Sword ‘Anguirel’ #4847, Long Sword ‘Elvagil’ #4851, Long Sword ‘Ringil’ #4843. Overview, all 14 ordinary swords and first 8 fixed artifacts installed. Continue live fixed artifact group alphabetically. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Swords #2663: Executioner's Sword ‘Crisdurian’ #4860, Katana ‘Aglarang’ #4855, Long Sword ‘Andúril’ #4848, Long Sword ‘Anguirel’ #4847, Long Sword ‘Elvagil’ #4851, Long Sword ‘Ringil’ #4843, Main Gauche of Azaghâl #4839, Main Gauche of Maedhros #4841, Rapier ‘Careth Asdriag’ #4838, Rapier ‘Forasgil’ #4840, Scimitar ‘Haradekket’ #4844, Short Sword ‘Dagmor’ #4845. Overview, all 14 ordinary swords, and 12 fixed artifacts installed; two fixed daggers on generation hold (Angrist and Rilia). Continue live fixed artifact group alphabetically. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -40707,17 +40783,15 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T06:33:09.349Z",
+    "verified_at": "2026-12-28T07:01:19.330Z",
     "pages": [
-      4858,
-      4852,
-      4850,
-      4849,
-      4854,
-      4846
+      4837,
+      4835,
+      4833,
+      4836
     ],
-    "art_commit": "964f094e178b50d7d634a388652851661cd8ec3a",
-    "pinned_standards_commit": "9127b16dd30394b43f35a9795bc1a95e0160a52b",
+    "art_commit": "efac6221421181649b3e56af6e3a6bb275cabac1",
+    "pinned_standards_commit": "19b32a3456c55ecb81c03a22537a45a50e36be6a",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
@@ -40762,6 +40836,16 @@
       "title": "Rod of Restoration",
       "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
       "last_checked": "2026-12-27T06:02:15.465Z"
+    },
+    "4832": {
+      "title": "Dagger ‘Angrist’",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-28T07:01:19.328Z"
+    },
+    "4834": {
+      "title": "Dagger of Rilia",
+      "reason": "Built-in image generation rejected the request; no master or featured media assigned. Do not retry or use a different generator; continue independent entries.",
+      "last_checked": "2026-12-28T07:01:19.328Z"
     },
     "4933": {
       "title": "Lochaber Axe",
