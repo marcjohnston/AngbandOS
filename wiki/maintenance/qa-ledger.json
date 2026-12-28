@@ -92,7 +92,7 @@
       "footer_compliance_reproof": {
         "date": "2026-12-28",
         "scope": "Presentation-only compliance reproof of user-designated approved scope; preserve earlier editorial approvals; no new approval or publication. Ego Items included for pending reproof.",
-        "status": "awaiting_owner_reproof",
+        "status": "approved",
         "template_content_hash": "a482c6ddef3c",
         "navigation_part_content_hash": "4d380d7ea842",
         "rendered_desktop_verified": true,
@@ -107,7 +107,12 @@
             "current_body_and_footer_sha256": "a5b70b2465e06564a8b8d7aef5887765f6fd65d9ea8d5b0e3aad4fad1715fb56",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1561,
@@ -118,7 +123,12 @@
             "current_body_and_footer_sha256": "befaacc238b21af69b84cc6e80731186a4d8fa0b4e7edb9faaa149109de3738c",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter6/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter6/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1564,
@@ -129,7 +139,12 @@
             "current_body_and_footer_sha256": "bac0ef62cb57f29b914af5b5c1c9cd1342c114ec7e6a5509a2a3d91533239c51",
             "body_migrated": true,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter5/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter5/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1563,
@@ -140,7 +155,12 @@
             "current_body_and_footer_sha256": "fcba2a316a69487e124bd6e51e0fc88cc3d4ae025d25865e683973dc197b3e99",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter4/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter4/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1593,
@@ -151,7 +171,12 @@
             "current_body_and_footer_sha256": "68fc54f418298238072b31ec290cc61cbf06e26e05144f162cd669a098aeb2d3",
             "body_migrated": true,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter3/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter3/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1565,
@@ -162,7 +187,12 @@
             "current_body_and_footer_sha256": "66f50e4a2f82235a2e61f53fb842b089597180e6b336c1cae1c184f0de3c54c6",
             "body_migrated": true,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter2/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter2/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1562,
@@ -173,7 +203,12 @@
             "current_body_and_footer_sha256": "7a138e017a5fa2ab228865d6e06152bb8dae356042edfb552cd5f033ecc3dc94",
             "body_migrated": true,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter1/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/getting-started/chapter1/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           }
         ]
       }
@@ -792,7 +827,7 @@
       "footer_compliance_reproof": {
         "date": "2026-12-28",
         "scope": "Presentation-only compliance reproof of user-designated approved scope; preserve earlier editorial approvals; no new approval or publication. Ego Items included for pending reproof.",
-        "status": "awaiting_owner_reproof",
+        "status": "approved_published_scope_drafts_pending",
         "template_content_hash": "a482c6ddef3c",
         "navigation_part_content_hash": "4d380d7ea842",
         "rendered_desktop_verified": true,
@@ -807,7 +842,12 @@
             "current_body_and_footer_sha256": "e547cda80a1b046a8aed0bb905b2871b7ace25476401ac8fb76a8dc1cc5b2719",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1645,
@@ -820,7 +860,12 @@
             "fields_migrated": [
               "article_related_articles"
             ],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter3/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter3/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 9688,
@@ -831,7 +876,12 @@
             "current_body_and_footer_sha256": "1df9a1db0c693b7ed9f8c7da19ab3471a2e002cb4ffce130d9609fcb84824fa8",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter13/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter13/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 9639,
@@ -894,7 +944,12 @@
             "fields_migrated": [
               "article_related_articles"
             ],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter2/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter2/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 9177,
@@ -905,7 +960,12 @@
             "current_body_and_footer_sha256": "85a907249e3641d24aaface443d449414cb62616d4af4ca7b106ec41f2ad7c80",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter11/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter11/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 9055,
@@ -916,7 +976,12 @@
             "current_body_and_footer_sha256": "1de3859e0b7a7d37ddaac43b6cf86e112e1734d9b0dca21d8ac665028d82970d",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter8/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter8/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           }
         ]
       }
@@ -1672,7 +1737,7 @@
       "footer_compliance_reproof": {
         "date": "2026-12-28",
         "scope": "Presentation-only compliance reproof of user-designated approved scope; preserve earlier editorial approvals; no new approval or publication. Ego Items included for pending reproof.",
-        "status": "awaiting_owner_reproof",
+        "status": "approved_published_scope_drafts_pending",
         "template_content_hash": "a482c6ddef3c",
         "navigation_part_content_hash": "4d380d7ea842",
         "rendered_desktop_verified": true,
@@ -1701,7 +1766,12 @@
             "current_body_and_footer_sha256": "54e3cd23f28f028c88b01175796bbb15e9ebeb32ce35680f6020b2b7ea8eb175",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/scent/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/scent/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1893,
@@ -1712,7 +1782,12 @@
             "current_body_and_footer_sha256": "17f58284ce59e1f56319b8c7881e77cce2c563a7ee7606ecb37ea7bd3b72e95e",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1811,
@@ -1723,7 +1798,12 @@
             "current_body_and_footer_sha256": "c6b58c6c8617b9cbff623c0185ed02d30def77ec308e3358ca8d4ac3e67debca",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/hunger-and-food/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/hunger-and-food/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1990,
@@ -1734,7 +1814,12 @@
             "current_body_and_footer_sha256": "21ccd0a1a82936f982808a12b488eb811c0a01552aed696d023cdf8792a38a5b",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1988,
@@ -1745,7 +1830,12 @@
             "current_body_and_footer_sha256": "cb64b2a3aec99f41142c78775b8824ed4836a669c383be87cb7053058abe89a6",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1867,
@@ -1756,7 +1846,12 @@
             "current_body_and_footer_sha256": "ca1fc41950bb5d340a540fd6007ba9bba79ce16dedfcfeef0ac9f47bb1d3623d",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/running/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1868,
@@ -1767,7 +1862,12 @@
             "current_body_and_footer_sha256": "61238f6f78b61d9d52e258bdbbc4243202aafe947b2737ccafdb271214c349dd",
             "body_migrated": false,
             "fields_migrated": [],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/movement/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/movement/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           },
           {
             "id": 1950,
@@ -1780,7 +1880,12 @@
             "fields_migrated": [
               "article_related_articles"
             ],
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/line-of-sight/"
+            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/line-of-sight/",
+            "owner_reapproval": {
+              "date": "2026-12-28",
+              "scope": "Previously approved articles reapproved following shared footer and full-TOC navigation correction.",
+              "navigation_commit": "63962f7e602a43d13bb704b498288a5632052156"
+            }
           }
         ]
       }
