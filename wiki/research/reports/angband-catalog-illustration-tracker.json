@@ -39362,10 +39362,124 @@
         "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
         "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate bat-wing crest flanking a stylized chalice with a softly glowing magical orb above it, symbolizing vampiric recovery and swift supernatural movement, purely decorative fantasy allegory, no blood, people or violence."
       }
+    },
+    {
+      "title": "Venom (Blackguard)",
+      "page_id": 5242,
+      "media_id": 10105,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-fear-and-torment-venom.png",
+      "master_commit": "2cbbc2d6c277c124c01638cef0aa58e39ea77bdb",
+      "master_sha256": "360a3a8ce9e7f0df5a97389cf637fff82a56e67f1ca8ebe1eb0232d36369583b",
+      "master_blob": "7275b93cf0ca9660a9fb56b7f53c577bfc683e9e",
+      "width": 1202,
+      "height": 1309,
+      "alpha": "Removed 2926 isolated alpha=1 flecks; all other generated alpha preserved.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate medieval heraldic serpent emblem coiled around a carved shield, with delicate mystical swirls symbolizing a temporary venom enchantment, no liquids, no injury, no weapons, no real-world toxic substance."
+      }
+    },
+    {
+      "title": "Volcanic Eruption (Druid)",
+      "page_id": 5041,
+      "media_id": 10106,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-druid-wild-forces-volcanic-eruption.png",
+      "master_commit": "2cbbc2d6c277c124c01638cef0aa58e39ea77bdb",
+      "master_sha256": "42ff951ff397e2a6fd5d4257739f83b34e60f175b443b989e531ec9d1d9a5ce2",
+      "master_blob": "511fd61f9cf04624b1cfa3dead21bb077bb722c2",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 534 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A compact natural philosopher's engraving of a miniature volcano rising from a cracked circular stone base, with flowing lava represented solely by pale pencil highlights and ash lines; no people or structures, symbolic of magical fire and tremor."
+      }
+    },
+    {
+      "title": "Warg Form (Necromancer)",
+      "page_id": 5093,
+      "media_id": 10107,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-necromancer-fear-and-torment-warg-form.png",
+      "master_commit": "2cbbc2d6c277c124c01638cef0aa58e39ea77bdb",
+      "master_sha256": "fab34880964337ad46b277b2a9b95b1c95dc56f187c5681fbf843209990742bc",
+      "master_blob": "995b89b7e4f4fb55d1249affaa4217d1b1ebff67",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1450 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A huge fantastical wolf standing in calm natural pose with massive shaggy shoulders, framed by an ornamental crescent and a subtle magical transformation motif, no combat or threat."
+      }
+    },
+    {
+      "title": "Werewolf Form (Blackguard)",
+      "page_id": 5244,
+      "media_id": 10108,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-fear-and-torment-werewolf-form.png",
+      "master_commit": "2cbbc2d6c277c124c01638cef0aa58e39ea77bdb",
+      "master_sha256": "17a2c6dd08bde366ca78a18973be686192ec9c3b1898bf1999b0843cd951be06",
+      "master_blob": "26ec40254756f21c84626a7214f0b04553d08086",
+      "width": 1060,
+      "height": 1572,
+      "alpha": "Removed 491 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A dignified upright wolf-headed fantasy creature in tattered medieval tunic, hands relaxed at sides, circular full moon ornament behind its head suggesting shapeshifting, no combat or injuries."
+      }
+    },
+    {
+      "title": "Whirlwind Attack (Blackguard)",
+      "page_id": 5236,
+      "media_id": 10109,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-blackguard-into-the-shadows-whirlwind-attack.png",
+      "master_commit": "2cbbc2d6c277c124c01638cef0aa58e39ea77bdb",
+      "master_sha256": "7836fdc82a5ec85ed61bfa5193b57d90cae74d83829d1dcb487554284ddeaa8a",
+      "master_blob": "71c2b01457af871447a5a1cd06c861a676ac0a6d",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 1086 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: An ornate circular heraldic emblem of eight small stone tiles around a central swirling wind motif, symbolizing a magical circular sweep across adjacent dungeon tiles, no people, weapons or combat scene."
+      }
+    },
+    {
+      "title": "Word of Destruction (Priest)",
+      "page_id": 5148,
+      "media_id": 10110,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-spell-priest-wrath-of-the-valar-word-of-destruction.png",
+      "master_commit": "2cbbc2d6c277c124c01638cef0aa58e39ea77bdb",
+      "master_sha256": "295b817884566aa2ae299728a8e145673db0703fa7cd6fcf2fa70e8892c0fb10",
+      "master_blob": "9f7852cf67ba3979cdddb3b121aac2c9739aeca2",
+      "width": 1572,
+      "height": 1060,
+      "alpha": "Removed 705 isolated alpha=1 flecks; all other generated alpha preserved; 18px clear padding.",
+      "palette": "Approved discrete base colors only.",
+      "wp_validation": "Original PNG dimensions and decoded RGBA equal master; QA edit and view featured IDs verified, identity and draft status unchanged.",
+      "proof": "Inspected 590px and intended 220px article-size render over Wiki parchment.",
+      "generation": {
+        "method": "One original ImageGen per page per batch; palette and alpha validated on final PNG.",
+        "prompt": "One original Angband catalog illustration in Leonardo da Vinci Renaissance hard-pencil and charcoal study style. Crisp short strokes, dark tight crosshatching, fine defined contours, clear silhouette. Entire subject isolated on genuine transparent background, no paper outside the depicted object, matte, scenery, text, stray marks, diffuse smudges, gloss or digital fills. Muted neutral sepia and graphite only; no hues in underlying drawing. Clear margins, readable at 220px. Subject: A miniature circular section of a fantasy stone dungeon floor with an abstract luminous starburst at its center and the surrounding tiles dissolving into fragments, retaining a small intact staircase at its edge, purely symbolic divine magic, no people or violence."
+      }
     }
   ],
   "updated": "2026-12-28",
-  "next_in_order": "Next Spells: Venom (Blackguard) #5242, Volcanic Eruption (Druid) #5041, Warg Form (Necromancer) #5093, Werewolf Form (Blackguard) #5244, Whirlwind Attack (Blackguard) #5236, Word of Destruction (Priest) #5148, Word of Recall (Paladin) #5213, Word of Recall (Priest) #5135, Zone of Unmagic (Necromancer) #5103. Continue in live alphabetized Spell Articles A–Z list. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
+  "next_in_order": "Next Spells: Word of Recall (Paladin) #5213, Word of Recall (Priest) #5135, Zone of Unmagic (Necromancer) #5103. Then reconcile the complete 163 spell index and proceed to Staffs #1863 using live TOC order, up to six per run. Spell-detail filenames use spell- plus unique existing class/book/spell slug. Preserve all previous holds. Attach computer before generation.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
@@ -39453,17 +39567,17 @@
     "scope": "Wiki QA drafts only; all 16 pages have featured media; no production publication."
   },
   "latest_batch": {
-    "verified_at": "2026-12-28T01:04:41.099Z",
+    "verified_at": "2026-12-28T01:33:41.346Z",
     "pages": [
-      5021,
-      5225,
-      5248,
-      5099,
-      5101,
-      5090
+      5242,
+      5041,
+      5093,
+      5244,
+      5236,
+      5148
     ],
-    "art_commit": "61e2e09d86dc9f72dc48f673a512e1275f3be9b9",
-    "pinned_standards_commit": "6906e7ae100098b2085179051b6ff6368b87a930",
+    "art_commit": "2cbbc2d6c277c124c01638cef0aa58e39ea77bdb",
+    "pinned_standards_commit": "8af7901a9bfa8c4cf815857dce9eab1a06592670",
     "standards_blobs": [
       "4e59daf85fe580fc70294d5e77b1520a7c27f6fc",
       "1f94ac08fc482ec6e0e897824ab7835e557de314",
