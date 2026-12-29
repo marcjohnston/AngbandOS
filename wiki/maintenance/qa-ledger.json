@@ -1893,6 +1893,46 @@
               "verification_not_advanced": true
             },
             "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
+          },
+          {
+            "id": 1981,
+            "modified": "2026-12-29T15:08:10",
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "scope": "Targeted owner-requested edit only; full article approval remains outstanding.",
+              "article_revision_sha256": "4a2cb8a192f0271fecafefec987f8e32614d6a359d96ab584a02027b34861c58",
+              "baseline_article_sha256": "9f6e08d7f33c8167327ec0a93bffe5ee1e1e7f848dea3db9ae88688005d834cc",
+              "current_body_and_footer_sha256": "4928741570ae84c5d0214b06f648fdf6d2278391cf82d93e69f264bfcef878c7",
+              "passages": [
+                {
+                  "passage_id": "1981:one-kind-many-individual-objects",
+                  "heading": "One kind, many individual objects",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1981&preview=true",
+                  "reason": "Owner-requested AngbandOS callout distinguishing functional classification from item definitions.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:08:10",
+                  "revision_sha256": "1d6182822a20d2ff226e8ba094102243dfeec09b86159a919561732930a170e9",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "baseline_sha256": "25c46d5dedc05cf6809a31a496b411f8dba5e74af5588e4c5955cbd7c9e9886c"
+                }
+              ]
+            },
+            "targeted_validation": {
+              "source_revision": "705c47438b87854c8629f25a61958172c859c8fd",
+              "source_files": [
+                "AngbandOS.Core/Models/Item.cs",
+                "AngbandOS.Core/Singletons/ItemFactory.cs"
+              ],
+              "saved_content_verified": true,
+              "desktop_mobile_rendering_verified": false,
+              "preview_result": "Signed-out draft preview returned HTTP 404; authenticated visual verification outstanding.",
+              "full_article_verification_advanced": false,
+              "historical_rationale_independently_verified": false
+            }
           }
         ]
       },
@@ -4986,7 +5026,52 @@
       ],
       "legacy_published_ids": [],
       "explicit_approvals": [],
-      "published_reconciled_ids": []
+      "published_reconciled_ids": [],
+      "editorial_review": {
+        "standard_revision": "705c47438b87854c8629f25a61958172c859c8fd",
+        "status": "Targeted editorial changes pending owner review",
+        "pages": [
+          {
+            "id": 4617,
+            "modified": "2026-12-29T15:08:29",
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "scope": "Targeted owner-requested edit only; full article approval remains outstanding.",
+              "article_revision_sha256": "e5ce5b89be66110dd8f93c2b5fe0fb5f072a3f4493f022c9df6e09f92fb3076a",
+              "baseline_article_sha256": "643883adba6fc32ffa53e0b87c01458e2d361ea8d559287c6f6ffc9b6e72a337",
+              "current_body_and_footer_sha256": "8cdabbd48e17fe2d60a906e25ea461dadeeec7c74fc3a440d3ee125b029258be",
+              "passages": [
+                {
+                  "passage_id": "4617:independent-item-functionality-and-state",
+                  "heading": "Independent item functionality and state",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4617&preview=true",
+                  "reason": "Owner-requested architectural explanation of independent item state and historical reuse of type-dependent fields.",
+                  "change_type": "new_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:08:29",
+                  "revision_sha256": "c2609dc8cf6cb73692f620d525aa9d325b3e64c42417666a8e08be94b216662e",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "targeted_validation": {
+              "source_revision": "705c47438b87854c8629f25a61958172c859c8fd",
+              "source_files": [
+                "AngbandOS.Core/Models/Item.cs",
+                "AngbandOS.Core/Singletons/ItemFactory.cs"
+              ],
+              "saved_content_verified": true,
+              "desktop_mobile_rendering_verified": false,
+              "preview_result": "Signed-out draft preview returned HTTP 404; authenticated visual verification outstanding.",
+              "full_article_verification_advanced": false,
+              "historical_rationale_independently_verified": false
+            }
+          }
+        ]
+      }
     }
   ],
   "passage_review_policy": {
