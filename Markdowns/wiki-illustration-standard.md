@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Illustration Standard
 
-**Version:** 1.0  
+**Version:** 1.1  
 **Scope:** Original Wiki illustrations, including Catalog item art. Not gameplay screenshots, trading cards, decorative UI assets, or the separate Game Site.
 
 ## Linework and composition
@@ -16,6 +16,13 @@ The [Master Color Standard](wiki-color-standard.md#named-color-exception-for-cat
 1. Identify exactly what the color word modifies. Measure **the scales**, not the whole suit, for dragon scale mail, and **the tail**, not the whole lizard, for a blue-tailed lizard. Do not tint unrelated materials. On scale mail the neckline, straps, hardware, arm openings, stitching, lacing, and hem stay sepia.
 2. **Target approximately 90% of the named region**, counting the permitted hues together. This is a target, not a demand to tint every pixel or a pass merely because a hue exceeds 50%. Keep the pencil texture, dark edges, and some neutral highlight and overlap detail. In the Blue Scale Mail study, the near-90% proof was the preferred direction over the restrained majority proof. Its sampled scale area was 87.1% blue; its sample chest scale was 93.5%. Those measurements describe the proof, not requirements for each individual scale.
 3. **Multi-Hued means the colors mingle within each scale.** The approved interpretation blends recognizable russet, old gold, leaf green, slate blue, and violet on each individual scale, like color play in an opal. Feather the pigments organically so there are no distinct internal borders. Vary where the colors appear so the scales do not look stamped with the same rainbow. Do not assign one color per scale, arrange hard bands or patches, or blend the pigments until they collapse into one muddy color. Soften the color transitions only: the outlines, hatch marks, edges of neighboring scales, and sepia details remain sharp. This is narrowly scoped to the approved Multi-Hued treatment, not a general exception for heavily blended shading or gradients elsewhere.
+
+## Featured illustration captions
+
+- Give each new featured illustration a concise caption identifying what the drawing represents and, when useful, its connection to the article. Prefer one short sentence; do not restate the article title or introduce unsupported mechanics.
+- Store the caption as editable text in the native WordPress media Caption field, separate from the PNG and the accessibility alt text. Do not rasterize lettering into the artwork or add an article-specific caption block. Reused illustrations share the same media caption.
+- Use the shared heading template for presentation under the image. Follow the [WordPress Rendering Standard](wiki-wordpress-rendering-standard.md#featured-illustration-captions); an empty caption must remain invisible without a placeholder or extra space. Add captions to existing illustrations as they are reviewed; do not regenerate approved art to add a caption.
+- Include the caption in the illustration acceptance check at article size on desktop and mobile.
 
 ## Production brief and acceptance
 
