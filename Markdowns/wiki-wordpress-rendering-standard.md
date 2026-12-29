@@ -2,6 +2,17 @@
 
 This standard owns implementation and visual regression checks for WordPress. For the design intent see [Visual Design](wiki-design-standard.md); for page types and editorial requirements see [Publishing Architecture](wiki-content-and-publishing-architecture.md); for navigation hierarchy see [the TOC](wiki-table-of-contents-standard.md). Apply changes only to the requested site and approved scope. WordPress edits and promotion are separate from standards approval.
 
+## Efficient article discovery
+
+Article discovery must return only the metadata necessary to uniquely identify the target article. Use the following lookup order, stopping when the article is uniquely identified on the authorized target site:
+
+1. Reuse a known WordPress page ID from the current conversation or verified context.
+2. Consult the existing article ledger when readily accessible.
+3. Use WordPress metadata-only search, requesting IDs, titles and URLs; include publication status or hierarchy only when needed to resolve ambiguity.
+4. If a full-content search is necessary, filter the tool response programmatically before exposing it to the model. Do not return unrelated article bodies.
+
+Retrieve only the identified article and the fields necessary for the authorized work. Retrieve full raw article content only when necessary; perform deterministic processing and comparisons programmatically where possible, returning only relevant excerpts and validation results. Verify the target identity and preserve existing approval and publication status. Do not introduce a separate index, plugin or database solely for article discovery.
+
 ## Shared templates, navigation and component boundaries
 
 - Use shared header, footer, titled article template and template parts where specified. Preserve the approved parchment background in shared surfaces, including footer. Retain breadcrumbs, title, content, optional local headings and related navigation as applicable. Check both landing pages and child or dynamically rendered pages when a shared template changes.
