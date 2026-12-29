@@ -176,6 +176,10 @@ Approved 2026-12-21 on Wiki QA. In the Shared Titled Article template, use 44% o
 
 Approved 2026-12-21 on Wiki QA. At viewport widths of 700px or less, use 100% of available article width for the homepage featured image and 65% for other articles. Neither has a fixed maximum width. Preserve aspect ratio, center images above the title and disable floating. Preserve the separately approved desktop sizing.
 
+## Featured illustration captions
+
+Approved 2026-12-29. In the shared Wiki Article Heading template part, render the native featured attachment's nonempty Caption field as a semantic `figcaption` inside the featured image figure, below the image. Use the opt-in `aw-featured-caption-enabled` class on the shared featured-image block and the reusable render filter archived in [featured-image-captions.php](../wiki/maintenance/featured-image-captions.php). Do not hardcode page IDs, image IDs or caption wording. Do not render an empty caption or reserve blank caption space. Preserve the figure's approved desktop float and mobile centering. The caption is centered, italic Palatino Linotype at 13px, color `#595045`, with 3px separation above it. The [Illustration Standard](wiki-illustration-standard.md#featured-illustration-captions) owns caption content and editorial acceptance.
+
 ## Shared article width and margins
 
 Approved 2026-12-21 on Wiki QA. Use the homepage's shared article content width and horizontal margins for all articles using the Shared Titled Article template, on desktop and mobile. Do not impose section-specific content width restrictions, centering or horizontal margin overrides on ordinary article headers or bodies, including Getting Started. Preserve intentional component-specific spacing and the separately approved featured image proportions. The QA template readback for this approval is `b89c146f7a124ea5d5d71bfe3437e5f4cc84a1a3`.
