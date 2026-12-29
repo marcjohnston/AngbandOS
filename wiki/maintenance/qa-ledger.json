@@ -258,8 +258,42 @@
         "pages": [
           {
             "id": 1648,
-            "modified": "2026-12-28T12:21:24",
+            "modified": "2026-12-29T11:03:58",
             "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "approved",
+              "scope": "Only the newly installed 1983 Moria title-screen passage is pending review; earlier passage tracking is preserved under historical_passage_review and remains superseded by prior article approval.",
+              "article_revision_sha256": "97c173baa7e56439a0e968e858fb359a8de8f271a6a9d99d72e69bda20358e4f",
+              "previous_article_revision_sha256": "c29b2acdbbb2eaa0999b81207c73dc6f2a62bad77e376738ec83ff7b02d37f31",
+              "preexisting_ledger_hash_mismatch": {
+                "previous_ledger_article_revision_sha256": "9a97d1979a380e155d46275bc724aa0554ecb75294c2496985e100bb4013ecb2",
+                "observed_pre_edit_article_revision_sha256": "c29b2acdbbb2eaa0999b81207c73dc6f2a62bad77e376738ec83ff7b02d37f31",
+                "scope": "Pre-existing mismatch; exact before/after saved body comparison verified only the new image block was inserted. No unrelated approval reassessment."
+              },
+              "passages": [
+                {
+                  "passage_id": "1648:moria-1983",
+                  "heading": "1983: Moria",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/history-of-angband/chapter2/",
+                  "reason": "Added owner-supplied Umoria 5.7.15 title screen, explicitly identified as a later version; linked full-size PNG and project source. Original decoded pixels preserved. No unrelated body content changed.",
+                  "change_type": "added_screenshot",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T11:03:58",
+                  "revision_sha256": "ca36a74916881f286349f23c6a1769c94a3108d80b5a6fabb903483a8fef9e56",
+                  "previous_revision_sha256": "536626cd8503ed9f4cfc9f5304ef0d1f00f70f71cfe77b2e3f5c43ebc15a6638",
+                  "previous_article_revision_sha256": "c29b2acdbbb2eaa0999b81207c73dc6f2a62bad77e376738ec83ff7b02d37f31",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "media_id": 10554,
+                  "source_url": "https://github.com/dungeons-of-moria/umoria",
+                  "media_url": "https://angbandos.skarstech.com/wiki-qa/wp-content/uploads/2026/12/wiki-v2-screenshot-moria.png",
+                  "rendered_desktop_verified": true,
+                  "rendered_mobile_verified": false
+                }
+              ]
+            },
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration",
+            "historical_passage_review": {
               "status": "superseded_by_full_article_approval",
               "baseline_article_approval": "approved",
               "scope": "30 tracked chronology passages, including December 24 revisions and the Colossal Cave Adventure screenshot; not a complete article approval; historical passage tracking superseded by owner approval of published article revision 2026-12-26T01:15:35",
@@ -667,8 +701,7 @@
                 "modified_site": "2026-12-26T11:00:44",
                 "reason": "Existing pre-edit article hash differs from ledger; verified exact breadcrumb-only change. Preserve prior explicit approval and passage history; reconcile pre-existing mismatch separately."
               }
-            },
-            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
+            }
           },
           {
             "id": 1645,
