@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Illustration Standard
 
-**Version:** 1.1  
+**Version:** 1.2  
 **Scope:** Original Wiki illustrations, including Catalog item art. Not gameplay screenshots, trading cards, decorative UI assets, or the separate Game Site.
 
 ## Linework and composition
@@ -30,6 +30,6 @@ The [Master Color Standard](wiki-color-standard.md#named-color-exception-for-cat
 - Request a full-resolution transparent PNG for borderless illustrations. Do not bake in paper or a matte. Exterior space and openings must show the page parchment underneath. Keep intentional fine edge alpha and avoid stray colored or opaque fringes. A full-background image needs an explicit brief.
 - At full size, inspect the silhouette, holes, hatch marks, color placement, and alpha. At intended article size over **actual Wiki parchment**, hide the title and see whether the named color reads first in the correct part. For Multi-Hued, inspect an individual scale as well as the whole item: the individual hues should remain recognizable inside that scale without hard borders. A figure near 90% does not rescue a visually incorrect treatment.
 - For a numeric check, mask the named region, or label an approximate mask as a representative sample. Count pixels matching the permitted hues over counted visible pixels in that region. Exclude transparency and unrelated material. Record the mask or sample locations, hue-classification method, and coverage; use the same method when comparing revisions. Keep exact palette and alpha validation as separate checks under the Master Color Standard.
-- Use the [Asset Namespace Standard](wiki-asset-namespace-standard.md) for naming, preservation, and repository handoff. Keep the PNG master lossless and full resolution; change its display size in the layout, not the master. If a first pass fails, correct the brief or reference and check again before batch commit or installation. An approved art direction is not evidence that a file passed production checks.
+- Use the [Asset Namespace Standard](wiki-asset-namespace-standard.md) for naming, preservation, and WordPress installation. Keep the PNG master lossless and full resolution; change its display size in the layout, not the master. If a first pass fails, correct the brief or reference and check again before installation. An approved art direction is not evidence that a file passed production checks.
 
 See the [Visual Design Standard](wiki-design-standard.md) for where illustrations fit in the Wiki layout.
