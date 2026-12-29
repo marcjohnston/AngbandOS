@@ -31,6 +31,13 @@ The [Gameplay Documentation Catalog](wiki-game-play-documentation-catalog.md) is
 
 Shared technical contracts remain with their existing owners. When changing a shared contract, reconcile the compact Game Reference route if affected in the same coordinated change; do not add repetitive retrieval steps to routine editorial work.
 
+## Wiki auto proof and reproof — illustration completeness
+
+- For every Wiki article auto proof or reproof, check required featured illustration and caption completeness. Apply the [Illustration Standard](wiki-illustration-standard.md#featured-illustration-captions) and applicable visual-design requirements; this check applies across Wiki sections, including the compact Game Reference route.
+- If a required illustration is missing, expand scope to the applicable illustration and image standards, create and validate the artwork, and install it in WordPress. Preserve approved artwork; do not regenerate it merely to add a caption.
+- Visually inspect existing artwork when reviewing or supplying captions. Add missing captions and correct inaccurate captions in the native WordPress media Caption field, following the Illustration Standard. Verify actual desktop and mobile rendering of the illustration and caption. If visual access or another required capability is unavailable, report the blocker, continue unaffected work, and do not invent a caption or mark the article fully proofed.
+- Preserve publication status and unrelated approved content. Retrieve additional owners only as needed for the expanded work.
+
 ## Required execution and validation
 
 1. Identify the affected product, branch/environment, files, and owning standards. Read the current owner text (or verified exact cache); record the revision. If retrieval fails, proceed only on unaffected work.
