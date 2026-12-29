@@ -125,30 +125,31 @@ The player-facing reference for reusable game systems and mechanics. Its editori
 | 46 | Movement | Explains how characters move through the world and how movement attempts are handled. |
 | 47 | Mutations | Explains acquired changes to characters, including active, passive and random effects. |
 | 48 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
-| 49 | Quests | Explains quest acceptance, progression, completion and failure. |
-| 50 | Races | Explains how a character's race influences starting traits and gameplay. |
-| 51 | Racial Powers | Explains race-granted powers, their availability, concentration and resource costs. |
-| 52 | Random Artifacts | Explains how AngbandOS generates artifact properties and names for an existing item. |
-| 53 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
-| 54 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
-| 55 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
-| 56 | Save and Restore | Explains how a game is saved and later resumed. |
-| 57 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
-| 58 | Scent | Explains how scent information is produced and used to track or locate creatures. |
-| 59 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
-| 60 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
-| 61 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
-| 62 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
-| 63 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
-| 64 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
-| 65 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
-| 66 | Terrain | Explains how characters interact with terrain and environmental features. |
-| 67 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
-| 68 | Towns | Explains town facilities and their role in gameplay. |
-| 69 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
-| 70 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
-| 71 | Visibility | Explains when locations and creatures are visible to the player. |
-| 72 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
+| 49 | Pets | Explains how friendly monsters join, follow and fight alongside characters, and how they affect mana recovery. |
+| 50 | Quests | Explains quest acceptance, progression, completion and failure. |
+| 51 | Races | Explains how a character's race influences starting traits and gameplay. |
+| 52 | Racial Powers | Explains race-granted powers, their availability, concentration and resource costs. |
+| 53 | Random Artifacts | Explains how AngbandOS generates artifact properties and names for an existing item. |
+| 54 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
+| 55 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
+| 56 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
+| 57 | Save and Restore | Explains how a game is saved and later resumed. |
+| 58 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
+| 59 | Scent | Explains how scent information is produced and used to track or locate creatures. |
+| 60 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
+| 61 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
+| 62 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
+| 63 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
+| 64 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
+| 65 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
+| 66 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
+| 67 | Terrain | Explains how characters interact with terrain and environmental features. |
+| 68 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 69 | Towns | Explains town facilities and their role in gameplay. |
+| 70 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
+| 71 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
+| 72 | Visibility | Explains when locations and creatures are visible to the player. |
+| 73 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
 
 ### 6. Angband Catalog
 
