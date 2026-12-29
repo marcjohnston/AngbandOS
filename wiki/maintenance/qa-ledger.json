@@ -1933,6 +1933,164 @@
               "full_article_verification_advanced": false,
               "historical_rationale_independently_verified": false
             }
+          },
+          {
+            "id": 1942,
+            "modified": "2026-12-29T15:52:22",
+            "source_verification": {
+              "SourceCommitSha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+              "VerifiedCommitSha": "c022ca6d80ac85261b81f02d41547f9a5e2178e3",
+              "GeneratedDate": null,
+              "VerifiedDate": "2026-12-29",
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Models/Monster.cs",
+                "AngbandOS.Core/AttackEffects/HurtAttackEffect.cs"
+              ],
+              "SourceSymbols": [
+                "Game.BaseArmorClass",
+                "Game.KnownBonusArmorClass",
+                "Game.TotalBonusArmorClass",
+                "Game.ArmorIsHeavy",
+                "Monster.MonsterCheckHitOnPlayer",
+                "HurtAttackEffect.ApplyToPlayer"
+              ],
+              "deployed_runtime_verified": false,
+              "verification_note": "All three cited source files byte-identical to existing source evidence commit; relevant armor and hit-check methods inspected on pinned dev. Runtime gameplay not tested."
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "scope": "Full draft auto-proof; preserve draft status and require owner approval.",
+              "article_revision_sha256": "9281d917cccc69abf99ba8eb39762af0bfb73fc2c1677c105ec7043bdd1c4e47",
+              "baseline_article_sha256": "7ea11a25199024306ef76325440cc0e827669058015751fccbe349591c496696",
+              "current_body_and_footer_sha256": "4a76e41abb181bd2ef80fa2f8bb5704d1a4c4afd1428ff94c46bce1880dbde95",
+              "baseline_body_and_footer_sha256": "ec028fd0382422b4f938a5fd212d19f08c24df736d01dd6a6b48cee8091f8a1a",
+              "passages": [
+                {
+                  "passage_id": "1942:intro",
+                  "heading": "Introduction",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+                  "reason": "Clarify the distinction between equipment changes and identification.",
+                  "change_type": "new_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:52:22",
+                  "revision_sha256": "9ddad61bbea08d01e42546d91070bf706e26a9463a678788f7941b0af3090e90",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "fingerprint_boundary": "Opening paragraph before first topic heading, excluding breadcrumb."
+                },
+                {
+                  "passage_id": "1942:heading0",
+                  "heading": "Base, effective and known armor class",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+                  "reason": "Verified armor calculation and configurable armor weight and bare bonus.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:52:22",
+                  "revision_sha256": "6ed2d0a2e886ce143688cfd4f09d9bf02a85fc03ef7fbe056f88db4c13de0da8",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1942:heading1",
+                  "heading": "Avoiding and absorbing blows",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+                  "reason": "Clarify melee hit check and physical damage cap; add AngbandOS and Design Opportunity callouts.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:52:22",
+                  "revision_sha256": "93633af4509d43f29718a439740e32a72abec3b99b5b115fd581d3eb7c99e7f9",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1942:heading2",
+                  "heading": "Choosing protection",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+                  "reason": "Clarify defensive equipment choices.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:52:22",
+                  "revision_sha256": "f37d5317292ed840930337de48bd393b72b8a88bd1ea40f0aa2514e64e86aa7d",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1942:sources",
+                  "heading": "Sources",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+                  "reason": "Migrate legacy body footer into shared Sources field with pinned code links and final commit evidence.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:52:22",
+                  "revision_sha256": "f250ca7d758b69b0d4c1797a4cf443d4dd46854a5df19b458c1dfc8774878744",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "fingerprint_boundary": "Exact saved article_sources field; empty citations."
+                },
+                {
+                  "passage_id": "1942:related",
+                  "heading": "Related Articles",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+                  "reason": "Install verified Equipment and Abilities links using shared related field.",
+                  "change_type": "revised_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:52:22",
+                  "revision_sha256": "aeedd634bf4229f28b82431ab17e630f923ba2c8788dd74a97007d71398002e0",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "fingerprint_boundary": "Exact saved article_related_articles field; empty citations."
+                },
+                {
+                  "passage_id": "1942:illustration",
+                  "heading": "Featured illustration and caption",
+                  "anchor": null,
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+                  "reason": "Generate original palette-validated PNG, attach native media caption and alt text.",
+                  "change_type": "new_passage",
+                  "status": "pending",
+                  "modified_site": "2026-12-29T15:52:22",
+                  "revision_sha256": "b4bb16d89b1722158bec95b41a4bee54600c9df447671cc25fc2994019a6850b",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "fingerprint_boundary": "Featured media ID, alt text and native caption joined by |; empty citations."
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "standards_revision": "c022ca6d80ac85261b81f02d41547f9a5e2178e3",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "mobile_preview_width_px": 320,
+              "verified_navigation": [
+                "Activations",
+                "Attributes"
+              ],
+              "source_links_underlined": true,
+              "source_evidence_padding_px": 9.775,
+              "source_line_height_px": 19.55,
+              "featured_media_id": 10570,
+              "featured_file": "wiki-v2-armor.png",
+              "featured_sha256": "c331ebc7700f62b52e13a4f4c5631b667f5bf325adf57bd356eeb702a02e1f3b",
+              "featured_dimensions": [
+                1536,
+                1024
+              ],
+              "featured_palette_check": "Nine approved RGB values, original alpha preserved; uploaded size matches master; visual desktop/mobile checked.",
+              "native_caption_verified": true,
+              "publication_status": "draft",
+              "runtime_tested": false
+            }
           }
         ]
       },
