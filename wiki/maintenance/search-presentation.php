@@ -54,3 +54,21 @@ add_shortcode('angbandos_search_empty_art', function ($atts) {
     if (!$animated) return '<div class="aw-search-empty-art">' . $image . '</div>';
     return '<div class="aw-crossroads-results"><input id="aw-crossroads-still-results" type="checkbox" class="aw-crossroads-choice"><label for="aw-crossroads-still-results">Show still illustration</label><picture class="aw-search-empty-art"><source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="' . esc_url($animated) . '">' . $image . '</picture><img class="aw-crossroads-still" src="' . esc_url($still) . '" width="1254" height="1254" alt="" decoding="async"></div>';
 });
+
+// Search is a template, not a singular article.  Use the template record's own dates.
+add_shortcode('angbandos_search_footer', function () {
+    if (!is_search()) return '';
+    $template = get_block_template(get_stylesheet() . '//search', 'wp_template');
+    $record = !empty($template->wp_id) ? get_post($template->wp_id) : null;
+    $dates = [];
+    if ($record && $record->post_type === 'wp_template' && $record->post_status === 'publish') {
+        $format = static function ($date) {
+            return '<time datetime="' . esc_attr($date->format('Y-m-d')) . '"><span class="aw-date-wide">' . esc_html($date->format('F j, Y')) . '</span><span class="aw-date-narrow">' . esc_html($date->format('m/d/Y')) . '</span></time>';
+        };
+        $published = get_post_datetime($record, 'date');
+        $updated = get_post_datetime($record, 'modified');
+        if ($published) $dates[] = 'Published ' . $format($published);
+        if ($updated) $dates[] = 'Updated ' . $format($updated);
+    }
+    return '<footer class="aw-article-meta aw-search-footer"><span>Views: not recorded</span>' . ($dates ? '<span class="aw-article-updated">' . implode(' - ', $dates) . '</span>' : '') . '</footer>';
+});
