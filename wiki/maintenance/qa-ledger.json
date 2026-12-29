@@ -2053,7 +2053,6 @@
     {
       "root": 1679,
       "draft_ids": [
-        1679,
         1747,
         1750,
         1772,
@@ -3553,7 +3552,13 @@
         6500
       ],
       "legacy_published_ids": [],
-      "explicit_approvals": [],
+      "explicit_approvals": [
+        {
+          "id": 1679,
+          "modified_site": "2026-12-29T10:29:30",
+          "status": "publish"
+        }
+      ],
       "published_reconciled_ids": []
     },
     {
