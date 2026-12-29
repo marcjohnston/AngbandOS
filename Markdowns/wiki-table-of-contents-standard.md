@@ -77,8 +77,8 @@ The player-facing reference for reusable game systems and mechanics. Its editori
 
 | # | Article | Summary |
 |---:|---|---|
-| 1 | Abilities | Explains how characters use activated abilities and how those abilities affect gameplay. |
-| 2 | Ability Scores | Explains the conceptual role of ability scores, distinct from the broader attribute system. |
+| 1 | Abilities | Explains fundamental character abilities, their scores, bonuses, drains and restoration. |
+| 2 | Activations | Explains item activations, device skill, failed attempts and recharging. |
 | 3 | Armor | Explains how armor and armor class protect characters. |
 | 4 | Attributes | Explains character attributes and how they influence abilities and gameplay. |
 | 5 | Casting | Explains how characters cast spells and how casting is performed and resolved. |
@@ -123,31 +123,32 @@ The player-facing reference for reusable game systems and mechanics. Its editori
 | 44 | Monster Drops | Explains how monsters yield items and rewards. |
 | 45 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
 | 46 | Movement | Explains how characters move through the world and how movement attempts are handled. |
-| 47 | Mutations and Racial Powers | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. |
+| 47 | Mutations | Explains acquired changes to characters, including active, passive and random effects. |
 | 48 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
 | 49 | Quests | Explains quest acceptance, progression, completion and failure. |
 | 50 | Races | Explains how a character's race influences starting traits and gameplay. |
-| 51 | Random Artifacts | Explains how AngbandOS generates artifact properties and names for an existing item. |
-| 52 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
-| 53 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
-| 54 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
-| 55 | Save and Restore | Explains how a game is saved and later resumed. |
-| 56 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
-| 57 | Scent | Explains how scent information is produced and used to track or locate creatures. |
-| 58 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
-| 59 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
-| 60 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
-| 61 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
-| 62 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
-| 63 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
-| 64 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
-| 65 | Terrain | Explains how characters interact with terrain and environmental features. |
-| 66 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
-| 67 | Towns | Explains town facilities and their role in gameplay. |
-| 68 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
-| 69 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
-| 70 | Visibility | Explains when locations and creatures are visible to the player. |
-| 71 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
+| 51 | Racial Powers | Explains race-granted powers, their availability, concentration and resource costs. |
+| 52 | Random Artifacts | Explains how AngbandOS generates artifact properties and names for an existing item. |
+| 53 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
+| 54 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
+| 55 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
+| 56 | Save and Restore | Explains how a game is saved and later resumed. |
+| 57 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
+| 58 | Scent | Explains how scent information is produced and used to track or locate creatures. |
+| 59 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
+| 60 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
+| 61 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
+| 62 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
+| 63 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
+| 64 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
+| 65 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
+| 66 | Terrain | Explains how characters interact with terrain and environmental features. |
+| 67 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 68 | Towns | Explains town facilities and their role in gameplay. |
+| 69 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
+| 70 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
+| 71 | Visibility | Explains when locations and creatures are visible to the player. |
+| 72 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
 
 ### 6. Angband Catalog
 
