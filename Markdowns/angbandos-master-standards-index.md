@@ -31,6 +31,14 @@ The [Gameplay Documentation Catalog](wiki-game-play-documentation-catalog.md) is
 
 Shared technical contracts remain with their existing owners. When changing a shared contract, reconcile the compact Game Reference route if affected in the same coordinated change; do not add repetitive retrieval steps to routine editorial work.
 
+## Wiki auto proof and reproof — execution efficiency
+
+- Reuse revision-verified standards, section navigation, stable WordPress identities and shared prerequisites across articles and executions where accessible. Retrieve only required article fields, relevant source excerpts and changed evidence; use compact tool responses where supported. Never omit required evidence to meet a token target.
+- For source-backed articles, share source-change inventories and analyzed evidence keyed by base and target commit across the batch and later executions where accessible. Apply each article's own dependency, ancestry and verification requirements under the Article Versioning owner; reuse overlapping ranges without assuming unrelated changes are harmless. Do not advance checkpoints on incomplete verification.
+- Read each article and its required metadata once for initial assessment; reuse that snapshot until a write or evidence of external change. Compare intended changes to current values and write only changed fields where supported. Skip unchanged writes and ledger churn; preserve approvals, perform required readback after writes, and retain all required verification and rendering checks.
+- Prefer reusable deterministic validators for mechanical requirements (HTML structure, duplicate footers, links, navigation, metadata, caption presence and rendered formatting). Return compact pass/fail results and actionable exceptions; inspect underlying evidence for failures or uncertain results. Use editorial judgment for accuracy, prose, context and visual requirements. Until a validator is implemented and verified, perform the existing required checks; do not claim automated validation or substitute structural checks for required rendering inspection.
+- Benchmark representative routine proofs using available measurable proxies (tool calls, retrieved text volume, writes and elapsed time); report actual token usage only if exposed. Compare equivalent validation scope and separate illustration creation and substantial research from routine proofs. Keep reports concise and do not claim estimated savings as measured results.
+
 ## Wiki auto proof and reproof — illustration completeness
 
 - For every Wiki article auto proof or reproof, check required featured illustration and caption completeness. Apply the [Illustration Standard](wiki-illustration-standard.md#featured-illustration-captions) and applicable visual-design requirements; this check applies across Wiki sections, including the compact Game Reference route.
