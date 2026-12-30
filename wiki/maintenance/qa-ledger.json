@@ -3241,6 +3241,155 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1965,
+            "modified": "2026-12-30T03:04:09",
+            "source_verification": {
+              "SourceCommitSha": "2ed631b733cbecab47673c1626f0557b7d914335",
+              "VerifiedCommitSha": "2ed631b733cbecab47673c1626f0557b7d914335",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Scripts/UniversalScripts/TakeOffScript.cs",
+                "AngbandOS.Core/Scripts/WieldScript.cs",
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Scripts/RemoveCurseScript.cs",
+                "AngbandOS.Core/Scripts/RemoveAllCurseScript.cs",
+                "AngbandOS.Core/Models/Item.cs"
+              ],
+              "SourceSymbols": [
+                "TakeOffScript.ExecuteScript",
+                "WieldScript.ExecuteScript",
+                "Game.RemoveCurseAux",
+                "Game.Enchant",
+                "RemoveCurseScript.ExecuteEatOrQuaffScript",
+                "RemoveAllCurseScript.ExecuteScript",
+                "Item.RemoveCurse"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "e6bf905a977e2858251a0fda1f1ceaa1a50a7800b87af37e527b79e20b816370",
+              "baseline_article_sha256": "1b9dcc4df50ee33bb92d7c87f6dbcd569f85fa999ad3b7e0abf8894993e54583",
+              "current_body_and_footer_sha256": "0b132287c4d92bf0b540e7ba7af6a7b99d1caf238b7b19f887342d5ae785bc26",
+              "passages": [
+                {
+                  "passage_id": "1965:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain identification risk",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "3f0ff439b9b5f4f958eea22aebb3ea62f96d4a6d2b65ec0c829fb63007ac281c",
+                  "modified_site": "2026-12-30T03:04:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1965:1",
+                  "heading": "Recognize a binding curse",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Describe confirmation and blocked replacement",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "b9bbfd578b9502504d154599f77313cd4e2f9d33b3c547d661a5f1d182875e4c",
+                  "modified_site": "2026-12-30T03:04:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1965:2",
+                  "heading": "Choose a way to break the curse",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Distinguish removal effects and enchantment odds",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "d3e7a95d28b3d61f7114c147c0d6107e0788c496bd21d42d60fe3bdf4b9f421f",
+                  "modified_site": "2026-12-30T03:04:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1965:3",
+                  "heading": "Check which items changed",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain the uncursed inscription",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "dbc6c6ca1366d2e01596bfe7434e081cc74dc88df8a48d87c23ec69aac63a8de",
+                  "modified_site": "2026-12-30T03:04:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1965:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin seven source ranges",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "fc7cbee35b5dad58cf3722cc574c5dc492a2820020ca83b5da829d51bfc38417",
+                  "modified_site": "2026-12-30T03:04:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1965:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related QA articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "ebf0a7f0b7499387bb60ad95f218a4c735259c4de388b08f67a412e900b6093f",
+                  "modified_site": "2026-12-30T03:04:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1965:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install original captioned art",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "8cb48d8064621f93f5e5aac0b3b25afd964f67822765c0cb23931e791c0c8018",
+                  "modified_site": "2026-12-30T03:04:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+              "standards_revision": "2ed631b733cbecab47673c1626f0557b7d914335",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10589,
+              "verified_navigation": [
+                "Commands",
+                "Damage"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
