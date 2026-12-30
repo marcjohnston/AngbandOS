@@ -1,0 +1,59 @@
+<!-- wp:group {"tagName":"footer","className":"aw-article-meta","layout":{"type":"default"}} -->
+<footer class="wp-block-group aw-article-meta"><!-- wp:post-views-counter/post-views /-->
+
+<!-- wp:shortcode -->
+[angbandos_article_dates]
+<!-- /wp:shortcode -->
+
+<!-- wp:html -->
+<style>
+#aw .aw-article-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em 1.15em;clear:both;margin-block:1.5em 0;padding-block-start:.7em;border-block-start:1px solid #A2978C;font-size:.87em;line-height:1.45}
+#aw .aw-article-meta :is(p,small){font-size:inherit;margin:0}
+#aw .aw-article-meta .aw-article-updated{white-space:normal;margin-inline-start:auto;text-align:end}
+#aw .aw-article-meta [hidden],body:is(.page-id-959,.page-id-697,.page-id-689) #aw .aw-article-meta{display:none}
+#aw .aw-article-meta :is(.post-views,.wp-block-post-views-counter-post-views){margin:0}
+#aw .aw-article-meta > p:has(> .aw-article-updated){margin-inline-start:auto;text-align:end;max-width:100%}
+#aw .aw-article-meta .aw-date-pair{display:inline}
+</style>
+<script>
+(() => {
+  const apply = () => {
+    if (document.body.matches(".page-id-959,.page-id-697,.page-id-689")) return;
+    const mobile = window.matchMedia("(max-width: 700px)");
+    document.querySelectorAll("#aw .aw-article-meta").forEach((footer) => {
+      const dates = [...footer.querySelectorAll(".aw-date-pair time")];
+      const refresh = () => {
+        const formatter = new Intl.DateTimeFormat("en-US", mobile.matches
+          ? {year:"numeric",month:"2-digit",day:"2-digit"}
+          : {year:"numeric",month:"long",day:"numeric"});
+        dates.forEach(time => {
+          const value = new Date(time.dateTime);
+          if (!Number.isNaN(value.getTime())) time.textContent = formatter.format(value);
+        });
+      };
+      refresh();
+      mobile.addEventListener("change",refresh);
+      const article = footer.closest(".aw-article");
+      const content = article?.querySelector(":scope > .wp-block-post-content");
+      if (!content) return;
+      // Suppress legacy date-only notes without altering source-version notes.
+      const versioned = /(?:^|\/)(?:game-reference|game-designer)(?:\/|$)/i.test(location.pathname)
+        || content.querySelector(".angbandos-source-commit,.angbandos-verified-commit");
+      if (!versioned && dates.length) {
+        [...content.querySelectorAll("p")].filter(p =>
+          p.matches(".angbandos-history-updated,.angbandos-article-updated") ||
+          (p.querySelector(":scope > small") && /^Last updated:/iu.test(p.textContent.trim()))
+        ).forEach(p => p.remove());
+      }
+      const counter = footer.querySelector(".post-views,.wp-block-post-views-counter-post-views,.pvc-post-views");
+      if (counter) content.querySelectorAll(".post-views,.pvc-post-views").forEach((existing) => {
+        if (!existing.closest("pre,code")) existing.hidden = true;
+      });
+    });
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply, {once:true});
+  else apply();
+})();
+</script>
+<!-- /wp:html --></footer>
+<!-- /wp:group -->
