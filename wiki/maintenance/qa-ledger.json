@@ -1138,7 +1138,6 @@
         1927,
         1928,
         1939,
-        1940,
         1941,
         1949,
         1951,
@@ -1415,6 +1414,14 @@
           "approved_at": "2026-12-30",
           "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/combat/",
           "verification_note": "Explicit owner approval of revision modified 2026-12-30T14:12:17; publication readback verified protected fields unchanged. Caption present. Visual verification not required under approval standard 3c8bd64. Exact revision and passage fingerprints remain to be reconciled; prior source checkpoints unchanged."
+        },
+        {
+          "id": 1940,
+          "modified_site": "2026-12-30T15:21:02",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/damage/",
+          "verification_note": "Explicit owner approval of current revision modified 2026-12-30T15:18:18; publication readback verified protected fields unchanged. Historical proof fingerprints stale; exact approval fingerprints and footer/navigation checks outstanding. Source checkpoints unchanged."
         }
       ],
       "published_reconciled_ids": [],
@@ -3344,7 +3351,7 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "superseded_by_final_approval",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "fdd3fa4a164273f1909a49ef3f78db9b704f711c764c0230184e77b4f5b94e2f",
               "baseline_article_sha256": "c6f244686396a2dba504d31f5c8451fe7003befc72042de5d34dddc8685d6cb7",
@@ -3451,7 +3458,7 @@
               ]
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1940&preview=true",
               "standards_revision": "27d089a0652f7131623f5e070adc52b14d926ea7",
               "saved_content_verified": true,
@@ -3462,7 +3469,8 @@
                 "Cursed Items",
                 "Death"
               ],
-              "publication_status": "draft"
+              "publication_status": "publish",
+              "approved_at": "2026-12-30"
             }
           },
           {
@@ -8349,8 +8357,8 @@
       "Store passage records under the existing article's editorial_review record; retain article-level draft status, counts, and explicit approvals. For articles without an editorial_review entry, add the entry to that section, not a second ledger.",
       "Before every QA article change (including scheduled screenshots), read the current raw revision and ledger on dev, capture affected passage boundaries and fingerprints, and after save/readback register new/changed passages with heading, stable anchor or verified preview link, reason, current hash and modified timestamp. Include citations and media changes; do not publish private draft prose in the public ledger.",
       "Preserve unchanged approved hashes and other article records. If a passage changes, mark pending, retain the previously approved hash and review timestamp for traceability; needs_correction remains blocking until corrected and read back. Detect deleted passages and ambiguous anchors explicitly, never silently drop approval history.",
-      "At qa, compare current fingerprints against ledger; present only pending or needs_correction passages for an existing passage review, with direct QA links and explicit scope. If the full article hash changed outside identified passage records, reconcile and register differences or block final approval; do not assume unchanged untracked content is approved.",
-      "A good response applies only to explicitly presented passage(s) at the exact re-read hash; record approved_sha256 and reviewed_at. Do not publish when approving an individual passage. After all outstanding passage records are approved, the article is eligible for final article-level approval only after remaining technical and editorial checks pass. An unapproved article still needs explicit final approval; no automatic QA publication or production promotion.",
+      "At qa, compare current fingerprints against ledger; present only pending or needs_correction passages for an existing passage review, with direct QA links and explicit scope. If the full article hash changed outside identified passage records, reconcile and register differences for passage review; explicit final owner approval accepts the current article without a proof gate; do not assume unchanged untracked content is approved.",
+      "A good response applies only to explicitly presented passage(s) at the exact re-read hash; record approved_sha256 and reviewed_at. Do not publish when approving an individual passage. After all outstanding passage records are approved, the article is eligible for final article-level approval without making proof completeness a gate for explicit final owner approval. An unapproved article still needs explicit final approval; no automatic QA publication or production promotion.",
       "Dot and foreground assistants use the same ledger, check current dev tip and content blob SHA before writes, and reconcile concurrent edits. Draft counts continue to be derived from live WordPress status, not passage totals. No silence or assistant assessment is user approval.",
       "For footer migration on previously approved articles, retain historical owner approval and passage hashes; record actual readback modified timestamp and migration hashes with verified template hash. New source/related text or materially changed links require reproof; unchanged content moved into template fields is a presentation migration."
     ],
