@@ -3821,6 +3821,155 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1810,
+            "modified": "2026-12-30T07:07:10",
+            "source_verification": {
+              "SourceCommitSha": "52956d42bde950d67e1fb39bf560f2776e3361da",
+              "VerifiedCommitSha": "52956d42bde950d67e1fb39bf560f2776e3361da",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Scripts/GameCommandScripts/OpenScript.cs",
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs",
+                "AngbandOS.GamePacks.Cthangband/Tiles/LockedDoor0Tile.cs",
+                "AngbandOS.GamePacks.Cthangband/Tiles/LockedDoor1Tile.cs"
+              ],
+              "SourceSymbols": [
+                "OpenScript",
+                "Game.OpenDoor",
+                "Game.BashClosedDoor",
+                "Game.CloseDoor",
+                "SearchScript",
+                "Game.ReplaceSecretDoor",
+                "LockedDoor0Tile.LockLevel",
+                "LockedDoor1Tile.LockLevel"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "898c18f563011a750f93a97cb6806e20bf14df8965dac779b18e1a501640b833",
+              "baseline_article_sha256": "b3930ab920c8b190564b760dea77bd524728fcd510a90d474a3b15c3056e7937",
+              "current_body_and_footer_sha256": "b7cec54ba25f37d82842ad78944efa920e951d9db11aead1157d502df3720b98",
+              "passages": [
+                {
+                  "passage_id": "1810:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Distinguish stuck doors from failed attempts",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "15b4d0476d72ae778ef054467cfdf6af9201632006902fe2cac0cba1eb407f0d",
+                  "modified_site": "2026-12-30T07:07:10",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1810:1",
+                  "heading": "Opening a door",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Document inverted lock check",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "a096861cf00dc5026dc2cb1f9bd93486467a555333049d952d92523d2a038528",
+                  "modified_site": "2026-12-30T07:07:10",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1810:2",
+                  "heading": "Finding a hidden passage",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain secret door discovery",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "8631d20775007bbf2ae8576b5c400685af9846bc6433a7ffaba43bb6498f83be",
+                  "modified_site": "2026-12-30T07:07:10",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1810:3",
+                  "heading": "Forcing a door",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain bashing and broken doors",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "8c57e3f2fdfa2c1f4fcb53e2da7ba95e09b6a4944001d31bcacbcde2df01a270",
+                  "modified_site": "2026-12-30T07:07:10",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1810:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin eight ranges and remove duplicate evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "8aa4c56a4fa00609630921359b87c24fbe6a35a94e376a4fd0612286eaef97b4",
+                  "modified_site": "2026-12-30T07:07:10",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1810:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "0db58cda8c5572209ef881a56a66910caff0e28024f2c04446762a6e43ab3b1e",
+                  "modified_site": "2026-12-30T07:07:10",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1810:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned dungeon door",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "c2a7b5795bdc47394a4465c3a14e39c8378cee394a6b1b2ad9d18e31d206cb75",
+                  "modified_site": "2026-12-30T07:07:10",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+              "standards_revision": "52956d42bde950d67e1fb39bf560f2776e3361da",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10597,
+              "verified_navigation": [
+                "Distance Attacks",
+                "Dungeon Feelings"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
