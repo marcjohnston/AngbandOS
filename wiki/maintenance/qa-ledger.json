@@ -4403,6 +4403,153 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 2060,
+            "modified": "2026-12-30T11:02:59",
+            "source_verification": {
+              "SourceCommitSha": "f08aef983a1e08a0aab9b2f6ff444d22635c9295",
+              "VerifiedCommitSha": "f08aef983a1e08a0aab9b2f6ff444d22635c9295",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Singletons/CharacterClass.cs",
+                "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs",
+                "AngbandOS.Core/Scripts/RestoreLevelScript.cs"
+              ],
+              "SourceSymbols": [
+                "Game.CheckExperience",
+                "Game.GainExperience",
+                "Game.LoseExperience",
+                "Game.DamageMonster",
+                "CharacterClass.CastSpell",
+                "ExpAttackEffect.ApplyToPlayer",
+                "RestoreLevelScript.ExecuteEatOrQuaffScript"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "6132ba18c2a2906c66eb0740f0fb28c48d7596fc8e6ef02fb4f3dcc55d2d6ff6",
+              "baseline_article_sha256": "df3c8a2fe96fe159c83af52ce4f0def9b9efaf610d5b9ac31fffbc5e05349937",
+              "current_body_and_footer_sha256": "625dd0e10d3b30335cddeba819d797eff07cce170c57c03a77dc3b64e8cdcae1",
+              "passages": [
+                {
+                  "passage_id": "2060:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Separate character level and depth",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "9efd8f4c1fb1ec0e6e8008e8781913002e63846da30c3b6c884fba5134da0e28",
+                  "modified_site": "2026-12-30T11:02:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2060:1",
+                  "heading": "When your level changes",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain experience thresholds",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "93a633f763256631d52c4c56e5e638a31bb16eaa89a5a231897ad362d7b87db3",
+                  "modified_site": "2026-12-30T11:02:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2060:2",
+                  "heading": "Why rewards vary",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain repeat kills and first attempts",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "145cff835848069725a0ca1cf517b0f3a7e4bb60c53434859bafc33a1424d627",
+                  "modified_site": "2026-12-30T11:02:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2060:3",
+                  "heading": "Recovering lost experience",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Show restoration example",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "2093165e49eea5d0767f79c3a70eb499f035a6fe7eb8205fabfbba4e56a5a886",
+                  "modified_site": "2026-12-30T11:02:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2060:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin seven ranges and remove duplicate evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "31a9a51cbe1b0a78b64cd0d36e28b924cbf83fbd3b9d8cbcc3e232deb9c7a198",
+                  "modified_site": "2026-12-30T11:02:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2060:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "46b13f4f1cde04e1af49fc7bc74b123f1c79b808ce601681bdd48c21c83829ac",
+                  "modified_site": "2026-12-30T11:02:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2060:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned journal illustration",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "e6073aa6444ced491170b2f14e4dde158a07cbafd0054973c4aae9cefd0e3600",
+                  "modified_site": "2026-12-30T11:02:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+              "standards_revision": "f08aef983a1e08a0aab9b2f6ff444d22635c9295",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10608,
+              "verified_navigation": [
+                "Equipment",
+                "Fighting"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
