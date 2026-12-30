@@ -2387,6 +2387,146 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1781,
+            "modified": "2026-12-29T21:06:20",
+            "source_verification": {
+              "SourceCommitSha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+              "VerifiedCommitSha": "c4485178e73231eed2df8ef258aa4318d17a3d0d",
+              "VerifiedDate": "2026-12-29",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Singletons/CharacterClass.cs"
+              ],
+              "SourceSymbols": [
+                "Game.CheckExperience",
+                "CharacterClass.GetEffectiveAttributeSet"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "d0a079040617c7c1703d7321f0b854b926e7d5a93fa4b8764ef8ce059830161e",
+              "baseline_article_sha256": "2fb7566f0a368dc3ac8cc2fc56171ea5a9398db9441ed4ced192f04dffbe9537",
+              "current_body_and_footer_sha256": "f4cc14461bfec5a2d30d39b244f456aa628e4f3e7438dbccdfcca1240dad2470",
+              "passages": [
+                {
+                  "passage_id": "1781:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain current versus highest level",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "4ce1b9b7d56510497fdff7f02bfdcbba5c9df4e26f794bb3757b74085bccaa8b",
+                  "modified_site": "2026-12-29T21:06:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1781:1",
+                  "heading": "How experience changes your level",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Describe thresholds and updates",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "e33659aff8da9735d29733d336d7b853aaa5f3d919f4cfc04dda66d41b73c023",
+                  "modified_site": "2026-12-29T21:06:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1781:2",
+                  "heading": "Reaching a new highest level",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain recovery, rewards and mutation chance",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "bc15740e36969ec3e63a02b98c085e1bbcac809aca39c1652732341f25efda91",
+                  "modified_site": "2026-12-29T21:06:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1781:3",
+                  "heading": "Checking your class benefits",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Clarify heavy armor conditions",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "838ed77c9c8648a2f8bd339b68050c48ff31a2889d5ecb66d7d12546035f01c1",
+                  "modified_site": "2026-12-29T21:06:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1781:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Normalize source evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "f8fcc28b2558c8a97c8c3fc240d42889def4c87e873bf88b31b4f7aaee5a20b4",
+                  "modified_site": "2026-12-29T21:06:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1781:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Link QA pages",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "4a85baa2a6c98b3363778d1bbf665b526ba915f2a58ce811e52a49e889d1a496",
+                  "modified_site": "2026-12-29T21:06:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1781:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Add captioned featured art",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "986eeb287a98f08c3184665056c27873c2a7779f69ef7da5ebfd5934c4e3a6b4",
+                  "modified_site": "2026-12-29T21:06:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+              "standards_revision": "c4485178e73231eed2df8ef258aa4318d17a3d0d",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10577,
+              "verified_navigation": [
+                "Casting",
+                "Character Classes"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
