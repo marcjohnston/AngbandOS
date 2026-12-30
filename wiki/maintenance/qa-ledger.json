@@ -4550,6 +4550,148 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1939,
+            "modified": "2026-12-30T13:06:35",
+            "source_verification": {
+              "SourceCommitSha": "23b64f94821d687fce40ae39e650b1e15fb42872",
+              "VerifiedCommitSha": "23b64f94821d687fce40ae39e650b1e15fb42872",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs"
+              ],
+              "SourceSymbols": [
+                "Game.SkillMelee",
+                "Game.PlayerCheckHitOnMonster",
+                "RenderCharacterScript.PrintCategorizedNumber",
+                "Game.ToHitBonusMultipler"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "fef3536f770e4dc5ea69304891c5389677d87270d2a939f89cc06027f151e6c8",
+              "baseline_article_sha256": "dd2fea2995cfd825a1fc7fd80e5c81f268a7696886b616a81eb8192ef73bac66",
+              "current_body_and_footer_sha256": "287c61df6d8bea6b8eda27e0d23b28b89d5bba13b0ed82d97718bb13a88f3f96",
+              "passages": [
+                {
+                  "passage_id": "1939:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Distinguish accuracy from damage",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "03b409d5ceac9c62c589fb3c5207f674d78c0e3cbd2d16ce06b116de348f60bc",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:1",
+                  "heading": "Reading the rating",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain percent sign and score bands",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "a1282d920bc42ce54cd591f13f746f7e309794eda4995cf3a541ec8e324ea804",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:2",
+                  "heading": "What changes your score",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Verify temporary effects and melee calculation",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "149944389e4a6535c19a78b91480aa7d0c746d511877050752f639efa62bec97",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:3",
+                  "heading": "Comparing two weapons",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Compare blows and unknown weapon bonuses",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "294577f733a6ce199bb4d4118df66e40f135c39db44d7b58169da58398eb34d6",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin six ranges and remove duplicate evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "811474847e5f5df080ec5faa1f99e8302da625450a9f445c73e4539abca7cca0",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "bef33a126b15b9480f50b8baf9db71d12e7f96a9b66a4d5271ffd81c7c05bd03",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned practice dummy",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "fa1f2329a0e2f56fc0258b6c2670e701d0c533dacc0b1ab452532bba127a6d33",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+              "standards_revision": "23b64f94821d687fce40ae39e650b1e15fb42872",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10610,
+              "verified_navigation": [
+                "Experience",
+                "Fixed Artifacts"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
