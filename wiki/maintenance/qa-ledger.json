@@ -3099,6 +3099,148 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1759,
+            "modified": "2026-12-30T02:04:42",
+            "source_verification": {
+              "SourceCommitSha": "8a11bf7168e596ad7978b360a196eb0ba738b88b",
+              "VerifiedCommitSha": "8a11bf7168e596ad7978b360a196eb0ba738b88b",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs"
+              ],
+              "SourceSymbols": [
+                "Game.ProcessCommand",
+                "Game.RequestCommand",
+                "Game.GetDirectionWithAim",
+                "ListCommandsScript.ExecuteScript"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "7c87e861cacac2a1ce4f6a9620b520ae552373be60fea44e23dfdde593dd7503",
+              "baseline_article_sha256": "f202a4f2be1e0995b809b016639ccb09f591b1230ed95c6aeb4f05f1196a8114",
+              "current_body_and_footer_sha256": "9276a0f35dbd84a54a31d98fc00faf71c353908dcfb8d5100444c070f8918326",
+              "passages": [
+                {
+                  "passage_id": "1759:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Distinguish prompts and commands",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "bde8d0b97658e5ae032e3fa4ff239fcaa726acc32f0a0b6993013362a4a88107",
+                  "modified_site": "2026-12-30T02:04:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1759:1",
+                  "heading": "Find a command",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain default keys and enabled commands",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "76a5b2349de828a31ba3c6ffa82fe6f784a78330341b3acdb7c6f4f7e344be24",
+                  "modified_site": "2026-12-30T02:04:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1759:2",
+                  "heading": "Answer an aiming prompt",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain target selection and reuse",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "ac8de0380d132dff9a31c5ed98ceec4d9694aa618ba1b50aa7f4246b38c6c260",
+                  "modified_site": "2026-12-30T02:04:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1759:3",
+                  "heading": "Save your game or retire",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Separate saving, drinking and retirement",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "4c2870a091a8f6c0f72397c3f7e263e45b8aaed8c855d901f39e2ba59206e842",
+                  "modified_site": "2026-12-30T02:04:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1759:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin five source ranges",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "48794fd1b0097c861ad8ef6d287a782c03d902708b8d5a80b72d67b955337954",
+                  "modified_site": "2026-12-30T02:04:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1759:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related QA articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "d83002e82db2a848f23a8eedd2d285e590269bb7ddbc33afc179f7b1b8828243",
+                  "modified_site": "2026-12-30T02:04:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1759:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install original captioned art",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "ea5342fad14d4dec5e34a735319f24f1e884bd8b0091e5beacc907877e30adb3",
+                  "modified_site": "2026-12-30T02:04:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+              "standards_revision": "8a11bf7168e596ad7978b360a196eb0ba738b88b",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10587,
+              "verified_navigation": [
+                "Combat",
+                "Cursed Items"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
