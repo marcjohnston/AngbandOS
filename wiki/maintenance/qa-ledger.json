@@ -4112,6 +4112,154 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 2032,
+            "modified": "2026-12-30T09:07:34",
+            "source_verification": {
+              "SourceCommitSha": "5b7736b06e2ac56563417ff8e66d19f974791639",
+              "VerifiedCommitSha": "5b7736b06e2ac56563417ff8e66d19f974791639",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Models/Item.cs",
+                "AngbandOS.Core/Models/Store.cs",
+                "AngbandOS.Core/Scripts/SellScript.cs",
+                "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+                "AngbandOS.Core/Game.cs"
+              ],
+              "SourceSymbols": [
+                "Item.Value",
+                "Store.MarkupItem",
+                "Store.MarkdownItem",
+                "Store.StoreCanAcceptMoreItems",
+                "SellScript.SellHaggle",
+                "BuyHouseScript.ExecuteScript",
+                "Game.MoveHouse"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "1de36b038cd7952edb2957f2d5302b075ac4b163d0dadd6582af2bf2c13b3486",
+              "baseline_article_sha256": "c82ebd36e597e4af02836891f788f0c057ad48ddc9cfc80ea42a8670896c716b",
+              "current_body_and_footer_sha256": "37b60a2e1ee90e8de1fc95e617cfcbb96b57df92b323e108add2dc4e6396b3eb",
+              "passages": [
+                {
+                  "passage_id": "2032:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Distinguish stack totals from value",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "cf63faeee31399a1e5b5238addd37b11b0d9e1bd1728bda9e3845f4548c75dd5",
+                  "modified_site": "2026-12-30T09:07:34",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2032:1",
+                  "heading": "What you know changes the value",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain knowledge and discount handling",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "5d21000d904ac1bd9f79fc9b7fa567c859850006e3d4673f90ac9e7f5da5fbcb",
+                  "modified_site": "2026-12-30T09:07:34",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2032:2",
+                  "heading": "How a merchant makes an offer",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Show per-item limit and sale calculation",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "78e80b3619d69ffbe1de598d236e012319ea67aaf77ae6c4884159eeca5470c7",
+                  "modified_site": "2026-12-30T09:07:34",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2032:3",
+                  "heading": "Storing belongings and moving house",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Flag exact-price deed rejection and explain storage",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "b0d7fae5ba6f844ff683ea1bdeede55431784a1005264865b7f5ff0be449fb7f",
+                  "modified_site": "2026-12-30T09:07:34",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2032:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin six ranges and remove duplicate evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "a41dfe9e2d3ff9854dacc1e883663f3a572f869a33c872c3cc54632f0e87b6c1",
+                  "modified_site": "2026-12-30T09:07:34",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2032:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "4272b3170885738813872417112be98df3277a7599752798eb1e5192186b27b2",
+                  "modified_site": "2026-12-30T09:07:34",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2032:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned coin purse",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "f354bc50149ec48d062d1d19cf439cf71a6fadbba9c09c9e671464856ebb6298",
+                  "modified_site": "2026-12-30T09:07:34",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+              "standards_revision": "5b7736b06e2ac56563417ff8e66d19f974791639",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10601,
+              "verified_navigation": [
+                "Dungeon Generation and Layout",
+                "Ego Items"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
