@@ -85,75 +85,74 @@ The player-facing reference for reusable game systems and mechanics. Its editori
 | 6 | Character Advancement | Explains leveling, acquired abilities and progression benefits. |
 | 7 | Character Classes | Explains how a character's class shapes starting abilities and gameplay options. |
 | 8 | Character Creation | Explains how a new character is created and enters the game. |
-| 9 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. |
-| 10 | Combat | Explains how attacks are made and resolved, including how attacks connect with targets. |
-| 11 | Commands | Explains prompt context, default commands, and how enabled AngbandOS commands are dispatched. |
-| 12 | Cursed Items | Explains how curses affect items, characters, and the use or removal of cursed equipment. |
-| 13 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. |
-| 14 | Death | Explains what happens when a character dies. |
-| 15 | Digging and Mining | Explains digging and mining mechanics, terrain alteration and factors affecting digging performance. |
-| 16 | Disarming | Explains the character capability used to safely disarm traps and, where supported, handle locks, including the factors that affect success. |
-| 17 | Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. |
-| 18 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. |
-| 19 | Dungeon Feelings | Explains indications of dungeon danger and treasure. |
-| 20 | Dungeon Generation and Layout | Explains how dungeon levels are structured and generated, including their layouts and the features that shape exploration. |
-| 21 | Economy | Explains value, costs, rewards, and other resources. |
-| 22 | Ego Items | Explains named rare enhancements, reusable properties, and why an ego item is not an artifact. |
-| 23 | Equipment | Explains equipment containers, slots and equipment mechanics. |
-| 24 | Experience | Explains how experience is earned, lost and restored. |
-| 25 | Fighting | Explains the character's trained ability in close combat and how it contributes to melee attack outcomes. |
-| 26 | Fixed Artifacts | Explains predefined artifact identities, compatible generation, rarity checks, and GamePack mappings. |
-| 27 | Gods | Explains the general role of gods and how players interact with the god system. |
-| 28 | Haggling | Explains final shop offers without counteroffers in AngbandOS, with a clearly labeled comparison to vanilla Angband and Moria. |
-| 29 | Help | Explains how players access and use in-game help and reference information. |
-| 30 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
-| 31 | Input | Explains how player input is received and interpreted. |
-| 32 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
-| 33 | Inventory | Explains inventory containers, carrying and item management. |
-| 34 | Item Identification | Explains methods and processes for identifying items. |
-| 35 | Item Knowledge | Explains known and unknown item properties and attributes. |
-| 36 | Items | Introduces item kinds, generation, rarity, and item state; links to Ego Items, Random Artifacts, and Fixed Artifacts. |
-| 37 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
-| 38 | Line of Sight / LOS | Explains how walls, terrain, and other obstructions affect visibility. |
-| 39 | Magical Devices | Explains the character capability used to operate magical devices and the factors that influence successful use. |
-| 40 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
-| 41 | Melee Combat | Explains how characters make close-range attacks against adjacent creatures. |
-| 42 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
-| 43 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
-| 44 | Monster Drops | Explains how monsters yield items and rewards. |
-| 45 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
-| 46 | Movement | Explains how characters move through the world and how movement attempts are handled. |
-| 47 | Mutations | Explains acquired changes to characters, including active, passive and random effects. |
-| 48 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
-| 49 | Pets | Explains how friendly monsters join, follow and fight alongside characters, and how they affect mana recovery. |
-| 50 | Quests | Explains quest acceptance, progression, completion and failure. |
-| 51 | Races | Explains how a character's race influences starting traits and gameplay. |
-| 52 | Racial Powers | Explains race-granted powers, their availability, concentration and resource costs. |
-| 53 | Random Artifacts | Explains how AngbandOS generates artifact properties and names for an existing item. |
-| 54 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
-| 55 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
-| 56 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
-| 57 | Save and Restore | Explains how a game is saved and later resumed. |
-| 58 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
-| 59 | Scent | Explains how scent information is produced and used to track or locate creatures. |
-| 60 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
-| 61 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
-| 62 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
-| 63 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
-| 64 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
-| 65 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
-| 66 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
-| 67 | Terrain | Explains how characters interact with terrain and environmental features. |
-| 68 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
-| 69 | Towns | Explains town facilities and their role in gameplay. |
-| 70 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
-| 71 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
-| 72 | Visibility | Explains when locations and creatures are visible to the player. |
-| 73 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
+| 9 | Combat | Explains how attacks are made and resolved, including how attacks connect with targets. |
+| 10 | Commands | Explains prompt context, default commands, and how enabled AngbandOS commands are dispatched. |
+| 11 | Cursed Items | Explains how curses affect items, characters, and the use or removal of cursed equipment. |
+| 12 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. |
+| 13 | Death | Explains what happens when a character dies. |
+| 14 | Digging and Mining | Explains digging and mining mechanics, terrain alteration and factors affecting digging performance. |
+| 15 | Disarming | Explains the character capability used to safely disarm traps and, where supported, handle locks, including the factors that affect success. |
+| 16 | Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. |
+| 17 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. |
+| 18 | Dungeon Feelings | Explains indications of dungeon danger and treasure. |
+| 19 | Dungeon Generation and Layout | Explains how dungeon levels are structured and generated, including their layouts and the features that shape exploration. |
+| 20 | Economy | Explains value, costs, rewards, and other resources. |
+| 21 | Ego Items | Explains named rare enhancements, reusable properties, and why an ego item is not an artifact. |
+| 22 | Equipment | Explains equipment containers, slots and equipment mechanics. |
+| 23 | Experience | Explains how experience is earned, lost and restored. |
+| 24 | Fighting | Explains the character's trained ability in close combat and how it contributes to melee attack outcomes. |
+| 25 | Fixed Artifacts | Explains predefined artifact identities, compatible generation, rarity checks, and GamePack mappings. |
+| 26 | Gods | Explains the general role of gods and how players interact with the god system. |
+| 27 | Haggling | Explains final shop offers without counteroffers in AngbandOS, with a clearly labeled comparison to vanilla Angband and Moria. |
+| 28 | Help | Explains how players access and use in-game help and reference information. |
+| 29 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
+| 30 | Input | Explains how player input is received and interpreted. |
+| 31 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
+| 32 | Inventory | Explains inventory containers, carrying and item management. |
+| 33 | Item Identification | Explains methods and processes for identifying items. |
+| 34 | Item Knowledge | Explains known and unknown item properties and attributes. |
+| 35 | Items | Introduces item kinds, generation, rarity, and item state; links to Ego Items, Random Artifacts, and Fixed Artifacts. |
+| 36 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
+| 37 | Line of Sight / LOS | Explains how walls, terrain, and other obstructions affect visibility. |
+| 38 | Magical Devices | Explains the character capability used to operate magical devices and the factors that influence successful use. |
+| 39 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
+| 40 | Melee Combat | Explains how characters make close-range attacks against adjacent creatures. |
+| 41 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
+| 42 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
+| 43 | Monster Drops | Explains how monsters yield items and rewards. |
+| 44 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
+| 45 | Movement | Explains how characters move through the world and how movement attempts are handled. |
+| 46 | Mutations | Explains acquired changes to characters, including active, passive and random effects. |
+| 47 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
+| 48 | Pets | Explains how friendly monsters join, follow and fight alongside characters, and how they affect mana recovery. |
+| 49 | Quests | Explains quest acceptance, progression, completion and failure. |
+| 50 | Races | Explains how a character's race influences starting traits and gameplay. |
+| 51 | Racial Powers | Explains race-granted powers, their availability, concentration and resource costs. |
+| 52 | Random Artifacts | Explains how AngbandOS generates artifact properties and names for an existing item. |
+| 53 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
+| 54 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
+| 55 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
+| 56 | Save and Restore | Explains how a game is saved and later resumed. |
+| 57 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
+| 58 | Scent | Explains how scent information is produced and used to track or locate creatures. |
+| 59 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
+| 60 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
+| 61 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
+| 62 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
+| 63 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
+| 64 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
+| 65 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
+| 66 | Terrain | Explains how characters interact with terrain and environmental features. |
+| 67 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 68 | Towns | Explains town facilities and their role in gameplay. |
+| 69 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
+| 70 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
+| 71 | Visibility | Explains when locations and creatures are visible to the player. |
+| 72 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
 
 ### 6. Angband Catalog
 
-A Catalog overview is an index of identifiable, source-backed entries, not a general mechanics chapter. Give each real native entry its own canonical detail article. Spells and Monsters are catalogable entries even though they are not inventory objects: use one page per native monster and per class-specific spell record, including variant spell costs and effects rather than merging by display name. Show related cross-index links without creating duplicate articles. If a proposed overview has no identifiable native entries, treat it as a Game Reference candidate or an explicit scope note; do not invent a roster. **Abilities** indexes the five vanilla Angband 4.2.6 stats. Also include Charisma as the owner-approved AngbandOS addition, explicitly separate from the vanilla roster. Keep the structure flat: section → class → entry. Do not add generic Items or Weapons parents. Swords, Polearms and Hafted Weapons sit alongside Digging Tools and Bows and Launchers. Use native base types, including axes under Polearms. Armor is split into nine native types, and books are split by the four native realms without generic Armor or Books parents. The four untyped display/implementation records are not collectible Catalog entries; explain the player-visible markers in Reading the Angband Screen. Do not move native Angband data into Game Reference as if it described AngbandOS; distinguish the baseline and framework behavior according to the [Game Reference standard](wiki-game-reference-standard.md).
+A Catalog overview is an index of identifiable, source-backed entries, not a general mechanics chapter. Character Sheet is an owner-approved standalone native display reference rather than a category roster or general mechanic. GamePack-configured views, widgets and commands that render views belong in Game Designer once implemented. Give each real native entry its own canonical detail article. Spells and Monsters are catalogable entries even though they are not inventory objects: use one page per native monster and per class-specific spell record, including variant spell costs and effects rather than merging by display name. Show related cross-index links without creating duplicate articles. If a proposed overview has no identifiable native entries, treat it as a Game Reference candidate or an explicit scope note; do not invent a roster. **Abilities** indexes the five vanilla Angband 4.2.6 stats. Also include Charisma as the owner-approved AngbandOS addition, explicitly separate from the vanilla roster. Keep the structure flat: section → class → entry. Do not add generic Items or Weapons parents. Swords, Polearms and Hafted Weapons sit alongside Digging Tools and Bows and Launchers. Use native base types, including axes under Polearms. Armor is split into nine native types, and books are split by the four native realms without generic Armor or Books parents. The four untyped display/implementation records are not collectible Catalog entries; explain the player-visible markers in Reading the Angband Screen. Do not move native Angband data into Game Reference as if it described AngbandOS; distinguish the baseline and framework behavior according to the [Game Reference standard](wiki-game-reference-standard.md).
 
 Fixed artifacts have one canonical detail article under their actual item class, identified by the approved green marker and matching hover tint. Do not add a separate Fixed Artifacts Catalog index. The Fixed Artifacts chapter in Game Reference owns general AngbandOS mechanics; Catalog detail pages keep the individual source-backed native records.
 
@@ -172,42 +171,43 @@ Angband Catalog is the public name for the AngbandOS Default Configuration Catal
 | 5 | Boots | Indexes native boots and their distinct source-backed entries. |
 | 6 | Bows and Launchers | Lists bows, slings, and crossbows used to fire ammunition. |
 | 7 | Character Classes | Lists native Angband character classes and describes their defining characteristics and game-specific abilities. |
-| 8 | Chests | Lists chests and their game-specific properties. |
-| 9 | Cloaks | Indexes native cloaks and their distinct source-backed entries. |
-| 10 | Crowns | Indexes native crowns and their distinct source-backed entries. |
-| 11 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
-| 12 | Divine Books | Indexes physical books of the native divine realm, preserving each class assignment. |
-| 13 | Dragon Armor | Indexes native dragon armor and their distinct source-backed entries. |
-| 14 | Dungeons | Indexes the native dungeon and distinguishes level-generation profiles from separate dungeons. |
-| 15 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
-| 16 | Food | Indexes native food kinds and their distinct source-backed entries. |
-| 17 | Gems and Metals | Lists native gems and metals that are collected as money, including gold. |
-| 18 | Gloves | Indexes native gloves and their distinct source-backed entries. |
-| 19 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
-| 20 | Hafted Weapons | Lists native hafted weapon kinds, including whips, flails, maces, and hammers. |
-| 21 | Hard Armor | Indexes native hard armor and their distinct source-backed entries. |
-| 22 | Helms | Indexes native helms and their distinct source-backed entries. |
-| 23 | Light Sources | Lists torches, lanterns, and other light sources. |
-| 24 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
-| 25 | Mushrooms | Indexes native mushroom kinds and their distinct source-backed entries. |
-| 26 | Nature Books | Indexes physical books of the native nature realm, preserving each class assignment. |
-| 27 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
-| 28 | Potions | Lists and describes the potions available in the game. |
-| 29 | Quests | Catalogs configured quests, types, objectives and rewards. |
-| 30 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
-| 31 | Rings | Lists the game's rings and their properties. |
-| 32 | Rods | Lists and describes the rods available in the game. |
-| 33 | Scrolls | Lists and describes the scrolls available in the game. |
-| 34 | Shadow Books | Indexes physical books of the native shadow realm, preserving each class assignment. |
-| 35 | Shields | Indexes native shields and their distinct source-backed entries. |
-| 36 | Soft Armor | Indexes native soft armor and their distinct source-backed entries. |
-| 37 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
-| 38 | Staffs | Lists and describes the staffs available in the game. |
-| 39 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
-| 40 | Swords | Lists native sword kinds, including daggers and other blades. |
-| 41 | Towns | Indexes the single native surface town, distinct from stores and Game Designer town definitions. |
-| 42 | Vaults | Indexes named native lesser, medium, and greater vault layouts; excludes records classified as Interesting room. |
-| 43 | Wands | Lists and describes the wands available in the game. |
+| 8 | Character Sheet | Describes the native character sheet, displayed character information, equipment properties, and display commands. |
+| 9 | Chests | Lists chests and their game-specific properties. |
+| 10 | Cloaks | Indexes native cloaks and their distinct source-backed entries. |
+| 11 | Crowns | Indexes native crowns and their distinct source-backed entries. |
+| 12 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
+| 13 | Divine Books | Indexes physical books of the native divine realm, preserving each class assignment. |
+| 14 | Dragon Armor | Indexes native dragon armor and their distinct source-backed entries. |
+| 15 | Dungeons | Indexes the native dungeon and distinguishes level-generation profiles from separate dungeons. |
+| 16 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
+| 17 | Food | Indexes native food kinds and their distinct source-backed entries. |
+| 18 | Gems and Metals | Lists native gems and metals that are collected as money, including gold. |
+| 19 | Gloves | Indexes native gloves and their distinct source-backed entries. |
+| 20 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
+| 21 | Hafted Weapons | Lists native hafted weapon kinds, including whips, flails, maces, and hammers. |
+| 22 | Hard Armor | Indexes native hard armor and their distinct source-backed entries. |
+| 23 | Helms | Indexes native helms and their distinct source-backed entries. |
+| 24 | Light Sources | Lists torches, lanterns, and other light sources. |
+| 25 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
+| 26 | Mushrooms | Indexes native mushroom kinds and their distinct source-backed entries. |
+| 27 | Nature Books | Indexes physical books of the native nature realm, preserving each class assignment. |
+| 28 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
+| 29 | Potions | Lists and describes the potions available in the game. |
+| 30 | Quests | Catalogs configured quests, types, objectives and rewards. |
+| 31 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
+| 32 | Rings | Lists the game's rings and their properties. |
+| 33 | Rods | Lists and describes the rods available in the game. |
+| 34 | Scrolls | Lists and describes the scrolls available in the game. |
+| 35 | Shadow Books | Indexes physical books of the native shadow realm, preserving each class assignment. |
+| 36 | Shields | Indexes native shields and their distinct source-backed entries. |
+| 37 | Soft Armor | Indexes native soft armor and their distinct source-backed entries. |
+| 38 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
+| 39 | Staffs | Lists and describes the staffs available in the game. |
+| 40 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
+| 41 | Swords | Lists native sword kinds, including daggers and other blades. |
+| 42 | Towns | Indexes the single native surface town, distinct from stores and Game Designer town definitions. |
+| 43 | Vaults | Indexes named native lesser, medium, and greater vault layouts; excludes records classified as Interesting room. |
+| 44 | Wands | Lists and describes the wands available in the game. |
 
 ### 7. Game Designer
 
