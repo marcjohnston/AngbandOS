@@ -1156,7 +1156,6 @@
         2019,
         2020,
         2021,
-        2032,
         2033,
         2034,
         2035,
@@ -1450,6 +1449,16 @@
           "approved_at": "2026-12-30",
           "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/equipment/",
           "verification_note": "Explicit owner approval of current revision; publication readback verified protected page fields unchanged. Exact approval fingerprints, caption and footer/navigation checks outstanding; source checkpoints unchanged."
+        },
+        {
+          "id": 2032,
+          "modified_site": "2026-12-30T17:12:10",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "article_revision_sha256": "60b2349a7946f273bf69bbd21d728d9da8571663aa2a531690427ca2665d112c",
+          "current_body_and_footer_sha256": "ff89e6689e5ea08c7b7dae13af27441f85dc5ea668f713f45fc41faeb9443b31",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/economy/",
+          "verification_note": "Explicit owner approval of current published revision. WordPress readback verified status and current fingerprints; historical passage and proof evidence retained. Caption and rendered footer/navigation checks outstanding; source checkpoints unchanged."
         }
       ],
       "published_reconciled_ids": [],
@@ -4089,7 +4098,7 @@
           },
           {
             "id": 2032,
-            "modified": "2026-12-30T15:08:33",
+            "modified": "2026-12-30T17:12:10",
             "source_verification": {
               "SourceCommitSha": "5b7736b06e2ac56563417ff8e66d19f974791639",
               "VerifiedCommitSha": "5b7736b06e2ac56563417ff8e66d19f974791639",
@@ -4114,7 +4123,7 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "approved",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "60b2349a7946f273bf69bbd21d728d9da8571663aa2a531690427ca2665d112c",
               "baseline_article_sha256": "1de36b038cd7952edb2957f2d5302b075ac4b163d0dadd6582af2bf2c13b3486",
@@ -4218,10 +4227,16 @@
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
-              ]
+              ],
+              "final_article_approval": {
+                "approved_at": "2026-12-30",
+                "article_revision_sha256": "60b2349a7946f273bf69bbd21d728d9da8571663aa2a531690427ca2665d112c",
+                "current_body_and_footer_sha256": "ff89e6689e5ea08c7b7dae13af27441f85dc5ea668f713f45fc41faeb9443b31",
+                "modified_site": "2026-12-30T17:12:10"
+              }
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
               "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
@@ -4232,7 +4247,7 @@
                 "Dungeon Generation and Layout",
                 "Ego Items"
               ],
-              "publication_status": "draft",
+              "publication_status": "publish",
               "mechanics_reviewed": true
             }
           },
