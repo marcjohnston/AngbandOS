@@ -2713,7 +2713,7 @@
           },
           {
             "id": 1925,
-            "modified": "2026-12-30T13:07:45",
+            "modified": "2026-12-30T13:10:23",
             "source_verification": {
               "SourceCommitSha": "184429b0bfc902c0c3fe26f281717ab2280f1c8f",
               "VerifiedCommitSha": "184429b0bfc902c0c3fe26f281717ab2280f1c8f",
@@ -2738,9 +2738,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "0e690dd5ca0937b24532acca64ba513bc83a78407e4762aaa5dd8c598b899a92",
+              "article_revision_sha256": "041371c7fe77e6993990be66260903b64556c4de3884c53edf1f51470dc96195",
               "baseline_article_sha256": "3eb4279cb1548d9fc5ec0222aa53eb672de4aa82b0faaa8a398ec5013f3c7459",
-              "current_body_and_footer_sha256": "bec324185b60e7018d36cdadc87b3d9fef5f0d9958ace8f2339ce34668f3f795",
+              "current_body_and_footer_sha256": "1920d240fe49e7d5d71d043bedd808016a5310574d00aebce129a52b6d344d5f",
               "passages": [
                 {
                   "passage_id": "1925:0",
@@ -2765,8 +2765,8 @@
                   "change_type": "revised_passage",
                   "reason": "Explain the first menu and three creation methods; use understated monospace menu labels",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "9a7f22d1b3ca9b0780bc0156dd54106c7e42f2c59db2aacaf9fcf237fbd0daa3",
-                  "modified_site": "2026-12-30T13:07:45",
+                  "revision_sha256": "6d1c0d671781f4923d2697ce3051cc0701402c1c564841e4847a0e3d377720e1",
+                  "modified_site": "2026-12-30T13:10:23",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -2859,7 +2859,7 @@
             "auto_proof": {
               "status": "pending_render_verification",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1925&preview=true",
-              "standards_revision": "17d99c12ca234fcf0c5897f7cc9b2eac85f2e30b",
+              "standards_revision": "001272d1803beb86a6d69785d34007898dd8e8dd",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": false,
