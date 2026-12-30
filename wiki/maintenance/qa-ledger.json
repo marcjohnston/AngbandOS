@@ -2244,6 +2244,149 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1912,
+            "modified": "2026-12-29T20:04:28",
+            "source_verification": {
+              "SourceCommitSha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+              "VerifiedCommitSha": "1ff270126000fccfa55cb1c985db2751e5187fab",
+              "VerifiedDate": "2026-12-29",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Scripts/UniversalScripts/CastScript.cs",
+                "AngbandOS.Core/Singletons/CharacterClass.cs",
+                "AngbandOS.Core/CharacterClasses/MindcrafterCharacterClass.cs"
+              ],
+              "SourceSymbols": [
+                "CastScript.ExecuteScript",
+                "CharacterClass.CastSpell",
+                "CharacterClass.CastMentalism",
+                "MindcrafterCharacterClass.Cast"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "c6467937966c20ad798c01deee560b29c6f954f40770be6a5443d21d9680cede",
+              "baseline_article_sha256": "8e4eea048fc40aa86fcffb3f623bb86feacaa9f2abcbbb45f8f9571d668d241d",
+              "current_body_and_footer_sha256": "14dc4d90ddfb45864d6b5cef1c34cd53234276be830962e715fb676852dc9f2e",
+              "passages": [
+                {
+                  "passage_id": "1912:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Casting risk",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "0b80a2a4235608f69612185674a0276d7e2aab5614a4fa39876ed17fbf9f252b",
+                  "modified_site": "2026-12-29T20:04:28",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1912:1",
+                  "heading": "Choosing a spell or talent",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Book and talent prerequisites",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "9ef84b3969d4102038826519835b34aca0a81e6ce7eacc3dc456b1ff272974c8",
+                  "modified_site": "2026-12-29T20:04:28",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1912:2",
+                  "heading": "What a failed attempt costs",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "First attempt experience",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "36fdc27a03a6439a4b72dabb284fe7ca7246d375f10a19506795dee229f2cdab",
+                  "modified_site": "2026-12-29T20:04:28",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1912:3",
+                  "heading": "Casting with too little mana",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Mana shortfall consequences",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "ef86a708882d242722d66ab59b60e9097e382bb186290b76d0fd22ed75247785",
+                  "modified_site": "2026-12-29T20:04:28",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1912:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Move legacy references to shared sources",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "f66ecfde9aa52fbcfcb467c9a2d2435414bc1dbeda14de4808253863df70379d",
+                  "modified_site": "2026-12-29T20:04:28",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1912:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Correct published and draft links",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "6b105c4c7243e6af824b0943e5892ebe0b170bd5ef0dfd7c900682cb56a8be0d",
+                  "modified_site": "2026-12-29T20:04:28",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1912:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned spellbook",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "f8adfa8d2de0730e241c5226105242881ef6861645566d121534a3b140a852e8",
+                  "modified_site": "2026-12-29T20:04:28",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+              "standards_revision": "1ff270126000fccfa55cb1c985db2751e5187fab",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10575,
+              "verified_navigation": [
+                "Attributes",
+                "Character Advancement"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
