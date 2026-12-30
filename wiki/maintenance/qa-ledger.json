@@ -1333,8 +1333,11 @@
         },
         {
           "id": 1678,
-          "modified_site": "2026-12-29T10:06:33",
-          "status": "publish"
+          "modified_site": "2026-12-29T10:14:36",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "approved_sha256": "e04c594b1c45c0e9331d1c09416ae5a89d2848bc1008ba36c198dc308fbf9581",
+          "current_body_and_footer_sha256": "84144d5d5250be5ac3c0415944c50b2aa38fe432d7c6a75d99b4f709decfe8da"
         },
         {
           "id": 1909,
