@@ -1134,7 +1134,6 @@
         1881,
         1894,
         1895,
-        1925,
         1926,
         1927,
         1928,
@@ -1401,6 +1400,15 @@
           "status": "publish",
           "approved_at": "2026-12-30",
           "verification_note": "Owner explicitly approved; publication verified through WordPress API. Browser rendering and revision hashes not verified in this execution."
+        },
+        {
+          "id": 1925,
+          "modified_site": "2026-12-30T13:36:06",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "approved_sha256": "48800c0e0c0f152e2baf2d93ed40a27448b19539a3537ea7ca3d80e69ee1de1c",
+          "current_body_and_footer_sha256": "9b783a821a902b869f6a804c4fbd6839103ec6b2be6eae991bb3c8f7b0f2d7f7",
+          "verification_note": "Owner renewed explicit approval after mobile verification limitation disclosed; publication, saved content, desktop rendering and metadata verified; mobile rendering remains unverified."
         }
       ],
       "published_reconciled_ids": [],
@@ -2713,7 +2721,7 @@
           },
           {
             "id": 1925,
-            "modified": "2026-12-30T13:14:16",
+            "modified": "2026-12-30T13:36:06",
             "source_verification": {
               "SourceCommitSha": "184429b0bfc902c0c3fe26f281717ab2280f1c8f",
               "VerifiedCommitSha": "184429b0bfc902c0c3fe26f281717ab2280f1c8f",
@@ -2857,7 +2865,7 @@
               ]
             },
             "auto_proof": {
-              "status": "pending_render_verification",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1925&preview=true",
               "standards_revision": "fd04e386d73cfd5146542c1441012c02f9e79bb2",
               "saved_content_verified": true,
@@ -2868,7 +2876,7 @@
                 "Character Classes",
                 "Character Status and Information"
               ],
-              "publication_status": "draft",
+              "publication_status": "publish",
               "native_caption_verified": true,
               "source_links_underlined": true,
               "approved_at": "2026-12-30",
