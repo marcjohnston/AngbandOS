@@ -2707,7 +2707,7 @@
           },
           {
             "id": 1925,
-            "modified": "2026-12-29T23:07:39",
+            "modified": "2026-12-30T13:07:45",
             "source_verification": {
               "SourceCommitSha": "184429b0bfc902c0c3fe26f281717ab2280f1c8f",
               "VerifiedCommitSha": "184429b0bfc902c0c3fe26f281717ab2280f1c8f",
@@ -2732,9 +2732,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "d74048b1a795513f212c305f7b222a6ff5ecb2c98e79ee4aabe96871765f2255",
+              "article_revision_sha256": "0e690dd5ca0937b24532acca64ba513bc83a78407e4762aaa5dd8c598b899a92",
               "baseline_article_sha256": "3eb4279cb1548d9fc5ec0222aa53eb672de4aa82b0faaa8a398ec5013f3c7459",
-              "current_body_and_footer_sha256": "94e0939bdee60dc5dedf9b92886286cc0a2f17d790bc8a18f812e67f5067e06f",
+              "current_body_and_footer_sha256": "bec324185b60e7018d36cdadc87b3d9fef5f0d9958ace8f2339ce34668f3f795",
               "passages": [
                 {
                   "passage_id": "1925:0",
@@ -2743,10 +2743,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Distinguish creation from loading",
+                  "reason": "Frame creation as a new adventure, distinct from loading",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "1d481f349135a2e7d6c210c604657b670400cf79a3f19a91571fc90a675d306c",
-                  "modified_site": "2026-12-29T23:07:39",
+                  "revision_sha256": "95d2f69be4c6b074e77862737d46f5b407db39276a7cddd354724a886cf206f9",
+                  "modified_site": "2026-12-30T13:07:45",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -2757,10 +2757,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Correct Re-use availability and defaults",
+                  "reason": "Explain the first menu and three creation methods; use understated monospace menu labels",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "ac851cfa47f19557284e9b283f7c7aa7d113f01299392cb5fe64691b04138b62",
-                  "modified_site": "2026-12-29T23:07:39",
+                  "revision_sha256": "9a7f22d1b3ca9b0780bc0156dd54106c7e42f2c59db2aacaf9fcf237fbd0daa3",
+                  "modified_site": "2026-12-30T13:07:45",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -2771,10 +2771,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain score assignment and confirmation",
+                  "reason": "Describe game mechanics without Web UI-specific controls",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "aabf90b7b6432d03271df2559ca0bb2d34970109aa1df37365640c46d159419d",
-                  "modified_site": "2026-12-29T23:07:39",
+                  "revision_sha256": "b1bd853d4ce91786b33712c67f40e16a7b7d174ec9b8f9bf1495ba7122f41951",
+                  "modified_site": "2026-12-30T13:07:45",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -2785,10 +2785,24 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Document naming and generation defect",
+                  "reason": "Describe naming mechanics independently of generation",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "bfd00d1ef6c6b567338e4f089d5e7b16d01e83f537dca306a7a3a3e0feddd79f",
-                  "modified_site": "2026-12-29T23:07:39",
+                  "revision_sha256": "4b57055a8e39719817ec7fc0ba7f0ded806117fd5702d7c5d7bae09cad8c3d58",
+                  "modified_site": "2026-12-30T13:07:45",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1925:7",
+                  "heading": "Generation",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1925&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "added_passage",
+                  "reason": "Explain generation numbering, intended name reset, and existing defect",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "e5fa6c608890cd07c2779a5167510a732c6fff26a6e3c379d594f098561bda4f",
+                  "modified_site": "2026-12-30T13:07:45",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -2837,12 +2851,12 @@
               ]
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "pending_render_verification",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1925&preview=true",
-              "standards_revision": "184429b0bfc902c0c3fe26f281717ab2280f1c8f",
+              "standards_revision": "17d99c12ca234fcf0c5897f7cc9b2eac85f2e30b",
               "saved_content_verified": true,
               "desktop_render_verified": true,
-              "mobile_render_verified": true,
+              "mobile_render_verified": false,
               "featured_media_id": 10581,
               "verified_navigation": [
                 "Character Classes",
