@@ -4260,6 +4260,149 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1928,
+            "modified": "2026-12-30T10:02:05",
+            "source_verification": {
+              "SourceCommitSha": "7c7c803bfba1168cc42fd51ae1c305167f61386c",
+              "VerifiedCommitSha": "7c7c803bfba1168cc42fd51ae1c305167f61386c",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Scripts/WieldScript.cs",
+                "AngbandOS.Core/Models/Item.cs",
+                "AngbandOS.Core/Game.cs"
+              ],
+              "SourceSymbols": [
+                "WieldScript.ExecuteScript",
+                "Item.TakeFromStack",
+                "Item.Takeoff",
+                "Game.InventoryCarry"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "cf5d442672f4f521dfca2789cb751ca760cc40b87793887095e8266531dbcf0a",
+              "baseline_article_sha256": "0b93b432cd99442c8d0ef7fa3dd9f63f69a1ebcf9c3f8bdc18b36092f43e1b65",
+              "current_body_and_footer_sha256": "fdfe246ecb6fe48b0f43dcd12cb6ca7891e375e10512933e0a37196d42139b00",
+              "passages": [
+                {
+                  "passage_id": "1928:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Distinguish carried and equipped gear",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "bdff7b7fe7f12f37fd17a3c8a1df7f580e3598a61e81ced60daf013a6fc21d5d",
+                  "modified_site": "2026-12-30T10:02:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1928:1",
+                  "heading": "Where an item goes",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain slot order",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "716be1bb684de891ef68d68b392c40132d4fcbf67c0c7c08bbaf418aa179cd8b",
+                  "modified_site": "2026-12-30T10:02:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1928:2",
+                  "heading": "When a curse affects a swap",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Clarify curse checks",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "47bcb9e890a0c71f68776501335e74f3fbf8fd3506a850fc033789c5c1922034",
+                  "modified_site": "2026-12-30T10:02:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1928:3",
+                  "heading": "Making room for the old item",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Flag potential stack loss when pack is full",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "bbb481b5c249f1d52bb2b826b157d3201feb9899a8d5be1f2a8160e2362f5e24",
+                  "modified_site": "2026-12-30T10:02:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1928:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin five ranges and remove duplicate evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "7d09e0207de1dd161570807307dede6d01ca2c052e29f8db72508594f1260c96",
+                  "modified_site": "2026-12-30T10:02:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1928:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "dda4d6c02789ee42f898619bef7491288a09153985b1d68cbcb75e6a4aff133e",
+                  "modified_site": "2026-12-30T10:02:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1928:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned gear illustration",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "7a8124df43e4060907c3ede765e58a7811a1d1f652bcf0eaa16f340983a022a0",
+                  "modified_site": "2026-12-30T10:02:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+              "standards_revision": "7c7c803bfba1168cc42fd51ae1c305167f61386c",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10603,
+              "verified_navigation": [
+                "Ego Items",
+                "Experience"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
