@@ -3467,7 +3467,7 @@
           },
           {
             "id": 2059,
-            "modified": "2026-12-30T04:59:15",
+            "modified": "2026-12-30T15:08:08",
             "source_verification": {
               "SourceCommitSha": "03a59f89b07f3c1ab63ec71bf4235b617439e97f",
               "VerifiedCommitSha": "03a59f89b07f3c1ab63ec71bf4235b617439e97f",
@@ -3493,9 +3493,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "d544cbe0d0228da1ea5ced5d670358461489244d227fc73d0e3f7eb4fb2b8011",
-              "baseline_article_sha256": "c79dbaa4fae486370c71c3906638c3b1a487a94a4df169890f735ef5c083b40b",
-              "current_body_and_footer_sha256": "2f12f9813d6d5000fbd389ba62836099a21aea13170ca2794ebf0d5d38b1644b",
+              "article_revision_sha256": "20f0883ca4647e517328ff86ed8bb8aba82682472f207e5147b0198ae8d2c89d",
+              "baseline_article_sha256": "d544cbe0d0228da1ea5ced5d670358461489244d227fc73d0e3f7eb4fb2b8011",
+              "current_body_and_footer_sha256": "3c4fe2a71a648f7e71912e8dd901c1e4dfd92e7b04d298bccaa429fa5763253f",
               "passages": [
                 {
                   "passage_id": "2059:0",
@@ -3504,38 +3504,38 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Separate warning from death",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "2704eb0dd4da925b7c9001d79d57b8a642ce76c0772ddfd12c97fe5830198521",
-                  "modified_site": "2026-12-30T04:59:15",
+                  "revision_sha256": "d29e277d27ae32f8299c14b0529e8324e9ed27f79217e696dc6e7e550b439e9a",
+                  "modified_site": "2026-12-30T15:08:08",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "2059:1",
-                  "heading": "When a hit can kill you",
+                  "heading": "Fatal damage",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain fatal threshold and rescue",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "597e8736fb1012d0bfda8a74feafefdf8eccb394887d82d7e468396f0e8fb3ba",
-                  "modified_site": "2026-12-30T04:59:15",
+                  "revision_sha256": "0f02ae52c6e86cc6b7ac8ad0a7c06115994800fbf2e0cc5569f8c8b73943a14e",
+                  "modified_site": "2026-12-30T15:08:08",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "2059:2",
-                  "heading": "How to leave a game safely",
+                  "heading": "Saving, surrender and retirement",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Distinguish saving from retirement",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "294c6ae0daf0dc743aded86aac4a5753e5cb85492bef210b296ff2c5cc752362",
-                  "modified_site": "2026-12-30T04:59:15",
+                  "revision_sha256": "a1a77b8a7612efc0d1bc8b074abb120dce29f679ca164ec78663050bd2bfdfe5",
+                  "modified_site": "2026-12-30T15:08:08",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -3600,7 +3600,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
-              "standards_revision": "03a59f89b07f3c1ab63ec71bf4235b617439e97f",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -3609,12 +3609,13 @@
                 "Damage",
                 "Digging and Mining"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           },
           {
             "id": 1745,
-            "modified": "2026-12-30T06:08:20",
+            "modified": "2026-12-30T15:08:14",
             "source_verification": {
               "SourceCommitSha": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
               "VerifiedCommitSha": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
@@ -3635,9 +3636,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "fc20da6479d0a17303993bcf37fcea21cec808a5acdbfe69ee70a04052635edd",
-              "baseline_article_sha256": "43cadded22f0b8da3d5a1b04a35698e1b3f9e784399b4974437f7d835ad648d0",
-              "current_body_and_footer_sha256": "4d0fb676881b0110033834a775eac02296db255557d05e05f2fec29ad4b10328",
+              "article_revision_sha256": "bf90857e0c287be3c624e4b2ce559316cc86b7d4ea4d5116bee5199357994aa9",
+              "baseline_article_sha256": "fc20da6479d0a17303993bcf37fcea21cec808a5acdbfe69ee70a04052635edd",
+              "current_body_and_footer_sha256": "184abfdf066cceba94bddc8f905af53d8601a2e0cc5b49ee6e15dd2a70fa0809",
               "passages": [
                 {
                   "passage_id": "1745:0",
@@ -3646,52 +3647,52 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Compare targets in a line",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "d754f6e609b9dc65a9b0ca22c5a1f9194dbd1e3e7a4f1ddafe59472028029f95",
-                  "modified_site": "2026-12-30T06:08:20",
+                  "revision_sha256": "d66a8c78888dfd666f33b80537c4c85f015c749e0d4d0962daf80d0663384a3e",
+                  "modified_site": "2026-12-30T15:08:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1745:1",
-                  "heading": "Throwing an object",
+                  "heading": "Thrown objects",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain throw distance and breakage",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "5f581951d5e7f818341e9de1b8d6cd7677b090cd48311f35ad5856dcf2c717ba",
-                  "modified_site": "2026-12-30T06:08:20",
+                  "revision_sha256": "1c8ed6395e0d0333d09ef1f2d457310ab6b737a149d91cafdb40c599b2be7289",
+                  "modified_site": "2026-12-30T15:08:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1745:2",
-                  "heading": "Shooting with a launcher",
+                  "heading": "Launcher range and firing rate",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Compare attack costs",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "335cd788afd238d18693469540134d5427bdb1add437cdf64bce31cb4b3c2fec",
-                  "modified_site": "2026-12-30T06:08:20",
+                  "revision_sha256": "72a2c697eec3297683836d9d71b0c0a4490bf363f11645658be9d1485fc7de50",
+                  "modified_site": "2026-12-30T15:08:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1745:3",
-                  "heading": "Choosing a spell for the path",
+                  "heading": "Spell paths and areas of effect",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Clarify beam stopping rules",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "cafa64fa2a53f63549d0e422daaa25b6487fd325a3d5f318f1f6150c748f635b",
-                  "modified_site": "2026-12-30T06:08:20",
+                  "revision_sha256": "fa6f2585b4acc3946c116b868bc87afa9a6bbb648518065c15c0c783579e25d2",
+                  "modified_site": "2026-12-30T15:08:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -3742,7 +3743,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
-              "standards_revision": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -3751,12 +3752,13 @@
                 "Disarming",
                 "Doors"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           },
           {
             "id": 1810,
-            "modified": "2026-12-30T07:07:10",
+            "modified": "2026-12-30T15:08:20",
             "source_verification": {
               "SourceCommitSha": "52956d42bde950d67e1fb39bf560f2776e3361da",
               "VerifiedCommitSha": "52956d42bde950d67e1fb39bf560f2776e3361da",
@@ -3784,9 +3786,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "898c18f563011a750f93a97cb6806e20bf14df8965dac779b18e1a501640b833",
-              "baseline_article_sha256": "b3930ab920c8b190564b760dea77bd524728fcd510a90d474a3b15c3056e7937",
-              "current_body_and_footer_sha256": "b7cec54ba25f37d82842ad78944efa920e951d9db11aead1157d502df3720b98",
+              "article_revision_sha256": "3d8076919cde7376e8febc999a48b54f3ce817fed11c546b66ae76546eecf743",
+              "baseline_article_sha256": "898c18f563011a750f93a97cb6806e20bf14df8965dac779b18e1a501640b833",
+              "current_body_and_footer_sha256": "5ccb8ee7f4f6da82ce57f0a0e12f5b5fab9440700c13e0c709ff7d887c42b249",
               "passages": [
                 {
                   "passage_id": "1810:0",
@@ -3795,52 +3797,52 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Distinguish stuck doors from failed attempts",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "15b4d0476d72ae778ef054467cfdf6af9201632006902fe2cac0cba1eb407f0d",
-                  "modified_site": "2026-12-30T07:07:10",
+                  "revision_sha256": "ccc100699e198d709da8b53aacff0e279d7e364a4ee85b902a28399ec38a9be0",
+                  "modified_site": "2026-12-30T15:08:20",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1810:1",
-                  "heading": "Opening a door",
+                  "heading": "Opening attempts and locks",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Document inverted lock check",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "a096861cf00dc5026dc2cb1f9bd93486467a555333049d952d92523d2a038528",
-                  "modified_site": "2026-12-30T07:07:10",
+                  "revision_sha256": "31831c38262c8613d0c0f25a97b0e8bb671241ba6149f0ef0a9c730addabd469",
+                  "modified_site": "2026-12-30T15:08:20",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1810:2",
-                  "heading": "Finding a hidden passage",
+                  "heading": "Concealed doors",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain secret door discovery",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "8631d20775007bbf2ae8576b5c400685af9846bc6433a7ffaba43bb6498f83be",
-                  "modified_site": "2026-12-30T07:07:10",
+                  "revision_sha256": "d8aff08af9a297636b68967a6906124bee5066dc1b67539e46854610ee1d6d73",
+                  "modified_site": "2026-12-30T15:08:20",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1810:3",
-                  "heading": "Forcing a door",
+                  "heading": "Forced entry and breakage",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain bashing and broken doors",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "8c57e3f2fdfa2c1f4fcb53e2da7ba95e09b6a4944001d31bcacbcde2df01a270",
-                  "modified_site": "2026-12-30T07:07:10",
+                  "revision_sha256": "fd177b13ff1af5db91292ca35b4d8b1eaa9621b9ce5d2474c663c03bab6db533",
+                  "modified_site": "2026-12-30T15:08:20",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -3891,7 +3893,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
-              "standards_revision": "52956d42bde950d67e1fb39bf560f2776e3361da",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -3900,12 +3902,13 @@
                 "Distance Attacks",
                 "Dungeon Feelings"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           },
           {
             "id": 1991,
-            "modified": "2026-12-30T08:02:15",
+            "modified": "2026-12-30T15:08:26",
             "source_verification": {
               "SourceCommitSha": "39509107fadf4aadf0ec98016fd1d0e4933bcca9",
               "VerifiedCommitSha": "39509107fadf4aadf0ec98016fd1d0e4933bcca9",
@@ -3926,9 +3929,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "8e2df4de4e1800f0614a2a7e174d827a2800a21cd061fb4c295f10e652328784",
-              "baseline_article_sha256": "8fc00f7de080c208a1ea8c85ced135056cbc09dcb4dd43cf0ce72988e7ef556b",
-              "current_body_and_footer_sha256": "d0e03c6ea416ccbdea00e3e7cba1f7f01ca70b241adce66960d32e8bd5f4bcff",
+              "article_revision_sha256": "5a986b5c3203401840d4c3f986b8ad72ff9919925ae2675911222995444681aa",
+              "baseline_article_sha256": "8e2df4de4e1800f0614a2a7e174d827a2800a21cd061fb4c295f10e652328784",
+              "current_body_and_footer_sha256": "4e8123978d01da421b892cb93a4d959ede8fe688339997047f41a2f0fe6cb09c",
               "passages": [
                 {
                   "passage_id": "1991:0",
@@ -3937,10 +3940,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Contrast corridors and caverns",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "c3f754dc3a6f4fce8c87d426c16d9e4b2f1dfb69de5002af9afb5d8f9753fa58",
-                  "modified_site": "2026-12-30T08:02:15",
+                  "revision_sha256": "35edacce0f9b388153e335d48d97c50042944a2d6216243464cbbdf54fb16cbe",
+                  "modified_site": "2026-12-30T15:08:26",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -3951,38 +3954,38 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain room order and cavern chance per attempt",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "d99320f7f141c8dd2e76ea1309f39da3813b1b8f8dc0d613f23c3450f0d143e3",
-                  "modified_site": "2026-12-30T08:02:15",
+                  "revision_sha256": "51cf200a4c8d1cc8cfa24211eab546da987c84c1ab3a941f2c28dc6017dab8ac",
+                  "modified_site": "2026-12-30T15:08:26",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1991:2",
-                  "heading": "Which way the stairs lead",
+                  "heading": "Stair placement and direction",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1991&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Clarify return stairs and guardian placement",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "20a14fe0df70bd42e0eda9f640d9041782c90928ff07761437112b9fb661954a",
-                  "modified_site": "2026-12-30T08:02:15",
+                  "revision_sha256": "bf8553dfd6ece94969c0bae8c432428319e6e801b73d4394982458c45ba69afa",
+                  "modified_site": "2026-12-30T15:08:26",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1991:3",
-                  "heading": "Why the game tries another layout",
+                  "heading": "Conditions for rejecting a layout",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1991&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain acceptance and retry rules",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "800bf8d56804ef37b052a7b77a2a5ed8843952974771c5c7ea42bc4c6731feec",
-                  "modified_site": "2026-12-30T08:02:15",
+                  "revision_sha256": "d4e6c8d60970b7a0d32328247f0f78c988db5beb01ac50d5cd8cd5822927c25a",
+                  "modified_site": "2026-12-30T15:08:26",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4033,7 +4036,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1991&preview=true",
-              "standards_revision": "39509107fadf4aadf0ec98016fd1d0e4933bcca9",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -4042,12 +4045,13 @@
                 "Dungeon Feelings",
                 "Economy"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           },
           {
             "id": 2032,
-            "modified": "2026-12-30T09:07:34",
+            "modified": "2026-12-30T15:08:33",
             "source_verification": {
               "SourceCommitSha": "5b7736b06e2ac56563417ff8e66d19f974791639",
               "VerifiedCommitSha": "5b7736b06e2ac56563417ff8e66d19f974791639",
@@ -4074,9 +4078,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "1de36b038cd7952edb2957f2d5302b075ac4b163d0dadd6582af2bf2c13b3486",
-              "baseline_article_sha256": "c82ebd36e597e4af02836891f788f0c057ad48ddc9cfc80ea42a8670896c716b",
-              "current_body_and_footer_sha256": "37b60a2e1ee90e8de1fc95e617cfcbb96b57df92b323e108add2dc4e6396b3eb",
+              "article_revision_sha256": "60b2349a7946f273bf69bbd21d728d9da8571663aa2a531690427ca2665d112c",
+              "baseline_article_sha256": "1de36b038cd7952edb2957f2d5302b075ac4b163d0dadd6582af2bf2c13b3486",
+              "current_body_and_footer_sha256": "ff89e6689e5ea08c7b7dae13af27441f85dc5ea668f713f45fc41faeb9443b31",
               "passages": [
                 {
                   "passage_id": "2032:0",
@@ -4085,52 +4089,52 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Distinguish stack totals from value",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "cf63faeee31399a1e5b5238addd37b11b0d9e1bd1728bda9e3845f4548c75dd5",
-                  "modified_site": "2026-12-30T09:07:34",
+                  "revision_sha256": "7e9f1b11473789b3062cf718a20e80c9500655c72277b3bc3c9dd2bbecad0f80",
+                  "modified_site": "2026-12-30T15:08:33",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "2032:1",
-                  "heading": "What you know changes the value",
+                  "heading": "Item knowledge and value",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain knowledge and discount handling",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "5d21000d904ac1bd9f79fc9b7fa567c859850006e3d4673f90ac9e7f5da5fbcb",
-                  "modified_site": "2026-12-30T09:07:34",
+                  "revision_sha256": "a894225da26cf8b97afd9b23d100ac4b924a3e995f086a01a448382139c7dd39",
+                  "modified_site": "2026-12-30T15:08:33",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "2032:2",
-                  "heading": "How a merchant makes an offer",
+                  "heading": "Merchant pricing and offer limits",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Show per-item limit and sale calculation",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "78e80b3619d69ffbe1de598d236e012319ea67aaf77ae6c4884159eeca5470c7",
-                  "modified_site": "2026-12-30T09:07:34",
+                  "revision_sha256": "95b29db69a350ef96f013cda998de588d2a4a8e76ceb7cfd7eda4b14622697d6",
+                  "modified_site": "2026-12-30T15:08:33",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "2032:3",
-                  "heading": "Storing belongings and moving house",
+                  "heading": "Home storage and relocation",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Flag exact-price deed rejection and explain storage",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "b0d7fae5ba6f844ff683ea1bdeede55431784a1005264865b7f5ff0be449fb7f",
-                  "modified_site": "2026-12-30T09:07:34",
+                  "revision_sha256": "ae5ea8d8ea70182aaba69fd1256f3136843a4d188a9cf13dcd920d5d46ce6937",
+                  "modified_site": "2026-12-30T15:08:33",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4181,7 +4185,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
-              "standards_revision": "5b7736b06e2ac56563417ff8e66d19f974791639",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -4190,12 +4194,13 @@
                 "Dungeon Generation and Layout",
                 "Ego Items"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           },
           {
             "id": 1928,
-            "modified": "2026-12-30T10:02:05",
+            "modified": "2026-12-30T15:08:39",
             "source_verification": {
               "SourceCommitSha": "7c7c803bfba1168cc42fd51ae1c305167f61386c",
               "VerifiedCommitSha": "7c7c803bfba1168cc42fd51ae1c305167f61386c",
@@ -4217,9 +4222,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "cf5d442672f4f521dfca2789cb751ca760cc40b87793887095e8266531dbcf0a",
-              "baseline_article_sha256": "0b93b432cd99442c8d0ef7fa3dd9f63f69a1ebcf9c3f8bdc18b36092f43e1b65",
-              "current_body_and_footer_sha256": "fdfe246ecb6fe48b0f43dcd12cb6ca7891e375e10512933e0a37196d42139b00",
+              "article_revision_sha256": "78c298f1408b2310fdbd687d420bbbab7e096ab8a0f9071fb1a4d56eee52c049",
+              "baseline_article_sha256": "cf5d442672f4f521dfca2789cb751ca760cc40b87793887095e8266531dbcf0a",
+              "current_body_and_footer_sha256": "2558518144631fc047ba0e008e418b26915340065f18865c9da4d30ec030a24b",
               "passages": [
                 {
                   "passage_id": "1928:0",
@@ -4228,52 +4233,52 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Distinguish carried and equipped gear",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "bdff7b7fe7f12f37fd17a3c8a1df7f580e3598a61e81ced60daf013a6fc21d5d",
-                  "modified_site": "2026-12-30T10:02:05",
+                  "revision_sha256": "7b24ba87f5ee965e4cb086b416bd504d0a77008db424e9e510f23def1410931c",
+                  "modified_site": "2026-12-30T15:08:39",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1928:1",
-                  "heading": "Where an item goes",
+                  "heading": "Slot selection",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain slot order",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "716be1bb684de891ef68d68b392c40132d4fcbf67c0c7c08bbaf418aa179cd8b",
-                  "modified_site": "2026-12-30T10:02:05",
+                  "revision_sha256": "57a3196413f4ba82e8934a5d976482678eb1487f7ff811d22c8b8ca6e49533c3",
+                  "modified_site": "2026-12-30T15:08:39",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1928:2",
-                  "heading": "When a curse affects a swap",
+                  "heading": "Curses and replacement",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Clarify curse checks",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "47bcb9e890a0c71f68776501335e74f3fbf8fd3506a850fc033789c5c1922034",
-                  "modified_site": "2026-12-30T10:02:05",
+                  "revision_sha256": "606328e27fb7a977cbbdc635b4fb55180458d8c23798dfa57309b022fff2f890",
+                  "modified_site": "2026-12-30T15:08:39",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1928:3",
-                  "heading": "Making room for the old item",
+                  "heading": "Inventory capacity during replacement",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Flag potential stack loss when pack is full",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "bbb481b5c249f1d52bb2b826b157d3201feb9899a8d5be1f2a8160e2362f5e24",
-                  "modified_site": "2026-12-30T10:02:05",
+                  "revision_sha256": "bb081fc9586104f0d7213a9c67d02935cae06f5c2544c0fb13d4692f4538f9af",
+                  "modified_site": "2026-12-30T15:08:39",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4324,7 +4329,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
-              "standards_revision": "7c7c803bfba1168cc42fd51ae1c305167f61386c",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -4333,12 +4338,13 @@
                 "Ego Items",
                 "Experience"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           },
           {
             "id": 2060,
-            "modified": "2026-12-30T11:02:59",
+            "modified": "2026-12-30T15:08:45",
             "source_verification": {
               "SourceCommitSha": "f08aef983a1e08a0aab9b2f6ff444d22635c9295",
               "VerifiedCommitSha": "f08aef983a1e08a0aab9b2f6ff444d22635c9295",
@@ -4364,9 +4370,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "6132ba18c2a2906c66eb0740f0fb28c48d7596fc8e6ef02fb4f3dcc55d2d6ff6",
-              "baseline_article_sha256": "df3c8a2fe96fe159c83af52ce4f0def9b9efaf610d5b9ac31fffbc5e05349937",
-              "current_body_and_footer_sha256": "625dd0e10d3b30335cddeba819d797eff07cce170c57c03a77dc3b64e8cdcae1",
+              "article_revision_sha256": "5d41b8b7966a7ad5044bd8e36fec4ebd77ba492f2219eb8f4d2e954aaa6e7ecb",
+              "baseline_article_sha256": "6132ba18c2a2906c66eb0740f0fb28c48d7596fc8e6ef02fb4f3dcc55d2d6ff6",
+              "current_body_and_footer_sha256": "b66a6cfebd46ad5fd55f3f7bc5a74aca783033b5583923e1e970ec74c119d70f",
               "passages": [
                 {
                   "passage_id": "2060:0",
@@ -4412,15 +4418,15 @@
                 },
                 {
                   "passage_id": "2060:3",
-                  "heading": "Recovering lost experience",
+                  "heading": "Experience drain and restoration",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Show restoration example",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "2093165e49eea5d0767f79c3a70eb499f035a6fe7eb8205fabfbba4e56a5a886",
-                  "modified_site": "2026-12-30T11:02:59",
+                  "revision_sha256": "c1b04c6fbd5f66d033b2895924f72a447df28a543603292caf306be3748610b3",
+                  "modified_site": "2026-12-30T15:08:45",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4471,7 +4477,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
-              "standards_revision": "f08aef983a1e08a0aab9b2f6ff444d22635c9295",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -4480,12 +4486,13 @@
                 "Equipment",
                 "Fighting"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           },
           {
             "id": 1939,
-            "modified": "2026-12-30T13:06:35",
+            "modified": "2026-12-30T15:08:51",
             "source_verification": {
               "SourceCommitSha": "23b64f94821d687fce40ae39e650b1e15fb42872",
               "VerifiedCommitSha": "23b64f94821d687fce40ae39e650b1e15fb42872",
@@ -4506,9 +4513,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "fef3536f770e4dc5ea69304891c5389677d87270d2a939f89cc06027f151e6c8",
-              "baseline_article_sha256": "dd2fea2995cfd825a1fc7fd80e5c81f268a7696886b616a81eb8192ef73bac66",
-              "current_body_and_footer_sha256": "287c61df6d8bea6b8eda27e0d23b28b89d5bba13b0ed82d97718bb13a88f3f96",
+              "article_revision_sha256": "db880bdcb82e7d3fb16a9fcb750431cd83108562a286dc49160c1834379dd701",
+              "baseline_article_sha256": "fef3536f770e4dc5ea69304891c5389677d87270d2a939f89cc06027f151e6c8",
+              "current_body_and_footer_sha256": "b80d9de5e8257756f1a64ab38693cd8995929f4b9f5ae893e9f54e0fa576249c",
               "passages": [
                 {
                   "passage_id": "1939:0",
@@ -4517,52 +4524,52 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Distinguish accuracy from damage",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "03b409d5ceac9c62c589fb3c5207f674d78c0e3cbd2d16ce06b116de348f60bc",
-                  "modified_site": "2026-12-30T13:06:35",
+                  "revision_sha256": "7278ea252984e6f6226b56c7bd24903232d1eb0eb36902191e96ce28a4ea6139",
+                  "modified_site": "2026-12-30T15:08:51",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1939:1",
-                  "heading": "Reading the rating",
+                  "heading": "Rating categories and hit probability",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain percent sign and score bands",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "a1282d920bc42ce54cd591f13f746f7e309794eda4995cf3a541ec8e324ea804",
-                  "modified_site": "2026-12-30T13:06:35",
+                  "revision_sha256": "208970a771d902cb530422579edbac5e3e6b0eb28e0189be6296662dbd9d207f",
+                  "modified_site": "2026-12-30T15:08:51",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1939:2",
-                  "heading": "What changes your score",
+                  "heading": "Skill and attack bonuses",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Verify temporary effects and melee calculation",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "149944389e4a6535c19a78b91480aa7d0c746d511877050752f639efa62bec97",
-                  "modified_site": "2026-12-30T13:06:35",
+                  "revision_sha256": "4790342551b5a3b03df8030f7ab1c22c1530d703e4b4294612f9b7190dda38e9",
+                  "modified_site": "2026-12-30T15:08:51",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1939:3",
-                  "heading": "Comparing two weapons",
+                  "heading": "Accuracy, damage and attack rate",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Compare blows and unknown weapon bonuses",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "294577f733a6ce199bb4d4118df66e40f135c39db44d7b58169da58398eb34d6",
-                  "modified_site": "2026-12-30T13:06:35",
+                  "revision_sha256": "db309fa04ac7b6b3956b1454b0c9eec4ef454eaedbc57d817f9cf03d24a74b96",
+                  "modified_site": "2026-12-30T15:08:51",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4613,7 +4620,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-              "standards_revision": "23b64f94821d687fce40ae39e650b1e15fb42872",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -4622,7 +4629,8 @@
                 "Experience",
                 "Fixed Artifacts"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           },
           {
@@ -4682,7 +4690,7 @@
           },
           {
             "id": 2058,
-            "modified": "2026-12-30T14:08:37",
+            "modified": "2026-12-30T15:08:57",
             "source_verification": {
               "SourceCommitSha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
               "VerifiedCommitSha": "d9ede0a391e929bfe1a46eebae43542646b2a5d8",
@@ -4710,9 +4718,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "6c52851ad3bf77969e152dc155fb6925f20bf6cb28965f55a8d4d918def893bf",
-              "baseline_article_sha256": "c77e0d0b5ea0729ddc4a4d5ddf712ae55bbb1d10f20a4f0da805decda8769155",
-              "current_body_and_footer_sha256": "b5943a8046b6b3dc70eb1c41c1c568879f94107f5ecf4de397b9bab5cd4e763d",
+              "article_revision_sha256": "2fdf6ee5ac5323acee607e56c2e24ecc9e3662eded84f2768f03563a5b7f1b08",
+              "baseline_article_sha256": "6c52851ad3bf77969e152dc155fb6925f20bf6cb28965f55a8d4d918def893bf",
+              "current_body_and_footer_sha256": "26532a5fe2b80a42b78698e3e368cf4a0afb8945d9f88f5c458472369c69e68b",
               "passages": [
                 {
                   "passage_id": "2058:0",
@@ -4744,29 +4752,29 @@
                 },
                 {
                   "passage_id": "2058:2",
-                  "heading": "Making an offering",
+                  "heading": "Sacrifices and item removal",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Clarify item removal and incorrect destination prompt",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "ae257ffac38a6e211b735129a26a15d3936b42eca5ef253a7681b8ff3d04684c",
-                  "modified_site": "2026-12-30T14:08:37",
+                  "revision_sha256": "436d3c40f54176bd70e8d61f6a50deec4a695d2de1729c3889a534a981c64b28",
+                  "modified_site": "2026-12-30T15:08:57",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "2058:3",
-                  "heading": "Why a god may seem indifferent",
+                  "heading": "Favor changes and divine responses",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain deductions and decay defect",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "23b43091bbae8116f6f4935708ca1d8ab99bfe9df8646565f20cada8f829126e",
-                  "modified_site": "2026-12-30T14:08:37",
+                  "revision_sha256": "e6b7ae5db9ca42fddf20a10b660a3d4d6e0ffb12a02cebea04a99dad3e47905c",
+                  "modified_site": "2026-12-30T15:08:57",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4817,7 +4825,7 @@
             "auto_proof": {
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
-              "standards_revision": "d9ede0a391e929bfe1a46eebae43542646b2a5d8",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
               "desktop_render_verified": true,
               "mobile_render_verified": true,
@@ -4826,7 +4834,8 @@
                 "Fixed Artifacts",
                 "Haggling"
               ],
-              "publication_status": "draft"
+              "publication_status": "draft",
+              "mechanics_reviewed": true
             }
           }
         ]
