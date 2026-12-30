@@ -2527,6 +2527,148 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1924,
+            "modified": "2026-12-29T22:05:46",
+            "source_verification": {
+              "SourceCommitSha": "fc54ea714038d32544874ebc4b9be387520f5c5f",
+              "VerifiedCommitSha": "fc54ea714038d32544874ebc4b9be387520f5c5f",
+              "VerifiedDate": "2026-12-29",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Singletons/CharacterClass.cs"
+              ],
+              "SourceSymbols": [
+                "Game.PlayerOutfit",
+                "CharacterClass.GetEffectiveAttributeSet",
+                "CharacterClass.AvailablePrimaryRealms",
+                "CharacterClass.AvailableSecondaryRealms"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "391321033a174098a025bdc177ddfda7dd2dce928a9da10a716d4ba85491bf7e",
+              "baseline_article_sha256": "11d6d9647a9cb7552c9f227b647d6e2b635a8436b927414781ed693cd3a3b3a8",
+              "current_body_and_footer_sha256": "ada53a5086254d205c0f6dfd9c9f8bd43129333cc89b8f409a3fe502517d89b5",
+              "passages": [
+                {
+                  "passage_id": "1924:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Introduce class choices",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "3208ddc410ebc73034e0d18026fb8fcec3124d708af688acbcfe8309d9c67337",
+                  "modified_site": "2026-12-29T22:05:46",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1924:1",
+                  "heading": "Choosing a realm of magic",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Clarify primary and secondary realms",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "32761edfa75a692142b67643d6c1d1349157aa912a66a14f448e2c305c194ca3",
+                  "modified_site": "2026-12-29T22:05:46",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1924:2",
+                  "heading": "When class benefits apply",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain level and armor requirements",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "a92f3ea00de51c7930a803847080b42df123e551662e4e6c1bbc2423b8f75b36",
+                  "modified_site": "2026-12-29T22:05:46",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1924:3",
+                  "heading": "Why starting gear varies",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain combined outfit rules and starting light",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "a08442470cbf39ceb8aaa01e42cc8d5a4ac325164865259426c9f17396b3e166",
+                  "modified_site": "2026-12-29T22:05:46",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1924:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin current code evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "e811e7485b0e1777f5233e7d271eabffc5a7953bf2ad77f0d63e407b8c1fefc2",
+                  "modified_site": "2026-12-29T22:05:46",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1924:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Link related QA drafts",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "49d8cd8f4b834966fdf1a95ea40f4a909ffe6c3e968cc7fa9f9177f85e0f71ee",
+                  "modified_site": "2026-12-29T22:05:46",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1924:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install original art and caption",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "ddd9a743c068ad3812108bd154e797e1b2389158e4646973c9561c4bd0ab7df4",
+                  "modified_site": "2026-12-29T22:05:46",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+              "standards_revision": "fc54ea714038d32544874ebc4b9be387520f5c5f",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10579,
+              "verified_navigation": [
+                "Character Advancement",
+                "Character Creation"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
