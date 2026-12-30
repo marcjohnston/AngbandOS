@@ -4,6 +4,7 @@ using AngbandOS.Core.Interface;
 using AngbandOS.Core.Interface.Configuration;
 using AngbandOS.Core.Interface.Metadata;
 using AngbandOS.PersistentStorage;
+//using AngbandOS.PersistentStorage.Sql.Entities;
 using AngbandOS.Web.Interface;
 using AngbandOS.Web.Services;
 using Microsoft.AspNetCore.Authorization;
@@ -162,6 +163,7 @@ namespace AngbandOS.Web.Controllers
         [Authorize]       
         public async Task<ActionResult> SaveGameConfiguration([FromRoute] string name, [FromBody] GameConfiguration gameConfiguration)
         {
+            string connectionString = Configuration["ConnectionString"];
             //identify user
             string? emailAddress = User?.FindFirst(ClaimTypes.Email)?.Value;
             if (emailAddress == null)
@@ -183,7 +185,7 @@ namespace AngbandOS.Web.Controllers
             }
 
             // Save
-            SqlGameConfigurationPersistentStorage storage = new SqlGameConfigurationPersistentStorage(Configuration["ConnectionString"]);
+            SqlGameConfigurationPersistentStorage storage = new SqlGameConfigurationPersistentStorage(connectionString);
             bool saved = storage.PersistGameConfiguration(gameConfiguration, user.UserName, name, overwrite: false);
             if (!saved)
             {
@@ -201,24 +203,37 @@ namespace AngbandOS.Web.Controllers
         [Route("configurations")]
         [Produces("application/json")]
         [Authorize]
-        public async Task<ActionResult<GameConfigurations[]>> ListGameConfigurations() {
-
+        public async Task<ActionResult<GameConfigurations[]>> ListGameConfigurations() 
+        {
+            string connectionString = Configuration["ConnectionString"];
+            //get current logged in user
             string? emailAddress = User?.FindFirst(ClaimTypes.Email)?.Value;
             if (emailAddress == null)
+            {
                 return Unauthorized();
-
-        ApplicationUser? user = await UserManager.FindByEmailAsync(emailAddress);
+            }                
+            //looks up users account
+            ApplicationUser? user = await UserManager.FindByEmailAsync(emailAddress);
             if (user == null)
+            {
                 return Unauthorized();
-
-        List<GameConfigurations> gameConfigurations = new List<GameConfigurations>
+            }               
+            //make list of game configs with default game
+            List<GameConfigurations> gameConfigurations = new List<GameConfigurations>
             {
                 new GameConfigurations { Name = "Cthangband", IsDefault = true }
             };
-
-            // TODO: add user configurations
+            //connect to database
+            SqlGameConfigurationPersistentStorage storage = new SqlGameConfigurationPersistentStorage(connectionString);
+            //get user's saved pack names and add them after the default
+            string[] savedNames = storage.GetConfigurationNames(user.UserName);
+            foreach (string savedName in savedNames)
+            {
+                gameConfigurations.Add(new GameConfigurations { Name = savedName, IsDefault = false });
+            }
             return Ok(gameConfigurations.ToArray());
         }
+
         // We are not supporting configurations by ID yet ... just default
 
         //[HttpGet]

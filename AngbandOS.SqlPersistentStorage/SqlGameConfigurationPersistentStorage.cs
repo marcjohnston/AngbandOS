@@ -24,13 +24,13 @@ namespace AngbandOS.PersistentStorage
         }
 
         private string[] RetrieveEntities(string repositoryName)
-        //{
-        //    using AngbandOSSqlContext context = new AngbandOSSqlContext(ConnectionString);
-        //    return context.RepositoryEntities
-        //        .Where(_repositoryEntity => _repositoryEntity.RepositoryName == repositoryName)
-        //        .Select(_repositoryEntity => _repositoryEntity.JsonData)
-        //        .ToArray();
-        //}
+        {
+            using AngbandOSSqlContext context = new AngbandOSSqlContext(ConnectionString);
+            return context.RepositoryEntities
+                .Where(_repositoryEntity => _repositoryEntity.RepositoryName == repositoryName)
+                .Select(_repositoryEntity => _repositoryEntity.JsonData)
+                .ToArray();
+        }
 
         /// <inheritdoc />
         /// <param name="repositoryName"></param>
@@ -175,7 +175,11 @@ namespace AngbandOS.PersistentStorage
             Core.Interface.Configuration.GameConfiguration gameConfiguration = JsonSerializer.Deserialize<Core.Interface.Configuration.GameConfiguration>(userGameConfiguration.JsonData);
             return gameConfiguration;
         }
-        public string[] GetUserConfigurations(string username)
+
+        /// <summary>
+        /// Returns the names of all game packs saved by a user.
+        /// </summary>
+        public string[] GetConfigurationNames(string? username)
         {
             using AngbandOSSqlContext context = new AngbandOSSqlContext(ConnectionString);
             //retrive all game configurations made by user 
