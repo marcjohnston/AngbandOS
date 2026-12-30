@@ -1164,7 +1164,6 @@
         2050,
         2051,
         2058,
-        2060,
         2429,
         2430,
         2726,
@@ -1458,6 +1457,16 @@
           "article_revision_sha256": "60b2349a7946f273bf69bbd21d728d9da8571663aa2a531690427ca2665d112c",
           "current_body_and_footer_sha256": "ff89e6689e5ea08c7b7dae13af27441f85dc5ea668f713f45fc41faeb9443b31",
           "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/economy/",
+          "verification_note": "Explicit owner approval of current published revision. WordPress readback verified status and current fingerprints; historical passage and proof evidence retained. Caption and rendered footer/navigation checks outstanding; source checkpoints unchanged."
+        },
+        {
+          "id": 2060,
+          "modified_site": "2026-12-30T17:14:52",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "article_revision_sha256": "5d41b8b7966a7ad5044bd8e36fec4ebd77ba492f2219eb8f4d2e954aaa6e7ecb",
+          "current_body_and_footer_sha256": "b66a6cfebd46ad5fd55f3f7bc5a74aca783033b5583923e1e970ec74c119d70f",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/experience/",
           "verification_note": "Explicit owner approval of current published revision. WordPress readback verified status and current fingerprints; historical passage and proof evidence retained. Caption and rendered footer/navigation checks outstanding; source checkpoints unchanged."
         }
       ],
@@ -4421,7 +4430,7 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "approved",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "5d41b8b7966a7ad5044bd8e36fec4ebd77ba492f2219eb8f4d2e954aaa6e7ecb",
               "baseline_article_sha256": "6132ba18c2a2906c66eb0740f0fb28c48d7596fc8e6ef02fb4f3dcc55d2d6ff6",
@@ -4525,7 +4534,13 @@
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
-              ]
+              ],
+              "final_article_approval": {
+                "approved_at": "2026-12-30",
+                "article_revision_sha256": "5d41b8b7966a7ad5044bd8e36fec4ebd77ba492f2219eb8f4d2e954aaa6e7ecb",
+                "current_body_and_footer_sha256": "b66a6cfebd46ad5fd55f3f7bc5a74aca783033b5583923e1e970ec74c119d70f",
+                "modified_site": "2026-12-30T17:14:52"
+              }
             },
             "auto_proof": {
               "status": "awaiting_owner_approval",
