@@ -2958,6 +2958,147 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1938,
+            "modified": "2026-12-30T01:02:04",
+            "source_verification": {
+              "SourceCommitSha": "885dfc577ba01420a431fd0c46ee465bc434a286",
+              "VerifiedCommitSha": "885dfc577ba01420a431fd0c46ee465bc434a286",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Models/Monster.cs"
+              ],
+              "SourceSymbols": [
+                "Game.PlayerAttackMonster",
+                "Game.PlayerCheckHitOnMonster",
+                "Monster.MonsterAttackPlayer"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "e20afb3c184d2a73cf6c712cd47ef0cbb37416c98945be98ca19abf19f8e6ec5",
+              "baseline_article_sha256": "2283fff37be94f6a592c6d5fdd68339bc876d14f6e0162b2e3253b88eeaeb917",
+              "current_body_and_footer_sha256": "ecbdab5b78541f9b2eec0d6f9be048ab6a58bdd5ac8baf2304a095a71e5d8c9a",
+              "passages": [
+                {
+                  "passage_id": "1938:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Plan engagement and escape",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "577a30d7039d1bde65d16f2010ce92352dd9bd6770b67235c936d622c7b0328f",
+                  "modified_site": "2026-12-30T01:02:04",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:1",
+                  "heading": "Attack at close range",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain fear and pet safety",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "c2b2e3b3996311a6fe7af3a7f834f789c2f6ee2d9df5146cc18e48f87ff40ac8",
+                  "modified_site": "2026-12-30T01:02:04",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:2",
+                  "heading": "Tell a miss from a weak hit",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Separate accuracy and damage",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "eda6e1849996f692c93ffcb6f74bc0abb3ba8452350a14d244c50bf551e54262",
+                  "modified_site": "2026-12-30T01:02:04",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:3",
+                  "heading": "Decide when to retreat",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain multiple blows, protection and fear",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "c5b408286b8c3eba755d8cc80afa0e87becc4aa5e42dfc650086ca6f6f1c3765",
+                  "modified_site": "2026-12-30T01:02:04",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin six source ranges",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "eb5f74e4a0d9ebf3697eb054d38e7ec7edda4cf4878a8560aa9af6344aa37536",
+                  "modified_site": "2026-12-30T01:02:04",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related QA articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "3a594430af76bab6d2481b0c201693272f52bba400c7d529617fdd6dd421c880",
+                  "modified_site": "2026-12-30T01:02:04",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install original captioned art",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "815a811c40daedbd748f1ee59ade1bd73cba6e75945fa4243a112917c3b4f274",
+                  "modified_site": "2026-12-30T01:02:04",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+              "standards_revision": "885dfc577ba01420a431fd0c46ee465bc434a286",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10585,
+              "verified_navigation": [
+                "Character Status and Information",
+                "Commands"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
