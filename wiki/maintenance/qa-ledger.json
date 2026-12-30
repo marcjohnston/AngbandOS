@@ -1128,7 +1128,6 @@
         1782,
         1784,
         1809,
-        1810,
         1866,
         1880,
         1881,
@@ -1429,6 +1428,14 @@
           "approved_at": "2026-12-30",
           "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/death/",
           "verification_note": "Explicit owner approval of current revision modified 2026-12-30T15:08:08; publication readback verified protected fields unchanged. Exact approval fingerprints and footer/navigation checks outstanding. Source checkpoints unchanged."
+        },
+        {
+          "id": 1810,
+          "modified_site": "2026-12-30T15:39:26",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/doors/",
+          "verification_note": "Explicit owner approval of current revision; publication readback verified body, excerpt, title, media ID, parent, template and slug unchanged. Exact approval fingerprints, caption and footer/navigation checks outstanding; historical proof evidence retained and source checkpoints unchanged."
         }
       ],
       "published_reconciled_ids": [],
@@ -3800,7 +3807,7 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "superseded_by_final_approval",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "3d8076919cde7376e8febc999a48b54f3ce817fed11c546b66ae76546eecf743",
               "baseline_article_sha256": "898c18f563011a750f93a97cb6806e20bf14df8965dac779b18e1a501640b833",
@@ -3907,7 +3914,7 @@
               ]
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
               "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
@@ -3918,8 +3925,9 @@
                 "Distance Attacks",
                 "Dungeon Feelings"
               ],
-              "publication_status": "draft",
-              "mechanics_reviewed": true
+              "publication_status": "publish",
+              "mechanics_reviewed": true,
+              "approved_at": "2026-12-30"
             }
           },
           {
