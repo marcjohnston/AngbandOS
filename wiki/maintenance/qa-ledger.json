@@ -4671,6 +4671,155 @@
                 }
               ]
             }
+          },
+          {
+            "id": 2058,
+            "modified": "2026-12-30T14:08:37",
+            "source_verification": {
+              "SourceCommitSha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+              "VerifiedCommitSha": "d9ede0a391e929bfe1a46eebae43542646b2a5d8",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Singletons/God.cs",
+                "AngbandOS.Core/Scripts/SacrificeItemScript.cs",
+                "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs"
+              ],
+              "SourceSymbols": [
+                "God.AdjustedFavour",
+                "Game.RefreshGods",
+                "Game.AddFavor",
+                "Game.DecayFavour",
+                "Game.TakeHit",
+                "Game.CheckExperience",
+                "SacrificeItemScript.ExecuteStoreCommandScript",
+                "SacrificeItemScript.GetDestinationTown",
+                "ExpAttackEffect.ApplyToPlayer"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "6c52851ad3bf77969e152dc155fb6925f20bf6cb28965f55a8d4d918def893bf",
+              "baseline_article_sha256": "c77e0d0b5ea0729ddc4a4d5ddf712ae55bbb1d10f20a4f0da805decda8769155",
+              "current_body_and_footer_sha256": "b5943a8046b6b3dc70eb1c41c1c568879f94107f5ecf4de397b9bab5cd4e763d",
+              "passages": [
+                {
+                  "passage_id": "2058:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain separate favor records",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "2bd452358565c9406a1f8aad07ae01104a0be6be7b23632d9a89d516f56c1310",
+                  "modified_site": "2026-12-30T14:08:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2058:1",
+                  "heading": "When a god intervenes",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Verify patron calculation and protection",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "5aec22475a9fee7133b6be5b7bcdfbe81fda0e052e4020bf728955cfc3f9d868",
+                  "modified_site": "2026-12-30T14:08:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2058:2",
+                  "heading": "Making an offering",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Clarify item removal and incorrect destination prompt",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "ae257ffac38a6e211b735129a26a15d3936b42eca5ef253a7681b8ff3d04684c",
+                  "modified_site": "2026-12-30T14:08:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2058:3",
+                  "heading": "Why a god may seem indifferent",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain deductions and decay defect",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "23b43091bbae8116f6f4935708ca1d8ab99bfe9df8646565f20cada8f829126e",
+                  "modified_site": "2026-12-30T14:08:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2058:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin seven ranges and remove duplicate evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "58a24b58a6d7238995e3dd22d1d835f5f0131a6bd3965999c63593f515a69ed9",
+                  "modified_site": "2026-12-30T14:08:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2058:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "b53891d8341f9ac1af3a7bc150a29a4a5e468e3f6279d858d22a54aff5b7444f",
+                  "modified_site": "2026-12-30T14:08:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2058:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned offering illustration",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "1d71d40018d15b74c5bd23f4212f51ccbba4ab45e8ee8f56ec3b741632943895",
+                  "modified_site": "2026-12-30T14:08:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+              "standards_revision": "d9ede0a391e929bfe1a46eebae43542646b2a5d8",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10619,
+              "verified_navigation": [
+                "Fixed Artifacts",
+                "Haggling"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
