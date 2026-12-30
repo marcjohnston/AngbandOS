@@ -2,9 +2,12 @@
   <app-nav-menu></app-nav-menu>
   <h6 class="window-left-right-margins">Game Configuration Designer</h6>
   @if (gameConfiguration !== undefined) {
-    <div class="window-left-right-margins">
-      {{isModified ? '--MODIFIED--' : "--unchanged--"}}
-    </div>
+  <div class="window-left-right-margins">
+    {{isModified ? '--MODIFIED--' : '--unchanged--'}}
+    @if (isModified) {
+    <button mat-button (click)="save()">Save</button>
+    }
+  </div>
   }
     <div id="component-window" class="window-left-right-margins">
       @if (rootTreeNodes !== undefined && gameConfiguration !== undefined && gamePropertyMetadata !== undefined) {

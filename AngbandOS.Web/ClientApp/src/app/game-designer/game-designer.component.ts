@@ -13,6 +13,7 @@ import { FooterComponent } from '../footer/footer.component';
 import { NavMenuComponent } from '../nav-menu/nav-menu.component';
 import { JsonGameMetadata } from './JsonGameMetadata';
 import { MatIconModule } from '@angular/material/icon';
+import { MatButtonModule } from '@angular/material/button';
 
 @Component({
   selector: 'app-game-designer',
@@ -23,7 +24,8 @@ import { MatIconModule } from '@angular/material/icon';
     GameDesignerPropertyComponent,
     FooterComponent,
     NavMenuComponent,
-    MatIconModule
+    MatIconModule,
+    MatButtonModule
   ]
 })
 
@@ -369,6 +371,29 @@ export class GameDesignerComponent implements OnInit {
 
   public get isModified(): boolean {
     return JSON.stringify(this.gameConfiguration) != this.unmodifiedConfigurationAsJson;
+  }
+
+  //save the new configuration 
+  public save(promptMessage: string = "Name configuration:"): void {
+    //ask user to name the configuration
+    const configName: string | null = prompt(promptMessage);
+    if (configName) {
+      this._httpClient.post(`/apiv1/configurations/${encodeURIComponent(configName)}`, this.gameConfiguration).toPromise().then(() => {
+        // success
+        this._ngZone.run(() => {
+          this._snackBar.open("Saved", "", { duration: 3000 });
+          this.unmodifiedConfigurationAsJson = JSON.stringify(this.gameConfiguration);
+        });
+      }, (_errorResponse: HttpErrorResponse) => {
+        //if the error is 409 (name already exists) re-ask for a name
+        if (_errorResponse.status === 409) {
+          const reason = ErrorMessages.getMessage(_errorResponse).join(' ');
+          this.save(`${reason} Choose another name:`);
+        } else {
+          this._snackBar.open(ErrorMessages.getMessage(_errorResponse).join('\n'), "", { duration: 5000 });
+        }
+      });
+    }
   }
 
   public treeNodeClicked(treeNode: TreeNode) {

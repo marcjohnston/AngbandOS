@@ -161,7 +161,7 @@ namespace AngbandOS.Web.Controllers
         [HttpPost]
         [Route("configurations/{name}")]
         [Authorize]       
-        public async Task<ActionResult> SaveGameConfiguration([FromRoute] string name, [FromBody] GameConfiguration gameConfiguration)
+        public async Task<ActionResult> SaveGameConfiguration([FromRoute] string name, [FromBody] JsonElement body)
         {
             string connectionString = Configuration["ConnectionString"];
             //identify user
@@ -183,7 +183,17 @@ namespace AngbandOS.Web.Controllers
             {
                 return Conflict("That name is reserved for the default game pack.");
             }
-
+            // Use the same settings as GetGameConfiguration so tuple fields are kept.
+            var jsonOptions = new JsonSerializerOptions
+            {
+                PropertyNamingPolicy = null,
+                IncludeFields = true
+            };
+            GameConfiguration? gameConfiguration = body.Deserialize<GameConfiguration>(jsonOptions);
+            if (gameConfiguration == null)
+            {
+                return BadRequest("The game pack data is invalid.");
+            }
             // Save
             SqlGameConfigurationPersistentStorage storage = new SqlGameConfigurationPersistentStorage(connectionString);
             bool saved = storage.PersistGameConfiguration(gameConfiguration, user.UserName, name, overwrite: false);

@@ -119,7 +119,7 @@ namespace AngbandOS.PersistentStorage
             }
 
             // Update the configuration entity.
-            userGameConfiguration.JsonData = JsonSerializer.Serialize(gameConfiguration);
+            userGameConfiguration.JsonData = JsonSerializer.Serialize(gameConfiguration, new JsonSerializerOptions { PropertyNamingPolicy = null, IncludeFields = true });
 
             context.SaveChanges();
 
@@ -172,7 +172,7 @@ namespace AngbandOS.PersistentStorage
                 throw new Exception("Configuration not found.");
             }
 
-            Core.Interface.Configuration.GameConfiguration gameConfiguration = JsonSerializer.Deserialize<Core.Interface.Configuration.GameConfiguration>(userGameConfiguration.JsonData);
+            Core.Interface.Configuration.GameConfiguration gameConfiguration = JsonSerializer.Deserialize<Core.Interface.Configuration.GameConfiguration>(userGameConfiguration.JsonData, new JsonSerializerOptions { PropertyNamingPolicy = null, IncludeFields = true });
             return gameConfiguration;
         }
 
