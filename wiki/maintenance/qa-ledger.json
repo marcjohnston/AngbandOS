@@ -1135,7 +1135,6 @@
         1895,
         1926,
         1927,
-        1928,
         1939,
         1941,
         1949,
@@ -1443,6 +1442,14 @@
           "approved_at": "2026-12-30",
           "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-generation-and-layout/",
           "verification_note": "Explicit owner approval of current revision; publication readback verified protected page fields unchanged. Caption, footer/navigation and source metadata reconciliation outstanding; source checkpoints unchanged. Exact approval fingerprints outstanding."
+        },
+        {
+          "id": 1928,
+          "modified_site": "2026-12-30T16:39:53",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/equipment/",
+          "verification_note": "Explicit owner approval of current revision; publication readback verified protected page fields unchanged. Exact approval fingerprints, caption and footer/navigation checks outstanding; source checkpoints unchanged."
         }
       ],
       "published_reconciled_ids": [],
