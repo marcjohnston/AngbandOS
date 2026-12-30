@@ -3679,6 +3679,148 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 1745,
+            "modified": "2026-12-30T06:08:20",
+            "source_verification": {
+              "SourceCommitSha": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
+              "VerifiedCommitSha": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+                "AngbandOS.Core/Singletons/Projectile.cs"
+              ],
+              "SourceSymbols": [
+                "Game.DoCmdThrow",
+                "FireItemScript.ExecuteScript",
+                "Projectile.Fire"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "fc20da6479d0a17303993bcf37fcea21cec808a5acdbfe69ee70a04052635edd",
+              "baseline_article_sha256": "43cadded22f0b8da3d5a1b04a35698e1b3f9e784399b4974437f7d835ad648d0",
+              "current_body_and_footer_sha256": "4d0fb676881b0110033834a775eac02296db255557d05e05f2fec29ad4b10328",
+              "passages": [
+                {
+                  "passage_id": "1745:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Compare targets in a line",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "d754f6e609b9dc65a9b0ca22c5a1f9194dbd1e3e7a4f1ddafe59472028029f95",
+                  "modified_site": "2026-12-30T06:08:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1745:1",
+                  "heading": "Throwing an object",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain throw distance and breakage",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "5f581951d5e7f818341e9de1b8d6cd7677b090cd48311f35ad5856dcf2c717ba",
+                  "modified_site": "2026-12-30T06:08:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1745:2",
+                  "heading": "Shooting with a launcher",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Compare attack costs",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "335cd788afd238d18693469540134d5427bdb1add437cdf64bce31cb4b3c2fec",
+                  "modified_site": "2026-12-30T06:08:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1745:3",
+                  "heading": "Choosing a spell for the path",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Clarify beam stopping rules",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "cafa64fa2a53f63549d0e422daaa25b6487fd325a3d5f318f1f6150c748f635b",
+                  "modified_site": "2026-12-30T06:08:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1745:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin four ranges and remove duplicate evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "44d58c883b2d47e5a76fdcfd0fb78964ebbbf3c2c7f0e564f8d53e66c4cdf703",
+                  "modified_site": "2026-12-30T06:08:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1745:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Link related drafts",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "b081540de416d8808effb1a1c76fc25d46b87c61ff2631f712299f1178a4dbf4",
+                  "modified_site": "2026-12-30T06:08:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1745:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned bow and arrow",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "dd99e183d6f11a2a4ccf892cba12912d7aac570065e2e9c722d4380c2fed8c7b",
+                  "modified_site": "2026-12-30T06:08:20",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+              "standards_revision": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10595,
+              "verified_navigation": [
+                "Disarming",
+                "Doors"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
