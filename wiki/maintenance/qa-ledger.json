@@ -1142,7 +1142,6 @@
         1939,
         1940,
         1941,
-        1942,
         1949,
         1951,
         1962,
@@ -1395,6 +1394,13 @@
           "approved_at": "2026-12-30",
           "approved_sha256": "391321033a174098a025bdc177ddfda7dd2dce928a9da10a716d4ba85491bf7e",
           "current_body_and_footer_sha256": "ada53a5086254d205c0f6dfd9c9f8bd43129333cc89b8f409a3fe502517d89b5"
+        },
+        {
+          "id": 1942,
+          "modified_site": "2026-12-30T13:10:36",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "verification_note": "Owner explicitly approved; publication verified through WordPress API. Browser rendering and revision hashes not verified in this execution."
         }
       ],
       "published_reconciled_ids": [],
