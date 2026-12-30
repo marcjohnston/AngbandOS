@@ -1125,7 +1125,6 @@
         1748,
         1759,
         1762,
-        1781,
         1782,
         1784,
         1809,
@@ -1135,9 +1134,6 @@
         1881,
         1894,
         1895,
-        1911,
-        1912,
-        1924,
         1925,
         1926,
         1927,
@@ -1364,6 +1360,38 @@
           "id": 10531,
           "modified_site": "2026-12-29T10:25:56",
           "status": "publish"
+        },
+        {
+          "id": 1911,
+          "modified_site": "2026-12-30T13:07:21",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "approved_sha256": "81eb607a8a07336a30fc35368f5f6edef10f6b6e10b2697652a9645c0c3b56dc",
+          "current_body_and_footer_sha256": "30d70c1fe1df183589b54909ae91439f9eafec864a62cef8ecb289a7821b240c"
+        },
+        {
+          "id": 1912,
+          "modified_site": "2026-12-30T13:07:27",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "approved_sha256": "c6467937966c20ad798c01deee560b29c6f954f40770be6a5443d21d9680cede",
+          "current_body_and_footer_sha256": "14dc4d90ddfb45864d6b5cef1c34cd53234276be830962e715fb676852dc9f2e"
+        },
+        {
+          "id": 1781,
+          "modified_site": "2026-12-30T13:07:24",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "approved_sha256": "d0a079040617c7c1703d7321f0b854b926e7d5a93fa4b8764ef8ce059830161e",
+          "current_body_and_footer_sha256": "f4cc14461bfec5a2d30d39b244f456aa628e4f3e7438dbccdfcca1240dad2470"
+        },
+        {
+          "id": 1924,
+          "modified_site": "2026-12-30T13:07:19",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "approved_sha256": "391321033a174098a025bdc177ddfda7dd2dce928a9da10a716d4ba85491bf7e",
+          "current_body_and_footer_sha256": "ada53a5086254d205c0f6dfd9c9f8bd43129333cc89b8f409a3fe502517d89b5"
         }
       ],
       "published_reconciled_ids": [],
@@ -2094,7 +2122,7 @@
           },
           {
             "id": 1911,
-            "modified": "2026-12-29T16:07:13",
+            "modified": "2026-12-30T13:07:21",
             "source_verification": {
               "SourceCommitSha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
               "VerifiedCommitSha": "ca2c9e5822c5a5e0351b6c5f21bf8651cda96c1c",
@@ -2110,7 +2138,7 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "approved",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "81eb607a8a07336a30fc35368f5f6edef10f6b6e10b2697652a9645c0c3b56dc",
               "baseline_article_sha256": "5bb91e0ac91983600c6febe8b6b9fd8a0c3c7e70921ddfbd4a343e80e1a9c1d5",
@@ -2121,117 +2149,117 @@
                   "heading": "Introduction",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Ring comparison",
                   "fingerprint_boundary": "Breadcrumb and opening",
                   "revision_sha256": "b89dcb38c2d8f13f9f838def1e3e09255454a3b2363211662267532aa6ef77bf",
                   "modified_site": "2026-12-29T16:07:13",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "b89dcb38c2d8f13f9f838def1e3e09255454a3b2363211662267532aa6ef77bf",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1911:1",
                   "heading": "Where attributes come from",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Attribute contributions",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "a336a0becece74830c823be8592814f04a86c743561a96e857969a65bec585a6",
                   "modified_site": "2026-12-29T16:07:13",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "a336a0becece74830c823be8592814f04a86c743561a96e857969a65bec585a6",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1911:2",
                   "heading": "Carrying and equipping an item",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Equipment versus inventory",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "2ee7007d42c9f5f7138df4f39fed83127e5136923e8ff9ded04bdc2e700f3fba",
                   "modified_site": "2026-12-29T16:07:13",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "2ee7007d42c9f5f7138df4f39fed83127e5136923e8ff9ded04bdc2e700f3fba",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1911:3",
                   "heading": "What identification reveals",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Known versus effective bonuses",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "98a86d2f48aac895fabb68186b58277c96de642e9539bcd07d20b95713c349af",
                   "modified_site": "2026-12-29T16:07:13",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "98a86d2f48aac895fabb68186b58277c96de642e9539bcd07d20b95713c349af",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1911:4",
                   "heading": "How bonuses affect the final value",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Temporary effects",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "eb15d47476dcac2bbc69fd2e77e6150f8b5fbefa462697dba7e9b6641e25e4cf",
                   "modified_site": "2026-12-29T16:07:13",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "eb15d47476dcac2bbc69fd2e77e6150f8b5fbefa462697dba7e9b6641e25e4cf",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1911:5",
                   "heading": "Sources",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Replace body references with shared technical sources",
                   "fingerprint_boundary": "article_sources",
                   "revision_sha256": "cc66b0b6fb6c8370b0510a40d6c01dd95f42963523d339a3b18695909e7c18c1",
                   "modified_site": "2026-12-29T16:07:13",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "cc66b0b6fb6c8370b0510a40d6c01dd95f42963523d339a3b18695909e7c18c1",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1911:6",
                   "heading": "Related Articles",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Cross-links",
                   "fingerprint_boundary": "article_related_articles",
                   "revision_sha256": "2acb93b18ea31cdd127f2d173acf528e04a08c6c9b3664fa63754d2311bc9ba8",
                   "modified_site": "2026-12-29T16:07:13",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "2acb93b18ea31cdd127f2d173acf528e04a08c6c9b3664fa63754d2311bc9ba8",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1911:7",
                   "heading": "Illustration",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Native image and caption",
                   "fingerprint_boundary": "Media ID|alt|caption",
                   "revision_sha256": "3f8d0ec74945b92a339d2b5beba646c51d1a7a8c351815073e05aa8dc70f74b2",
                   "modified_site": "2026-12-29T16:07:13",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "3f8d0ec74945b92a339d2b5beba646c51d1a7a8c351815073e05aa8dc70f74b2",
+                  "reviewed_at": "2026-12-30"
                 }
               ]
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
               "standards_revision": "ca2c9e5822c5a5e0351b6c5f21bf8651cda96c1c",
               "saved_content_verified": true,
@@ -2242,12 +2270,13 @@
                 "Armor",
                 "Casting"
               ],
-              "publication_status": "draft"
+              "publication_status": "publish",
+              "approved_at": "2026-12-30"
             }
           },
           {
             "id": 1912,
-            "modified": "2026-12-29T20:04:28",
+            "modified": "2026-12-30T13:07:27",
             "source_verification": {
               "SourceCommitSha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
               "VerifiedCommitSha": "1ff270126000fccfa55cb1c985db2751e5187fab",
@@ -2267,7 +2296,7 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "approved",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "c6467937966c20ad798c01deee560b29c6f954f40770be6a5443d21d9680cede",
               "baseline_article_sha256": "8e4eea048fc40aa86fcffb3f623bb86feacaa9f2abcbbb45f8f9571d668d241d",
@@ -2278,103 +2307,103 @@
                   "heading": "Introduction",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Casting risk",
                   "fingerprint_boundary": "Breadcrumb and opening",
                   "revision_sha256": "0b80a2a4235608f69612185674a0276d7e2aab5614a4fa39876ed17fbf9f252b",
                   "modified_site": "2026-12-29T20:04:28",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "0b80a2a4235608f69612185674a0276d7e2aab5614a4fa39876ed17fbf9f252b",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1912:1",
                   "heading": "Choosing a spell or talent",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Book and talent prerequisites",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "9ef84b3969d4102038826519835b34aca0a81e6ce7eacc3dc456b1ff272974c8",
                   "modified_site": "2026-12-29T20:04:28",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "9ef84b3969d4102038826519835b34aca0a81e6ce7eacc3dc456b1ff272974c8",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1912:2",
                   "heading": "What a failed attempt costs",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "First attempt experience",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "36fdc27a03a6439a4b72dabb284fe7ca7246d375f10a19506795dee229f2cdab",
                   "modified_site": "2026-12-29T20:04:28",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "36fdc27a03a6439a4b72dabb284fe7ca7246d375f10a19506795dee229f2cdab",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1912:3",
                   "heading": "Casting with too little mana",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Mana shortfall consequences",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "ef86a708882d242722d66ab59b60e9097e382bb186290b76d0fd22ed75247785",
                   "modified_site": "2026-12-29T20:04:28",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "ef86a708882d242722d66ab59b60e9097e382bb186290b76d0fd22ed75247785",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1912:4",
                   "heading": "Sources",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Move legacy references to shared sources",
                   "fingerprint_boundary": "article_sources",
                   "revision_sha256": "f66ecfde9aa52fbcfcb467c9a2d2435414bc1dbeda14de4808253863df70379d",
                   "modified_site": "2026-12-29T20:04:28",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "f66ecfde9aa52fbcfcb467c9a2d2435414bc1dbeda14de4808253863df70379d",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1912:5",
                   "heading": "Related Articles",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Correct published and draft links",
                   "fingerprint_boundary": "article_related_articles",
                   "revision_sha256": "6b105c4c7243e6af824b0943e5892ebe0b170bd5ef0dfd7c900682cb56a8be0d",
                   "modified_site": "2026-12-29T20:04:28",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "6b105c4c7243e6af824b0943e5892ebe0b170bd5ef0dfd7c900682cb56a8be0d",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1912:6",
                   "heading": "Illustration",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Install captioned spellbook",
                   "fingerprint_boundary": "Media ID|alt|caption",
                   "revision_sha256": "f8adfa8d2de0730e241c5226105242881ef6861645566d121534a3b140a852e8",
                   "modified_site": "2026-12-29T20:04:28",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "f8adfa8d2de0730e241c5226105242881ef6861645566d121534a3b140a852e8",
+                  "reviewed_at": "2026-12-30"
                 }
               ]
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
               "standards_revision": "1ff270126000fccfa55cb1c985db2751e5187fab",
               "saved_content_verified": true,
@@ -2385,12 +2414,13 @@
                 "Attributes",
                 "Character Advancement"
               ],
-              "publication_status": "draft"
+              "publication_status": "publish",
+              "approved_at": "2026-12-30"
             }
           },
           {
             "id": 1781,
-            "modified": "2026-12-29T21:06:20",
+            "modified": "2026-12-30T13:07:24",
             "source_verification": {
               "SourceCommitSha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
               "VerifiedCommitSha": "c4485178e73231eed2df8ef258aa4318d17a3d0d",
@@ -2407,7 +2437,7 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "approved",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "d0a079040617c7c1703d7321f0b854b926e7d5a93fa4b8764ef8ce059830161e",
               "baseline_article_sha256": "2fb7566f0a368dc3ac8cc2fc56171ea5a9398db9441ed4ced192f04dffbe9537",
@@ -2418,103 +2448,103 @@
                   "heading": "Introduction",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Explain current versus highest level",
                   "fingerprint_boundary": "Breadcrumb and opening",
                   "revision_sha256": "4ce1b9b7d56510497fdff7f02bfdcbba5c9df4e26f794bb3757b74085bccaa8b",
                   "modified_site": "2026-12-29T21:06:20",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "4ce1b9b7d56510497fdff7f02bfdcbba5c9df4e26f794bb3757b74085bccaa8b",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1781:1",
                   "heading": "How experience changes your level",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Describe thresholds and updates",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "e33659aff8da9735d29733d336d7b853aaa5f3d919f4cfc04dda66d41b73c023",
                   "modified_site": "2026-12-29T21:06:20",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "e33659aff8da9735d29733d336d7b853aaa5f3d919f4cfc04dda66d41b73c023",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1781:2",
                   "heading": "Reaching a new highest level",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Explain recovery, rewards and mutation chance",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "bc15740e36969ec3e63a02b98c085e1bbcac809aca39c1652732341f25efda91",
                   "modified_site": "2026-12-29T21:06:20",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "bc15740e36969ec3e63a02b98c085e1bbcac809aca39c1652732341f25efda91",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1781:3",
                   "heading": "Checking your class benefits",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Clarify heavy armor conditions",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "838ed77c9c8648a2f8bd339b68050c48ff31a2889d5ecb66d7d12546035f01c1",
                   "modified_site": "2026-12-29T21:06:20",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "838ed77c9c8648a2f8bd339b68050c48ff31a2889d5ecb66d7d12546035f01c1",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1781:4",
                   "heading": "Sources",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Normalize source evidence",
                   "fingerprint_boundary": "article_sources",
                   "revision_sha256": "f8fcc28b2558c8a97c8c3fc240d42889def4c87e873bf88b31b4f7aaee5a20b4",
                   "modified_site": "2026-12-29T21:06:20",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "f8fcc28b2558c8a97c8c3fc240d42889def4c87e873bf88b31b4f7aaee5a20b4",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1781:5",
                   "heading": "Related Articles",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Link QA pages",
                   "fingerprint_boundary": "article_related_articles",
                   "revision_sha256": "4a85baa2a6c98b3363778d1bbf665b526ba915f2a58ce811e52a49e889d1a496",
                   "modified_site": "2026-12-29T21:06:20",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "4a85baa2a6c98b3363778d1bbf665b526ba915f2a58ce811e52a49e889d1a496",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1781:6",
                   "heading": "Illustration",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Add captioned featured art",
                   "fingerprint_boundary": "Media ID|alt|caption",
                   "revision_sha256": "986eeb287a98f08c3184665056c27873c2a7779f69ef7da5ebfd5934c4e3a6b4",
                   "modified_site": "2026-12-29T21:06:20",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "986eeb287a98f08c3184665056c27873c2a7779f69ef7da5ebfd5934c4e3a6b4",
+                  "reviewed_at": "2026-12-30"
                 }
               ]
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
               "standards_revision": "c4485178e73231eed2df8ef258aa4318d17a3d0d",
               "saved_content_verified": true,
@@ -2525,12 +2555,13 @@
                 "Casting",
                 "Character Classes"
               ],
-              "publication_status": "draft"
+              "publication_status": "publish",
+              "approved_at": "2026-12-30"
             }
           },
           {
             "id": 1924,
-            "modified": "2026-12-29T22:05:46",
+            "modified": "2026-12-30T13:07:19",
             "source_verification": {
               "SourceCommitSha": "fc54ea714038d32544874ebc4b9be387520f5c5f",
               "VerifiedCommitSha": "fc54ea714038d32544874ebc4b9be387520f5c5f",
@@ -2549,7 +2580,7 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "approved",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "391321033a174098a025bdc177ddfda7dd2dce928a9da10a716d4ba85491bf7e",
               "baseline_article_sha256": "11d6d9647a9cb7552c9f227b647d6e2b635a8436b927414781ed693cd3a3b3a8",
@@ -2560,103 +2591,103 @@
                   "heading": "Introduction",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Introduce class choices",
                   "fingerprint_boundary": "Breadcrumb and opening",
                   "revision_sha256": "3208ddc410ebc73034e0d18026fb8fcec3124d708af688acbcfe8309d9c67337",
                   "modified_site": "2026-12-29T22:05:46",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "3208ddc410ebc73034e0d18026fb8fcec3124d708af688acbcfe8309d9c67337",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1924:1",
                   "heading": "Choosing a realm of magic",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Clarify primary and secondary realms",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "32761edfa75a692142b67643d6c1d1349157aa912a66a14f448e2c305c194ca3",
                   "modified_site": "2026-12-29T22:05:46",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "32761edfa75a692142b67643d6c1d1349157aa912a66a14f448e2c305c194ca3",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1924:2",
                   "heading": "When class benefits apply",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Explain level and armor requirements",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "a92f3ea00de51c7930a803847080b42df123e551662e4e6c1bbc2423b8f75b36",
                   "modified_site": "2026-12-29T22:05:46",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "a92f3ea00de51c7930a803847080b42df123e551662e4e6c1bbc2423b8f75b36",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1924:3",
                   "heading": "Why starting gear varies",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Explain combined outfit rules and starting light",
                   "fingerprint_boundary": "Heading through following blocks",
                   "revision_sha256": "a08442470cbf39ceb8aaa01e42cc8d5a4ac325164865259426c9f17396b3e166",
                   "modified_site": "2026-12-29T22:05:46",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "a08442470cbf39ceb8aaa01e42cc8d5a4ac325164865259426c9f17396b3e166",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1924:4",
                   "heading": "Sources",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Pin current code evidence",
                   "fingerprint_boundary": "article_sources",
                   "revision_sha256": "e811e7485b0e1777f5233e7d271eabffc5a7953bf2ad77f0d63e407b8c1fefc2",
                   "modified_site": "2026-12-29T22:05:46",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "e811e7485b0e1777f5233e7d271eabffc5a7953bf2ad77f0d63e407b8c1fefc2",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1924:5",
                   "heading": "Related Articles",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Link related QA drafts",
                   "fingerprint_boundary": "article_related_articles",
                   "revision_sha256": "49d8cd8f4b834966fdf1a95ea40f4a909ffe6c3e968cc7fa9f9177f85e0f71ee",
                   "modified_site": "2026-12-29T22:05:46",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "49d8cd8f4b834966fdf1a95ea40f4a909ffe6c3e968cc7fa9f9177f85e0f71ee",
+                  "reviewed_at": "2026-12-30"
                 },
                 {
                   "passage_id": "1924:6",
                   "heading": "Illustration",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
                   "anchor": null,
-                  "status": "pending",
+                  "status": "approved",
                   "change_type": "revised_passage",
                   "reason": "Install original art and caption",
                   "fingerprint_boundary": "Media ID|alt|caption",
                   "revision_sha256": "ddd9a743c068ad3812108bd154e797e1b2389158e4646973c9561c4bd0ab7df4",
                   "modified_site": "2026-12-29T22:05:46",
-                  "approved_sha256": null,
-                  "reviewed_at": null
+                  "approved_sha256": "ddd9a743c068ad3812108bd154e797e1b2389158e4646973c9561c4bd0ab7df4",
+                  "reviewed_at": "2026-12-30"
                 }
               ]
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
               "standards_revision": "fc54ea714038d32544874ebc4b9be387520f5c5f",
               "saved_content_verified": true,
@@ -2667,7 +2698,8 @@
                 "Character Advancement",
                 "Character Creation"
               ],
-              "publication_status": "draft"
+              "publication_status": "publish",
+              "approved_at": "2026-12-30"
             }
           },
           {
