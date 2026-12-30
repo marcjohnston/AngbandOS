@@ -3532,6 +3532,153 @@
               ],
               "publication_status": "draft"
             }
+          },
+          {
+            "id": 2059,
+            "modified": "2026-12-30T04:59:15",
+            "source_verification": {
+              "SourceCommitSha": "03a59f89b07f3c1ab63ec71bf4235b617439e97f",
+              "VerifiedCommitSha": "03a59f89b07f3c1ab63ec71bf4235b617439e97f",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Scripts/UniversalScripts/RetireScript.cs",
+                "AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs",
+                "AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs"
+              ],
+              "SourceSymbols": [
+                "Game.TakeHit",
+                "Game.RequestCommand",
+                "RetireScript.ExecuteScript",
+                "Game.PrintTomb",
+                "Game.CloseGame",
+                "GameResults.IsDead",
+                "SqlWebPersistentStorage.WriteGame"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "d544cbe0d0228da1ea5ced5d670358461489244d227fc73d0e3f7eb4fb2b8011",
+              "baseline_article_sha256": "c79dbaa4fae486370c71c3906638c3b1a487a94a4df169890f735ef5c083b40b",
+              "current_body_and_footer_sha256": "2f12f9813d6d5000fbd389ba62836099a21aea13170ca2794ebf0d5d38b1644b",
+              "passages": [
+                {
+                  "passage_id": "2059:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Separate warning from death",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "2704eb0dd4da925b7c9001d79d57b8a642ce76c0772ddfd12c97fe5830198521",
+                  "modified_site": "2026-12-30T04:59:15",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2059:1",
+                  "heading": "When a hit can kill you",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain fatal threshold and rescue",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "597e8736fb1012d0bfda8a74feafefdf8eccb394887d82d7e468396f0e8fb3ba",
+                  "modified_site": "2026-12-30T04:59:15",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2059:2",
+                  "heading": "How to leave a game safely",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Distinguish saving from retirement",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "294c6ae0daf0dc743aded86aac4a5753e5cb85492bef210b296ff2c5cc752362",
+                  "modified_site": "2026-12-30T04:59:15",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2059:3",
+                  "heading": "What the game records",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain tomb and saved status",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "63fd705a3459aa16b4f790c3ce65203616ce1eb5ba2bed20720108ee4d2bc0cc",
+                  "modified_site": "2026-12-30T04:59:15",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2059:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Replace duplicated evidence and pin six ranges",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "cb6b2f7a86317a1771b274d49d3679fc76a34bac80f16b7110a048c0707831cf",
+                  "modified_site": "2026-12-30T04:59:15",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2059:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Link related drafts",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "341b6cac6152812c2da8d6cdebd93691f837b424e2df7354ca97db6a18a1c0e8",
+                  "modified_site": "2026-12-30T04:59:15",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2059:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned grave marker",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "4cc5668410a5e59546fca5d7960ad53b498676b2199239f4e34c072446a73a3a",
+                  "modified_site": "2026-12-30T04:59:15",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+              "standards_revision": "03a59f89b07f3c1ab63ec71bf4235b617439e97f",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10593,
+              "verified_navigation": [
+                "Damage",
+                "Digging and Mining"
+              ],
+              "publication_status": "draft"
+            }
           }
         ]
       },
