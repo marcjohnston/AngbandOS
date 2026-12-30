@@ -1137,7 +1137,6 @@
         1926,
         1927,
         1928,
-        1938,
         1939,
         1940,
         1941,
@@ -1408,6 +1407,14 @@
           "approved_sha256": "48800c0e0c0f152e2baf2d93ed40a27448b19539a3537ea7ca3d80e69ee1de1c",
           "current_body_and_footer_sha256": "9b783a821a902b869f6a804c4fbd6839103ec6b2be6eae991bb3c8f7b0f2d7f7",
           "verification_note": "Owner renewed explicit approval after mobile verification limitation disclosed; publication, saved content, desktop rendering and metadata verified; mobile rendering remains unverified."
+        },
+        {
+          "id": 1938,
+          "modified_site": "2026-12-30T14:28:44",
+          "status": "publish",
+          "approved_at": "2026-12-30",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/combat/",
+          "verification_note": "Explicit owner approval of revision modified 2026-12-30T14:12:17; publication readback verified protected fields unchanged. Caption present. Visual verification not required under approval standard 3c8bd64. Exact revision and passage fingerprints remain to be reconciled; prior source checkpoints unchanged."
         }
       ],
       "published_reconciled_ids": [],
@@ -3010,8 +3017,8 @@
               ]
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+              "status": "owner_approved_fingerprint_reconciliation_pending",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/combat/",
               "standards_revision": "885dfc577ba01420a431fd0c46ee465bc434a286",
               "saved_content_verified": true,
               "desktop_render_verified": true,
@@ -3021,7 +3028,8 @@
                 "Character Status and Information",
                 "Commands"
               ],
-              "publication_status": "draft"
+              "publication_status": "publish",
+              "approval_note": "Owner approved revised article; historical proof hashes retained pending reconciliation."
             }
           },
           {
