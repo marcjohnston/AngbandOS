@@ -5,6 +5,7 @@ import { AuthenticationService } from '../authentication-service/authentication.
 import { PostAccount } from './post-account';
 import { RegistrationFormGroup } from './registration-form-group';
 import { ReactiveFormsModule } from '@angular/forms';
+import { MatSnackBar } from '@angular/material/snack-bar';
 import { MatError, MatFormField, MatLabel } from '@angular/material/form-field';
 import { MasterLayoutComponent } from '../../master-layout/master-layout.component';
 import { MatButtonModule } from '@angular/material/button';
@@ -34,7 +35,8 @@ export class RegistrationComponent {
     private _httpClient: HttpClient,
     private _router: Router,
     private _authenticationService: AuthenticationService,
-    private _zone: NgZone
+    private _zone: NgZone,
+    private _snackBar: MatSnackBar,
   ) {
   }
 
@@ -61,7 +63,10 @@ export class RegistrationComponent {
           this.messages = [..._errorResponse.error];
         });
       }, (_errorResponse: HttpErrorResponse) => {
-        if (_errorResponse.status === 409) { // Conflict
+        if (_errorResponse.status === 503) {
+          this.messages = [];
+          this._snackBar.open("The game is currently unavailable. Please try again later.", "", { duration: 5000 });
+        }else if(_errorResponse.status === 409) { // Conflict
           const errors: string[] = _errorResponse.error;
 
           if (errors.some(_x => _x.startsWith('Email'))) {
