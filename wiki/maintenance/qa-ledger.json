@@ -4907,7 +4907,7 @@
           },
           {
             "id": 1748,
-            "modified": "2026-12-30T19:50:18",
+            "modified": "2026-12-30T20:08:27",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -4918,10 +4918,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Explain a mechanical consequence distinct from the excerpt",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "bd1b800c465cadb4e411b240ffb213f5ace9a2847d487a7f06b2efd99d4b6460",
-                  "modified_site": "2026-12-30T19:50:18",
+                  "revision_sha256": "a0947ab6e102c3a9e23ae8785e625ecd82cc2fa01cbb4907030a5d156e5dc304",
+                  "modified_site": "2026-12-30T20:08:27",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4996,14 +4996,14 @@
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "0a5ff6a7a43be96206c7d26dbced0f71d40d7817b5b44c115b84a6eb1e60c5ab",
-              "current_body_and_footer_sha256": "468c9c6342eac6f660c6628055d420315acca69a3eae084ad9e78bfddd2cff83",
+              "article_revision_sha256": "7935ec9159679a4a9ce861ee9378f3df4e26ecf7e0a3b4a7a16d1899a67b5156",
+              "current_body_and_footer_sha256": "5657f88b6d60c5e10b1579d6e39b511b8bca2c2e51c6660f2e30ab6a00ebbe86",
               "scope": "Update Ranged Attacks cross-reference"
             }
           },
           {
             "id": 1762,
-            "modified": "2026-12-30T19:50:31",
+            "modified": "2026-12-30T20:08:54",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5014,10 +5014,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Explain a mechanical consequence distinct from the excerpt",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "de791a5c7b2c74426b64875fa62972ef9e09e2c3668b029b41a11b762123998f",
-                  "modified_site": "2026-12-30T19:50:31",
+                  "revision_sha256": "a61923cd610b8554d32edd8ca97f915dad69a22adcaedf29b8607adcce2bab00",
+                  "modified_site": "2026-12-30T20:08:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5092,14 +5092,14 @@
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "5347918a226e6331acc47a67cfdc5a7fa2806bf49c174e19dddf1ed62f3efb92",
-              "current_body_and_footer_sha256": "effa4c1862022fe564ab6314006318bf36d97b07f63d914dcf595cc241a96931",
+              "article_revision_sha256": "0f96d1d444d8ad5d3f9462dc53498a6adf1dad8bc96d5ac7818a5b475ac58c4c",
+              "current_body_and_footer_sha256": "ab32466f27d1ad9413e4a93d95825d4ff34ab287b82c42ad720c02393c313ffa",
               "scope": "Update Ranged Attacks cross-reference"
             }
           },
           {
             "id": 1784,
-            "modified": "2026-12-30T19:50:27",
+            "modified": "2026-12-30T20:09:02",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5110,10 +5110,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Explain a mechanical consequence distinct from the excerpt",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "84ab505370e902ba63ee989e21517c0a800e4ff2e7e5ffccbd9fc4fd6f20661d",
-                  "modified_site": "2026-12-30T19:50:27",
+                  "revision_sha256": "0eb72edb3732b9e0bdb0aa4979ef54fe40c6c6aac00d3d06b5992b07420bb4dc",
+                  "modified_site": "2026-12-30T20:09:02",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5188,8 +5188,8 @@
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "48cf65d01b3a9f0d4b81c2aad8368c9d75c2242a1026745494144c5dd33b282d",
-              "current_body_and_footer_sha256": "c516702d60e38d74c48f0fe1ab19d0bca740c74a910a19dfb57406bf0d712764",
+              "article_revision_sha256": "0bac203a97f341c20b65452eac59b3a7e764b6637ec5194f62e7d385e38b4851",
+              "current_body_and_footer_sha256": "5e287ce144eeea984b2822b6c8a2cb34fd4afda0bae3d8dada531a15a0386551",
               "scope": "Update Ranged Attacks cross-reference"
             }
           },
@@ -5221,10 +5221,24 @@
           },
           {
             "id": 2034,
-            "modified": "2026-12-30T19:50:14",
+            "modified": "2026-12-30T20:08:51",
             "passage_review": {
               "status": "pending",
               "passages": [
+                {
+                  "passage_id": "2034:mechanics-intro",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain a mechanical consequence distinct from the excerpt",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "eddb167e9b1d874f2021a15586ce11e303193a1051b4ce0b34bc01f162eed83a",
+                  "modified_site": "2026-12-30T20:08:51",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
                 {
                   "passage_id": "2034:batch-20261230-6",
                   "heading": "Related Articles",
@@ -5240,17 +5254,31 @@
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "47029e6fe51eebd6cc2519a43f3ac9e6dc5e6d23110622f78faa018323b86e9a",
-              "current_body_and_footer_sha256": "2fd6b73f50a1d3ec8fd2dd21478c01ee89693731a163743f996a14e7fb28755b",
+              "article_revision_sha256": "b664b1cadb39110f207100a5d2023f16386b54e7407024c0e1e25e5bb34a63ec",
+              "current_body_and_footer_sha256": "7869ee9fbd809b4b6ca334deacf5e41dc2bb51280756bcb5077d1c171d9b53e0",
               "scope": "Link Town Level Generation and Layout"
             }
           },
           {
             "id": 2036,
-            "modified": "2026-12-30T19:50:11",
+            "modified": "2026-12-30T20:09:08",
             "passage_review": {
               "status": "pending",
               "passages": [
+                {
+                  "passage_id": "2036:mechanics-intro",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain a mechanical consequence distinct from the excerpt",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "b5c2cd624fcb69376be1ba80738308546da6261812aeff2fd5a93f92cd366238",
+                  "modified_site": "2026-12-30T20:09:08",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
                 {
                   "passage_id": "2036:batch-20261230-6",
                   "heading": "Related Articles",
@@ -5266,14 +5294,14 @@
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "bda060557d34df9ab4f192387179ebf9e88a6dbaf5d315691998df22319dff13",
-              "current_body_and_footer_sha256": "a69c92944ab1b83591789ce9c12a68dff3e7b3e7c98bc06195e0a19ba4b7b995",
+              "article_revision_sha256": "95077f7eb5ecc867a50a5aad8b7e541f54bc29c37fd21231a0697bce43b4d090",
+              "current_body_and_footer_sha256": "d1e66cd98e0f7c5124903a81931082691f9fc69076087e4f5ae1284fa12c1127",
               "scope": "Link Wilderness Generation and Layout"
             }
           },
           {
             "id": 10716,
-            "modified": "2026-12-30T19:42:05",
+            "modified": "2026-12-30T20:06:54",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5284,10 +5312,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "a4985c3bf891d19b6c4b75986e0980bb9593f563b55f15914da361bb9890da05",
-                  "modified_site": "2026-12-30T19:42:05",
+                  "revision_sha256": "fd5f80ef0edf4f60588c8c213b8f0fee522286bcf89fdbb9cf4a50d9504601d3",
+                  "modified_site": "2026-12-30T20:06:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5298,10 +5326,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "bc8c381879d260bd4f8d44a3ba1e11706f850343ea11bd626e6eeff85bd6d3f5",
-                  "modified_site": "2026-12-30T19:42:05",
+                  "revision_sha256": "8f985e21aa2004a47ae4d6db0c0e39d690a86e93805083c21aea5eac00f01b24",
+                  "modified_site": "2026-12-30T20:06:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5312,24 +5340,24 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "c6a48b5642fc5fe648bbdf03a2534bca1e0ca057b3cd1a8b33f9a36652c4e4a0",
-                  "modified_site": "2026-12-30T19:42:05",
+                  "revision_sha256": "c34e3ee7fb1da51ebc655f1876d9c8e6fb1bf8b228e205524f4f0b098c74572d",
+                  "modified_site": "2026-12-30T20:06:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "10716:batch-20261230-3",
-                  "heading": "Conversion",
+                  "heading": "Exact conversion",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "015dca3ee304dcc28733b2105aba7d85c5c4907e018465ace27edf95621fdffd",
-                  "modified_site": "2026-12-30T19:42:05",
+                  "revision_sha256": "c43cf59e1daa6a57ffbdfee4f47cf97ee5548c20a2d12545d5b66fdb63799c91",
+                  "modified_site": "2026-12-30T20:06:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5340,24 +5368,24 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "aa07711e9e460f2146205456e9f4f7ed0853b6ecef4008ef997f3a5be5691355",
-                  "modified_site": "2026-12-30T19:42:05",
+                  "revision_sha256": "748395295cb5c7da499acf9273974bb5d77c82fcafe1eeae5dac54b70850278c",
+                  "modified_site": "2026-12-30T20:06:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "10716:batch-20261230-5",
-                  "heading": "Use in AngbandOS",
+                  "heading": "Ability scores and reusable formatting",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "43be71de39ce86bcb1b5d63d7b5e965ddcb1938f211d7e6ffda99d8c1ddea811",
-                  "modified_site": "2026-12-30T19:42:05",
+                  "revision_sha256": "e2fefe2a1696a75c446f607920c9615f39ae092a8b04e6f13229f681bf5eee0c",
+                  "modified_site": "2026-12-30T20:06:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5390,8 +5418,8 @@
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "0b7e3adf9aa9b37bd880be6ef895a0c37ef3b1fc3216eb63b5149bca13ef6ca0",
-              "current_body_and_footer_sha256": "16d918b6e334c3a0c1ad81fe5e82c373011f7588c7e02b36e659b3f54b384459",
+              "article_revision_sha256": "eedcaf352bb51b2867317b7d1911bd36089f1f1728133a4f7d38993ea197eb8b",
+              "current_body_and_footer_sha256": "722a0a102197308f15ad12a19f049e4ac5ea16268a0d51f5e0cc06c09b1ce669",
               "scope": "New Exceptional Notation article; proposed reusable format, not implemented"
             },
             "source_verification": {
