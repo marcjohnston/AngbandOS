@@ -1445,6 +1445,385 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
+                    PropertyName = "MinimumAbilityScore",
+                    Type = "integer",
+                    Title = "Minimum Ability Score",
+                    Description = "Lowest effective and innate score, in tenths of a point.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MaximumInnateAbilityScore",
+                    Type = "integer",
+                    Title = "Maximum Innate Ability Score",
+                    Description = "Upper bound for natural advancement, in tenths of a point.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MaximumEffectiveAbilityScore",
+                    Type = "integer",
+                    Title = "Maximum Effective Ability Score",
+                    LabelIfNullable = "",
+                    Description = "Optional cap after applying all bonuses, in tenths of a point.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ExceptionalNotationThreshold",
+                    Type = "integer",
+                    Title = "Exceptional Notation Threshold",
+                    Description = "Whole score at which the exceptional suffix starts.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ExceptionalNotationSeparator",
+                    Type = "string",
+                    Title = "Exceptional Notation Separator",
+                    Description = "Separator before the suffix. An empty string selects the compact whole-score display.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ExceptionalNotationMinimumDigits",
+                    Type = "integer",
+                    Title = "Exceptional Notation Minimum Digits",
+                    Description = "Minimum number of digits in the exceptional suffix.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ExceptionalNotationMaximumSuffix",
+                    Type = "integer",
+                    Title = "Exceptional Notation Maximum Suffix",
+                    Description = "Largest suffix displayed before switching to overflow notation.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ExceptionalNotationAtThreshold",
+                    Type = "boolean",
+                    Title = "Exceptional Notation At Threshold",
+                    Description = "Display a zero suffix at the threshold.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ExceptionalNotationOverflow",
+                    Type = "string",
+                    Title = "Exceptional Notation Overflow",
+                    Description = "Text for scores beyond the largest displayed suffix.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "CharismaPriceAdjustmentRanges",
+                    Type = "2d-array",
+                    Title = "Charisma Price Adjustment Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ConHealthBonusRanges",
+                    Type = "2d-array",
+                    Title = "Con Health Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ConRecoverySpeedRanges",
+                    Type = "2d-array",
+                    Title = "Con Recovery Speed Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DexArmorClassBonusRanges",
+                    Type = "2d-array",
+                    Title = "Dex Armor Class Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DexAttackBonusRanges",
+                    Type = "2d-array",
+                    Title = "Dex Attack Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DexAttackSpeedComponentRanges",
+                    Type = "2d-array",
+                    Title = "Dex Attack Speed Component Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DexDisarmBonusRanges",
+                    Type = "2d-array",
+                    Title = "Dex Disarm Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DexTheftAvoidanceRanges",
+                    Type = "2d-array",
+                    Title = "Dex Theft Avoidance Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "HalfSpellsPerLevelRanges",
+                    Type = "2d-array",
+                    Title = "Half Spells Per Level Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "IntDisarmBonusRanges",
+                    Type = "2d-array",
+                    Title = "Int Disarm Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "IntUseDeviceBonusRanges",
+                    Type = "2d-array",
+                    Title = "Int Use Device Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ManaBonusRanges",
+                    Type = "2d-array",
+                    Title = "Mana Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "SpellFailureReductionRanges",
+                    Type = "2d-array",
+                    Title = "Spell Failure Reduction Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "SpellMinFailChanceRanges",
+                    Type = "2d-array",
+                    Title = "Spell Min Fail Chance Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StrAttackBonusRanges",
+                    Type = "2d-array",
+                    Title = "Str Attack Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StrAttackSpeedComponentRanges",
+                    Type = "2d-array",
+                    Title = "Str Attack Speed Component Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StrCarryingCapacityRanges",
+                    Type = "2d-array",
+                    Title = "Str Carrying Capacity Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StrDamageBonusRanges",
+                    Type = "2d-array",
+                    Title = "Str Damage Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StrDiggingBonusRanges",
+                    Type = "2d-array",
+                    Title = "Str Digging Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StrMaxWeaponWeightRanges",
+                    Type = "2d-array",
+                    Title = "Str Max Weapon Weight Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "WisSavingThrowBonusRanges",
+                    Type = "2d-array",
+                    Title = "Wis Saving Throw Bonus Ranges",
+                    Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
                     PropertyName = "BlowsTable",
                     Type = "2d-array",
                     Title = "Blows Table",

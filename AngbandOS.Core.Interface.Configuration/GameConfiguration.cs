@@ -1022,6 +1022,658 @@ public class GameConfiguration
 	/* Fast 190-199 */  49, 49, 49, 49, 49, 49, 49, 49, 49, 49
     };
 
+    [ConfigurationProperty("int",
+        Title = "Minimum Ability Score",
+        Description = "Lowest effective and innate score, in tenths of a point.")]
+    public virtual int MinimumAbilityScore { get; set; } = 30;
+
+    [ConfigurationProperty("int",
+        Title = "Maximum Innate Ability Score",
+        Description = "Upper bound for natural advancement, in tenths of a point.")]
+    public virtual int MaximumInnateAbilityScore { get; set; } = 280;
+
+    [ConfigurationProperty("int?",
+        Title = "Maximum Effective Ability Score",
+        Description = "Optional cap after applying all bonuses, in tenths of a point.")]
+    public virtual int? MaximumEffectiveAbilityScore { get; set; } = null;
+
+    [ConfigurationProperty("int",
+        Title = "Exceptional Notation Threshold",
+        Description = "Whole score at which the exceptional suffix starts.")]
+    public virtual int ExceptionalNotationThreshold { get; set; } = 18;
+
+    [ConfigurationProperty("string",
+        Title = "Exceptional Notation Separator",
+        Description = "Separator before the suffix. An empty string selects the compact whole-score display.")]
+    public virtual string ExceptionalNotationSeparator { get; set; } = "/";
+
+    [ConfigurationProperty("int",
+        Title = "Exceptional Notation Minimum Digits",
+        Description = "Minimum number of digits in the exceptional suffix.")]
+    public virtual int ExceptionalNotationMinimumDigits { get; set; } = 2;
+
+    [ConfigurationProperty("int",
+        Title = "Exceptional Notation Maximum Suffix",
+        Description = "Largest suffix displayed before switching to overflow notation.")]
+    public virtual int ExceptionalNotationMaximumSuffix { get; set; } = 220;
+
+    [ConfigurationProperty("bool",
+        Title = "Exceptional Notation At Threshold",
+        Description = "Display a zero suffix at the threshold.")]
+    public virtual bool ExceptionalNotationAtThreshold { get; set; } = false;
+
+    [ConfigurationProperty("string",
+        Title = "Exceptional Notation Overflow",
+        Description = "Text for scores beyond the largest displayed suffix.")]
+    public virtual string ExceptionalNotationOverflow { get; set; } = "18/***";
+
+    [ConfigurationProperty("int[][]",
+        Title = "Charisma Price Adjustment Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] CharismaPriceAdjustmentRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 130 },
+        new[] { 31, 125 },
+        new[] { 41, 122 },
+        new[] { 51, 120 },
+        new[] { 61, 118 },
+        new[] { 71, 116 },
+        new[] { 81, 114 },
+        new[] { 91, 112 },
+        new[] { 101, 110 },
+        new[] { 111, 108 },
+        new[] { 121, 106 },
+        new[] { 131, 104 },
+        new[] { 141, 103 },
+        new[] { 151, 102 },
+        new[] { 161, 101 },
+        new[] { 171, 100 },
+        new[] { 190, 99 },
+        new[] { 200, 98 },
+        new[] { 210, 97 },
+        new[] { 220, 96 },
+        new[] { 230, 95 },
+        new[] { 240, 94 },
+        new[] { 250, 93 },
+        new[] { 260, 92 },
+        new[] { 270, 91 },
+        new[] { 280, 90 },
+        new[] { 290, 89 },
+        new[] { 300, 88 },
+        new[] { 310, 87 },
+        new[] { 320, 86 },
+        new[] { 330, 85 },
+        new[] { 340, 84 },
+        new[] { 350, 83 },
+        new[] { 360, 82 },
+        new[] { 370, 81 },
+        new[] { 380, 80 },
+        new[] { 390, 79 },
+        new[] { 400, 78 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Con Health Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] ConHealthBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, -5 },
+        new[] { 31, -3 },
+        new[] { 41, -2 },
+        new[] { 51, -1 },
+        new[] { 61, 0 },
+        new[] { 141, 1 },
+        new[] { 161, 2 },
+        new[] { 171, 3 },
+        new[] { 190, 4 },
+        new[] { 230, 5 },
+        new[] { 240, 6 },
+        new[] { 250, 7 },
+        new[] { 260, 8 },
+        new[] { 270, 9 },
+        new[] { 280, 10 },
+        new[] { 290, 11 },
+        new[] { 300, 12 },
+        new[] { 310, 13 },
+        new[] { 320, 14 },
+        new[] { 330, 15 },
+        new[] { 340, 16 },
+        new[] { 350, 18 },
+        new[] { 360, 20 },
+        new[] { 370, 22 },
+        new[] { 380, 25 },
+        new[] { 390, 26 },
+        new[] { 400, 27 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Con Recovery Speed Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] ConRecoverySpeedRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 131, 1 },
+        new[] { 171, 2 },
+        new[] { 230, 3 },
+        new[] { 280, 4 },
+        new[] { 300, 5 },
+        new[] { 310, 6 },
+        new[] { 330, 7 },
+        new[] { 350, 8 },
+        new[] { 380, 9 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Dex Armor Class Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] DexArmorClassBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, -4 },
+        new[] { 31, -3 },
+        new[] { 41, -2 },
+        new[] { 51, -1 },
+        new[] { 61, 0 },
+        new[] { 141, 1 },
+        new[] { 171, 2 },
+        new[] { 230, 3 },
+        new[] { 260, 4 },
+        new[] { 270, 5 },
+        new[] { 280, 6 },
+        new[] { 290, 7 },
+        new[] { 300, 8 },
+        new[] { 310, 9 },
+        new[] { 330, 10 },
+        new[] { 340, 11 },
+        new[] { 350, 12 },
+        new[] { 360, 13 },
+        new[] { 370, 14 },
+        new[] { 380, 15 },
+        new[] { 400, 16 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Dex Attack Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] DexAttackBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, -3 },
+        new[] { 31, -2 },
+        new[] { 51, -1 },
+        new[] { 71, 0 },
+        new[] { 151, 1 },
+        new[] { 161, 2 },
+        new[] { 171, 3 },
+        new[] { 230, 4 },
+        new[] { 270, 5 },
+        new[] { 280, 6 },
+        new[] { 290, 7 },
+        new[] { 300, 8 },
+        new[] { 310, 9 },
+        new[] { 330, 10 },
+        new[] { 340, 11 },
+        new[] { 350, 12 },
+        new[] { 360, 13 },
+        new[] { 370, 14 },
+        new[] { 380, 15 },
+        new[] { 400, 16 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Dex Attack Speed Component Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] DexAttackSpeedComponentRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 91, 1 },
+        new[] { 190, 2 },
+        new[] { 230, 3 },
+        new[] { 250, 4 },
+        new[] { 270, 5 },
+        new[] { 280, 6 },
+        new[] { 290, 7 },
+        new[] { 300, 8 },
+        new[] { 310, 9 },
+        new[] { 320, 10 },
+        new[] { 330, 11 },
+        new[] { 340, 12 },
+        new[] { 350, 14 },
+        new[] { 360, 16 },
+        new[] { 370, 18 },
+        new[] { 380, 20 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Dex Disarm Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] DexDisarmBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 121, 1 },
+        new[] { 151, 2 },
+        new[] { 171, 4 },
+        new[] { 220, 5 },
+        new[] { 250, 6 },
+        new[] { 270, 7 },
+        new[] { 280, 8 },
+        new[] { 330, 9 },
+        new[] { 380, 10 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Dex Theft Avoidance Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] DexTheftAvoidanceRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 31, 1 },
+        new[] { 41, 2 },
+        new[] { 51, 3 },
+        new[] { 61, 4 },
+        new[] { 71, 5 },
+        new[] { 91, 6 },
+        new[] { 111, 7 },
+        new[] { 131, 8 },
+        new[] { 151, 9 },
+        new[] { 171, 10 },
+        new[] { 200, 15 },
+        new[] { 220, 20 },
+        new[] { 230, 25 },
+        new[] { 240, 30 },
+        new[] { 250, 35 },
+        new[] { 260, 40 },
+        new[] { 270, 45 },
+        new[] { 280, 50 },
+        new[] { 290, 60 },
+        new[] { 300, 70 },
+        new[] { 310, 80 },
+        new[] { 320, 90 },
+        new[] { 330, 100 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Half Spells Per Level Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] HalfSpellsPerLevelRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 71, 1 },
+        new[] { 111, 2 },
+        new[] { 230, 3 },
+        new[] { 270, 4 },
+        new[] { 300, 5 },
+        new[] { 390, 6 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Int Disarm Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] IntDisarmBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 71, 1 },
+        new[] { 141, 2 },
+        new[] { 171, 3 },
+        new[] { 210, 4 },
+        new[] { 230, 5 },
+        new[] { 240, 6 },
+        new[] { 250, 7 },
+        new[] { 260, 8 },
+        new[] { 270, 9 },
+        new[] { 280, 10 },
+        new[] { 300, 11 },
+        new[] { 310, 12 },
+        new[] { 320, 13 },
+        new[] { 330, 14 },
+        new[] { 340, 15 },
+        new[] { 350, 16 },
+        new[] { 360, 17 },
+        new[] { 370, 18 },
+        new[] { 380, 19 },
+        new[] { 400, 20 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Int Use Device Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] IntUseDeviceBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 71, 1 },
+        new[] { 141, 2 },
+        new[] { 171, 3 },
+        new[] { 200, 4 },
+        new[] { 220, 5 },
+        new[] { 240, 6 },
+        new[] { 260, 7 },
+        new[] { 280, 8 },
+        new[] { 290, 9 },
+        new[] { 300, 10 },
+        new[] { 310, 11 },
+        new[] { 320, 12 },
+        new[] { 330, 13 },
+        new[] { 340, 14 },
+        new[] { 350, 15 },
+        new[] { 360, 16 },
+        new[] { 370, 17 },
+        new[] { 380, 18 },
+        new[] { 390, 19 },
+        new[] { 400, 20 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Mana Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] ManaBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 71, 1 },
+        new[] { 81, 2 },
+        new[] { 171, 3 },
+        new[] { 230, 4 },
+        new[] { 250, 5 },
+        new[] { 260, 6 },
+        new[] { 270, 7 },
+        new[] { 280, 8 },
+        new[] { 290, 9 },
+        new[] { 300, 10 },
+        new[] { 310, 11 },
+        new[] { 320, 12 },
+        new[] { 330, 13 },
+        new[] { 340, 14 },
+        new[] { 350, 15 },
+        new[] { 360, 16 },
+        new[] { 380, 17 },
+        new[] { 400, 18 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Spell Failure Reduction Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] SpellFailureReductionRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 71, 1 },
+        new[] { 141, 2 },
+        new[] { 171, 3 },
+        new[] { 230, 4 },
+        new[] { 250, 5 },
+        new[] { 260, 6 },
+        new[] { 270, 7 },
+        new[] { 280, 8 },
+        new[] { 290, 9 },
+        new[] { 300, 10 },
+        new[] { 310, 11 },
+        new[] { 320, 12 },
+        new[] { 330, 13 },
+        new[] { 340, 14 },
+        new[] { 350, 15 },
+        new[] { 360, 16 },
+        new[] { 370, 17 },
+        new[] { 380, 18 },
+        new[] { 390, 19 },
+        new[] { 400, 20 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Spell Min Fail Chance Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] SpellMinFailChanceRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 99 },
+        new[] { 71, 50 },
+        new[] { 81, 30 },
+        new[] { 91, 20 },
+        new[] { 101, 15 },
+        new[] { 111, 12 },
+        new[] { 121, 11 },
+        new[] { 131, 10 },
+        new[] { 141, 9 },
+        new[] { 151, 8 },
+        new[] { 161, 7 },
+        new[] { 171, 6 },
+        new[] { 200, 5 },
+        new[] { 230, 4 },
+        new[] { 270, 3 },
+        new[] { 290, 2 },
+        new[] { 330, 1 },
+        new[] { 380, 0 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Str Attack Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] StrAttackBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, -3 },
+        new[] { 31, -2 },
+        new[] { 41, -1 },
+        new[] { 61, 0 },
+        new[] { 171, 1 },
+        new[] { 250, 2 },
+        new[] { 260, 3 },
+        new[] { 270, 4 },
+        new[] { 280, 5 },
+        new[] { 290, 6 },
+        new[] { 300, 7 },
+        new[] { 310, 8 },
+        new[] { 320, 9 },
+        new[] { 330, 10 },
+        new[] { 340, 11 },
+        new[] { 350, 12 },
+        new[] { 360, 13 },
+        new[] { 370, 14 },
+        new[] { 380, 15 },
+        new[] { 400, 16 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Str Attack Speed Component Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] StrAttackSpeedComponentRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 3 },
+        new[] { 31, 4 },
+        new[] { 41, 5 },
+        new[] { 51, 6 },
+        new[] { 61, 7 },
+        new[] { 71, 8 },
+        new[] { 81, 9 },
+        new[] { 91, 10 },
+        new[] { 101, 11 },
+        new[] { 111, 12 },
+        new[] { 121, 13 },
+        new[] { 131, 14 },
+        new[] { 141, 15 },
+        new[] { 151, 16 },
+        new[] { 161, 17 },
+        new[] { 171, 20 },
+        new[] { 190, 30 },
+        new[] { 200, 40 },
+        new[] { 210, 50 },
+        new[] { 220, 60 },
+        new[] { 230, 70 },
+        new[] { 240, 80 },
+        new[] { 250, 90 },
+        new[] { 260, 100 },
+        new[] { 270, 110 },
+        new[] { 280, 120 },
+        new[] { 290, 130 },
+        new[] { 300, 140 },
+        new[] { 310, 150 },
+        new[] { 320, 160 },
+        new[] { 330, 170 },
+        new[] { 340, 180 },
+        new[] { 350, 190 },
+        new[] { 360, 200 },
+        new[] { 370, 210 },
+        new[] { 380, 220 },
+        new[] { 390, 230 },
+        new[] { 400, 240 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Str Carrying Capacity Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] StrCarryingCapacityRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 5 },
+        new[] { 31, 6 },
+        new[] { 41, 7 },
+        new[] { 51, 8 },
+        new[] { 61, 9 },
+        new[] { 71, 10 },
+        new[] { 81, 11 },
+        new[] { 91, 12 },
+        new[] { 101, 13 },
+        new[] { 111, 14 },
+        new[] { 121, 15 },
+        new[] { 131, 16 },
+        new[] { 141, 17 },
+        new[] { 151, 18 },
+        new[] { 161, 19 },
+        new[] { 171, 20 },
+        new[] { 190, 22 },
+        new[] { 200, 24 },
+        new[] { 210, 26 },
+        new[] { 220, 28 },
+        new[] { 230, 30 },
+        new[] { 240, 31 },
+        new[] { 260, 32 },
+        new[] { 280, 33 },
+        new[] { 300, 34 },
+        new[] { 320, 35 },
+        new[] { 340, 36 },
+        new[] { 360, 37 },
+        new[] { 380, 38 },
+        new[] { 400, 39 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Str Damage Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] StrDamageBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, -2 },
+        new[] { 41, -1 },
+        new[] { 61, 0 },
+        new[] { 151, 1 },
+        new[] { 161, 2 },
+        new[] { 200, 3 },
+        new[] { 250, 4 },
+        new[] { 260, 5 },
+        new[] { 280, 6 },
+        new[] { 290, 7 },
+        new[] { 300, 8 },
+        new[] { 310, 9 },
+        new[] { 320, 10 },
+        new[] { 330, 11 },
+        new[] { 340, 12 },
+        new[] { 350, 13 },
+        new[] { 360, 14 },
+        new[] { 370, 15 },
+        new[] { 380, 16 },
+        new[] { 390, 18 },
+        new[] { 400, 20 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Str Digging Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] StrDiggingBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 41, 1 },
+        new[] { 51, 2 },
+        new[] { 61, 3 },
+        new[] { 71, 4 },
+        new[] { 91, 5 },
+        new[] { 111, 6 },
+        new[] { 131, 7 },
+        new[] { 151, 8 },
+        new[] { 171, 9 },
+        new[] { 190, 10 },
+        new[] { 200, 12 },
+        new[] { 210, 15 },
+        new[] { 220, 20 },
+        new[] { 230, 25 },
+        new[] { 240, 30 },
+        new[] { 250, 35 },
+        new[] { 260, 40 },
+        new[] { 270, 45 },
+        new[] { 280, 50 },
+        new[] { 290, 55 },
+        new[] { 300, 60 },
+        new[] { 310, 65 },
+        new[] { 320, 70 },
+        new[] { 330, 75 },
+        new[] { 340, 80 },
+        new[] { 350, 85 },
+        new[] { 360, 90 },
+        new[] { 370, 95 },
+        new[] { 380, 100 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Str Max Weapon Weight Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] StrMaxWeaponWeightRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 4 },
+        new[] { 31, 5 },
+        new[] { 41, 6 },
+        new[] { 51, 7 },
+        new[] { 61, 8 },
+        new[] { 71, 10 },
+        new[] { 81, 12 },
+        new[] { 91, 14 },
+        new[] { 101, 16 },
+        new[] { 111, 18 },
+        new[] { 121, 20 },
+        new[] { 131, 22 },
+        new[] { 141, 24 },
+        new[] { 151, 26 },
+        new[] { 161, 28 },
+        new[] { 171, 30 },
+        new[] { 200, 35 },
+        new[] { 210, 40 },
+        new[] { 220, 45 },
+        new[] { 230, 50 },
+        new[] { 240, 55 },
+        new[] { 250, 60 },
+        new[] { 260, 65 },
+        new[] { 270, 70 },
+        new[] { 280, 80 },
+        new[] { 330, 90 },
+        new[] { 380, 100 },
+    };
+
+    [ConfigurationProperty("int[][]",
+        Title = "Wis Saving Throw Bonus Ranges",
+        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+    public virtual int[][] WisSavingThrowBonusRanges { get; set; } = new int[][]
+    {
+        new[] { 30, 0 },
+        new[] { 71, 1 },
+        new[] { 141, 2 },
+        new[] { 171, 3 },
+        new[] { 230, 4 },
+        new[] { 250, 5 },
+        new[] { 270, 6 },
+        new[] { 280, 7 },
+        new[] { 290, 8 },
+        new[] { 300, 9 },
+        new[] { 310, 10 },
+        new[] { 320, 11 },
+        new[] { 330, 12 },
+        new[] { 340, 13 },
+        new[] { 350, 14 },
+        new[] { 360, 15 },
+        new[] { 370, 16 },
+        new[] { 380, 17 },
+        new[] { 390, 18 },
+        new[] { 400, 19 },
+    };
+
     [ConfigurationProperty("int[][]",
         Title = "Blows Table",
         Description = "Table describing number of blows by attack/speed group.")]

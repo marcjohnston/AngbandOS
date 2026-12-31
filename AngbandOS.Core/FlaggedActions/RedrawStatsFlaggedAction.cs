@@ -16,16 +16,16 @@ internal class RedrawStatsFlaggedAction : FlaggedAction
         if (stat.Innate < stat.InnateMax)
         {
             Game.Screen.Print(stat.Name.ToLower(), RowStat + rowOffset, 0);
-            string tmp = stat.Adjusted.StatToString();
+            string tmp = Game.AbilityScores.Formatter.Format(stat.Adjusted);
             Game.Screen.Print(ColorEnum.Yellow, tmp, RowStat + rowOffset, ColStat);
         }
         else
         {
             Game.Screen.Print(stat.Name, RowStat + rowOffset, 0);
-            string tmp = stat.Adjusted.StatToString();
+            string tmp = Game.AbilityScores.Formatter.Format(stat.Adjusted);
             Game.Screen.Print(ColorEnum.BrightGreen, tmp, RowStat + rowOffset, ColStat);
         }
-        if (stat.InnateMax == 18 + 100)
+        if (stat.InnateMax == Game.AbilityScores.MaximumInnate)
         {
             Game.Screen.Print("!", RowStat + rowOffset, 3);
         }

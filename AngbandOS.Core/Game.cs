@@ -8,6 +8,8 @@ namespace AngbandOS.Core;
 
 internal class Game : ISaveGameState
 {
+    public AbilityScoreRules AbilityScores { get; }
+
     #region WIP State Data
     public int SkillMelee;
     public int SocialClass;
@@ -442,6 +444,9 @@ internal class Game : ISaveGameState
             IRandomGenerator r = new SystemRandomGenerator();
             MainSequenceGameStartSeed = r.Next(int.MaxValue);
         }
+
+        // Restoration and singleton binding both need the score rules.
+        AbilityScores = new AbilityScoreRules(gameConfiguration);
 
         // Instantiate the parser that is needed for the singleton repository.  Random number generation is still not supported here.
         ParseLanguage = new GameExpressionParseLanguage(this);
@@ -1786,7 +1791,7 @@ internal class Game : ISaveGameState
 
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.Random), _mainSequence);
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetDifficulty), () => Difficulty); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => charismaAbility.Adjusted); // Provide a function to retrieve the current charisma.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => AbilityScoreRules.ToClassic(charismaAbility.Adjusted)); // Provide a function to retrieve the current charisma.
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetHealth), () => Health.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetExperienceLevel), () => ExperienceLevel.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
     }
@@ -3485,30 +3490,18 @@ internal class Game : ISaveGameState
 
         foreach (Ability ability in SingletonRepository.Get<Ability>())
         {
-            int top = ability.ModifyStatValue(ability.InnateMax, ability.Bonus);
+            int top = AbilityScores.ApplyBonus(ability.InnateMax, ability.Bonus);
             if (ability.AdjustedMax != top)
             {
                 ability.AdjustedMax = top;
                 SingletonRepository.Get<FlaggedAction>(nameof(RedrawStatsFlaggedAction)).Set();
             }
-            int use = ability.ModifyStatValue(ability.Innate, ability.Bonus);
+            int use = AbilityScores.ApplyBonus(ability.Innate, ability.Bonus);
             if (ability.Adjusted != use)
             {
                 ability.Adjusted = use;
                 SingletonRepository.Get<FlaggedAction>(nameof(RedrawStatsFlaggedAction)).Set();
-            }
-            int abilityTableIndex = 37; // The range for this value is 0-37.
-            if (use <= 18) // TODO: This should be a setting
-            {
-                abilityTableIndex = use - 3; // TODO: This should be a setting
-            }
-            else if (use <= 18 + 219)
-            {
-                abilityTableIndex = 15 + ((use - 18) / 10);
-            }
-            if (ability.TableIndex != abilityTableIndex)
-            {
-                ability.TableIndex = abilityTableIndex;
+                // Each configured adjustment can change at a different linear score.
                 ability.FlagActions();
             }
         }
@@ -7866,7 +7859,7 @@ internal class Game : ISaveGameState
         }
 
         // Check to see if we were successful
-        if (DieRoll(useStat.Innate) >= (difficulty / 2) + DieRoll(difficulty / 2))
+        if (DieRoll(AbilityScoreRules.ToClassic(useStat.Innate)) >= (difficulty / 2) + DieRoll(difficulty / 2))
         {
             return true;
         }
@@ -10760,21 +10753,22 @@ internal class Game : ISaveGameState
         int gold = (SocialClass * 6) + DieRoll(100) + 300;
         foreach (Ability ability in SingletonRepository.Get<Ability>())
         {
-            if (ability.Adjusted >= 18 + 50)
+            int score = AbilityScoreRules.ToClassic(ability.Adjusted);
+            if (score >= 18 + 50)
             {
                 gold -= 300;
             }
-            else if (ability.Adjusted >= 18 + 20)
+            else if (score >= 18 + 20)
             {
                 gold -= 200;
             }
-            else if (ability.Adjusted > 18)
+            else if (score > 18)
             {
                 gold -= 150;
             }
             else
             {
-                gold -= (ability.Adjusted - 8) * 10;
+                gold -= (score - 8) * 10;
             }
         }
         if (gold < 100)
@@ -12592,104 +12586,43 @@ internal class Game : ISaveGameState
 
     public bool DecreaseAbilityScore(Ability stat, int amount, bool permanent)
     {
-        int loss;
-        bool res = false;
-        int cur = stat.Innate;
-        int max = stat.InnateMax;
-        bool same = cur == max;
-        if (cur > 3)
+        int current = DrainScore(stat.Innate, amount);
+        int maximum = stat.InnateMax;
+        if (permanent)
         {
-            if (cur <= 18)
-            {
-                if (amount > 90)
-                {
-                    cur--;
-                }
-                if (amount > 50)
-                {
-                    cur--;
-                }
-                if (amount > 20)
-                {
-                    cur--;
-                }
-                cur--;
-            }
-            else
-            {
-                loss = ((((cur - 18) / 2) + 1) / 2) + 1;
-                if (loss < 1)
-                {
-                    loss = 1;
-                }
-                loss = (DieRoll(loss) + loss) * amount / 100;
-                if (loss < amount / 2)
-                {
-                    loss = amount / 2;
-                }
-                cur -= loss;
-                if (cur < 18)
-                {
-                    cur = amount <= 20 ? 18 : 17;
-                }
-            }
-            if (cur < 3)
-            {
-                cur = 3;
-            }
-            if (cur != stat.Innate)
-            {
-                res = true;
-            }
+            // Roll both losses even if equal scores will be kept together. This preserves replay order.
+            maximum = DrainScore(maximum, amount);
+            if (stat.Innate == stat.InnateMax || maximum < current)
+                maximum = current;
         }
-        if (permanent && max > 3)
+        if (current == stat.Innate && maximum == stat.InnateMax)
+            return false;
+
+        stat.Innate = current;
+        stat.InnateMax = maximum;
+        SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
+        return true;
+    }
+
+    private int DrainScore(int score, int amount)
+    {
+        if (score <= AbilityScores.Minimum)
+            return score;
+
+        const int threshold = AbilityScoreRules.ClassicThresholdLinear;
+        if (score <= threshold)
         {
-            if (max <= 18)
-            {
-                if (amount > 90)
-                {
-                    max--;
-                }
-                if (amount > 50)
-                {
-                    max--;
-                }
-                if (amount > 20)
-                {
-                    max--;
-                }
-                max--;
-            }
-            else
-            {
-                loss = ((((max - 18) / 2) + 1) / 2) + 1;
-                loss = (DieRoll(loss) + loss) * amount / 100;
-                if (loss < amount / 2)
-                {
-                    loss = amount / 2;
-                }
-                max -= loss;
-                if (max < 18)
-                {
-                    max = amount <= 20 ? 18 : 17;
-                }
-            }
-            if (same || max < cur)
-            {
-                max = cur;
-            }
-            if (max != stat.InnateMax)
-            {
-                res = true;
-            }
+            int points = amount > 90 ? 4 : amount > 50 ? 3 : amount > 20 ? 2 : 1;
+            return Math.Max(AbilityScores.Minimum, score - points * AbilityScoreRules.Step);
         }
-        if (res)
-        {
-            stat.Innate = cur;
-            stat.InnateMax = max;
-            SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
-        }
-        return res;
+
+        // Above the threshold the original drain roll already uses individual tenths.
+        int die = ((score - threshold) / 2 + 1) / 2 + 1;
+        int loss = Math.Max((DieRoll(die) + die) * amount / 100, amount / 2);
+        int reduced = score - loss;
+        if (reduced < threshold)
+            reduced = amount <= 20 ? threshold : threshold - AbilityScoreRules.Step;
+        return Math.Max(AbilityScores.Minimum, reduced);
     }
 
     public void GainExperience(int amount)
@@ -13174,41 +13107,33 @@ internal class Game : ISaveGameState
 
     private bool IncreaseAbilityScore(Ability which)
     {
-        int value = which.Innate;
-        if (value < 18 + 100)
+        int score = which.Innate;
+        int limit = AbilityScores.MaximumInnate;
+        if (score >= limit)
+            return false;
+
+        const int threshold = AbilityScoreRules.ClassicThresholdLinear;
+        if (score < threshold)
         {
-            int gain;
-            if (value < 18)
-            {
-                gain = RandomLessThan(100) < 75 ? 1 : 2;
-                value += gain;
-            }
-            else if (value < 18 + 98)
-            {
-                gain = (((18 + 100 - value) / 2) + 3) / 2;
-                if (gain < 1)
-                {
-                    gain = 1;
-                }
-                value += DieRoll(gain) + (gain / 2);
-                if (value > 18 + 99)
-                {
-                    value = 18 + 99;
-                }
-            }
-            else
-            {
-                value++;
-            }
-            which.Innate = value;
-            if (value > which.InnateMax)
-            {
-                which.InnateMax = value;
-            }
-            SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
-            return true;
+            int points = RandomLessThan(100) < 75 ? 1 : 2;
+            // The second point of a 17 -> 18/01 roll is one exceptional unit.
+            int next = score + points * AbilityScoreRules.Step;
+            score = next > threshold ? threshold + (next - threshold) / AbilityScoreRules.Step : next;
         }
-        return false;
+        else if (score < limit - 2)
+        {
+            int gain = Math.Max(1, ((limit - score) / 2 + 3) / 2);
+            score = (int)Math.Min(limit - 1L, (long)score + DieRoll(gain) + gain / 2);
+        }
+        else
+        {
+            score++;
+        }
+
+        which.Innate = AbilityScores.ClampInnate(score);
+        which.InnateMax = Math.Max(which.InnateMax, which.Innate);
+        SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
+        return true;
     }
 
     public bool GetItemOkay(Item? item, IItemFilter? itemFilter)

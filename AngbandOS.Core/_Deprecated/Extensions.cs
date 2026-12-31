@@ -137,34 +137,4 @@ internal static class Extensions
         }
         return plural;
     }
-
-    /// <summary>
-    /// Converts a numeric ability score (3-118) to a string (3-40+)
-    /// </summary>
-    /// <param name="val"> The value of the ability score </param>
-    /// <returns> The display value </returns>
-    /// <remarks>
-    /// From   To   Display
-    ///    0   18   "     0"
-    ///   19   28   "    19"
-    ///   29   38   "    20"
-    ///  219  228   "    39"
-    ///  229  238   "    40"
-    ///  239        "    40+"  
-    /// </remarks>
-    public static string StatToString(this int val)
-    {
-        // Above 18, scores are measured in tenths of a point
-        if (val > 18)
-        {
-            int bonus = val - 18;
-            if (bonus > 220)
-            {
-                return "   40+";
-            }
-            bonus = (bonus - 1) / 10;
-            return (bonus + 19).ToString().PadLeft(6);
-        }
-        return val.ToString().PadLeft(6);
-    }
 }

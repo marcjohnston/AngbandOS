@@ -26,21 +26,18 @@ internal class EditStatsScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        string tmpVal;
-        int tmpInt;
+        // Keep the historical editor input and recorded keystrokes in classic score units.
+        int minimum = AbilityScoreRules.ToClassic(Game.AbilityScores.Minimum);
+        int maximum = AbilityScoreRules.ToClassic(Game.AbilityScores.MaximumInnate);
         foreach (Ability ability in Game.SingletonRepository.Get<Ability>())
         {
-            if (Game.RenderPromptAndGetRecordedInteger($"{ability.Name} (3-118): ", ability.InnateMax, 3, out int? abilityValue)) {
-                if (abilityValue > 18 + 100)
-                {
-                    abilityValue = 18 + 100;
-                }
-                else if (abilityValue < 3)
-                {
-                    abilityValue = 3;
-                }
-                ability.Innate = abilityValue.Value;
-                ability.InnateMax = abilityValue.Value;
+            if (Game.RenderPromptAndGetRecordedInteger($"{ability.Name} ({minimum}-{maximum}): ",
+                AbilityScoreRules.ToClassic(ability.InnateMax), maximum.ToString().Length, out int? abilityValue)
+                && abilityValue.HasValue)
+            {
+                int input = Math.Clamp(abilityValue.Value, minimum, maximum);
+                ability.Innate = Game.AbilityScores.ClampInnate(AbilityScoreRules.FromClassic(input));
+                ability.InnateMax = ability.Innate;
             }
         }
         if (Game.RenderPromptAndGetRecordedInteger("Gold: ", Game.Gold.Value, out int? goldValue))

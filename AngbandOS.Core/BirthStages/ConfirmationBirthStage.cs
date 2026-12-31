@@ -12,11 +12,15 @@ internal class ConfirmationBirthStage : BirthStage
 
     private void AdjustAbility(Ability ability, int bonus)
     {
-        ability.Adjusted = ability.ModifyStatValue(ability.InnateMax, bonus);
+        ability.Adjusted = Game.AbilityScores.ApplyBonus(ability.InnateMax, bonus);
     }
     private void GetStats()
     {
         InnateTotals innateTotals = Game.GetInnateTotals(Game.CharacterClass, Game.Race);
+
+        int primeMinimum = Math.Min(14 * AbilityScoreRules.Step, Game.AbilityScores.MaximumInnate);
+        if (!innateTotals.MaxInnates.Any(value => Game.AbilityScores.ClampInnate(AbilityScoreRules.FromClassic(value)) >= primeMinimum))
+            throw new InvalidOperationException("The birth scores cannot satisfy the prime ability minimum.");
 
         while (true)
         {
@@ -27,7 +31,7 @@ internal class ConfirmationBirthStage : BirthStage
                 int maxIndex = Game.RandomLessThan(maxList.Count); // Choose a random max from the maxList
                 int max = maxList[maxIndex];
                 maxList.RemoveAt(maxIndex);
-                ability.InnateMax = max;
+                ability.InnateMax = Game.AbilityScores.ClampInnate(AbilityScoreRules.FromClassic(max));
 
                 // Assign the current innate value to the max value.
                 ability.Innate = ability.InnateMax;
@@ -44,7 +48,7 @@ internal class ConfirmationBirthStage : BirthStage
             AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility)), raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusWisdomAttribute)) + raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)));
 
             // The prime stat must be least 14, otherwise we need to reroll the stats. This is a requirement for the game to be playable.
-            if (Game.CharacterClass.PrimeStatAbility.InnateMax >= 14)
+            if (Game.CharacterClass.PrimeStatAbility.InnateMax >= primeMinimum)
             {
                 break;
             }

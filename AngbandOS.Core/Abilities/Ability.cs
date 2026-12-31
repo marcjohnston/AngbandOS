@@ -25,7 +25,26 @@ internal abstract class Ability : IGetKey, ISaveGameState
         Bonus = restoreGameState.GetByKey(nameof(Bonus)).GetInt();
         Innate = restoreGameState.GetByKey(nameof(Innate)).GetInt();
         InnateMax = restoreGameState.GetByKey(nameof(InnateMax)).GetInt();
-        TableIndex = restoreGameState.GetByKey(nameof(TableIndex)).GetInt();
+        int encoding = restoreGameState.GetByKey(ScoreEncodingKey).GetInt();
+        if (encoding >= 0)
+        {
+            Innate = AbilityScoreRules.FromClassic(Innate);
+            InnateMax = AbilityScoreRules.FromClassic(InnateMax);
+            Adjusted = RestoreAdjusted(Innate, Adjusted);
+            AdjustedMax = RestoreAdjusted(InnateMax, AdjustedMax);
+        }
+        else if (encoding != LinearTenths)
+        {
+            throw new InvalidOperationException($"Unknown ability score encoding {encoding}.");
+        }
+    }
+
+    private int RestoreAdjusted(int innate, int savedClassic)
+    {
+        // Recover tenths lost to the old threshold rounding when the cache was current.
+        int recalculated = Game.AbilityScores.ApplyBonus(innate, Bonus);
+        return AbilityScoreRules.ToClassic(recalculated) == savedClassic
+            ? recalculated : AbilityScoreRules.FromClassic(savedClassic);
     }
 
     public void InitializationComplete() { }
@@ -38,51 +57,48 @@ internal abstract class Ability : IGetKey, ISaveGameState
             (nameof(Bonus), saveGameState.CreateGameStateBag(Bonus)),
             (nameof(Innate), saveGameState.CreateGameStateBag(Innate)),
             (nameof(InnateMax), saveGameState.CreateGameStateBag(InnateMax)),
-            (nameof(TableIndex), saveGameState.CreateGameStateBag(TableIndex))
+            (ScoreEncodingKey, saveGameState.CreateGameStateBag(LinearTenths))
         );
     }
 
     #region Game State
     /// <summary>
-    /// The current score including bonus
+    /// Current effective score in linear tenths
     /// </summary>
     public int Adjusted;
 
     /// <summary>
-    /// The maximum (non-drained) score including bonus
+    /// Undrained effective score in linear tenths
     /// </summary>
     public int AdjustedMax;
 
     /// <summary>
-    /// The bonus to the ability score from various sources
+    /// Aggregate bonus in gamepack units (whole points)
     /// </summary>
     public int Bonus;
 
     /// <summary>
-    /// The current innate rolled score without bonuses.  This is the base "Use" value before Bonuses are added.
+    /// Current innate score in linear tenths, before bonuses.
     /// </summary>
     public int Innate;
 
     /// <summary>
-    /// The maximum (non-drained) rolled score without bonuses
+    /// Undrained innate score in linear tenths
     /// </summary>
     public int InnateMax;
 
-    /// <summary>
-    /// The index for the various tables from which ability bonuses are derived
-    /// </summary>
-    public int TableIndex;
+    // The sixth save slot formerly contained a derived table index (0..37).
+    // Keep its name and position for sequential saves. Negative values mark the unit format.
+    private const string ScoreEncodingKey = "TableIndex";
+    private const int LinearTenths = -1;
     #endregion
 
     public virtual string Key => GetType().Name;
     public string GetKey => Key;
 
     /// <summary>
-    /// Allows an ability to override the Use value.
+    /// Schedule dependent recalculations after the effective score changes.
     /// </summary>
-    /// <param name="use"></param>
-    /// <returns></returns>
-
     public virtual void FlagActions() { }
 
 
@@ -97,352 +113,105 @@ internal abstract class Ability : IGetKey, ISaveGameState
     /// <summary>
     /// Price adjustment for charisma (as a percentage of normal price)
     /// </summary>
-    private int[] _adjChaPriceAdjustment { get; } =
-    {
-        130, 125, 122, 120, 118, 116, 114, 112, 110, 108,
-        106, 104, 103, 102, 101, 100,  99,  98,  97,  96,
-         95,  94,  93,  92,  91,  90,  89,  88,  87,  86,
-         85,  84,  83,  82,  81,  80,  79,  78
-    };
+    public int CharismaPriceAdjustment => Game.AbilityScores.CharismaPriceAdjustment[Adjusted];
 
     /// <summary>
     /// Con bonus to health (per hit die), stored as double actual bonus
     /// </summary>
-    private int[] _adjConHealthBonus { get; } =
-    {
-        -5, -3, -2, -1,  0,  0,  0,  0,  0,  0,
-         0,  0,  1,  1,  2,  3,  4,  4,  4,  4,
-         5,  6,  7,  8,  9, 10, 11, 12, 13, 14,
-        15, 16, 18, 20, 22, 25, 26, 27
-    };
+    public int ConHealthBonus => Game.AbilityScores.ConHealthBonus[Adjusted];
 
     /// <summary>
     /// Con bonus to recovery from wounds and poison
     /// </summary>
-    private int[] _adjConRecoverySpeed { get; } =
-    {
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 1, 1, 1, 1, 2, 2, 2, 2, 2,
-        3, 3, 3, 3, 3, 4, 4, 5, 6, 6,
-        7, 7, 8, 8, 8, 9, 9, 9
-    };
+    public int ConRecoverySpeed => Game.AbilityScores.ConRecoverySpeed[Adjusted];
 
     /// <summary>
     /// Dex bonus to armor class (stored as bonus)
     /// </summary>
-    private int[] _adjDexArmorClassBonus { get; } =
-    {
-        -4, -3, -2, -1, 0, 0, 0, 0, 0, 0, 0,
-        0, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3,
-        4, 5, 6, 7, 8, 9, 9, 10, 11, 12, 13,
-        14, 15, 15, 16
-    };
+    public int DexArmorClassBonus => Game.AbilityScores.DexArmorClassBonus[Adjusted];
 
     /// <summary>
     /// Dex bonus for attacks (stored as bonus)
     /// </summary>
-    private int[] _adjDexAttackBonus { get; } =
-    {
-        -3, -2, -2, -1, -1, 0, 0, 0, 0, 0, 0,
-        0, 0, 1, 2, 3, 3, 3, 3, 3, 4, 4, 4,
-        4, 5, 6, 7, 8, 9, 9, 10, 11, 12, 13,
-        14, 15, 15, 16
-    };
+    public int DexAttackBonus => Game.AbilityScores.DexAttackBonus[Adjusted];
 
     /// <summary>
     /// Dex component put towards number of attacks
     /// </summary>
-    private int[] _adjDexAttackSpeedComponent { get; } =
-    {
-        0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16,
-        18, 20, 20, 20
-    };
+    public int DexAttackSpeedComponent => Game.AbilityScores.DexAttackSpeedComponent[Adjusted];
 
     /// <summary>
     /// Dex bonus for disarming traps
     /// </summary>
-    private int[] _adjDexDisarmBonus { get; } =
-    {
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2, 4, 4, 4, 4, 5, 5, 5, 6, 6, 7, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 10,
-        10, 10
-    };
+    public int DexDisarmBonus => Game.AbilityScores.DexDisarmBonus[Adjusted];
 
     /// <summary>
     /// Dex-based chance to avoid theft
     /// </summary>
-    private int[] _adjDexTheftAvoidance { get; } =
-    {
-        0, 1, 2, 3, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 15, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90,
-        100, 100, 100, 100, 100, 100, 100, 100
-    };
+    public int DexTheftAvoidance => Game.AbilityScores.DexTheftAvoidance[Adjusted];
 
     /// <summary>
     /// Number of half-spells per level
     /// </summary>
-    private int[] _adjHalfSpellsPerLevel { get; } =
-    {
-        0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5,
-        6, 6
-    };
+    public int HalfSpellsPerLevel => Game.AbilityScores.HalfSpellsPerLevel[Adjusted];
 
     /// <summary>
     /// Int bonus to disarm traps
     /// </summary>
-    private int[] _adjIntDisarmBonus { get; } =
-    {
-        0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 5, 6, 7, 8, 9, 10, 10, 11, 12, 13, 14, 15, 16,
-        17, 18, 19, 19, 20
-    };
+    public int IntDisarmBonus => Game.AbilityScores.IntDisarmBonus[Adjusted];
 
     /// <summary>
     /// Int bonus to using devices
     /// </summary>
-    private int[] _adjIntUseDeviceBonus { get; } =
-    {
-        0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
-        17, 18, 19, 20
-    };
+    public int IntUseDeviceBonus => Game.AbilityScores.IntUseDeviceBonus[Adjusted];
 
     /// <summary>
     /// Bonus to mana per level, (stored as double actual bonus)
     /// </summary>
-    private int[] _adjManaBonus { get; } =
-    {
-        0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
-        16, 17, 17, 18
-    };
+    public int ManaBonus => Game.AbilityScores.ManaBonus[Adjusted];
 
     /// <summary>
     /// Spell failure reduction
     /// </summary>
-    private int[] _adjSpellFailureReduction { get; } =
-    {
-        0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
-        17, 18, 19, 20
-    };
+    public int SpellFailureReduction => Game.AbilityScores.SpellFailureReduction[Adjusted];
 
     /// <summary>
     /// Minimum spell failure chance
     /// </summary>
-    private int[] _adjSpellMinFailChance { get; } =
-    {
-        99, 99, 99, 99, 99, 50, 30, 20, 15, 12, 11, 10, 9, 8, 7, 6, 6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 2, 2, 2, 2, 1, 1,
-        1, 1, 1, 0, 0, 0
-    };
+    public int SpellMinFailChance => Game.AbilityScores.SpellMinFailChance[Adjusted];
 
     /// <summary>
     /// Str bonus for attacks (stored as bonus)
     /// </summary>
-    private int[] _adjStrAttackBonus { get; } =
-    {
-        -3, -2, -1, -1, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2,
-        3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,
-        14, 15, 15, 16
-    };
+    public int StrAttackBonus => Game.AbilityScores.StrAttackBonus[Adjusted];
 
     /// <summary>
     /// Str component put towards number of attacks
     /// </summary>
-    private int[] _adjStrAttackSpeedComponent { get; } =
-    {
-        3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130,
-        140, 150, 160, 170, 180, 190, 200, 210, 220, 230, 240
-    };
+    public int StrAttackSpeedComponent => Game.AbilityScores.StrAttackSpeedComponent[Adjusted];
 
     /// <summary>
     /// Str-based carrying capacity (tenths of lb)
     /// </summary>
-    private int[] _adjStrCarryingCapacity { get; } =
-    {
-        5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 26, 28, 30, 31, 31, 32, 32, 33, 33, 34,
-        34, 35, 35, 36, 36, 37, 37, 38, 38, 39
-    };
+    public int StrCarryingCapacity => Game.AbilityScores.StrCarryingCapacity[Adjusted];
 
     /// <summary>
     /// Str bonus to damage
     /// </summary>
-    private int[] _adjStrDamageBonus { get; } =
-    {
-        -2, -2, -1, -1, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 1, 2, 2, 2, 3, 3, 3, 3, 3, 4,
-        5, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14,
-        15, 16, 18, 20
-    };
+    public int StrDamageBonus => Game.AbilityScores.StrDamageBonus[Adjusted];
 
     /// <summary>
     /// Str bonus to digging
     /// </summary>
-    private int[] _adjStrDiggingBonus { get; } =
-    {
-        0, 0, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 10, 12, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75,
-        80, 85, 90, 95, 100, 100, 100
-    };
+    public int StrDiggingBonus => Game.AbilityScores.StrDiggingBonus[Adjusted];
 
     /// <summary>
     /// Str-based max weapon weight (tenths of lb)
     /// </summary>
-    private int[] _adjStrMaxWeaponWeight { get; } =
-    {
-        4, 5, 6, 7, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 30, 35, 40, 45, 50, 55, 60, 65, 70, 80, 80, 80,
-        80, 80, 90, 90, 90, 90, 90, 100, 100, 100
-    };
+    public int StrMaxWeaponWeight => Game.AbilityScores.StrMaxWeaponWeight[Adjusted];
 
     /// <summary>
     /// Wis bonus to saving throws
     /// </summary>
-    private int[] _adjWisSavingThrowBonus { get; } =
-    {
-        0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 5, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,
-        16, 17, 18, 19
-    };
-
-    /// <summary>
-    /// Price adjustment for charisma (as a percentage of normal price)
-    /// </summary>
-    public int CharismaPriceAdjustment => _adjChaPriceAdjustment[TableIndex];
-
-    /// <summary>
-    /// Con bonus to health (per hit die), stored as double actual bonus
-    /// </summary>
-    public int ConHealthBonus => _adjConHealthBonus[TableIndex];
-
-    /// <summary>
-    /// Con bonus to recovery from wounds and poison
-    /// </summary>
-    public int ConRecoverySpeed => _adjConRecoverySpeed[TableIndex];
-
-    /// <summary>
-    /// Dex bonus to armor class (stored as bonus)
-    /// </summary>
-    public int DexArmorClassBonus => _adjDexArmorClassBonus[TableIndex];
-
-    /// <summary>
-    /// Dex bonus for attacks (stored as bonus)
-    /// </summary>
-    public int DexAttackBonus => _adjDexAttackBonus[TableIndex];
-
-    /// <summary>
-    /// Dex component put towards number of attacks
-    /// </summary>
-    public int DexAttackSpeedComponent => _adjDexAttackSpeedComponent[TableIndex];
-
-    /// <summary>
-    /// Dex bonus for disarming traps
-    /// </summary>
-    public int DexDisarmBonus => _adjDexDisarmBonus[TableIndex];
-
-    /// <summary>
-    /// Dex-based chance to avoid theft
-    /// </summary>
-    public int DexTheftAvoidance => _adjDexTheftAvoidance[TableIndex];
-
-    /// <summary>
-    /// Number of half-spells per level
-    /// </summary>
-    public int HalfSpellsPerLevel => _adjHalfSpellsPerLevel[TableIndex];
-
-    /// <summary>
-    /// Int bonus to disarm traps
-    /// </summary>
-    public int IntDisarmBonus => _adjIntDisarmBonus[TableIndex];
-
-    /// <summary>
-    /// Int bonus to using devices
-    /// </summary>
-    public int IntUseDeviceBonus => _adjIntUseDeviceBonus[TableIndex];
-
-    /// <summary>
-    /// Bonus to mana per level, (stored as double actual bonus)
-    /// </summary>
-    public int ManaBonus => _adjManaBonus[TableIndex];
-
-    /// <summary>
-    /// Spell failure reduction
-    /// </summary>
-    public int SpellFailureReduction => _adjSpellFailureReduction[TableIndex];
-
-    /// <summary>
-    /// Minimum spell failure chance
-    /// </summary>
-    public int SpellMinFailChance => _adjSpellMinFailChance[TableIndex];
-
-    /// <summary>
-    /// Str bonus for attacks (stored as bonus)
-    /// </summary>
-    public int StrAttackBonus => _adjStrAttackBonus[TableIndex];
-
-    /// <summary>
-    /// Str component put towards number of attacks
-    /// </summary>
-    public int StrAttackSpeedComponent => _adjStrAttackSpeedComponent[TableIndex];
-
-    /// <summary>
-    /// Str-based carrying capacity (tenths of lb)
-    /// </summary>
-    public int StrCarryingCapacity => _adjStrCarryingCapacity[TableIndex];
-
-    /// <summary>
-    /// Str bonus to damage
-    /// </summary>
-    public int StrDamageBonus => _adjStrDamageBonus[TableIndex];
-
-    /// <summary>
-    /// Str bonus to digging
-    /// </summary>
-    public int StrDiggingBonus => _adjStrDiggingBonus[TableIndex];
-
-    /// <summary>
-    /// Str-based max weapon weight (tenths of lb)
-    /// </summary>
-    public int StrMaxWeaponWeight => _adjStrMaxWeaponWeight[TableIndex];
-
-    /// <summary>
-    /// Wis bonus to saving throws
-    /// </summary>
-    public int WisSavingThrowBonus => _adjWisSavingThrowBonus[TableIndex];
-
-    /// <summary>
-    /// Modifies an ability score taking into account that scores above 18 are modified in tenths
-    /// </summary>
-    /// <param name="innate"> The value of the score before the modification </param>
-    /// <param name="bonus"> The amount by which the score is to be modified </param>
-    /// <returns> The modified value of the ability score </returns>
-    public int ModifyStatValue(int innate, int bonus)
-    {
-        int i;
-        if (bonus > 0)
-        {
-            for (i = 0; i < bonus; i++)
-            {
-                if (innate < 18) // TODO: This should be a setting
-                {
-                    innate++;
-                }
-                else
-                {
-                    innate += 10;
-                }
-            }
-        }
-        else if (bonus < 0)
-        {
-            for (i = 0; i < 0 - bonus; i++)
-            {
-                if (innate >= 18 + 10)
-                {
-                    innate -= 10;
-                }
-                else if (innate > 18)
-                {
-                    innate = 18;
-                }
-                else if (innate > 3)
-                {
-                    innate--;
-                }
-            }
-        }
-        return innate;
-    }
+    public int WisSavingThrowBonus => Game.AbilityScores.WisSavingThrowBonus[Adjusted];
 }

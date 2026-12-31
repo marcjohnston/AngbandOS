@@ -43,11 +43,7 @@ internal class TimePlayerEffect : PlayerEffectUniversalScript
                         Ability k = abilitiesWeightedRandom.Choose();
                         act = k.Act;
                         Game.MsgPrint($"You're not as {act} as you used to be...");
-                        k.Innate = k.Innate * 3 / 4;
-                        if (k.Innate < 3)
-                        {
-                            k.Innate = 3;
-                        }
+                        k.Innate = Game.AbilityScores.TimeDrain(k.Innate);
                         Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
                         break;
                     }
@@ -56,11 +52,7 @@ internal class TimePlayerEffect : PlayerEffectUniversalScript
                         Game.MsgPrint("You're not as powerful as you used to be...");
                         foreach (Ability ability in Game.SingletonRepository.Get<Ability>())
                         {
-                            ability.Innate = ability.Innate * 3 / 4;
-                            if (ability.Innate < 3)
-                            {
-                                ability.Innate = 3;
-                            }
+                            ability.Innate = Game.AbilityScores.TimeDrain(ability.Innate);
                         }
                         Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
                         break;
