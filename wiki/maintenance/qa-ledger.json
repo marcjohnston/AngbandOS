@@ -5417,7 +5417,7 @@
           },
           {
             "id": 10716,
-            "modified": "2026-12-30T20:06:54",
+            "modified": "2026-12-31T10:08:56",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5556,6 +5556,12 @@
             "auto_proof": {
               "status": "pending",
               "note": "Targeted evidence checked at d48f8d81559b9acfbb2e46298fd5249a77bc63dd; full QA, illustration, mobile and runtime verification outstanding."
+            },
+            "featured_media": 10777,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": false
             }
           },
           {
