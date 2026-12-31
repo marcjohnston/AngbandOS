@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "parent_page": 1678,
   "queue_state": "qa-drafts-ready-for-editorial-review",
   "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
@@ -271,57 +271,6 @@
       "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
     },
     {
-      "title": "Combat",
-      "ledger_id": "gr/combat",
-      "page_id": 1938,
-      "state": "qa-published-revision-pending-review",
-      "existing_sidebar_link": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
-      "sources": [
-        {
-          "label": "Moving toward a monster or pet",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L8306-L8344"
-        },
-        {
-          "label": "Fear, accuracy, and melee blows",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L8720-L8774"
-        },
-        {
-          "label": "Automatic hits, misses, visibility, and armor",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L9745-L9764"
-        },
-        {
-          "label": "Weapon damage and critical hits",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L8865-L8902"
-        },
-        {
-          "label": "Monster blows and Protection from Evil",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Models/Monster.cs#L2718-L2805"
-        },
-        {
-          "label": "How damage affects fear",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L14888-L14908"
-        },
-        {
-          "label": "Melee skill and temporary bonuses",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/d48f8d81559b9acfbb2e46298fd5249a77bc63dd/AngbandOS.Core/Game.cs#L3500-L3605"
-        },
-        {
-          "label": "Fighting rating",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/d48f8d81559b9acfbb2e46298fd5249a77bc63dd/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L390-L435"
-        },
-        {
-          "label": "Attack initiation, martial arts, contact effects and natural attacks",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/d48f8d81559b9acfbb2e46298fd5249a77bc63dd/AngbandOS.Core/Game.cs#L8700-L9035"
-        }
-      ],
-      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
-      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
-      "generated_date": "2026-12-16",
-      "verified_date": "2026-12-16",
-      "verification_scope": "Consolidated Fighting and Melee Combat into existing Combat page. Publication status retained; targeted source review and saved content verified. Owner review and full source checkpoint verification pending."
-    },
-    {
       "title": "Commands",
       "ledger_id": null,
       "existing_sidebar_link": null,
@@ -486,9 +435,9 @@
       "title": "Digging and Mining",
       "ledger_id": "gr/digging-and-mining",
       "page_id": 1988,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/mining/",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1988&preview=true",
+      "state": "qa-published-approved",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/",
       "sources": [
         {
           "label": "Target selection and command exceptions",
@@ -515,15 +464,16 @@
       "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
       "generated_date": "2026-12-17",
       "verified_date": "2026-12-17",
-      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification.",
+      "owner_approval_date": "2026-12-31"
     },
     {
       "title": "Disarming",
       "ledger_id": "gr/disarming",
       "page_id": 1893,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1893&preview=true",
+      "state": "qa-published-approved",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/",
       "sources": [
         {
           "label": "Chest disarm and trap activation",
@@ -542,7 +492,8 @@
       "verified_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
       "generated_date": "2026-12-16",
       "verified_date": "2026-12-16",
-      "verification_scope": "Pinned dev source, cited engine and command paths; no runtime test or formulas."
+      "verification_scope": "Pinned dev source, cited engine and command paths; no runtime test or formulas.",
+      "owner_approval_date": "2026-12-31"
     },
     {
       "title": "Doors",
@@ -583,9 +534,9 @@
       "title": "Dungeon Feelings",
       "ledger_id": "gr/dungeon-feelings",
       "page_id": 1990,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1990&preview=true",
+      "state": "qa-published-approved",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/",
       "sources": [
         {
           "label": "Treasure assessment",
@@ -612,7 +563,8 @@
       "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
       "generated_date": "2026-12-17",
       "verified_date": "2026-12-17",
-      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification.",
+      "owner_approval_date": "2026-12-31"
     },
     {
       "title": "Dungeon Generation and Layout",
@@ -680,9 +632,9 @@
       "title": "Ego Items",
       "ledger_id": "gr/item-enhancements",
       "page_id": 2431,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
+      "state": "qa-published-approved",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/game-reference/ego-items/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/ego-items/",
       "sources": [
         {
           "label": "Rare enhancement marker",
@@ -701,7 +653,8 @@
       "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
       "generated_date": "2026-12-17",
       "verified_date": "2026-12-17",
-      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test."
+      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test.",
+      "owner_approval_date": "2026-12-31"
     },
     {
       "title": "Equipment",
@@ -831,9 +784,9 @@
       "title": "Fixed Artifacts",
       "ledger_id": "gr/item-rarity",
       "page_id": 2429,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2429&preview=true",
+      "state": "qa-published-approved",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/game-reference/fixed-artifacts/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/fixed-artifacts/",
       "sources": [
         {
           "label": "Fixed artifact identity and base kind",
@@ -856,7 +809,8 @@
       "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
       "generated_date": "2026-12-17",
       "verified_date": "2026-12-17",
-      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test."
+      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test.",
+      "owner_approval_date": "2026-12-31"
     },
     {
       "title": "Gods",
@@ -1404,6 +1358,57 @@
       "verification_scope": "Inspected relevant pinned dev engine and display paths. No new runtime test; no formulas published."
     },
     {
+      "title": "Melee Combat",
+      "ledger_id": "gr/melee-combat",
+      "page_id": 1938,
+      "state": "qa-published-revision-pending-review",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/game-reference/melee-combat/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/melee-combat/",
+      "sources": [
+        {
+          "label": "Moving toward a monster or pet",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L8306-L8344"
+        },
+        {
+          "label": "Fear, accuracy, and melee blows",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L8720-L8774"
+        },
+        {
+          "label": "Automatic hits, misses, visibility, and armor",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L9745-L9764"
+        },
+        {
+          "label": "Weapon damage and critical hits",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L8865-L8902"
+        },
+        {
+          "label": "Monster blows and Protection from Evil",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Models/Monster.cs#L2718-L2805"
+        },
+        {
+          "label": "How damage affects fear",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/885dfc577ba01420a431fd0c46ee465bc434a286/AngbandOS.Core/Game.cs#L14888-L14908"
+        },
+        {
+          "label": "Melee skill and temporary bonuses",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/d48f8d81559b9acfbb2e46298fd5249a77bc63dd/AngbandOS.Core/Game.cs#L3500-L3605"
+        },
+        {
+          "label": "Fighting rating",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/d48f8d81559b9acfbb2e46298fd5249a77bc63dd/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L390-L435"
+        },
+        {
+          "label": "Attack initiation, martial arts, contact effects and natural attacks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/d48f8d81559b9acfbb2e46298fd5249a77bc63dd/AngbandOS.Core/Game.cs#L8700-L9035"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Consolidated Fighting and Melee Combat into existing Combat page. Publication status retained; targeted source review and saved content verified. Owner review and full source checkpoint verification pending."
+    },
+    {
       "title": "Messages and Notifications",
       "ledger_id": "gr/messages-and-notifications",
       "page_id": 2049,
@@ -1815,12 +1820,12 @@
       "title": "Ranged Attacks",
       "ledger_id": "gr/ranged-attacks",
       "page_id": 1745,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": null,
+      "state": "qa-published-approved",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/game-reference/ranged-attacks/",
       "source_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
       "verified_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
       "verification_scope": "checked cited implementation; not runtime tested in this batch",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/ranged-attacks/",
       "sources": [
         {
           "label": "Throw selection, distance, and action cost",
@@ -1838,7 +1843,8 @@
           "label": "Spell projectile shapes",
           "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Singletons/Projectile.cs#L166-L259"
         }
-      ]
+      ],
+      "owner_approval_date": "2026-12-31"
     },
     {
       "title": "Resistance",
