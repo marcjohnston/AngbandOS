@@ -1135,8 +1135,6 @@
         1895,
         1926,
         1927,
-        1939,
-        1941,
         1949,
         1951,
         1962,
@@ -1164,10 +1162,12 @@
         2050,
         2051,
         2058,
-        2429,
         2430,
         2726,
-        4062
+        4062,
+        10716,
+        10718,
+        10719
       ],
       "legacy_published_ids": [],
       "explicit_approvals": [
@@ -1632,7 +1632,7 @@
           },
           {
             "id": 2431,
-            "modified": "2026-12-28T10:28:17",
+            "modified": "2026-12-30T19:49:42",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
@@ -1695,6 +1695,16 @@
             "footer_source_evidence": {
               "previous_display": "<p style=\"margin:0!important;padding:0!important;line-height:1.15!important;\">Source evidence: AngbandOS commit <a href=\"https://github.com/marcjohnston/AngbandOS/commit/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c\">2eed4770</a>.</p>",
               "verification_not_advanced": true
+            },
+            "featured_illustration": {
+              "media_id": 10731,
+              "caption": "An ornamented sword stands beside a plain blade, illustrating an enhancement applied to an ordinary item.",
+              "status": "pending_owner_review",
+              "desktop_rendered": true,
+              "mobile_rendered": false,
+              "lossless_rgba_verified": true,
+              "date": "2026-12-30",
+              "publication_status": "publish"
             }
           },
           {
@@ -1740,7 +1750,7 @@
           },
           {
             "id": 1893,
-            "modified": "2026-12-28T12:21:21",
+            "modified": "2026-12-30T19:49:35",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1777,7 +1787,17 @@
               "previous_display": "<p>Source and verified revision: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/2648ea7511b066893ed4ff0a238f29bb95b701e2\">2648ea7</a>.</p>",
               "verification_not_advanced": true
             },
-            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration",
+            "featured_illustration": {
+              "media_id": 10732,
+              "caption": "An adventurer uses a small tool to disable a mechanical floor trap.",
+              "status": "pending_owner_review",
+              "desktop_rendered": true,
+              "mobile_rendered": false,
+              "lossless_rgba_verified": true,
+              "date": "2026-12-30",
+              "publication_status": "publish"
+            }
           },
           {
             "id": 1811,
@@ -1822,7 +1842,7 @@
           },
           {
             "id": 1990,
-            "modified": "2026-12-28T12:21:15",
+            "modified": "2026-12-30T19:49:46",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1873,11 +1893,21 @@
               "previous_display": "<p>Verification checkpoint for linked calculations and message behavior: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/215109c3014452dd17683faf5063d4ce8fed13fc\">215109c3</a>. Full source dependency and live gameplay verification remain outstanding.</p>",
               "verification_not_advanced": true
             },
-            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration",
+            "featured_illustration": {
+              "media_id": 10729,
+              "caption": "An adventurer pauses at an archway, uncertain what danger and treasure lie within.",
+              "status": "pending_owner_review",
+              "desktop_rendered": true,
+              "mobile_rendered": false,
+              "lossless_rgba_verified": true,
+              "date": "2026-12-30",
+              "publication_status": "publish"
+            }
           },
           {
             "id": 1988,
-            "modified": "2026-12-28T12:21:17",
+            "modified": "2026-12-30T19:50:05",
             "passage_review": {
               "status": "approved",
               "baseline_article_approval": "approved",
@@ -1914,7 +1944,17 @@
               "previous_display": "<p>Source and verification: <a href=\"https://github.com/marcjohnston/AngbandOS/commit/766bdf7d33f82c8303855775b0cb9adc5ace2ea6\">766bdf7d</a>. AngbandOS development source; live gameplay and deployment not tested.</p>",
               "verification_not_advanced": true
             },
-            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration"
+            "footer_template_migration_record": "section.explicit_approvals[id].footer_template_migration",
+            "featured_illustration": {
+              "media_id": 10733,
+              "caption": "A miner uses a pickaxe to expose a mineral vein in solid rock.",
+              "status": "pending_owner_review",
+              "desktop_rendered": true,
+              "mobile_rendered": false,
+              "lossless_rgba_verified": true,
+              "date": "2026-12-30",
+              "publication_status": "publish"
+            }
           },
           {
             "id": 1868,
@@ -2945,7 +2985,7 @@
           },
           {
             "id": 1938,
-            "modified": "2026-12-30T01:02:04",
+            "modified": "2026-12-30T19:44:27",
             "source_verification": {
               "SourceCommitSha": "885dfc577ba01420a431fd0c46ee465bc434a286",
               "VerifiedCommitSha": "885dfc577ba01420a431fd0c46ee465bc434a286",
@@ -2965,9 +3005,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "e20afb3c184d2a73cf6c712cd47ef0cbb37416c98945be98ca19abf19f8e6ec5",
+              "article_revision_sha256": "8b9ee969ba793931ef9653db46c8eae936a40958576b7f11a7978cc0b74ac777",
               "baseline_article_sha256": "2283fff37be94f6a592c6d5fdd68339bc876d14f6e0162b2e3253b88eeaeb917",
-              "current_body_and_footer_sha256": "ecbdab5b78541f9b2eec0d6f9be048ab6a58bdd5ac8baf2304a095a71e5d8c9a",
+              "current_body_and_footer_sha256": "92f0585687263d8bb0448bc86f5125082c0ef8c1e0e38b57030bdd58f4f8f41d",
               "passages": [
                 {
                   "passage_id": "1938:0",
@@ -2976,10 +3016,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Plan engagement and escape",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "577a30d7039d1bde65d16f2010ce92352dd9bd6770b67235c936d622c7b0328f",
-                  "modified_site": "2026-12-30T01:02:04",
+                  "revision_sha256": "03ad0aa6159d3a90004e87fff1d217168d62c3f938f17b9973dfeae110b40100",
+                  "modified_site": "2026-12-30T19:44:27",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -3032,10 +3072,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Pin six source ranges",
-                  "fingerprint_boundary": "article_sources",
-                  "revision_sha256": "eb5f74e4a0d9ebf3697eb054d38e7ec7edda4cf4878a8560aa9af6344aa37536",
-                  "modified_site": "2026-12-30T01:02:04",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
+                  "fingerprint_boundary": "Native article_sources field",
+                  "revision_sha256": "6da77a0303b71436c07015051b77ca9d9e0bc989ed73044495770ad547c1f06e",
+                  "modified_site": "2026-12-30T19:44:27",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -3046,10 +3086,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Connect related QA articles",
-                  "fingerprint_boundary": "article_related_articles",
-                  "revision_sha256": "3a594430af76bab6d2481b0c201693272f52bba400c7d529617fdd6dd421c880",
-                  "modified_site": "2026-12-30T01:02:04",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "53f40856fc93bfa8c5d5af3948eb1deeb8b477e2322c1481eba8a9fa01c73c23",
+                  "modified_site": "2026-12-30T19:44:27",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -3066,8 +3106,93 @@
                   "modified_site": "2026-12-30T01:02:04",
                   "approved_sha256": null,
                   "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:batch-20261230-1",
+                  "heading": "Melee Combat",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "39ba43a6f2785bca4279dcba6d86614380de09716e56b88ef2e6af1612b0abdf",
+                  "modified_site": "2026-12-30T19:44:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:batch-20261230-2",
+                  "heading": "Fighting and melee skill",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "e33317b5e0fc59df10273e9da2dae9de8deb7e8878ca2a9406e65d1bd846cecb",
+                  "modified_site": "2026-12-30T19:44:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:batch-20261230-3",
+                  "heading": "Attack Accuracy and Damage",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "10529a12803e14590f0e5a3993512e54024177accb1a4f08cfeba74d74a03788",
+                  "modified_site": "2026-12-30T19:44:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:batch-20261230-4",
+                  "heading": "Unarmed attacks and effects of contact",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "8846f2ad682a7c7a10d03889079a76247bd472ff61de8ad19daac369ce0efae1",
+                  "modified_site": "2026-12-30T19:44:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:batch-20261230-5",
+                  "heading": "Monster Attacks and Defense",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "87b74d0a403646a51026252834d51aa7c258dff7fb6933c77f620dcda94427b9",
+                  "modified_site": "2026-12-30T19:44:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1938:batch-20261230-6",
+                  "heading": "Fear and Retreat",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Owner-directed merger of Fighting and Melee Combat into Combat",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "3f006025f5f2c64b85d3305bc60bdf81ed9192925e8cd3905e95ca056830c85f",
+                  "modified_site": "2026-12-30T19:44:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
                 }
-              ]
+              ],
+              "scope": "Owner-directed merger of Fighting and Melee Combat into Combat"
             },
             "auto_proof": {
               "status": "owner_approved_fingerprint_reconciliation_pending",
@@ -3670,7 +3795,7 @@
           },
           {
             "id": 1745,
-            "modified": "2026-12-30T15:08:14",
+            "modified": "2026-12-30T19:41:34",
             "source_verification": {
               "SourceCommitSha": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
               "VerifiedCommitSha": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
@@ -3691,9 +3816,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "bf90857e0c287be3c624e4b2ce559316cc86b7d4ea4d5116bee5199357994aa9",
+              "article_revision_sha256": "7b51162ead0cd57826da498ffa3aa380ce1bcdd964d80ef056527c2dd85dc39e",
               "baseline_article_sha256": "fc20da6479d0a17303993bcf37fcea21cec808a5acdbfe69ee70a04052635edd",
-              "current_body_and_footer_sha256": "184abfdf066cceba94bddc8f905af53d8601a2e0cc5b49ee6e15dd2a70fa0809",
+              "current_body_and_footer_sha256": "02d3c0b2f0d42d218aa40569bc85db249a2dce0f401a712b3650437bad38fa8e",
               "passages": [
                 {
                   "passage_id": "1745:0",
@@ -3702,10 +3827,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Describe mechanics and outcomes without gameplay advice",
+                  "reason": "Owner-directed Ranged Attacks rename",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "d66a8c78888dfd666f33b80537c4c85f015c749e0d4d0962daf80d0663384a3e",
-                  "modified_site": "2026-12-30T15:08:14",
+                  "revision_sha256": "56a7070b4d22dcdb84f28cbdcd96f8467d5f2e7d3f3702f93a1398e88eb36b78",
+                  "modified_site": "2026-12-30T19:41:34",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -3793,7 +3918,8 @@
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
-              ]
+              ],
+              "scope": "Owner-directed Ranged Attacks rename"
             },
             "auto_proof": {
               "status": "awaiting_owner_approval",
@@ -3964,7 +4090,7 @@
           },
           {
             "id": 1991,
-            "modified": "2026-12-30T15:08:26",
+            "modified": "2026-12-30T19:50:21",
             "source_verification": {
               "SourceCommitSha": "39509107fadf4aadf0ec98016fd1d0e4933bcca9",
               "VerifiedCommitSha": "39509107fadf4aadf0ec98016fd1d0e4933bcca9",
@@ -3985,9 +4111,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "5a986b5c3203401840d4c3f986b8ad72ff9919925ae2675911222995444681aa",
+              "article_revision_sha256": "7fee45b2c5f7e5c808561c129a3155a28ff85069eb1293e4f0e8079e312acb13",
               "baseline_article_sha256": "8e2df4de4e1800f0614a2a7e174d827a2800a21cd061fb4c295f10e652328784",
-              "current_body_and_footer_sha256": "4e8123978d01da421b892cb93a4d959ede8fe688339997047f41a2f0fe6cb09c",
+              "current_body_and_footer_sha256": "c3001eae0e8bfc5f045ec0794ebe5fd645ee39032d76e67f5b7464ceba1da3ff",
               "passages": [
                 {
                   "passage_id": "1991:0",
@@ -4066,10 +4192,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Connect related articles",
-                  "fingerprint_boundary": "article_related_articles",
-                  "revision_sha256": "d62b8fce474758c1c08f26782d3f6b8ad0983e6dd38a11c957e3c8665d21e2ee",
-                  "modified_site": "2026-12-30T08:02:15",
+                  "reason": "Link separate surface generation articles",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "47a791ed9285049d34fdfc4cd1e0dcf621850eb0ecc58411dac3f43e2aadc2db",
+                  "modified_site": "2026-12-30T19:50:21",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4087,7 +4213,8 @@
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
-              ]
+              ],
+              "scope": "Link separate surface generation articles"
             },
             "auto_proof": {
               "status": "awaiting_owner_approval",
@@ -4559,169 +4686,26 @@
             }
           },
           {
-            "id": 1939,
-            "modified": "2026-12-30T15:08:51",
-            "source_verification": {
-              "SourceCommitSha": "23b64f94821d687fce40ae39e650b1e15fb42872",
-              "VerifiedCommitSha": "23b64f94821d687fce40ae39e650b1e15fb42872",
-              "VerifiedDate": "2026-12-30",
-              "GeneratedDate": null,
-              "SourceFiles": [
-                "AngbandOS.Core/Game.cs",
-                "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs"
-              ],
-              "SourceSymbols": [
-                "Game.SkillMelee",
-                "Game.PlayerCheckHitOnMonster",
-                "RenderCharacterScript.PrintCategorizedNumber",
-                "Game.ToHitBonusMultipler"
-              ],
-              "deployed_runtime_verified": false
-            },
-            "passage_review": {
-              "status": "pending",
-              "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "db880bdcb82e7d3fb16a9fcb750431cd83108562a286dc49160c1834379dd701",
-              "baseline_article_sha256": "fef3536f770e4dc5ea69304891c5389677d87270d2a939f89cc06027f151e6c8",
-              "current_body_and_footer_sha256": "b80d9de5e8257756f1a64ab38693cd8995929f4b9f5ae893e9f54e0fa576249c",
-              "passages": [
-                {
-                  "passage_id": "1939:0",
-                  "heading": "Introduction",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-                  "anchor": null,
-                  "status": "pending",
-                  "change_type": "revised_passage",
-                  "reason": "Describe mechanics and outcomes without gameplay advice",
-                  "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "7278ea252984e6f6226b56c7bd24903232d1eb0eb36902191e96ce28a4ea6139",
-                  "modified_site": "2026-12-30T15:08:51",
-                  "approved_sha256": null,
-                  "reviewed_at": null
-                },
-                {
-                  "passage_id": "1939:1",
-                  "heading": "Rating categories and hit probability",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-                  "anchor": null,
-                  "status": "pending",
-                  "change_type": "revised_passage",
-                  "reason": "Describe mechanics and outcomes without gameplay advice",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "208970a771d902cb530422579edbac5e3e6b0eb28e0189be6296662dbd9d207f",
-                  "modified_site": "2026-12-30T15:08:51",
-                  "approved_sha256": null,
-                  "reviewed_at": null
-                },
-                {
-                  "passage_id": "1939:2",
-                  "heading": "Skill and attack bonuses",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-                  "anchor": null,
-                  "status": "pending",
-                  "change_type": "revised_passage",
-                  "reason": "Describe mechanics and outcomes without gameplay advice",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "4790342551b5a3b03df8030f7ab1c22c1530d703e4b4294612f9b7190dda38e9",
-                  "modified_site": "2026-12-30T15:08:51",
-                  "approved_sha256": null,
-                  "reviewed_at": null
-                },
-                {
-                  "passage_id": "1939:3",
-                  "heading": "Accuracy, damage and attack rate",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-                  "anchor": null,
-                  "status": "pending",
-                  "change_type": "revised_passage",
-                  "reason": "Describe mechanics and outcomes without gameplay advice",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "db309fa04ac7b6b3956b1454b0c9eec4ef454eaedbc57d817f9cf03d24a74b96",
-                  "modified_site": "2026-12-30T15:08:51",
-                  "approved_sha256": null,
-                  "reviewed_at": null
-                },
-                {
-                  "passage_id": "1939:4",
-                  "heading": "Sources",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-                  "anchor": null,
-                  "status": "pending",
-                  "change_type": "revised_passage",
-                  "reason": "Pin six ranges and remove duplicate evidence",
-                  "fingerprint_boundary": "article_sources",
-                  "revision_sha256": "811474847e5f5df080ec5faa1f99e8302da625450a9f445c73e4539abca7cca0",
-                  "modified_site": "2026-12-30T13:06:35",
-                  "approved_sha256": null,
-                  "reviewed_at": null
-                },
-                {
-                  "passage_id": "1939:5",
-                  "heading": "Related Articles",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-                  "anchor": null,
-                  "status": "pending",
-                  "change_type": "revised_passage",
-                  "reason": "Connect related articles",
-                  "fingerprint_boundary": "article_related_articles",
-                  "revision_sha256": "bef33a126b15b9480f50b8baf9db71d12e7f96a9b66a4d5271ffd81c7c05bd03",
-                  "modified_site": "2026-12-30T13:06:35",
-                  "approved_sha256": null,
-                  "reviewed_at": null
-                },
-                {
-                  "passage_id": "1939:6",
-                  "heading": "Illustration",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-                  "anchor": null,
-                  "status": "pending",
-                  "change_type": "revised_passage",
-                  "reason": "Install captioned practice dummy",
-                  "fingerprint_boundary": "Media ID|alt|caption",
-                  "revision_sha256": "fa1f2329a0e2f56fc0258b6c2670e701d0c533dacc0b1ab452532bba127a6d33",
-                  "modified_site": "2026-12-30T13:06:35",
-                  "approved_sha256": null,
-                  "reviewed_at": null
-                }
-              ]
-            },
-            "auto_proof": {
-              "status": "awaiting_owner_approval",
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
-              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
-              "saved_content_verified": true,
-              "desktop_render_verified": true,
-              "mobile_render_verified": true,
-              "featured_media_id": 10610,
-              "verified_navigation": [
-                "Experience",
-                "Fixed Artifacts"
-              ],
-              "publication_status": "draft",
-              "mechanics_reviewed": true
-            }
-          },
-          {
             "id": 1678,
-            "modified": "2026-12-30T13:50:01",
+            "modified": "2026-12-30T19:44:59",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
-              "article_revision_sha256": "101000ee550623356b486f7835935819ee1802ee9d3e69e20444a105afe838b9",
+              "article_revision_sha256": "0a29e1c20b9c70f3d307719add9cfcbc2012dd2973c102762d84e69234675294",
               "baseline_article_sha256": "e04c594b1c45c0e9331d1c09416ae5a89d2848bc1008ba36c198dc308fbf9581",
-              "current_body_and_footer_sha256": "303e4f3621ad3e324975b995b1495e94b6dbe429cec7f1b3f1f3086ea2a40878",
+              "current_body_and_footer_sha256": "37fb6ff88b3924d36910d6056f301f86ee394bbb46a1144a91b0dc72ddff2291",
               "passages": [
                 {
                   "passage_id": "1678:0",
                   "heading": "Read by chapter",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1678",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1678&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Owner-directed TOC relocation of Character Sheet; unchanged publication and historical approval preserved",
+                  "reason": "Owner-directed navigation reorganization",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "1d5f556912b3bc4bb6be4ff631dbbef73d82e72f09894a9123a3b62caa52dd1e",
-                  "modified_site": "2026-12-30T13:50:01",
+                  "revision_sha256": "f9d79783cdea335610ff8612397abd951015574683d8aa71c4dc51a5f3da614f",
+                  "modified_site": "2026-12-30T19:44:59",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -4742,18 +4726,33 @@
                 {
                   "passage_id": "1678:2",
                   "heading": "Alphabetical Reference",
-                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1678",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1678&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Owner-directed TOC relocation of Character Sheet; unchanged publication and historical approval preserved",
+                  "reason": "Owner-directed navigation reorganization",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "d9cf4d7a1f18a19596a961949d26971282dee1cb98c48f3f1e7968733c906b23",
-                  "modified_site": "2026-12-30T13:50:01",
+                  "revision_sha256": "59a4befc8fdab893dc20a8aa2c3607c7463834f059f32263f53bc35a9e310052",
+                  "modified_site": "2026-12-30T19:44:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1678:batch-20261230-8",
+                  "heading": "Fighting up close",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1678&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Owner-directed navigation reorganization",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "7b0477b3b5643cddebe207e4563474b4e7fe46e3fbd98ce4b0b266d99b195ab1",
+                  "modified_site": "2026-12-30T19:44:59",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
-              ]
+              ],
+              "scope": "Owner-directed navigation reorganization"
             }
           },
           {
@@ -4905,6 +4904,926 @@
               "publication_status": "draft",
               "mechanics_reviewed": true
             }
+          },
+          {
+            "id": 1748,
+            "modified": "2026-12-30T19:50:18",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "1748:batch-20261230-0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "bd1b800c465cadb4e411b240ffb213f5ace9a2847d487a7f06b2efd99d4b6460",
+                  "modified_site": "2026-12-30T19:50:18",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1748:batch-20261230-1",
+                  "heading": "Launcher compatibility",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "247d6a0173e6a87e328c9565582614d9461efc1b70678dfdea98f804d5d72b1a",
+                  "modified_site": "2026-12-30T19:50:18",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1748:batch-20261230-2",
+                  "heading": "Ammunition and aim",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "dcff8669cb1b2438b0874bb52c7d11f64f87655d101a02dcdd3d33de6e364b06",
+                  "modified_site": "2026-12-30T19:50:18",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1748:batch-20261230-3",
+                  "heading": "Projectile flight",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "5e1b6ba81da7cad44739edad99616f2b63d0bbfe20916fa75801bde1edb60443",
+                  "modified_site": "2026-12-30T19:50:18",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1748:batch-20261230-4",
+                  "heading": "Attack types and energy costs",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "10da9da9e6dc117e6d030d0c890e836d6fcaf7b8a078a7045696c360b551f7d9",
+                  "modified_site": "2026-12-30T19:50:18",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1748:batch-20261230-7",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "aa5598c670c7f9c9ab8594d942390dad96b52631bfb78d060476b9a719365947",
+                  "modified_site": "2026-12-30T19:50:18",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "0a5ff6a7a43be96206c7d26dbced0f71d40d7817b5b44c115b84a6eb1e60c5ab",
+              "current_body_and_footer_sha256": "468c9c6342eac6f660c6628055d420315acca69a3eae084ad9e78bfddd2cff83",
+              "scope": "Update Ranged Attacks cross-reference"
+            }
+          },
+          {
+            "id": 1762,
+            "modified": "2026-12-30T19:50:31",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "1762:batch-20261230-0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "de791a5c7b2c74426b64875fa62972ef9e09e2c3668b029b41a11b762123998f",
+                  "modified_site": "2026-12-30T19:50:31",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1762:batch-20261230-1",
+                  "heading": "Directional aim and target selection",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "ec4f193ac5848fce62ddc74c128a54c5e36d0463dfdd30f0627c778627996988",
+                  "modified_site": "2026-12-30T19:50:31",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1762:batch-20261230-2",
+                  "heading": "Monster and location targets",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "b4be5016b1a20ec6ac041cc09822e65244240766e766148446db9aa0a4db9880",
+                  "modified_site": "2026-12-30T19:50:31",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1762:batch-20261230-3",
+                  "heading": "Target reuse and cancellation",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "77e823fa2fd530d7a038dab0808781d0cd3cd9f6920c9f48b157345f6f3ab91a",
+                  "modified_site": "2026-12-30T19:50:31",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1762:batch-20261230-4",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "aa5598c670c7f9c9ab8594d942390dad96b52631bfb78d060476b9a719365947",
+                  "modified_site": "2026-12-30T19:50:31",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1762:batch-20261230-5",
+                  "heading": "References",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "4e9d79c1a8a1cfb0254edfd78f212d7241737e9d823e93abc38e3ee83b005b38",
+                  "modified_site": "2026-12-30T19:50:31",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "5347918a226e6331acc47a67cfdc5a7fa2806bf49c174e19dddf1ed62f3efb92",
+              "current_body_and_footer_sha256": "effa4c1862022fe564ab6314006318bf36d97b07f63d914dcf595cc241a96931",
+              "scope": "Update Ranged Attacks cross-reference"
+            }
+          },
+          {
+            "id": 1784,
+            "modified": "2026-12-30T19:50:27",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "1784:batch-20261230-0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "84ab505370e902ba63ee989e21517c0a800e4ff2e7e5ffccbd9fc4fd6f20661d",
+                  "modified_site": "2026-12-30T19:50:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1784:batch-20261230-1",
+                  "heading": "Time and energy",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "da9b62018adedf4a842152933383dd39c5012574fd64726eaaa21461120261d8",
+                  "modified_site": "2026-12-30T19:50:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1784:batch-20261230-2",
+                  "heading": "The player, monsters, and the world",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "881636fc2e0544760a8fef8ea774864b7928e6d9dfee00e4653ebc5ccbaf0758",
+                  "modified_site": "2026-12-30T19:50:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1784:batch-20261230-3",
+                  "heading": "Action costs",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "1a9a5355aaa85016ce4d8baf6e1af3bdb74010d0b317537626dfb579c916bb98",
+                  "modified_site": "2026-12-30T19:50:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1784:batch-20261230-4",
+                  "heading": "Actions that advance time",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "22aeffa15abbf622e7337b9dff56465f305e9008b1568c0664b6ddb15b764690",
+                  "modified_site": "2026-12-30T19:50:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1784:batch-20261230-7",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Update Ranged Attacks cross-reference",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "aa5598c670c7f9c9ab8594d942390dad96b52631bfb78d060476b9a719365947",
+                  "modified_site": "2026-12-30T19:50:27",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "48cf65d01b3a9f0d4b81c2aad8368c9d75c2242a1026745494144c5dd33b282d",
+              "current_body_and_footer_sha256": "c516702d60e38d74c48f0fe1ab19d0bca740c74a910a19dfb57406bf0d712764",
+              "scope": "Update Ranged Attacks cross-reference"
+            }
+          },
+          {
+            "id": 1909,
+            "modified": "2026-12-30T19:50:24",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "1909:batch-20261230-5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1909&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Link Exceptional Notation",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "a11885d5416efab73eada55a11491eb0330d5c129a353ffb2792405c1595eac6",
+                  "modified_site": "2026-12-30T19:50:24",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "d610e498c8604ae9bfdef48137d70b4774187ce4ee1392b58909f2bd4a678c13",
+              "current_body_and_footer_sha256": "cc3a2db74526d8ec33068ebd28696d2b3930e35624523d80950185fbac97947e",
+              "scope": "Link Exceptional Notation"
+            }
+          },
+          {
+            "id": 2034,
+            "modified": "2026-12-30T19:50:14",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "2034:batch-20261230-6",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Link Town Level Generation and Layout",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "f243ab08aa5689a29d04d8f9faac7c5abf3c0b2c33155ff82aaf5e172ab802f5",
+                  "modified_site": "2026-12-30T19:50:14",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "47029e6fe51eebd6cc2519a43f3ac9e6dc5e6d23110622f78faa018323b86e9a",
+              "current_body_and_footer_sha256": "2fd6b73f50a1d3ec8fd2dd21478c01ee89693731a163743f996a14e7fb28755b",
+              "scope": "Link Town Level Generation and Layout"
+            }
+          },
+          {
+            "id": 2036,
+            "modified": "2026-12-30T19:50:11",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "2036:batch-20261230-6",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Link Wilderness Generation and Layout",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "5750a91ef5992931d1408408c2f5d3905ac02d66cd1860d273d17cbe2f11c4bb",
+                  "modified_site": "2026-12-30T19:50:11",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "bda060557d34df9ab4f192387179ebf9e88a6dbaf5d315691998df22319dff13",
+              "current_body_and_footer_sha256": "a69c92944ab1b83591789ce9c12a68dff3e7b3e7c98bc06195e0a19ba4b7b995",
+              "scope": "Link Wilderness Generation and Layout"
+            }
+          },
+          {
+            "id": 10716,
+            "modified": "2026-12-30T19:42:05",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "10716:batch-20261230-0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "a4985c3bf891d19b6c4b75986e0980bb9593f563b55f15914da361bb9890da05",
+                  "modified_site": "2026-12-30T19:42:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10716:batch-20261230-1",
+                  "heading": "Components of the notation",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "bc8c381879d260bd4f8d44a3ba1e11706f850343ea11bd626e6eeff85bd6d3f5",
+                  "modified_site": "2026-12-30T19:42:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10716:batch-20261230-2",
+                  "heading": "Threshold rendering",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "c6a48b5642fc5fe648bbdf03a2534bca1e0ca057b3cd1a8b33f9a36652c4e4a0",
+                  "modified_site": "2026-12-30T19:42:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10716:batch-20261230-3",
+                  "heading": "Conversion",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "015dca3ee304dcc28733b2105aba7d85c5c4907e018465ace27edf95621fdffd",
+                  "modified_site": "2026-12-30T19:42:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10716:batch-20261230-4",
+                  "heading": "Overflow notation",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "aa07711e9e460f2146205456e9f4f7ed0853b6ecef4008ef997f3a5be5691355",
+                  "modified_site": "2026-12-30T19:42:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10716:batch-20261230-5",
+                  "heading": "Use in AngbandOS",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "43be71de39ce86bcb1b5d63d7b5e965ddcb1938f211d7e6ffda99d8c1ddea811",
+                  "modified_site": "2026-12-30T19:42:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10716:batch-20261230-6",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "fingerprint_boundary": "Native article_sources field",
+                  "revision_sha256": "e3d1f05e37bd83d77fdea7383de264163c01c1f4145edbedae915003b90fad79",
+                  "modified_site": "2026-12-30T19:42:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10716:batch-20261230-7",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10716&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "5ddcb22ba3fe362105ad666de1b29423453d24aec67352a3a02a08544716e63c",
+                  "modified_site": "2026-12-30T19:42:05",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "0b7e3adf9aa9b37bd880be6ef895a0c37ef3b1fc3216eb63b5149bca13ef6ca0",
+              "current_body_and_footer_sha256": "16d918b6e334c3a0c1ad81fe5e82c373011f7588c7e02b36e659b3f54b384459",
+              "scope": "New Exceptional Notation article; proposed reusable format, not implemented"
+            },
+            "source_verification": {
+              "SourceCommitSha": null,
+              "VerifiedCommitSha": null,
+              "GeneratedDate": "2026-12-30",
+              "VerifiedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/_Deprecated/Extensions.cs",
+                "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs"
+              ],
+              "SourceSymbols": [
+                "StatToString",
+                "RenderCharacterScript.DisplayPlayerAbilityScoresWithEffects"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "auto_proof": {
+              "status": "pending",
+              "note": "Targeted evidence checked at d48f8d81559b9acfbb2e46298fd5249a77bc63dd; full QA, illustration, mobile and runtime verification outstanding."
+            }
+          },
+          {
+            "id": 10718,
+            "modified": "2026-12-30T19:43:38",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "10718:batch-20261230-0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed town generation article",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "e9cf6322eea7086e943dd87fc77c5d5853812ea84a389a9ded007acf57d21f34",
+                  "modified_site": "2026-12-30T19:43:38",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10718:batch-20261230-1",
+                  "heading": "Layout and repeatability",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed town generation article",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "370ed1d4dd41e7727000dce950f052014f2828c8da62c4af38da39803d54ca97",
+                  "modified_site": "2026-12-30T19:43:38",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10718:batch-20261230-2",
+                  "heading": "Stairs and starting location",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed town generation article",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "800da0218a3e3d07e3cf2e695e5f461ce2cc7d072d913126bb0c2d354dddab53",
+                  "modified_site": "2026-12-30T19:43:38",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10718:batch-20261230-3",
+                  "heading": "Lighting and monster allocation",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed town generation article",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "5ec15e22da3a54502de073349ac3096f5557a222b83135cc5a1803b2a6e0d333",
+                  "modified_site": "2026-12-30T19:43:38",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10718:batch-20261230-4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed town generation article",
+                  "fingerprint_boundary": "Native article_sources field",
+                  "revision_sha256": "b3e2cfffd5368c42101d3660e0eb8f3a74ee9d405361d61e35331d96bbbdc4b6",
+                  "modified_site": "2026-12-30T19:43:38",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10718:batch-20261230-5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed town generation article",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "2035bfe3149c0c1643f614eb2495b56b78cf8e61c2bdeb50d6d2ec859638656b",
+                  "modified_site": "2026-12-30T19:43:38",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "b07b191c40e8121bdc692785a0034cb6efb7719d97393a8cc0edb3185f4d8581",
+              "current_body_and_footer_sha256": "0015c73ae540c0406fb5429c298719ecc9853c01422b90c4800405081be5689d",
+              "scope": "New source-backed town generation article"
+            },
+            "source_verification": {
+              "SourceCommitSha": null,
+              "VerifiedCommitSha": null,
+              "GeneratedDate": "2026-12-30",
+              "VerifiedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Models/StandardDungeonGenerator.cs"
+              ],
+              "SourceSymbols": [
+                "StandardDungeonGenerator",
+                "TownGen"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "auto_proof": {
+              "status": "pending",
+              "note": "Targeted evidence checked at d48f8d81559b9acfbb2e46298fd5249a77bc63dd; full QA, illustration, mobile and runtime verification outstanding."
+            }
+          },
+          {
+            "id": 10719,
+            "modified": "2026-12-30T19:43:43",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "10719:batch-20261230-0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10719&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed wilderness generation article",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "fd3ca774542f0c6b6a4f9c7f45853457f8420fffee73eba16ac832eb6e361a17",
+                  "modified_site": "2026-12-30T19:43:43",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10719:batch-20261230-1",
+                  "heading": "Terrain and repeatability",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10719&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed wilderness generation article",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "3c26a7314ace598f7cbd048a60d1744d1a612535920b15fdc0417b1dcc05878c",
+                  "modified_site": "2026-12-30T19:43:43",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10719:batch-20261230-2",
+                  "heading": "Region boundaries and connections",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10719&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed wilderness generation article",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "3ec670662b0390c1e29897a4141140332e682e8a50d4ae1cb85da4e9b25fe277",
+                  "modified_site": "2026-12-30T19:43:43",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10719:batch-20261230-3",
+                  "heading": "Special features and entrances",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10719&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed wilderness generation article",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "77399a823e7d60851f1d8515183865c76779b2ddb18ea085c7b7eebe99f8e8b4",
+                  "modified_site": "2026-12-30T19:43:43",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10719:batch-20261230-4",
+                  "heading": "Starting location, daylight and monsters",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10719&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed wilderness generation article",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "7844203dfe58c30d5d7f1f1b235c9bf03bfefa34932aa527196cf1cd15b0e198",
+                  "modified_site": "2026-12-30T19:43:43",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10719:batch-20261230-5",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10719&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed wilderness generation article",
+                  "fingerprint_boundary": "Native article_sources field",
+                  "revision_sha256": "a13ac096cd19e21fbdd428ee7d171f30ef632df83a6034426f7f5f0fe3333b66",
+                  "modified_site": "2026-12-30T19:43:43",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10719:batch-20261230-6",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10719&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "New source-backed wilderness generation article",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "a1ba54bebe86030fb43814ec5f3e575e32271ca228fc237b453ee70e4ccc454d",
+                  "modified_site": "2026-12-30T19:43:43",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "4ab05198e704435e535588dab6046d2adb31d9e34b6c3e532e6338171404e382",
+              "current_body_and_footer_sha256": "e626f8580d86df51c0e4b01da510c467e14d6c0b5dff378f5f09ea6cf4f20457",
+              "scope": "New source-backed wilderness generation article"
+            },
+            "source_verification": {
+              "SourceCommitSha": null,
+              "VerifiedCommitSha": null,
+              "GeneratedDate": "2026-12-30",
+              "VerifiedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Models/StandardDungeonGenerator.cs"
+              ],
+              "SourceSymbols": [
+                "StandardDungeonGenerator",
+                "WildernessGen"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "auto_proof": {
+              "status": "pending",
+              "note": "Targeted evidence checked at d48f8d81559b9acfbb2e46298fd5249a77bc63dd; full QA, illustration, mobile and runtime verification outstanding."
+            }
+          },
+          {
+            "id": 2429,
+            "modified": "2026-12-30T19:49:39",
+            "featured_illustration": {
+              "media_id": 10730,
+              "caption": "An individually identifiable sword displayed on a pedestal represents a predefined artifact.",
+              "status": "pending_owner_review",
+              "desktop_rendered": true,
+              "mobile_rendered": false,
+              "lossless_rgba_verified": true,
+              "date": "2026-12-30",
+              "publication_status": "publish"
+            }
+          }
+        ],
+        "superseded_articles": [
+          {
+            "id": 1939,
+            "modified": "2026-12-30T15:08:51",
+            "source_verification": {
+              "SourceCommitSha": "23b64f94821d687fce40ae39e650b1e15fb42872",
+              "VerifiedCommitSha": "23b64f94821d687fce40ae39e650b1e15fb42872",
+              "VerifiedDate": "2026-12-30",
+              "GeneratedDate": null,
+              "SourceFiles": [
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs"
+              ],
+              "SourceSymbols": [
+                "Game.SkillMelee",
+                "Game.PlayerCheckHitOnMonster",
+                "RenderCharacterScript.PrintCategorizedNumber",
+                "Game.ToHitBonusMultipler"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "passage_review": {
+              "status": "pending",
+              "baseline_article_approval": "unapproved",
+              "article_revision_sha256": "db880bdcb82e7d3fb16a9fcb750431cd83108562a286dc49160c1834379dd701",
+              "baseline_article_sha256": "fef3536f770e4dc5ea69304891c5389677d87270d2a939f89cc06027f151e6c8",
+              "current_body_and_footer_sha256": "b80d9de5e8257756f1a64ab38693cd8995929f4b9f5ae893e9f54e0fa576249c",
+              "passages": [
+                {
+                  "passage_id": "1939:0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "7278ea252984e6f6226b56c7bd24903232d1eb0eb36902191e96ce28a4ea6139",
+                  "modified_site": "2026-12-30T15:08:51",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:1",
+                  "heading": "Rating categories and hit probability",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "208970a771d902cb530422579edbac5e3e6b0eb28e0189be6296662dbd9d207f",
+                  "modified_site": "2026-12-30T15:08:51",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:2",
+                  "heading": "Skill and attack bonuses",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "4790342551b5a3b03df8030f7ab1c22c1530d703e4b4294612f9b7190dda38e9",
+                  "modified_site": "2026-12-30T15:08:51",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:3",
+                  "heading": "Accuracy, damage and attack rate",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Describe mechanics and outcomes without gameplay advice",
+                  "fingerprint_boundary": "Heading through following blocks",
+                  "revision_sha256": "db309fa04ac7b6b3956b1454b0c9eec4ef454eaedbc57d817f9cf03d24a74b96",
+                  "modified_site": "2026-12-30T15:08:51",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin six ranges and remove duplicate evidence",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "811474847e5f5df080ec5faa1f99e8302da625450a9f445c73e4539abca7cca0",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Connect related articles",
+                  "fingerprint_boundary": "article_related_articles",
+                  "revision_sha256": "bef33a126b15b9480f50b8baf9db71d12e7f96a9b66a4d5271ffd81c7c05bd03",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1939:6",
+                  "heading": "Illustration",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Install captioned practice dummy",
+                  "fingerprint_boundary": "Media ID|alt|caption",
+                  "revision_sha256": "fa1f2329a0e2f56fc0258b6c2670e701d0c533dacc0b1ab452532bba127a6d33",
+                  "modified_site": "2026-12-30T13:06:35",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ]
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+              "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
+              "saved_content_verified": true,
+              "desktop_render_verified": true,
+              "mobile_render_verified": true,
+              "featured_media_id": 10610,
+              "verified_navigation": [
+                "Experience",
+                "Fixed Artifacts"
+              ],
+              "publication_status": "draft",
+              "mechanics_reviewed": true
+            },
+            "superseded_by": 1938,
+            "retired_at": "2026-12-30",
+            "wordpress_status": "trash"
+          },
+          {
+            "id": 1941,
+            "superseded_by": 1938,
+            "retired_at": "2026-12-30",
+            "wordpress_status": "trash",
+            "note": "Draft consolidated into Combat; recoverable in WordPress Trash."
           }
         ]
       },
