@@ -6002,6 +6002,44 @@
               ],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2020&preview=true"
             }
+          },
+          {
+            "id": 1880,
+            "modified": "2026-12-31T18:01:44",
+            "featured_media": 10799,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": false
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "ff096ba9dee70f2da0a8f52d7ce33b7ec86e2856",
+              "pending": [
+                "mobile rendering",
+                "source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1880&preview=true"
+            }
+          },
+          {
+            "id": 2049,
+            "modified": "2026-12-31T18:01:46",
+            "featured_media": 10800,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": false
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "ff096ba9dee70f2da0a8f52d7ce33b7ec86e2856",
+              "pending": [
+                "mobile rendering",
+                "source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2049&preview=true"
+            }
           }
         ],
         "superseded_articles": [
