@@ -85,70 +85,71 @@ The player-facing reference for reusable game systems and mechanics. Its editori
 | 6 | Character Advancement | Explains leveling, acquired abilities and progression benefits. |
 | 7 | Character Classes | Explains how a character's class shapes starting abilities and gameplay options. |
 | 8 | Character Creation | Explains how a new character is created and enters the game. |
-| 9 | Combat | Explains how attacks are made and resolved, including how attacks connect with targets. |
+| 9 | Combat | Explains melee attacks, the Fighting accuracy rating, attack resolution, contact effects, damage, monster attacks and retreat. |
 | 10 | Commands | Explains prompt context, default commands, and how enabled AngbandOS commands are dispatched. |
 | 11 | Cursed Items | Explains how curses affect items, characters, and the use or removal of cursed equipment. |
 | 12 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. |
 | 13 | Death | Explains what happens when a character dies. |
 | 14 | Digging and Mining | Explains digging and mining mechanics, terrain alteration and factors affecting digging performance. |
 | 15 | Disarming | Explains the character capability used to safely disarm traps and, where supported, handle locks, including the factors that affect success. |
-| 16 | Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. |
-| 17 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. |
-| 18 | Dungeon Feelings | Explains indications of dungeon danger and treasure. |
-| 19 | Dungeon Generation and Layout | Explains how dungeon levels are structured and generated, including their layouts and the features that shape exploration. |
-| 20 | Economy | Explains value, costs, rewards, and other resources. |
-| 21 | Ego Items | Explains named rare enhancements, reusable properties, and why an ego item is not an artifact. |
-| 22 | Equipment | Explains equipment containers, slots and equipment mechanics. |
+| 16 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. |
+| 17 | Dungeon Feelings | Explains indications of dungeon danger and treasure. |
+| 18 | Dungeon Generation and Layout | Explains how dungeon levels are structured and generated, including their layouts and the features that shape exploration. |
+| 19 | Economy | Explains value, costs, rewards, and other resources. |
+| 20 | Ego Items | Explains named rare enhancements, reusable properties, and why an ego item is not an artifact. |
+| 21 | Equipment | Explains equipment containers, slots and equipment mechanics. |
+| 22 | Exceptional Notation | Explains threshold-and-suffix numeric display, formatting options, exact conversion and overflow. |
 | 23 | Experience | Explains how experience is earned, lost and restored. |
-| 24 | Fighting | Explains the character's trained ability in close combat and how it contributes to melee attack outcomes. |
-| 25 | Fixed Artifacts | Explains predefined artifact identities, compatible generation, rarity checks, and GamePack mappings. |
-| 26 | Gods | Explains the general role of gods and how players interact with the god system. |
-| 27 | Haggling | Explains final shop offers without counteroffers in AngbandOS, with a clearly labeled comparison to vanilla Angband and Moria. |
-| 28 | Help | Explains how players access and use in-game help and reference information. |
-| 29 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
-| 30 | Input | Explains how player input is received and interpreted. |
-| 31 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
-| 32 | Inventory | Explains inventory containers, carrying and item management. |
-| 33 | Item Identification | Explains methods and processes for identifying items. |
-| 34 | Item Knowledge | Explains known and unknown item properties and attributes. |
-| 35 | Items | Introduces item kinds, generation, rarity, and item state; links to Ego Items, Random Artifacts, and Fixed Artifacts. |
-| 36 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
-| 37 | Line of Sight / LOS | Explains how walls, terrain, and other obstructions affect visibility. |
-| 38 | Magical Devices | Explains the character capability used to operate magical devices and the factors that influence successful use. |
-| 39 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
-| 40 | Melee Combat | Explains how characters make close-range attacks against adjacent creatures. |
-| 41 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
-| 42 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
-| 43 | Monster Drops | Explains how monsters yield items and rewards. |
-| 44 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
-| 45 | Movement | Explains how characters move through the world and how movement attempts are handled. |
-| 46 | Mutations | Explains acquired changes to characters, including active, passive and random effects. |
-| 47 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
-| 48 | Pets | Explains how friendly monsters join, follow and fight alongside characters, and how they affect mana recovery. |
-| 49 | Quests | Explains quest acceptance, progression, completion and failure. |
-| 50 | Races | Explains how a character's race influences starting traits and gameplay. |
-| 51 | Racial Powers | Explains race-granted powers, their availability, concentration and resource costs. |
-| 52 | Random Artifacts | Explains how AngbandOS generates artifact properties and names for an existing item. |
-| 53 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
-| 54 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
-| 55 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
-| 56 | Save and Restore | Explains how a game is saved and later resumed. |
-| 57 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
-| 58 | Scent | Explains how scent information is produced and used to track or locate creatures. |
-| 59 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
-| 60 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
-| 61 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
-| 62 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
-| 63 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
-| 64 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
-| 65 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
-| 66 | Terrain | Explains how characters interact with terrain and environmental features. |
-| 67 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 24 | Fixed Artifacts | Explains predefined artifact identities, compatible generation, rarity checks, and GamePack mappings. |
+| 25 | Gods | Explains the general role of gods and how players interact with the god system. |
+| 26 | Haggling | Explains final shop offers without counteroffers in AngbandOS, with a clearly labeled comparison to vanilla Angband and Moria. |
+| 27 | Help | Explains how players access and use in-game help and reference information. |
+| 28 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
+| 29 | Input | Explains how player input is received and interpreted. |
+| 30 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
+| 31 | Inventory | Explains inventory containers, carrying and item management. |
+| 32 | Item Identification | Explains methods and processes for identifying items. |
+| 33 | Item Knowledge | Explains known and unknown item properties and attributes. |
+| 34 | Items | Introduces item kinds, generation, rarity, and item state; links to Ego Items, Random Artifacts, and Fixed Artifacts. |
+| 35 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
+| 36 | Line of Sight / LOS | Explains how walls, terrain, and other obstructions affect visibility. |
+| 37 | Magical Devices | Explains the character capability used to operate magical devices and the factors that influence successful use. |
+| 38 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
+| 39 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
+| 40 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
+| 41 | Monster Drops | Explains how monsters yield items and rewards. |
+| 42 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
+| 43 | Movement | Explains how characters move through the world and how movement attempts are handled. |
+| 44 | Mutations | Explains acquired changes to characters, including active, passive and random effects. |
+| 45 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
+| 46 | Pets | Explains how friendly monsters join, follow and fight alongside characters, and how they affect mana recovery. |
+| 47 | Quests | Explains quest acceptance, progression, completion and failure. |
+| 48 | Races | Explains how a character's race influences starting traits and gameplay. |
+| 49 | Racial Powers | Explains race-granted powers, their availability, concentration and resource costs. |
+| 50 | Random Artifacts | Explains how AngbandOS generates artifact properties and names for an existing item. |
+| 51 | Ranged Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. |
+| 52 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
+| 53 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
+| 54 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
+| 55 | Save and Restore | Explains how a game is saved and later resumed. |
+| 56 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
+| 57 | Scent | Explains how scent information is produced and used to track or locate creatures. |
+| 58 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
+| 59 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
+| 60 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
+| 61 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
+| 62 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
+| 63 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
+| 64 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
+| 65 | Terrain | Explains how characters interact with terrain and environmental features. |
+| 66 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 67 | Town Level Generation and Layout | Explains settlement layout, facility placement, travel connections, stairs and population. |
 | 68 | Towns | Explains town facilities and their role in gameplay. |
 | 69 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
 | 70 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
 | 71 | Visibility | Explains when locations and creatures are visible to the player. |
 | 72 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
+| 73 | Wilderness Generation and Layout | Explains surface terrain, region features, paths, entrances and population. |
 
 ### 6. Angband Catalog
 
