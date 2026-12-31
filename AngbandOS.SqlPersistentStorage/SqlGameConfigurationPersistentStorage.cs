@@ -119,7 +119,7 @@ namespace AngbandOS.PersistentStorage
             }
 
             // Update the configuration entity.
-            userGameConfiguration.JsonData = JsonSerializer.Serialize(gameConfiguration);
+            userGameConfiguration.JsonData = JsonSerializer.Serialize(gameConfiguration, new JsonSerializerOptions { PropertyNamingPolicy = null, IncludeFields = true });
 
             context.SaveChanges();
 
@@ -172,8 +172,23 @@ namespace AngbandOS.PersistentStorage
                 throw new Exception("Configuration not found.");
             }
 
-            Core.Interface.Configuration.GameConfiguration gameConfiguration = JsonSerializer.Deserialize<Core.Interface.Configuration.GameConfiguration>(userGameConfiguration.JsonData);
+            Core.Interface.Configuration.GameConfiguration gameConfiguration = JsonSerializer.Deserialize<Core.Interface.Configuration.GameConfiguration>(userGameConfiguration.JsonData, new JsonSerializerOptions { PropertyNamingPolicy = null, IncludeFields = true });
             return gameConfiguration;
+        }
+
+        /// <summary>
+        /// Returns the names of all game packs saved by a user.
+        /// </summary>
+        public string[] GetConfigurationNames(string? username)
+        {
+            using AngbandOSSqlContext context = new AngbandOSSqlContext(ConnectionString);
+            //retrive all game configurations made by user 
+            IQueryable<UserGameConfiguration> userGameConfigurations = context.UserGameConfigurations.Where(_userGameConfiguration => _userGameConfiguration.Username == username);
+            List<string> configNames = new List<string>();
+            foreach(UserGameConfiguration config in userGameConfigurations) {
+                configNames.Add(config.Name);
+            }
+            return configNames.ToArray();
         }
     }
 }

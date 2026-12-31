@@ -637,7 +637,7 @@ public static class GameConfigurationMetadata
                     Title = "Item Factories",
                     Description = "Collection of item factory configurations.",
                     EntityKeyPropertyName = "GetKey",
-                    EntityNamePropertyName = "GetKey",
+                    EntityNamePropertyName = "Name",
                     EntityNounTitle = "Item Factory",
                     ForeignCollectionName = "ItemFactories",
                     AssociatedProperties = ItemFactoriesMetadata.Metadata,

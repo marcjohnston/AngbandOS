@@ -18,6 +18,10 @@
       }
     }
 
+    .save-button {
+      margin-left: 16px;
+    }
+
     & #entity-panel {
       overflow-y: scroll; // The entity panel will need to scroll vertically.
       overflow-x: hidden; // We do not want the entity panel to scroll horizontally.  We will word-break for the horizontal direction.

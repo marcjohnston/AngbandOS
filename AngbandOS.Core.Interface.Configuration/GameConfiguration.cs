@@ -1,5 +1,6 @@
-﻿using AngbandOS.Core.Interface.Configuration.Annotations;
-using System.Reflection;
+﻿using System.Reflection;
+using System.Xml.Linq;
+using AngbandOS.Core.Interface.Configuration.Annotations;
 
 namespace AngbandOS.Core.Interface.Configuration;
 
@@ -530,7 +531,8 @@ public class GameConfiguration
         "ItemFactories",
         Title = "Item Factories",
         Summary = "Collection of item factory configurations.",
-        EntityNounTitle = "Item Factory")]
+        EntityNounTitle = "Item Factory",
+        EntityNamePropertyName = "Name")]
     public virtual ItemFactoryGameConfiguration[]? ItemFactories { get; set; } = null;
 
     [ConfigurationCollection(
