@@ -1121,7 +1121,6 @@
     {
       "root": 1678,
       "draft_ids": [
-        1745,
         1748,
         1759,
         1762,
@@ -1245,39 +1244,63 @@
         },
         {
           "id": 1990,
-          "modified_site": "2026-12-28T00:06:02",
+          "modified_site": "2026-12-30T19:49:46",
           "status": "publish",
-          "footer_template_migration": {
-            "date": "2026-12-28",
-            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
-            "previous_observed_modified": "2026-12-28T09:52:59",
-            "modified_site": "2026-12-28T12:21:15",
-            "status": "publish",
-            "baseline_body_refs_sha256": "a0f1669051112d0a5a0112ef48dff81cd39e42794775b24f1a8f2fd1063fb1a1",
-            "current_body_refs_sha256": "b8eaaf93ecc186f5b5a3f38d12a61bd11e5ebd3793552c3f589c993da0acf63f",
-            "current_body_and_footer_sha256": "21ccd0a1a82936f982808a12b488eb811c0a01552aed696d023cdf8792a38a5b",
-            "rendered_desktop_verified": true,
-            "template_content_hash": "9a7ab6c5a56b",
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/"
-          }
+          "approved_at": "2026-12-31",
+          "article_revision_sha256": "b8eaaf93ecc186f5b5a3f38d12a61bd11e5ebd3793552c3f589c993da0acf63f",
+          "current_body_and_footer_sha256": "21ccd0a1a82936f982808a12b488eb811c0a01552aed696d023cdf8792a38a5b",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/",
+          "verification_note": "Explicit owner approval of exact current article revision; QA published status, saved fields, featured illustration and caption verified. Already published; no WordPress article write required. Source checkpoints unchanged. No new rendered footer or visual verification performed.",
+          "previous_approvals": [
+            {
+              "id": 1990,
+              "modified_site": "2026-12-28T00:06:02",
+              "status": "publish",
+              "footer_template_migration": {
+                "date": "2026-12-28",
+                "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+                "previous_observed_modified": "2026-12-28T09:52:59",
+                "modified_site": "2026-12-28T12:21:15",
+                "status": "publish",
+                "baseline_body_refs_sha256": "a0f1669051112d0a5a0112ef48dff81cd39e42794775b24f1a8f2fd1063fb1a1",
+                "current_body_refs_sha256": "b8eaaf93ecc186f5b5a3f38d12a61bd11e5ebd3793552c3f589c993da0acf63f",
+                "current_body_and_footer_sha256": "21ccd0a1a82936f982808a12b488eb811c0a01552aed696d023cdf8792a38a5b",
+                "rendered_desktop_verified": true,
+                "template_content_hash": "9a7ab6c5a56b",
+                "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/dungeon-feelings/"
+              }
+            }
+          ]
         },
         {
           "id": 1988,
-          "modified_site": "2026-12-28T00:06:45",
+          "modified_site": "2026-12-30T19:50:05",
           "status": "publish",
-          "footer_template_migration": {
-            "date": "2026-12-28",
-            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
-            "previous_observed_modified": "2026-12-28T09:52:54",
-            "modified_site": "2026-12-28T12:21:17",
-            "status": "publish",
-            "baseline_body_refs_sha256": "05a99a5762528e2ebc103033c19444f5093ec8830c8a4656f4ba1143840947e1",
-            "current_body_refs_sha256": "8c019a0474bd718e16e5e6bfcb4e1f056041b6214b45ccd3ae7b05ea082c50b2",
-            "current_body_and_footer_sha256": "cb64b2a3aec99f41142c78775b8824ed4836a669c383be87cb7053058abe89a6",
-            "rendered_desktop_verified": true,
-            "template_content_hash": "9a7ab6c5a56b",
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/"
-          }
+          "approved_at": "2026-12-31",
+          "article_revision_sha256": "8c019a0474bd718e16e5e6bfcb4e1f056041b6214b45ccd3ae7b05ea082c50b2",
+          "current_body_and_footer_sha256": "cb64b2a3aec99f41142c78775b8824ed4836a669c383be87cb7053058abe89a6",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/",
+          "verification_note": "Explicit owner approval of exact current article revision; QA published status, saved fields, featured illustration and caption verified. Already published; no WordPress article write required. Source checkpoints unchanged. No new rendered footer or visual verification performed.",
+          "previous_approvals": [
+            {
+              "id": 1988,
+              "modified_site": "2026-12-28T00:06:45",
+              "status": "publish",
+              "footer_template_migration": {
+                "date": "2026-12-28",
+                "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+                "previous_observed_modified": "2026-12-28T09:52:54",
+                "modified_site": "2026-12-28T12:21:17",
+                "status": "publish",
+                "baseline_body_refs_sha256": "05a99a5762528e2ebc103033c19444f5093ec8830c8a4656f4ba1143840947e1",
+                "current_body_refs_sha256": "8c019a0474bd718e16e5e6bfcb4e1f056041b6214b45ccd3ae7b05ea082c50b2",
+                "current_body_and_footer_sha256": "cb64b2a3aec99f41142c78775b8824ed4836a669c383be87cb7053058abe89a6",
+                "rendered_desktop_verified": true,
+                "template_content_hash": "9a7ab6c5a56b",
+                "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/digging-and-mining/"
+              }
+            }
+          ]
         },
         {
           "id": 1811,
@@ -1299,26 +1322,50 @@
         },
         {
           "id": 1893,
-          "modified_site": "2026-12-28T00:10:12",
+          "modified_site": "2026-12-30T19:49:35",
           "status": "publish",
-          "footer_template_migration": {
-            "date": "2026-12-28",
-            "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
-            "previous_observed_modified": "2026-12-28T09:52:49",
-            "modified_site": "2026-12-28T12:21:21",
-            "status": "publish",
-            "baseline_body_refs_sha256": "656e5d090c08b7ff6e1617ba11ff0746e7e32f93444f28874713914c54263633",
-            "current_body_refs_sha256": "da464acb8027a488d58c8314582cd227e743ae387e248de4e09bf77f2ca1e25b",
-            "current_body_and_footer_sha256": "17f58284ce59e1f56319b8c7881e77cce2c563a7ee7606ecb37ea7bd3b72e95e",
-            "rendered_desktop_verified": true,
-            "template_content_hash": "9a7ab6c5a56b",
-            "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/"
-          }
+          "approved_at": "2026-12-31",
+          "article_revision_sha256": "da464acb8027a488d58c8314582cd227e743ae387e248de4e09bf77f2ca1e25b",
+          "current_body_and_footer_sha256": "17f58284ce59e1f56319b8c7881e77cce2c563a7ee7606ecb37ea7bd3b72e95e",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/",
+          "verification_note": "Explicit owner approval of exact current article revision; QA published status, saved fields, featured illustration and caption verified. Already published; no WordPress article write required. Source checkpoints unchanged. No new rendered footer or visual verification performed.",
+          "previous_approvals": [
+            {
+              "id": 1893,
+              "modified_site": "2026-12-28T00:10:12",
+              "status": "publish",
+              "footer_template_migration": {
+                "date": "2026-12-28",
+                "scope": "Presentation-only shared footer migration; prior editorial approval retained; not new owner approval; source verification unchanged.",
+                "previous_observed_modified": "2026-12-28T09:52:49",
+                "modified_site": "2026-12-28T12:21:21",
+                "status": "publish",
+                "baseline_body_refs_sha256": "656e5d090c08b7ff6e1617ba11ff0746e7e32f93444f28874713914c54263633",
+                "current_body_refs_sha256": "da464acb8027a488d58c8314582cd227e743ae387e248de4e09bf77f2ca1e25b",
+                "current_body_and_footer_sha256": "17f58284ce59e1f56319b8c7881e77cce2c563a7ee7606ecb37ea7bd3b72e95e",
+                "rendered_desktop_verified": true,
+                "template_content_hash": "9a7ab6c5a56b",
+                "preview_url": "https://angbandos.skarstech.com/wiki-qa/game-reference/disarming/"
+              }
+            }
+          ]
         },
         {
           "id": 2431,
-          "modified_site": "2026-12-28T14:22:26",
-          "status": "publish"
+          "modified_site": "2026-12-30T19:49:42",
+          "status": "publish",
+          "approved_at": "2026-12-31",
+          "article_revision_sha256": "367063870c6a4d5232073aca03c8869f28a4179cc93d7a5d00ecea8f9e837885",
+          "current_body_and_footer_sha256": "48227dbf881f6b677d89a08d2ec7b57bae427e62c0d095f0e999f62a3a00c426",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/ego-items/",
+          "verification_note": "Explicit owner approval of exact current article revision; QA published status, saved fields, featured illustration and caption verified. Already published; no WordPress article write required. Source checkpoints unchanged. No new rendered footer or visual verification performed.",
+          "previous_approvals": [
+            {
+              "id": 2431,
+              "modified_site": "2026-12-28T14:22:26",
+              "status": "publish"
+            }
+          ]
         },
         {
           "id": 1678,
@@ -1468,6 +1515,26 @@
           "current_body_and_footer_sha256": "b66a6cfebd46ad5fd55f3f7bc5a74aca783033b5583923e1e970ec74c119d70f",
           "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/experience/",
           "verification_note": "Explicit owner approval of current published revision. WordPress readback verified status and current fingerprints; historical passage and proof evidence retained. Caption and rendered footer/navigation checks outstanding; source checkpoints unchanged."
+        },
+        {
+          "id": 2429,
+          "modified_site": "2026-12-30T19:49:39",
+          "status": "publish",
+          "approved_at": "2026-12-31",
+          "article_revision_sha256": "e6dbdb74cdcaccd71de4e712e2b0a16e9ae6f237fafe1058b766bb504539f118",
+          "current_body_and_footer_sha256": "7a758bfd817706482f712c838f3e9ff90e65e29aaf775e57b9f27d436fa4425d",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/fixed-artifacts/",
+          "verification_note": "Explicit owner approval of exact current article revision; QA published status, saved fields, featured illustration and caption verified. Already published; no WordPress article write required. Source checkpoints unchanged. No new rendered footer or visual verification performed."
+        },
+        {
+          "id": 1745,
+          "modified_site": "2026-12-31T09:20:55",
+          "status": "publish",
+          "approved_at": "2026-12-31",
+          "article_revision_sha256": "7b51162ead0cd57826da498ffa3aa380ce1bcdd964d80ef056527c2dd85dc39e",
+          "current_body_and_footer_sha256": "eb3ab6762cbe50302fcffe7e4d3cdf44da4baf43c7ce64b4b280e96b7ebb835a",
+          "preservation_reference": "https://angbandos.skarstech.com/wiki-qa/game-reference/ranged-attacks/",
+          "verification_note": "Explicit owner approval of exact current article revision; QA published status, saved fields, featured illustration and caption verified. Publication and related link rename verified; body, reference, source and other protected fields unchanged. Source checkpoints unchanged. No new rendered footer or visual verification performed."
         }
       ],
       "published_reconciled_ids": [],
@@ -1634,7 +1701,7 @@
             "id": 2431,
             "modified": "2026-12-30T19:49:42",
             "passage_review": {
-              "status": "pending",
+              "status": "approved",
               "baseline_article_approval": "unapproved",
               "passages": [
                 {
@@ -1682,7 +1749,7 @@
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "16aeddf7c692d28919df036d66615a02675d252507048414ecb0681c99f8e77f",
+              "article_revision_sha256": "367063870c6a4d5232073aca03c8869f28a4179cc93d7a5d00ecea8f9e837885",
               "baseline_article_sha256": "1d90c42d816b947cfbee7ec15f5db8b4349b872442ff1e7e21914dbca5161b72",
               "footer_reproof": {
                 "status": "pending",
@@ -1690,6 +1757,13 @@
                 "modified_site": "2026-12-28T10:28:17",
                 "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
                 "note": "Work in progress; Marc excluded Ego Items from the 2026-12-28 batch reapproval. Shared grid update pending draft reproof."
+              },
+              "current_body_and_footer_sha256": "48227dbf881f6b677d89a08d2ec7b57bae427e62c0d095f0e999f62a3a00c426",
+              "final_article_approval": {
+                "approved_at": "2026-12-31",
+                "article_revision_sha256": "367063870c6a4d5232073aca03c8869f28a4179cc93d7a5d00ecea8f9e837885",
+                "current_body_and_footer_sha256": "48227dbf881f6b677d89a08d2ec7b57bae427e62c0d095f0e999f62a3a00c426",
+                "modified_site": "2026-12-30T19:49:42"
               }
             },
             "footer_source_evidence": {
@@ -1771,7 +1845,7 @@
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "656e5d090c08b7ff6e1617ba11ff0746e7e32f93444f28874713914c54263633",
+              "article_revision_sha256": "da464acb8027a488d58c8314582cd227e743ae387e248de4e09bf77f2ca1e25b",
               "baseline_article_sha256": "805dbce0f364be7ebe6d178e8e512088e8d49d38a2cf818bc47ba452a00f337f",
               "footer_reproof": {
                 "status": "approved",
@@ -1781,6 +1855,13 @@
                 "approved_sha256": "656e5d090c08b7ff6e1617ba11ff0746e7e32f93444f28874713914c54263633",
                 "reviewed_at": "2026-12-28",
                 "template_content_hash": "138e532adae9"
+              },
+              "current_body_and_footer_sha256": "17f58284ce59e1f56319b8c7881e77cce2c563a7ee7606ecb37ea7bd3b72e95e",
+              "final_article_approval": {
+                "approved_at": "2026-12-31",
+                "article_revision_sha256": "da464acb8027a488d58c8314582cd227e743ae387e248de4e09bf77f2ca1e25b",
+                "current_body_and_footer_sha256": "17f58284ce59e1f56319b8c7881e77cce2c563a7ee7606ecb37ea7bd3b72e95e",
+                "modified_site": "2026-12-30T19:49:35"
               }
             },
             "footer_source_evidence": {
@@ -1877,7 +1958,7 @@
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "a0f1669051112d0a5a0112ef48dff81cd39e42794775b24f1a8f2fd1063fb1a1",
+              "article_revision_sha256": "b8eaaf93ecc186f5b5a3f38d12a61bd11e5ebd3793552c3f589c993da0acf63f",
               "baseline_article_sha256": "546b1fd1f264f673a054f1e30af308361f3c7603b73df360ebceafead9e60463",
               "footer_reproof": {
                 "status": "approved",
@@ -1887,6 +1968,13 @@
                 "approved_sha256": "a0f1669051112d0a5a0112ef48dff81cd39e42794775b24f1a8f2fd1063fb1a1",
                 "reviewed_at": "2026-12-28",
                 "template_content_hash": "138e532adae9"
+              },
+              "current_body_and_footer_sha256": "21ccd0a1a82936f982808a12b488eb811c0a01552aed696d023cdf8792a38a5b",
+              "final_article_approval": {
+                "approved_at": "2026-12-31",
+                "article_revision_sha256": "b8eaaf93ecc186f5b5a3f38d12a61bd11e5ebd3793552c3f589c993da0acf63f",
+                "current_body_and_footer_sha256": "21ccd0a1a82936f982808a12b488eb811c0a01552aed696d023cdf8792a38a5b",
+                "modified_site": "2026-12-30T19:49:46"
               }
             },
             "footer_source_evidence": {
@@ -1928,7 +2016,7 @@
                 }
               ],
               "scope": "Footer-only reproof: Sources, Related Articles and References order and formatting; preserve historical approvals and publication state. Existing unrelated records retained.",
-              "article_revision_sha256": "05a99a5762528e2ebc103033c19444f5093ec8830c8a4656f4ba1143840947e1",
+              "article_revision_sha256": "8c019a0474bd718e16e5e6bfcb4e1f056041b6214b45ccd3ae7b05ea082c50b2",
               "baseline_article_sha256": "6c09165c31269cf6bfb500f80ae025c9286171cc754daab5bfd55508993aff58",
               "footer_reproof": {
                 "status": "approved",
@@ -1938,6 +2026,13 @@
                 "approved_sha256": "05a99a5762528e2ebc103033c19444f5093ec8830c8a4656f4ba1143840947e1",
                 "reviewed_at": "2026-12-28",
                 "template_content_hash": "138e532adae9"
+              },
+              "current_body_and_footer_sha256": "cb64b2a3aec99f41142c78775b8824ed4836a669c383be87cb7053058abe89a6",
+              "final_article_approval": {
+                "approved_at": "2026-12-31",
+                "article_revision_sha256": "8c019a0474bd718e16e5e6bfcb4e1f056041b6214b45ccd3ae7b05ea082c50b2",
+                "current_body_and_footer_sha256": "cb64b2a3aec99f41142c78775b8824ed4836a669c383be87cb7053058abe89a6",
+                "modified_site": "2026-12-30T19:50:05"
               }
             },
             "footer_source_evidence": {
@@ -2985,7 +3080,7 @@
           },
           {
             "id": 1938,
-            "modified": "2026-12-30T19:44:27",
+            "modified": "2026-12-31T09:20:59",
             "source_verification": {
               "SourceCommitSha": "885dfc577ba01420a431fd0c46ee465bc434a286",
               "VerifiedCommitSha": "885dfc577ba01420a431fd0c46ee465bc434a286",
@@ -3005,9 +3100,9 @@
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "8b9ee969ba793931ef9653db46c8eae936a40958576b7f11a7978cc0b74ac777",
+              "article_revision_sha256": "6b961e278b99d9d466ab70c26024a57241f5098a909be1c701cc8b2290b185f0",
               "baseline_article_sha256": "2283fff37be94f6a592c6d5fdd68339bc876d14f6e0162b2e3253b88eeaeb917",
-              "current_body_and_footer_sha256": "92f0585687263d8bb0448bc86f5125082c0ef8c1e0e38b57030bdd58f4f8f41d",
+              "current_body_and_footer_sha256": "898981cbbed98b4ee0d7ec97190735b3624e640a8d53bdc32d235e9a125043eb",
               "passages": [
                 {
                   "passage_id": "1938:0",
@@ -3208,6 +3303,11 @@
               ],
               "publication_status": "publish",
               "approval_note": "Owner approved revised article; historical proof hashes retained pending reconciliation."
+            },
+            "navigation_maintenance": {
+              "date": "2026-12-31",
+              "note": "Owner-directed rename to Melee Combat; same page ID and publication status. Breadcrumb and Ranged Attacks URL updated; no mechanics change. Existing pending editorial review retained.",
+              "link": "https://angbandos.skarstech.com/wiki-qa/game-reference/melee-combat/"
             }
           },
           {
@@ -3503,7 +3603,7 @@
           },
           {
             "id": 1940,
-            "modified": "2026-12-30T04:04:30",
+            "modified": "2026-12-31T09:22:31",
             "source_verification": {
               "SourceCommitSha": "27d089a0652f7131623f5e070adc52b14d926ea7",
               "VerifiedCommitSha": "27d089a0652f7131623f5e070adc52b14d926ea7",
@@ -3524,9 +3624,9 @@
             "passage_review": {
               "status": "superseded_by_final_approval",
               "baseline_article_approval": "unapproved",
-              "article_revision_sha256": "fdd3fa4a164273f1909a49ef3f78db9b704f711c764c0230184e77b4f5b94e2f",
+              "article_revision_sha256": "0e370b56e60889e10113dcb4456def13f785e033f529851058e141a1541da956",
               "baseline_article_sha256": "c6f244686396a2dba504d31f5c8451fe7003befc72042de5d34dddc8685d6cb7",
-              "current_body_and_footer_sha256": "15eeb8d9621728a07eb0d2531365df82329921d34304f7e7d94f028e8d451471",
+              "current_body_and_footer_sha256": "1c61f845ec41b36447591f4754afe0ae55fc3323609c195c7682395498399c96",
               "passages": [
                 {
                   "passage_id": "1940:0",
@@ -3642,6 +3742,11 @@
               ],
               "publication_status": "publish",
               "approved_at": "2026-12-30"
+            },
+            "navigation_maintenance": {
+              "date": "2026-12-31",
+              "note": "Owner-directed Melee Combat rename propagated to links. No change to publication or existing approval status.",
+              "link": "https://angbandos.skarstech.com/wiki-qa/game-reference/damage/"
             }
           },
           {
@@ -3795,7 +3900,7 @@
           },
           {
             "id": 1745,
-            "modified": "2026-12-30T19:41:34",
+            "modified": "2026-12-31T09:20:55",
             "source_verification": {
               "SourceCommitSha": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
               "VerifiedCommitSha": "c4ef2db534e05b71871bb5d1963f1f0e6e2ca341",
@@ -3814,11 +3919,11 @@
               "deployed_runtime_verified": false
             },
             "passage_review": {
-              "status": "pending",
+              "status": "approved",
               "baseline_article_approval": "unapproved",
               "article_revision_sha256": "7b51162ead0cd57826da498ffa3aa380ce1bcdd964d80ef056527c2dd85dc39e",
               "baseline_article_sha256": "fc20da6479d0a17303993bcf37fcea21cec808a5acdbfe69ee70a04052635edd",
-              "current_body_and_footer_sha256": "02d3c0b2f0d42d218aa40569bc85db249a2dce0f401a712b3650437bad38fa8e",
+              "current_body_and_footer_sha256": "eb3ab6762cbe50302fcffe7e4d3cdf44da4baf43c7ce64b4b280e96b7ebb835a",
               "passages": [
                 {
                   "passage_id": "1745:0",
@@ -3919,10 +4024,16 @@
                   "reviewed_at": null
                 }
               ],
-              "scope": "Owner-directed Ranged Attacks rename"
+              "scope": "Owner-directed Ranged Attacks rename",
+              "final_article_approval": {
+                "approved_at": "2026-12-31",
+                "article_revision_sha256": "7b51162ead0cd57826da498ffa3aa380ce1bcdd964d80ef056527c2dd85dc39e",
+                "current_body_and_footer_sha256": "eb3ab6762cbe50302fcffe7e4d3cdf44da4baf43c7ce64b4b280e96b7ebb835a",
+                "modified_site": "2026-12-31T09:20:55"
+              }
             },
             "auto_proof": {
-              "status": "awaiting_owner_approval",
+              "status": "approved",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
               "standards_revision": "6ba7c391add2550417554ce3518de653f2c30ce1",
               "saved_content_verified": true,
@@ -3933,7 +4044,7 @@
                 "Disarming",
                 "Doors"
               ],
-              "publication_status": "draft",
+              "publication_status": "publish",
               "mechanics_reviewed": true
             }
           },
@@ -4687,13 +4798,13 @@
           },
           {
             "id": 1678,
-            "modified": "2026-12-30T19:44:59",
+            "modified": "2026-12-31T09:21:13",
             "passage_review": {
               "status": "pending",
               "baseline_article_approval": "approved",
-              "article_revision_sha256": "0a29e1c20b9c70f3d307719add9cfcbc2012dd2973c102762d84e69234675294",
+              "article_revision_sha256": "24000d92b5e82010929d2c45194ba513f74118f3596f50403f0ec1d28ca872b0",
               "baseline_article_sha256": "e04c594b1c45c0e9331d1c09416ae5a89d2848bc1008ba36c198dc308fbf9581",
-              "current_body_and_footer_sha256": "37fb6ff88b3924d36910d6056f301f86ee394bbb46a1144a91b0dc72ddff2291",
+              "current_body_and_footer_sha256": "926ee8f245e4d9b60d1fd0ed78a74e703c44b739f05a8801afab8a9fc6018568",
               "passages": [
                 {
                   "passage_id": "1678:0",
@@ -4753,6 +4864,11 @@
                 }
               ],
               "scope": "Owner-directed navigation reorganization"
+            },
+            "navigation_maintenance": {
+              "date": "2026-12-31",
+              "note": "Owner-directed Melee Combat rename propagated to links and alphabetical TOC ordering. No change to publication or existing approval status.",
+              "link": "https://angbandos.skarstech.com/wiki-qa/game-reference/"
             }
           },
           {
@@ -5696,6 +5812,17 @@
               "lossless_rgba_verified": true,
               "date": "2026-12-30",
               "publication_status": "publish"
+            },
+            "passage_review": {
+              "status": "approved",
+              "article_revision_sha256": "e6dbdb74cdcaccd71de4e712e2b0a16e9ae6f237fafe1058b766bb504539f118",
+              "current_body_and_footer_sha256": "7a758bfd817706482f712c838f3e9ff90e65e29aaf775e57b9f27d436fa4425d",
+              "final_article_approval": {
+                "approved_at": "2026-12-31",
+                "article_revision_sha256": "e6dbdb74cdcaccd71de4e712e2b0a16e9ae6f237fafe1058b766bb504539f118",
+                "current_body_and_footer_sha256": "7a758bfd817706482f712c838f3e9ff90e65e29aaf775e57b9f27d436fa4425d",
+                "modified_site": "2026-12-30T19:49:39"
+              }
             }
           }
         ],
