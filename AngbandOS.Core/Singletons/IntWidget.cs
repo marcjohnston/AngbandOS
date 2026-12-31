@@ -12,6 +12,7 @@ internal sealed class IntWidget : Widget, IGetKey, IToJson, ISaveGameState
     {
         Key = gameConfiguration.GetKey;
         IntValueName = gameConfiguration.IntValueName;
+        ExceptionalNotationBindingKey = gameConfiguration.ExceptionalNotationBindingKey;
         Color = gameConfiguration.Color;
         X = gameConfiguration.X;
         Y = gameConfiguration.Y;
@@ -25,6 +26,8 @@ internal sealed class IntWidget : Widget, IGetKey, IToJson, ISaveGameState
     public string GetKey => Key;
 
     public string IntValueName { get; }
+    public string? ExceptionalNotationBindingKey { get; }
+    private ExceptionalNotation? Notation { get; set; }
     public IIntValue IntValue { get; private set; }
 
     /// <summary>
@@ -69,6 +72,7 @@ internal sealed class IntWidget : Widget, IGetKey, IToJson, ISaveGameState
         ChangeTrackers = Game.SingletonRepository.GetNullable<IChangeTracker>(ChangeTrackerNames);
         Justification = Game.SingletonRepository.GetFromEnum<Justification, JustificationsEnum>(JustificationEnumValue);
         IntValue = Game.SingletonRepository.Get<IIntValue>(IntValueName);
+        Notation = Game.SingletonRepository.GetNullable<ExceptionalNotation>(ExceptionalNotationBindingKey);
     }
     public void RestoreGame(RestoreGameState restoreGameState) { }
     public void InitializationComplete() { }
@@ -79,6 +83,7 @@ internal sealed class IntWidget : Widget, IGetKey, IToJson, ISaveGameState
         {
             Key = Key,
             IntValueName = IntValueName,
+            ExceptionalNotationBindingKey = ExceptionalNotationBindingKey,
             Color = Color,
             X = X,
             Y = Y,
@@ -94,7 +99,8 @@ internal sealed class IntWidget : Widget, IGetKey, IToJson, ISaveGameState
     /// </summary>
     protected override void Paint()
     {
-        string justifiedText = IntValue.GetIntValue.ToString();
+        int value = IntValue.GetIntValue;
+        string justifiedText = Notation?.Format(value) ?? value.ToString();
         justifiedText = Justification.Format(justifiedText, Width ?? justifiedText.Length);
         Game.Screen.Print(Color, justifiedText, Y, X);
     }

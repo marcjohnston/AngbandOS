@@ -19,7 +19,6 @@ internal sealed class AbilityScoreRules
     public int Minimum { get; }
     public int MaximumInnate { get; }
     public int MaximumEffective { get; }
-    public AbilityScoreFormatter Formatter { get; }
 
     public AbilityAdjustmentTable CharismaPriceAdjustment { get; }
     public AbilityAdjustmentTable ConHealthBonus { get; }
@@ -50,7 +49,6 @@ internal sealed class AbilityScoreRules
         MaximumEffective = config.MaximumEffectiveAbilityScore ?? int.MaxValue;
         if (Minimum < 0 || MaximumInnate < Minimum || MaximumEffective < Minimum)
             throw new ArgumentException("Ability limits must be nonnegative and each maximum must be at least the minimum.");
-        Formatter = new AbilityScoreFormatter(config);
 
         CharismaPriceAdjustment = new(config.CharismaPriceAdjustmentRanges, nameof(config.CharismaPriceAdjustmentRanges));
         ConHealthBonus = new(config.ConHealthBonusRanges, nameof(config.ConHealthBonusRanges));

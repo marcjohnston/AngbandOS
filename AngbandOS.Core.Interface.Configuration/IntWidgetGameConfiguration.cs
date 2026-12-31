@@ -23,6 +23,13 @@ public class IntWidgetGameConfiguration : NonCompositeSingletonGameConfiguration
         Description = "The name of the integer value property to bind to.")]
     public virtual string IntValueName { get; set; }
 
+    [ConfigurationProperty("string?",
+        Title = "Exceptional Notation",
+        LabelIfNullable = "Ordinary integer",
+        Description = "Optional notation applied before the widget justifies its integer value.")]
+    [ConfigurationForeignKey(nameof(GameConfiguration.ExceptionalNotations))]
+    public virtual string? ExceptionalNotationBindingKey { get; set; } = null;
+
     /// <summary>
     /// The color used to draw the widget's text.
     /// </summary>

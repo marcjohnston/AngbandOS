@@ -13,6 +13,16 @@ public static class IntWidgetsMetadata
             {
                 new PropertyMetadata()
                 {
+                    PropertyName = "ExceptionalNotationBindingKey",
+                    Type = "foreign-key",
+                    Title = "Exceptional Notation",
+                    LabelIfNullable = "Ordinary integer",
+                    Description = "Optional notation applied before the widget justifies its integer value.",
+                    ForeignCollectionName = "ExceptionalNotations",
+                    Inline = false,
+                },
+                new PropertyMetadata()
+                {
                     PropertyName = "IntValueName",
                     Type = "string",
                     Title = "Integer Value Name",

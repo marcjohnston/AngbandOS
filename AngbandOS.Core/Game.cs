@@ -9,6 +9,14 @@ namespace AngbandOS.Core;
 internal class Game : ISaveGameState
 {
     public AbilityScoreRules AbilityScores { get; }
+    private ExceptionalNotation? AbilityNotation { get; }
+
+    // The character sheet and sidebar each reserve six columns for a score.
+    public string FormatAbilityScore(int value)
+    {
+        string text = AbilityNotation?.Format(value) ?? value.ToString();
+        return text.Length <= 6 ? text.PadLeft(6) : "******";
+    }
 
     #region WIP State Data
     public int SkillMelee;
@@ -643,6 +651,7 @@ internal class Game : ISaveGameState
         GameTickEvents = SingletonRepository.GetNullable<IScript>(gameConfiguration.GameTickEventBindingKeys);
 
         // Game Configuration Settings
+        AbilityNotation = SingletonRepository.GetNullable<ExceptionalNotation>(gameConfiguration.AbilityExceptionalNotationBindingKey);
         RequiredExperiencePerLevel = gameConfiguration.RequiredExperiencePerLevel;
         ExtractEnergy = gameConfiguration.ExtractEnergy;
         BlowsTable = gameConfiguration.BlowsTable;

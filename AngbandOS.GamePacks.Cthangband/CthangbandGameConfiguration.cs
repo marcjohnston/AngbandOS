@@ -57,6 +57,8 @@ public class CthangbandGameConfiguration : GameConfiguration
     };
 
 
+    public override string? AbilityExceptionalNotationBindingKey => nameof(BasicExceptionalNotation);
+
     public override string? DungeonViewBindingKey => nameof(DungeonView);
 
     public override string[]? GoldFactoriesBindingKeys => new string[]

@@ -142,6 +142,7 @@ public class GameConfiguration
         gameConfiguration.ExperienceLearnedKnowledges = LoadFromAssembly<ExperienceLearnedKnowledgeGameConfiguration>(assembly);
         gameConfiguration.GameCommands = LoadFromAssembly<GameCommandGameConfiguration>(assembly);
         gameConfiguration.GameMessageWidgets = LoadFromAssembly<GameMessageWidgetGameConfiguration>(assembly);
+        gameConfiguration.ExceptionalNotations = LoadFromAssembly<ExceptionalNotationGameConfiguration>(assembly);
         gameConfiguration.Genders = LoadFromAssembly<GenderGameConfiguration>(assembly);
         gameConfiguration.Gods = LoadFromAssembly<GodGameConfiguration>(assembly);
         gameConfiguration.HelpGroups = LoadFromAssembly<HelpGroupGameConfiguration>(assembly);
@@ -639,6 +640,13 @@ public class GameConfiguration
     public virtual RaceGenderGameConfiguration[]? RaceGenders { get; set; } = null;
 
     [ConfigurationCollection(
+        "ExceptionalNotations",
+        Title = "Exceptional Notations",
+        Summary = "Reusable formats for scaled integer values.",
+        EntityNounTitle = "Exceptional Notation")]
+    public virtual ExceptionalNotationGameConfiguration[]? ExceptionalNotations { get; set; } = null;
+
+    [ConfigurationCollection(
         "Genders",
         Title = "Genders",
         Summary = "Collection of gender configurations.",
@@ -1037,35 +1045,12 @@ public class GameConfiguration
         Description = "Optional cap after applying all bonuses, in tenths of a point.")]
     public virtual int? MaximumEffectiveAbilityScore { get; set; } = null;
 
-    [ConfigurationProperty("int",
-        Title = "Exceptional Notation Threshold",
-        Description = "Whole score at which the exceptional suffix starts.")]
-    public virtual int ExceptionalNotationThreshold { get; set; } = 18;
-
-    [ConfigurationProperty("string",
-        Title = "Exceptional Notation Separator",
-        Description = "Separator before the suffix. An empty string selects the compact whole-score display.")]
-    public virtual string ExceptionalNotationSeparator { get; set; } = "/";
-
-    [ConfigurationProperty("int",
-        Title = "Exceptional Notation Minimum Digits",
-        Description = "Minimum number of digits in the exceptional suffix.")]
-    public virtual int ExceptionalNotationMinimumDigits { get; set; } = 2;
-
-    [ConfigurationProperty("int",
-        Title = "Exceptional Notation Maximum Suffix",
-        Description = "Largest suffix displayed before switching to overflow notation.")]
-    public virtual int ExceptionalNotationMaximumSuffix { get; set; } = 220;
-
-    [ConfigurationProperty("bool",
-        Title = "Exceptional Notation At Threshold",
-        Description = "Display a zero suffix at the threshold.")]
-    public virtual bool ExceptionalNotationAtThreshold { get; set; } = false;
-
-    [ConfigurationProperty("string",
-        Title = "Exceptional Notation Overflow",
-        Description = "Text for scores beyond the largest displayed suffix.")]
-    public virtual string ExceptionalNotationOverflow { get; set; } = "18/***";
+    [ConfigurationProperty("string?",
+        Title = "Ability Exceptional Notation",
+        LabelIfNullable = "Ordinary integer",
+        Description = "Notation used to display linear ability scores.")]
+    [ConfigurationForeignKey(nameof(GameConfiguration.ExceptionalNotations))]
+    public virtual string? AbilityExceptionalNotationBindingKey { get; set; } = null;
 
     [ConfigurationProperty("int[][]",
         Title = "Charisma Price Adjustment Ranges",

@@ -824,6 +824,18 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
+                    PropertyName = "ExceptionalNotations",
+                    Type = "collection",
+                    Title = "Exceptional Notations",
+                    Description = "Reusable formats for scaled integer values.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Exceptional Notation",
+                    ForeignCollectionName = "ExceptionalNotations",
+                    AssociatedProperties = ExceptionalNotationsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
                     PropertyName = "Genders",
                     Type = "collection",
                     Title = "Genders",
@@ -1467,45 +1479,13 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "ExceptionalNotationThreshold",
-                    Type = "integer",
-                    Title = "Exceptional Notation Threshold",
-                    Description = "Whole score at which the exceptional suffix starts.",
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "ExceptionalNotationSeparator",
-                    Type = "string",
-                    Title = "Exceptional Notation Separator",
-                    Description = "Separator before the suffix. An empty string selects the compact whole-score display.",
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "ExceptionalNotationMinimumDigits",
-                    Type = "integer",
-                    Title = "Exceptional Notation Minimum Digits",
-                    Description = "Minimum number of digits in the exceptional suffix.",
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "ExceptionalNotationMaximumSuffix",
-                    Type = "integer",
-                    Title = "Exceptional Notation Maximum Suffix",
-                    Description = "Largest suffix displayed before switching to overflow notation.",
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "ExceptionalNotationAtThreshold",
-                    Type = "boolean",
-                    Title = "Exceptional Notation At Threshold",
-                    Description = "Display a zero suffix at the threshold.",
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "ExceptionalNotationOverflow",
-                    Type = "string",
-                    Title = "Exceptional Notation Overflow",
-                    Description = "Text for scores beyond the largest displayed suffix.",
+                    PropertyName = "AbilityExceptionalNotationBindingKey",
+                    Type = "foreign-key",
+                    Title = "Ability Exceptional Notation",
+                    LabelIfNullable = "Ordinary integer",
+                    Description = "Notation used to display linear ability scores.",
+                    ForeignCollectionName = "ExceptionalNotations",
+                    Inline = false,
                 },
                 new PropertyMetadata()
                 {

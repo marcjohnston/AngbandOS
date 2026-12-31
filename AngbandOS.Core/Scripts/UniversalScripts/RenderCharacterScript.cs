@@ -116,7 +116,7 @@ internal class RenderCharacterScript : UniversalScript
             {
                 Game.Screen.Print(ColorEnum.Blue, ability.Name.ToLower(), 14 + i, 1);
                 int value = ability.Adjusted;
-                buf = Game.AbilityScores.Formatter.Format(value);
+                buf = Game.FormatAbilityScore(value);
                 Game.Screen.Print(ColorEnum.Grey, buf, 14 + i, 6);
                 buf = AbilitySummary(ability);
                 Game.Screen.Print(ColorEnum.Grey, buf, i + 14, 13);
@@ -124,7 +124,7 @@ internal class RenderCharacterScript : UniversalScript
             else
             {
                 Game.Screen.Print(ColorEnum.Blue, ability.Name, 14 + i, 1);
-                buf = Game.AbilityScores.Formatter.Format(ability.Adjusted);
+                buf = Game.FormatAbilityScore(ability.Adjusted);
                 Game.Screen.Print(ColorEnum.Green, buf, 14 + i, 6);
                 buf = AbilitySummary(ability);
                 Game.Screen.Print(ColorEnum.Green, buf, i + 14, 13);
@@ -175,14 +175,14 @@ internal class RenderCharacterScript : UniversalScript
     {
         // Print each of the scores and bonuses
         Game.Screen.Print(ColorEnum.Blue, ability.Name, y, x);
-        Game.Screen.Print(ColorEnum.Purple, Game.AbilityScores.Formatter.Format(ability.InnateMax), y, x + 4);
+        Game.Screen.Print(ColorEnum.Purple, Game.FormatAbilityScore(ability.InnateMax), y, x + 4);
         Game.Screen.Print(ColorEnum.Brown, raceBonus.ToString("+0;-0;+0").PadLeft(3), y, x + 13);
         Game.Screen.Print(ColorEnum.Brown, characterClassBonus.ToString("+0;-0;+0").PadLeft(3), y, x + 19);
         Game.Screen.Print(ColorEnum.Brown, equipmentBonus.ToString("+0;-0;+0").PadLeft(3), y, x + 24);
-        Game.Screen.Print(ColorEnum.Green, Game.AbilityScores.Formatter.Format(ability.AdjustedMax), y, x + 27);
+        Game.Screen.Print(ColorEnum.Green, Game.FormatAbilityScore(ability.AdjustedMax), y, x + 27);
         if (ability.Adjusted < ability.AdjustedMax)
         {
-            Game.Screen.Print(ColorEnum.Red, Game.AbilityScores.Formatter.Format(ability.Adjusted), y, x + 35);
+            Game.Screen.Print(ColorEnum.Red, Game.FormatAbilityScore(ability.Adjusted), y, x + 35);
         }
     }
 
@@ -513,16 +513,16 @@ internal class RenderCharacterScript : UniversalScript
             {
                 Game.Screen.Print(ColorEnum.Blue, ability.Name.ToLower(), 2 + i, 61);
                 int value = ability.Adjusted;
-                buf = Game.AbilityScores.Formatter.Format(value);
+                buf = Game.FormatAbilityScore(value);
                 Game.Screen.Print(ColorEnum.Red, buf, 2 + i, 66);
                 value = ability.AdjustedMax;
-                buf = Game.AbilityScores.Formatter.Format(value);
+                buf = Game.FormatAbilityScore(value);
                 Game.Screen.Print(ColorEnum.Green, buf, 2 + i, 73);
             }
             else
             {
                 Game.Screen.Print(ColorEnum.Blue, ability.Name, 2 + i, 61);
-                buf = Game.AbilityScores.Formatter.Format(ability.Adjusted);
+                buf = Game.FormatAbilityScore(ability.Adjusted);
                 Game.Screen.Print(ColorEnum.Green, buf, 2 + i, 66);
             }
             i++;

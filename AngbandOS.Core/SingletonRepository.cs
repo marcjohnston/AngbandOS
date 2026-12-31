@@ -28,6 +28,9 @@ internal sealed class SingletonRepository : ISaveGameState
         // Attributes must be serialized first as some of the singletons will require them.
         foreach (IGetKey singleton in _allSingletonsList)
         {
+            if (singleton is ExceptionalNotation)
+                continue;
+
             string key = singleton.GetKey;
             if (key == "MetallicRedCentipedeMonsterRace")
             {
@@ -389,6 +392,8 @@ internal sealed class SingletonRepository : ISaveGameState
         LoadFromConfiguration<ExperienceLearnedKnowledge, ExperienceLearnedKnowledgeGameConfiguration>(gameConfiguration.ExperienceLearnedKnowledges, restoreGameState);
         LoadFromConfiguration<GameCommand, GameCommandGameConfiguration>(gameConfiguration.GameCommands, restoreGameState);
         LoadFromConfiguration<GameMessageWidget, GameMessageWidgetGameConfiguration>(gameConfiguration.GameMessageWidgets, restoreGameState);
+        // Formats are rebuilt from configuration on every load. Older saves have no IDs for them.
+        LoadFromConfiguration<ExceptionalNotation, ExceptionalNotationGameConfiguration>(gameConfiguration.ExceptionalNotations, null);
         LoadFromConfiguration<Gender, GenderGameConfiguration>(gameConfiguration.Genders, restoreGameState);
         LoadFromConfiguration<God, GodGameConfiguration>(gameConfiguration.Gods, restoreGameState);
         LoadFromConfiguration<HelpGroup, HelpGroupGameConfiguration>(gameConfiguration.HelpGroups, restoreGameState);
@@ -475,6 +480,9 @@ internal sealed class SingletonRepository : ISaveGameState
             // Bind all of the singletons now.
             foreach (IGetKey singleton in _allSingletonsList)
             {
+                if (singleton is ExceptionalNotation)
+                    continue;
+
                 // Retrieve the restore game state, if we are restoring; otherwise, we will have null as the restore game state--which is still passed to the singleton Bind method.
                 RestoreGameState singletonRestoreGameState = restoreGameState.GetByKey(singleton.GetKey);
                 if (singletonRestoreGameState.GameStateBag is ReferenceGameStateBag referenceGameStateBag)
