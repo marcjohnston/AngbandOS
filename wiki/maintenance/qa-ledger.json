@@ -5850,6 +5850,26 @@
               ],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true"
             }
+          },
+          {
+            "id": 2050,
+            "modified": "2026-12-31T12:02:58",
+            "featured_media": 10781,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": false
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "d8c3d8ec1f6813848a6be1558f6169f098e8b557",
+              "pending": [
+                "mobile rendering",
+                "source and verification metadata",
+                "command binding verification"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2050&preview=true"
+            }
           }
         ],
         "superseded_articles": [
@@ -8078,6 +8098,25 @@
                 "final editorial validation"
               ],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1801&preview=true"
+            }
+          },
+          {
+            "id": 4061,
+            "modified": "2026-12-31T12:05:13",
+            "featured_media": 4202,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": false,
+              "mobile_verified": false
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "d8c3d8ec1f6813848a6be1558f6169f098e8b557",
+              "pending": [
+                "mobile rendering",
+                "catalog-detail omits caption, navigation and shared fields. Body sources retained pending template correction."
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4061&preview=true"
             }
           }
         ]
