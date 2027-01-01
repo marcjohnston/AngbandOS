@@ -6393,6 +6393,26 @@
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1989&preview=true",
               "mobile_review": "WordPress Customizer 320 × 480, authenticated draft. Image loaded, no horizontal overflow, navigation and sources rendered."
             }
+          },
+          {
+            "id": 2019,
+            "modified": "2027-01-01T13:02:56",
+            "featured_media": 10847,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "8fbb6ce7a815ba0c296345f051f1c6265485ba49",
+              "source_evidence": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+              "pending": [
+                "source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2019&preview=true",
+              "mobile_review": "Authenticated WordPress Customizer 320 × 480. No overflow, four square callout icons, caption and shared footer verified."
+            }
           }
         ],
         "superseded_articles": [
