@@ -1037,7 +1037,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int",
         Title = "Maximum Innate Ability Score",
-        Description = "Upper bound for natural advancement, in tenths of a point.")]
+        Description = "Upper bound for natural advancement, in tenths of a point.  This value prevents permanent increases reaching 18/220 without equipment unless the gamepack independently restricts those increases.")]
     public virtual int MaximumInnateAbilityScore { get; set; } = 280;
 
     [ConfigurationProperty("int?",
