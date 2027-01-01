@@ -391,6 +391,7 @@ internal sealed class SingletonRepository : ISaveGameState
         LoadFromConfiguration<GameMessageWidget, GameMessageWidgetGameConfiguration>(gameConfiguration.GameMessageWidgets, restoreGameState);
         // Formats are rebuilt from configuration on every load. Older saves have no IDs for them.
         LoadFromConfiguration<ExceptionalNotation, ExceptionalNotationGameConfiguration>(gameConfiguration.ExceptionalNotations, null);
+        LoadFromConfiguration<WeightedAdjustment, WeightedAdjustmentGameConfiguration>(gameConfiguration.WeightedAdjustments, restoreGameState);
         LoadFromConfiguration<Gender, GenderGameConfiguration>(gameConfiguration.Genders, restoreGameState);
         LoadFromConfiguration<God, GodGameConfiguration>(gameConfiguration.Gods, restoreGameState);
         LoadFromConfiguration<HelpGroup, HelpGroupGameConfiguration>(gameConfiguration.HelpGroups, restoreGameState);
@@ -460,6 +461,18 @@ internal sealed class SingletonRepository : ISaveGameState
         // Register the unique sequential indexes.  These are the singletons that will be indexed by their index property.  These require an additional registration.
         RegisterUniqueSequentialIndex<Attribute>();
         RegisterUniqueSequentialIndex<MonsterRace>();
+
+        var unboundAbilities = new HashSet<Ability>(Get<Ability>());
+        foreach (var binding in gameConfiguration.AbilityAdjustmentBindings)
+        {
+            Ability ability = Get<Ability>(binding.AbilityBindingKey);
+            if (!unboundAbilities.Remove(ability))
+                throw new ArgumentException($"Duplicate adjustment bindings for {ability.GetKey}.");
+            ability.BindAdjustments(Get<WeightedAdjustment>(binding.IncreaseBindingKey),
+                Get<WeightedAdjustment>(binding.DecreaseBindingKey));
+        }
+        if (unboundAbilities.Count != 0)
+            throw new ArgumentException($"Missing adjustment bindings for {string.Join(", ", unboundAbilities.Select(a => a.GetKey))}.");
 
         #region Binding Phase
         // Bind all of the singletons now.

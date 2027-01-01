@@ -8,13 +8,50 @@ namespace AngbandOS.Core;
 
 internal class Game : ISaveGameState
 {
-    public AbilityScoreRules AbilityScores { get; }
+    #region Ability scores
+    public const int AbilityScoreStep = 10;
+    public int MinimumAbilityScore { get; }
+    public int MaximumInnateAbilityScore { get; }
+    public int MaximumAbilityScore { get; }
+
+    public AdjustmentTable AbilityCheckPowerTable { get; }
+    public AdjustmentTable CharismaPriceAdjustmentTable { get; }
+    public AdjustmentTable ConHealthBonusTable { get; }
+    public AdjustmentTable ConRecoverySpeedTable { get; }
+    public AdjustmentTable DexArmorClassBonusTable { get; }
+    public AdjustmentTable DexAttackBonusTable { get; }
+    public AdjustmentTable DexAttackSpeedComponentTable { get; }
+    public AdjustmentTable DexDisarmBonusTable { get; }
+    public AdjustmentTable DexTheftAvoidanceTable { get; }
+    public AdjustmentTable HalfSpellsPerLevelTable { get; }
+    public AdjustmentTable IntDisarmBonusTable { get; }
+    public AdjustmentTable IntUseDeviceBonusTable { get; }
+    public AdjustmentTable ManaBonusTable { get; }
+    public AdjustmentTable SpellFailureReductionTable { get; }
+    public AdjustmentTable SpellMinFailChanceTable { get; }
+    public AdjustmentTable StrAttackBonusTable { get; }
+    public AdjustmentTable StrAttackSpeedComponentTable { get; }
+    public AdjustmentTable StrCarryingCapacityTable { get; }
+    public AdjustmentTable StrDamageBonusTable { get; }
+    public AdjustmentTable StrDiggingBonusTable { get; }
+    public AdjustmentTable StrMaxWeaponWeightTable { get; }
+    public AdjustmentTable WisSavingThrowBonusTable { get; }
+
+    // Sum all contributions before clamping so equipment order cannot affect the result.
+    public int ApplyAbilityBonus(int innate, int wholePoints) =>
+        ClampAbilityScore(innate + (long)wholePoints * AbilityScoreStep);
+
+    public int ClampAbilityScore(long score) => (int)Math.Clamp(score, (long)MinimumAbilityScore, MaximumAbilityScore);
+
+    public int ClampInnateAbilityScore(long score) => (int)Math.Clamp(score, (long)MinimumAbilityScore, MaximumInnateAbilityScore);
+    #endregion
+
     private ExceptionalNotation ScoreNotation { get; }
 
     // The character sheet and sidebar each reserve six columns for a score.
     public string FormatAbilityScore(int value)
     {
-        string text = ScoreNotation.Format(value, AbilityScoreRules.Step);
+        string text = ScoreNotation.Format(value, AbilityScoreStep);
         return text.Length <= 6 ? text.PadLeft(6) : "******";
     }
 
@@ -454,7 +491,35 @@ internal class Game : ISaveGameState
         }
 
         // Restoration and singleton binding both need the score rules.
-        AbilityScores = new AbilityScoreRules(gameConfiguration);
+        MinimumAbilityScore = gameConfiguration.MinimumAbilityScore;
+        MaximumInnateAbilityScore = gameConfiguration.MaximumInnateAbilityScore;
+        MaximumAbilityScore = gameConfiguration.MaximumAbilityScore;
+        if (MinimumAbilityScore < 0 || MaximumInnateAbilityScore < MinimumAbilityScore || MaximumAbilityScore < MaximumInnateAbilityScore)
+            throw new ArgumentException("Ability limits must satisfy 0 <= minimum <= innate maximum <= maximum.");
+
+        AbilityCheckPowerTable = new(gameConfiguration.AbilityCheckPowerRanges, nameof(gameConfiguration.AbilityCheckPowerRanges));
+        CharismaPriceAdjustmentTable = new(gameConfiguration.CharismaPriceAdjustmentRanges, nameof(gameConfiguration.CharismaPriceAdjustmentRanges));
+        ConHealthBonusTable = new(gameConfiguration.ConHealthBonusRanges, nameof(gameConfiguration.ConHealthBonusRanges));
+        ConRecoverySpeedTable = new(gameConfiguration.ConRecoverySpeedRanges, nameof(gameConfiguration.ConRecoverySpeedRanges));
+        DexArmorClassBonusTable = new(gameConfiguration.DexArmorClassBonusRanges, nameof(gameConfiguration.DexArmorClassBonusRanges));
+        DexAttackBonusTable = new(gameConfiguration.DexAttackBonusRanges, nameof(gameConfiguration.DexAttackBonusRanges));
+        DexAttackSpeedComponentTable = new(gameConfiguration.DexAttackSpeedComponentRanges, nameof(gameConfiguration.DexAttackSpeedComponentRanges));
+        DexDisarmBonusTable = new(gameConfiguration.DexDisarmBonusRanges, nameof(gameConfiguration.DexDisarmBonusRanges));
+        DexTheftAvoidanceTable = new(gameConfiguration.DexTheftAvoidanceRanges, nameof(gameConfiguration.DexTheftAvoidanceRanges));
+        HalfSpellsPerLevelTable = new(gameConfiguration.HalfSpellsPerLevelRanges, nameof(gameConfiguration.HalfSpellsPerLevelRanges));
+        IntDisarmBonusTable = new(gameConfiguration.IntDisarmBonusRanges, nameof(gameConfiguration.IntDisarmBonusRanges));
+        IntUseDeviceBonusTable = new(gameConfiguration.IntUseDeviceBonusRanges, nameof(gameConfiguration.IntUseDeviceBonusRanges));
+        ManaBonusTable = new(gameConfiguration.ManaBonusRanges, nameof(gameConfiguration.ManaBonusRanges));
+        SpellFailureReductionTable = new(gameConfiguration.SpellFailureReductionRanges, nameof(gameConfiguration.SpellFailureReductionRanges));
+        SpellMinFailChanceTable = new(gameConfiguration.SpellMinFailChanceRanges, nameof(gameConfiguration.SpellMinFailChanceRanges));
+        StrAttackBonusTable = new(gameConfiguration.StrAttackBonusRanges, nameof(gameConfiguration.StrAttackBonusRanges));
+        StrAttackSpeedComponentTable = new(gameConfiguration.StrAttackSpeedComponentRanges, nameof(gameConfiguration.StrAttackSpeedComponentRanges));
+        StrCarryingCapacityTable = new(gameConfiguration.StrCarryingCapacityRanges, nameof(gameConfiguration.StrCarryingCapacityRanges));
+        StrDamageBonusTable = new(gameConfiguration.StrDamageBonusRanges, nameof(gameConfiguration.StrDamageBonusRanges));
+        StrDiggingBonusTable = new(gameConfiguration.StrDiggingBonusRanges, nameof(gameConfiguration.StrDiggingBonusRanges));
+        StrMaxWeaponWeightTable = new(gameConfiguration.StrMaxWeaponWeightRanges, nameof(gameConfiguration.StrMaxWeaponWeightRanges));
+        WisSavingThrowBonusTable = new(gameConfiguration.WisSavingThrowBonusRanges, nameof(gameConfiguration.WisSavingThrowBonusRanges));
+
         // The character sheet and sidebar use a fixed format until they become configurable views.
         ScoreNotation = new ExceptionalNotation(this, new ExceptionalNotationGameConfiguration
         {
@@ -1810,7 +1875,7 @@ internal class Game : ISaveGameState
 
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.Random), _mainSequence);
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetDifficulty), () => Difficulty); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => AbilityScoreRules.ToClassic(charismaAbility.Adjusted)); // Provide a function to retrieve the current charisma.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => AbilityCheckPowerTable[charismaAbility.Adjusted]); // Provide a function to retrieve the current charisma.
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetHealth), () => Health.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetExperienceLevel), () => ExperienceLevel.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
     }
@@ -3509,13 +3574,13 @@ internal class Game : ISaveGameState
 
         foreach (Ability ability in SingletonRepository.Get<Ability>())
         {
-            int top = AbilityScores.ApplyBonus(ability.InnateMax, ability.Bonus);
+            int top = ApplyAbilityBonus(ability.InnateMax, ability.Bonus);
             if (ability.AdjustedMax != top)
             {
                 ability.AdjustedMax = top;
                 SingletonRepository.Get<FlaggedAction>(nameof(RedrawStatsFlaggedAction)).Set();
             }
-            int use = AbilityScores.ApplyBonus(ability.Innate, ability.Bonus);
+            int use = ApplyAbilityBonus(ability.Innate, ability.Bonus);
             if (ability.Adjusted != use)
             {
                 ability.Adjusted = use;
@@ -7878,7 +7943,7 @@ internal class Game : ISaveGameState
         }
 
         // Check to see if we were successful
-        if (DieRoll(AbilityScoreRules.ToClassic(useStat.Innate)) >= (difficulty / 2) + DieRoll(difficulty / 2))
+        if (DieRoll(AbilityCheckPowerTable[useStat.Innate]) >= (difficulty / 2) + DieRoll(difficulty / 2))
         {
             return true;
         }
@@ -10772,22 +10837,22 @@ internal class Game : ISaveGameState
         int gold = (SocialClass * 6) + DieRoll(100) + 300;
         foreach (Ability ability in SingletonRepository.Get<Ability>())
         {
-            int score = AbilityScoreRules.ToClassic(ability.Adjusted);
-            if (score >= 18 + 50)
+            int score = ability.Adjusted;
+            if (score >= 230)
             {
                 gold -= 300;
             }
-            else if (score >= 18 + 20)
+            else if (score >= 200)
             {
                 gold -= 200;
             }
-            else if (score > 18)
+            else if (score > 180)
             {
                 gold -= 150;
             }
             else
             {
-                gold -= (score - 8) * 10;
+                gold -= ((score + AbilityScoreStep - 1) / AbilityScoreStep - 8) * 10;
             }
         }
         if (gold < 100)
@@ -12605,12 +12670,12 @@ internal class Game : ISaveGameState
 
     public bool DecreaseAbilityScore(Ability stat, int amount, bool permanent)
     {
-        int current = DrainScore(stat.Innate, amount);
+        int current = DrainScore(stat, stat.Innate, amount);
         int maximum = stat.InnateMax;
         if (permanent)
         {
             // Roll both losses even if equal scores will be kept together. This preserves replay order.
-            maximum = DrainScore(maximum, amount);
+            maximum = DrainScore(stat, maximum, amount);
             if (stat.Innate == stat.InnateMax || maximum < current)
                 maximum = current;
         }
@@ -12623,25 +12688,13 @@ internal class Game : ISaveGameState
         return true;
     }
 
-    private int DrainScore(int score, int amount)
+    private int DrainScore(Ability ability, int score, int severity)
     {
-        if (score <= AbilityScores.Minimum)
+        if (score <= MinimumAbilityScore)
             return score;
 
-        const int threshold = AbilityScoreRules.ClassicThresholdLinear;
-        if (score <= threshold)
-        {
-            int points = amount > 90 ? 4 : amount > 50 ? 3 : amount > 20 ? 2 : 1;
-            return Math.Max(AbilityScores.Minimum, score - points * AbilityScoreRules.Step);
-        }
-
-        // Above the threshold the original drain roll already uses individual tenths.
-        int die = ((score - threshold) / 2 + 1) / 2 + 1;
-        int loss = Math.Max((DieRoll(die) + die) * amount / 100, amount / 2);
-        int reduced = score - loss;
-        if (reduced < threshold)
-            reduced = amount <= 20 ? threshold : threshold - AbilityScoreRules.Step;
-        return Math.Max(AbilityScores.Minimum, reduced);
+        int change = ability.DecreaseWeightedAdjustment.GetAdjustment(score, severity);
+        return ClampInnateAbilityScore((long)score + change);
     }
 
     public void GainExperience(int amount)
@@ -13126,30 +13179,15 @@ internal class Game : ISaveGameState
 
     private bool IncreaseAbilityScore(Ability which)
     {
-        int score = which.Innate;
-        int limit = AbilityScores.MaximumInnate;
-        if (score >= limit)
+        if (which.Innate >= MaximumInnateAbilityScore)
             return false;
 
-        const int threshold = AbilityScoreRules.ClassicThresholdLinear;
-        if (score < threshold)
-        {
-            int points = RandomLessThan(100) < 75 ? 1 : 2;
-            // The second point of a 17 -> 18/01 roll is one exceptional unit.
-            int next = score + points * AbilityScoreRules.Step;
-            score = next > threshold ? threshold + (next - threshold) / AbilityScoreRules.Step : next;
-        }
-        else if (score < limit - 2)
-        {
-            int gain = Math.Max(1, ((limit - score) / 2 + 3) / 2);
-            score = (int)Math.Min(limit - 1L, (long)score + DieRoll(gain) + gain / 2);
-        }
-        else
-        {
-            score++;
-        }
+        int change = which.IncreaseWeightedAdjustment.GetAdjustment(which.Innate);
+        int score = ClampInnateAbilityScore((long)which.Innate + change);
+        if (score == which.Innate)
+            return false;
 
-        which.Innate = AbilityScores.ClampInnate(score);
+        which.Innate = score;
         which.InnateMax = Math.Max(which.InnateMax, which.Innate);
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
         return true;

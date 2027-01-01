@@ -100,7 +100,7 @@ internal sealed class IntWidget : Widget, IGetKey, IToJson, ISaveGameState
     protected override void Paint()
     {
         int value = IntValue.GetIntValue;
-        string justifiedText = Notation?.Format(value, AbilityScoreRules.Step) ?? value.ToString();
+        string justifiedText = Notation?.Format(value, global::AngbandOS.Core.Game.AbilityScoreStep) ?? value.ToString();
         justifiedText = Justification.Format(justifiedText, Width ?? justifiedText.Length);
         Game.Screen.Print(Color, justifiedText, Y, X);
     }

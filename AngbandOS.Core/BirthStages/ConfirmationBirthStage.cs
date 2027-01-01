@@ -12,14 +12,14 @@ internal class ConfirmationBirthStage : BirthStage
 
     private void AdjustAbility(Ability ability, int bonus)
     {
-        ability.Adjusted = Game.AbilityScores.ApplyBonus(ability.InnateMax, bonus);
+        ability.Adjusted = Game.ApplyAbilityBonus(ability.InnateMax, bonus);
     }
     private void GetStats()
     {
         InnateTotals innateTotals = Game.GetInnateTotals(Game.CharacterClass, Game.Race);
 
-        int primeMinimum = Math.Min(14 * AbilityScoreRules.Step, Game.AbilityScores.MaximumInnate);
-        if (!innateTotals.MaxInnates.Any(value => Game.AbilityScores.ClampInnate(AbilityScoreRules.FromClassic(value)) >= primeMinimum))
+        int primeMinimum = Math.Min(14 * global::AngbandOS.Core.Game.AbilityScoreStep, Game.MaximumInnateAbilityScore);
+        if (!innateTotals.MaxInnates.Any(value => Game.ClampInnateAbilityScore(value) >= primeMinimum))
             throw new InvalidOperationException("The birth scores cannot satisfy the prime ability minimum.");
 
         while (true)
@@ -31,7 +31,7 @@ internal class ConfirmationBirthStage : BirthStage
                 int maxIndex = Game.RandomLessThan(maxList.Count); // Choose a random max from the maxList
                 int max = maxList[maxIndex];
                 maxList.RemoveAt(maxIndex);
-                ability.InnateMax = Game.AbilityScores.ClampInnate(AbilityScoreRules.FromClassic(max));
+                ability.InnateMax = Game.ClampInnateAbilityScore(max);
 
                 // Assign the current innate value to the max value.
                 ability.Innate = ability.InnateMax;

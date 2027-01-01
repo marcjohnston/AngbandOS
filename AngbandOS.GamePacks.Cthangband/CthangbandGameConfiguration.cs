@@ -8,6 +8,17 @@ namespace AngbandOS.GamePacks.Cthangband;
 
 public class CthangbandGameConfiguration : GameConfiguration
 {
+    public override (string AbilityBindingKey, string IncreaseBindingKey, string DecreaseBindingKey)[] AbilityAdjustmentBindings =>
+        new (string, string, string)[]
+        {
+            (nameof(AbilitiesEnum.CharismaAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
+            (nameof(AbilitiesEnum.ConstitutionAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
+            (nameof(AbilitiesEnum.DexterityAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
+            (nameof(AbilitiesEnum.IntelligenceAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
+            (nameof(AbilitiesEnum.StrengthAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
+            (nameof(AbilitiesEnum.WisdomAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
+        };
+
     public override int[] RequiredExperiencePerLevel => new int[] 
     {
         10, 25, 45, 70, 100, 140, 200, 280, 380, 500, 650, 850, 1100, 1400, 1800, 2300, 2900, 3600, 4400, 5400,

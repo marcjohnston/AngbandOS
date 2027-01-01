@@ -836,6 +836,51 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
+                    PropertyName = "WeightedAdjustments",
+                    Type = "collection",
+                    Title = "Weighted Adjustments",
+                    Description = "Reusable signed changes selected by value, severity and weight.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Weighted Adjustment",
+                    ForeignCollectionName = "WeightedAdjustments",
+                    AssociatedProperties = WeightedAdjustmentsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "AbilityAdjustmentBindings",
+                    Type = "tuples",
+                    Title = "Ability Adjustment Bindings",
+                    Description = "Assign one increase and one decrease to each ability by key. Both return signed changes in linear units.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "foreign-key",
+                            Title = "Increase",
+                            ForeignCollectionName = "WeightedAdjustments",
+                            Inline = false,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item3",
+                            Type = "foreign-key",
+                            Title = "Decrease",
+                            ForeignCollectionName = "WeightedAdjustments",
+                            Inline = false,
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
                     PropertyName = "Genders",
                     Type = "collection",
                     Title = "Genders",
@@ -1475,6 +1520,21 @@ public static class GameConfigurationMetadata
                     Type = "integer",
                     Title = "Maximum Ability Score",
                     Description = "Highest calculated score in tenths of a point. Contributions retain their full values.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "AbilityCheckPowerRanges",
+                    Type = "2d-array",
+                    Title = "Ability Check Power Ranges",
+                    Description = "Each row gives the inclusive minimum linear score and the die size for ability checks. The CHA expression uses the same power rating. The first and last rows also cover scores outside the listed minima.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {

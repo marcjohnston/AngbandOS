@@ -7,12 +7,12 @@
 namespace AngbandOS.Core;
 
 /// <summary>Expand ordered lower bounds once, then read the adjustment by linear score.</summary>
-internal sealed class AbilityAdjustmentTable
+internal sealed class AdjustmentTable
 {
     private readonly int[] _values;
     private readonly int[]? _sparseMinima;
 
-    public AbilityAdjustmentTable(int[][] ranges, string name)
+    public AdjustmentTable(int[][] ranges, string name)
     {
         if (ranges is null || ranges.Length == 0)
             throw new ArgumentException("At least one adjustment is required.", name);

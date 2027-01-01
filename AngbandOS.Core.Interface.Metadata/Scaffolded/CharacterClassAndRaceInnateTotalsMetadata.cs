@@ -32,7 +32,7 @@ public static class CharacterClassAndRaceInnateTotalsMetadata
                     PropertyName = "MaxInnates",
                     Type = "array",
                     Title = "Maximum Innates",
-                    Description = "The maximum number of innate abilities available for each innate ability category.",
+                    Description = "Starting innate ability scores in linear tenths. Character creation assigns one value to each ability.",
                     AssociatedProperties = new PropertyMetadata[]
                     {
                         new PropertyMetadata()

@@ -18,6 +18,6 @@ public class InnateTotalsGameConfiguration : CompositeSingletonGameConfiguration
 
     [ConfigurationProperty("int[]",
         Title = "Maximum Innates",
-        Description = "The maximum number of innate abilities available for each innate ability category.")]
+        Description = "Starting innate ability scores in linear tenths. Character creation assigns one value to each ability.")]
     public virtual int[] MaxInnates { get; set; }
 }

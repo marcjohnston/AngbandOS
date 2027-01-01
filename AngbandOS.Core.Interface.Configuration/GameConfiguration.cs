@@ -143,6 +143,7 @@ public class GameConfiguration
         gameConfiguration.GameCommands = LoadFromAssembly<GameCommandGameConfiguration>(assembly);
         gameConfiguration.GameMessageWidgets = LoadFromAssembly<GameMessageWidgetGameConfiguration>(assembly);
         gameConfiguration.ExceptionalNotations = LoadFromAssembly<ExceptionalNotationGameConfiguration>(assembly);
+        gameConfiguration.WeightedAdjustments = LoadFromAssembly<WeightedAdjustmentGameConfiguration>(assembly);
         gameConfiguration.Genders = LoadFromAssembly<GenderGameConfiguration>(assembly);
         gameConfiguration.Gods = LoadFromAssembly<GodGameConfiguration>(assembly);
         gameConfiguration.HelpGroups = LoadFromAssembly<HelpGroupGameConfiguration>(assembly);
@@ -647,6 +648,21 @@ public class GameConfiguration
     public virtual ExceptionalNotationGameConfiguration[]? ExceptionalNotations { get; set; } = null;
 
     [ConfigurationCollection(
+        "WeightedAdjustments",
+        Title = "Weighted Adjustments",
+        Summary = "Reusable signed changes selected by value, severity and weight.",
+        EntityNounTitle = "Weighted Adjustment")]
+    public virtual WeightedAdjustmentGameConfiguration[]? WeightedAdjustments { get; set; } = null;
+
+    [ConfigurationProperty("(string AbilityBindingKey, string IncreaseBindingKey, string DecreaseBindingKey)[]",
+        Title = "Ability Adjustment Bindings",
+        Description = "Assign one increase and one decrease to each ability by key. Both return signed changes in linear units.")]
+    [ConfigurationTupleItem("AbilityBindingKey", Title = "Ability")]
+    [ConfigurationTupleItem("IncreaseBindingKey", Title = "Increase", ForeignCollectionName = nameof(GameConfiguration.WeightedAdjustments), Inline = false)]
+    [ConfigurationTupleItem("DecreaseBindingKey", Title = "Decrease", ForeignCollectionName = nameof(GameConfiguration.WeightedAdjustments), Inline = false)]
+    public virtual (string AbilityBindingKey, string IncreaseBindingKey, string DecreaseBindingKey)[] AbilityAdjustmentBindings { get; set; } = System.Array.Empty<(string AbilityBindingKey, string IncreaseBindingKey, string DecreaseBindingKey)>();
+
+    [ConfigurationCollection(
         "Genders",
         Title = "Genders",
         Summary = "Collection of gender configurations.",
@@ -1044,6 +1060,22 @@ public class GameConfiguration
         Title = "Maximum Ability Score",
         Description = "Highest calculated score in tenths of a point. Contributions retain their full values.")]
     public virtual int MaximumAbilityScore { get; set; } = 400;
+
+    [ConfigurationProperty("int[][]",
+        Title = "Ability Check Power Ranges",
+        Description = "Each row gives the inclusive minimum linear score and the die size for ability checks. The CHA expression uses the same power rating. The first and last rows also cover scores outside the listed minima.")]
+    public virtual int[][] AbilityCheckPowerRanges { get; set; } = CreateAbilityCheckPowerRanges();
+
+    private static int[][] CreateAbilityCheckPowerRanges()
+    {
+        // One die side per started point up to 18 and one per unit thereafter.
+        var rows = new List<int[]> { new[] { 0, 0 } };
+        for (int side = 1; side <= 18; side++)
+            rows.Add(new[] { 10 * (side - 1) + 1, side });
+        for (int unit = 1; unit <= 220; unit++)
+            rows.Add(new[] { 180 + unit, 18 + unit });
+        return rows.ToArray();
+    }
 
     [ConfigurationProperty("int[][]",
         Title = "Charisma Price Adjustment Ranges",
