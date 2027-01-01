@@ -5022,7 +5022,7 @@
           },
           {
             "id": 1748,
-            "modified": "2026-12-30T20:08:27",
+            "modified": "2027-01-01T06:07:37",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5033,10 +5033,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain a mechanical consequence distinct from the excerpt",
+                  "reason": "Define shooting and interception",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "a0947ab6e102c3a9e23ae8785e625ecd82cc2fa01cbb4907030a5d156e5dc304",
-                  "modified_site": "2026-12-30T20:08:27",
+                  "revision_sha256": "002b716c55cba9a6d3d7bfdef32e8a435ab35761f9bbf28224fded70cd6a4a40",
+                  "modified_site": "2027-01-01T06:07:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5047,10 +5047,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Explain ammunition filtering",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "247d6a0173e6a87e328c9565582614d9461efc1b70678dfdea98f804d5d72b1a",
-                  "modified_site": "2026-12-30T19:50:18",
+                  "revision_sha256": "94de66e2c9e36d597e57651835e7c1d221e0727dcdf1476b44a693abe3ddc4d3",
+                  "modified_site": "2027-01-01T06:07:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5061,10 +5061,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Clarify when ammunition leaves the stack",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "dcff8669cb1b2438b0874bb52c7d11f64f87655d101a02dcdd3d33de6e364b06",
-                  "modified_site": "2026-12-30T19:50:18",
+                  "revision_sha256": "c96f359cbf199deb816aa3f3d935789c5caec86fdf1e41c1a943c64255baedd0",
+                  "modified_site": "2027-01-01T06:07:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5075,10 +5075,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Correct misses and breakage",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "5e1b6ba81da7cad44739edad99616f2b63d0bbfe20916fa75801bde1edb60443",
-                  "modified_site": "2026-12-30T19:50:18",
+                  "revision_sha256": "9fb0c3d72de70eea24b7848a3d462bf0886dfbaad4856141558f15ac04a386fd",
+                  "modified_site": "2027-01-01T06:07:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5089,10 +5089,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Explain damage and energy calculations",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "10da9da9e6dc117e6d030d0c890e836d6fcaf7b8a078a7045696c360b551f7d9",
-                  "modified_site": "2026-12-30T19:50:18",
+                  "revision_sha256": "3ae3dc633a2ef5b68b54f6fef77d019b65ea75bd057e00f217683c6c34af31de",
+                  "modified_site": "2027-01-01T06:07:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5103,17 +5103,46 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Connect targeting and timing",
                   "fingerprint_boundary": "Native article_related_articles field",
-                  "revision_sha256": "aa5598c670c7f9c9ab8594d942390dad96b52631bfb78d060476b9a719365947",
-                  "modified_site": "2026-12-30T19:50:18",
+                  "revision_sha256": "5ad7cfd102deb5bd53853ec94942c76a0680543503beb3de8109ffb6340faa97",
+                  "modified_site": "2027-01-01T06:07:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1748:sources",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Pin firing evidence to reviewed source",
+                  "fingerprint_boundary": "Native article_sources field",
+                  "revision_sha256": "bd456e343def0c34b97446cadb51e1689e95c512e57c14f1c3b7f1499404bcf9",
+                  "modified_site": "2027-01-01T06:07:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "7935ec9159679a4a9ce861ee9378f3df4e26ecf7e0a3b4a7a16d1899a67b5156",
-              "current_body_and_footer_sha256": "5657f88b6d60c5e10b1579d6e39b511b8bca2c2e51c6660f2e30ab6a00ebbe86",
-              "scope": "Update Ranged Attacks cross-reference"
+              "article_revision_sha256": "8164d04e86d83c9aa7342ca6736735732ea912cf2215e36c769eee991be8684a",
+              "current_body_and_footer_sha256": "900b152aa0b00d4145b55f36bc2cdcaab613821aa2ccaf19bea813aac2b6f0f1",
+              "scope": "Shooting mechanics and footer revision"
+            },
+            "featured_media": 10831,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": false
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "161d1dcb53cb3d0770694c20a09a524a8ec4453e",
+              "pending": [
+                "mobile rendering",
+                "source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true"
             }
           },
           {
