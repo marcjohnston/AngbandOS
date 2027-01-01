@@ -5612,7 +5612,7 @@
           },
           {
             "id": 10718,
-            "modified": "2026-12-30T19:43:38",
+            "modified": "2027-01-01T14:04:46",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5623,10 +5623,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed town generation article",
+                  "reason": "Mechanics introduction and Stores link",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "e9cf6322eea7086e943dd87fc77c5d5853812ea84a389a9ded007acf57d21f34",
-                  "modified_site": "2026-12-30T19:43:38",
+                  "revision_sha256": "30afb96b88d40a217c8004ecaf560f54c9be192aaa16c774c680ce9615142d63",
+                  "modified_site": "2027-01-01T14:04:46",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5637,10 +5637,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed town generation article",
+                  "reason": "Town seed scope",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "370ed1d4dd41e7727000dce950f052014f2828c8da62c4af38da39803d54ca97",
-                  "modified_site": "2026-12-30T19:43:38",
+                  "revision_sha256": "f94bd87acd5a9f35aef95ef504a8671ac27828140253b4998098497045f76d0b",
+                  "modified_site": "2027-01-01T14:04:46",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5651,24 +5651,24 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed town generation article",
+                  "reason": "Stair memory and conditional home placement",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "800da0218a3e3d07e3cf2e695e5f461ce2cc7d072d913126bb0c2d354dddab53",
-                  "modified_site": "2026-12-30T19:43:38",
+                  "revision_sha256": "71095bbd68e0aaa62eb16540fe49a60587af282abdf7d7fe7e49b5571eae3eca",
+                  "modified_site": "2027-01-01T14:04:46",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "10718:batch-20261230-3",
-                  "heading": "Lighting and monster allocation",
+                  "heading": "Daylight and monster placement",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed town generation article",
+                  "reason": "Daylight map reveal and placement attempts",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "5ec15e22da3a54502de073349ac3096f5557a222b83135cc5a1803b2a6e0d333",
-                  "modified_site": "2026-12-30T19:43:38",
+                  "revision_sha256": "c1bd3e46d6a9863240d12f9b68577d18b29da0c9c2d71fa10c39ec1de45f3cbc",
+                  "modified_site": "2027-01-01T14:04:46",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5701,8 +5701,8 @@
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "b07b191c40e8121bdc692785a0034cb6efb7719d97393a8cc0edb3185f4d8581",
-              "current_body_and_footer_sha256": "0015c73ae540c0406fb5429c298719ecc9853c01422b90c4800405081be5689d",
+              "article_revision_sha256": "1e4b7701b8fb8f4c4a3a96af2e92bb0ab6b0232cc9921ffb5e0ed750fff98d2c",
+              "current_body_and_footer_sha256": "12aa76f5ed8c066858c06a1ddacb1216e86289febb956705cc3841ae55816ed2",
               "scope": "New source-backed town generation article"
             },
             "source_verification": {
@@ -5720,8 +5720,20 @@
               "deployed_runtime_verified": false
             },
             "auto_proof": {
-              "status": "pending",
-              "note": "Targeted evidence checked at d48f8d81559b9acfbb2e46298fd5249a77bc63dd; full QA, illustration, mobile and runtime verification outstanding."
+              "status": "incomplete",
+              "source_review": "c8a3e863278bf72673378ed4aa63db2ba6f0f776",
+              "source_evidence": "d48f8d81559b9acfbb2e46298fd5249a77bc63dd",
+              "pending": [
+                "Structured source and verification metadata",
+                "Confirm home arrival Store vs HomeStoreFactory comparison"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true"
+            },
+            "featured_media": 10849,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
             }
           },
           {
