@@ -1099,7 +1099,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Con Health Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Constitution adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] ConHealthBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, -5 },
@@ -1133,7 +1133,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Con Recovery Speed Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Constitution bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] ConRecoverySpeedRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1150,7 +1150,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Dex Armor Class Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Dexterity bonus or penalty added directly to armor class. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] DexArmorClassBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, -4 },
@@ -1178,7 +1178,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Dex Attack Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Dexterity bonus or penalty to hit. It combines with the Strength bonus to hit. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] DexAttackBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, -3 },
@@ -1205,7 +1205,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Dex Attack Speed Component Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Dexterity column in the melee attacks per round table. Values above 11 use column 11. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] DexAttackSpeedComponentRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1229,7 +1229,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Dex Disarm Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Dexterity bonus added to the trap disarming skill alongside the Intelligence bonus. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] DexDisarmBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1246,7 +1246,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Dex Theft Avoidance Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Dexterity contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] DexTheftAvoidanceRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1277,7 +1277,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Half Spells Per Level Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the number of half-spells allowed per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] HalfSpellsPerLevelRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1291,7 +1291,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Int Disarm Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Intelligence bonus added to the trap disarming skill alongside the Dexterity bonus. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] IntDisarmBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1319,7 +1319,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Int Use Device Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Intelligence bonus added to the skill used to activate magic devices. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] IntUseDeviceBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1347,7 +1347,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Mana Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the mana allowance in half mana points per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] ManaBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1373,7 +1373,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Spell Failure Reduction Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] SpellFailureReductionRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1401,7 +1401,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Spell Min Fail Chance Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the minimum spell failure chance as a percentage. A higher minimum set by the character class takes precedence. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] SpellMinFailChanceRanges { get; set; } = new int[][]
     {
         new[] { 30, 99 },
@@ -1426,7 +1426,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Str Attack Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Strength bonus or penalty to hit. It combines with the Dexterity bonus to hit. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] StrAttackBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, -3 },
@@ -1453,7 +1453,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Str Attack Speed Component Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Strength value used to select the melee attacks per round row. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] StrAttackSpeedComponentRanges { get; set; } = new int[][]
     {
         new[] { 30, 3 },
@@ -1498,7 +1498,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Str Carrying Capacity Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Strength value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] StrCarryingCapacityRanges { get; set; } = new int[][]
     {
         new[] { 30, 5 },
@@ -1535,7 +1535,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Str Damage Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Strength bonus or penalty to attack damage, in points. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] StrDamageBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, -2 },
@@ -1563,7 +1563,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Str Digging Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Strength bonus added to the tunneling skill used for digging. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] StrDiggingBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
@@ -1600,7 +1600,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Str Max Weapon Weight Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the maximum weapon weight in whole pounds that the character can wield without a heavy weapon penalty. The comparison drops any fractional pound from the weapon weight. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] StrMaxWeaponWeightRanges { get; set; } = new int[][]
     {
         new[] { 30, 4 },
@@ -1634,7 +1634,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Wis Saving Throw Bonus Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the Wisdom bonus added to the saving throw skill used to resist hostile effects. Scores below the first minimum use the first row. Scores at or above the last minimum use the last row.")]
     public virtual int[][] WisSavingThrowBonusRanges { get; set; } = new int[][]
     {
         new[] { 30, 0 },
