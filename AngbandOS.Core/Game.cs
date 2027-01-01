@@ -14,7 +14,7 @@ internal class Game : ISaveGameState
     // The character sheet and sidebar each reserve six columns for a score.
     public string FormatAbilityScore(int value)
     {
-        string text = ScoreNotation?.Format(value) ?? value.ToString();
+        string text = ScoreNotation?.Format(value, AbilityScoreRules.Step) ?? value.ToString();
         return text.Length <= 6 ? text.PadLeft(6) : "******";
     }
 

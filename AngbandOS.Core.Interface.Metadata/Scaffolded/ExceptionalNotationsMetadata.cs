@@ -53,13 +53,6 @@ public static class ExceptionalNotationsMetadata
                     Title = "Overflow Notation",
                     Description = "Text used when the suffix exceeds the maximum.",
                 },
-                new PropertyMetadata()
-                {
-                    PropertyName = "Scale",
-                    Type = "integer",
-                    Title = "Scale",
-                    Description = "Number of stored units per whole point. Must be positive.",
-                },
             };
         }
     }

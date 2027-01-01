@@ -39,9 +39,4 @@ public class ExceptionalNotationGameConfiguration : NonCompositeSingletonGameCon
         Title = "Overflow Notation",
         Description = "Text used when the suffix exceeds the maximum.")]
     public virtual string OverflowNotation { get; set; } = "";
-
-    [ConfigurationProperty("int",
-        Title = "Scale",
-        Description = "Number of stored units per whole point. Must be positive.")]
-    public virtual int Scale { get; set; } = 1;
 }
