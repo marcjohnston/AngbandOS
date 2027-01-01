@@ -1478,16 +1478,6 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "ExceptionalNotationBindingKey",
-                    Type = "foreign-key",
-                    Title = "Exceptional Notation",
-                    LabelIfNullable = "Ordinary integer",
-                    Description = "Notation used to display linear ability scores.",
-                    ForeignCollectionName = "ExceptionalNotations",
-                    Inline = false,
-                },
-                new PropertyMetadata()
-                {
                     PropertyName = "CharismaPriceAdjustmentRanges",
                     Type = "2d-array",
                     Title = "Charisma Price Adjustment Ranges",

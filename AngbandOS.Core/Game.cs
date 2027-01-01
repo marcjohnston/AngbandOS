@@ -9,12 +9,12 @@ namespace AngbandOS.Core;
 internal class Game : ISaveGameState
 {
     public AbilityScoreRules AbilityScores { get; }
-    private ExceptionalNotation? ScoreNotation { get; }
+    private ExceptionalNotation ScoreNotation { get; }
 
     // The character sheet and sidebar each reserve six columns for a score.
     public string FormatAbilityScore(int value)
     {
-        string text = ScoreNotation?.Format(value, AbilityScoreRules.Step) ?? value.ToString();
+        string text = ScoreNotation.Format(value, AbilityScoreRules.Step);
         return text.Length <= 6 ? text.PadLeft(6) : "******";
     }
 
@@ -455,6 +455,17 @@ internal class Game : ISaveGameState
 
         // Restoration and singleton binding both need the score rules.
         AbilityScores = new AbilityScoreRules(gameConfiguration);
+        // The character sheet and sidebar use a fixed format until they become configurable views.
+        ScoreNotation = new ExceptionalNotation(this, new ExceptionalNotationGameConfiguration
+        {
+            Key = nameof(ScoreNotation),
+            Threshold = 18,
+            Separator = "/",
+            MinimumSuffixDigits = 2,
+            MaximumSuffix = 220,
+            ShowSuffixAtThreshold = false,
+            OverflowNotation = "18/***",
+        });
 
         // Instantiate the parser that is needed for the singleton repository.  Random number generation is still not supported here.
         ParseLanguage = new GameExpressionParseLanguage(this);
@@ -651,7 +662,6 @@ internal class Game : ISaveGameState
         GameTickEvents = SingletonRepository.GetNullable<IScript>(gameConfiguration.GameTickEventBindingKeys);
 
         // Game Configuration Settings
-        ScoreNotation = SingletonRepository.GetNullable<ExceptionalNotation>(gameConfiguration.ExceptionalNotationBindingKey);
         RequiredExperiencePerLevel = gameConfiguration.RequiredExperiencePerLevel;
         ExtractEnergy = gameConfiguration.ExtractEnergy;
         BlowsTable = gameConfiguration.BlowsTable;

@@ -1045,13 +1045,6 @@ public class GameConfiguration
         Description = "Highest calculated score in tenths of a point. Contributions retain their full values.")]
     public virtual int MaximumAbilityScore { get; set; } = 400;
 
-    [ConfigurationProperty("string?",
-        Title = "Exceptional Notation",
-        LabelIfNullable = "Ordinary integer",
-        Description = "Notation used to display linear ability scores.")]
-    [ConfigurationForeignKey(nameof(GameConfiguration.ExceptionalNotations))]
-    public virtual string? ExceptionalNotationBindingKey { get; set; } = null;
-
     [ConfigurationProperty("int[][]",
         Title = "Charisma Price Adjustment Ranges",
         Description = "Each row gives the inclusive linear score minimum and the price adjustment for charisma (as a percentage of normal price). Scores below the first value are inclusive.  The last score is inclusive.")]
