@@ -5147,7 +5147,7 @@
           },
           {
             "id": 1762,
-            "modified": "2026-12-30T20:08:54",
+            "modified": "2027-01-01T11:05:43",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5158,10 +5158,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain a mechanical consequence distinct from the excerpt",
+                  "reason": "Distinguish moving and fixed targets",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "a61923cd610b8554d32edd8ca97f915dad69a22adcaedf29b8607adcce2bab00",
-                  "modified_site": "2026-12-30T20:08:54",
+                  "revision_sha256": "d90b2b535bc7771ff9e2675216262f79045cd0dc1347a1ca1b2841d2444cfd76",
+                  "modified_site": "2027-01-01T11:05:43",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5172,10 +5172,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Explain destination versus direction",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "ec4f193ac5848fce62ddc74c128a54c5e36d0463dfdd30f0627c778627996988",
-                  "modified_site": "2026-12-30T19:50:31",
+                  "revision_sha256": "de20ce4cbe128de2c057709c0590f2a3b4070861d46759a5a50b576ec0d9352f",
+                  "modified_site": "2027-01-01T11:05:43",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5186,10 +5186,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Add hallucination and path requirements",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "b4be5016b1a20ec6ac041cc09822e65244240766e766148446db9aa0a4db9880",
-                  "modified_site": "2026-12-30T19:50:31",
+                  "revision_sha256": "a4971a0b63071e7374246e4587f673c7e4044332a724e3b03a2d5530238b97cf",
+                  "modified_site": "2027-01-01T11:05:43",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5200,10 +5200,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Explain revalidation, cancellation and confusion",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "77e823fa2fd530d7a038dab0808781d0cd3cd9f6920c9f48b157345f6f3ab91a",
-                  "modified_site": "2026-12-30T19:50:31",
+                  "revision_sha256": "2c95d75f4ceacae9182ebbc9aafa89e263cb3b90856d9d3eaf4d07c8361016cc",
+                  "modified_site": "2027-01-01T11:05:43",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5214,31 +5214,47 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Move links to shared footer",
                   "fingerprint_boundary": "Native article_related_articles field",
-                  "revision_sha256": "aa5598c670c7f9c9ab8594d942390dad96b52631bfb78d060476b9a719365947",
-                  "modified_site": "2026-12-30T19:50:31",
+                  "revision_sha256": "d6d2a53948576f599e6e385e4301143328f372590fe12bba11ad14e94bbbdf02",
+                  "modified_site": "2027-01-01T11:05:43",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1762:batch-20261230-5",
-                  "heading": "References",
+                  "heading": "Sources",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "4e9d79c1a8a1cfb0254edfd78f212d7241737e9d823e93abc38e3ee83b005b38",
-                  "modified_site": "2026-12-30T19:50:31",
+                  "reason": "Replace inline implementation references with pinned technical sources",
+                  "fingerprint_boundary": "Native article_sources field",
+                  "revision_sha256": "2070b99fce7289a6c2b16965107660abb6347337a0c220bddb31caa9063052ee",
+                  "modified_site": "2027-01-01T11:05:43",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "0f96d1d444d8ad5d3f9462dc53498a6adf1dad8bc96d5ac7818a5b475ac58c4c",
-              "current_body_and_footer_sha256": "ab32466f27d1ad9413e4a93d95825d4ff34ab287b82c42ad720c02393c313ffa",
-              "scope": "Update Ranged Attacks cross-reference"
+              "article_revision_sha256": "557798e4c0e1befbff3893c71bf5ebe3dffb87299f21a7ffe11b42616a172d74",
+              "current_body_and_footer_sha256": "5c4836f75e645357930f69c5394ec916282d5727da781016bf583503c4527e5a",
+              "scope": "Targeting mechanics, illustration and shared footer"
+            },
+            "featured_media": 10841,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": false
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "76a4b0e2533ec20a56038d3d9b2e2aa68459e53b",
+              "source_evidence": "58af7658c87c243fd412151491832c09669ab56c",
+              "pending": [
+                "mobile rendering",
+                "source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true"
             }
           },
           {
