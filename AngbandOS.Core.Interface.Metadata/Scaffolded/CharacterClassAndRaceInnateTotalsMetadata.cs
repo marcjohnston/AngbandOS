@@ -29,6 +29,13 @@ public static class CharacterClassAndRaceInnateTotalsMetadata
                 },
                 new PropertyMetadata()
                 {
+                    PropertyName = "MinimumPrimeAbilityScore",
+                    Type = "integer",
+                    Title = "Minimum Prime Ability Score",
+                    Description = "Minimum starting innate score for the class’s primary ability, before bonuses. Enter the linear value directly (140 displays as 14). At least one starting score must meet this minimum after the innate limits are applied.",
+                },
+                new PropertyMetadata()
+                {
                     PropertyName = "MaxInnates",
                     Type = "array",
                     Title = "Maximum Innates",

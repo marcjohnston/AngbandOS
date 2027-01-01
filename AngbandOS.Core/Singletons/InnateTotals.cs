@@ -15,6 +15,7 @@ internal class InnateTotals : IGetKey, ISaveGameState, IToJson
         Key = gameConfiguration.GetKey;
         CharacterClassBindingKey = gameConfiguration.CharacterClassBindingKey;
         RaceBindingKey = gameConfiguration.RaceBindingKey;
+        MinimumPrimeAbilityScore = gameConfiguration.MinimumPrimeAbilityScore;
         MaxInnates = gameConfiguration.MaxInnates;
     }
     public string Key { get; }
@@ -23,22 +24,29 @@ internal class InnateTotals : IGetKey, ISaveGameState, IToJson
     public Race? Race { get; private set; }
     public string? CharacterClassBindingKey { get; }
     public string? RaceBindingKey { get; }
+    public int MinimumPrimeAbilityScore { get; }
     public int[] MaxInnates { get; }
     public int Rank { get; private set; }
 
-    public void Bind() { }
-    public void RestoreGame(RestoreGameState restoreGameState) 
-    { 
+    public void Bind()
+    {
         CharacterClass = Game.SingletonRepository.GetNullable<CharacterClass>(CharacterClassBindingKey);
         Race = Game.SingletonRepository.GetNullable<Race>(RaceBindingKey);
         Rank = (CharacterClass is null ? 0 : 1) + (Race is null ? 0 : 1);
     }
+    public void RestoreGame(RestoreGameState restoreGameState) { }
     public void InitializationComplete() { }
 
     public GameStateBag? SaveGame(SaveGameState saveGameState) => null;
 
     public string ToJson()
     {
-        throw new NotImplementedException();
+        return JsonSerializer.Serialize(new InnateTotalsGameConfiguration
+        {
+            CharacterClassBindingKey = CharacterClassBindingKey,
+            RaceBindingKey = RaceBindingKey,
+            MinimumPrimeAbilityScore = MinimumPrimeAbilityScore,
+            MaxInnates = MaxInnates
+        }, Game.GetJsonSerializerOptions());
     }
 }

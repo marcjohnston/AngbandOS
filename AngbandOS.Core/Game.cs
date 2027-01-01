@@ -832,21 +832,21 @@ internal class Game : ISaveGameState
     #region InnateTotals Lookup Table
     public InnateTotals GetInnateTotals(CharacterClass characterClass, Race race)
     {
-        // Retrieve all of the innate totals and sort by rank so that we can perform a LINQ Where.
+        // Prefer a class-and-race match over a single key, then the shared default.
         InnateTotals[] innateTotals = SingletonRepository.Get<InnateTotals>()
-            .Where(_innateTotal => 
-                (_innateTotal.CharacterClass is null || _innateTotal.CharacterClass == CharacterClass) && 
-                (_innateTotal.Race is null || _innateTotal.Race == Race))
-            .OrderByDescending(_mappedSpellScript => _mappedSpellScript.Rank)
+            .Where(entry => (entry.CharacterClass is null || entry.CharacterClass == characterClass) &&
+                            (entry.Race is null || entry.Race == race))
+            .OrderByDescending(entry => entry.Rank)
+            .Take(2)
             .ToArray();
 
         if (innateTotals.Length == 0)
         {
             throw new Exception($"{nameof(InnateTotals)} did not match for any {characterClass.GetKey} and {race.GetKey}.");
         }
-        if (innateTotals.Length > 1)
+        if (innateTotals.Length > 1 && innateTotals[0].Rank == innateTotals[1].Rank)
         {
-            throw new Exception($"{nameof(InnateTotals)} matched more than one {characterClass.GetKey} and {race.GetKey}.");
+            throw new Exception($"{nameof(InnateTotals)} has equally specific matches for {characterClass.GetKey} and {race.GetKey}.");
         }
         return innateTotals[0];
     }

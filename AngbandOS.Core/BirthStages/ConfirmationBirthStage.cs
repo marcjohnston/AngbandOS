@@ -18,9 +18,9 @@ internal class ConfirmationBirthStage : BirthStage
     {
         InnateTotals innateTotals = Game.GetInnateTotals(Game.CharacterClass, Game.Race);
 
-        int primeMinimum = Math.Min(14 * global::AngbandOS.Core.Game.AbilityScoreStep, Game.MaximumInnateAbilityScore);
+        int primeMinimum = innateTotals.MinimumPrimeAbilityScore;
         if (!innateTotals.MaxInnates.Any(value => Game.ClampInnateAbilityScore(value) >= primeMinimum))
-            throw new InvalidOperationException("The birth scores cannot satisfy the prime ability minimum.");
+            throw new InvalidOperationException($"No starting score for {Game.CharacterClass.GetKey} and {Game.Race.GetKey} can meet the prime ability minimum of {primeMinimum}.");
 
         while (true)
         {
@@ -47,7 +47,6 @@ internal class ConfirmationBirthStage : BirthStage
             AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)), raceAttributeSet.GetInt(nameof(BonusStrengthAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusStrengthAttribute)) + raceAttributeSet.GetInt(nameof(BonusStrengthAttribute)));
             AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility)), raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusWisdomAttribute)) + raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)));
 
-            // The prime stat must be least 14, otherwise we need to reroll the stats. This is a requirement for the game to be playable.
             if (Game.CharacterClass.PrimeStatAbility.InnateMax >= primeMinimum)
             {
                 break;
