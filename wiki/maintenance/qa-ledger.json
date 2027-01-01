@@ -5259,7 +5259,7 @@
           },
           {
             "id": 1784,
-            "modified": "2026-12-30T20:09:02",
+            "modified": "2027-01-01T18:00:37",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5270,10 +5270,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain a mechanical consequence distinct from the excerpt",
+                  "reason": "Separate energy balances",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "0eb72edb3732b9e0bdb0aa4979ef54fe40c6c6aac00d3d06b5992b07420bb4dc",
-                  "modified_site": "2026-12-30T20:09:02",
+                  "revision_sha256": "467f5cd951968a72df3daa537667b5954b8048effaab569d0dde87841bbe63cb",
+                  "modified_site": "2027-01-01T18:00:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5284,10 +5284,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Speed, threshold and restore exception",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "da9b62018adedf4a842152933383dd39c5012574fd64726eaaa21461120261d8",
-                  "modified_site": "2026-12-30T19:50:27",
+                  "revision_sha256": "80423f005f77971560bd842e5c591de23ec73ed9e82486e733104b75c6e647bd",
+                  "modified_site": "2027-01-01T18:00:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5298,10 +5298,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Monster eligibility and world timers",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "881636fc2e0544760a8fef8ea774864b7928e6d9dfee00e4653ebc5ccbaf0758",
-                  "modified_site": "2026-12-30T19:50:27",
+                  "revision_sha256": "296c5e0ec4b47dc921b0ff7a248d90dba0b65e57c0aec8d5110aec797efcfbca",
+                  "modified_site": "2027-01-01T18:00:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5312,24 +5312,38 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Firing, throwing and incapacitation costs",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "1a9a5355aaa85016ce4d8baf6e1af3bdb74010d0b317537626dfb579c916bb98",
-                  "modified_site": "2026-12-30T19:50:27",
+                  "revision_sha256": "9c0ca88f818001a9196091227eddf21e4f08f88759418030e18c1a93b9976cc0",
+                  "modified_site": "2027-01-01T18:00:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
                 {
                   "passage_id": "1784:batch-20261230-4",
-                  "heading": "Actions that advance time",
+                  "heading": "Energy remaining after a shot",
                   "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "22aeffa15abbf622e7337b9dff56465f305e9008b1568c0664b6ddb15b764690",
-                  "modified_site": "2026-12-30T19:50:27",
+                  "reason": "Compare 100 and 150 starting energy",
+                  "fingerprint_boundary": "Energy remaining after a shot",
+                  "revision_sha256": "22cf074247dd56df3850c050c27ccf6e95fa8777f58c4543174c12b910146039",
+                  "modified_site": "2027-01-01T18:00:37",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "1784:sources",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Eight pinned links in shared footer",
+                  "fingerprint_boundary": "article_sources",
+                  "revision_sha256": "7c66571c9ce81094a539d5cdf6f8372b44d3ae526849edf6b72d66d3502e7397",
+                  "modified_site": "2027-01-01T18:00:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5340,17 +5354,33 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Update Ranged Attacks cross-reference",
+                  "reason": "Canonical cross-references",
                   "fingerprint_boundary": "Native article_related_articles field",
-                  "revision_sha256": "aa5598c670c7f9c9ab8594d942390dad96b52631bfb78d060476b9a719365947",
-                  "modified_site": "2026-12-30T19:50:27",
+                  "revision_sha256": "8e0c4823cd48f83896ba9e59118a6bdd7f0a7791c7b210106d9bc1a0875779c9",
+                  "modified_site": "2027-01-01T18:00:37",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "0bac203a97f341c20b65452eac59b3a7e764b6637ec5194f62e7d385e38b4851",
-              "current_body_and_footer_sha256": "5e287ce144eeea984b2822b6c8a2cb34fd4afda0bae3d8dada531a15a0386551",
-              "scope": "Update Ranged Attacks cross-reference"
+              "article_revision_sha256": "c76dbaa9395439e1095f1cd918d613d8788be0855346634e29c60be21006df18",
+              "current_body_and_footer_sha256": "6254d659f560eb1965a3b1eff9dee04738644a93b71869fbdf61caa860fde9b4",
+              "scope": "Body and shared footer fields"
+            },
+            "featured_media": 10856,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "880d399ae55ec6db2cc008f25e82327e589d72fd",
+              "source_evidence": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+              "pending": [
+                "Structured source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+              "rendering": "1348 and 305 px, caption, navigation, source spacing and related links verified."
             }
           },
           {
