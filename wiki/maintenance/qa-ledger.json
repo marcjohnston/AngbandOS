@@ -6498,6 +6498,119 @@
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2019&preview=true",
               "mobile_review": "Authenticated WordPress Customizer 320 × 480. No overflow, four square callout icons, caption and shared footer verified."
             }
+          },
+          {
+            "id": 1866,
+            "modified": "2027-01-01T17:05:45",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "1866:introduction",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "modified_site": "2027-01-01T17:05:45",
+                  "revision_sha256": "dfdfb898fb6312f4abc370a89b1b53372d1c2aff7af7ffba433ba9382c8da96a",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Hidden and known traps"
+                },
+                {
+                  "passage_id": "1866:detection-and-discovery",
+                  "heading": "Detection and discovery",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Detection and discovery",
+                  "modified_site": "2027-01-01T17:05:45",
+                  "revision_sha256": "77df04f43f3c70ce95f4332303309d38fdf72c27c29552a7f46801391a4c6aaf",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Panel detection and ignored restricted roll"
+                },
+                {
+                  "passage_id": "1866:movement-and-disarming",
+                  "heading": "Movement and disarming",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Movement and disarming",
+                  "modified_site": "2027-01-01T17:05:45",
+                  "revision_sha256": "49efb7ed56c886212db7f7c5344ebcf41f5386d97be2d114600617941017b8ed",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Skill checks and failure outcomes"
+                },
+                {
+                  "passage_id": "1866:trap-effects-and-protection",
+                  "heading": "Trap effects and protection",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Trap effects and protection",
+                  "modified_site": "2027-01-01T17:05:45",
+                  "revision_sha256": "febef76ed9f1a96dd4b737240323c6c52d96184b2c6a13aa5215bbe3ec007d38",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Trap door depth and Feather Fall"
+                },
+                {
+                  "passage_id": "1866:sources",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Sources",
+                  "modified_site": "2027-01-01T17:05:45",
+                  "revision_sha256": "f3c4c448a73116069d4cd0d137f09cedf8b35e213cbf94a01d39ba535f9f0944",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Seven pinned sources migrated"
+                },
+                {
+                  "passage_id": "1866:related-articles",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Related Articles",
+                  "modified_site": "2027-01-01T17:05:45",
+                  "revision_sha256": "f7f3e88ed3be819bc28eafa4ffd6680e1ea952cc6601acc60eb7d843e80e53ed",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Searching, Disarming and Movement"
+                }
+              ],
+              "article_revision_sha256": "8c3f10ea0ef24e94813c1ee2a6b0fa7b3f454365fdf6cf83e99a46ba25ac7f03",
+              "current_body_and_footer_sha256": "d22a6481410a99bbc167897312100601d7f0e13956d9e26e64e8062d180bd4be",
+              "scope": "Body and shared footer fields"
+            },
+            "featured_media": 10854,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "82522f8deb9fad1e2ab3196443eaa39b61e07a51",
+              "source_evidence": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+              "pending": [
+                "Structured source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+              "rendering": "1348 and 305 px, caption, navigation, source spacing and related links verified.",
+              "finding": "PickTrap ignores trapType on quest and maximum-depth levels. Source inspection only."
+            }
           }
         ],
         "superseded_articles": [
