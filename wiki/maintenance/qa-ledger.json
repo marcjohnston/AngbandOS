@@ -5417,7 +5417,7 @@
           },
           {
             "id": 10716,
-            "modified": "2026-12-31T10:08:56",
+            "modified": "2026-12-31T21:41:38",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5428,10 +5428,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
+                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "fd5f80ef0edf4f60588c8c213b8f0fee522286bcf89fdbb9cf4a50d9504601d3",
-                  "modified_site": "2026-12-30T20:06:54",
+                  "revision_sha256": "c1fdbe2ce1c7a0b2d225b1a6d17c970654bffc96ded7ce47e3c3f32e94f7b277",
+                  "modified_site": "2026-12-31T21:41:38",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5442,10 +5442,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "8f985e21aa2004a47ae4d6db0c0e39d690a86e93805083c21aea5eac00f01b24",
-                  "modified_site": "2026-12-30T20:06:54",
+                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "fingerprint_boundary": "Heading and following blocks through section end",
+                  "revision_sha256": "efadc086492ed394e76c18e4a3c4c41bf6d2985ad5ddceab479d19ea6c601840",
+                  "modified_site": "2026-12-31T21:41:38",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5456,10 +5456,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "c34e3ee7fb1da51ebc655f1876d9c8e6fb1bf8b228e205524f4f0b098c74572d",
-                  "modified_site": "2026-12-30T20:06:54",
+                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "fingerprint_boundary": "Heading and following blocks through section end",
+                  "revision_sha256": "9547a9d17caa23bb0bcb6ad5714fba991bc0285c396a236835cebe76883379e3",
+                  "modified_site": "2026-12-31T21:41:38",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5470,10 +5470,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "c43cf59e1daa6a57ffbdfee4f47cf97ee5548c20a2d12545d5b66fdb63799c91",
-                  "modified_site": "2026-12-30T20:06:54",
+                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "fingerprint_boundary": "Heading and following blocks through section end",
+                  "revision_sha256": "78f48f9c2c7aee7de90396a8d850ee69b7ad3d44c98a24a02a99b7221f636484",
+                  "modified_site": "2026-12-31T21:41:38",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5484,10 +5484,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "748395295cb5c7da499acf9273974bb5d77c82fcafe1eeae5dac54b70850278c",
-                  "modified_site": "2026-12-30T20:06:54",
+                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "fingerprint_boundary": "Heading and following blocks through section end",
+                  "revision_sha256": "1c5b60c57595856e1ee760eabf0acae308853fcdd79a155892290bc3cde6bb0f",
+                  "modified_site": "2026-12-31T21:41:38",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5498,10 +5498,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Distinguish exact conversion and proposed formatting from current ability score bands",
-                  "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "e2fefe2a1696a75c446f607920c9615f39ae092a8b04e6f13229f681bf5eee0c",
-                  "modified_site": "2026-12-30T20:06:54",
+                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "fingerprint_boundary": "Heading and following blocks through section end",
+                  "revision_sha256": "35b8424f5a18d42debb0110239040a39703065bff968675bfc403a8c001dee91",
+                  "modified_site": "2026-12-31T21:41:38",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5512,10 +5512,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
-                  "fingerprint_boundary": "Native article_sources field",
-                  "revision_sha256": "e3d1f05e37bd83d77fdea7383de264163c01c1f4145edbedae915003b90fad79",
-                  "modified_site": "2026-12-30T19:42:05",
+                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "fingerprint_boundary": "acf.article_sources",
+                  "revision_sha256": "ab2336be55a2e513a6ab4b7fcd79159877e6c5339dce840e2546de5786361262",
+                  "modified_site": "2026-12-31T21:41:38",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5526,36 +5526,38 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New Exceptional Notation article; proposed reusable format, not implemented",
-                  "fingerprint_boundary": "Native article_related_articles field",
-                  "revision_sha256": "5ddcb22ba3fe362105ad666de1b29423453d24aec67352a3a02a08544716e63c",
-                  "modified_site": "2026-12-30T19:42:05",
+                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "fingerprint_boundary": "acf.article_related_articles",
+                  "revision_sha256": "537ed4185088022193dd759b2d666e5f47f623ea7ce88d496e50a6c9858a8c0f",
+                  "modified_site": "2026-12-31T21:41:38",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "eedcaf352bb51b2867317b7d1911bd36089f1f1728133a4f7d38993ea197eb8b",
-              "current_body_and_footer_sha256": "722a0a102197308f15ad12a19f049e4ac5ea16268a0d51f5e0cc06c09b1ce669",
-              "scope": "New Exceptional Notation article; proposed reusable format, not implemented"
+              "article_revision_sha256": "c976d6e2b54a1f6b1e484d9594101f6ce42eacd52ec1c22f5a6e6cac96560fb2",
+              "current_body_and_footer_sha256": "35708cd28625c968b2fa58af09160ab5a441518110fb6f8260b4ce02f589ac7f",
+              "scope": "Exceptional notation mechanics, exact conversion and overflow examples"
             },
             "source_verification": {
-              "SourceCommitSha": null,
+              "SourceCommitSha": "be98263dc693cd0561a4682f6415298fd70bcbe4",
               "VerifiedCommitSha": null,
               "GeneratedDate": "2026-12-30",
               "VerifiedDate": null,
               "SourceFiles": [
-                "AngbandOS.Core/_Deprecated/Extensions.cs",
-                "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs"
+                "AngbandOS.Core/Singletons/ExceptionalNotation.cs",
+                "AngbandOS.Core/Abilities/AbilityScoreRules.cs",
+                "AngbandOS.GamePacks.Cthangband/ExceptionalNotations/BasicExceptionalNotation.cs",
+                "AngbandOS.Core/_Deprecated/Extensions.cs"
               ],
               "SourceSymbols": [
                 "StatToString",
-                "RenderCharacterScript.DisplayPlayerAbilityScoresWithEffects"
+                "ExceptionalNotation.Format"
               ],
               "deployed_runtime_verified": false
             },
             "auto_proof": {
               "status": "pending",
-              "note": "Targeted evidence checked at d48f8d81559b9acfbb2e46298fd5249a77bc63dd; full QA, illustration, mobile and runtime verification outstanding."
+              "note": "Desktop preview, caption and footer checked. Configuration evidence is from the unmerged conversion branch. Mobile and runtime unverified."
             },
             "featured_media": 10777,
             "illustration_review": {
@@ -7942,7 +7944,8 @@
         6497,
         6498,
         6499,
-        6500
+        6500,
+        10812
       ],
       "legacy_published_ids": [],
       "explicit_approvals": [
@@ -8344,6 +8347,135 @@
                 "catalog-detail omits caption, navigation and shared fields. Body sources retained pending template correction."
               ],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4061&preview=true"
+            }
+          },
+          {
+            "id": 10812,
+            "modified": "2026-12-31T21:40:42",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "10812:notation-0",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10812&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "Cthangband configuration and worked examples on feature/linear-ability-scores",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "revision_sha256": "23acec7359289f70d0b26dd2b6478fa212f2a69458fdc3b0e33c688f51037ba9",
+                  "modified_site": "2026-12-31T21:40:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10812:notation-1",
+                  "heading": "Basic Exceptional Notation",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10812&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "Cthangband configuration and worked examples on feature/linear-ability-scores",
+                  "fingerprint_boundary": "Heading and following blocks through section end",
+                  "revision_sha256": "483d246d6fbd9008038879ed8cfe40e2b750454902f33b7f599ea0b66e8f5488",
+                  "modified_site": "2026-12-31T21:40:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10812:notation-2",
+                  "heading": "How scores appear",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10812&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "Cthangband configuration and worked examples on feature/linear-ability-scores",
+                  "fingerprint_boundary": "Heading and following blocks through section end",
+                  "revision_sha256": "8430b008806a31bd11a059f2020cc972a149180bc59d96a423d944c3b039ddd1",
+                  "modified_site": "2026-12-31T21:40:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10812:notation-3",
+                  "heading": "Where the format applies",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10812&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "Cthangband configuration and worked examples on feature/linear-ability-scores",
+                  "fingerprint_boundary": "Heading and following blocks through section end",
+                  "revision_sha256": "4f1121b37713aa7eebed4108a00253163725219ec4cbb6e12ee3aed378abb4c3",
+                  "modified_site": "2026-12-31T21:40:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10812:notation-4",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10812&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "Cthangband configuration and worked examples on feature/linear-ability-scores",
+                  "fingerprint_boundary": "acf.article_sources",
+                  "revision_sha256": "f8565fdeb78fb085bbc8f689e2598a99b22d78a95c28f76e90bb0fbafb692f63",
+                  "modified_site": "2026-12-31T21:40:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "10812:notation-5",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10812&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "new_passage",
+                  "reason": "Cthangband configuration and worked examples on feature/linear-ability-scores",
+                  "fingerprint_boundary": "acf.article_related_articles",
+                  "revision_sha256": "56c74f37de64fda32a733ae47a564bacd389e704e63857b015347c59a71ecca1",
+                  "modified_site": "2026-12-31T21:40:42",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "5c9574b16d8260432dc8b00a3bd5b47b082ccbbd67cba55d94b0d3ba0d8deac8",
+              "current_body_and_footer_sha256": "043c40859e1c4c358dad66a1ffa816beb4cf4147bd6369acd05622af0cbc8876",
+              "scope": "Cthangband configuration and worked examples on feature/linear-ability-scores"
+            },
+            "source_verification": {
+              "SourceCommitSha": "be98263dc693cd0561a4682f6415298fd70bcbe4",
+              "VerifiedCommitSha": null,
+              "GeneratedDate": "2026-12-31",
+              "VerifiedDate": null,
+              "SourceFiles": [
+                "AngbandOS.GamePacks.Cthangband/ExceptionalNotations/BasicExceptionalNotation.cs",
+                "AngbandOS.GamePacks.Cthangband/CthangbandGameConfiguration.cs",
+                "AngbandOS.Core/Singletons/ExceptionalNotation.cs",
+                "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+                "AngbandOS.Core/Abilities/AbilityScoreRules.cs",
+                "AngbandOS.Core/Game.cs",
+                "AngbandOS.Core/Singletons/IntWidget.cs",
+                "AngbandOS.Core/_Deprecated/Extensions.cs"
+              ],
+              "SourceSymbols": [
+                "BasicExceptionalNotation",
+                "ExceptionalNotation.Format",
+                "Game.FormatAbilityScore",
+                "IntWidget.Paint"
+              ],
+              "deployed_runtime_verified": false
+            },
+            "auto_proof": {
+              "status": "pending",
+              "note": "Desktop preview, caption and footer checked. Configuration evidence is from the unmerged conversion branch. Mobile and runtime unverified."
+            },
+            "featured_media": 10811,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": false
             }
           }
         ]
