@@ -8,7 +8,7 @@ namespace AngbandOS.Core;
 
 /// <summary>
 /// Game-wide ability rules. Scores use tenths, while bonuses in existing gamepacks
-/// use whole points. Classic numeric scores are confined to legacy data and rules.
+/// use whole points. Birth rolls and some game rules use classic scores.
 /// </summary>
 internal sealed class AbilityScoreRules
 {
@@ -83,7 +83,7 @@ internal sealed class AbilityScoreRules
 
     public static int RoundUp(long score) => (int)((score + Step - 1) / Step);
 
-    // Classic 18/01 is encoded as 19 in birth data, old saves and rule inputs.
+    // Classic 18/01 is encoded as 19 in birth data and rule inputs.
     public static int FromClassic(int score) =>
         score <= ClassicThreshold ? checked(score * Step) : checked(ClassicThresholdLinear + (score - ClassicThreshold));
 

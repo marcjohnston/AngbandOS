@@ -25,30 +25,6 @@ internal abstract class Ability : IGetKey, ISaveGameState
         Bonus = restoreGameState.GetByKey(nameof(Bonus)).GetInt();
         Innate = restoreGameState.GetByKey(nameof(Innate)).GetInt();
         InnateMax = restoreGameState.GetByKey(nameof(InnateMax)).GetInt();
-        int encoding = restoreGameState.GetByKey(ScoreEncodingKey).GetInt();
-        if (encoding >= 0)
-        {
-            Innate = AbilityScoreRules.FromClassic(Innate);
-            InnateMax = AbilityScoreRules.FromClassic(InnateMax);
-            Adjusted = RestoreAdjusted(Innate, Adjusted);
-            AdjustedMax = RestoreAdjusted(InnateMax, AdjustedMax);
-        }
-        else if (encoding != LinearTenths)
-        {
-            throw new InvalidOperationException($"Unknown ability score encoding {encoding}.");
-        }
-
-        // Earlier saves could cache an uncapped result. Preserve the contributing values.
-        Adjusted = Game.AbilityScores.ClampScore(Adjusted);
-        AdjustedMax = Game.AbilityScores.ClampScore(AdjustedMax);
-    }
-
-    private int RestoreAdjusted(int innate, int savedClassic)
-    {
-        // Recover tenths lost to the old threshold rounding when the cache was current.
-        int recalculated = Game.AbilityScores.ApplyBonus(innate, Bonus);
-        return AbilityScoreRules.ToClassic(recalculated) == savedClassic
-            ? recalculated : AbilityScoreRules.FromClassic(savedClassic);
     }
 
     public void InitializationComplete() { }
@@ -60,8 +36,7 @@ internal abstract class Ability : IGetKey, ISaveGameState
             (nameof(AdjustedMax), saveGameState.CreateGameStateBag(AdjustedMax)),
             (nameof(Bonus), saveGameState.CreateGameStateBag(Bonus)),
             (nameof(Innate), saveGameState.CreateGameStateBag(Innate)),
-            (nameof(InnateMax), saveGameState.CreateGameStateBag(InnateMax)),
-            (ScoreEncodingKey, saveGameState.CreateGameStateBag(LinearTenths))
+            (nameof(InnateMax), saveGameState.CreateGameStateBag(InnateMax))
         );
     }
 
@@ -90,11 +65,6 @@ internal abstract class Ability : IGetKey, ISaveGameState
     /// Undrained innate score in linear tenths
     /// </summary>
     public int InnateMax;
-
-    // The sixth save slot formerly contained a derived table index (0..37).
-    // Keep its name and position for sequential saves. Negative values mark the unit format.
-    private const string ScoreEncodingKey = "TableIndex";
-    private const int LinearTenths = -1;
     #endregion
 
     public virtual string Key => GetType().Name;
