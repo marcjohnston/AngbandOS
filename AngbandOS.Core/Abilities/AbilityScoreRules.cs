@@ -18,7 +18,7 @@ internal sealed class AbilityScoreRules
 
     public int Minimum { get; }
     public int MaximumInnate { get; }
-    public int MaximumEffective { get; }
+    public int Maximum { get; }
 
     public AbilityAdjustmentTable CharismaPriceAdjustment { get; }
     public AbilityAdjustmentTable ConHealthBonus { get; }
@@ -46,9 +46,9 @@ internal sealed class AbilityScoreRules
     {
         Minimum = config.MinimumAbilityScore;
         MaximumInnate = config.MaximumInnateAbilityScore;
-        MaximumEffective = config.MaximumEffectiveAbilityScore ?? int.MaxValue;
-        if (Minimum < 0 || MaximumInnate < Minimum || MaximumEffective < Minimum)
-            throw new ArgumentException("Ability limits must be nonnegative and each maximum must be at least the minimum.");
+        Maximum = config.MaximumAbilityScore;
+        if (Minimum < 0 || MaximumInnate < Minimum || Maximum < MaximumInnate)
+            throw new ArgumentException("Ability limits must satisfy 0 <= minimum <= innate maximum <= maximum.");
 
         CharismaPriceAdjustment = new(config.CharismaPriceAdjustmentRanges, nameof(config.CharismaPriceAdjustmentRanges));
         ConHealthBonus = new(config.ConHealthBonusRanges, nameof(config.ConHealthBonusRanges));
@@ -73,8 +73,11 @@ internal sealed class AbilityScoreRules
         WisSavingThrowBonus = new(config.WisSavingThrowBonusRanges, nameof(config.WisSavingThrowBonusRanges));
     }
 
+    // Clamp once after summing. Keeping the full bonus makes removal independent of equip order.
     public int ApplyBonus(int innate, int wholePoints) =>
-        (int)Math.Clamp(innate + (long)wholePoints * Step, (long)Minimum, MaximumEffective);
+        ClampScore(innate + (long)wholePoints * Step);
+
+    public int ClampScore(long score) => (int)Math.Clamp(score, (long)Minimum, Maximum);
 
     public int ClampInnate(int score) => Math.Clamp(score, Minimum, MaximumInnate);
 

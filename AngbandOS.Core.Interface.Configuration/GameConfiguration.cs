@@ -1040,17 +1040,17 @@ public class GameConfiguration
         Description = "Upper bound for natural advancement, in tenths of a point.")]
     public virtual int MaximumInnateAbilityScore { get; set; } = 280;
 
-    [ConfigurationProperty("int?",
-        Title = "Maximum Effective Ability Score",
-        Description = "Optional cap after applying all bonuses, in tenths of a point.")]
-    public virtual int? MaximumEffectiveAbilityScore { get; set; } = null;
+    [ConfigurationProperty("int",
+        Title = "Maximum Ability Score",
+        Description = "Highest calculated score in tenths of a point. Contributions retain their full values.")]
+    public virtual int MaximumAbilityScore { get; set; } = 400;
 
     [ConfigurationProperty("string?",
-        Title = "Ability Exceptional Notation",
+        Title = "Exceptional Notation",
         LabelIfNullable = "Ordinary integer",
         Description = "Notation used to display linear ability scores.")]
     [ConfigurationForeignKey(nameof(GameConfiguration.ExceptionalNotations))]
-    public virtual string? AbilityExceptionalNotationBindingKey { get; set; } = null;
+    public virtual string? ExceptionalNotationBindingKey { get; set; } = null;
 
     [ConfigurationProperty("int[][]",
         Title = "Charisma Price Adjustment Ranges",
