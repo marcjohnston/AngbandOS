@@ -5612,7 +5612,7 @@
           },
           {
             "id": 10718,
-            "modified": "2027-01-01T14:04:46",
+            "modified": "2027-01-01T15:04:24",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5651,10 +5651,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Stair memory and conditional home placement",
+                  "reason": "Confirmed home placement defect and added Defect callout",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "71095bbd68e0aaa62eb16540fe49a60587af282abdf7d7fe7e49b5571eae3eca",
-                  "modified_site": "2027-01-01T14:04:46",
+                  "revision_sha256": "6872171cba1ba93397dec221f00efff035df97200f3b156eba58341807db9656",
+                  "modified_site": "2027-01-01T15:04:24",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5679,10 +5679,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed town generation article",
+                  "reason": "Added town store creation and home configuration evidence",
                   "fingerprint_boundary": "Native article_sources field",
-                  "revision_sha256": "b3e2cfffd5368c42101d3660e0eb8f3a74ee9d405361d61e35331d96bbbdc4b6",
-                  "modified_site": "2026-12-30T19:43:38",
+                  "revision_sha256": "a27e2b86209cf871b7f829953da127f698e7fa3024bb08e22fe6f7ba319d9faa",
+                  "modified_site": "2027-01-01T15:04:24",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5701,8 +5701,8 @@
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "1e4b7701b8fb8f4c4a3a96af2e92bb0ab6b0232cc9921ffb5e0ed750fff98d2c",
-              "current_body_and_footer_sha256": "12aa76f5ed8c066858c06a1ddacb1216e86289febb956705cc3841ae55816ed2",
+              "article_revision_sha256": "54a0170c29da531adb81820814bf1b5c065a1ab0d569c555c78b970462ec7c0c",
+              "current_body_and_footer_sha256": "3dc89a5bab313666b0cf5c54a04de6028e82c512afd982bff2f416a127a95bc0",
               "scope": "New source-backed town generation article"
             },
             "source_verification": {
@@ -5721,13 +5721,14 @@
             },
             "auto_proof": {
               "status": "incomplete",
-              "source_review": "c8a3e863278bf72673378ed4aa63db2ba6f0f776",
+              "source_review": "e41d3763490b8f070f4bc39e547a6c20d7aef4de",
               "source_evidence": "d48f8d81559b9acfbb2e46298fd5249a77bc63dd",
               "pending": [
-                "Structured source and verification metadata",
-                "Confirm home arrival Store vs HomeStoreFactory comparison"
+                "Structured source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10718&preview=true",
+              "finding": "StartHouse compares Store with HomeStoreFactory. Town creates Store objects, so placement is skipped. Verified by source inspection only.",
+              "rendering": "1348 and 305 px. Defect icon, caption, navigation, source evidence underline and spacing verified."
             },
             "featured_media": 10849,
             "illustration_review": {
