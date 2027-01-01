@@ -5381,7 +5381,7 @@
           },
           {
             "id": 2034,
-            "modified": "2026-12-30T20:08:51",
+            "modified": "2027-01-01T16:06:22",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5392,10 +5392,66 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain a mechanical consequence distinct from the excerpt",
+                  "reason": "Town and dungeon location",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "eddb167e9b1d874f2021a15586ce11e303193a1051b4ce0b34bc01f162eed83a",
-                  "modified_site": "2026-12-30T20:08:51",
+                  "revision_sha256": "bbb275d74e0a12c495ea3978f03b000d5f05943e7da7ca99147e7c9d24c85c95",
+                  "modified_site": "2027-01-01T16:06:22",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2034:settlement-locations",
+                  "heading": "Settlement locations",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Eight neighboring regions checked",
+                  "fingerprint_boundary": "Settlement locations",
+                  "revision_sha256": "aa0a9625032d568f9f245c5b31082aaf82e8c880eb0e088b741e8971f20e9a52",
+                  "modified_site": "2027-01-01T16:06:22",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2034:local-facilities",
+                  "heading": "Local facilities",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "GamePack store list and locked entrances",
+                  "fingerprint_boundary": "Local facilities",
+                  "revision_sha256": "9659cb127579221a728b300ee2e8ac6662b625eda928b6fef701c08316149775",
+                  "modified_site": "2027-01-01T16:06:22",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2034:travel-and-relocation",
+                  "heading": "Travel and relocation",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Random arrival and following day dusk",
+                  "fingerprint_boundary": "Travel and relocation",
+                  "revision_sha256": "0c6e597490c0c86210cfed671fd69b68eb0c6cc2e2c490eb41b4c4614efa4264",
+                  "modified_site": "2027-01-01T16:06:22",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2034:sources",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Moved six pinned links into shared Sources",
+                  "fingerprint_boundary": "Sources",
+                  "revision_sha256": "a4195067f3b778766e153685d6870a268c05f0844bfbe289daf7c7da320d888a",
+                  "modified_site": "2027-01-01T16:06:22",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5406,17 +5462,33 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Link Town Level Generation and Layout",
+                  "reason": "Added Stores and Wilderness",
                   "fingerprint_boundary": "Native article_related_articles field",
-                  "revision_sha256": "f243ab08aa5689a29d04d8f9faac7c5abf3c0b2c33155ff82aaf5e172ab802f5",
-                  "modified_site": "2026-12-30T19:50:14",
+                  "revision_sha256": "eaf20400f4d5f301e81c40dcd14edd4d42d98848251ef10e33389d10fa9976ae",
+                  "modified_site": "2027-01-01T16:06:22",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "b664b1cadb39110f207100a5d2023f16386b54e7407024c0e1e25e5bb34a63ec",
-              "current_body_and_footer_sha256": "7869ee9fbd809b4b6ca334deacf5e41dc2bb51280756bcb5077d1c171d9b53e0",
-              "scope": "Link Town Level Generation and Layout"
+              "article_revision_sha256": "53af1bea5eeb036bc7c361ee50f186e0ea03ab2db316bc6570c4958f04688ad8",
+              "current_body_and_footer_sha256": "b725207fd14eca7c5e0f9579b6925f7c21d24dd49265c79c4f5df4a306d846a6",
+              "scope": "Body and shared footer fields"
+            },
+            "featured_media": 10852,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "7e2cf900ce2045913fe7d2f1953de6dd4988f1b4",
+              "source_evidence": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+              "pending": [
+                "Structured source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+              "rendering": "1348 and 305 px, caption, navigation, source spacing and related links verified."
             }
           },
           {
