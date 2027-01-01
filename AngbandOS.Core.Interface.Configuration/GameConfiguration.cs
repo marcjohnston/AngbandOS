@@ -1054,7 +1054,7 @@ public class GameConfiguration
 
     [ConfigurationProperty("int[][]",
         Title = "Charisma Price Adjustment Ranges",
-        Description = "Each row gives the inclusive linear score minimum and the adjustment. The first and last values extend to the ends of the scale.")]
+        Description = "Each row gives the inclusive linear score minimum and the price adjustment for charisma (as a percentage of normal price). Scores below the first value are inclusive.  The last score is inclusive.")]
     public virtual int[][] CharismaPriceAdjustmentRanges { get; set; } = new int[][]
     {
         new[] { 30, 130 },
