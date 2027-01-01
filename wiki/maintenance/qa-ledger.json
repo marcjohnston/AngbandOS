@@ -6174,6 +6174,25 @@
               ],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2021&preview=true"
             }
+          },
+          {
+            "id": 1895,
+            "modified": "2027-01-01T01:59:48",
+            "featured_media": 10823,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": false
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "c2043b98665344042e6d1890bc3220b4e0eb5772",
+              "pending": [
+                "mobile rendering",
+                "source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1895&preview=true"
+            }
           }
         ],
         "superseded_articles": [
