@@ -1471,17 +1471,16 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "MaximumEffectiveAbilityScore",
+                    PropertyName = "MaximumAbilityScore",
                     Type = "integer",
-                    Title = "Maximum Effective Ability Score",
-                    LabelIfNullable = "",
-                    Description = "Optional cap after applying all bonuses, in tenths of a point.",
+                    Title = "Maximum Ability Score",
+                    Description = "Highest calculated score in tenths of a point. Contributions retain their full values.",
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "AbilityExceptionalNotationBindingKey",
+                    PropertyName = "ExceptionalNotationBindingKey",
                     Type = "foreign-key",
-                    Title = "Ability Exceptional Notation",
+                    Title = "Exceptional Notation",
                     LabelIfNullable = "Ordinary integer",
                     Description = "Notation used to display linear ability scores.",
                     ForeignCollectionName = "ExceptionalNotations",

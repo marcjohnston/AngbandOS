@@ -14,5 +14,4 @@ public class BasicExceptionalNotation : ExceptionalNotationGameConfiguration
     public override int MaximumSuffix => 220;
     public override bool ShowSuffixAtThreshold => false;
     public override string OverflowNotation => "18/***";
-    public override int Scale => 10;
 }

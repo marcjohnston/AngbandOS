@@ -37,6 +37,10 @@ internal abstract class Ability : IGetKey, ISaveGameState
         {
             throw new InvalidOperationException($"Unknown ability score encoding {encoding}.");
         }
+
+        // Earlier saves could cache an uncapped result. Preserve the contributing values.
+        Adjusted = Game.AbilityScores.ClampScore(Adjusted);
+        AdjustedMax = Game.AbilityScores.ClampScore(AdjustedMax);
     }
 
     private int RestoreAdjusted(int innate, int savedClassic)

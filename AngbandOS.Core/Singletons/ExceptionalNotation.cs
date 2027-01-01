@@ -13,7 +13,7 @@ internal sealed class ExceptionalNotation : IGetKey, IToJson
 
     public ExceptionalNotation(Game game, ExceptionalNotationGameConfiguration config)
     {
-        if (config.Scale <= 0 || config.Threshold < 0 || config.MinimumSuffixDigits < 0 ||
+        if (config.Threshold < 0 || config.MinimumSuffixDigits < 0 ||
             config.MaximumSuffix < 0 || config.Separator is null || config.OverflowNotation is null)
             throw new ArgumentException($"Invalid exceptional notation settings for '{config.GetKey}'.");
 
@@ -26,26 +26,30 @@ internal sealed class ExceptionalNotation : IGetKey, IToJson
             MaximumSuffix = config.MaximumSuffix,
             ShowSuffixAtThreshold = config.ShowSuffixAtThreshold,
             OverflowNotation = config.OverflowNotation,
-            Scale = config.Scale,
         };
     }
 
     public string GetKey => _definition.GetKey;
 
-    public string Format(int value)
+    /// <param name="value">The stored integer to display.</param>
+    /// <param name="scale">Number of stored units per whole point.</param>
+    public string Format(int value, int scale)
     {
-        long threshold = (long)_definition.Threshold * _definition.Scale;
+        if (scale <= 0)
+            throw new ArgumentOutOfRangeException(nameof(scale), "Scale must be positive.");
+
+        long threshold = (long)_definition.Threshold * scale;
         long suffix = value - threshold;
         if (_definition.Separator.Length == 0)
         {
             // Compact display uses the last whole score followed by a plus on overflow.
             return suffix > _definition.MaximumSuffix
-                ? Whole(threshold + _definition.MaximumSuffix) + "+"
-                : Whole(value);
+                ? Whole(threshold + _definition.MaximumSuffix, scale) + "+"
+                : Whole(value, scale);
         }
 
         if (suffix < 0 || (suffix == 0 && !_definition.ShowSuffixAtThreshold))
-            return Whole(value);
+            return Whole(value, scale);
         if (suffix > _definition.MaximumSuffix)
             return _definition.OverflowNotation;
 
@@ -53,11 +57,11 @@ internal sealed class ExceptionalNotation : IGetKey, IToJson
         return $"{_definition.Threshold}{_definition.Separator}{digits}";
     }
 
-    private string Whole(long value)
+    private static string Whole(long value, int scale)
     {
         // C# truncates negative quotients toward zero, which already rounds them upward.
-        long score = value / _definition.Scale;
-        if (value % _definition.Scale > 0)
+        long score = value / scale;
+        if (value % scale > 0)
             score++;
         return score.ToString();
     }
