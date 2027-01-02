@@ -9320,6 +9320,42 @@
               "note": "Wisdom: verified 190 values and converted mana, study and failure adjustments. Native Angband f3082213. Verified saved fields, artwork, caption, navigation, 18 source links, related links and dates at 1348 and 305 pixels without overflow.",
               "pending": []
             }
+          },
+          {
+            "id": 1783,
+            "modified": "2027-01-02T05:59:18",
+            "featured_media": 4334,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1783&preview=true",
+              "source_review": "cf6bd7650d63d98b00d422065676c46f586d392b",
+              "current_body_and_footer_sha256": "21a8f14821bed260ceef70bc2e7e32619c14e8456078a088a4baf164aeb5532e",
+              "note": "Ammunition: verified nine kinds, launcher types, breakage rates, Holy Might and allocation examples. Native Angband f3082213. Verified saved fields, art, caption, navigation, sources, related links and dates at 1348 and 305 pixels without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2651,
+            "modified": "2027-01-02T05:59:25",
+            "featured_media": 4331,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2651&preview=true",
+              "source_review": "cf6bd7650d63d98b00d422065676c46f586d392b",
+              "current_body_and_footer_sha256": "d9d78824ec441bd1ecab2b42dcf3d2e1504a2d495415fa8f67689be51a2825c3",
+              "note": "Arrow: verified 1d4 damage, stack generation and cap, 13 ego templates and breakage. Corrected Ego Items link label. Native Angband f3082213. Verified saved fields, art, caption, navigation, sources, related links and dates at 1348 and 305 pixels without overflow.",
+              "pending": []
+            }
           }
         ]
       }
