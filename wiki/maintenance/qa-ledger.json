@@ -9086,7 +9086,7 @@
           },
           {
             "id": 4061,
-            "modified": "2026-12-31T12:05:13",
+            "modified": "2027-01-01T23:02:19",
             "featured_media": 4202,
             "illustration_review": {
               "caption_verified": true,
@@ -9095,12 +9095,13 @@
             },
             "auto_proof": {
               "status": "incomplete",
-              "source_review": "d8c3d8ec1f6813848a6be1558f6169f098e8b557",
+              "source_review": "289fee9d6b41dee9bdff97e4a0c28f05fae78b66",
               "pending": [
-                "mobile rendering",
-                "catalog-detail omits caption, navigation and shared fields. Body sources retained pending template correction."
+                "Confirm final template and saved fields after QA HTTP 500",
+                "Verify desktop and mobile caption, navigation, tables, metadata and shared footer"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4061&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4061&preview=true",
+              "note": "Verified 38 price adjustments and source files. Saved bonus and shop examples, migrated Sources and Related Articles to shared fields. Article template read back before preview failed. Restoration of catalog-detail requested but not confirmed. Check whether legacy body footer needs restoring before further edits."
             }
           },
           {
