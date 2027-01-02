@@ -9356,6 +9356,150 @@
               "note": "Arrow: verified 1d4 damage, stack generation and cap, 13 ego templates and breakage. Corrected Ego Items link label. Native Angband f3082213. Verified saved fields, art, caption, navigation, sources, related links and dates at 1348 and 305 pixels without overflow.",
               "pending": []
             }
+          },
+          {
+            "id": 2655,
+            "modified": "2027-01-02T07:04:52",
+            "featured_media": 4332,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2655&preview=true",
+              "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
+              "current_body_and_footer_sha256": "047d5dfcd9f6f15feb794682fd6cf2b83bab34c86f0cad82cda9516f1caf3329",
+              "note": "Bolt verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2650,
+            "modified": "2027-01-02T07:05:00",
+            "featured_media": 4329,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2650&preview=true",
+              "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
+              "current_body_and_footer_sha256": "3e2119b6814693b8677f1e504a7c48d11c0b36ed3640d3d82a4068d35a9daea6",
+              "note": "Iron Shot verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2652,
+            "modified": "2027-01-02T07:05:03",
+            "featured_media": 4333,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2652&preview=true",
+              "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
+              "current_body_and_footer_sha256": "4f9e0bc1b0291d44c7f9174c0467183a1f6d93e1d47bee2d04a7d50a64fda8d0",
+              "note": "Mithril Arrow verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2656,
+            "modified": "2027-01-02T07:05:12",
+            "featured_media": 4330,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2656&preview=true",
+              "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
+              "current_body_and_footer_sha256": "496fb7f2542b896940c09d24b27eaa997edd1ef386d3614705bba8d8998e9f40",
+              "note": "Mithril Bolt verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2649,
+            "modified": "2027-01-02T07:05:17",
+            "featured_media": 4422,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2649&preview=true",
+              "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
+              "current_body_and_footer_sha256": "017c50068cedaf08ff5545c085c84047913e1e46f5ea16540cfa1b50f9c23301",
+              "note": "Mithril Shot verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2648,
+            "modified": "2027-01-02T07:05:24",
+            "featured_media": 4420,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2648&preview=true",
+              "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
+              "current_body_and_footer_sha256": "c6039b86d79412879f2eb20082ef6a18770b9951e58bd2232bb1b32ad214af58",
+              "note": "Rounded Pebble verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2653,
+            "modified": "2027-01-02T07:05:26",
+            "featured_media": 4419,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2653&preview=true",
+              "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
+              "current_body_and_footer_sha256": "2af479d3d9403854391092d638335790d726eec5698944a912c86c537e156c3a",
+              "note": "Seeker Arrow verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2654,
+            "modified": "2027-01-02T07:05:34",
+            "featured_media": 4421,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2654&preview=true",
+              "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
+              "current_body_and_footer_sha256": "9894d6e05fc9a632d56c051ce105aa68463c0222d06574ade40147cfa192aa03",
+              "note": "Seeker Bolt verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
+              "pending": []
+            }
           }
         ]
       }
