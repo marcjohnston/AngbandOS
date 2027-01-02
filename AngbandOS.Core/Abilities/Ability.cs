@@ -17,16 +17,21 @@ internal abstract class Ability : IGetKey, ISaveGameState
         Game = game;
     }
 
-    public WeightedAdjustment IncreaseWeightedAdjustment { get; private set; } = null!;
-    public WeightedAdjustment DecreaseWeightedAdjustment { get; private set; } = null!;
+    /// <summary>Selects a signed gain from the current innate score.</summary>
+    public AdjustmentTable IncreaseAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects a signed drain from the current innate score and drain severity.</summary>
+    public AdjustmentTable DecreaseAdjustmentTable { get; private set; } = null!;
 
-    internal string IncreaseBindingKey { get; set; } = null!;
-    internal string DecreaseBindingKey { get; set; } = null!;
+    /// <summary>Gamepack key for this ability’s increase table.</summary>
+    internal string IncreaseAdjustmentTableBindingKey { get; set; } = null!;
+    /// <summary>Gamepack key for this ability’s decrease table.</summary>
+    internal string DecreaseAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Resolves both tables after the repository has assigned the ability’s keys.</summary>
     public void Bind()
     {
-        IncreaseWeightedAdjustment = Game.SingletonRepository.Get<WeightedAdjustment>(IncreaseBindingKey);
-        DecreaseWeightedAdjustment = Game.SingletonRepository.Get<WeightedAdjustment>(DecreaseBindingKey);
+        IncreaseAdjustmentTable = Game.SingletonRepository.Get<AdjustmentTable>(IncreaseAdjustmentTableBindingKey);
+        DecreaseAdjustmentTable = Game.SingletonRepository.Get<AdjustmentTable>(DecreaseAdjustmentTableBindingKey);
     }
 
     public void RestoreGame(RestoreGameState restoreGameState) 
@@ -95,108 +100,66 @@ internal abstract class Ability : IGetKey, ISaveGameState
     public string Name => $"{Abbreviation}: ";
     public abstract (string bonus1, string bonus2, string bonus3, string bonus4, string bonus5) GetBonuses();
 
-    /// <summary>
-    /// Price adjustment for charisma (as a percentage of normal price)
-    /// </summary>
-    public int CharismaPriceAdjustment => Game.CharismaPriceAdjustment.GetAdjustment(Adjusted);
+    /// <summary>Selects the Charisma price adjustment as a percentage of normal price.</summary>
+    public int CharismaPriceAdjustment => Game.CharismaPriceAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Con bonus to health (per hit die), stored as double actual bonus
-    /// </summary>
-    public int ConHealthBonus => Game.ConHealthBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Constitution adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero.</summary>
+    public int ConHealthBonus => Game.ConHealthBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Con bonus to recovery from wounds and poison
-    /// </summary>
-    public int ConRecoverySpeed => Game.ConRecoverySpeed.GetAdjustment(Adjusted);
+    /// <summary>Selects the Constitution bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way.</summary>
+    public int ConRecoverySpeed => Game.ConRecoverySpeedAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Dex bonus to armor class (stored as bonus)
-    /// </summary>
-    public int DexArmorClassBonus => Game.DexArmorClassBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Dexterity bonus or penalty added directly to armor class.</summary>
+    public int DexArmorClassBonus => Game.DexArmorClassBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Dex bonus for attacks (stored as bonus)
-    /// </summary>
-    public int DexAttackBonus => Game.DexAttackBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Dexterity bonus or penalty to hit. It combines with the Strength bonus to hit.</summary>
+    public int DexAttackBonus => Game.DexAttackBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Dex component put towards number of attacks
-    /// </summary>
-    public int DexAttackSpeedComponent => Game.DexAttackSpeedComponent.GetAdjustment(Adjusted);
+    /// <summary>Selects the Dexterity column in the melee attacks per round table. Values above 11 use column 11.</summary>
+    public int DexAttackSpeedComponent => Game.DexAttackSpeedComponentAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Dex bonus for disarming traps
-    /// </summary>
-    public int DexDisarmBonus => Game.DexDisarmBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Dexterity bonus added to the trap disarming skill alongside the Intelligence bonus.</summary>
+    public int DexDisarmBonus => Game.DexDisarmBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Dex-based chance to avoid theft
-    /// </summary>
-    public int DexTheftAvoidance => Game.DexTheftAvoidance.GetAdjustment(Adjusted);
+    /// <summary>Selects the Dexterity contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed.</summary>
+    public int DexTheftAvoidance => Game.DexTheftAvoidanceAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Number of half-spells per level
-    /// </summary>
-    public int HalfSpellsPerLevel => Game.HalfSpellsPerLevel.GetAdjustment(Adjusted);
+    /// <summary>Selects the number of half-spells allowed per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
+    public int HalfSpellsPerLevel => Game.HalfSpellsPerLevelAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Int bonus to disarm traps
-    /// </summary>
-    public int IntDisarmBonus => Game.IntDisarmBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Intelligence bonus added to the trap disarming skill alongside the Dexterity bonus.</summary>
+    public int IntDisarmBonus => Game.IntDisarmBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Int bonus to using devices
-    /// </summary>
-    public int IntUseDeviceBonus => Game.IntUseDeviceBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Intelligence bonus added to the skill used to activate magic devices.</summary>
+    public int IntUseDeviceBonus => Game.IntUseDeviceBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Bonus to mana per level, (stored as double actual bonus)
-    /// </summary>
-    public int ManaBonus => Game.ManaBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the mana allowance in half mana points per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
+    public int ManaBonus => Game.ManaBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Spell failure reduction
-    /// </summary>
-    public int SpellFailureReduction => Game.SpellFailureReduction.GetAdjustment(Adjusted);
+    /// <summary>Selects the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3.</summary>
+    public int SpellFailureReduction => Game.SpellFailureReductionAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Minimum spell failure chance
-    /// </summary>
-    public int SpellMinFailChance => Game.SpellMinFailChance.GetAdjustment(Adjusted);
+    /// <summary>Selects the minimum spell failure chance as a percentage. A higher minimum set by the character class takes precedence.</summary>
+    public int SpellMinFailChance => Game.SpellMinFailChanceAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Str bonus for attacks (stored as bonus)
-    /// </summary>
-    public int StrAttackBonus => Game.StrAttackBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Strength bonus or penalty to hit. It combines with the Dexterity bonus to hit.</summary>
+    public int StrAttackBonus => Game.StrAttackBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Str component put towards number of attacks
-    /// </summary>
-    public int StrAttackSpeedComponent => Game.StrAttackSpeedComponent.GetAdjustment(Adjusted);
+    /// <summary>Selects the Strength component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.</summary>
+    public int StrAttackSpeedComponent => Game.StrAttackSpeedComponentAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Str-based carrying capacity (tenths of lb)
-    /// </summary>
-    public int StrCarryingCapacity => Game.StrCarryingCapacity.GetAdjustment(Adjusted);
+    /// <summary>Selects the Strength value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.</summary>
+    public int StrCarryingCapacity => Game.StrCarryingCapacityAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Str bonus to damage
-    /// </summary>
-    public int StrDamageBonus => Game.StrDamageBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Strength bonus or penalty to attack damage, in points.</summary>
+    public int StrDamageBonus => Game.StrDamageBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Str bonus to digging
-    /// </summary>
-    public int StrDiggingBonus => Game.StrDiggingBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Strength bonus added to the tunneling skill used for digging.</summary>
+    public int StrDiggingBonus => Game.StrDiggingBonusAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Str-based max weapon weight (tenths of lb)
-    /// </summary>
-    public int StrMaxWeaponWeight => Game.StrMaxWeaponWeight.GetAdjustment(Adjusted);
+    /// <summary>Selects the maximum weapon weight in whole pounds that the character can wield without a heavy weapon penalty. The comparison drops any fractional pound from the weapon weight.</summary>
+    public int StrMaxWeaponWeight => Game.StrMaxWeaponWeightAdjustmentTable.GetAdjustment(Adjusted);
 
-    /// <summary>
-    /// Wis bonus to saving throws
-    /// </summary>
-    public int WisSavingThrowBonus => Game.WisSavingThrowBonus.GetAdjustment(Adjusted);
+    /// <summary>Selects the Wisdom bonus added to the saving throw skill used to resist hostile effects.</summary>
+    public int WisSavingThrowBonus => Game.WisSavingThrowBonusAdjustmentTable.GetAdjustment(Adjusted);
 }

@@ -18,6 +18,7 @@ internal class GameExpressionParseLanguage : ParseLanguage
     public override FactorParser[] FactorParsers => new FactorParser[]
     {
         new ParenthesisFactorParser(),
+        new NumericFunctionFactorParser(),
         new BooleanFactorParser(),
         new DecimalFactorParser(), // A decimal value needs to be parsed before an integer attempt is made.
         new IntegerFactorParser(),

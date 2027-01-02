@@ -1,18 +1,19 @@
 ﻿namespace AngbandOS.GamePacks.Cthangband;
 
-public class DexArmorClassBonus : WeightedAdjustmentGameConfiguration
+/// <summary>Selects the Dexterity bonus or penalty to hit. It combines with the Strength bonus to hit.</summary>
+public class DexAttackBonusAdjustmentTable : AdjustmentTableGameConfiguration
 {
+    /// <inheritdoc/>
     public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
-        (30, 0, 1, -4, -4),
-        (31, 0, 1, -3, -3),
-        (41, 0, 1, -2, -2),
+        (30, 0, 1, -3, -3),
+        (31, 0, 1, -2, -2),
         (51, 0, 1, -1, -1),
-        (61, 0, 1, 0, 0),
-        (141, 0, 1, 1, 1),
-        (171, 0, 1, 2, 2),
-        (230, 0, 1, 3, 3),
-        (260, 0, 1, 4, 4),
+        (71, 0, 1, 0, 0),
+        (151, 0, 1, 1, 1),
+        (161, 0, 1, 2, 2),
+        (171, 0, 1, 3, 3),
+        (230, 0, 1, 4, 4),
         (270, 0, 1, 5, 5),
         (280, 0, 1, 6, 6),
         (290, 0, 1, 7, 7),

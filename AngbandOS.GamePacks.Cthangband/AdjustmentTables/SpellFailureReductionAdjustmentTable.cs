@@ -1,7 +1,9 @@
 ﻿namespace AngbandOS.GamePacks.Cthangband;
 
-public class SpellFailureReduction : WeightedAdjustmentGameConfiguration
+/// <summary>Selects the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3.</summary>
+public class SpellFailureReductionAdjustmentTable : AdjustmentTableGameConfiguration
 {
+    /// <inheritdoc/>
     public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
         (30, 0, 1, 0, 0),

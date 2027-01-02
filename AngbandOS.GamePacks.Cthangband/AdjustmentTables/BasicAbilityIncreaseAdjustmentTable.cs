@@ -1,7 +1,9 @@
 ﻿namespace AngbandOS.GamePacks.Cthangband;
 
-public class BasicAbilityIncrease : WeightedAdjustmentGameConfiguration
+/// <summary>Returns a gain in linear tenths based on the current innate score. Rows at the same score describe alternative gains.</summary>
+public class BasicAbilityIncreaseAdjustmentTable : AdjustmentTableGameConfiguration
 {
+    /// <inheritdoc/>
     public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
         (30, 0, 75, 10, 10),

@@ -1,7 +1,9 @@
 ﻿namespace AngbandOS.GamePacks.Cthangband;
 
-public class StrAttackSpeedComponent : WeightedAdjustmentGameConfiguration
+/// <summary>Selects the Strength component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.</summary>
+public class StrAttackSpeedComponentAdjustmentTable : AdjustmentTableGameConfiguration
 {
+    /// <inheritdoc/>
     public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
         (30, 0, 1, 3, 3),

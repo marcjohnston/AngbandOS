@@ -1,7 +1,9 @@
 ﻿namespace AngbandOS.GamePacks.Cthangband;
 
-public class StrCarryingCapacity : WeightedAdjustmentGameConfiguration
+/// <summary>Selects the Strength value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.</summary>
+public class StrCarryingCapacityAdjustmentTable : AdjustmentTableGameConfiguration
 {
+    /// <inheritdoc/>
     public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
         (30, 0, 1, 5, 5),

@@ -143,7 +143,7 @@ public class GameConfiguration
         gameConfiguration.GameCommands = LoadFromAssembly<GameCommandGameConfiguration>(assembly);
         gameConfiguration.GameMessageWidgets = LoadFromAssembly<GameMessageWidgetGameConfiguration>(assembly);
         gameConfiguration.ExceptionalNotations = LoadFromAssembly<ExceptionalNotationGameConfiguration>(assembly);
-        gameConfiguration.WeightedAdjustments = LoadFromAssembly<WeightedAdjustmentGameConfiguration>(assembly);
+        gameConfiguration.AdjustmentTables = LoadFromAssembly<AdjustmentTableGameConfiguration>(assembly);
         gameConfiguration.Genders = LoadFromAssembly<GenderGameConfiguration>(assembly);
         gameConfiguration.Gods = LoadFromAssembly<GodGameConfiguration>(assembly);
         gameConfiguration.HelpGroups = LoadFromAssembly<HelpGroupGameConfiguration>(assembly);
@@ -647,20 +647,22 @@ public class GameConfiguration
         EntityNounTitle = "Exceptional Notation")]
     public virtual ExceptionalNotationGameConfiguration[]? ExceptionalNotations { get; set; } = null;
 
+    /// <summary>Definitions shared by ability changes and score-dependent gameplay calculations.</summary>
     [ConfigurationCollection(
-        "WeightedAdjustments",
-        Title = "Weighted Adjustments",
+        "AdjustmentTables",
+        Title = "Adjustment Tables",
         Summary = "Reusable signed changes selected by value, severity and weight.",
-        EntityNounTitle = "Weighted Adjustment")]
-    public virtual WeightedAdjustmentGameConfiguration[]? WeightedAdjustments { get; set; } = null;
+        EntityNounTitle = "Adjustment Table")]
+    public virtual AdjustmentTableGameConfiguration[]? AdjustmentTables { get; set; } = null;
 
-    [ConfigurationProperty("(string AbilityBindingKey, string IncreaseBindingKey, string DecreaseBindingKey)[]",
+    /// <summary>Pairs every ability with the tables that change its innate score in tenths.</summary>
+    [ConfigurationProperty("(string AbilityBindingKey, string IncreaseAdjustmentTableBindingKey, string DecreaseAdjustmentTableBindingKey)[]",
         Title = "Ability Adjustment Bindings",
         Description = "Assign one increase and one decrease to each ability by key. Both return signed changes in linear units.")]
     [ConfigurationTupleItem("AbilityBindingKey", Title = "Ability")]
-    [ConfigurationTupleItem("IncreaseBindingKey", Title = "Increase", ForeignCollectionName = nameof(GameConfiguration.WeightedAdjustments), Inline = false)]
-    [ConfigurationTupleItem("DecreaseBindingKey", Title = "Decrease", ForeignCollectionName = nameof(GameConfiguration.WeightedAdjustments), Inline = false)]
-    public virtual (string AbilityBindingKey, string IncreaseBindingKey, string DecreaseBindingKey)[] AbilityAdjustmentBindings { get; set; } = System.Array.Empty<(string AbilityBindingKey, string IncreaseBindingKey, string DecreaseBindingKey)>();
+    [ConfigurationTupleItem("IncreaseAdjustmentTableBindingKey", Title = "Increase", ForeignCollectionName = nameof(GameConfiguration.AdjustmentTables), Inline = false)]
+    [ConfigurationTupleItem("DecreaseAdjustmentTableBindingKey", Title = "Decrease", ForeignCollectionName = nameof(GameConfiguration.AdjustmentTables), Inline = false)]
+    public virtual (string AbilityBindingKey, string IncreaseAdjustmentTableBindingKey, string DecreaseAdjustmentTableBindingKey)[] AbilityAdjustmentBindings { get; set; } = System.Array.Empty<(string AbilityBindingKey, string IncreaseAdjustmentTableBindingKey, string DecreaseAdjustmentTableBindingKey)>();
 
     [ConfigurationCollection(
         "Genders",
@@ -1061,137 +1063,152 @@ public class GameConfiguration
         Description = "Highest calculated score in tenths of a point. Contributions retain their full values.")]
     public virtual int MaximumAbilityScore { get; set; } = 400;
 
-    [ConfigurationProperty("string",
-        Title = "Ability Check Power",
-        Description = "Selects the die size for ability checks. The CHA expression uses the same power rating.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string AbilityCheckPowerBindingKey { get; set; } = null!;
-
+    /// <summary>Selects the Charisma price adjustment as a percentage of normal price.</summary>
     [ConfigurationProperty("string",
         Title = "Charisma Price Adjustment",
         Description = "Selects the Charisma price adjustment as a percentage of normal price.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string CharismaPriceAdjustmentBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string CharismaPriceAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Constitution adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero.</summary>
     [ConfigurationProperty("string",
         Title = "Con Health Bonus",
         Description = "Selects the Constitution adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string ConHealthBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string ConHealthBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Constitution bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way.</summary>
     [ConfigurationProperty("string",
         Title = "Con Recovery Speed",
         Description = "Selects the Constitution bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string ConRecoverySpeedBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string ConRecoverySpeedAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Dexterity bonus or penalty added directly to armor class.</summary>
     [ConfigurationProperty("string",
         Title = "Dex Armor Class Bonus",
         Description = "Selects the Dexterity bonus or penalty added directly to armor class.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string DexArmorClassBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string DexArmorClassBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Dexterity bonus or penalty to hit. It combines with the Strength bonus to hit.</summary>
     [ConfigurationProperty("string",
         Title = "Dex Attack Bonus",
         Description = "Selects the Dexterity bonus or penalty to hit. It combines with the Strength bonus to hit.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string DexAttackBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string DexAttackBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Dexterity column in the melee attacks per round table. Values above 11 use column 11.</summary>
     [ConfigurationProperty("string",
         Title = "Dex Attack Speed Component",
         Description = "Selects the Dexterity column in the melee attacks per round table. Values above 11 use column 11.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string DexAttackSpeedComponentBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string DexAttackSpeedComponentAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Dexterity bonus added to the trap disarming skill alongside the Intelligence bonus.</summary>
     [ConfigurationProperty("string",
         Title = "Dex Disarm Bonus",
         Description = "Selects the Dexterity bonus added to the trap disarming skill alongside the Intelligence bonus.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string DexDisarmBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string DexDisarmBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Dexterity contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed.</summary>
     [ConfigurationProperty("string",
         Title = "Dex Theft Avoidance",
         Description = "Selects the Dexterity contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string DexTheftAvoidanceBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string DexTheftAvoidanceAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the number of half-spells allowed per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
     [ConfigurationProperty("string",
         Title = "Half Spells Per Level",
         Description = "Selects the number of half-spells allowed per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string HalfSpellsPerLevelBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string HalfSpellsPerLevelAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Intelligence bonus added to the trap disarming skill alongside the Dexterity bonus.</summary>
     [ConfigurationProperty("string",
         Title = "Int Disarm Bonus",
         Description = "Selects the Intelligence bonus added to the trap disarming skill alongside the Dexterity bonus.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string IntDisarmBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string IntDisarmBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Intelligence bonus added to the skill used to activate magic devices.</summary>
     [ConfigurationProperty("string",
         Title = "Int Use Device Bonus",
         Description = "Selects the Intelligence bonus added to the skill used to activate magic devices.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string IntUseDeviceBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string IntUseDeviceBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the mana allowance in half mana points per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
     [ConfigurationProperty("string",
         Title = "Mana Bonus",
         Description = "Selects the mana allowance in half mana points per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string ManaBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string ManaBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3.</summary>
     [ConfigurationProperty("string",
         Title = "Spell Failure Reduction",
         Description = "Selects the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string SpellFailureReductionBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string SpellFailureReductionAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the minimum spell failure chance as a percentage. A higher minimum set by the character class takes precedence.</summary>
     [ConfigurationProperty("string",
         Title = "Spell Min Fail Chance",
         Description = "Selects the minimum spell failure chance as a percentage. A higher minimum set by the character class takes precedence.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string SpellMinFailChanceBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string SpellMinFailChanceAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Strength bonus or penalty to hit. It combines with the Dexterity bonus to hit.</summary>
     [ConfigurationProperty("string",
         Title = "Str Attack Bonus",
         Description = "Selects the Strength bonus or penalty to hit. It combines with the Dexterity bonus to hit.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string StrAttackBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string StrAttackBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Strength component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.</summary>
     [ConfigurationProperty("string",
         Title = "Str Attack Speed Component",
         Description = "Selects the Strength component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string StrAttackSpeedComponentBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string StrAttackSpeedComponentAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Strength value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.</summary>
     [ConfigurationProperty("string",
         Title = "Str Carrying Capacity",
         Description = "Selects the Strength value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string StrCarryingCapacityBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string StrCarryingCapacityAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Strength bonus or penalty to attack damage, in points.</summary>
     [ConfigurationProperty("string",
         Title = "Str Damage Bonus",
         Description = "Selects the Strength bonus or penalty to attack damage, in points.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string StrDamageBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string StrDamageBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Strength bonus added to the tunneling skill used for digging.</summary>
     [ConfigurationProperty("string",
         Title = "Str Digging Bonus",
         Description = "Selects the Strength bonus added to the tunneling skill used for digging.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string StrDiggingBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string StrDiggingBonusAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the maximum weapon weight in whole pounds that the character can wield without a heavy weapon penalty. The comparison drops any fractional pound from the weapon weight.</summary>
     [ConfigurationProperty("string",
         Title = "Str Max Weapon Weight",
         Description = "Selects the maximum weapon weight in whole pounds that the character can wield without a heavy weapon penalty. The comparison drops any fractional pound from the weapon weight.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string StrMaxWeaponWeightBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string StrMaxWeaponWeightAdjustmentTableBindingKey { get; set; } = null!;
 
+    /// <summary>Selects the Wisdom bonus added to the saving throw skill used to resist hostile effects.</summary>
     [ConfigurationProperty("string",
         Title = "Wis Saving Throw Bonus",
         Description = "Selects the Wisdom bonus added to the saving throw skill used to resist hostile effects.")]
-    [ConfigurationForeignKey(nameof(WeightedAdjustments))]
-    public virtual string WisSavingThrowBonusBindingKey { get; set; } = null!;
+    [ConfigurationForeignKey(nameof(AdjustmentTables))]
+    public virtual string WisSavingThrowBonusAdjustmentTableBindingKey { get; set; } = null!;
 
     [ConfigurationProperty("int[][]",
         Title = "Blows Table",

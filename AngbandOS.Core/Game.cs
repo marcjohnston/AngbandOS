@@ -9,72 +9,98 @@ namespace AngbandOS.Core;
 internal class Game : ISaveGameState
 {
     #region Ability scores
+    /// <summary>Number of linear score units in one whole ability point.</summary>
     public const int AbilityScoreStep = 10;
+    /// <summary>Lower bound for both innate and effective scores, in tenths.</summary>
     public int MinimumAbilityScore { get; }
+    /// <summary>Upper bound for natural growth, before bonuses.</summary>
     public int MaximumInnateAbilityScore { get; }
+    /// <summary>Upper bound applied after combining all bonuses.</summary>
     public int MaximumAbilityScore { get; }
 
-    public WeightedAdjustment AbilityCheckPower { get; private set; } = null!;
-    public WeightedAdjustment CharismaPriceAdjustment { get; private set; } = null!;
-    public WeightedAdjustment ConHealthBonus { get; private set; } = null!;
-    public WeightedAdjustment ConRecoverySpeed { get; private set; } = null!;
-    public WeightedAdjustment DexArmorClassBonus { get; private set; } = null!;
-    public WeightedAdjustment DexAttackBonus { get; private set; } = null!;
-    public WeightedAdjustment DexAttackSpeedComponent { get; private set; } = null!;
-    public WeightedAdjustment DexDisarmBonus { get; private set; } = null!;
-    public WeightedAdjustment DexTheftAvoidance { get; private set; } = null!;
-    public WeightedAdjustment HalfSpellsPerLevel { get; private set; } = null!;
-    public WeightedAdjustment IntDisarmBonus { get; private set; } = null!;
-    public WeightedAdjustment IntUseDeviceBonus { get; private set; } = null!;
-    public WeightedAdjustment ManaBonus { get; private set; } = null!;
-    public WeightedAdjustment SpellFailureReduction { get; private set; } = null!;
-    public WeightedAdjustment SpellMinFailChance { get; private set; } = null!;
-    public WeightedAdjustment StrAttackBonus { get; private set; } = null!;
-    public WeightedAdjustment StrAttackSpeedComponent { get; private set; } = null!;
-    public WeightedAdjustment StrCarryingCapacity { get; private set; } = null!;
-    public WeightedAdjustment StrDamageBonus { get; private set; } = null!;
-    public WeightedAdjustment StrDiggingBonus { get; private set; } = null!;
-    public WeightedAdjustment StrMaxWeaponWeight { get; private set; } = null!;
-    public WeightedAdjustment WisSavingThrowBonus { get; private set; } = null!;
+    /// <summary>Selects the Charisma price adjustment as a percentage of normal price.</summary>
+    public AdjustmentTable CharismaPriceAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Constitution adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero.</summary>
+    public AdjustmentTable ConHealthBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Constitution bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way.</summary>
+    public AdjustmentTable ConRecoverySpeedAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Dexterity bonus or penalty added directly to armor class.</summary>
+    public AdjustmentTable DexArmorClassBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Dexterity bonus or penalty to hit. It combines with the Strength bonus to hit.</summary>
+    public AdjustmentTable DexAttackBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Dexterity column in the melee attacks per round table. Values above 11 use column 11.</summary>
+    public AdjustmentTable DexAttackSpeedComponentAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Dexterity bonus added to the trap disarming skill alongside the Intelligence bonus.</summary>
+    public AdjustmentTable DexDisarmBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Dexterity contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed.</summary>
+    public AdjustmentTable DexTheftAvoidanceAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the number of half-spells allowed per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
+    public AdjustmentTable HalfSpellsPerLevelAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Intelligence bonus added to the trap disarming skill alongside the Dexterity bonus.</summary>
+    public AdjustmentTable IntDisarmBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Intelligence bonus added to the skill used to activate magic devices.</summary>
+    public AdjustmentTable IntUseDeviceBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the mana allowance in half mana points per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
+    public AdjustmentTable ManaBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3.</summary>
+    public AdjustmentTable SpellFailureReductionAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the minimum spell failure chance as a percentage. A higher minimum set by the character class takes precedence.</summary>
+    public AdjustmentTable SpellMinFailChanceAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Strength bonus or penalty to hit. It combines with the Dexterity bonus to hit.</summary>
+    public AdjustmentTable StrAttackBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Strength component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.</summary>
+    public AdjustmentTable StrAttackSpeedComponentAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Strength value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.</summary>
+    public AdjustmentTable StrCarryingCapacityAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Strength bonus or penalty to attack damage, in points.</summary>
+    public AdjustmentTable StrDamageBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Strength bonus added to the tunneling skill used for digging.</summary>
+    public AdjustmentTable StrDiggingBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the maximum weapon weight in whole pounds that the character can wield without a heavy weapon penalty. The comparison drops any fractional pound from the weapon weight.</summary>
+    public AdjustmentTable StrMaxWeaponWeightAdjustmentTable { get; private set; } = null!;
+    /// <summary>Selects the Wisdom bonus added to the saving throw skill used to resist hostile effects.</summary>
+    public AdjustmentTable WisSavingThrowBonusAdjustmentTable { get; private set; } = null!;
 
-    internal void BindWeightedAdjustments(GameConfiguration gameConfiguration)
+    /// <summary>Resolves each gameplay table after the repository has bound its rows.</summary>
+    internal void BindAdjustmentTables(GameConfiguration gameConfiguration)
     {
-        AbilityCheckPower = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.AbilityCheckPowerBindingKey);
-        CharismaPriceAdjustment = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.CharismaPriceAdjustmentBindingKey);
-        ConHealthBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.ConHealthBonusBindingKey);
-        ConRecoverySpeed = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.ConRecoverySpeedBindingKey);
-        DexArmorClassBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexArmorClassBonusBindingKey);
-        DexAttackBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexAttackBonusBindingKey);
-        DexAttackSpeedComponent = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexAttackSpeedComponentBindingKey);
-        DexDisarmBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexDisarmBonusBindingKey);
-        DexTheftAvoidance = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexTheftAvoidanceBindingKey);
-        HalfSpellsPerLevel = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.HalfSpellsPerLevelBindingKey);
-        IntDisarmBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.IntDisarmBonusBindingKey);
-        IntUseDeviceBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.IntUseDeviceBonusBindingKey);
-        ManaBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.ManaBonusBindingKey);
-        SpellFailureReduction = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.SpellFailureReductionBindingKey);
-        SpellMinFailChance = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.SpellMinFailChanceBindingKey);
-        StrAttackBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrAttackBonusBindingKey);
-        StrAttackSpeedComponent = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrAttackSpeedComponentBindingKey);
-        StrCarryingCapacity = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrCarryingCapacityBindingKey);
-        StrDamageBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrDamageBonusBindingKey);
-        StrDiggingBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrDiggingBonusBindingKey);
-        StrMaxWeaponWeight = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrMaxWeaponWeightBindingKey);
-        WisSavingThrowBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.WisSavingThrowBonusBindingKey);
+        CharismaPriceAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.CharismaPriceAdjustmentTableBindingKey);
+        ConHealthBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.ConHealthBonusAdjustmentTableBindingKey);
+        ConRecoverySpeedAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.ConRecoverySpeedAdjustmentTableBindingKey);
+        DexArmorClassBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexArmorClassBonusAdjustmentTableBindingKey);
+        DexAttackBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexAttackBonusAdjustmentTableBindingKey);
+        DexAttackSpeedComponentAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexAttackSpeedComponentAdjustmentTableBindingKey);
+        DexDisarmBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexDisarmBonusAdjustmentTableBindingKey);
+        DexTheftAvoidanceAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexTheftAvoidanceAdjustmentTableBindingKey);
+        HalfSpellsPerLevelAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.HalfSpellsPerLevelAdjustmentTableBindingKey);
+        IntDisarmBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.IntDisarmBonusAdjustmentTableBindingKey);
+        IntUseDeviceBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.IntUseDeviceBonusAdjustmentTableBindingKey);
+        ManaBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.ManaBonusAdjustmentTableBindingKey);
+        SpellFailureReductionAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.SpellFailureReductionAdjustmentTableBindingKey);
+        SpellMinFailChanceAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.SpellMinFailChanceAdjustmentTableBindingKey);
+        StrAttackBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrAttackBonusAdjustmentTableBindingKey);
+        StrAttackSpeedComponentAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrAttackSpeedComponentAdjustmentTableBindingKey);
+        StrCarryingCapacityAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrCarryingCapacityAdjustmentTableBindingKey);
+        StrDamageBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrDamageBonusAdjustmentTableBindingKey);
+        StrDiggingBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrDiggingBonusAdjustmentTableBindingKey);
+        StrMaxWeaponWeightAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrMaxWeaponWeightAdjustmentTableBindingKey);
+        WisSavingThrowBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.WisSavingThrowBonusAdjustmentTableBindingKey);
     }
 
-    // Sum all contributions before clamping so equipment order cannot affect the result.
+    /// <summary>Converts the total whole-point bonus to tenths and clamps once, independent of equipment order.</summary>
     public int ApplyAbilityBonus(int innate, int wholePoints) =>
         ClampAbilityScore(innate + (long)wholePoints * AbilityScoreStep);
 
+    /// <summary>Limits an effective score after all bonus contributions have been summed.</summary>
     public int ClampAbilityScore(long score) => (int)Math.Clamp(score, (long)MinimumAbilityScore, MaximumAbilityScore);
 
+    /// <summary>Limits a natural score after a gain or drain, before applying bonuses.</summary>
     public int ClampInnateAbilityScore(long score) => (int)Math.Clamp(score, (long)MinimumAbilityScore, MaximumInnateAbilityScore);
     #endregion
 
     private ExceptionalNotation ScoreNotation { get; }
 
-    // The character sheet and sidebar each reserve six columns for a score.
+    /// <summary>Formats a linear score for the six columns reserved on the character sheet and sidebar.</summary>
     public string FormatAbilityScore(int value)
     {
         string text = ScoreNotation.Format(value, AbilityScoreStep);
@@ -1878,7 +1904,8 @@ internal class Game : ISaveGameState
 
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.Random), _mainSequence);
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetDifficulty), () => Difficulty); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => AbilityCheckPower.GetAdjustment(charismaAbility.Adjusted)); // Provide a function to retrieve the current charisma.
+        // CHA exposes the effective score in tenths, including equipment and other bonuses.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => charismaAbility.Adjusted);
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetHealth), () => Health.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetExperienceLevel), () => ExperienceLevel.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
     }
@@ -7883,7 +7910,7 @@ internal class Game : ISaveGameState
     /// </summary>
     /// <param name="minLevel"> The minimum level for the power </param>
     /// <param name="cost"> The cost in mana to use the power </param>
-    /// <param name="useStat"> The ability score used for the power </param>
+    /// <param name="useStat"> The ability whose innate score in tenths determines the size of the first die. </param>
     /// <param name="difficulty"> The difficulty of the power to use </param>
     /// <returns> True if the power worked, false if it didn't </returns>
     public bool CheckIfRacialPowerWorks(int minLevel, int cost, Ability useStat, int difficulty)
@@ -7945,8 +7972,12 @@ internal class Game : ISaveGameState
             Mana.AddValue(-((cost / 2) + DieRoll(cost / 2)));
         }
 
-        // Check to see if we were successful
-        if (DieRoll(AbilityCheckPower.GetAdjustment(useStat.Innate)) >= (difficulty / 2) + DieRoll(difficulty / 2))
+        // Each started whole point through 18 gives one die face. Above 18 each tenth
+        // gives one more. Roll first so the difficulty draw stays in the same sequence.
+        const int breakpoint = 18 * AbilityScoreStep;
+        int ordinaryFaces = (Math.Min(useStat.Innate, breakpoint) + AbilityScoreStep - 1) / AbilityScoreStep;
+        int additionalFaces = Math.Max(0, useStat.Innate - breakpoint);
+        if (DieRoll(ordinaryFaces + additionalFaces) >= (difficulty / 2) + DieRoll(difficulty / 2))
         {
             return true;
         }
@@ -12696,7 +12727,7 @@ internal class Game : ISaveGameState
         if (score <= MinimumAbilityScore)
             return score;
 
-        int change = ability.DecreaseWeightedAdjustment.GetAdjustment(score, severity);
+        int change = ability.DecreaseAdjustmentTable.GetAdjustment(score, severity);
         return ClampInnateAbilityScore((long)score + change);
     }
 
@@ -13185,7 +13216,7 @@ internal class Game : ISaveGameState
         if (which.Innate >= MaximumInnateAbilityScore)
             return false;
 
-        int change = which.IncreaseWeightedAdjustment.GetAdjustment(which.Innate);
+        int change = which.IncreaseAdjustmentTable.GetAdjustment(which.Innate);
         int score = ClampInnateAbilityScore((long)which.Innate + change);
         if (score == which.Innate)
             return false;

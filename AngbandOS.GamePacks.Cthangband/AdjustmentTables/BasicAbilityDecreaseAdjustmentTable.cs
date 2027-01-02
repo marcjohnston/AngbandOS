@@ -1,7 +1,9 @@
 ﻿namespace AngbandOS.GamePacks.Cthangband;
 
-public class BasicAbilityDecrease : WeightedAdjustmentGameConfiguration
+/// <summary>Returns a signed drain in linear tenths based on the current innate score and the severity of the attack.</summary>
+public class BasicAbilityDecreaseAdjustmentTable : AdjustmentTableGameConfiguration
 {
+    /// <inheritdoc/>
     public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
         (30, 0, 1, -10, -10),

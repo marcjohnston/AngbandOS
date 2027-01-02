@@ -1,7 +1,9 @@
 ﻿namespace AngbandOS.GamePacks.Cthangband;
 
-public class WisSavingThrowBonus : WeightedAdjustmentGameConfiguration
+/// <summary>Selects the Wisdom bonus added to the saving throw skill used to resist hostile effects.</summary>
+public class WisSavingThrowBonusAdjustmentTable : AdjustmentTableGameConfiguration
 {
+    /// <inheritdoc/>
     public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
         (30, 0, 1, 0, 0),

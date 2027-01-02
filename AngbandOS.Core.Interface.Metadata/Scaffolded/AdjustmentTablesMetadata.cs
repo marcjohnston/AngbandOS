@@ -3,7 +3,7 @@
 // Changes to this file may cause incorrect behavior and will be lost if the code is regenerated.
 // </auto-generated>
 namespace AngbandOS.Core.Interface.Metadata;
-public static class WeightedAdjustmentsMetadata
+public static class AdjustmentTablesMetadata
 {
     public static PropertyMetadata[] Metadata
     {

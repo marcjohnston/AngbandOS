@@ -1,29 +1,34 @@
 ﻿namespace AngbandOS.Core;
 
 /// <summary>Returns a signed adjustment from the applicable value and severity group.</summary>
-internal sealed class WeightedAdjustment : IGetKey, IToJson
+internal sealed class AdjustmentTable : IGetKey, IToJson
 {
     private readonly Game _game;
-    private readonly WeightedAdjustmentGameConfiguration _definition;
+    private readonly AdjustmentTableGameConfiguration _definition;
     private int[] _values = Array.Empty<int>();
     private (int[] Severities, Choice[] Choices)[] _bands = Array.Empty<(int[], Choice[])>();
 
+    /// <summary>Stores one fixed interval or a weighted choice among distinct intervals.</summary>
     private readonly record struct Choice(
         (int Min, int Max) Range,
         WeightedRandom<(int Min, int Max)>? Alternatives);
 
-    public WeightedAdjustment(Game game, WeightedAdjustmentGameConfiguration config)
+    /// <summary>Copies the gamepack rows so binding does not modify the supplied configuration.</summary>
+    public AdjustmentTable(Game game, AdjustmentTableGameConfiguration config)
     {
         _game = game;
-        _definition = new WeightedAdjustmentGameConfiguration
+        _definition = new AdjustmentTableGameConfiguration
         {
             Key = config.GetKey,
             AdjustmentWeights = config.AdjustmentWeights?.ToArray() ?? throw new ArgumentException($"Missing adjustment weights for '{config.GetKey}'.")
         };
     }
 
+    /// <summary>Key used by ability bindings and gameplay lookups.</summary>
     public string GetKey => _definition.GetKey;
 
+    /// <summary>Checks ranges and weights, then indexes the inclusive minima for each value and severity.</summary>
+    /// <exception cref="ArgumentException">The table is empty or a weight, total or interval is invalid.</exception>
     public void Bind()
     {
         if (_definition.AdjustmentWeights.Length == 0)
@@ -62,13 +67,17 @@ internal sealed class WeightedAdjustment : IGetKey, IToJson
         }).ToArray();
     }
 
-    // Use the first group below the lowest minimum and the last group above the highest.
+    /// <summary>Finds the greatest minimum at or below the input, falling back to the first group below its minimum.</summary>
     private static int Find(int[] minima, int input)
     {
         int index = Array.BinarySearch(minima, input);
         return index >= 0 ? index : Math.Max(0, ~index - 1);
     }
 
+    /// <summary>Samples the selected group. A fixed result consumes no random numbers.</summary>
+    /// <param name="value">Input in the table's units. Ability tables use linear tenths.</param>
+    /// <param name="severity">Secondary threshold within the selected value group, normally zero except for drains.</param>
+    /// <returns>The selected gameplay value or signed score change, including either endpoint.</returns>
     public int GetAdjustment(int value, int severity = 0)
     {
         var band = _bands[Find(_values, value)];
@@ -77,6 +86,7 @@ internal sealed class WeightedAdjustment : IGetKey, IToJson
         return range.Min == range.Max ? range.Min : range.Min + _game.RandomLessThan(range.Max - range.Min + 1);
     }
 
+    /// <summary>Serializes only the definition. The lookup indexes are rebuilt at bind time.</summary>
     public string ToJson() => JsonSerializer.Serialize(_definition, Game.GetJsonSerializerOptions());
     public void InitializationComplete() { }
     public GameStateBag? SaveGame(SaveGameState saveGameState) => null;

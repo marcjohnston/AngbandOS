@@ -391,7 +391,7 @@ internal sealed class SingletonRepository : ISaveGameState
         LoadFromConfiguration<GameMessageWidget, GameMessageWidgetGameConfiguration>(gameConfiguration.GameMessageWidgets, restoreGameState);
         // Formats are rebuilt from configuration on every load. Older saves have no IDs for them.
         LoadFromConfiguration<ExceptionalNotation, ExceptionalNotationGameConfiguration>(gameConfiguration.ExceptionalNotations, null);
-        LoadFromConfiguration<WeightedAdjustment, WeightedAdjustmentGameConfiguration>(gameConfiguration.WeightedAdjustments, restoreGameState);
+        LoadFromConfiguration<AdjustmentTable, AdjustmentTableGameConfiguration>(gameConfiguration.AdjustmentTables, restoreGameState);
         LoadFromConfiguration<Gender, GenderGameConfiguration>(gameConfiguration.Genders, restoreGameState);
         LoadFromConfiguration<God, GodGameConfiguration>(gameConfiguration.Gods, restoreGameState);
         LoadFromConfiguration<HelpGroup, HelpGroupGameConfiguration>(gameConfiguration.HelpGroups, restoreGameState);
@@ -468,8 +468,8 @@ internal sealed class SingletonRepository : ISaveGameState
             Ability ability = Get<Ability>(binding.AbilityBindingKey);
             if (!unboundAbilities.Remove(ability))
                 throw new ArgumentException($"Duplicate adjustment bindings for {ability.GetKey}.");
-            ability.IncreaseBindingKey = binding.IncreaseBindingKey;
-            ability.DecreaseBindingKey = binding.DecreaseBindingKey;
+            ability.IncreaseAdjustmentTableBindingKey = binding.IncreaseAdjustmentTableBindingKey;
+            ability.DecreaseAdjustmentTableBindingKey = binding.DecreaseAdjustmentTableBindingKey;
         }
         if (unboundAbilities.Count != 0)
             throw new ArgumentException($"Missing adjustment bindings for {string.Join(", ", unboundAbilities.Select(a => a.GetKey))}.");
@@ -481,7 +481,7 @@ internal sealed class SingletonRepository : ISaveGameState
             // Allow the singleton to bind now.
             singleton.Bind();
         }
-        Game.BindWeightedAdjustments(gameConfiguration);
+        Game.BindAdjustmentTables(gameConfiguration);
         #endregion
 
         #region Restore Game Phase

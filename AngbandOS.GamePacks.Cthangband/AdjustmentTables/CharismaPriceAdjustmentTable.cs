@@ -1,7 +1,9 @@
 ﻿namespace AngbandOS.GamePacks.Cthangband;
 
-public class CharismaPriceAdjustment : WeightedAdjustmentGameConfiguration
+/// <summary>Selects the Charisma price adjustment as a percentage of normal price.</summary>
+public class CharismaPriceAdjustmentTable : AdjustmentTableGameConfiguration
 {
+    /// <inheritdoc/>
     public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
         (30, 0, 1, 130, 130),

@@ -8,38 +8,59 @@ namespace AngbandOS.GamePacks.Cthangband;
 
 public class CthangbandGameConfiguration : GameConfiguration
 {
-    public override string AbilityCheckPowerBindingKey { get; set; } = nameof(AbilityCheckPower);
-    public override string CharismaPriceAdjustmentBindingKey { get; set; } = nameof(CharismaPriceAdjustment);
-    public override string ConHealthBonusBindingKey { get; set; } = nameof(ConHealthBonus);
-    public override string ConRecoverySpeedBindingKey { get; set; } = nameof(ConRecoverySpeed);
-    public override string DexArmorClassBonusBindingKey { get; set; } = nameof(DexArmorClassBonus);
-    public override string DexAttackBonusBindingKey { get; set; } = nameof(DexAttackBonus);
-    public override string DexAttackSpeedComponentBindingKey { get; set; } = nameof(DexAttackSpeedComponent);
-    public override string DexDisarmBonusBindingKey { get; set; } = nameof(DexDisarmBonus);
-    public override string DexTheftAvoidanceBindingKey { get; set; } = nameof(DexTheftAvoidance);
-    public override string HalfSpellsPerLevelBindingKey { get; set; } = nameof(HalfSpellsPerLevel);
-    public override string IntDisarmBonusBindingKey { get; set; } = nameof(IntDisarmBonus);
-    public override string IntUseDeviceBonusBindingKey { get; set; } = nameof(IntUseDeviceBonus);
-    public override string ManaBonusBindingKey { get; set; } = nameof(ManaBonus);
-    public override string SpellFailureReductionBindingKey { get; set; } = nameof(SpellFailureReduction);
-    public override string SpellMinFailChanceBindingKey { get; set; } = nameof(SpellMinFailChance);
-    public override string StrAttackBonusBindingKey { get; set; } = nameof(StrAttackBonus);
-    public override string StrAttackSpeedComponentBindingKey { get; set; } = nameof(StrAttackSpeedComponent);
-    public override string StrCarryingCapacityBindingKey { get; set; } = nameof(StrCarryingCapacity);
-    public override string StrDamageBonusBindingKey { get; set; } = nameof(StrDamageBonus);
-    public override string StrDiggingBonusBindingKey { get; set; } = nameof(StrDiggingBonus);
-    public override string StrMaxWeaponWeightBindingKey { get; set; } = nameof(StrMaxWeaponWeight);
-    public override string WisSavingThrowBonusBindingKey { get; set; } = nameof(WisSavingThrowBonus);
+    /// <inheritdoc/>
+    public override string CharismaPriceAdjustmentTableBindingKey { get; set; } = nameof(CharismaPriceAdjustmentTable);
+    /// <inheritdoc/>
+    public override string ConHealthBonusAdjustmentTableBindingKey { get; set; } = nameof(ConHealthBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string ConRecoverySpeedAdjustmentTableBindingKey { get; set; } = nameof(ConRecoverySpeedAdjustmentTable);
+    /// <inheritdoc/>
+    public override string DexArmorClassBonusAdjustmentTableBindingKey { get; set; } = nameof(DexArmorClassBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string DexAttackBonusAdjustmentTableBindingKey { get; set; } = nameof(DexAttackBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string DexAttackSpeedComponentAdjustmentTableBindingKey { get; set; } = nameof(DexAttackSpeedComponentAdjustmentTable);
+    /// <inheritdoc/>
+    public override string DexDisarmBonusAdjustmentTableBindingKey { get; set; } = nameof(DexDisarmBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string DexTheftAvoidanceAdjustmentTableBindingKey { get; set; } = nameof(DexTheftAvoidanceAdjustmentTable);
+    /// <inheritdoc/>
+    public override string HalfSpellsPerLevelAdjustmentTableBindingKey { get; set; } = nameof(HalfSpellsPerLevelAdjustmentTable);
+    /// <inheritdoc/>
+    public override string IntDisarmBonusAdjustmentTableBindingKey { get; set; } = nameof(IntDisarmBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string IntUseDeviceBonusAdjustmentTableBindingKey { get; set; } = nameof(IntUseDeviceBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string ManaBonusAdjustmentTableBindingKey { get; set; } = nameof(ManaBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string SpellFailureReductionAdjustmentTableBindingKey { get; set; } = nameof(SpellFailureReductionAdjustmentTable);
+    /// <inheritdoc/>
+    public override string SpellMinFailChanceAdjustmentTableBindingKey { get; set; } = nameof(SpellMinFailChanceAdjustmentTable);
+    /// <inheritdoc/>
+    public override string StrAttackBonusAdjustmentTableBindingKey { get; set; } = nameof(StrAttackBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string StrAttackSpeedComponentAdjustmentTableBindingKey { get; set; } = nameof(StrAttackSpeedComponentAdjustmentTable);
+    /// <inheritdoc/>
+    public override string StrCarryingCapacityAdjustmentTableBindingKey { get; set; } = nameof(StrCarryingCapacityAdjustmentTable);
+    /// <inheritdoc/>
+    public override string StrDamageBonusAdjustmentTableBindingKey { get; set; } = nameof(StrDamageBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string StrDiggingBonusAdjustmentTableBindingKey { get; set; } = nameof(StrDiggingBonusAdjustmentTable);
+    /// <inheritdoc/>
+    public override string StrMaxWeaponWeightAdjustmentTableBindingKey { get; set; } = nameof(StrMaxWeaponWeightAdjustmentTable);
+    /// <inheritdoc/>
+    public override string WisSavingThrowBonusAdjustmentTableBindingKey { get; set; } = nameof(WisSavingThrowBonusAdjustmentTable);
 
-    public override (string AbilityBindingKey, string IncreaseBindingKey, string DecreaseBindingKey)[] AbilityAdjustmentBindings { get; set; } =
+    /// <inheritdoc/>
+    public override (string AbilityBindingKey, string IncreaseAdjustmentTableBindingKey, string DecreaseAdjustmentTableBindingKey)[] AbilityAdjustmentBindings { get; set; } =
         new (string, string, string)[]
         {
-            (nameof(AbilitiesEnum.CharismaAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
-            (nameof(AbilitiesEnum.ConstitutionAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
-            (nameof(AbilitiesEnum.DexterityAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
-            (nameof(AbilitiesEnum.IntelligenceAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
-            (nameof(AbilitiesEnum.StrengthAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
-            (nameof(AbilitiesEnum.WisdomAbility), nameof(BasicAbilityIncrease), nameof(BasicAbilityDecrease)),
+            (nameof(AbilitiesEnum.CharismaAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
+            (nameof(AbilitiesEnum.ConstitutionAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
+            (nameof(AbilitiesEnum.DexterityAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
+            (nameof(AbilitiesEnum.IntelligenceAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
+            (nameof(AbilitiesEnum.StrengthAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
+            (nameof(AbilitiesEnum.WisdomAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
         };
 
     public override int[] RequiredExperiencePerLevel => new int[] 

@@ -2,8 +2,11 @@
 
 namespace AngbandOS.Core.Interface.Configuration;
 
-public class WeightedAdjustmentGameConfiguration : NonCompositeSingletonGameConfiguration
+/// <summary>Defines the input thresholds and possible results of one adjustment table.</summary>
+/// <remarks>Each row is data. The runtime table validates and groups the rows during binding.</remarks>
+public class AdjustmentTableGameConfiguration : NonCompositeSingletonGameConfiguration
 {
+    /// <summary>Inclusive value and severity minima select a group. Relative weights select an inclusive result interval.</summary>
     [ConfigurationProperty("(int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[]",
         Title = "Adjustment Weights",
         Description = "Select the highest minimum value reached, then the highest minimum severity reached within that group. Below either first minimum, use the first group. Matching rows use positive relative weights. Both adjustment limits are inclusive. Equal limits give a fixed result.")]
