@@ -1,37 +1,75 @@
-﻿using System.Collections.Generic;
-
-namespace AngbandOS.GamePacks.Cthangband;
+﻿namespace AngbandOS.GamePacks.Cthangband;
 
 public class BasicAbilityIncrease : WeightedAdjustmentGameConfiguration
 {
-    public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; } = Build();
-
-    private static (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] Build()
+    public override (int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[] AdjustmentWeights { get; set; } = new (int, int, int, int, int)[]
     {
-        var rows = new List<(int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)>();
-        // A normal gain rolls once on a 75/25 split. Each point past 18
-        // in a crossing roll contributes one suffix unit instead of ten.
-        rows.Add((30, 0, 75, 10, 10));
-        rows.Add((30, 0, 25, 20, 20));
-        for (int score = 161; score < 180; score++)
-        {
-            int first = System.Math.Min(10, 180 - score);
-            int second = 180 + (score - 160) / 10 - score;
-            rows.Add((score, 0, 75, first, first));
-            rows.Add((score, 0, 25, second, second));
-        }
-
-        // One uniform interval per die size. At 277 both faces stop at 279.
-        int previousDie = 0;
-        for (int score = 180; score < 277; score++)
-        {
-            int die = ((280 - score) / 2 + 3) / 2;
-            if (die != previousDie)
-                rows.Add((score, 0, 1, 1 + die / 2, die + die / 2));
-            previousDie = die;
-        }
-        rows.Add((277, 0, 2, 2, 2));
-        rows.Add((278, 0, 1, 1, 1));
-        return rows.ToArray();
-    }
+        (30, 0, 75, 10, 10),
+        (30, 0, 25, 20, 20),
+        (161, 0, 75, 10, 10),
+        (161, 0, 25, 19, 19),
+        (162, 0, 75, 10, 10),
+        (162, 0, 25, 18, 18),
+        (163, 0, 75, 10, 10),
+        (163, 0, 25, 17, 17),
+        (164, 0, 75, 10, 10),
+        (164, 0, 25, 16, 16),
+        (165, 0, 75, 10, 10),
+        (165, 0, 25, 15, 15),
+        (166, 0, 75, 10, 10),
+        (166, 0, 25, 14, 14),
+        (167, 0, 75, 10, 10),
+        (167, 0, 25, 13, 13),
+        (168, 0, 75, 10, 10),
+        (168, 0, 25, 12, 12),
+        (169, 0, 75, 10, 10),
+        (169, 0, 25, 11, 11),
+        (170, 0, 75, 10, 10),
+        (170, 0, 25, 11, 11),
+        (171, 0, 75, 9, 9),
+        (171, 0, 25, 10, 10),
+        (172, 0, 75, 8, 8),
+        (172, 0, 25, 9, 9),
+        (173, 0, 75, 7, 7),
+        (173, 0, 25, 8, 8),
+        (174, 0, 75, 6, 6),
+        (174, 0, 25, 7, 7),
+        (175, 0, 75, 5, 5),
+        (175, 0, 25, 6, 6),
+        (176, 0, 75, 4, 4),
+        (176, 0, 25, 5, 5),
+        (177, 0, 75, 3, 3),
+        (177, 0, 25, 4, 4),
+        (178, 0, 75, 2, 2),
+        (178, 0, 25, 3, 3),
+        (179, 0, 75, 1, 1),
+        (179, 0, 25, 2, 2),
+        (180, 0, 1, 14, 39),
+        (183, 0, 1, 13, 37),
+        (187, 0, 1, 13, 36),
+        (191, 0, 1, 12, 34),
+        (195, 0, 1, 12, 33),
+        (199, 0, 1, 11, 31),
+        (203, 0, 1, 11, 30),
+        (207, 0, 1, 10, 28),
+        (211, 0, 1, 10, 27),
+        (215, 0, 1, 9, 25),
+        (219, 0, 1, 9, 24),
+        (223, 0, 1, 8, 22),
+        (227, 0, 1, 8, 21),
+        (231, 0, 1, 7, 19),
+        (235, 0, 1, 7, 18),
+        (239, 0, 1, 6, 16),
+        (243, 0, 1, 6, 15),
+        (247, 0, 1, 5, 13),
+        (251, 0, 1, 5, 12),
+        (255, 0, 1, 4, 10),
+        (259, 0, 1, 4, 9),
+        (263, 0, 1, 3, 7),
+        (267, 0, 1, 3, 6),
+        (271, 0, 1, 2, 4),
+        (275, 0, 1, 2, 3),
+        (277, 0, 2, 2, 2),
+        (278, 0, 1, 1, 1),
+    };
 }

@@ -130,9 +130,6 @@ internal class WeightedRandom<T>
         }
     }
 
-    // Avoid advancing the game random sequence for a single unit-weight choice.
-    internal T ChooseUnlessUnitWeight() => _sumCount == 1 && _list.Count == 1 ? _list[0].Value : Choose();
-
     /// <summary>
     /// Chooses and returns a random item from the weighted list.  Throws an exception, if the list is empty.
     /// </summary>

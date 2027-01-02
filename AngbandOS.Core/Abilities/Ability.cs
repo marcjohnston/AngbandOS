@@ -20,13 +20,15 @@ internal abstract class Ability : IGetKey, ISaveGameState
     public WeightedAdjustment IncreaseWeightedAdjustment { get; private set; } = null!;
     public WeightedAdjustment DecreaseWeightedAdjustment { get; private set; } = null!;
 
-    public void BindAdjustments(WeightedAdjustment increase, WeightedAdjustment decrease)
+    internal string IncreaseBindingKey { get; set; } = null!;
+    internal string DecreaseBindingKey { get; set; } = null!;
+
+    public void Bind()
     {
-        IncreaseWeightedAdjustment = increase;
-        DecreaseWeightedAdjustment = decrease;
+        IncreaseWeightedAdjustment = Game.SingletonRepository.Get<WeightedAdjustment>(IncreaseBindingKey);
+        DecreaseWeightedAdjustment = Game.SingletonRepository.Get<WeightedAdjustment>(DecreaseBindingKey);
     }
 
-    public void Bind() { }
     public void RestoreGame(RestoreGameState restoreGameState) 
     {            
         Adjusted = restoreGameState.GetByKey(nameof(Adjusted)).GetInt();
@@ -96,105 +98,105 @@ internal abstract class Ability : IGetKey, ISaveGameState
     /// <summary>
     /// Price adjustment for charisma (as a percentage of normal price)
     /// </summary>
-    public int CharismaPriceAdjustment => Game.CharismaPriceAdjustmentTable[Adjusted];
+    public int CharismaPriceAdjustment => Game.CharismaPriceAdjustment.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Con bonus to health (per hit die), stored as double actual bonus
     /// </summary>
-    public int ConHealthBonus => Game.ConHealthBonusTable[Adjusted];
+    public int ConHealthBonus => Game.ConHealthBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Con bonus to recovery from wounds and poison
     /// </summary>
-    public int ConRecoverySpeed => Game.ConRecoverySpeedTable[Adjusted];
+    public int ConRecoverySpeed => Game.ConRecoverySpeed.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Dex bonus to armor class (stored as bonus)
     /// </summary>
-    public int DexArmorClassBonus => Game.DexArmorClassBonusTable[Adjusted];
+    public int DexArmorClassBonus => Game.DexArmorClassBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Dex bonus for attacks (stored as bonus)
     /// </summary>
-    public int DexAttackBonus => Game.DexAttackBonusTable[Adjusted];
+    public int DexAttackBonus => Game.DexAttackBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Dex component put towards number of attacks
     /// </summary>
-    public int DexAttackSpeedComponent => Game.DexAttackSpeedComponentTable[Adjusted];
+    public int DexAttackSpeedComponent => Game.DexAttackSpeedComponent.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Dex bonus for disarming traps
     /// </summary>
-    public int DexDisarmBonus => Game.DexDisarmBonusTable[Adjusted];
+    public int DexDisarmBonus => Game.DexDisarmBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Dex-based chance to avoid theft
     /// </summary>
-    public int DexTheftAvoidance => Game.DexTheftAvoidanceTable[Adjusted];
+    public int DexTheftAvoidance => Game.DexTheftAvoidance.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Number of half-spells per level
     /// </summary>
-    public int HalfSpellsPerLevel => Game.HalfSpellsPerLevelTable[Adjusted];
+    public int HalfSpellsPerLevel => Game.HalfSpellsPerLevel.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Int bonus to disarm traps
     /// </summary>
-    public int IntDisarmBonus => Game.IntDisarmBonusTable[Adjusted];
+    public int IntDisarmBonus => Game.IntDisarmBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Int bonus to using devices
     /// </summary>
-    public int IntUseDeviceBonus => Game.IntUseDeviceBonusTable[Adjusted];
+    public int IntUseDeviceBonus => Game.IntUseDeviceBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Bonus to mana per level, (stored as double actual bonus)
     /// </summary>
-    public int ManaBonus => Game.ManaBonusTable[Adjusted];
+    public int ManaBonus => Game.ManaBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Spell failure reduction
     /// </summary>
-    public int SpellFailureReduction => Game.SpellFailureReductionTable[Adjusted];
+    public int SpellFailureReduction => Game.SpellFailureReduction.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Minimum spell failure chance
     /// </summary>
-    public int SpellMinFailChance => Game.SpellMinFailChanceTable[Adjusted];
+    public int SpellMinFailChance => Game.SpellMinFailChance.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Str bonus for attacks (stored as bonus)
     /// </summary>
-    public int StrAttackBonus => Game.StrAttackBonusTable[Adjusted];
+    public int StrAttackBonus => Game.StrAttackBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Str component put towards number of attacks
     /// </summary>
-    public int StrAttackSpeedComponent => Game.StrAttackSpeedComponentTable[Adjusted];
+    public int StrAttackSpeedComponent => Game.StrAttackSpeedComponent.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Str-based carrying capacity (tenths of lb)
     /// </summary>
-    public int StrCarryingCapacity => Game.StrCarryingCapacityTable[Adjusted];
+    public int StrCarryingCapacity => Game.StrCarryingCapacity.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Str bonus to damage
     /// </summary>
-    public int StrDamageBonus => Game.StrDamageBonusTable[Adjusted];
+    public int StrDamageBonus => Game.StrDamageBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Str bonus to digging
     /// </summary>
-    public int StrDiggingBonus => Game.StrDiggingBonusTable[Adjusted];
+    public int StrDiggingBonus => Game.StrDiggingBonus.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Str-based max weapon weight (tenths of lb)
     /// </summary>
-    public int StrMaxWeaponWeight => Game.StrMaxWeaponWeightTable[Adjusted];
+    public int StrMaxWeaponWeight => Game.StrMaxWeaponWeight.GetAdjustment(Adjusted);
 
     /// <summary>
     /// Wis bonus to saving throws
     /// </summary>
-    public int WisSavingThrowBonus => Game.WisSavingThrowBonusTable[Adjusted];
+    public int WisSavingThrowBonus => Game.WisSavingThrowBonus.GetAdjustment(Adjusted);
 }

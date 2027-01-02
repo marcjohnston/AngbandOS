@@ -468,8 +468,8 @@ internal sealed class SingletonRepository : ISaveGameState
             Ability ability = Get<Ability>(binding.AbilityBindingKey);
             if (!unboundAbilities.Remove(ability))
                 throw new ArgumentException($"Duplicate adjustment bindings for {ability.GetKey}.");
-            ability.BindAdjustments(Get<WeightedAdjustment>(binding.IncreaseBindingKey),
-                Get<WeightedAdjustment>(binding.DecreaseBindingKey));
+            ability.IncreaseBindingKey = binding.IncreaseBindingKey;
+            ability.DecreaseBindingKey = binding.DecreaseBindingKey;
         }
         if (unboundAbilities.Count != 0)
             throw new ArgumentException($"Missing adjustment bindings for {string.Join(", ", unboundAbilities.Select(a => a.GetKey))}.");
@@ -481,7 +481,7 @@ internal sealed class SingletonRepository : ISaveGameState
             // Allow the singleton to bind now.
             singleton.Bind();
         }
-        Game.BindAbilityCheckPowerTable(gameConfiguration);
+        Game.BindWeightedAdjustments(gameConfiguration);
         #endregion
 
         #region Restore Game Phase

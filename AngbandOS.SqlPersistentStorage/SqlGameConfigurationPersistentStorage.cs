@@ -9,6 +9,9 @@ namespace AngbandOS.PersistentStorage
     /// </summary>
     public class SqlGameConfigurationPersistentStorage
     {
+        // Named value tuples store their members in public fields.
+        private static readonly JsonSerializerOptions ConfigurationJsonOptions = new() { IncludeFields = true };
+
         /// <summary>
         /// Returns the connection string to the database.
         /// </summary>
@@ -119,7 +122,7 @@ namespace AngbandOS.PersistentStorage
             }
 
             // Update the configuration entity.
-            userGameConfiguration.JsonData = JsonSerializer.Serialize(gameConfiguration);
+            userGameConfiguration.JsonData = JsonSerializer.Serialize(gameConfiguration, ConfigurationJsonOptions);
 
             context.SaveChanges();
 
@@ -172,7 +175,7 @@ namespace AngbandOS.PersistentStorage
                 throw new Exception("Configuration not found.");
             }
 
-            Core.Interface.Configuration.GameConfiguration gameConfiguration = JsonSerializer.Deserialize<Core.Interface.Configuration.GameConfiguration>(userGameConfiguration.JsonData);
+            Core.Interface.Configuration.GameConfiguration gameConfiguration = JsonSerializer.Deserialize<Core.Interface.Configuration.GameConfiguration>(userGameConfiguration.JsonData, ConfigurationJsonOptions);
             return gameConfiguration;
         }
     }

@@ -6,7 +6,7 @@ public class WeightedAdjustmentGameConfiguration : NonCompositeSingletonGameConf
 {
     [ConfigurationProperty("(int MinimumValue, int MinimumSeverity, int Weight, int MinimumAdjustment, int MaximumAdjustment)[]",
         Title = "Adjustment Weights",
-        Description = "Select the highest minimum value reached, then the highest minimum severity reached within it. Matching rows use relative weights. Roll a signed adjustment between the selected limits, inclusive.")]
+        Description = "Select the highest minimum value reached, then the highest minimum severity reached within that group. Below either first minimum, use the first group. Matching rows use positive relative weights. Both adjustment limits are inclusive. Equal limits give a fixed result.")]
     [ConfigurationTupleItem("MinimumValue", Title = "Minimum Value")]
     [ConfigurationTupleItem("MinimumSeverity", Title = "Minimum Severity")]
     [ConfigurationTupleItem("Weight", Title = "Weight")]

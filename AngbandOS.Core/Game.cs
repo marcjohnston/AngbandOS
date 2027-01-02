@@ -14,32 +14,53 @@ internal class Game : ISaveGameState
     public int MaximumInnateAbilityScore { get; }
     public int MaximumAbilityScore { get; }
 
-    public AdjustmentTable AbilityCheckPowerTable { get; private set; } = null!;
-    public AdjustmentTable CharismaPriceAdjustmentTable { get; }
-    public AdjustmentTable ConHealthBonusTable { get; }
-    public AdjustmentTable ConRecoverySpeedTable { get; }
-    public AdjustmentTable DexArmorClassBonusTable { get; }
-    public AdjustmentTable DexAttackBonusTable { get; }
-    public AdjustmentTable DexAttackSpeedComponentTable { get; }
-    public AdjustmentTable DexDisarmBonusTable { get; }
-    public AdjustmentTable DexTheftAvoidanceTable { get; }
-    public AdjustmentTable HalfSpellsPerLevelTable { get; }
-    public AdjustmentTable IntDisarmBonusTable { get; }
-    public AdjustmentTable IntUseDeviceBonusTable { get; }
-    public AdjustmentTable ManaBonusTable { get; }
-    public AdjustmentTable SpellFailureReductionTable { get; }
-    public AdjustmentTable SpellMinFailChanceTable { get; }
-    public AdjustmentTable StrAttackBonusTable { get; }
-    public AdjustmentTable StrAttackSpeedComponentTable { get; }
-    public AdjustmentTable StrCarryingCapacityTable { get; }
-    public AdjustmentTable StrDamageBonusTable { get; }
-    public AdjustmentTable StrDiggingBonusTable { get; }
-    public AdjustmentTable StrMaxWeaponWeightTable { get; }
-    public AdjustmentTable WisSavingThrowBonusTable { get; }
+    public WeightedAdjustment AbilityCheckPower { get; private set; } = null!;
+    public WeightedAdjustment CharismaPriceAdjustment { get; private set; } = null!;
+    public WeightedAdjustment ConHealthBonus { get; private set; } = null!;
+    public WeightedAdjustment ConRecoverySpeed { get; private set; } = null!;
+    public WeightedAdjustment DexArmorClassBonus { get; private set; } = null!;
+    public WeightedAdjustment DexAttackBonus { get; private set; } = null!;
+    public WeightedAdjustment DexAttackSpeedComponent { get; private set; } = null!;
+    public WeightedAdjustment DexDisarmBonus { get; private set; } = null!;
+    public WeightedAdjustment DexTheftAvoidance { get; private set; } = null!;
+    public WeightedAdjustment HalfSpellsPerLevel { get; private set; } = null!;
+    public WeightedAdjustment IntDisarmBonus { get; private set; } = null!;
+    public WeightedAdjustment IntUseDeviceBonus { get; private set; } = null!;
+    public WeightedAdjustment ManaBonus { get; private set; } = null!;
+    public WeightedAdjustment SpellFailureReduction { get; private set; } = null!;
+    public WeightedAdjustment SpellMinFailChance { get; private set; } = null!;
+    public WeightedAdjustment StrAttackBonus { get; private set; } = null!;
+    public WeightedAdjustment StrAttackSpeedComponent { get; private set; } = null!;
+    public WeightedAdjustment StrCarryingCapacity { get; private set; } = null!;
+    public WeightedAdjustment StrDamageBonus { get; private set; } = null!;
+    public WeightedAdjustment StrDiggingBonus { get; private set; } = null!;
+    public WeightedAdjustment StrMaxWeaponWeight { get; private set; } = null!;
+    public WeightedAdjustment WisSavingThrowBonus { get; private set; } = null!;
 
-    internal void BindAbilityCheckPowerTable(GameConfiguration gameConfiguration)
+    internal void BindWeightedAdjustments(GameConfiguration gameConfiguration)
     {
-        AbilityCheckPowerTable = new(gameConfiguration.AbilityCheckPowerRanges, nameof(gameConfiguration.AbilityCheckPowerRanges));
+        AbilityCheckPower = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.AbilityCheckPowerBindingKey);
+        CharismaPriceAdjustment = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.CharismaPriceAdjustmentBindingKey);
+        ConHealthBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.ConHealthBonusBindingKey);
+        ConRecoverySpeed = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.ConRecoverySpeedBindingKey);
+        DexArmorClassBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexArmorClassBonusBindingKey);
+        DexAttackBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexAttackBonusBindingKey);
+        DexAttackSpeedComponent = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexAttackSpeedComponentBindingKey);
+        DexDisarmBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexDisarmBonusBindingKey);
+        DexTheftAvoidance = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.DexTheftAvoidanceBindingKey);
+        HalfSpellsPerLevel = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.HalfSpellsPerLevelBindingKey);
+        IntDisarmBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.IntDisarmBonusBindingKey);
+        IntUseDeviceBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.IntUseDeviceBonusBindingKey);
+        ManaBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.ManaBonusBindingKey);
+        SpellFailureReduction = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.SpellFailureReductionBindingKey);
+        SpellMinFailChance = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.SpellMinFailChanceBindingKey);
+        StrAttackBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrAttackBonusBindingKey);
+        StrAttackSpeedComponent = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrAttackSpeedComponentBindingKey);
+        StrCarryingCapacity = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrCarryingCapacityBindingKey);
+        StrDamageBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrDamageBonusBindingKey);
+        StrDiggingBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrDiggingBonusBindingKey);
+        StrMaxWeaponWeight = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.StrMaxWeaponWeightBindingKey);
+        WisSavingThrowBonus = SingletonRepository.Get<WeightedAdjustment>(gameConfiguration.WisSavingThrowBonusBindingKey);
     }
 
     // Sum all contributions before clamping so equipment order cannot affect the result.
@@ -501,28 +522,6 @@ internal class Game : ISaveGameState
         MaximumAbilityScore = gameConfiguration.MaximumAbilityScore;
         if (MinimumAbilityScore < 0 || MaximumInnateAbilityScore < MinimumAbilityScore || MaximumAbilityScore < MaximumInnateAbilityScore)
             throw new ArgumentException("Ability limits must satisfy 0 <= minimum <= innate maximum <= maximum.");
-
-        CharismaPriceAdjustmentTable = new(gameConfiguration.CharismaPriceAdjustmentRanges, nameof(gameConfiguration.CharismaPriceAdjustmentRanges));
-        ConHealthBonusTable = new(gameConfiguration.ConHealthBonusRanges, nameof(gameConfiguration.ConHealthBonusRanges));
-        ConRecoverySpeedTable = new(gameConfiguration.ConRecoverySpeedRanges, nameof(gameConfiguration.ConRecoverySpeedRanges));
-        DexArmorClassBonusTable = new(gameConfiguration.DexArmorClassBonusRanges, nameof(gameConfiguration.DexArmorClassBonusRanges));
-        DexAttackBonusTable = new(gameConfiguration.DexAttackBonusRanges, nameof(gameConfiguration.DexAttackBonusRanges));
-        DexAttackSpeedComponentTable = new(gameConfiguration.DexAttackSpeedComponentRanges, nameof(gameConfiguration.DexAttackSpeedComponentRanges));
-        DexDisarmBonusTable = new(gameConfiguration.DexDisarmBonusRanges, nameof(gameConfiguration.DexDisarmBonusRanges));
-        DexTheftAvoidanceTable = new(gameConfiguration.DexTheftAvoidanceRanges, nameof(gameConfiguration.DexTheftAvoidanceRanges));
-        HalfSpellsPerLevelTable = new(gameConfiguration.HalfSpellsPerLevelRanges, nameof(gameConfiguration.HalfSpellsPerLevelRanges));
-        IntDisarmBonusTable = new(gameConfiguration.IntDisarmBonusRanges, nameof(gameConfiguration.IntDisarmBonusRanges));
-        IntUseDeviceBonusTable = new(gameConfiguration.IntUseDeviceBonusRanges, nameof(gameConfiguration.IntUseDeviceBonusRanges));
-        ManaBonusTable = new(gameConfiguration.ManaBonusRanges, nameof(gameConfiguration.ManaBonusRanges));
-        SpellFailureReductionTable = new(gameConfiguration.SpellFailureReductionRanges, nameof(gameConfiguration.SpellFailureReductionRanges));
-        SpellMinFailChanceTable = new(gameConfiguration.SpellMinFailChanceRanges, nameof(gameConfiguration.SpellMinFailChanceRanges));
-        StrAttackBonusTable = new(gameConfiguration.StrAttackBonusRanges, nameof(gameConfiguration.StrAttackBonusRanges));
-        StrAttackSpeedComponentTable = new(gameConfiguration.StrAttackSpeedComponentRanges, nameof(gameConfiguration.StrAttackSpeedComponentRanges));
-        StrCarryingCapacityTable = new(gameConfiguration.StrCarryingCapacityRanges, nameof(gameConfiguration.StrCarryingCapacityRanges));
-        StrDamageBonusTable = new(gameConfiguration.StrDamageBonusRanges, nameof(gameConfiguration.StrDamageBonusRanges));
-        StrDiggingBonusTable = new(gameConfiguration.StrDiggingBonusRanges, nameof(gameConfiguration.StrDiggingBonusRanges));
-        StrMaxWeaponWeightTable = new(gameConfiguration.StrMaxWeaponWeightRanges, nameof(gameConfiguration.StrMaxWeaponWeightRanges));
-        WisSavingThrowBonusTable = new(gameConfiguration.WisSavingThrowBonusRanges, nameof(gameConfiguration.WisSavingThrowBonusRanges));
 
         // The character sheet and sidebar use a fixed format until they become configurable views.
         ScoreNotation = new ExceptionalNotation(this, new ExceptionalNotationGameConfiguration
@@ -1879,7 +1878,7 @@ internal class Game : ISaveGameState
 
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.Random), _mainSequence);
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetDifficulty), () => Difficulty); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => AbilityCheckPowerTable[charismaAbility.Adjusted]); // Provide a function to retrieve the current charisma.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => AbilityCheckPower.GetAdjustment(charismaAbility.Adjusted)); // Provide a function to retrieve the current charisma.
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetHealth), () => Health.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetExperienceLevel), () => ExperienceLevel.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
     }
@@ -7947,7 +7946,7 @@ internal class Game : ISaveGameState
         }
 
         // Check to see if we were successful
-        if (DieRoll(AbilityCheckPowerTable[useStat.Innate]) >= (difficulty / 2) + DieRoll(difficulty / 2))
+        if (DieRoll(AbilityCheckPower.GetAdjustment(useStat.Innate)) >= (difficulty / 2) + DieRoll(difficulty / 2))
         {
             return true;
         }
