@@ -5523,7 +5523,7 @@
           },
           {
             "id": 2036,
-            "modified": "2026-12-30T20:09:08",
+            "modified": "2027-01-01T20:00:09",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5534,10 +5534,66 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Explain a mechanical consequence distinct from the excerpt",
+                  "reason": "Surface regions",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "b5c2cd624fcb69376be1ba80738308546da6261812aeff2fd5a93f92cd366238",
-                  "modified_site": "2026-12-30T20:09:08",
+                  "revision_sha256": "c5a3ae6311c9fe20eac8a4f031879530c8ab2de3099dab9e677ca450e9b46a0a",
+                  "modified_site": "2027-01-01T20:00:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2036:island-and-local-maps",
+                  "heading": "Island and local maps",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Map selection, time and legend",
+                  "fingerprint_boundary": "Island and local maps",
+                  "revision_sha256": "596ee62353bd25eb01f175ef5814d15f4c0350f74a1c867520a5836b50d7a50e",
+                  "modified_site": "2027-01-01T20:00:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2036:region-boundaries",
+                  "heading": "Region boundaries",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Opposite edge entry",
+                  "fingerprint_boundary": "Region boundaries",
+                  "revision_sha256": "f0d56794059c1c56f88684eda1120c5b53a3ec2e5ec53986346515f9f1ea14bd",
+                  "modified_site": "2027-01-01T20:00:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2036:town-markers-and-travel",
+                  "heading": "Town markers and travel",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Town visits",
+                  "fingerprint_boundary": "Town markers and travel",
+                  "revision_sha256": "49eca8c9cc37beade9e119dec23cd449c89b24ef138cd60697ae564c6bf624bd",
+                  "modified_site": "2027-01-01T20:00:09",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2036:sources",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Migrated six technical links",
+                  "fingerprint_boundary": "Sources",
+                  "revision_sha256": "fcd646323f6d937c6bcc38d57612896249206d96a41521462d30c27e610416f2",
+                  "modified_site": "2027-01-01T20:00:09",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5548,17 +5604,33 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "revised_passage",
-                  "reason": "Link Wilderness Generation and Layout",
+                  "reason": "TOC cross-references",
                   "fingerprint_boundary": "Native article_related_articles field",
-                  "revision_sha256": "5750a91ef5992931d1408408c2f5d3905ac02d66cd1860d273d17cbe2f11c4bb",
-                  "modified_site": "2026-12-30T19:50:11",
+                  "revision_sha256": "6b9f8d2c83d460c2180f4574dd127c4d2ae1af122362dada6823b7a3709d28e0",
+                  "modified_site": "2027-01-01T20:00:09",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "95077f7eb5ecc867a50a5aad8b7e541f54bc29c37fd21231a0697bce43b4d090",
-              "current_body_and_footer_sha256": "d1e66cd98e0f7c5124903a81931082691f9fc69076087e4f5ae1284fa12c1127",
-              "scope": "Link Wilderness Generation and Layout"
+              "article_revision_sha256": "370f7a745c8b5ba6c55791f7c33801d9da264990e51a24a7fcac6ab0e6a8d2e7",
+              "current_body_and_footer_sha256": "a00812bdeb2b874f367ac7e2dab65c9666035a6a5547993bce1557f19d9e220f",
+              "scope": "Body and shared footer fields"
+            },
+            "featured_media": 10861,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "a5e8b13704ecb79e72bda21fed7326f1b30a4db4",
+              "source_evidence": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+              "pending": [
+                "Structured WordPress source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+              "rendering": "1348 and 305 px, caption, navigation, source spacing and related links verified."
             }
           },
           {
@@ -5841,7 +5913,7 @@
           },
           {
             "id": 10719,
-            "modified": "2026-12-30T19:43:43",
+            "modified": "2027-01-01T20:00:14",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5852,10 +5924,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed wilderness generation article",
+                  "reason": "Region and local map",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "fd3ca774542f0c6b6a4f9c7f45853457f8420fffee73eba16ac832eb6e361a17",
-                  "modified_site": "2026-12-30T19:43:43",
+                  "revision_sha256": "a48b5923ce55868468632339d9ce65d4d8c3899c45a937aa34c626f8e57e0b87",
+                  "modified_site": "2027-01-01T20:00:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5866,10 +5938,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed wilderness generation article",
+                  "reason": "Elevation and two vegetation rolls",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "3c26a7314ace598f7cbd048a60d1744d1a612535920b15fdc0417b1dcc05878c",
-                  "modified_site": "2026-12-30T19:43:43",
+                  "revision_sha256": "6b28218e408f80f0b615af97bd5b3d7820c1dbb85055237440f3833ab951d5f3",
+                  "modified_site": "2027-01-01T20:00:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5880,10 +5952,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed wilderness generation article",
+                  "reason": "Land and water borders",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "3ec670662b0390c1e29897a4141140332e682e8a50d4ae1cb85da4e9b25fe277",
-                  "modified_site": "2026-12-30T19:43:43",
+                  "revision_sha256": "ec3eb3ac7220588d335f9e5a6a5cb86b026c26dfd6ce78da4b06c87ae1ff1178",
+                  "modified_site": "2027-01-01T20:00:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5894,10 +5966,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed wilderness generation article",
+                  "reason": "Quadrants, rock attempts and stairs",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "77399a823e7d60851f1d8515183865c76779b2ddb18ea085c7b7eebe99f8e8b4",
-                  "modified_site": "2026-12-30T19:43:43",
+                  "revision_sha256": "e0fa9906cc564417918d5eb4858319ad8f16278df96765dd68c5f5e39791bf97",
+                  "modified_site": "2027-01-01T20:00:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5908,10 +5980,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed wilderness generation article",
+                  "reason": "Arrival terrain and daylight",
                   "fingerprint_boundary": "Heading through following blocks",
-                  "revision_sha256": "7844203dfe58c30d5d7f1f1b235c9bf03bfefa34932aa527196cf1cd15b0e198",
-                  "modified_site": "2026-12-30T19:43:43",
+                  "revision_sha256": "3b561aae9f1840b818ff007b3fd0ce0f3319da455ec0e75e42c2d82d55a7b38f",
+                  "modified_site": "2027-01-01T20:00:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5922,10 +5994,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed wilderness generation article",
+                  "reason": "Added tower source",
                   "fingerprint_boundary": "Native article_sources field",
-                  "revision_sha256": "a13ac096cd19e21fbdd428ee7d171f30ef632df83a6034426f7f5f0fe3333b66",
-                  "modified_site": "2026-12-30T19:43:43",
+                  "revision_sha256": "09ccc095c255e65b2f7f10aebd309f1a6176256f743a3a46992ee23987b164eb",
+                  "modified_site": "2027-01-01T20:00:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5936,17 +6008,17 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "New source-backed wilderness generation article",
+                  "reason": "Verified related links",
                   "fingerprint_boundary": "Native article_related_articles field",
-                  "revision_sha256": "a1ba54bebe86030fb43814ec5f3e575e32271ca228fc237b453ee70e4ccc454d",
-                  "modified_site": "2026-12-30T19:43:43",
+                  "revision_sha256": "ab54548457fcd4d94d57a01091330a4fb74092597e2f747173036a0c5608d163",
+                  "modified_site": "2027-01-01T20:00:14",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "4ab05198e704435e535588dab6046d2adb31d9e34b6c3e532e6338171404e382",
-              "current_body_and_footer_sha256": "e626f8580d86df51c0e4b01da510c467e14d6c0b5dff378f5f09ea6cf4f20457",
-              "scope": "New source-backed wilderness generation article"
+              "article_revision_sha256": "0c2e31c93310edf3fd5c1856c4d8c56fb11af8427190c0956fec1ce661358490",
+              "current_body_and_footer_sha256": "e295a4fd80cbd8466a16eb6149e7c42bd2496be44c5b75734b6de6fbb2a2ec8c",
+              "scope": "Body and shared footer fields"
             },
             "source_verification": {
               "SourceCommitSha": null,
@@ -5963,8 +6035,20 @@
               "deployed_runtime_verified": false
             },
             "auto_proof": {
-              "status": "pending",
-              "note": "Targeted evidence checked at d48f8d81559b9acfbb2e46298fd5249a77bc63dd; full QA, illustration, mobile and runtime verification outstanding."
+              "status": "incomplete",
+              "source_review": "a5e8b13704ecb79e72bda21fed7326f1b30a4db4",
+              "source_evidence": "d48f8d81559b9acfbb2e46298fd5249a77bc63dd",
+              "pending": [
+                "Structured WordPress source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=10719&preview=true",
+              "rendering": "1348 and 305 px, caption, navigation, source spacing and related links verified."
+            },
+            "featured_media": 10860,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
             }
           },
           {
