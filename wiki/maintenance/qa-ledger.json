@@ -6641,6 +6641,133 @@
               "rendering": "1348 and 305 px, caption, navigation, source spacing and related links verified.",
               "finding": "PickTrap ignores trapType on quest and maximum-depth levels. Source inspection only."
             }
+          },
+          {
+            "id": 1951,
+            "modified": "2027-01-01T19:08:15",
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "1951:introduction",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Breadcrumb and opening",
+                  "modified_site": "2027-01-01T19:08:15",
+                  "revision_sha256": "2e136c341e0fac6ec5ee2343c93273c9405efdeb5b26bff2b5b43088cff8aaf5",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Separate terrain and creature checks"
+                },
+                {
+                  "passage_id": "1951:current-sight-and-memory",
+                  "heading": "Current sight and memory",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Current sight and memory",
+                  "modified_site": "2027-01-01T19:08:15",
+                  "revision_sha256": "20f70bbfffd31d8cb94152a8877dd7d621e4bff6499c72e2bc07698523a47dfb",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Memory versus current observation"
+                },
+                {
+                  "passage_id": "1951:light-and-terrain",
+                  "heading": "Light and terrain",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Light and terrain",
+                  "modified_site": "2027-01-01T19:08:15",
+                  "revision_sha256": "11658bfdf274674e2ebf04630da8ad46e649ddb7fb5fa38760f2e953f2eca840",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Wall illumination"
+                },
+                {
+                  "passage_id": "1951:monster-visibility",
+                  "heading": "Monster visibility",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Monster visibility",
+                  "modified_site": "2027-01-01T19:08:15",
+                  "revision_sha256": "507fb19680ed619d21eac33febb204363573912ea71ab029dd843d800f51502e",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Infravision, telepathy and suspected lighting defect"
+                },
+                {
+                  "passage_id": "1951:visibility-and-targeting",
+                  "heading": "Visibility and targeting",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Visibility and targeting",
+                  "modified_site": "2027-01-01T19:08:15",
+                  "revision_sha256": "4d54f3c1ef811fd1b0c97f9b4ef0ee52f44ca2757ce01fea63d4a897d44f1bb8",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Projectile path and hallucinations"
+                },
+                {
+                  "passage_id": "1951:sources",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Sources",
+                  "modified_site": "2027-01-01T19:08:15",
+                  "revision_sha256": "e789b4ac001db6902893032e2ef5c1a2f5f75fb28ef7587d9bb40fa460d04412",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Five pinned sources"
+                },
+                {
+                  "passage_id": "1951:related-articles",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "fingerprint_boundary": "Related Articles",
+                  "modified_site": "2027-01-01T19:08:15",
+                  "revision_sha256": "4caa1d86c408132c47191bf9942ebee3e2c46b8ca152c57c0df176e897d2b933",
+                  "approved_sha256": null,
+                  "reviewed_at": null,
+                  "reason": "Four related links"
+                }
+              ],
+              "article_revision_sha256": "dc695ebba8dc34057bca7b4fe7ca861ef73c0bdbcaee952cf70ee2ead066f533",
+              "current_body_and_footer_sha256": "de2763c16e2bb0ac8cec0cdc8c8f39559720be4f798fd70c04d034be79992a4f",
+              "scope": "Body and shared footer fields"
+            },
+            "featured_media": 10858,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "source_review": "dce52c5fcde3c1459c014aa95eff6b3aa8984c43",
+              "source_evidence": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+              "pending": [
+                "Structured WordPress source and verification metadata"
+              ],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+              "rendering": "1348 and 305 px, caption, navigation, source spacing and related links verified.",
+              "finding": "UpdateMonsterVisibility requires PlayerLit AND SelfLit for ordinary sight. Source inspection only, intent uncertain."
+            }
           }
         ],
         "superseded_articles": [
