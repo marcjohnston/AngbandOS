@@ -9090,18 +9090,16 @@
             "featured_media": 4202,
             "illustration_review": {
               "caption_verified": true,
-              "desktop_verified": false,
-              "mobile_verified": false
+              "desktop_verified": true,
+              "mobile_verified": true
             },
             "auto_proof": {
-              "status": "incomplete",
+              "status": "awaiting_owner_approval",
               "source_review": "289fee9d6b41dee9bdff97e4a0c28f05fae78b66",
-              "pending": [
-                "Confirm final template and saved fields after QA HTTP 500",
-                "Verify desktop and mobile caption, navigation, tables, metadata and shared footer"
-              ],
+              "pending": [],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4061&preview=true",
-              "note": "Verified 38 price adjustments and source files. Saved bonus and shop examples, migrated Sources and Related Articles to shared fields. Article template read back before preview failed. Restoration of catalog-detail requested but not confirmed. Check whether legacy body footer needs restoring before further edits."
+              "note": "Article template confirmed after QA recovery. Verified 38 price tiers, bonus and trade examples, illustration and caption, Abilities to Constitution navigation, shared Sources and Related Articles, and draft dates at 1348 and 305 px.",
+              "current_body_and_footer_sha256": "36857b6c3abac8dca61d39dd686d5203f92abdbf0051a02328b34f8b9f25e575"
             }
           },
           {
