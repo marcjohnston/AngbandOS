@@ -6641,7 +6641,7 @@
           },
           {
             "id": 2035,
-            "modified": "2027-01-01T09:03:30",
+            "modified": "2027-01-02T10:56:59",
             "featured_media": 10837,
             "illustration_review": {
               "caption_verified": true,
@@ -6656,7 +6656,43 @@
                 "Check home withdrawal quantity against live gameplay and classify potential defect: gold limit precedes free transfer branch."
               ],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2035&preview=true",
-              "mobile_review": "WordPress Customizer 320 × 480, authenticated draft. Image loaded, no horizontal overflow, navigation and sources rendered."
+              "mobile_review": "WordPress Customizer 320 × 480, authenticated draft. Image loaded, no horizontal overflow, navigation and sources rendered.",
+              "rendering_note": "Saved revision checked on desktop (1348px) and mobile (305px usable). Both callouts fit. Image, caption, navigation and footer present."
+            },
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "2035:introduction",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2035&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Explain store and pack capacity",
+                  "fingerprint_boundary": "Breadcrumb and opening before first H2",
+                  "revision_sha256": "d500e184f08c3189bc3dc4b8c1b36c5f5b24aebabb75c9670864f3e992c81560",
+                  "modified_site": "2027-01-02T10:56:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "2035:home-storage",
+                  "heading": "Home storage",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2035&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "revised_passage",
+                  "reason": "Separate free storage from the implementation-specific quantity check",
+                  "fingerprint_boundary": "Heading through end of body",
+                  "revision_sha256": "8f24dd46751ee1fd68f088fcd8168e13d3fa1046325a0bf01774977f253523c0",
+                  "modified_site": "2027-01-02T10:56:59",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "6929d2e6e4971ff5b86778281b17d3f8c9c3771ed36b8e8274622114785609f4",
+              "current_body_and_footer_sha256": "24822a3cd60bcc2f186ec0772ed3411e2d9661e26d5531ccef602d4b40a6378d"
             }
           },
           {
