@@ -6084,17 +6084,17 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "ccf85c9acf78ef3fd223ca83c9329b9238b7a6b9",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata",
                 "passage review"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6104,16 +6104,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "d8c3d8ec1f6813848a6be1558f6169f098e8b557",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2050&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2050&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6123,16 +6123,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "ea2d1e017e289d0e9a035a85477062ce41a086ab",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2051&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2051&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6142,16 +6142,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "5090fbb6c0da383cdfe10c80739326eaeb5bfb23",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1979&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1979&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6161,16 +6161,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "873a155e7fe4a9a836b5fcef54060969843951c2",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1927&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1927&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6180,16 +6180,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "39dc5e1312fef6101bc1a7456019809977c40d3f",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1963&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1963&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6199,16 +6199,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "39dc5e1312fef6101bc1a7456019809977c40d3f",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1962&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1962&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6218,16 +6218,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "f0873eed371934fce219b7a35f686d80c2912fc2",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1949&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1949&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6237,16 +6237,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "f0873eed371934fce219b7a35f686d80c2912fc2",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2020&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2020&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6256,16 +6256,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "ff096ba9dee70f2da0a8f52d7ce33b7ec86e2856",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1880&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1880&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6275,16 +6275,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "ff096ba9dee70f2da0a8f52d7ce33b7ec86e2856",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2049&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2049&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6294,16 +6294,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "87690c5eeaa4dbb1bf258f8ea252b38e32a3a5be",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2003&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2003&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6313,16 +6313,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "87690c5eeaa4dbb1bf258f8ea252b38e32a3a5be",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2004&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2004&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6332,16 +6332,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "8b3c6c0b72483c59ebe848bff608a58c5b3c4ff8",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2005&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2005&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6351,16 +6351,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "0bb820d2dd3cc66c448fdfc261cedd9e17d79f04",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1894&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1894&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6370,16 +6370,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "d043ae4a5d4c25425d9cfe0bf112352580370f90",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2033&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2033&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6389,16 +6389,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "4f1382b2e69da7ea05c1ad983dad909fb46d425a",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1926&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1926&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6408,16 +6408,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "bbc8dbbb8472a4c34b427f1126dcb8098b5e998c",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2021&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2021&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6427,16 +6427,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "c2043b98665344042e6d1890bc3220b4e0eb5772",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1895&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1895&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6446,16 +6446,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "7b3dc0edc62bc1ee38637192e54b7dc3da143d2e",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1782&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1782&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6465,16 +6465,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "241fa4079975ecf5e8bea5f83b27e08234160a62",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2018&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2018&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
@@ -6484,16 +6484,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "3b9d4b5383cdc5a2ecacbb0058b735dea186eb5b",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1809&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1809&preview=true",
+              "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
             }
           },
           {
