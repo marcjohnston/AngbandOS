@@ -5635,7 +5635,7 @@
           },
           {
             "id": 10716,
-            "modified": "2027-01-01T21:07:54",
+            "modified": "2027-01-01T22:07:28",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5649,7 +5649,7 @@
                   "reason": "Display versus stored score",
                   "fingerprint_boundary": "Breadcrumb and opening",
                   "revision_sha256": "8351a043dea38f971386c4f4b8073c605a1ad4fdeef5d0ca8d65fb7998fb8410",
-                  "modified_site": "2027-01-01T21:07:54",
+                  "modified_site": "2027-01-01T22:07:28",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5663,7 +5663,7 @@
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "Heading and following blocks through section end",
                   "revision_sha256": "8cebf90bbe56f67299396576fb8b224a9dbebd0abe8921d8cb113e21967c1fdd",
-                  "modified_site": "2027-01-01T21:07:54",
+                  "modified_site": "2027-01-01T22:07:28",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5677,7 +5677,7 @@
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "Heading and following blocks through section end",
                   "revision_sha256": "b914c85e34581129428cafe86f8991d3c7527888d46888cf0f47b863b05f83e0",
-                  "modified_site": "2027-01-01T21:07:54",
+                  "modified_site": "2027-01-01T22:07:28",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5691,7 +5691,7 @@
                   "reason": "Exact conversion in both directions",
                   "fingerprint_boundary": "Heading and following blocks through section end",
                   "revision_sha256": "7a762b6fdcb6aeab2a19f238cbba6ca4feef70ec8077673d5d1ada4a102678c2",
-                  "modified_site": "2027-01-01T21:07:54",
+                  "modified_site": "2027-01-01T22:07:28",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5705,7 +5705,7 @@
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "Heading and following blocks through section end",
                   "revision_sha256": "e9e66db875b7980ad2648424d45d758abcf54bb2e7a8d47d72a3dc945d1ae79d",
-                  "modified_site": "2027-01-01T21:07:54",
+                  "modified_site": "2027-01-01T22:07:28",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5716,10 +5716,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Compact bands and overflow versus linear branch settings",
+                  "reason": "Native overflow boundary and compact display",
                   "fingerprint_boundary": "Heading and following blocks through section end",
-                  "revision_sha256": "092fa9769d51b4e659a409e29ffd22b0c206a983972fc8409f594bcca13272c9",
-                  "modified_site": "2027-01-01T21:07:54",
+                  "revision_sha256": "f08e003d5795ac43e52213493b9a875c63e19f865806b8cce1abc4c587114d00",
+                  "modified_site": "2027-01-01T22:07:28",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5730,10 +5730,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "reason": "Removed GamePack fixture citation",
                   "fingerprint_boundary": "acf.article_sources",
-                  "revision_sha256": "ca7d144ebc192b9c8c2011545c3a079486d16c95fb3ee0bed2be27e0285f2a6c",
-                  "modified_site": "2027-01-01T21:07:54",
+                  "revision_sha256": "d61c9cd8d1ad18fc4bd601ec156e143d58333cec3d075832f2eaa4fec43ec171",
+                  "modified_site": "2027-01-01T22:07:28",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5747,13 +5747,13 @@
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "acf.article_related_articles",
                   "revision_sha256": "621d0c117c45f8f7ee0f0e5b7dc70e5d15c10ddf5f6a772aca116669025824c7",
-                  "modified_site": "2027-01-01T21:07:54",
+                  "modified_site": "2027-01-01T22:07:28",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "e3a6ab1ec4cabdadaf16bebe9c795aeaef2a07a03c6355268232218950e0b9ed",
-              "current_body_and_footer_sha256": "389a52b27ea19d2e6ecd0d3e30f6097068a855408cd723718aaf23bb97b07be3",
+              "article_revision_sha256": "6187fd7ec3945e274de7519e008527d6e232ec2ddc252bc5a00733e44c8485a1",
+              "current_body_and_footer_sha256": "1a09a383d3b7e5b1d5c1affaa3da6cd94f537e4224a622ca7f811bce9d76f85c",
               "scope": "Exceptional notation mechanics, exact conversion and overflow examples"
             },
             "source_verification": {
@@ -5764,7 +5764,6 @@
               "SourceFiles": [
                 "AngbandOS.Core/Singletons/ExceptionalNotation.cs",
                 "AngbandOS.Core/Abilities/AbilityScoreRules.cs",
-                "AngbandOS.GamePacks.Cthangband/ExceptionalNotations/BasicExceptionalNotation.cs",
                 "AngbandOS.Core/_Deprecated/Extensions.cs"
               ],
               "SourceSymbols": [
@@ -5775,8 +5774,9 @@
             },
             "auto_proof": {
               "status": "incomplete",
-              "source_review": "b3a95075daf44f2bf76b93bc705af8ce86b64291",
-              "note": "Verified saved draft, Equipment and Experience navigation, caption, Sources and related articles at 1348 and 305 px. Linear format evidence is branch-specific. Deployed runtime and WordPress version fields remain unverified."
+              "source_review": "609208f510cea544e9b87741683a070167c4d558",
+              "note": "Native overflow and compact display verified. Linear formatter remains branch-specific. WordPress version fields and deployed runtime unverified.",
+              "rendering": "1348px and 305px, caption, navigation, source evidence and related links verified."
             },
             "featured_media": 10777,
             "illustration_review": {
@@ -9067,21 +9067,21 @@
           },
           {
             "id": 1801,
-            "modified": "2026-12-31T11:08:55",
+            "modified": "2027-01-01T22:07:16",
             "featured_media": 4064,
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
-              "status": "incomplete",
-              "source_review": "ccf85c9acf78ef3fd223ca83c9329b9238b7a6b9",
-              "pending": [
-                "mobile rendering",
-                "final editorial validation"
-              ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1801&preview=true"
+              "status": "awaiting_owner_approval",
+              "source_review": "609208f510cea544e9b87741683a070167c4d558",
+              "pending": [],
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1801&preview=true",
+              "rendering": "1348px and 305px, caption, navigation, source evidence and related links verified.",
+              "current_body_and_footer_sha256": "1f0c5e9d575d03ccd86a217d50f2acbf4f1840a684373bf31d97359a108280b9",
+              "note": "Native score bands and overflow checked against f3082213. Charisma pricing source matches dev. Verified ability links and References."
             }
           },
           {
