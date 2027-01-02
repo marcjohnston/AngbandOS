@@ -9266,6 +9266,24 @@
               "note": "Verified 38 tiers across five native f3082213 tables. Corrected theft example and score units. Shared footer, 17 source links, Constitution and Intelligence navigation, dates, artwork and caption verified on desktop and mobile without horizontal overflow.",
               "pending": []
             }
+          },
+          {
+            "id": 3879,
+            "modified": "2027-01-02T03:58:55",
+            "featured_media": 4201,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3879&preview=true",
+              "source_review": "c56bfd80a74329f355d3acc4684f9d73f3d80ccb",
+              "current_body_and_footer_sha256": "415780655f7be409dcc316f605039365f0298cb097907f216283f08c7b90527a",
+              "note": "Checked 38 tiers across six Angband f3082213 tables. Converted mana and study rates, clarified failure adjustments. Verified saved fields, art, caption, Dexterity and Strength navigation, 19 source links, related links and dates at 1348 and 305 pixels without overflow.",
+              "pending": []
+            }
           }
         ]
       }
