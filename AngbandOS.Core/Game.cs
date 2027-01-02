@@ -13012,24 +13012,29 @@ internal class Game : ISaveGameState
         return true;
     }
 
+    /// <summary>
+    /// Exchanges the current and maximum innate scores of two distinct abilities.
+    /// </summary>
     public void ShuffleAbilityScores()
     {
-        int jj;
         int abilityCount = SingletonRepository.Count<Ability>();
-        int ii = RandomLessThan(abilityCount);
-        for (jj = ii; jj != ii; jj = RandomLessThan(abilityCount))
+        if (abilityCount < 2)
         {
+            return;
         }
-        Ability iiAbility = SingletonRepository.Get<Ability>(ii);
-        Ability jjAbility = SingletonRepository.Get<Ability>(ii);
-        int max1 = iiAbility.InnateMax;
-        int cur1 = iiAbility.Innate;
-        int max2 = jjAbility.InnateMax;
-        int cur2 = jjAbility.Innate;
-        iiAbility.InnateMax = max2;
-        iiAbility.Innate = cur2;
-        jjAbility.InnateMax = max1;
-        jjAbility.Innate = cur1;
+
+        int firstIndex = RandomLessThan(abilityCount);
+        // Draw uniformly from the remaining abilities by skipping the first index.
+        int secondIndex = RandomLessThan(abilityCount - 1);
+        if (secondIndex >= firstIndex)
+        {
+            secondIndex++;
+        }
+
+        Ability first = SingletonRepository.Get<Ability>(firstIndex);
+        Ability second = SingletonRepository.Get<Ability>(secondIndex);
+        (first.InnateMax, second.InnateMax) = (second.InnateMax, first.InnateMax);
+        (first.Innate, second.Innate) = (second.Innate, first.Innate);
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
     }
 
