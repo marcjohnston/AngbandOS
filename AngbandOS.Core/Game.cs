@@ -741,25 +741,30 @@ internal class Game : ISaveGameState
     #endregion
 
     #region InnateTotals Lookup Table
+    /// <summary>Returns the most specific starting scores for the supplied class and race.</summary>
+    /// <remarks>
+    /// A null binding matches any value. A match on both keys takes precedence over a
+    /// single-key match, which in turn takes precedence over the unrestricted default.
+    /// Only a tie at the highest matching rank is ambiguous.
+    /// </remarks>
     public InnateTotals GetInnateTotals(CharacterClass characterClass, Race race)
     {
-        // Retrieve all of the innate totals and sort by rank so that we can perform a LINQ Where.
-        InnateTotals[] innateTotals = SingletonRepository.Get<InnateTotals>()
-            .Where(_innateTotal => 
-                (_innateTotal.CharacterClass is null || _innateTotal.CharacterClass == CharacterClass) && 
-                (_innateTotal.Race is null || _innateTotal.Race == Race))
-            .OrderByDescending(_mappedSpellScript => _mappedSpellScript.Rank)
+        InnateTotals[] matches = SingletonRepository.Get<InnateTotals>()
+            .Where(entry => (entry.CharacterClass is null || entry.CharacterClass == characterClass) &&
+                            (entry.Race is null || entry.Race == race))
+            .OrderByDescending(entry => entry.Rank)
+            .Take(2)
             .ToArray();
 
-        if (innateTotals.Length == 0)
+        if (matches.Length == 0)
         {
             throw new Exception($"{nameof(InnateTotals)} did not match for any {characterClass.GetKey} and {race.GetKey}.");
         }
-        if (innateTotals.Length > 1)
+        if (matches.Length > 1 && matches[0].Rank == matches[1].Rank)
         {
-            throw new Exception($"{nameof(InnateTotals)} matched more than one {characterClass.GetKey} and {race.GetKey}.");
+            throw new Exception($"{nameof(InnateTotals)} has equally specific matches for {characterClass.GetKey} and {race.GetKey}.");
         }
-        return innateTotals[0];
+        return matches[0];
     }
     #endregion
 

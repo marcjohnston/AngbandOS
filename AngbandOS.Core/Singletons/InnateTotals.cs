@@ -24,21 +24,34 @@ internal class InnateTotals : IGetKey, ISaveGameState, IToJson
     public string? CharacterClassBindingKey { get; }
     public string? RaceBindingKey { get; }
     public int[] MaxInnates { get; }
+    /// <summary>Number of specified keys. Each class or race restriction contributes one.</summary>
     public int Rank { get; private set; }
 
-    public void Bind() { }
-    public void RestoreGame(RestoreGameState restoreGameState) 
-    { 
+    /// <summary>Resolves configuration references before validation on both new and restored games.</summary>
+    public void Bind()
+    {
         CharacterClass = Game.SingletonRepository.GetNullable<CharacterClass>(CharacterClassBindingKey);
         Race = Game.SingletonRepository.GetNullable<Race>(RaceBindingKey);
         Rank = (CharacterClass is null ? 0 : 1) + (Race is null ? 0 : 1);
     }
+
+    /// <summary>All values come from the gamepack, so there is no per-game state to restore.</summary>
+    public void RestoreGame(RestoreGameState restoreGameState) { }
     public void InitializationComplete() { }
 
     public GameStateBag? SaveGame(SaveGameState saveGameState) => null;
 
+    /// <summary>Exports this starting score definition for a gamepack file.</summary>
+    /// <remarks>The configuration derives its composite key from the two binding keys.
+    /// Null keys preserve wildcard matches. The score array retains its configured order.</remarks>
     public string ToJson()
     {
-        throw new NotImplementedException();
+        InnateTotalsGameConfiguration definition = new()
+        {
+            CharacterClassBindingKey = CharacterClassBindingKey,
+            RaceBindingKey = RaceBindingKey,
+            MaxInnates = MaxInnates
+        };
+        return JsonSerializer.Serialize(definition, Game.GetJsonSerializerOptions());
     }
 }
