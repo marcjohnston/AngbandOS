@@ -9248,6 +9248,24 @@
               "note": "38 rows verified against native f3082213. Desktop 1348 and mobile 305 rendered tables, navigation, Sources, related links and dates without overflow. Dwarf and bedroll illustration checked against caption on both layouts.",
               "pending": []
             }
+          },
+          {
+            "id": 3878,
+            "modified": "2027-01-02T02:58:33",
+            "featured_media": 4200,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3878&preview=true",
+              "source_review": "4df6a004837ed752addd9df1efa6f8af3a7eebfe",
+              "current_body_and_footer_sha256": "8132ce7d36ae870a8ce1a26d95d51943bde7abd319217d64c9c614685e9c1a26",
+              "note": "Verified 38 tiers across five native f3082213 tables. Corrected theft example and score units. Shared footer, 17 source links, Constitution and Intelligence navigation, dates, artwork and caption verified on desktop and mobile without horizontal overflow.",
+              "pending": []
+            }
           }
         ]
       }
