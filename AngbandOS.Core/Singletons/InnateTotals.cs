@@ -41,8 +41,17 @@ internal class InnateTotals : IGetKey, ISaveGameState, IToJson
 
     public GameStateBag? SaveGame(SaveGameState saveGameState) => null;
 
+    /// <summary>Exports this starting score definition for a gamepack file.</summary>
+    /// <remarks>The configuration derives its composite key from the two binding keys.
+    /// Null keys preserve wildcard matches. The score array retains its configured order.</remarks>
     public string ToJson()
     {
-        throw new NotImplementedException();
+        InnateTotalsGameConfiguration definition = new()
+        {
+            CharacterClassBindingKey = CharacterClassBindingKey,
+            RaceBindingKey = RaceBindingKey,
+            MaxInnates = MaxInnates
+        };
+        return JsonSerializer.Serialize(definition, Game.GetJsonSerializerOptions());
     }
 }
