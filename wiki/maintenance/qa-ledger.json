@@ -9230,6 +9230,26 @@
               "desktop_verified": true,
               "mobile_verified": false
             }
+          },
+          {
+            "id": 3880,
+            "modified": "2027-01-02T01:01:51",
+            "featured_media": 4203,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": false,
+              "mobile_verified": false
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3880&preview=true",
+              "source_review": "8614108f9e90b72ff5a6382e5da920bcf6f0709d",
+              "current_body_and_footer_sha256": "064f05a63120e248f618e11e2f47c063fad08cd7960e97ef083abc48acc137fc",
+              "note": "38 rows verified against native f3082213. Desktop 1348 and mobile 305 rendered tables, image, caption, navigation, Sources, related links and dates without overflow. Caption based on existing alt text.",
+              "pending": [
+                "Visually confirm artwork matches caption on desktop and mobile after screenshot timeout."
+              ]
+            }
           }
         ]
       }
