@@ -27,7 +27,7 @@ internal class RangedWeaponEquipmentInventoryContainer : EquipmentInventoryConta
         if (Count > 0 && index.HasValue)
         {
             Item? oPtr = Game.GetInventoryItem(index.Value);
-            if (oPtr != null && Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrMaxWeaponWeight < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
+            if (oPtr != null && Game.MaxWeaponWeightAdjustment < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
             {
                 p = "Just holding";
             }
@@ -38,7 +38,7 @@ internal class RangedWeaponEquipmentInventoryContainer : EquipmentInventoryConta
     public override string DescribeItemLocation(Item oPtr)
     {
         string p = "shooting missiles with";
-        if (oPtr != null && Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrMaxWeaponWeight < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
+        if (oPtr != null && Game.MaxWeaponWeightAdjustment < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
         {
             p = "just holding";
         }

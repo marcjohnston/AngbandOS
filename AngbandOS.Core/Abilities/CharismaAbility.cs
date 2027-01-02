@@ -21,19 +21,4 @@ internal class CharismaAbility : Ability
     public override string DescStatPos => "cute";
     public override string Act => "beautiful";
     public override string Abbreviation => "CHA";
-    public override void FlagActions()
-    {
-        if (Game.CharacterClass.SpellAbility == this)
-        {
-            Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateManaFlaggedAction)).Set();
-            Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateSpellsFlaggedAction)).Set();
-        }
-    }
-
-    public override (string bonus1, string bonus2, string bonus3, string bonus4, string bonus5) GetBonuses()
-    {
-        int haggle = CharismaPriceAdjustment;
-        string bonus1 = $"{haggle}% prices";
-        return (bonus1, string.Empty, string.Empty, string.Empty, string.Empty);
-    }
 }

@@ -162,12 +162,12 @@ internal sealed class Spell : IGetKey, IToJson, ISaveGameState
         }
         int chance = CharacterClassSpell.BaseFailure;
         chance -= 3 * (Game.ExperienceLevel.Value - CharacterClassSpell.Level);
-        chance -= 3 * (Game.CharacterClass.SpellAbility.SpellFailureReduction - 1);
+        chance -= 3 * (Game.CharacterClass.SpellFailureReductionAdjustment - 1);
         if (CharacterClassSpell.ManaCost > Game.Mana.Value)
         {
             chance += 5 * (CharacterClassSpell.ManaCost - Game.Mana.Value);
         }
-        int minfail = Game.CharacterClass.SpellAbility.SpellMinFailChance;
+        int minfail = Game.CharacterClass.MinimumSpellFailureAdjustment;
         int characterClassMinimumSpellFailureChance = Game.CharacterClass.SpellMinFailChance ?? 0;
         if (minfail < characterClassMinimumSpellFailureChance)
         {

@@ -21,7 +21,7 @@ internal class CharmMonsterEffect : MonsterEffect
         bool seen = mPtr.IsVisible;
         bool obvious = false;
         string? note = null;
-        dam += Game.SingletonRepository.Get<Ability>(nameof(CharismaAbility)).ConRecoverySpeed - 1;
+        dam += Game.CharmMonsterAdjustment - 1;
         if (seen)
         {
             obvious = true;

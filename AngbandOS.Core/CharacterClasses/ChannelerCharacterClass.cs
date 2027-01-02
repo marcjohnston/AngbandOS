@@ -33,7 +33,21 @@ internal class ChannelerCharacterClass : CharacterClass
     /// Returns true, because channeling casting allows the player to use mana instead of consuming the item.
     /// </summary>
     public override bool CanUseManaInsteadOfConsumingItem => true;
-    protected override string SpellAbilityBindingKey => nameof(CharismaAbility);
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) HalfSpellsPerLevelAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(CharismaAbility), nameof(HalfSpellsPerLevelAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) ManaAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(CharismaAbility), nameof(ManaBonusAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) SpellFailureReductionAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(CharismaAbility), nameof(SpellFailureReductionAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) MinimumSpellFailureAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(CharismaAbility), nameof(SpellMinFailChanceAdjustmentTable));
     public override (int? MinLevel, int AttackCount)[] MaximumMeleeAttacksPerRound => new (int?, int)[]
     {
         (null, 4)

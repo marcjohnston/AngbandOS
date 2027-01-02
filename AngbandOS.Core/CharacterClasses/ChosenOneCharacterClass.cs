@@ -54,5 +54,22 @@ internal class ChosenOneCharacterClass : CharacterClass
     public override bool SenseInventoryTest(int level) => (0 != Game.RandomLessThan(9000 / ((level * level) + 40)));
     public override bool DetailedSenseInventory => true;
     public override bool OutfitsWithScrollsOfLight => true;
-    protected override string SpellAbilityBindingKey => nameof(StrengthAbility);
+    /// <inheritdoc/>
+    public override bool RenderSpellBonuses => false;
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) HalfSpellsPerLevelAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(StrengthAbility), nameof(HalfSpellsPerLevelAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) ManaAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(StrengthAbility), nameof(ManaBonusAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) SpellFailureReductionAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(StrengthAbility), nameof(SpellFailureReductionAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) MinimumSpellFailureAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(StrengthAbility), nameof(SpellMinFailChanceAdjustmentTable));
 }

@@ -22,18 +22,4 @@ internal class StrengthAbility : Ability
     public override string DescStatPos => "strong";
     public override string Act => "strong";
     public override string Abbreviation => "STR";
-    public override (string bonus1, string bonus2, string bonus3, string bonus4, string bonus5) GetBonuses()
-    {
-        int toHit = StrAttackBonus;
-        string bonus1 = $"{toHit:+0;-0;+0} to hit";
-        int toDam = StrDamageBonus;
-        string bonus2 = $", {toDam:+0;-0;+0} damage";
-        int carry = StrCarryingCapacity * 5;
-        string bonus3 = $", carry {carry}lb";
-        int weap = StrMaxWeaponWeight;
-        string bonus4 = $", wield {weap}lb";
-        int dig = StrDiggingBonus;
-        string bonus5 = $", {dig}% digging";
-        return (bonus1, bonus2, bonus3, bonus4, bonus5);
-    }
 }

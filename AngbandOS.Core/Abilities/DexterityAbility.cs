@@ -21,16 +21,4 @@ internal class DexterityAbility : Ability
     public override string DescStatPos => "dextrous";
     public override string Act => "agile";
     public override string Abbreviation => "DEX";
-    public override (string bonus1, string bonus2, string bonus3, string bonus4, string bonus5) GetBonuses()
-    {
-        int toHit = DexAttackBonus;
-        string bonus1 = $"{toHit:+0;-0;+0} to hit";
-        int disarm = DexDisarmBonus;
-        string bonus2 = $", {disarm:+0;-0;+0}% disarm";
-        int ac = DexArmorClassBonus;
-        string bonus3 = $", {ac:+0;-0;+0} AC";
-        int theft = DexTheftAvoidance;
-        string bonus4 = $", {theft}% anti-theft";
-        return (bonus1, bonus2, bonus3, bonus4, string.Empty);
-    }
 }

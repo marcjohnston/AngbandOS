@@ -18,73 +18,140 @@ internal class Game : ISaveGameState
     /// <summary>Upper bound applied after combining all bonuses.</summary>
     public int MaximumAbilityScore { get; }
 
-    /// <summary>Selects the Charisma price adjustment as a percentage of normal price.</summary>
-    public AdjustmentTable CharismaPriceAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Constitution adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero.</summary>
-    public AdjustmentTable ConHealthBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Constitution bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way.</summary>
-    public AdjustmentTable ConRecoverySpeedAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Dexterity bonus or penalty added directly to armor class.</summary>
-    public AdjustmentTable DexArmorClassBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Dexterity bonus or penalty to hit. It combines with the Strength bonus to hit.</summary>
-    public AdjustmentTable DexAttackBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Dexterity column in the melee attacks per round table. Values above 11 use column 11.</summary>
-    public AdjustmentTable DexAttackSpeedComponentAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Dexterity bonus added to the trap disarming skill alongside the Intelligence bonus.</summary>
-    public AdjustmentTable DexDisarmBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Dexterity contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed.</summary>
-    public AdjustmentTable DexTheftAvoidanceAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the number of half-spells allowed per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
-    public AdjustmentTable HalfSpellsPerLevelAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Intelligence bonus added to the trap disarming skill alongside the Dexterity bonus.</summary>
-    public AdjustmentTable IntDisarmBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Intelligence bonus added to the skill used to activate magic devices.</summary>
-    public AdjustmentTable IntUseDeviceBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the mana allowance in half mana points per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
-    public AdjustmentTable ManaBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3.</summary>
-    public AdjustmentTable SpellFailureReductionAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the minimum spell failure chance as a percentage. A higher minimum set by the character class takes precedence.</summary>
-    public AdjustmentTable SpellMinFailChanceAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Strength bonus or penalty to hit. It combines with the Dexterity bonus to hit.</summary>
-    public AdjustmentTable StrAttackBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Strength component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.</summary>
-    public AdjustmentTable StrAttackSpeedComponentAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Strength value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.</summary>
-    public AdjustmentTable StrCarryingCapacityAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Strength bonus or penalty to attack damage, in points.</summary>
-    public AdjustmentTable StrDamageBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Strength bonus added to the tunneling skill used for digging.</summary>
-    public AdjustmentTable StrDiggingBonusAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the maximum weapon weight in whole pounds that the character can wield without a heavy weapon penalty. The comparison drops any fractional pound from the weapon weight.</summary>
-    public AdjustmentTable StrMaxWeaponWeightAdjustmentTable { get; private set; } = null!;
-    /// <summary>Selects the Wisdom bonus added to the saving throw skill used to resist hostile effects.</summary>
-    public AdjustmentTable WisSavingThrowBonusAdjustmentTable { get; private set; } = null!;
+    /// <summary>The ability and lookup table bound for price.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) PriceAbilityAndAdjustmentTable { get; private set; }
 
-    /// <summary>Resolves each gameplay table after the repository has bound its rows.</summary>
+    /// <summary>Selects the price adjustment as a percentage of normal price.</summary>
+    public int PriceAdjustment => PriceAbilityAndAdjustmentTable.Ability.GetAdjustment(PriceAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for health.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) HealthAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero.</summary>
+    public int HealthAdjustment => HealthAbilityAndAdjustmentTable.Ability.GetAdjustment(HealthAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for recovery speed.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) RecoverySpeedAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way.</summary>
+    public int RecoverySpeedAdjustment => RecoverySpeedAbilityAndAdjustmentTable.Ability.GetAdjustment(RecoverySpeedAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for armor class.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) ArmorClassAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the bonus or penalty added directly to armor class.</summary>
+    public int ArmorClassAdjustment => ArmorClassAbilityAndAdjustmentTable.Ability.GetAdjustment(ArmorClassAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for primary attack.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) PrimaryAttackAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the first of two additive bonuses or penalties to hit.</summary>
+    public int PrimaryAttackAdjustment => PrimaryAttackAbilityAndAdjustmentTable.Ability.GetAdjustment(PrimaryAttackAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for attack speed column.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) AttackSpeedColumnAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the column in the melee attacks per round table. Values above 11 use column 11.</summary>
+    public int AttackSpeedColumnAdjustment => AttackSpeedColumnAbilityAndAdjustmentTable.Ability.GetAdjustment(AttackSpeedColumnAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for primary disarm.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) PrimaryDisarmAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the first of two bonuses added to the trap disarming skill.</summary>
+    public int PrimaryDisarmAdjustment => PrimaryDisarmAbilityAndAdjustmentTable.Ability.GetAdjustment(PrimaryDisarmAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for theft avoidance.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) TheftAvoidanceAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed.</summary>
+    public int TheftAvoidanceAdjustment => TheftAvoidanceAbilityAndAdjustmentTable.Ability.GetAdjustment(TheftAvoidanceAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for secondary disarm.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) SecondaryDisarmAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the second of two bonuses added to the trap disarming skill.</summary>
+    public int SecondaryDisarmAdjustment => SecondaryDisarmAbilityAndAdjustmentTable.Ability.GetAdjustment(SecondaryDisarmAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for use device.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) UseDeviceAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the bonus added to the skill used to activate magic devices.</summary>
+    public int UseDeviceAdjustment => UseDeviceAbilityAndAdjustmentTable.Ability.GetAdjustment(UseDeviceAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for secondary attack.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) SecondaryAttackAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the second of two additive bonuses or penalties to hit.</summary>
+    public int SecondaryAttackAdjustment => SecondaryAttackAbilityAndAdjustmentTable.Ability.GetAdjustment(SecondaryAttackAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for attack speed row.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) AttackSpeedRowAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.</summary>
+    public int AttackSpeedRowAdjustment => AttackSpeedRowAbilityAndAdjustmentTable.Ability.GetAdjustment(AttackSpeedRowAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for carrying capacity.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) CarryingCapacityAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.</summary>
+    public int CarryingCapacityAdjustment => CarryingCapacityAbilityAndAdjustmentTable.Ability.GetAdjustment(CarryingCapacityAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for damage.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) DamageAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the bonus or penalty to attack damage, in points.</summary>
+    public int DamageAdjustment => DamageAbilityAndAdjustmentTable.Ability.GetAdjustment(DamageAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for digging.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) DiggingAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the bonus added to the tunneling skill used for digging.</summary>
+    public int DiggingAdjustment => DiggingAbilityAndAdjustmentTable.Ability.GetAdjustment(DiggingAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for max weapon weight.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) MaxWeaponWeightAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the maximum weapon weight in whole pounds that the character can wield without a heavy weapon penalty. The comparison drops any fractional pound from the weapon weight.</summary>
+    public int MaxWeaponWeightAdjustment => MaxWeaponWeightAbilityAndAdjustmentTable.Ability.GetAdjustment(MaxWeaponWeightAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for saving throw.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) SavingThrowAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the bonus added to the saving throw skill used to resist hostile effects.</summary>
+    public int SavingThrowAdjustment => SavingThrowAbilityAndAdjustmentTable.Ability.GetAdjustment(SavingThrowAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>The ability and lookup table bound for charm monster.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) CharmMonsterAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Adds the selected value minus one to the power of a monster charm attempt.</summary>
+    public int CharmMonsterAdjustment => CharmMonsterAbilityAndAdjustmentTable.Ability.GetAdjustment(CharmMonsterAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>Resolves both keys once. Each lookup reads the ability's current adjusted score.</summary>
+    internal (Ability Ability, AdjustmentTable AdjustmentTable) BindAbilityAndAdjustmentTable((string AbilityNameBindingKey, string AdjustmentTableBindingKey) keys) =>
+        (SingletonRepository.Get<Ability>(keys.AbilityNameBindingKey),
+         SingletonRepository.Get<AdjustmentTable>(keys.AdjustmentTableBindingKey));
+
+    /// <summary>Resolves the game-wide feature bindings after singleton binding.</summary>
     internal void BindAdjustmentTables(GameConfiguration gameConfiguration)
     {
-        CharismaPriceAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.CharismaPriceAdjustmentTableBindingKey);
-        ConHealthBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.ConHealthBonusAdjustmentTableBindingKey);
-        ConRecoverySpeedAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.ConRecoverySpeedAdjustmentTableBindingKey);
-        DexArmorClassBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexArmorClassBonusAdjustmentTableBindingKey);
-        DexAttackBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexAttackBonusAdjustmentTableBindingKey);
-        DexAttackSpeedComponentAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexAttackSpeedComponentAdjustmentTableBindingKey);
-        DexDisarmBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexDisarmBonusAdjustmentTableBindingKey);
-        DexTheftAvoidanceAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.DexTheftAvoidanceAdjustmentTableBindingKey);
-        HalfSpellsPerLevelAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.HalfSpellsPerLevelAdjustmentTableBindingKey);
-        IntDisarmBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.IntDisarmBonusAdjustmentTableBindingKey);
-        IntUseDeviceBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.IntUseDeviceBonusAdjustmentTableBindingKey);
-        ManaBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.ManaBonusAdjustmentTableBindingKey);
-        SpellFailureReductionAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.SpellFailureReductionAdjustmentTableBindingKey);
-        SpellMinFailChanceAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.SpellMinFailChanceAdjustmentTableBindingKey);
-        StrAttackBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrAttackBonusAdjustmentTableBindingKey);
-        StrAttackSpeedComponentAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrAttackSpeedComponentAdjustmentTableBindingKey);
-        StrCarryingCapacityAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrCarryingCapacityAdjustmentTableBindingKey);
-        StrDamageBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrDamageBonusAdjustmentTableBindingKey);
-        StrDiggingBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrDiggingBonusAdjustmentTableBindingKey);
-        StrMaxWeaponWeightAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.StrMaxWeaponWeightAdjustmentTableBindingKey);
-        WisSavingThrowBonusAdjustmentTable = SingletonRepository.Get<AdjustmentTable>(gameConfiguration.WisSavingThrowBonusAdjustmentTableBindingKey);
+        PriceAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.PriceAbilityAndAdjustmentTableBindingKeys);
+        HealthAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.HealthAbilityAndAdjustmentTableBindingKeys);
+        RecoverySpeedAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.RecoverySpeedAbilityAndAdjustmentTableBindingKeys);
+        ArmorClassAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.ArmorClassAbilityAndAdjustmentTableBindingKeys);
+        PrimaryAttackAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.PrimaryAttackAbilityAndAdjustmentTableBindingKeys);
+        AttackSpeedColumnAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.AttackSpeedColumnAbilityAndAdjustmentTableBindingKeys);
+        PrimaryDisarmAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.PrimaryDisarmAbilityAndAdjustmentTableBindingKeys);
+        TheftAvoidanceAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.TheftAvoidanceAbilityAndAdjustmentTableBindingKeys);
+        SecondaryDisarmAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.SecondaryDisarmAbilityAndAdjustmentTableBindingKeys);
+        UseDeviceAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.UseDeviceAbilityAndAdjustmentTableBindingKeys);
+        SecondaryAttackAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.SecondaryAttackAbilityAndAdjustmentTableBindingKeys);
+        AttackSpeedRowAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.AttackSpeedRowAbilityAndAdjustmentTableBindingKeys);
+        CarryingCapacityAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.CarryingCapacityAbilityAndAdjustmentTableBindingKeys);
+        DamageAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.DamageAbilityAndAdjustmentTableBindingKeys);
+        DiggingAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.DiggingAbilityAndAdjustmentTableBindingKeys);
+        MaxWeaponWeightAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.MaxWeaponWeightAbilityAndAdjustmentTableBindingKeys);
+        SavingThrowAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.SavingThrowAbilityAndAdjustmentTableBindingKeys);
+        CharmMonsterAbilityAndAdjustmentTable = BindAbilityAndAdjustmentTable(gameConfiguration.CharmMonsterAbilityAndAdjustmentTableBindingKeys);
     }
 
     /// <summary>Converts the total whole-point bonus to tenths and clamps once, independent of equipment order.</summary>
@@ -1911,9 +1978,9 @@ internal class Game : ISaveGameState
     }
 
     /// <summary>
-    /// Returns true, if the player successfully avoids theft.  This is based on the player's dexterity and experience level, as well as whether the player has anti-theft protection.
+    /// Returns true, if the player successfully avoids theft.  This is based on the configured theft avoidance adjustment and experience level, as well as whether the player has anti-theft protection.
     /// </summary>
-    public bool RollToPreventTheft => (ParalysisTimer.Value == 0 && RandomLessThan(100) < SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexTheftAvoidance + ExperienceLevel.Value) || HasAntiTheft;
+    public bool RollToPreventTheft => (ParalysisTimer.Value == 0 && RandomLessThan(100) < TheftAvoidanceAdjustment + ExperienceLevel.Value) || HasAntiTheft;
 
     public MonsterRaceFilter GetRandomBizarreMonsterSelector() // TODO: Make configurable
     {
@@ -3525,10 +3592,10 @@ internal class Game : ISaveGameState
         SkillSavingThrow = PlayerAttributeSet.GetInt(nameof(SavingThrowAttribute)) +
             (HasAntiMagic && SkillSavingThrow < 95 ? 95 : 0) +
             PlayerAttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)) * ExperienceLevel.Value +
-            SingletonRepository.Get<Ability>(nameof(WisdomAbility)).WisSavingThrowBonus;
+            SavingThrowAdjustment;
         UseDevice = PlayerAttributeSet.GetInt(nameof(UseDeviceAttribute)) +
             (PlayerAttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)) * ExperienceLevel.Value) / 10 +
-            SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)).IntUseDeviceBonus;
+            UseDeviceAdjustment;
         SkillStealth = PlayerAttributeSet.GetInt(nameof(StealthAttribute));
         if (SkillStealth > 30)
         {
@@ -3545,7 +3612,7 @@ internal class Game : ISaveGameState
 
         // Compute the weight limit.
         int weightCarried = WeightCarried;
-        int carryingWeightLimit = SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrCarryingCapacity * 100;
+        int carryingWeightLimit = CarryingCapacityAdjustment * 100;
         SpeedHidden = PlayerAttributeSet.GetInt(nameof(SpeedHiddenAttribute)) + (IsSearching ? -10 : 0);
         Speed = 110 + SpeedHidden + PlayerAttributeSet.GetInt(nameof(SpeedAttribute)) + 
             (Food.Value >= Constants.PyFoodMax ? -10 : 0) + 
@@ -3564,7 +3631,7 @@ internal class Game : ISaveGameState
         #region Base, Known Bonus and Total Bonus Armor Class
         BaseArmorClass = PlayerAttributeSet.GetInt(nameof(BaseArmorClassAttribute));
         TotalBonusArmorClass = PlayerAttributeSet.GetInt(nameof(BonusArmorClassAttribute)) +
-            SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexArmorClassBonus +
+            ArmorClassAdjustment +
             (SuperheroismTimer.Value > 0 ? -10 : 0) +
             (BlessingTimer.Value > 0 ? 5 : 0) +
             (StoneskinTimer.Value > 0 ? 50 : 0) +
@@ -3714,10 +3781,10 @@ internal class Game : ISaveGameState
         {
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateMonstersFlaggedAction)).Set();
         }
-        displayedDamageBonus += SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrDamageBonus;
-        displayedAttackBonus += SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexAttackBonus;
-        displayedAttackBonus += SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrAttackBonus;
-        int hold = SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrMaxWeaponWeight;
+        displayedDamageBonus += DamageAdjustment;
+        displayedAttackBonus += PrimaryAttackAdjustment;
+        displayedAttackBonus += SecondaryAttackAdjustment;
+        int hold = MaxWeaponWeightAdjustment;
 
         // Enumerate all of the ranged weapon slots.
         foreach (InventoryContainer rangedWeaponInventorySlot in SingletonRepository.Get<InventoryContainer>().Where(_inventorySlot => _inventorySlot.IsRangedWeapon))
@@ -3779,17 +3846,17 @@ internal class Game : ISaveGameState
                     int wgt = CharacterClass.MaximumWeight;
                     int mul = CharacterClass.AttackSpeedMultiplier;
                     int div = oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) < wgt ? wgt : oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
-                    int strIndex = SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrAttackSpeedComponent * mul / div;
-                    if (strIndex > 11)
+                    int attackRow = AttackSpeedRowAdjustment * mul / div;
+                    if (attackRow > 11)
                     {
-                        strIndex = 11;
+                        attackRow = 11;
                     }
-                    int dexIndex = SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexAttackSpeedComponent;
-                    if (dexIndex > 11)
+                    int attackColumn = AttackSpeedColumnAdjustment;
+                    if (attackColumn > 11)
                     {
-                        dexIndex = 11;
+                        attackColumn = 11;
                     }
-                    MeleeAttacksPerRound = BlowsTable[strIndex][dexIndex];
+                    MeleeAttacksPerRound = BlowsTable[attackRow][attackColumn];
                     if (MeleeAttacksPerRound > num)
                     {
                         MeleeAttacksPerRound = num;
@@ -3882,9 +3949,9 @@ internal class Game : ISaveGameState
             }
         }
 
-        ComputedDisarmTraps += SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexDisarmBonus;
-        ComputedDisarmTraps += SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)).IntDisarmBonus;
-        Tunnel += SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrDiggingBonus;
+        ComputedDisarmTraps += PrimaryDisarmAdjustment;
+        ComputedDisarmTraps += SecondaryDisarmAdjustment;
+        Tunnel += DiggingAdjustment;
         ComputedDisarmTraps += (CharacterClass.DisarmBonusPerLevel * ExperienceLevel.Value) / 10;
         SkillMelee += (CharacterClass.MeleeAttackBonusPerLevel * ExperienceLevel.Value) / 10;
         if (Tunnel < 1)
@@ -7874,8 +7941,7 @@ internal class Game : ISaveGameState
         EnergyUse = 100;
         GridTile cPtr = Grid[y][x];
         MsgPrint("You smash into the door!");
-        Ability strengthAbility = SingletonRepository.Get<Ability>(nameof(StrengthAbility));
-        int bash = strengthAbility.StrAttackSpeedComponent;
+        int bash = AttackSpeedRowAdjustment;
         int temp = cPtr.FeatureType.LockLevel;
         temp = bash - (temp * 10);
         if (temp < 1)
@@ -7892,7 +7958,7 @@ internal class Game : ISaveGameState
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateViewFlaggedAction)).Set();
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateDistancesFlaggedAction)).Set();
         }
-        else if (RandomLessThan(100) < SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexTheftAvoidance + ExperienceLevel.Value)
+        else if (RandomLessThan(100) < TheftAvoidanceAdjustment + ExperienceLevel.Value)
         {
             MsgPrint("The door holds firm.");
             more = true;
@@ -9364,8 +9430,7 @@ internal class Game : ISaveGameState
         // Thrown distance is based on the weight of the missile
         int multiplier = 10 + (2 * (damageMultiplier - 1));
         int divider = missile.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) > 10 ? missile.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) : 10;
-        Ability strengthAbility = SingletonRepository.Get<Ability>(nameof(StrengthAbility));
-        int throwDistance = (strengthAbility.StrAttackSpeedComponent + 20) * multiplier / divider;
+        int throwDistance = (AttackSpeedRowAdjustment + 20) * multiplier / divider;
         if (throwDistance > 10)
         {
             throwDistance = 10;

@@ -47,7 +47,21 @@ internal class HighMageCharacterClass : CharacterClass
 
 
     public override bool DoesNotGainSpellLevelsUntilFirstSpellLevel => true;
-    protected override string SpellAbilityBindingKey => nameof(IntelligenceAbility);
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) HalfSpellsPerLevelAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(IntelligenceAbility), nameof(HalfSpellsPerLevelAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) ManaAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(IntelligenceAbility), nameof(ManaBonusAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) SpellFailureReductionAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(IntelligenceAbility), nameof(SpellFailureReductionAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) MinimumSpellFailureAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(IntelligenceAbility), nameof(SpellMinFailChanceAdjustmentTable));
     public override (int? MinLevel, int AttackCount)[] MaximumMeleeAttacksPerRound => new (int?, int)[]
     {
         (null, 4)

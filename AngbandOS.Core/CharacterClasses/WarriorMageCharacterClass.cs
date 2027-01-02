@@ -42,7 +42,21 @@ internal class WarriorMageCharacterClass : CharacterClass
 
 
     public override bool DoesNotGainSpellLevelsUntilFirstSpellLevel => true;
-    protected override string SpellAbilityBindingKey => nameof(IntelligenceAbility);
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) HalfSpellsPerLevelAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(IntelligenceAbility), nameof(HalfSpellsPerLevelAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) ManaAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(IntelligenceAbility), nameof(ManaBonusAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) SpellFailureReductionAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(IntelligenceAbility), nameof(SpellFailureReductionAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) MinimumSpellFailureAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(IntelligenceAbility), nameof(SpellMinFailChanceAdjustmentTable));
     protected override (string?, int)[]? ArtifactBiasAndWeightBindingKeys => new (string?, int)[] { (nameof(MageArtifactBias), 1) };
     public override int FromScrollWarriorArtifactBiasPercentageChance => 40;
     public override bool SenseInventoryTest(int level) => (0 != Game.RandomLessThan(75000 / ((level * level) + 40)));

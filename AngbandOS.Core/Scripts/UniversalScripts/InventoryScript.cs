@@ -27,9 +27,8 @@ internal class InventoryScript : UniversalScript
             return;
         }
         // Get a new command
-        Ability strengthAbility = Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility));
         int weightCarried = Game.WeightCarried;
-        string outVal = $"Inventory: carrying {(weightCarried / 10.0).ToString("F1")} pounds ({weightCarried * 100 / (strengthAbility.StrCarryingCapacity * 100 / 2)}% of capacity). Command: ";
+        string outVal = $"Inventory: carrying {(weightCarried / 10.0).ToString("F1")} pounds ({weightCarried * 100 / (Game.CarryingCapacityAdjustment * 100 / 2)}% of capacity). Command: ";
         Game.Screen.PrintLine(outVal, 0, 0);
         char c = Game.GetAndRecordKeystroke();
         Game.Screen.Restore(savedScreen);

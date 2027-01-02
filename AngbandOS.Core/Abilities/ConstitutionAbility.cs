@@ -21,25 +21,4 @@ internal class ConstitutionAbility : Ability
     public override string DescStatPos => "healthy";
     public override string Act => "hale";
     public override string Abbreviation => "CON";
-    public override void FlagActions()
-    {
-        Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateHealthFlaggedAction)).Set();
-    }
-
-    public override (string bonus1, string bonus2, string bonus3, string bonus4, string bonus5) GetBonuses()
-    {
-        int hits = ConHealthBonus;
-        string bonus1;
-        if (hits == -1)
-        {
-            bonus1 = "-0.5 HP/lvl";
-        }
-        else
-        {
-            bonus1 = hits % 2 == 0 ? $"{hits / 2:+0;-0;+0} HP/lvl" : $"{hits / 2:+0;-0;+0}.5 HP/lvl";
-        }
-        int regen = ConRecoverySpeed;
-        string bonus2 = $", x{regen + 1} recovery";
-        return (bonus1, bonus2, string.Empty, string.Empty, string.Empty);
-    }
 }

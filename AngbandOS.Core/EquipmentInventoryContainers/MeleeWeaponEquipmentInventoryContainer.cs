@@ -32,7 +32,7 @@ internal class MeleeWeaponEquipmentInventoryContainer : EquipmentInventoryContai
         if (Count > 0 && index.HasValue)
         {
             Item? oPtr = Game.GetInventoryItem(index.Value);
-            if (oPtr != null && Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrMaxWeaponWeight < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
+            if (oPtr != null && Game.MaxWeaponWeightAdjustment < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
             {
                 p = "Just lifting";
             }
@@ -45,7 +45,7 @@ internal class MeleeWeaponEquipmentInventoryContainer : EquipmentInventoryContai
         string p = "attacking monsters with";
 
         // Check to see if we have a weapon.
-        if (oPtr != null && Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrMaxWeaponWeight < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
+        if (oPtr != null && Game.MaxWeaponWeightAdjustment < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
         {
             p = "just lifting";
         }

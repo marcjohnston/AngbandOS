@@ -31,7 +31,21 @@ internal class PaladinCharacterClass : CharacterClass
     };
     public override int SpellWeight => 400;
     public override void Cast() => CastMentalism();
-    protected override string SpellAbilityBindingKey => nameof(WisdomAbility);
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) HalfSpellsPerLevelAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(WisdomAbility), nameof(HalfSpellsPerLevelAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) ManaAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(WisdomAbility), nameof(ManaBonusAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) SpellFailureReductionAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(WisdomAbility), nameof(SpellFailureReductionAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) MinimumSpellFailureAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(WisdomAbility), nameof(SpellMinFailChanceAdjustmentTable));
     public override int MaximumWeight => 30;
     public override int AttackSpeedMultiplier => 4;
     protected override (string?, int)[]? ArtifactBiasAndWeightBindingKeys => new (string?, int)[] { (nameof(PriestlyArtifactBias), 1) };

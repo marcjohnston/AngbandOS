@@ -42,5 +42,22 @@ internal class WarriorCharacterClass : CharacterClass
     {
         nameof(GainExperienceForHighLevelSpellBookDestroyedItemAction)
     };
-    protected override string SpellAbilityBindingKey => nameof(StrengthAbility);
+    /// <inheritdoc/>
+    public override bool RenderSpellBonuses => false;
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) HalfSpellsPerLevelAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(StrengthAbility), nameof(HalfSpellsPerLevelAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) ManaAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(StrengthAbility), nameof(ManaBonusAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) SpellFailureReductionAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(StrengthAbility), nameof(SpellFailureReductionAdjustmentTable));
+
+    /// <inheritdoc/>
+    protected override (string AbilityNameBindingKey, string AdjustmentTableBindingKey) MinimumSpellFailureAbilityAndAdjustmentTableBindingKeys =>
+        (nameof(StrengthAbility), nameof(SpellMinFailChanceAdjustmentTable));
 }

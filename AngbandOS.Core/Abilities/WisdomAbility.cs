@@ -21,19 +21,4 @@ internal class WisdomAbility : Ability
     public override string DescStatPos => "wise";
     public override string Act => "wise";
     public override string Abbreviation => "WIS";
-    public override void FlagActions()
-    {
-        if (Game.CharacterClass.SpellAbility == this)
-        {
-            Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateManaFlaggedAction)).Set();
-            Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateSpellsFlaggedAction)).Set();
-        }
-    }
-
-    public override (string bonus1, string bonus2, string bonus3, string bonus4, string bonus5) GetBonuses()
-    {
-        int save = WisSavingThrowBonus;
-        string bonus1 = $"{save:+0;-0;+0} save";
-        return (bonus1, string.Empty, string.Empty, string.Empty, string.Empty);
-    }
 }

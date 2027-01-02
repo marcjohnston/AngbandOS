@@ -1490,192 +1490,453 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "CharismaPriceAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Charisma Price Adjustment",
-                    Description = "Selects the Charisma price adjustment as a percentage of normal price.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "PriceAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Price Adjustment",
+                    Description = "Selects the price adjustment as a percentage of normal price.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "ConHealthBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Con Health Bonus",
-                    Description = "Selects the Constitution adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "HealthAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Health Adjustment",
+                    Description = "Selects the adjustment to maximum hit points, in half hit points per character level. Multiply the value by the level and divide by two, rounding toward zero.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "ConRecoverySpeedAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Con Recovery Speed",
-                    Description = "Selects the Constitution bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "RecoverySpeedAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Recovery Speed Adjustment",
+                    Description = "Selects the bonus to recovery from poisoning, stunning and bleeding. Each recovery tick removes one plus this value from each affected timer. Mortal wounds do not heal this way.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "DexArmorClassBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Dex Armor Class Bonus",
-                    Description = "Selects the Dexterity bonus or penalty added directly to armor class.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "ArmorClassAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Armor Class Adjustment",
+                    Description = "Selects the bonus or penalty added directly to armor class.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "DexAttackBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Dex Attack Bonus",
-                    Description = "Selects the Dexterity bonus or penalty to hit. It combines with the Strength bonus to hit.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "PrimaryAttackAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Primary Attack Adjustment",
+                    Description = "Selects the first of two additive bonuses or penalties to hit.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "DexAttackSpeedComponentAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Dex Attack Speed Component",
-                    Description = "Selects the Dexterity column in the melee attacks per round table. Values above 11 use column 11.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "AttackSpeedColumnAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Attack Speed Column Adjustment",
+                    Description = "Selects the column in the melee attacks per round table. Values above 11 use column 11.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "DexDisarmBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Dex Disarm Bonus",
-                    Description = "Selects the Dexterity bonus added to the trap disarming skill alongside the Intelligence bonus.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "PrimaryDisarmAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Primary Disarm Adjustment",
+                    Description = "Selects the first of two bonuses added to the trap disarming skill.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "DexTheftAvoidanceAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Dex Theft Avoidance",
-                    Description = "Selects the Dexterity contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "TheftAvoidanceAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Theft Avoidance Adjustment",
+                    Description = "Selects the contribution to the chance of preventing theft, in percentage points. Add the character level to get the chance unless paralyzed.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "HalfSpellsPerLevelAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Half Spells Per Level",
-                    Description = "Selects the number of half-spells allowed per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "SecondaryDisarmAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Secondary Disarm Adjustment",
+                    Description = "Selects the second of two bonuses added to the trap disarming skill.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "IntDisarmBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Int Disarm Bonus",
-                    Description = "Selects the Intelligence bonus added to the trap disarming skill alongside the Dexterity bonus.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "UseDeviceAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Use Device Adjustment",
+                    Description = "Selects the bonus added to the skill used to activate magic devices.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "IntUseDeviceBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Int Use Device Bonus",
-                    Description = "Selects the Intelligence bonus added to the skill used to activate magic devices.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "SecondaryAttackAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Secondary Attack Adjustment",
+                    Description = "Selects the second of two additive bonuses or penalties to hit.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "ManaBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Mana Bonus",
-                    Description = "Selects the mana allowance in half mana points per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "AttackSpeedRowAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Attack Speed Row Adjustment",
+                    Description = "Selects the component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "SpellFailureReductionAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Spell Failure Reduction",
-                    Description = "Selects the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "CarryingCapacityAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Carrying Capacity Adjustment",
+                    Description = "Selects the value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "SpellMinFailChanceAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Spell Min Fail Chance",
-                    Description = "Selects the minimum spell failure chance as a percentage. A higher minimum set by the character class takes precedence.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "DamageAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Damage Adjustment",
+                    Description = "Selects the bonus or penalty to attack damage, in points.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "StrAttackBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Str Attack Bonus",
-                    Description = "Selects the Strength bonus or penalty to hit. It combines with the Dexterity bonus to hit.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "DiggingAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Digging Adjustment",
+                    Description = "Selects the bonus added to the tunneling skill used for digging.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "StrAttackSpeedComponentAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Str Attack Speed Component",
-                    Description = "Selects the Strength component used to find the row in the melee attacks per round table. Multiply it by the class attack speed multiplier, divide by the greater of the weapon weight and the class MaximumWeight setting, and cap the row at 11. This value also affects door bashing and throwing distance.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "StrCarryingCapacityAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Str Carrying Capacity",
-                    Description = "Selects the Strength value used to calculate carrying capacity. Each unit represents five pounds of capacity. Excess weight can reduce movement speed.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "StrDamageBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Str Damage Bonus",
-                    Description = "Selects the Strength bonus or penalty to attack damage, in points.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "StrDiggingBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Str Digging Bonus",
-                    Description = "Selects the Strength bonus added to the tunneling skill used for digging.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "StrMaxWeaponWeightAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Str Max Weapon Weight",
+                    PropertyName = "MaxWeaponWeightAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Max Weapon Weight Adjustment",
                     Description = "Selects the maximum weapon weight in whole pounds that the character can wield without a heavy weapon penalty. The comparison drops any fractional pound from the weapon weight.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "WisSavingThrowBonusAdjustmentTableBindingKey",
-                    Type = "foreign-key",
-                    Title = "Wis Saving Throw Bonus",
-                    Description = "Selects the Wisdom bonus added to the saving throw skill used to resist hostile effects.",
-                    ForeignCollectionName = "AdjustmentTables",
-                    Inline = false,
+                    PropertyName = "SavingThrowAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Saving Throw Adjustment",
+                    Description = "Selects the bonus added to the saving throw skill used to resist hostile effects.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "CharmMonsterAbilityAndAdjustmentTableBindingKeys",
+                    Type = "tuple",
+                    Title = "Charm Monster Adjustment",
+                    Description = "Adds the selected value minus one to the power of a monster charm attempt.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item1",
+                            Type = "string",
+                            Title = "Ability Name",
+                            Inline = true,
+                        },
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "Item2",
+                            Type = "string",
+                            Title = "Adjustment Table",
+                            ForeignCollectionName = "AdjustmentTables",
+                            Inline = false,
+                        },
+                    },
                 },
                 new PropertyMetadata()
                 {

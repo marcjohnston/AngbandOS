@@ -111,7 +111,7 @@ internal class BleedingTimer : Timer
     {
         if (Value > 0)
         {
-            int adjust = Game.SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)).ConRecoverySpeed + 1;
+            int adjust = Game.RecoverySpeedAdjustment + 1;
             if (Value > 1000)
             {
                 adjust = 0;

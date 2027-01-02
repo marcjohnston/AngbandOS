@@ -21,7 +21,7 @@ internal class PoisoningTimer : Timer
     {
         if (Value != 0)
         {
-            int adjust = Game.SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)).ConRecoverySpeed + 1;
+            int adjust = Game.RecoverySpeedAdjustment + 1;
             AddTimer(-adjust);
         }
     }   

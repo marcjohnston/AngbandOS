@@ -25,50 +25,68 @@ internal class RenderCharacterScript : UniversalScript
         DisplayPlayerSkills();
     }
 
-    /// <summary>
-    /// Create a summary of the bonuses given by a specific ability score
-    /// </summary>
-    /// <param name="abilityIndex"> The index of the ability score to summarise </param>
-    /// <returns> The summary of the score's bonuses </returns>
+    /// <summary>Builds the character sheet row in display order from the features assigned to this ability.</summary>
+    /// <param name="ability">The ability whose effective score is shown on this row.</param>
+    /// <returns>Comma-separated bonuses. The window clips the completed text at the right edge.</returns>
     private string AbilitySummary(Ability ability)
     {
-        // The summary will have up to five sections
-        // Get the score
-        // Fill in up to five pieces of bonus text
-        (string bonus1, string bonus2, string bonus3, string bonus4, string bonus5) = ability.GetBonuses();
+        List<string> bonuses = new();
 
-        // Add the bonus text for spell casting abilities
-        if (Game.CharacterClass.SpellAbility == ability && ability != Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)))
+        if (Game.PriceAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.PriceAdjustment}% prices");
+        if (Game.HealthAbilityAndAdjustmentTable.Ability == ability)
         {
-            int mana = ability.ManaBonus;
-            // Casting abilities only have one or two inherent bonuses, so it's safe to start at three
-            bonus3 = mana % 2 == 0 ? $", {mana / 2} SP/lvl" : $", {mana / 2}.5 SP/lvl";
-            // Not all casting classes have actual spells
-            if (Game.CharacterClass.RenderSpellsPerLevel)
-            {
-                int spells = ability.HalfSpellsPerLevel;
-                if (spells == 2)
-                {
-                    bonus4 = ", 1 spell/lvl";
-                }
-                else if (spells % 2 == 0)
-                {
-                    bonus4 = $", {spells / 2} spells/lvl";
-                }
-                else
-                {
-                    bonus4 = $", {spells / 2}.5 spells/lvl";
-                }
-            }
-            // Almost all casting classes have a failure chance
-            if (Game.CharacterClass.RenderMinFail)
-            {
-                int fail = ability.SpellMinFailChance;
-                bonus5 = $", {fail}% min fail";
-            }
+            int hits = Game.HealthAdjustment;
+            bonuses.Add(hits == -1 ? "-0.5 HP/lvl" : hits % 2 == 0
+                ? $"{hits / 2:+0;-0;+0} HP/lvl"
+                : $"{hits / 2:+0;-0;+0}.5 HP/lvl");
         }
-        // String together the bonuses and return the string
-        return $"{bonus1}{bonus2}{bonus3}{bonus4}{bonus5}";
+        if (Game.RecoverySpeedAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"x{Game.RecoverySpeedAdjustment + 1} recovery");
+        if (Game.PrimaryAttackAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.PrimaryAttackAdjustment:+0;-0;+0} to hit");
+        if (Game.PrimaryDisarmAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.PrimaryDisarmAdjustment:+0;-0;+0}% disarm");
+        if (Game.ArmorClassAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.ArmorClassAdjustment:+0;-0;+0} AC");
+        if (Game.TheftAvoidanceAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.TheftAvoidanceAdjustment}% anti-theft");
+        if (Game.UseDeviceAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.UseDeviceAdjustment:+0;-0;+0} device");
+        if (Game.SecondaryDisarmAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.SecondaryDisarmAdjustment:+0;-0;+0}% disarm");
+        if (Game.SecondaryAttackAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.SecondaryAttackAdjustment:+0;-0;+0} to hit");
+        if (Game.DamageAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.DamageAdjustment:+0;-0;+0} damage");
+        if (Game.CarryingCapacityAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"carry {Game.CarryingCapacityAdjustment * 5}lb");
+        if (Game.MaxWeaponWeightAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"wield {Game.MaxWeaponWeightAdjustment}lb");
+        if (Game.DiggingAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.DiggingAdjustment}% digging");
+        if (Game.SavingThrowAbilityAndAdjustmentTable.Ability == ability)
+            bonuses.Add($"{Game.SavingThrowAdjustment:+0;-0;+0} save");
+
+        CharacterClass characterClass = Game.CharacterClass;
+        if (characterClass.RenderSpellBonuses)
+        {
+            if (characterClass.ManaAbilityAndAdjustmentTable.Ability == ability)
+            {
+                int mana = characterClass.ManaAdjustment;
+                bonuses.Add(mana % 2 == 0 ? $"{mana / 2} SP/lvl" : $"{mana / 2}.5 SP/lvl");
+            }
+            if (characterClass.RenderSpellsPerLevel && characterClass.HalfSpellsPerLevelAbilityAndAdjustmentTable.Ability == ability)
+            {
+                int spells = characterClass.HalfSpellsPerLevelAdjustment;
+                bonuses.Add(spells == 2 ? "1 spell/lvl" : spells % 2 == 0
+                    ? $"{spells / 2} spells/lvl"
+                    : $"{spells / 2}.5 spells/lvl");
+            }
+            if (characterClass.RenderMinFail && characterClass.MinimumSpellFailureAbilityAndAdjustmentTable.Ability == ability)
+                bonuses.Add($"{characterClass.MinimumSpellFailureAdjustment}% min fail");
+        }
+        return string.Join(", ", bonuses);
     }
 
     /// <summary>

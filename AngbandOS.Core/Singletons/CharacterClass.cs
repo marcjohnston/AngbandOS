@@ -45,6 +45,8 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     public virtual string SpellOfWonderBeamProbabilityRollExpression => "X/2";
     public virtual double ManaFactor => 1;
     public Expression? SpellOfWonderBeamProbabilityRoll { get; private set; }
+    /// <summary>Whether the character sheet includes spellcasting effects in ability summaries.</summary>
+    public virtual bool RenderSpellBonuses => true;
     public virtual bool RenderSpellsPerLevel => true;
     public virtual bool RenderChaosMessageForWieldingUnpriestlyWeapon => false;
     public virtual bool HasPatron => false;
@@ -446,7 +448,10 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
         ExperienceLevelHasHeavyArmorAndEnhancementTuples = ExperienceLevelHasHeavyArmorAndEnhancementBindingTuples?.Select(((int MinimumExperienceLevel, bool? HasHeavyArmor, string ItemEnhancementBindingKey) _item) => (_item.MinimumExperienceLevel, _item.HasHeavyArmor, Game.SingletonRepository.Get<ItemEnhancement>(_item.ItemEnhancementBindingKey))).ToArray();
         AvailablePrimaryRealms = Game.SingletonRepository.Get<Realm>(AvailablePrimaryRealmBindingKeys);
         AvailableSecondaryRealms = Game.SingletonRepository.Get<Realm>(AvailableSecondaryRealmBindingKeys);
-        SpellAbility = Game.SingletonRepository.Get<Ability>(SpellAbilityBindingKey);
+        HalfSpellsPerLevelAbilityAndAdjustmentTable = Game.BindAbilityAndAdjustmentTable(HalfSpellsPerLevelAbilityAndAdjustmentTableBindingKeys);
+        ManaAbilityAndAdjustmentTable = Game.BindAbilityAndAdjustmentTable(ManaAbilityAndAdjustmentTableBindingKeys);
+        SpellFailureReductionAbilityAndAdjustmentTable = Game.BindAbilityAndAdjustmentTable(SpellFailureReductionAbilityAndAdjustmentTableBindingKeys);
+        MinimumSpellFailureAbilityAndAdjustmentTable = Game.BindAbilityAndAdjustmentTable(MinimumSpellFailureAbilityAndAdjustmentTableBindingKeys);
         PrimeStatAbility = Game.SingletonRepository.Get<Ability>(PrimaryStateAbilityBindingKey);
 
         if (ArtifactBiasAndWeightBindingKeys is null)
@@ -559,8 +564,42 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     /// <value>The spell weight.</value>
     public virtual int SpellWeight => 0;
 
-    protected abstract string SpellAbilityBindingKey { get; }
-    public Ability SpellAbility { get; private set; }
+    /// <summary>Names the ability and table this class uses for half spells per level adjustment.</summary>
+    protected abstract (string AbilityNameBindingKey, string AdjustmentTableBindingKey) HalfSpellsPerLevelAbilityAndAdjustmentTableBindingKeys { get; }
+
+    /// <summary>The ability and lookup table bound for half spells per level.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) HalfSpellsPerLevelAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the number of half-spells allowed per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
+    public int HalfSpellsPerLevelAdjustment => HalfSpellsPerLevelAbilityAndAdjustmentTable.Ability.GetAdjustment(HalfSpellsPerLevelAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>Names the ability and table this class uses for mana adjustment.</summary>
+    protected abstract (string AbilityNameBindingKey, string AdjustmentTableBindingKey) ManaAbilityAndAdjustmentTableBindingKeys { get; }
+
+    /// <summary>The ability and lookup table bound for mana.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) ManaAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the mana allowance in half mana points per spellcasting level. Multiply the value by the number of spellcasting levels and divide by two, dropping any fraction.</summary>
+    public int ManaAdjustment => ManaAbilityAndAdjustmentTable.Ability.GetAdjustment(ManaAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>Names the ability and table this class uses for spell failure reduction adjustment.</summary>
+    protected abstract (string AbilityNameBindingKey, string AdjustmentTableBindingKey) SpellFailureReductionAbilityAndAdjustmentTableBindingKeys { get; }
+
+    /// <summary>The ability and lookup table bound for spell failure reduction.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) SpellFailureReductionAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the factor used to reduce spell failure. A value of 1 leaves the chance unchanged. Each point above 1 lowers it by 3 percentage points, and 0 raises it by 3.</summary>
+    public int SpellFailureReductionAdjustment => SpellFailureReductionAbilityAndAdjustmentTable.Ability.GetAdjustment(SpellFailureReductionAbilityAndAdjustmentTable.AdjustmentTable);
+
+    /// <summary>Names the ability and table this class uses for minimum spell failure adjustment.</summary>
+    protected abstract (string AbilityNameBindingKey, string AdjustmentTableBindingKey) MinimumSpellFailureAbilityAndAdjustmentTableBindingKeys { get; }
+
+    /// <summary>The ability and lookup table bound for minimum spell failure.</summary>
+    public (Ability Ability, AdjustmentTable AdjustmentTable) MinimumSpellFailureAbilityAndAdjustmentTable { get; private set; }
+
+    /// <summary>Selects the minimum spell failure chance as a percentage. A higher minimum set by the character class takes precedence.</summary>
+    public int MinimumSpellFailureAdjustment => MinimumSpellFailureAbilityAndAdjustmentTable.Ability.GetAdjustment(MinimumSpellFailureAbilityAndAdjustmentTable.AdjustmentTable);
+
     public virtual (int? MinLevel, int AttackCount)[] MaximumMeleeAttacksPerRound => new(int ?, int)[]
     {
         (null, 5)

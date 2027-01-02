@@ -11,7 +11,7 @@ internal class UpdateHealthFlaggedAction : FlaggedAction
     private UpdateHealthFlaggedAction(Game game) : base(game) { }
     protected override void Execute()
     {
-        int bonus = Game.SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)).ConHealthBonus;
+        int bonus = Game.HealthAdjustment;
         int mhp = Game.PlayerHp[Game.ExperienceLevel.Value - 1] + (bonus * Game.ExperienceLevel.Value / 2);
         if (mhp < Game.ExperienceLevel.Value + 1)
         {
