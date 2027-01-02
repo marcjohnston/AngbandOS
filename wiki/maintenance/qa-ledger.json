@@ -9641,6 +9641,26 @@
               "note": "Seeker Bolt verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
+          },
+          {
+            "id": 1750,
+            "modified": "2027-01-02T11:58:50",
+            "featured_media": 4423,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "incomplete",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1750&preview=true",
+              "source_review": "6313db550c9550e74ff76884c4ade7eb2eafe434",
+              "current_body_and_footer_sha256": "ebd29ff780dad3d550b1f176f985282b4f3dcc177e06c681052905a786695dcf",
+              "note": "Verified 17 ordinary and five artifact amulets, neck slot, appearances, effects and 22 child destinations against native f3082213. Saved excerpt, body, caption and shared footer checked at 1348px and 305px without overflow.",
+              "pending": [
+                "Verify structured source and verification metadata in WordPress custom fields"
+              ]
+            }
           }
         ]
       }
