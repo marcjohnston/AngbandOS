@@ -14,7 +14,7 @@ internal class Game : ISaveGameState
     public int MaximumInnateAbilityScore { get; }
     public int MaximumAbilityScore { get; }
 
-    public AdjustmentTable AbilityCheckPowerTable { get; }
+    public AdjustmentTable AbilityCheckPowerTable { get; private set; } = null!;
     public AdjustmentTable CharismaPriceAdjustmentTable { get; }
     public AdjustmentTable ConHealthBonusTable { get; }
     public AdjustmentTable ConRecoverySpeedTable { get; }
@@ -36,6 +36,11 @@ internal class Game : ISaveGameState
     public AdjustmentTable StrDiggingBonusTable { get; }
     public AdjustmentTable StrMaxWeaponWeightTable { get; }
     public AdjustmentTable WisSavingThrowBonusTable { get; }
+
+    internal void BindAbilityCheckPowerTable(GameConfiguration gameConfiguration)
+    {
+        AbilityCheckPowerTable = new(gameConfiguration.AbilityCheckPowerRanges, nameof(gameConfiguration.AbilityCheckPowerRanges));
+    }
 
     // Sum all contributions before clamping so equipment order cannot affect the result.
     public int ApplyAbilityBonus(int innate, int wholePoints) =>
@@ -497,7 +502,6 @@ internal class Game : ISaveGameState
         if (MinimumAbilityScore < 0 || MaximumInnateAbilityScore < MinimumAbilityScore || MaximumAbilityScore < MaximumInnateAbilityScore)
             throw new ArgumentException("Ability limits must satisfy 0 <= minimum <= innate maximum <= maximum.");
 
-        AbilityCheckPowerTable = new(gameConfiguration.AbilityCheckPowerRanges, nameof(gameConfiguration.AbilityCheckPowerRanges));
         CharismaPriceAdjustmentTable = new(gameConfiguration.CharismaPriceAdjustmentRanges, nameof(gameConfiguration.CharismaPriceAdjustmentRanges));
         ConHealthBonusTable = new(gameConfiguration.ConHealthBonusRanges, nameof(gameConfiguration.ConHealthBonusRanges));
         ConRecoverySpeedTable = new(gameConfiguration.ConRecoverySpeedRanges, nameof(gameConfiguration.ConRecoverySpeedRanges));

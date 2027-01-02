@@ -19,8 +19,6 @@ internal class ConfirmationBirthStage : BirthStage
         InnateTotals innateTotals = Game.GetInnateTotals(Game.CharacterClass, Game.Race);
 
         int primeMinimum = innateTotals.MinimumPrimeAbilityScore;
-        if (!innateTotals.MaxInnates.Any(value => Game.ClampInnateAbilityScore(value) >= primeMinimum))
-            throw new InvalidOperationException($"No starting score for {Game.CharacterClass.GetKey} and {Game.Race.GetKey} can meet the prime ability minimum of {primeMinimum}.");
 
         while (true)
         {

@@ -481,6 +481,7 @@ internal sealed class SingletonRepository : ISaveGameState
             // Allow the singleton to bind now.
             singleton.Bind();
         }
+        Game.BindAbilityCheckPowerTable(gameConfiguration);
         #endregion
 
         #region Restore Game Phase
@@ -579,8 +580,9 @@ internal sealed class SingletonRepository : ISaveGameState
         // Test the lookup table for exactly one result for every instance.
         foreach ((CharacterClass characterClass, Race race) in characterClassesAndRaces)
         {
-            // We do not need the return value.  The method call throws, if the innate totals were not found.
-            _ = Game.GetInnateTotals(characterClass, race);
+            InnateTotals totals = Game.GetInnateTotals(characterClass, race);
+            if (!totals.MaxInnates.Any(value => Game.ClampInnateAbilityScore(value) >= totals.MinimumPrimeAbilityScore))
+                throw new InvalidOperationException($"No starting score for {characterClass.GetKey} and {race.GetKey} can meet the prime ability minimum of {totals.MinimumPrimeAbilityScore}.");
         }
     }
 
