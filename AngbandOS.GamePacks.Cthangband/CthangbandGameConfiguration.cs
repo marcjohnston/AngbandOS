@@ -51,18 +51,6 @@ public class CthangbandGameConfiguration : GameConfiguration
     /// <inheritdoc/>
     public override string WisSavingThrowBonusAdjustmentTableBindingKey { get; set; } = nameof(WisSavingThrowBonusAdjustmentTable);
 
-    /// <inheritdoc/>
-    public override (string AbilityBindingKey, string IncreaseAdjustmentTableBindingKey, string DecreaseAdjustmentTableBindingKey)[] AbilityAdjustmentBindings { get; set; } =
-        new (string, string, string)[]
-        {
-            (nameof(AbilitiesEnum.CharismaAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
-            (nameof(AbilitiesEnum.ConstitutionAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
-            (nameof(AbilitiesEnum.DexterityAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
-            (nameof(AbilitiesEnum.IntelligenceAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
-            (nameof(AbilitiesEnum.StrengthAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
-            (nameof(AbilitiesEnum.WisdomAbility), nameof(BasicAbilityIncreaseAdjustmentTable), nameof(BasicAbilityDecreaseAdjustmentTable)),
-        };
-
     public override int[] RequiredExperiencePerLevel => new int[] 
     {
         10, 25, 45, 70, 100, 140, 200, 280, 380, 500, 650, 850, 1100, 1400, 1800, 2300, 2900, 3600, 4400, 5400,

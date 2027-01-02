@@ -10,6 +10,12 @@ internal class StrengthAbility : Ability
 {
     private StrengthAbility(Game game) : base(game) { } // This object is a singleton
 
+    /// <inheritdoc/>
+    public override string IncreaseAdjustmentTableBindingKey => nameof(BasicAbilityIncreaseAdjustmentTable);
+
+    /// <inheritdoc/>
+    public override string DecreaseAdjustmentTableBindingKey => nameof(BasicAbilityDecreaseAdjustmentTable);
+
     public override bool HasSustain => Game.HasSustainStrength;
 
     public override string DescStatNeg => "weak";

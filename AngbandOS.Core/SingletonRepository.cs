@@ -462,18 +462,6 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterUniqueSequentialIndex<Attribute>();
         RegisterUniqueSequentialIndex<MonsterRace>();
 
-        var unboundAbilities = new HashSet<Ability>(Get<Ability>());
-        foreach (var binding in gameConfiguration.AbilityAdjustmentBindings)
-        {
-            Ability ability = Get<Ability>(binding.AbilityBindingKey);
-            if (!unboundAbilities.Remove(ability))
-                throw new ArgumentException($"Duplicate adjustment bindings for {ability.GetKey}.");
-            ability.IncreaseAdjustmentTableBindingKey = binding.IncreaseAdjustmentTableBindingKey;
-            ability.DecreaseAdjustmentTableBindingKey = binding.DecreaseAdjustmentTableBindingKey;
-        }
-        if (unboundAbilities.Count != 0)
-            throw new ArgumentException($"Missing adjustment bindings for {string.Join(", ", unboundAbilities.Select(a => a.GetKey))}.");
-
         #region Binding Phase
         // Bind all of the singletons now.
         foreach (IGetKey singleton in _allSingletonsList)

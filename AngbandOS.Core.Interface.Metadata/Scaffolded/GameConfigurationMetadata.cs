@@ -848,39 +848,6 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "AbilityAdjustmentBindings",
-                    Type = "tuples",
-                    Title = "Ability Adjustment Bindings",
-                    Description = "Assign one increase and one decrease to each ability by key. Both return signed changes in linear units.",
-                    AssociatedProperties = new PropertyMetadata[]
-                    {
-                        new PropertyMetadata()
-                        {
-                            PropertyName = "Item1",
-                            Type = "string",
-                            Title = "Ability",
-                            Inline = true,
-                        },
-                        new PropertyMetadata()
-                        {
-                            PropertyName = "Item2",
-                            Type = "foreign-key",
-                            Title = "Increase",
-                            ForeignCollectionName = "AdjustmentTables",
-                            Inline = false,
-                        },
-                        new PropertyMetadata()
-                        {
-                            PropertyName = "Item3",
-                            Type = "foreign-key",
-                            Title = "Decrease",
-                            ForeignCollectionName = "AdjustmentTables",
-                            Inline = false,
-                        },
-                    },
-                },
-                new PropertyMetadata()
-                {
                     PropertyName = "Genders",
                     Type = "collection",
                     Title = "Genders",

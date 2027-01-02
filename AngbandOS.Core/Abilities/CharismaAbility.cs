@@ -10,6 +10,12 @@ internal class CharismaAbility : Ability
 {
     private CharismaAbility(Game game) : base(game) { } // This object is a singleton
 
+    /// <inheritdoc/>
+    public override string IncreaseAdjustmentTableBindingKey => nameof(BasicAbilityIncreaseAdjustmentTable);
+
+    /// <inheritdoc/>
+    public override string DecreaseAdjustmentTableBindingKey => nameof(BasicAbilityDecreaseAdjustmentTable);
+
     public override bool HasSustain => Game.HasSustainCharisma;
     public override string DescStatNeg => "ugly";
     public override string DescStatPos => "cute";

@@ -10,6 +10,12 @@ internal class ConstitutionAbility : Ability
 {
     private ConstitutionAbility(Game game) : base(game) { } // This object is a singleton
 
+    /// <inheritdoc/>
+    public override string IncreaseAdjustmentTableBindingKey => nameof(BasicAbilityIncreaseAdjustmentTable);
+
+    /// <inheritdoc/>
+    public override string DecreaseAdjustmentTableBindingKey => nameof(BasicAbilityDecreaseAdjustmentTable);
+
     public override bool HasSustain => Game.HasSustainConstitution;
     public override string DescStatNeg => "sickly";
     public override string DescStatPos => "healthy";

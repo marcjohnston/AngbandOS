@@ -655,15 +655,6 @@ public class GameConfiguration
         EntityNounTitle = "Adjustment Table")]
     public virtual AdjustmentTableGameConfiguration[]? AdjustmentTables { get; set; } = null;
 
-    /// <summary>Pairs every ability with the tables that change its innate score in tenths.</summary>
-    [ConfigurationProperty("(string AbilityBindingKey, string IncreaseAdjustmentTableBindingKey, string DecreaseAdjustmentTableBindingKey)[]",
-        Title = "Ability Adjustment Bindings",
-        Description = "Assign one increase and one decrease to each ability by key. Both return signed changes in linear units.")]
-    [ConfigurationTupleItem("AbilityBindingKey", Title = "Ability")]
-    [ConfigurationTupleItem("IncreaseAdjustmentTableBindingKey", Title = "Increase", ForeignCollectionName = nameof(GameConfiguration.AdjustmentTables), Inline = false)]
-    [ConfigurationTupleItem("DecreaseAdjustmentTableBindingKey", Title = "Decrease", ForeignCollectionName = nameof(GameConfiguration.AdjustmentTables), Inline = false)]
-    public virtual (string AbilityBindingKey, string IncreaseAdjustmentTableBindingKey, string DecreaseAdjustmentTableBindingKey)[] AbilityAdjustmentBindings { get; set; } = System.Array.Empty<(string AbilityBindingKey, string IncreaseAdjustmentTableBindingKey, string DecreaseAdjustmentTableBindingKey)>();
-
     [ConfigurationCollection(
         "Genders",
         Title = "Genders",

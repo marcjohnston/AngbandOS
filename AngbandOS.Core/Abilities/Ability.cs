@@ -23,11 +23,11 @@ internal abstract class Ability : IGetKey, ISaveGameState
     public AdjustmentTable DecreaseAdjustmentTable { get; private set; } = null!;
 
     /// <summary>Gamepack key for this ability’s increase table.</summary>
-    internal string IncreaseAdjustmentTableBindingKey { get; set; } = null!;
+    public abstract string IncreaseAdjustmentTableBindingKey { get; }
     /// <summary>Gamepack key for this ability’s decrease table.</summary>
-    internal string DecreaseAdjustmentTableBindingKey { get; set; } = null!;
+    public abstract string DecreaseAdjustmentTableBindingKey { get; }
 
-    /// <summary>Resolves both tables after the repository has assigned the ability’s keys.</summary>
+    /// <summary>Resolves the increase and decrease tables selected by the concrete ability during binding.</summary>
     public void Bind()
     {
         IncreaseAdjustmentTable = Game.SingletonRepository.Get<AdjustmentTable>(IncreaseAdjustmentTableBindingKey);

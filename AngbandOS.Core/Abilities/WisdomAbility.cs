@@ -10,6 +10,12 @@ internal class WisdomAbility : Ability
 {
     private WisdomAbility(Game game) : base(game) { } // This object is a singleton
 
+    /// <inheritdoc/>
+    public override string IncreaseAdjustmentTableBindingKey => nameof(BasicAbilityIncreaseAdjustmentTable);
+
+    /// <inheritdoc/>
+    public override string DecreaseAdjustmentTableBindingKey => nameof(BasicAbilityDecreaseAdjustmentTable);
+
     public override bool HasSustain => Game.HasSustainWisdom;
     public override string DescStatNeg => "naive";
     public override string DescStatPos => "wise";
