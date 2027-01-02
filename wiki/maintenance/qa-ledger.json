@@ -9284,6 +9284,42 @@
               "note": "Checked 38 tiers across six Angband f3082213 tables. Converted mana and study rates, clarified failure adjustments. Verified saved fields, art, caption, Dexterity and Strength navigation, 19 source links, related links and dates at 1348 and 305 pixels without overflow.",
               "pending": []
             }
+          },
+          {
+            "id": 3876,
+            "modified": "2027-01-02T04:58:44",
+            "featured_media": 4198,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3876&preview=true",
+              "source_review": "6d35372b47fc31c90fefe8f68c658c58ca5131d8",
+              "current_body_and_footer_sha256": "4981f90353278317452e22bc1be66eeb59ae9ef4a48728447f2b44bf4768e2d2",
+              "note": "Strength: verified 228 values and clarified burden thresholds, heavy equipment and throwing range. Native Angband f3082213. Verified saved fields, artwork, caption, navigation, 18 source links, related links and dates at 1348 and 305 pixels without overflow.",
+              "pending": []
+            }
+          },
+          {
+            "id": 3877,
+            "modified": "2027-01-02T04:58:51",
+            "featured_media": 4199,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3877&preview=true",
+              "source_review": "6d35372b47fc31c90fefe8f68c658c58ca5131d8",
+              "current_body_and_footer_sha256": "6fc94d4a648a9644edbb636202f30d49c38a73a6618bb718be246e41e7113214",
+              "note": "Wisdom: verified 190 values and converted mana, study and failure adjustments. Native Angband f3082213. Verified saved fields, artwork, caption, navigation, 18 source links, related links and dates at 1348 and 305 pixels without overflow.",
+              "pending": []
+            }
           }
         ]
       }
