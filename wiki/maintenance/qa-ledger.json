@@ -5635,7 +5635,7 @@
           },
           {
             "id": 10716,
-            "modified": "2026-12-31T21:41:38",
+            "modified": "2027-01-01T21:07:54",
             "passage_review": {
               "status": "pending",
               "passages": [
@@ -5646,10 +5646,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "reason": "Display versus stored score",
                   "fingerprint_boundary": "Breadcrumb and opening",
-                  "revision_sha256": "c1fdbe2ce1c7a0b2d225b1a6d17c970654bffc96ded7ce47e3c3f32e94f7b277",
-                  "modified_site": "2026-12-31T21:41:38",
+                  "revision_sha256": "8351a043dea38f971386c4f4b8073c605a1ad4fdeef5d0ca8d65fb7998fb8410",
+                  "modified_site": "2027-01-01T21:07:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5662,8 +5662,8 @@
                   "change_type": "new_passage",
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "Heading and following blocks through section end",
-                  "revision_sha256": "efadc086492ed394e76c18e4a3c4c41bf6d2985ad5ddceab479d19ea6c601840",
-                  "modified_site": "2026-12-31T21:41:38",
+                  "revision_sha256": "8cebf90bbe56f67299396576fb8b224a9dbebd0abe8921d8cb113e21967c1fdd",
+                  "modified_site": "2027-01-01T21:07:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5676,8 +5676,8 @@
                   "change_type": "new_passage",
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "Heading and following blocks through section end",
-                  "revision_sha256": "9547a9d17caa23bb0bcb6ad5714fba991bc0285c396a236835cebe76883379e3",
-                  "modified_site": "2026-12-31T21:41:38",
+                  "revision_sha256": "b914c85e34581129428cafe86f8991d3c7527888d46888cf0f47b863b05f83e0",
+                  "modified_site": "2027-01-01T21:07:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5688,10 +5688,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "reason": "Exact conversion in both directions",
                   "fingerprint_boundary": "Heading and following blocks through section end",
-                  "revision_sha256": "78f48f9c2c7aee7de90396a8d850ee69b7ad3d44c98a24a02a99b7221f636484",
-                  "modified_site": "2026-12-31T21:41:38",
+                  "revision_sha256": "7a762b6fdcb6aeab2a19f238cbba6ca4feef70ec8077673d5d1ada4a102678c2",
+                  "modified_site": "2027-01-01T21:07:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5704,8 +5704,8 @@
                   "change_type": "new_passage",
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "Heading and following blocks through section end",
-                  "revision_sha256": "1c5b60c57595856e1ee760eabf0acae308853fcdd79a155892290bc3cde6bb0f",
-                  "modified_site": "2026-12-31T21:41:38",
+                  "revision_sha256": "e9e66db875b7980ad2648424d45d758abcf54bb2e7a8d47d72a3dc945d1ae79d",
+                  "modified_site": "2027-01-01T21:07:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5716,10 +5716,10 @@
                   "anchor": null,
                   "status": "pending",
                   "change_type": "new_passage",
-                  "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
+                  "reason": "Compact bands and overflow versus linear branch settings",
                   "fingerprint_boundary": "Heading and following blocks through section end",
-                  "revision_sha256": "35b8424f5a18d42debb0110239040a39703065bff968675bfc403a8c001dee91",
-                  "modified_site": "2026-12-31T21:41:38",
+                  "revision_sha256": "092fa9769d51b4e659a409e29ffd22b0c206a983972fc8409f594bcca13272c9",
+                  "modified_site": "2027-01-01T21:07:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5732,8 +5732,8 @@
                   "change_type": "new_passage",
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "acf.article_sources",
-                  "revision_sha256": "ab2336be55a2e513a6ab4b7fcd79159877e6c5339dce840e2546de5786361262",
-                  "modified_site": "2026-12-31T21:41:38",
+                  "revision_sha256": "ca7d144ebc192b9c8c2011545c3a079486d16c95fb3ee0bed2be27e0285f2a6c",
+                  "modified_site": "2027-01-01T21:07:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 },
@@ -5746,14 +5746,14 @@
                   "change_type": "new_passage",
                   "reason": "Exceptional notation mechanics, exact conversion and overflow examples",
                   "fingerprint_boundary": "acf.article_related_articles",
-                  "revision_sha256": "537ed4185088022193dd759b2d666e5f47f623ea7ce88d496e50a6c9858a8c0f",
-                  "modified_site": "2026-12-31T21:41:38",
+                  "revision_sha256": "621d0c117c45f8f7ee0f0e5b7dc70e5d15c10ddf5f6a772aca116669025824c7",
+                  "modified_site": "2027-01-01T21:07:54",
                   "approved_sha256": null,
                   "reviewed_at": null
                 }
               ],
-              "article_revision_sha256": "c976d6e2b54a1f6b1e484d9594101f6ce42eacd52ec1c22f5a6e6cac96560fb2",
-              "current_body_and_footer_sha256": "35708cd28625c968b2fa58af09160ab5a441518110fb6f8260b4ce02f589ac7f",
+              "article_revision_sha256": "e3a6ab1ec4cabdadaf16bebe9c795aeaef2a07a03c6355268232218950e0b9ed",
+              "current_body_and_footer_sha256": "389a52b27ea19d2e6ecd0d3e30f6097068a855408cd723718aaf23bb97b07be3",
               "scope": "Exceptional notation mechanics, exact conversion and overflow examples"
             },
             "source_verification": {
@@ -5774,14 +5774,15 @@
               "deployed_runtime_verified": false
             },
             "auto_proof": {
-              "status": "pending",
-              "note": "Desktop preview, caption and footer checked. Configuration evidence is from the unmerged conversion branch. Mobile and runtime unverified."
+              "status": "incomplete",
+              "source_review": "b3a95075daf44f2bf76b93bc705af8ce86b64291",
+              "note": "Verified saved draft, Equipment and Experience navigation, caption, Sources and related articles at 1348 and 305 px. Linear format evidence is branch-specific. Deployed runtime and WordPress version fields remain unverified."
             },
             "featured_media": 10777,
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             }
           },
           {
