@@ -6095,6 +6095,111 @@
               ],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
               "rendering_note": "WordPress mobile preview, 305px usable. Featured image loaded, caption, previous/next, Sources and Related Articles present. No horizontal overflow."
+            },
+            "passage_review": {
+              "status": "pending",
+              "passages": [
+                {
+                  "passage_id": "4062:introduction",
+                  "heading": "Introduction",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "initial_review",
+                  "reason": "Register untracked Haggling revision for owner review",
+                  "fingerprint_boundary": "Breadcrumb and opening before first H2",
+                  "revision_sha256": "51635e5d31a40d58b9dba4099a1f4894024d6e70d670a8815c6b1ff934f44638",
+                  "modified_site": "2026-12-31T11:07:25",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "4062:buying-and-selling",
+                  "heading": "Buying and selling",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "initial_review",
+                  "reason": "Register untracked Haggling revision for owner review",
+                  "fingerprint_boundary": "Heading block through following blocks before next H2 or body end",
+                  "revision_sha256": "ba76e1f97db57d3dce0ef082c71ca0b7d055bd385aaa4e52c5dfbbaa0704fb82",
+                  "modified_site": "2026-12-31T11:07:25",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "4062:what-changes-the-offer",
+                  "heading": "What changes the offer",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "initial_review",
+                  "reason": "Register untracked Haggling revision for owner review",
+                  "fingerprint_boundary": "Heading block through following blocks before next H2 or body end",
+                  "revision_sha256": "045e2ca2d289d4bc2526020b1d60b09be9f34c1b8c7f82c2f00d861e64ee8275",
+                  "modified_site": "2026-12-31T11:07:25",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "4062:counteroffers-and-fixed-offers",
+                  "heading": "Counteroffers and fixed offers",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "initial_review",
+                  "reason": "Register untracked Haggling revision for owner review",
+                  "fingerprint_boundary": "Heading block through following blocks before next H2 or body end",
+                  "revision_sha256": "ef070a8d24f6ee801e9be1e84d6ee9102add0768764d18565473616e9e682a46",
+                  "modified_site": "2026-12-31T11:07:25",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "4062:excerpt",
+                  "heading": "Excerpt",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "initial_review",
+                  "reason": "Register untracked Haggling revision for owner review",
+                  "fingerprint_boundary": "Native excerpt",
+                  "revision_sha256": "6435415feae9f62c2f5504b34a817ec5275c19923fa97c98611d0a8897af8422",
+                  "modified_site": "2026-12-31T11:07:25",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "4062:sources",
+                  "heading": "Sources",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "initial_review",
+                  "reason": "Register untracked Haggling revision for owner review",
+                  "fingerprint_boundary": "Native article_sources field",
+                  "revision_sha256": "4b6fd7ebe25546e0a1a45101efe9f706a32a65ab9c1da772c53423be51c4ffa2",
+                  "modified_site": "2026-12-31T11:07:25",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                },
+                {
+                  "passage_id": "4062:related-articles",
+                  "heading": "Related Articles",
+                  "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+                  "anchor": null,
+                  "status": "pending",
+                  "change_type": "initial_review",
+                  "reason": "Register untracked Haggling revision for owner review",
+                  "fingerprint_boundary": "Native article_related_articles field",
+                  "revision_sha256": "29d0c9acd0a0ab47711b56cf9f8c2c12cc3967600b68e4b3b83a4142667f93c8",
+                  "modified_site": "2026-12-31T11:07:25",
+                  "approved_sha256": null,
+                  "reviewed_at": null
+                }
+              ],
+              "article_revision_sha256": "a98dfeb49d9d9b7f0ad734b8932082e14b7fff17e49b04ffa3105b5e54db8140",
+              "current_body_and_footer_sha256": "5056c6ad40c099e137799a1cb2ba7a7a10ee4f4495aeaa911096d3deba7120aa"
             }
           },
           {
@@ -9080,7 +9185,7 @@
               "pending": [],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1801&preview=true",
               "rendering": "1348px and 305px, caption, navigation, source evidence and related links verified.",
-              "current_body_and_footer_sha256": "1f0c5e9d575d03ccd86a217d50f2acbf4f1840a684373bf31d97359a108280b9",
+              "current_body_and_footer_sha256": "709a9fda2abbbcddefcc607c4c81440688b28987cdfdbe9f23e33a444101bb0c",
               "note": "Native score bands and overflow checked against f3082213. Charisma pricing source matches dev. Verified ability links and References."
             }
           },
@@ -9099,7 +9204,7 @@
               "pending": [],
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4061&preview=true",
               "note": "Article template confirmed after QA recovery. Verified 38 price tiers, bonus and trade examples, illustration and caption, Abilities to Constitution navigation, shared Sources and Related Articles, and draft dates at 1348 and 305 px.",
-              "current_body_and_footer_sha256": "36857b6c3abac8dca61d39dd686d5203f92abdbf0051a02328b34f8b9f25e575"
+              "current_body_and_footer_sha256": "dfced92ab13f0db9fcc49466c86422f30af22cd2b8f64f686317ee1a44393029"
             }
           },
           {
@@ -9244,7 +9349,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3880&preview=true",
               "source_review": "8614108f9e90b72ff5a6382e5da920bcf6f0709d",
-              "current_body_and_footer_sha256": "064f05a63120e248f618e11e2f47c063fad08cd7960e97ef083abc48acc137fc",
+              "current_body_and_footer_sha256": "ba45146c11cf2786c5d6822b0e0644fa0c23401b66e2085d41963644c64cb84f",
               "note": "38 rows verified against native f3082213. Desktop 1348 and mobile 305 rendered tables, navigation, Sources, related links and dates without overflow. Dwarf and bedroll illustration checked against caption on both layouts.",
               "pending": []
             }
@@ -9262,7 +9367,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3878&preview=true",
               "source_review": "4df6a004837ed752addd9df1efa6f8af3a7eebfe",
-              "current_body_and_footer_sha256": "8132ce7d36ae870a8ce1a26d95d51943bde7abd319217d64c9c614685e9c1a26",
+              "current_body_and_footer_sha256": "60be77483ef375f69f015bc3e08e20ba355f8ede16b51a8c8fa55620c7adfedc",
               "note": "Verified 38 tiers across five native f3082213 tables. Corrected theft example and score units. Shared footer, 17 source links, Constitution and Intelligence navigation, dates, artwork and caption verified on desktop and mobile without horizontal overflow.",
               "pending": []
             }
@@ -9280,7 +9385,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3879&preview=true",
               "source_review": "c56bfd80a74329f355d3acc4684f9d73f3d80ccb",
-              "current_body_and_footer_sha256": "415780655f7be409dcc316f605039365f0298cb097907f216283f08c7b90527a",
+              "current_body_and_footer_sha256": "8fd5bd0b068a35cc01ba814a6e3c47b370b3fc6d12cd12dfd92dec34119582c6",
               "note": "Checked 38 tiers across six Angband f3082213 tables. Converted mana and study rates, clarified failure adjustments. Verified saved fields, art, caption, Dexterity and Strength navigation, 19 source links, related links and dates at 1348 and 305 pixels without overflow.",
               "pending": []
             }
@@ -9298,7 +9403,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3876&preview=true",
               "source_review": "6d35372b47fc31c90fefe8f68c658c58ca5131d8",
-              "current_body_and_footer_sha256": "4981f90353278317452e22bc1be66eeb59ae9ef4a48728447f2b44bf4768e2d2",
+              "current_body_and_footer_sha256": "a2273412b69660ef82d4d41ce54e5535de380a0a783da63902eb4afbea35879b",
               "note": "Strength: verified 228 values and clarified burden thresholds, heavy equipment and throwing range. Native Angband f3082213. Verified saved fields, artwork, caption, navigation, 18 source links, related links and dates at 1348 and 305 pixels without overflow.",
               "pending": []
             }
@@ -9316,7 +9421,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3877&preview=true",
               "source_review": "6d35372b47fc31c90fefe8f68c658c58ca5131d8",
-              "current_body_and_footer_sha256": "6fc94d4a648a9644edbb636202f30d49c38a73a6618bb718be246e41e7113214",
+              "current_body_and_footer_sha256": "c98b6ab66912ede9eebfbe30d208a5065adb7ae98c10efa4eb81316a442b786c",
               "note": "Wisdom: verified 190 values and converted mana, study and failure adjustments. Native Angband f3082213. Verified saved fields, artwork, caption, navigation, 18 source links, related links and dates at 1348 and 305 pixels without overflow.",
               "pending": []
             }
@@ -9334,7 +9439,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1783&preview=true",
               "source_review": "cf6bd7650d63d98b00d422065676c46f586d392b",
-              "current_body_and_footer_sha256": "21a8f14821bed260ceef70bc2e7e32619c14e8456078a088a4baf164aeb5532e",
+              "current_body_and_footer_sha256": "1cb6b7afd84b9d3685a475e4e9aa06074cad7b79461d9d548b9e76988d0e83a4",
               "note": "Ammunition: verified nine kinds, launcher types, breakage rates, Holy Might and allocation examples. Native Angband f3082213. Verified saved fields, art, caption, navigation, sources, related links and dates at 1348 and 305 pixels without overflow.",
               "pending": []
             }
@@ -9352,7 +9457,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2651&preview=true",
               "source_review": "cf6bd7650d63d98b00d422065676c46f586d392b",
-              "current_body_and_footer_sha256": "d9d78824ec441bd1ecab2b42dcf3d2e1504a2d495415fa8f67689be51a2825c3",
+              "current_body_and_footer_sha256": "c0ea5092ce762d27791338491232f2e204e97686cbc737c78b5f715f81f368bd",
               "note": "Arrow: verified 1d4 damage, stack generation and cap, 13 ego templates and breakage. Corrected Ego Items link label. Native Angband f3082213. Verified saved fields, art, caption, navigation, sources, related links and dates at 1348 and 305 pixels without overflow.",
               "pending": []
             }
@@ -9370,7 +9475,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2655&preview=true",
               "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
-              "current_body_and_footer_sha256": "047d5dfcd9f6f15feb794682fd6cf2b83bab34c86f0cad82cda9516f1caf3329",
+              "current_body_and_footer_sha256": "498e494d222f66173d1b605fbd6b5b61aa34f40d16065f67de8cf716df09511e",
               "note": "Bolt verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
@@ -9388,7 +9493,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2650&preview=true",
               "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
-              "current_body_and_footer_sha256": "3e2119b6814693b8677f1e504a7c48d11c0b36ed3640d3d82a4068d35a9daea6",
+              "current_body_and_footer_sha256": "d1e581e168ba5f15bfeb8555946f9425e4c7e5aefc209b0874899c1d722799a5",
               "note": "Iron Shot verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
@@ -9406,7 +9511,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2652&preview=true",
               "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
-              "current_body_and_footer_sha256": "4f9e0bc1b0291d44c7f9174c0467183a1f6d93e1d47bee2d04a7d50a64fda8d0",
+              "current_body_and_footer_sha256": "262aceb96131cdd093c7aebd3bb1e80a7f140dbe159ba859b82749d6d99edf65",
               "note": "Mithril Arrow verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
@@ -9424,7 +9529,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2656&preview=true",
               "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
-              "current_body_and_footer_sha256": "496fb7f2542b896940c09d24b27eaa997edd1ef386d3614705bba8d8998e9f40",
+              "current_body_and_footer_sha256": "aac0bb2f86554f00d2c35cdcf4645568652d2398f472c0a56234f0ee6552b9ba",
               "note": "Mithril Bolt verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
@@ -9442,7 +9547,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2649&preview=true",
               "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
-              "current_body_and_footer_sha256": "017c50068cedaf08ff5545c085c84047913e1e46f5ea16540cfa1b50f9c23301",
+              "current_body_and_footer_sha256": "b963b0bf4e1c737f83dfd326f983c66d0e7de28d7d3a046a87e1541d9b3ae344",
               "note": "Mithril Shot verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
@@ -9460,7 +9565,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2648&preview=true",
               "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
-              "current_body_and_footer_sha256": "c6039b86d79412879f2eb20082ef6a18770b9951e58bd2232bb1b32ad214af58",
+              "current_body_and_footer_sha256": "a6eb4b8b036f70170d2c3f32a2ea75e969bac16e1cee22b5a5fc766cbdcac098",
               "note": "Rounded Pebble verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
@@ -9478,7 +9583,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2653&preview=true",
               "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
-              "current_body_and_footer_sha256": "2af479d3d9403854391092d638335790d726eec5698944a912c86c537e156c3a",
+              "current_body_and_footer_sha256": "b69d65528dafe776b64eb8f238f69a05fd024f0b0ba06f9ffa6214befc72217a",
               "note": "Seeker Arrow verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
@@ -9496,7 +9601,7 @@
               "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2654&preview=true",
               "source_review": "5f43a31aa4fda4b024318c327960d2076473218d",
-              "current_body_and_footer_sha256": "9894d6e05fc9a632d56c051ce105aa68463c0222d06574ade40147cfa192aa03",
+              "current_body_and_footer_sha256": "404a6bd655cde123df2ae02305dc406769ed86a5fac9f6db6f525a0015a02f61",
               "note": "Seeker Bolt verified against native Angband f3082213. Checked stack, damage, generation, breakage, eligibility, saved fields, art, caption, navigation, sources, related links and dates on desktop and mobile without overflow.",
               "pending": []
             }
