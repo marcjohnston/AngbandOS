@@ -5133,16 +5133,16 @@
             "illustration_review": {
               "caption_verified": true,
               "desktop_verified": true,
-              "mobile_verified": false
+              "mobile_verified": true
             },
             "auto_proof": {
               "status": "incomplete",
               "source_review": "161d1dcb53cb3d0770694c20a09a524a8ec4453e",
               "pending": [
-                "mobile rendering",
                 "source and verification metadata"
               ],
-              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true"
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+              "rendering_note": "Mobile preview at 320px (305px usable) showed the archer and caption, Sources with five repository links and Related Articles. No horizontal overflow."
             }
           },
           {
