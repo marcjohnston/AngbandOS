@@ -9652,14 +9652,30 @@
               "mobile_verified": true
             },
             "auto_proof": {
-              "status": "incomplete",
+              "status": "awaiting_owner_approval",
               "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1750&preview=true",
               "source_review": "6313db550c9550e74ff76884c4ade7eb2eafe434",
               "current_body_and_footer_sha256": "ebd29ff780dad3d550b1f176f985282b4f3dcc177e06c681052905a786695dcf",
-              "note": "Verified 17 ordinary and five artifact amulets, neck slot, appearances, effects and 22 child destinations against native f3082213. Saved excerpt, body, caption and shared footer checked at 1348px and 305px without overflow.",
-              "pending": [
-                "Verify structured source and verification metadata in WordPress custom fields"
-              ]
+              "note": "Verified 17 ordinary and five artifact amulets, neck slot, appearances, effects and 22 child destinations against native f3082213. Saved excerpt, body, caption and shared footer checked at 1348px and 305px without overflow. Catalog uses native WordPress dates per wiki-article-versioning.md.",
+              "pending": []
+            }
+          },
+          {
+            "id": 2103,
+            "modified": "2027-01-02T14:57:30",
+            "featured_media": 4424,
+            "illustration_review": {
+              "caption_verified": true,
+              "desktop_verified": true,
+              "mobile_verified": true
+            },
+            "auto_proof": {
+              "status": "awaiting_owner_approval",
+              "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2103&preview=true",
+              "source_review": "75a8cb22df59b69bac8851797cecc4534c2a611c",
+              "current_body_and_footer_sha256": "f0348a790da6266a6f66eecaac3bc488b1ba79f30dc37fccb65b691c892c65f2",
+              "note": "Verified Adornment and recognition rule against native f3082213. Saved body, caption, five sources, related links, navigation and native dates checked. Desktop and mobile previews passed.",
+              "pending": []
             }
           }
         ]
